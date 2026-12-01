@@ -1,0 +1,158 @@
+{
+ "titel": "Notice: municipal health check",
+ "woerter": {
+  "Bürger": "citizens",
+  "Vorsorgeuntersuchung": "health check",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "dieses Haushaltsjahr": "this fiscal year",
+  "(Objekt)": "(object)",
+  "nächste": "next",
+  "Straße": "street",
+  "Durchführung": "implementation",
+  "tun (bescheiden)": "to do (humble)",
+  "Gegenstand": "subject (to)",
+  "(Thema)": "(topic)",
+  "vierzig Jahre alt": "forty years old",
+  "mehr als": "more than",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Stadt": "town",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Adresse": "address",
+  "(Subjekt)": "(subject)",
+  "haben, vorhanden sein": "to have",
+  "Arbeitsstelle": "workplace",
+  "Untersuchung, Diagnose": "diagnosis",
+  "bekommen": "to receive",
+  "Gelegenheit": "opportunity",
+  "nicht; es gibt nicht": "not; there is not",
+  "Person (höflich)": "person (polite)",
+  "ist": "is",
+  "Zeitraum": "period",
+  "Juni": "June",
+  "ein Tag": "one day",
+  "aus": "from",
+  "Juli": "July",
+  "der 31.": "the 31st",
+  "bis": "until",
+  "Veranstaltungsraum": "venue",
+  "Gesundheitspflege": "public health",
+  "Zentrum (Gemeindehaus)": "community centre",
+  "andere": "other",
+  "Festlegung": "designation",
+  "Krankenhaus, Arztpraxis": "hospital, clinic",
+  "wählen können": "to be able to choose",
+  "Kosten": "cost",
+  "kosten": "to cost",
+  "Teil": "part",
+  "zusätzlich": "additional",
+  "Untersuchung": "test",
+  "Wunsch": "wish",
+  "tun, machen": "to do",
+  "Fall": "case",
+  "Gebühr": "fee",
+  "nötig": "necessary",
+  "Teilnahme an der Untersuchung": "taking the examination",
+  "Anmeldung": "reservation",
+  "Mai": "May",
+  "Anfang": "beginning",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "Führung, Hinweis": "guidance",
+  "schreiben": "to write",
+  "Nummer": "number",
+  "Bereitstellung": "preparation",
+  "oben, auf": "on, top",
+  "Anruf": "phone call",
+  "oder": "or",
+  "Internet": "internet",
+  "Anfrage, Anmeldung": "application",
+  "bitte": "please",
+  "der Tag davor": "the day before",
+  "Nacht": "night",
+  "neun Uhr": "nine o'clock",
+  "ab": "after",
+  "Mahlzeit": "meal",
+  "aufhören": "to stop",
+  "am selben Tag": "on the day",
+  "Morgen": "morning",
+  "Wasser": "water",
+  "außer": "except",
+  "Sache, Ding": "thing",
+  "Mund": "mouth",
+  "machen": "to make",
+  "Medikament": "medicine",
+  "trinken": "to drink",
+  "im Voraus": "in advance",
+  "Ärztin, Arzt": "doctor",
+  "um Rat fragen": "to ask for advice",
+  "Sache; das, was …": "thing; the act of …",
+  "empfehlen (höflich)": "to recommend (humble)",
+  "Befinden": "physical condition",
+  "(体調がすぐれない = sich nicht wohlfühlen)": "(体調がすぐれない = to feel unwell)",
+  "(無理もない = verständlich)": "(無理もない = understandable)",
+  "Änderung": "revision",
+  "Nachricht (höflich)": "message (polite)",
+  "ausgezeichnet sein": "to be excellent"
+ },
+ "fragen": [
+  {
+   "frage": "Who can take this health check?",
+   "erklaerung": "Sentence 2: 40 or over, resident, no check at work.",
+   "gruende": [
+    "Residence and age are what count.",
+    "It restates age, residence and no check at work.",
+    "You must be at least 40.",
+    "A city address is required."
+   ]
+  },
+  {
+   "frage": "What should you have ready when applying?",
+   "erklaerung": "Sentence 6: the number in the letter sent in early May.",
+   "gruende": [
+    "No company documents are required.",
+    "No medicine list is required.",
+    "Past results are not mentioned.",
+    "It restates the number in the letter sent out."
+   ]
+  },
+  {
+   "frage": "What is allowed on the morning of the check?",
+   "erklaerung": "Sentence 7: only water.",
+   "gruende": [
+    "Water is explicitly allowed.",
+    "Even a little food is not allowed.",
+    "Milk is something other than water.",
+    "A sweet also counts as something other than water."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 4: extra tests cost money.",
+   "gruende": [
+    "Designated hospitals can also be chosen.",
+    "A booking is required.",
+    "It restates that extra tests carry a fee.",
+    "In that case one should change the booking."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "のうえ: after doing, then.",
+   "beispiel": "Please check the details and then apply."
+  },
+  "g2": {
+   "bedeutung": "次の通り: as follows.",
+   "beispiel": "The schedule is as follows."
+  }
+ },
+ "saetze": {
+  "1": "Those eligible are residents of the city aged forty or over who have no opportunity to be examined at their workplace.",
+  "2": "The period is June 1st to July 31st, and besides the city health center you may choose from designated hospitals.",
+  "3": "There is no charge, but a fee applies if you request certain additional tests.",
+  "4": "An appointment is required.",
+  "5": "Have ready the number printed on the notice we send in early May, and apply by phone or online.",
+  "6": "Do not eat after 9 p.m. the day before, and on the morning of the exam take nothing but water.",
+  "8": "If you are unwell, do not force yourself; please contact us to change your appointment."
+ }
+}

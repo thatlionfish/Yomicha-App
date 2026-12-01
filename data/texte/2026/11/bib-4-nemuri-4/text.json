@@ -1,0 +1,376 @@
+{
+  "id": "bib-4-nemuri-4",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Schlafen und Behalten",
+  "title": [
+    {"t": "眠る", "r": "ねむる", "ruby": [["眠", "ねむ"], ["る", ""]], "g": "schlafen", "j": 4},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4},
+    {"t": "と"},
+    {"t": "覚える", "r": "おぼえる", "ruby": [["覚", "おぼ"], ["える", ""]], "g": "sich merken", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "まで"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "眠る", "r": "ねむる", "ruby": [["眠", "ねむ"], ["る", ""]], "g": "schlafen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を"},
+        {"t": "けずる", "g": "kürzen", "j": 2},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "覚えた", "r": "おぼえた", "ruby": [["覚", "おぼ"], ["えた", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "の"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "(出てくる) einfallen", "j": 5},
+        {"t": "こなく", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Kürzt man jedoch die Schlafenszeit, kommt manchmal das scheinbar Gelernte nicht mehr heraus."
+    },
+    {
+      "tokens": [
+        {"t": "眠っている", "r": "ねむっている", "ruby": [["眠", "ねむ"], ["っている", ""]], "b": "眠る", "g": "schlafen", "j": 4},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "、"},
+        {"t": "脳", "r": "のう", "g": "Gehirn", "j": 3},
+        {"t": "は"},
+        {"t": "昼", "r": "ひる", "g": "Tag, Mittag", "j": 5},
+        {"t": "に"},
+        {"t": "得た", "r": "えた", "ruby": [["得", "え"], ["た", ""]], "b": "得る", "g": "erhalten", "j": 3},
+        {"t": "情報", "r": "じょうほう", "g": "Informationen", "j": 3},
+        {"t": "を"},
+        {"t": "まとめている", "b": "まとめる", "g": "ordnen", "j": 3},
+        {"t": "と"},
+        {"t": "考えられている", "r": "かんがえられている", "ruby": [["考", "かんが"], ["えられている", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Man nimmt an, dass das Gehirn im Schlaf die tagsüber gewonnenen Informationen ordnet."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で"},
+        {"t": "きちんと", "g": "ordentlich", "j": 3},
+        {"t": "眠る", "r": "ねむる", "ruby": [["眠", "ねむ"], ["る", ""]], "g": "schlafen", "j": 4},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "に"},
+        {"t": "残りやすい", "r": "のこりやすい", "ruby": [["残", "のこ"], ["りやすい", ""]], "g": "bleiben", "gr": "g1"},
+        {"t": "と"},
+        {"t": "いわれる", "b": "いう", "g": "man sagt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "寝不足", "r": "ねぶそく", "g": "Schlafmangel"},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3, "gr": "g2"},
+        {"t": "が", "gr": "g2"},
+        {"t": "続かず", "r": "つづかず", "ruby": [["続", "つづ"], ["かず", ""]], "b": "続く", "g": "anhalten", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ところ", "g": "Stelle", "j": 5},
+        {"t": "を"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Außerdem hält an Tagen mit Schlafmangel die Konzentration nicht an, und man liest dieselbe Stelle immer wieder."
+    },
+    {
+      "tokens": [
+        {"t": "寝る", "r": "ねる", "ruby": [["寝", "ね"], ["る", ""]], "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "を"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "眠り", "r": "ねむり", "ruby": [["眠", "ねむ"], ["り", ""]], "g": "Schlaf"},
+        {"t": "を"},
+        {"t": "浅く", "r": "あさく", "ruby": [["浅", "あさ"], ["く", ""]], "b": "浅い", "g": "flach", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "いう", "g": "man sagt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch langes Schauen aufs Smartphone vor dem Schlafen soll den Schlaf flacher machen."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "起きている", "r": "おきている", "ruby": [["起", "お"], ["きている", ""]], "b": "起きる", "g": "wach sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なく", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "、"},
+        {"t": "元気", "r": "げんき", "g": "frisch, fit", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "で"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wichtig ist nicht, lange wach zu bleiben, sondern mit frischem Kopf zu lernen."
+    },
+    {
+      "tokens": [
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "の"},
+        {"t": "前日", "r": "ぜんじつ", "g": "Vortag"},
+        {"t": "は"},
+        {"t": "早めに", "r": "はやめに", "ruby": [["早", "はや"], ["めに", ""]], "b": "早め", "g": "früh"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "b": "休む", "g": "ausruhen", "j": 5},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "見直す", "r": "みなおす", "ruby": [["見直", "みなお"], ["す", ""]], "g": "noch einmal durchsehen", "j": 2},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が"},
+        {"t": "力", "r": "ちから", "g": "Leistung", "j": 4},
+        {"t": "を"},
+        {"t": "出せるだろう", "r": "だせるだろう", "ruby": [["出", "だ"], ["せるだろう", ""]], "b": "出せる", "g": "zeigen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Am Tag vor dem Test früh zu ruhen und morgens kurz zu wiederholen dürfte die bessere Leistung bringen."
+    },
+    {
+      "tokens": [
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "の"},
+        {"t": "計画", "r": "けいかく", "g": "Plan", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "眠る", "r": "ねむる", "ruby": [["眠", "ねむ"], ["る", ""]], "g": "schlafen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang", "j": 4},
+        {"t": "から"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "einplanen", "j": 5, "gr": "g3"},
+        {"t": "おきたい", "b": "おく", "g": "(vorab) tun", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "In den Lernplan sollte man die Schlafenszeit von Anfang an einbauen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜やすい",
+      "j": 4,
+      "de": "Verbstamm + やすい: leicht …",
+      "ex": "この{漢字|かんじ}は{覚|おぼ}えやすい。",
+      "exDe": "Dieses Kanji merkt man sich leicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ず",
+      "j": 3,
+      "de": "ない-Stamm + ず: und nicht … (schriftlich).",
+      "ex": "{雨|あめ}はやまず、{風|かぜ}も{強|つよ}い。",
+      "exDe": "Der Regen hört nicht auf, und der Wind ist stark."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ておきたい",
+      "j": 4,
+      "de": "て-Form + おきたい: vorsorglich tun wollen.",
+      "ex": "{先|さき}に{調|しら}べておきたい。",
+      "exDe": "Das möchte ich vorher nachsehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "眠っている間の{脳|のう}は、どうしていると考えられているか。",
+      "qDe": "Was tut das Gehirn vermutlich im Schlaf?",
+      "options": ["すっかり休んで、何もしていない", "古いことを全部忘れている", "日中に受け取ったことを{整理|せいり}している", "起きているときより速く本を読んでいる"],
+      "answer": 2,
+      "explain": "Satz 3: Es ordnet die Informationen des Tages.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Laut Text arbeitet es.",
+          "ja": "{脳|のう}は働いています。",
+          "stellen": [[2, "まとめている"]]
+        },
+        {
+          "de": "Vom Vergessen aller Dinge ist nicht die Rede.",
+          "ja": "忘れるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 昼に得た情報をまとめる.",
+          "ja": "昼のことをまとめています。",
+          "stellen": [[2, "昼に得た情報をまとめている"]]
+        },
+        {
+          "de": "Im Schlaf liest man nicht.",
+          "ja": "本を読む話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "寝不足の日には、どんなことが起こりやすいか。",
+      "qDe": "Was passiert bei Schlafmangel leicht?",
+      "options": ["一つのことに気持ちが向かず、くり返し読むことになる", "いつもより早く覚えられる", "本を開く気持ちがまったくなくなる", "体が{軽|かる}くなって、よく動ける"],
+      "answer": 0,
+      "explain": "Satz 5: Die Konzentration reißt ab, man liest dasselbe wieder.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 集中が続かず同じところを何度も読む.",
+          "ja": "集中できなくて、何度も読みます。",
+          "stellen": [[4, "集中が続かず、同じところを何度も読んでしまう"]]
+        },
+        {
+          "de": "Das Gegenteil ist der Fall.",
+          "ja": "覚えにくくなります。",
+          "stellen": [[1, "出てこなくなる"]]
+        },
+        {
+          "de": "Gelesen wird, nur ohne Erfolg.",
+          "ja": "読んでいます。",
+          "stellen": [[4, "何度も読んでしまう"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "体の{軽|かる}さの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "テストの前日について、{筆者|ひっしゃ}はどうするのがよいと考えているか。",
+      "qDe": "Was ist am Vortag ratsam?",
+      "options": ["朝まで寝ないで、全部読み直す", "勉強はまったくしないで、外で遊ぶ", "新しい本を{何冊|なんさつ}も読み始める", "早く寝て、起きてから{軽|かる}く確かめる"],
+      "answer": 3,
+      "explain": "Satz 8: früh schlafen, morgens kurz wiederholen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Genau davor warnt der Text.",
+          "ja": "寝ないのはよくないです。",
+          "stellen": [[1, "眠る時間をけずると"]]
+        },
+        {
+          "de": "Wiederholen am Morgen wird empfohlen.",
+          "ja": "朝に見直します。",
+          "stellen": [[7, "朝に少し見直す"]]
+        },
+        {
+          "de": "Neue Bücher kommen nicht vor.",
+          "ja": "本をふやす話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 早めに休み、朝に少し見直す.",
+          "ja": "早く休んで、朝に見直します。",
+          "stellen": [[7, "早めに休み、朝に少し見直す"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["長く起きている人ほど、よい点が取れる", "勉強の予定を立てるときは、{睡眠|すいみん}も大事な一部として考えるべきだ", "テストの前は、勉強しなくてもかまわない", "スマホを使えば、よく覚えられる"],
+      "answer": 1,
+      "explain": "Sätze 7 und 9: Schlaf gehört in den Lernplan.",
+      "evidence": [6, 8],
+      "why": [
+        {
+          "de": "Satz 7 verneint das.",
+          "ja": "長く起きることは大切ではありません。",
+          "stellen": [[6, "長く起きていることではなく"]]
+        },
+        {
+          "de": "Umschreibt 計画に眠る時間も入れておきたい.",
+          "ja": "計画に眠る時間も入れます。",
+          "stellen": [[8, "計画には、眠る時間も最初から入れておきたい"]]
+        },
+        {
+          "de": "Das behauptet der Text nicht.",
+          "ja": "朝に見直します。",
+          "stellen": [[7, "朝に少し見直す"]]
+        },
+        {
+          "de": "Das Smartphone stört eher den Schlaf.",
+          "ja": "スマホは眠りを{浅|あさ}くします。",
+          "stellen": [[5, "眠りを浅くする"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,146 @@
+{
+ "titel": "Notes written by hand",
+ "woerter": {
+  "Hand": "hand",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "schreiben": "to write",
+  "Notiz": "note",
+  "Unterricht": "class",
+  "(Zugehörigkeit)": "(of)",
+  "Inhalt": "content",
+  "(Objekt)": "(object)",
+  "Computer": "computer",
+  "Aufzeichnung": "record",
+  "tun, machen": "to do",
+  "Studierende": "student",
+  "(Subjekt)": "(subject)",
+  "zunehmen": "to increase",
+  "schnell": "fast",
+  "tippen können": "to be able to type",
+  "danach": "after",
+  "aus": "from",
+  "verbessern": "to correct",
+  "auch": "also",
+  "einfach": "simple",
+  "ich": "I",
+  "ein Jahr": "one year",
+  "etwa": "about",
+  "(Thema)": "(topic)",
+  "Lehrerin, Lehrer": "teacher",
+  "Gespräch": "talk",
+  "so, wie es ist": "as it is",
+  "alles": "all of it",
+  "eintippen": "to type in",
+  "jedoch": "however",
+  "Test": "test",
+  "vorn": "forward",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "noch einmal lesen": "to reread",
+  "und": "and",
+  "fast (alles)": "almost",
+  "Kopf; 頭がいい = klug": "head; 頭がいい = clever",
+  "bleiben": "to remain",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Versuch": "trial",
+  "Heft": "notebook",
+  "Stift": "pen",
+  "zurückkehren (zu)": "to go back to",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "spät": "late",
+  "weil": "because",
+  "abschreiben": "to copy",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "was": "what",
+  "wichtig": "important",
+  "überlegen": "to think",
+  "man selbst, eigen": "oneself, own",
+  "Sprache, Worte": "words, language",
+  "umsetzen": "to put into",
+  "nur (mit Verneinung)": "only (with negative)",
+  "nicht; es gibt nicht": "not; there is not",
+  "jener, dieser": "that",
+  "Mühe, Aufwand": "effort",
+  "dank": "thanks to",
+  "während des Unterrichts": "during class",
+  "Verständnis": "understanding",
+  "tief": "deep",
+  "werden": "to become",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "selbstverständlich": "of course",
+  "bequem": "convenient",
+  "Situation": "situation",
+  "viel, zahlreich": "many",
+  "Werkzeug": "tool",
+  "Neuheit": "newness",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "Gedanke": "thought",
+  "während (gleichzeitig)": "while",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer try notebook and pen again?",
+   "erklaerung": "Sentences 4 and 5: little of what was typed stayed in mind.",
+   "gruende": [
+    "It restates that little had stayed in the writer's head.",
+    "No breakdown is mentioned.",
+    "No ban appears.",
+    "Handwriting is slower."
+   ]
+  },
+  {
+   "frage": "What does “that effort” refer to?",
+   "erklaerung": "Sentence 7: picking what matters and putting it in one's own words.",
+   "gruende": [
+    "That is impossible by hand.",
+    "It restates choosing what matters and rewording it.",
+    "That belongs to the old method.",
+    "No shopping appears."
+   ]
+  },
+  {
+   "frage": "How does the writer feel about handwriting?",
+   "erklaerung": "Sentence 8: understanding seems deeper.",
+   "gruende": [
+    "The effect is positive.",
+    "Neatness is not mentioned.",
+    "It restates deeper understanding during class.",
+    "The slowness turns out useful."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 10: what matters is thinking while recording.",
+   "gruende": [
+    "Computers are often useful.",
+    "Newness is not the point.",
+    "That is what failed.",
+    "It restates thinking while recording over the tool."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "し: and also.",
+   "beispiel": "This town is quiet, and safe too."
+  },
+  "g2": {
+   "bedeutung": "しかない: have no choice but to.",
+   "beispiel": "There's no train, so we have to walk."
+  },
+  "g3": {
+   "bedeutung": "おかげで: thanks to.",
+   "beispiel": "Thanks to my teacher I passed."
+  }
+ },
+ "saetze": {
+  "3": "But when I reread it before a test, hardly any of it had stayed in my head.",
+  "4": "So I tried going back to a notebook and pen.",
+  "5": "Writing by hand is slow, so you can't copy everything.",
+  "6": "You have no choice but to think about what matters and put it in your own words.",
+  "7": "Thanks to that effort, I feel I understand more deeply even during class.",
+  "8": "Of course, there are many situations where a computer is handy.",
+  "9": "I think what matters isn't how new the tool is but thinking as you record."
+ }
+}

@@ -1,0 +1,382 @@
+{
+  "id": "bib-5-kurumashare-5",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Ohne eigenes Auto leben",
+  "title": [
+    {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "持たない", "r": "もたない", "ruby": [["持", "も"], ["たない", ""]], "b": "持つ", "g": "haben", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "選び方", "r": "えらびかた", "ruby": [["選", "えら"], ["び", ""], ["方", "かた"]], "g": "Art zu wählen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しるし", "g": "Zeichen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "考えられていた", "r": "かんがえられていた", "ruby": [["考", "かんが"], ["えられていた", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "近年", "r": "きんねん", "g": "in den letzten Jahren"},
+        {"t": "、"},
+        {"t": "都市部", "r": "としぶ", "g": "Stadtgebiet"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "中心", "r": "ちゅうしん", "g": "Hauptsache", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りる", "r": "かりる", "ruby": [["借", "か"], ["りる", ""]], "g": "ausleihen", "j": 5},
+        {"t": "カーシェアリング", "g": "Carsharing"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Seit einigen Jahren nutzen jedoch vor allem in Städten immer mehr Menschen Carsharing und leihen nur bei Bedarf ein Auto."
+    },
+    {
+      "tokens": [
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "税金", "r": "ぜいきん", "g": "Steuer", "j": 3},
+        {"t": "、"},
+        {"t": "点検", "r": "てんけん", "g": "Wartung, Prüfung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "払わず", "r": "はらわず", "ruby": [["払", "はら"], ["わず", ""]], "b": "払う", "g": "ohne zu zahlen", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ein großer Grund ist, dass Parkplatzmiete, Steuern und Inspektionskosten wegfallen."
+    },
+    {
+      "tokens": [
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "止めて", "r": "とめて", "ruby": [["止", "と"], ["めて", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Nutzer reservieren per Smartphone und können das in der Nähe abgestellte Auto direkt benutzen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "休日", "r": "きゅうじつ", "g": "freier Tag, Feiertag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "使いたい", "r": "つかいたい", "ruby": [["使", "つか"], ["いたい", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "空いていない", "r": "あいていない", "ruby": [["空", "あ"], ["いていない", ""]], "b": "空く", "g": "frei sein", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Andererseits häufen sich an freien Tagen die Reservierungen, sodass manchmal keines frei ist, wenn man es braucht."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "足", "r": "あし", "g": "Bein (hier: Verkehrsmittel)", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あり", "b": "ある", "g": "(であり = ist … und)", "j": 5},
+        {"t": "、"},
+        {"t": "共有", "r": "きょうゆう", "g": "gemeinsame Nutzung"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "間に合わない", "r": "まにあわない", "ruby": [["間", "ま"], ["に", ""], ["合", "あ"], ["わない", ""]], "b": "間に合う", "g": "ausreichen; rechtzeitig sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In Gegenden mit wenigen Bussen und Bahnen ist das Auto zudem ein unverzichtbares Verkehrsmittel, und Teilen allein reicht nicht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "暮らし方", "r": "くらしかた", "ruby": [["暮", "く"], ["らし", ""], ["方", "かた"]], "g": "Lebensweise"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かれる", "r": "わかれる", "ruby": [["分", "わ"], ["かれる", ""]], "g": "sich aufteilen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ob man ein Auto besitzen sollte, beurteilt sich also je nach Wohnort und Lebensweise verschieden."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "当然だ", "r": "とうぜんだ", "ruby": [["当然", "とうぜん"], ["だ", ""]], "b": "当然", "g": "selbstverständlich", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思い込まず", "r": "おもいこまず", "ruby": [["思", "おも"], ["い", ""], ["込", "こ"], ["まず", ""]], "b": "思い込む", "g": "fest glauben", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "移動", "r": "いどう", "g": "Umstellen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wichtig ist wohl, den Besitz nicht für selbstverständlich zu halten, sondern zu überlegen, welche Art der Fortbewegung man braucht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜を中心に",
+      "j": 2,
+      "de": "„vor allem in/bei …“.",
+      "ex": "{若者|わかもの}を{中心|ちゅうしん}に{人気|にんき}がある。",
+      "exDe": "Beliebt ist es vor allem bei jungen Leuten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずに済む",
+      "j": 2,
+      "de": "„ohne … auskommen“.",
+      "ex": "{友達|ともだち}に{借|か}りられたので、{買|か}わずに{済|す}んだ。",
+      "exDe": "Weil ich es leihen konnte, musste ich nichts kaufen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "共有の車を利用する人が増えている主な理由は何か。",
+      "qDe": "Warum nutzen immer mehr Menschen Carsharing?",
+      "options": ["借りた車のほうが、{自分|じぶん}の車より乗り心地がよいから。", "休日には必ず使えるように、約束されているから。", "所有していれば必要になる出費を、しなくてよいから。", "電車やバスが、どの町でも少なくなってきたから。"],
+      "answer": 2,
+      "explain": "Satz 3: keine Kosten für Stellplatz, Steuer und Wartung.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Über den Fahrkomfort steht nichts da.",
+          "ja": "乗り心地の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade an freien Tagen kann alles vergeben sein.",
+          "ja": "休日は借りられないこともあります。",
+          "stellen": [[4, "空いていないこともある"]]
+        },
+        {
+          "de": "Das umschreibt: Stellplatz, Steuer und Wartung entfallen.",
+          "ja": "駐車場などのお金を払わなくていいからです。",
+          "stellen": [[2, "払わずに済む"]]
+        },
+        {
+          "de": "Wenig Bahnverkehr spricht im Text gegen das Teilen.",
+          "ja": "電車が少ない所では車が必要です。",
+          "stellen": [[5, "バスや電車が少ない地域"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "共有の車の弱点として述べられているのはどれか。",
+      "qDe": "Welche Schwäche wird genannt?",
+      "options": ["多くの人が使う日には、借りられないことがある。", "予約するには、毎回店まで行かなければならない。", "{点検|てんけん}の費用を、利用者がその都度払うことになる。", "車を止める場所を、利用者が{自分|じぶん}で探すことになる。"],
+      "answer": 0,
+      "explain": "Satz 5: An freien Tagen oft ausgebucht.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das umschreibt ausgebuchte Tage.",
+          "ja": "休みの日は予約が多いからです。",
+          "stellen": [[4, "予約が集中し"]]
+        },
+        {
+          "de": "Gebucht wird mit dem Smartphone.",
+          "ja": "予約はスマートフォンでできます。",
+          "stellen": [[3, "スマートフォンで予約"]]
+        },
+        {
+          "de": "Wartungskosten entfallen für Nutzer gerade.",
+          "ja": "{点検|てんけん}の費用は払いません。",
+          "stellen": [[2, "点検の費用を払わずに済む"]]
+        },
+        {
+          "de": "Die Wagen stehen schon bereit.",
+          "ja": "車は近くに止めてあります。",
+          "stellen": [[3, "近くに止めてある車"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「欠かせない足」とは、どういう意味か。",
+      "qDe": "Was heißt „unverzichtbare Beine“?",
+      "options": ["歩く力を{保|たも}つために、必要なものだということ。", "車の部品が一つでも足りないと、困るということ。", "毎日の生活では、よく歩くことが大切だということ。", "移動するために、なくてはならない手段だということ。"],
+      "answer": 3,
+      "explain": "Satz 6: ein Verkehrsmittel, ohne das es nicht geht.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Um körperliche Kraft geht es nicht.",
+          "ja": "体の足の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Autoteile sind nicht gemeint.",
+          "ja": "部品の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zufußgehen wird nicht empfohlen.",
+          "ja": "歩くことをすすめる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Beine“ steht hier für das Fortbewegungsmittel.",
+          "ja": "生活に必要な乗り物という意味です。",
+          "stellen": [[5, "生活に欠かせない足"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["これからは、だれも車を所有しないほうがよい。", "{自分|じぶん}の暮らしに合った交通手段を、改めて考えるとよい。", "地方に住む人は、共有の車だけで{十分|じゅうぶん}に生活できる。", "大人になったら、まず車を買うのが当然である。"],
+      "answer": 1,
+      "explain": "Satz 8: überlegen, welche Fortbewegung man selbst braucht.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Ein allgemeiner Verzicht wird nicht verlangt.",
+          "ja": "車を持つなとは言っていません。",
+          "stellen": [[6, "判断が分かれる"]]
+        },
+        {
+          "de": "Das umschreibt den Schlusssatz.",
+          "ja": "{自分|じぶん}に必要な移動を考えることが大切です。",
+          "stellen": [[7, "自分に必要な移動の形を考えて"]]
+        },
+        {
+          "de": "Auf dem Land reicht Teilen laut Text nicht.",
+          "ja": "地方では足りないと言っています。",
+          "stellen": [[5, "共有だけでは間に合わない"]]
+        },
+        {
+          "de": "Genau diese Selbstverständlichkeit stellt der Text in Frage.",
+          "ja": "当然だと思い込まないことが大切です。",
+          "stellen": [[7, "当然だと思い込まずに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

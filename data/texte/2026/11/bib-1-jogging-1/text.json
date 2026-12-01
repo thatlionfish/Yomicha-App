@@ -1,0 +1,261 @@
+{
+  "id": "bib-1-jogging-1",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ich jogge jetzt",
+  "title": [
+    {"t": "ジョギング", "g": "Joggen"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "ジョギング", "g": "Joggen", "gr": "g1"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "つかれました", "b": "つかれる", "g": "müde werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am Anfang war ich schon nach fünf Minuten sehr erschöpft."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三十分", "r": "さんじゅっぷん", "g": "dreißig Minuten"},
+        {"t": "も", "g": "auch"},
+        {"t": "ジョギング", "g": "Joggen"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aber jetzt kann ich ganze dreißig Minuten joggen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "や", "g": "und (unter anderem)"},
+        {"t": "花", "r": "はな", "g": "Blüte, Blume", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たのしみ", "g": "Freude", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich freue mich darauf, die Bäume und Blumen im Park zu sehen."
+    },
+    {
+      "tokens": [
+        {"t": "かえったら", "b": "かえる", "g": "heimkommen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "シャワー", "g": "Dusche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あびます", "b": "あびる", "g": "sich duschen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn ich heimkomme, dusche ich."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "ぺこぺこ", "g": "ausgehungert", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "朝ごはん", "r": "あさごはん", "ruby": [["朝", "あさ"], ["ごはん", ""]], "g": "Frühstück", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Danach esse ich mit knurrendem Magen ein großes Frühstück."
+    },
+    {
+      "tokens": [
+        {"t": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かるく", "b": "かるい", "g": "leicht", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Mein Körper ist leichter geworden."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "j": 5,
+      "de": "て-Form + います: etwas läuft regelmäßig.",
+      "ex": "{毎日|まいにち}{勉強|べんきょう}しています。",
+      "exDe": "Ich lerne täglich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たら",
+      "j": 4,
+      "de": "た-Form + ら: wenn/sobald …",
+      "ex": "{家|いえ}に{着|つ}いたら、{電話|でんわ}します。",
+      "exDe": "Wenn ich daheim bin, rufe ich an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめのころ、「わたし」はどうでしたか。",
+      "qDe": "Wie war es am Anfang?",
+      "options": ["{三十分|さんじゅうふん}もできました", "一時間はしりました", "すこしはしると、すぐつかれました", "{毎朝|まいあさ}ねていました"],
+      "answer": 2,
+      "explain": "Satz 2: nach fünf Minuten erschöpft.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das geht erst jetzt.",
+          "ja": "{三十分|さんじゅうふん}は今の話です。",
+          "stellen": [[2, "今は三十分"]]
+        },
+        {
+          "de": "Eine Stunde kommt nicht vor.",
+          "ja": "一時間ではありません。",
+          "stellen": [[1, "五分"]]
+        },
+        {
+          "de": "Umschreibt 五分でつかれました.",
+          "ja": "{五分|ごふん}でつかれました。",
+          "stellen": [[1, "五分でとてもつかれました"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "ねていたとは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ジョギングのとき、何がたのしみですか。",
+      "qDe": "Was macht beim Joggen Freude?",
+      "options": ["こうえんできれいな{物|もの}を見ること", "友だちと話すこと", "おんがくを聞くこと", "いぬをさんぽすること"],
+      "answer": 0,
+      "explain": "Satz 4: Bäume und Blumen ansehen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Satz 4 nennt Bäume und Blumen.",
+          "ja": "木や{花|はな}を見るのがたのしみです。",
+          "stellen": [[3, "こうえんの木や花を見る"]]
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Musik kommt nicht vor.",
+          "ja": "おんがくはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Hund kommt nicht vor.",
+          "ja": "いぬはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{家|いえ}にかえってから、何をしますか。",
+      "qDe": "Was passiert zu Hause zuerst?",
+      "options": ["{朝|あさ}ごはんを食べて、ねます", "もう{一回|いちかい}はしります", "テレビを見ます", "シャワーの後で、ごはんにします"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: erst duschen, dann frühstücken.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Geschlafen wird nicht.",
+          "ja": "ねるとは書いていません。",
+          "stellen": [[5, "朝ごはん"]]
+        },
+        {
+          "de": "Ein zweiter Lauf kommt nicht vor.",
+          "ja": "もう{一回|いちかい}ははしりません。",
+          "stellen": []
+        },
+        {
+          "de": "Fernsehen kommt nicht vor.",
+          "ja": "テレビはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtige Reihenfolge.",
+          "ja": "シャワーの後で{朝|あさ}ごはんです。",
+          "stellen": [[4, "シャワーをあびます"], [5, "朝ごはん"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「かるくなりました」の「かるい」の{反対|はんたい}はどれですか。",
+      "qDe": "Was ist das Gegenteil von „かるい“?",
+      "options": ["ながい", "おもい", "さむい", "あまい"],
+      "answer": 1,
+      "explain": "かるい (leicht) ↔ おもい (schwer).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "ながい heißt lang.",
+          "ja": "ながいは長さです。",
+          "stellen": [[6, "かるく"]]
+        },
+        {
+          "de": "おもい heißt schwer.",
+          "ja": "おもいは重さの反対です。",
+          "stellen": [[6, "かるく"]]
+        },
+        {
+          "de": "さむい heißt kalt.",
+          "ja": "さむいは天気です。",
+          "stellen": [[6, "かるく"]]
+        },
+        {
+          "de": "あまい heißt süß.",
+          "ja": "あまいはあじです。",
+          "stellen": [[6, "かるく"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

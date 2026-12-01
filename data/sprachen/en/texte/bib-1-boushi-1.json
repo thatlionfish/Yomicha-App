@@ -1,0 +1,100 @@
+{
+ "titel": "Where is the hat?",
+ "woerter": {
+  "Mütze": "hat",
+  "(Thema)": "(topic)",
+  "wo": "where",
+  "Morgen": "morning",
+  "ich": "I",
+  "(Nachfrage)": "(question)",
+  "rot": "red",
+  "(Subjekt)": "(subject)",
+  "da sein, haben": "to have",
+  "ist": "is",
+  "Tasche": "bag",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "auch": "also",
+  "Schreibtisch": "desk",
+  "unten; 山の下 = Fuß des Berges": "bottom; 山の下 = foot of the mountain",
+  "(meine) Mutter": "(my) mother",
+  "fragen": "to ask",
+  "wissen": "to know",
+  "zufällig": "by chance",
+  "Tür": "door",
+  "Richtung": "direction",
+  "(Objekt)": "(object)",
+  "sehen": "to see",
+  "Hund": "dog",
+  "Moko (Name)": "Moko (name)",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "oben, über": "above, over",
+  "schlafen": "to sleep",
+  "hier": "here",
+  "lachen": "to laugh",
+  "Kopf": "head",
+  "aufsetzen": "to put on",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "What was missing in the morning?",
+   "erklaerung": "Sentence 1: the red hat.",
+   "gruende": [
+    "“かばん” is not in the text.",
+    "“つくえ” is not in the text.",
+    "“かさ” is not in the text.",
+    "Sentence 1: the red hat."
+   ]
+  },
+  {
+   "frage": "Where was the hat?",
+   "erklaerung": "Sentence 5: under the sleeping dog.",
+   "gruende": [
+    "It was not there.",
+    "The dog was lying on it.",
+    "It was not there.",
+    "Mother's room is not mentioned."
+   ]
+  },
+  {
+   "frage": "What did “I” do at the end?",
+   "erklaerung": "Sentence 7: put the hat on the dog.",
+   "gruende": [
+    "No scolding.",
+    "Nothing was bought.",
+    "It restates putting the hat on the dog's head.",
+    "The mother does not get it."
+   ]
+  },
+  {
+   "frage": "What is closest to ふと?",
+   "erklaerung": "ふと = by chance.",
+   "gruende": [
+    "ふと: casually, suddenly.",
+    "That would be many times.",
+    "That would be all along.",
+    "That would be slowly."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A にも B にも + negative: neither in A nor in B.",
+   "beispiel": "The book is neither on the desk nor the chair."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + と: when I …, (I found).",
+   "beispiel": "When I opened the window, there was a bird."
+  }
+ },
+ "saetze": {
+  "0": "In the morning, my red hat was gone.",
+  "1": "It wasn't in my bag or under the desk.",
+  "3": "When I happened to look toward the door, there was my dog Moko.",
+  "4": "Moko was sleeping on the hat.",
+  "5": "\"So this is where it was,\" I said, laughing.",
+  "6": "I also put the hat on Moko's head."
+ }
+}

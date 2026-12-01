@@ -1,0 +1,258 @@
+{
+  "id": "bib-1-amehon-1",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Lesen an Regentagen",
+  "title": [
+    {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "と", "g": "und"},
+    {"t": "本", "r": "ほん", "g": "Buch", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "しとしと", "g": "leise (Regen)"},
+        {"t": "ふる", "b": "ふ", "g": "fallen (Regen)", "j": 3},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出ないで", "r": "でないで", "ruby": [["出", "で"], ["ないで", ""]], "b": "出る", "g": "hinausgehen", "j": 5, "gr": "g1"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読みます", "r": "よみます", "ruby": [["読", "よ"], ["みます", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An Tagen, an denen es sanft regnet, gehe ich nicht hinaus und lese ein Buch."
+    },
+    {
+      "tokens": [
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "すきな", "b": "すき", "g": "Lieblings-", "j": 5},
+        {"t": "クッキー", "g": "Keks"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "じゅんび", "g": "Vorbereitung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ばしょ", "g": "Platz, Ort", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ソファー", "g": "Sofa", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "むら", "g": "Dorf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読みました", "r": "よみました", "ruby": [["読", "よ"], ["みました", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Letzte Woche habe ich eine Geschichte über ein kleines Dorf in Japan gelesen."
+    },
+    {
+      "tokens": [
+        {"t": "かんたんな", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "かかりました", "b": "かかる", "g": "(Zeit) brauchen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "読んだ", "r": "よんだ", "ruby": [["読", "よ"], ["んだ", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "むら", "g": "Dorf", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きたく", "r": "いきたく", "ruby": [["行", "い"], ["きたく", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g2"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nach dem Lesen wollte ich in dieses Dorf fahren."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないで",
+      "j": 5,
+      "de": "Verb (ない-Form) + で: ohne zu …",
+      "ex": "{朝|あさ}ごはんを{食|た}べないで{出|で}ました。",
+      "exDe": "Ich bin ohne Frühstück losgegangen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たくなる",
+      "j": 4,
+      "de": "Verb-Stamm + たくなる: Lust bekommen, etwas zu tun.",
+      "ex": "{写真|しゃしん}を{見|み}て、{行|い}きたくなりました。",
+      "exDe": "Als ich das Foto sah, wollte ich hin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "雨の日、この人は何をしますか。",
+      "qDe": "Was macht die Person bei Regen?",
+      "options": ["むらへさんぽに行きます。", "クッキーをつくります。", "うちで読書をします。", "日本語を{教|おし}えます。"],
+      "answer": 2,
+      "explain": "Satz 1: drinnen lesen.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Ins Dorf will die Person nur gern.",
+          "ja": "むらへは行っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Kekse werden bereitgelegt, nicht gebacken.",
+          "ja": "つくるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: drinnen lesen.",
+          "ja": "本を読みます。",
+          "stellen": [[0, "本を読みます"]]
+        },
+        {
+          "de": "Unterrichten kommt nicht vor.",
+          "ja": "{教|おし}える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "せんしゅう読んだ本はどんな本ですか。",
+      "qDe": "Worum ging das Buch?",
+      "options": ["日本のむらについての話", "おちゃのつくり{方|かた}の本", "りょうりの本", "大きい{町|まち}の{地図|ちず}"],
+      "answer": 0,
+      "explain": "Satz 4: eine Geschichte über ein Dorf in Japan.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: eine Geschichte über ein Dorf in Japan.",
+          "ja": "むらの話です。",
+          "stellen": [[3, "むらの話"]]
+        },
+        {
+          "de": "Tee wird nur getrunken.",
+          "ja": "おちゃの本ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kochen kommt nicht vor.",
+          "ja": "りょうりの本ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Karte kommt nicht vor.",
+          "ja": "{地図|ちず}ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "読んだ後、この人はどう{思|おも}いましたか。",
+      "qDe": "Was wünschte die Person danach?",
+      "options": ["本がむずかしいので、やめたいと{思|おも}いました。", "雨がきらいになりました。", "おちゃをもう一ぱい{飲|の}みたくなりました。", "そのむらをたずねたいと{思|おも}いました。"],
+      "answer": 3,
+      "explain": "Satz 6: Sie möchte dorthin.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Aufgeben will sie nicht.",
+          "ja": "やめたいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über den Regen ändert sich nichts.",
+          "ja": "雨の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Sie möchte dorthin.",
+          "ja": "むらへ行きたくなりました。",
+          "stellen": [[5, "行きたくなりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「日本」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 日本?",
+      "options": ["ほんじつ", "にほん", "にちよう", "ほんや"],
+      "answer": 1,
+      "explain": "日本 liest man にほん.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "ほんじつ schreibt man 本日.",
+          "ja": "ほんじつは本日です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 日本 liest man にほん.",
+          "ja": "日本（にほん）です。",
+          "stellen": [[3, "日本"]]
+        },
+        {
+          "de": "にちよう schreibt man 日曜.",
+          "ja": "にちようは日曜です。",
+          "stellen": []
+        },
+        {
+          "de": "ほんや schreibt man 本屋.",
+          "ja": "ほんやは本屋です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

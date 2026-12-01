@@ -1,0 +1,349 @@
+{
+  "id": "bib-3-recipe-3",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Mutters Rezeptheft",
+  "title": [
+    {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+    {"t": "の"},
+    {"t": "レシピ", "g": "Rezept"},
+    {"t": "の"},
+    {"t": "ノート", "g": "Heft", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一人暮らし", "r": "ひとりぐらし", "ruby": [["一人暮", "ひとりぐ"], ["らし", ""]], "g": "alleine wohnen"},
+        {"t": "を"},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "が"},
+        {"t": "一さつ", "r": "いっさつ", "ruby": [["一", "いっ"], ["さつ", ""]], "g": "ein (Heft)"},
+        {"t": "の"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "を"},
+        {"t": "くれた", "b": "くれる", "g": "geben (mir)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich anfing, allein zu leben, gab mir meine Mutter ein Heft."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "食べた", "r": "たべた", "ruby": [["食", "た"], ["べた", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Gericht", "j": 5},
+        {"t": "の"},
+        {"t": "作り方", "r": "つくりかた", "ruby": [["作", "つく"], ["り", ""], ["方", "かた"]], "g": "Zubereitung"},
+        {"t": "が"},
+        {"t": "手書き", "r": "てがき", "ruby": [["手書", "てが"], ["き", ""]], "g": "handgeschrieben"},
+        {"t": "で"},
+        {"t": "並んでいた", "r": "ならんでいた", "ruby": [["並", "なら"], ["んでいた", ""]], "b": "並ぶ", "g": "aufgereiht sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Darin standen handgeschrieben die Rezepte der Gerichte, die wir zu Hause oft gegessen hatten."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に"},
+        {"t": "作ろう", "r": "つくろう", "ruby": [["作", "つく"], ["ろう", ""]], "b": "作る", "g": "kochen", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "しょうゆ", "g": "Sojasoße", "j": 5},
+        {"t": "を"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "」"},
+        {"t": "や"},
+        {"t": "「"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "だけ"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "が"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch wenn ich tatsächlich kochen will, steht da nur „etwas Sojasoße“ oder „abschmecken und entscheiden“, und die Mengen fehlen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "か"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlschlag", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "に"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "gern haben", "j": 5},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "に"},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "の"},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "笑われた", "r": "わらわれた", "ruby": [["笑", "わら"], ["われた", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich nach mehreren Fehlversuchen meine Mutter anrief, lachte sie: „Mach es einfach so, wie es dir schmeckt.“"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "das", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "うまく", "b": "うまい", "g": "gut; うまくいく = gelingen", "j": 4},
+        {"t": "いった", "b": "いく", "g": "うまくいく = gelingen", "j": 2},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "を"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の"},
+        {"t": "字", "r": "じ", "g": "Schrift", "j": 4},
+        {"t": "で"},
+        {"t": "書き足すように", "r": "かきたすように", "ruby": [["書", "か"], ["き", ""], ["足", "た"], ["すように", ""]], "b": "書き足す", "g": "dazuschreiben"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seitdem ergänze ich in meiner eigenen Schrift die Mengen, die gelungen sind."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "や"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "の"},
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "に"},
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "の"},
+        {"t": "字", "r": "じ", "g": "Schrift", "j": 4},
+        {"t": "が"},
+        {"t": "まざっている", "b": "まざる", "g": "sich mischen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Inzwischen mischen sich auf den Seiten für Curry und Suppe unsere beiden Handschriften."
+    },
+    {
+      "tokens": [
+        {"t": "いつか", "g": "irgendwann", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "を"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "に"},
+        {"t": "わたす", "g": "weitergeben", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5, "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Vielleicht kommt irgendwann der Tag, an dem auch ich dieses Heft an jemanden weitergebe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようとすると",
+      "j": 3,
+      "de": "Volitional + とすると: wenn man versucht zu …",
+      "ex": "{寝|ね}ようとすると、{電話|でんわ}が{鳴|な}る。",
+      "exDe": "Will ich schlafen, klingelt das Telefon."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ばいい",
+      "j": 4,
+      "de": "ば-Form + いい: man braucht nur …",
+      "ex": "{分|わ}からなければ{聞|き}けばいい。",
+      "exDe": "Wenn du es nicht weißt, frag einfach."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "Satz + かもしれない: vielleicht …",
+      "ex": "{雨|あめ}になるかもしれない。",
+      "exDe": "Vielleicht regnet es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ノートの通りに料理を作るのがむずかしかったのは、なぜか。",
+      "qDe": "Warum war das Kochen nach dem Heft schwierig?",
+      "options": ["母の字が読みにくかったから", "知らない料理ばかりだったから", "どれだけ入れるかがはっきり書かれていなかったから", "ページが何まいかなくなっていたから"],
+      "answer": 2,
+      "explain": "Satz 3: Mengenangaben fehlen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Schrift ist kein Problem.",
+          "ja": "字の問題ではありません。",
+          "stellen": [[1, "手書き"]]
+        },
+        {
+          "de": "Es sind vertraute Gerichte von zu Hause.",
+          "ja": "家で食べた料理です。",
+          "stellen": [[1, "家でよく食べた料理"]]
+        },
+        {
+          "de": "Umschreibt 量が分からない.",
+          "ja": "{量|りょう}が{分|わ}からないからです。",
+          "stellen": [[2, "量が分からない"]]
+        },
+        {
+          "de": "Fehlende Seiten kommen nicht vor.",
+          "ja": "ページはなくなっていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母は、電話でどんなことを伝えたかったと考えられるか。",
+      "qDe": "Was wollte die Mutter sagen?",
+      "options": ["{自分|じぶん}の口に合うように作ってよいということ", "ノートをもう使わないほうがいいということ", "料理は母にまかせたほうがいいということ", "失敗しないように{量|りょう}を覚えなさいということ"],
+      "answer": 0,
+      "explain": "Satz 4: nach eigenem Geschmack kochen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 好きな味にすればいい.",
+          "ja": "好きな味にしていいという意味です。",
+          "stellen": [[3, "自分の好きな味にすればいい"]]
+        },
+        {
+          "de": "Das sagt sie nicht.",
+          "ja": "使わないでとは言っていません。",
+          "stellen": [[3, "笑われた"]]
+        },
+        {
+          "de": "Selbst kochen ist gemeint.",
+          "ja": "{自分|じぶん}で作ります。",
+          "stellen": [[3, "自分の好きな味"]]
+        },
+        {
+          "de": "Gerade keine feste Menge.",
+          "ja": "{量|りょう}はきまっていません。",
+          "stellen": [[2, "味を見て決める"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「二人の字がまざっている」のは、なぜか。",
+      "qDe": "Warum stehen zwei Handschriften im Heft?",
+      "options": ["母と「わたし」がいっしょに住み始めたから", "母がノートを書き直して送ってきたから", "友だちが料理を教えてくれたから", "ためして{分|わ}かったことを「わたし」が書き加えているから"],
+      "answer": 3,
+      "explain": "Satz 5: Die eigenen Mengen werden ergänzt.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "„Ich“ wohnt allein.",
+          "ja": "一人で住んでいます。",
+          "stellen": [[0, "一人暮らし"]]
+        },
+        {
+          "de": "Die Mutter schreibt nicht neu.",
+          "ja": "母は書き直していません。",
+          "stellen": []
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt うまくいった量を書き足す.",
+          "ja": "{自分|じぶん}で書き足しているからです。",
+          "stellen": [[4, "うまくいった量を自分の字で書き足す"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このノートについて、{筆者|ひっしゃ}はどう思っているか。",
+      "qDe": "Wie sieht die Person das Heft?",
+      "options": ["{量|りょう}が書いていないので、すてるつもりだ", "{将来|しょうらい}、次の人へ受けつがれるかもしれない大事な物だ", "母に返さなければならない借り物だ", "本屋で売っている料理の本と同じだ"],
+      "answer": 1,
+      "explain": "Satz 7: vielleicht eines Tages weitergeben.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Weggeworfen wird nichts.",
+          "ja": "すてません。",
+          "stellen": [[4, "書き足すようにしている"]]
+        },
+        {
+          "de": "Umschreibt だれかにわたす日が来るかもしれない.",
+          "ja": "だれかにわたすかもしれないと思っています。",
+          "stellen": [[6, "このノートをだれかにわたす日が来るかもしれない"]]
+        },
+        {
+          "de": "Es ist ein Geschenk.",
+          "ja": "もらった物です。",
+          "stellen": [[0, "ノートをくれた"]]
+        },
+        {
+          "de": "Es ist handgeschrieben und persönlich.",
+          "ja": "手書きの特別な物です。",
+          "stellen": [[1, "手書き"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

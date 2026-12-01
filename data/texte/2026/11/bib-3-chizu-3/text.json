@@ -1,0 +1,341 @@
+{
+  "id": "bib-3-chizu-3",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Die handgezeichnete Karte",
+  "title": [
+    {"t": "手書き", "r": "てがき", "ruby": [["手書", "てが"], ["き", ""]], "g": "handgezeichnet"},
+    {"t": "の"},
+    {"t": "地図", "r": "ちず", "g": "Karte", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "を"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に"},
+        {"t": "招く", "r": "まねく", "ruby": [["招", "まね"], ["く", ""]], "g": "einladen", "j": 3},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "住所", "r": "じゅうしょ", "g": "Adresse", "j": 4},
+        {"t": "を"},
+        {"t": "送れば", "r": "おくれば", "ruby": [["送", "おく"], ["れば", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "、"},
+        {"t": "あと", "g": "der Rest", "j": 5},
+        {"t": "は"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "が"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn man Freunde in die neue Wohnung einlädt, schickt man die Adresse, und den Rest erklärt ihnen das Smartphone."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5, "gr": "g1"},
+        {"t": "な", "b": "だ", "gr": "g1"},
+        {"t": "のに", "g": "um zu; obwohl", "gr": "g1"},
+        {"t": "先日", "r": "せんじつ", "g": "neulich", "j": 3},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "わざと", "g": "absichtlich", "j": 3},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "を"},
+        {"t": "かいて", "b": "かく", "g": "zeichnen", "j": 5},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "に"},
+        {"t": "とり", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "、"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Trotzdem habe ich neulich absichtlich eine Karte auf Papier gezeichnet, sie fotografiert und verschickt."
+    },
+    {
+      "tokens": [
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "や"},
+        {"t": "の"},
+        {"t": "かど", "g": "Ecke", "j": 5},
+        {"t": "を"},
+        {"t": "右", "r": "みぎ", "g": "rechts", "j": 5},
+        {"t": "、"},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "ポスト", "g": "Briefkasten", "j": 5},
+        {"t": "を"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "三番目", "r": "さんばんめ", "g": "dritte"},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "、"},
+        {"t": "と", "gr": "g3"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5, "gr": "g3"},
+        {"t": "具合", "r": "ぐあい", "g": "Art", "j": 4, "gr": "g3"},
+        {"t": "だ", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Etwa so: an der Bäckerei rechts, am roten Briefkasten vorbei, das dritte Haus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かいている", "b": "かく", "g": "zeichnen", "j": 5, "gr": "g2"},
+        {"t": "うち", "g": "während", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "通る", "r": "とおる", "ruby": [["通", "とお"], ["る", ""]], "g": "entlanggehen", "j": 4},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に"},
+        {"t": "何", "r": "なに", "say": "なに", "g": "was", "j": 5},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "意外に", "r": "いがいに", "ruby": [["意外", "いがい"], ["に", ""]], "b": "意外", "g": "überraschend", "j": 3},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Beim Zeichnen merkte ich, dass ich überraschend wenig darüber weiß, was an meinem täglichen Weg liegt."
+    },
+    {
+      "tokens": [
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に"},
+        {"t": "歩き直す", "r": "あるきなおす", "ruby": [["歩", "ある"], ["き", ""], ["直", "なお"], ["す", ""]], "g": "noch einmal ablaufen"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "花屋", "r": "はなや", "g": "Blumenladen"},
+        {"t": "や"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "いど", "g": "Brunnen", "j": 2},
+        {"t": "が"},
+        {"t": "目", "r": "め", "g": "目に入る = ins Auge fallen", "j": 5},
+        {"t": "に"},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineinkommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich den Weg zur Kontrolle noch einmal ging, fielen mir ein kleiner Blumenladen und ein alter Brunnen auf."
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am Tag selbst", "j": 2},
+        {"t": "、"},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "遅れて", "r": "おくれて", "ruby": [["遅", "おく"], ["れて", ""]], "b": "遅れる", "g": "sich verspäten", "j": 4},
+        {"t": "着いた", "r": "ついた", "ruby": [["着", "つ"], ["いた", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Am Tag selbst kam die Person etwas später an."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "「"},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "の"},
+        {"t": "花屋", "r": "はなや", "g": "Blumenladen"},
+        {"t": "が"},
+        {"t": "すてきだった", "b": "すてき", "g": "reizend", "j": 3},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "寄って", "r": "よって", "ruby": [["寄", "よ"], ["って", ""]], "b": "寄る", "g": "vorbeischauen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "にこにこ", "g": "strahlend, lächelnd", "j": 2},
+        {"t": "し", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "ながら", "g": "während"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "を"},
+        {"t": "一本", "r": "いっぽん", "g": "eine (Blume)"},
+        {"t": "差し出して", "r": "さしだして", "ruby": [["差", "さ"], ["し", ""], ["出", "だ"], ["して", ""]], "b": "差し出す", "g": "überreichen", "j": 1},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Trotzdem hielt sie mir strahlend eine Blume hin und sagte: „Der Blumenladen unterwegs war so schön, da bin ich kurz hineingegangen.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "それなのに",
+      "j": 3,
+      "de": "それなのに: und trotzdem.",
+      "ex": "{地図|ちず}はあった。それなのに{迷|まよ}った。",
+      "exDe": "Ich hatte eine Karte. Trotzdem verlief ich mich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜うちに",
+      "j": 3,
+      "de": "〜ているうちに: während …",
+      "ex": "{話|はな}しているうちに、{暗|くら}くなった。",
+      "exDe": "Während wir redeten, wurde es dunkel."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜といった具合だ",
+      "j": 3,
+      "de": "… といった具合だ: so in dieser Art.",
+      "ex": "{朝|あさ}はパン、{昼|ひる}はそば、といった{具合|ぐあい}だ。",
+      "exDe": "Morgens Brot, mittags Nudeln – so in der Art."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "先日、{筆者|ひっしゃ}がしたことは何か。",
+      "qDe": "Was tat die Person neulich?",
+      "options": ["友人の家まで歩いて迎えに行った", "住所をまちがえて送ってしまった", "スマホで地図の使い方を教えた", "{道順|みちじゅん}を{自分|じぶん}の手で図にして伝えた"],
+      "answer": 3,
+      "explain": "Satz 2: absichtlich eine Karte gezeichnet.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Abgeholt wurde niemand.",
+          "ja": "迎えに行っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Fehler kommt nicht vor.",
+          "ja": "まちがえていません。",
+          "stellen": [[0, "住所を送れば"]]
+        },
+        {
+          "de": "Erklärt wurde nichts am Handy.",
+          "ja": "使い方の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 紙に地図をかいて送る.",
+          "ja": "地図をかいて送りました。",
+          "stellen": [[1, "紙に地図をかいて写真にとり、送ってみた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "地図をかくうちに、{筆者|ひっしゃ}は何に気づいたか。",
+      "qDe": "Was fiel beim Zeichnen auf?",
+      "options": ["{自分|じぶん}の家が駅から遠いこと", "よく使う道なのに、よく見ていなかったこと", "絵をかくのがとても上手なこと", "友人が道を覚えるのが苦手なこと"],
+      "answer": 1,
+      "explain": "Satz 4: Man kennt den täglichen Weg kaum.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Entfernungen spielen keine Rolle.",
+          "ja": "遠さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 毎日通る道を意外に知らない.",
+          "ja": "毎日通る道をよく知りませんでした。",
+          "stellen": [[3, "毎日通る道に何があるのかを、意外に知らない"]]
+        },
+        {
+          "de": "Von Talent ist nicht die Rede.",
+          "ja": "上手とは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ist nicht erkannt worden.",
+          "ja": "友人のことではありません。",
+          "stellen": [[5, "友人は少し遅れて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "友人が少し遅れたのは、なぜだと考えられるか。",
+      "qDe": "Warum kam der Besuch etwas spät?",
+      "options": ["通り道の店に立ち寄っていたから", "地図がまちがっていて、迷ったから", "電車が止まってしまったから", "出発する時間を忘れていたから"],
+      "answer": 0,
+      "explain": "Satz 7: Halt beim Blumenladen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Umschreibt 花屋に寄ってきた.",
+          "ja": "花屋に寄ったからです。",
+          "stellen": [[6, "途中の花屋がすてきだったから、寄ってきた"]]
+        },
+        {
+          "de": "Verlaufen kommt nicht vor.",
+          "ja": "迷ったとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Zug kommt nicht vor.",
+          "ja": "電車の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "忘れたとは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この出来事から、手書きの地図についてどんなことが{分|わ}かるか。",
+      "qDe": "Was zeigt die Begebenheit?",
+      "options": ["スマホより正確で、早く着ける", "かくのに時間がかかるので、役に立たない", "道の途中の物に目を向けるきっかけになる", "町の店の売り上げを調べるのに使える"],
+      "answer": 2,
+      "explain": "Sätze 5 und 7: Sie führte zu Entdeckungen für beide.",
+      "evidence": [4, 6],
+      "why": [
+        {
+          "de": "Man kam sogar später.",
+          "ja": "友人は遅れました。",
+          "stellen": [[5, "少し遅れて着いた"]]
+        },
+        {
+          "de": "Nützlich war es durchaus.",
+          "ja": "よいことがありました。",
+          "stellen": [[4, "目に入った"]]
+        },
+        {
+          "de": "Umschreibt 花屋や井戸に気づく.",
+          "ja": "道の途中の物に気づきます。",
+          "stellen": [[4, "小さな花屋や古いいどが目に入った"]]
+        },
+        {
+          "de": "Umsätze kommen nicht vor.",
+          "ja": "売り上げの話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

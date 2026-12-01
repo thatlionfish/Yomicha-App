@@ -1,0 +1,256 @@
+{
+  "id": "bib-1-baito1-1",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mein erster Nebenjob",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "アルバイト", "g": "Nebenjob", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "や", "g": "Laden"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あさ", "g": "Morgen", "j": 5, "gr": "g1"},
+        {"t": "だけ", "g": "nur", "gr": "g1"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich arbeite nur samstagmorgens."
+    },
+    {
+      "tokens": [
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ならべて", "b": "ならべる", "g": "aufreihen", "j": 5},
+        {"t": "、"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich räume das Brot ein und stehe auch an der Kasse."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "むずかしかった", "b": "むずかしい", "g": "schwierig", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am Anfang war die Kasse schwierig."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やさしく", "b": "やさしい", "g": "freundlich, lieb", "j": 5},
+        {"t": "おしえて", "b": "おしえる", "g": "erklären", "j": 5, "gr": "g2"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かえる", "g": "heimgehen", "j": 5},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらいます", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn ich nach Hause gehe, bekomme ich warmes Brot."
+    },
+    {
+      "tokens": [
+        {"t": "かぞく", "g": "Familie", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "よろこんでいます", "b": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch meine Familie freut sich darüber."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜だけ",
+      "j": 5,
+      "de": "Nomen + だけ: nur …",
+      "ex": "{日曜日|にちようび}だけ{休|やす}みです。",
+      "exDe": "Nur sonntags habe ich frei."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "て-Form + くれる: jemand tut etwas für mich.",
+      "ex": "{母|はは}が{手伝|てつだ}ってくれました。",
+      "exDe": "Meine Mutter hat mir geholfen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "アルバイトはいつですか。",
+      "qDe": "Wann ist der Job?",
+      "options": ["{日曜日|にちようび}のよる", "{土曜日|どようび}の午前中", "毎日のあさ", "{土曜日|どようび}の午後"],
+      "answer": 1,
+      "explain": "Satz 2: nur Samstagmorgen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Sonntagabend steht nicht da.",
+          "ja": "{日曜日|にちようび}ではありません。",
+          "stellen": [[1, "土曜日"]]
+        },
+        {
+          "de": "Umschreibt 土曜日のあさ.",
+          "ja": "{土曜日|どようび}のあさです。",
+          "stellen": [[1, "土曜日のあさだけ"]]
+        },
+        {
+          "de": "Nur samstags.",
+          "ja": "毎日ではありません。",
+          "stellen": [[1, "だけ"]]
+        },
+        {
+          "de": "Es ist morgens.",
+          "ja": "午後ではありません。",
+          "stellen": [[1, "あさ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめ、むずかしかったことは何ですか。",
+      "qDe": "Was war anfangs schwer?",
+      "options": ["パンを{作|つく}ること", "そうじ", "レジのしごと", "電話"],
+      "answer": 2,
+      "explain": "Satz 4: die Kasse.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "„パンを作ること“ steht nicht im Text.",
+          "ja": "「パンを{作|つく}ること」とは書いていません。",
+          "stellen": [[3, "レジがむずかしかった"]]
+        },
+        {
+          "de": "„そうじ“ steht nicht im Text.",
+          "ja": "「そうじ」とは書いていません。",
+          "stellen": [[3, "レジがむずかしかった"]]
+        },
+        {
+          "de": "Satz 4: die Kasse.",
+          "ja": "レジがむずかしかったです。",
+          "stellen": [[3, "レジがむずかしかった"]]
+        },
+        {
+          "de": "„電話“ steht nicht im Text.",
+          "ja": "「電話」とは書いていません。",
+          "stellen": [[3, "レジがむずかしかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かえるとき、何がありますか。",
+      "qDe": "Was gibt es beim Heimgehen?",
+      "options": ["できたてのようなパンがもらえる", "お金がもらえる", "レジをならべる", "かぞくがむかえに来る"],
+      "answer": 0,
+      "explain": "Satz 6: warmes Brot.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt あたたかいパンをもらう.",
+          "ja": "あたたかいパンをもらいます。",
+          "stellen": [[5, "あたたかいパンをもらいます"]]
+        },
+        {
+          "de": "Über Lohn steht nichts da.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ist keine Aufgabe zum Schluss.",
+          "ja": "パンをならべます。",
+          "stellen": [[2, "パンをならべて"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "むかえは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「よろこんでいます」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „よろこんでいます“?",
+      "options": ["おこっています", "ねています", "はたらいています", "うれしいとおもっています"],
+      "answer": 3,
+      "explain": "よろこぶ = sich freuen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das heißt wütend sein.",
+          "ja": "はんたいの気もちです。",
+          "stellen": [[6, "よろこんで"]]
+        },
+        {
+          "de": "Das heißt schlafen.",
+          "ja": "ねる意味ではありません。",
+          "stellen": [[6, "よろこんで"]]
+        },
+        {
+          "de": "Das heißt arbeiten.",
+          "ja": "しごとの意味ではありません。",
+          "stellen": [[6, "よろこんで"]]
+        },
+        {
+          "de": "よろこぶ heißt sich freuen.",
+          "ja": "うれしい気もちです。",
+          "stellen": [[6, "よろこんで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,287 @@
+{
+  "id": "bib-2-mybottle-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 2,
+  "titleDe": "Nimm deine eigene Flasche mit",
+  "title": [
+    {"t": "マイボトル", "g": "eigene Trinkflasche"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "すすめ", "b": "すすめる", "g": "Empfehlung", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "、"},
+        {"t": "マイボトル", "g": "eigene Trinkflasche"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "出かけます", "r": "でかけます", "ruby": [["出", "で"], ["かけます", ""]], "b": "出かける", "g": "losgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "、"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買わなく", "r": "かわなく", "ruby": [["買", "か"], ["わなく", ""]], "b": "買う", "g": "kaufen", "j": 5, "gr": "g1"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "のこります", "b": "のこる", "g": "übrig bleiben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Weil ich keine Getränke mehr im Konbini kaufe, bleibt mir Geld übrig."
+    },
+    {
+      "tokens": [
+        {"t": "ペットボトル", "g": "PET-Flasche"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "出ません", "r": "でません", "ruby": [["出", "で"], ["ません", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いやだ", "b": "いや", "g": "unangenehm", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Manche Leute mögen es nicht, weil es schwer ist."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "軽くて", "r": "かるくて", "ruby": [["軽", "かる"], ["くて", ""]], "b": "軽い", "g": "leicht", "j": 5},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "売られています", "r": "うられています", "ruby": [["売", "う"], ["られています", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合う", "r": "あう", "ruby": [["合", "あ"], ["う", ""]], "g": "passen", "j": 4},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "えらべば", "b": "えらぶ", "g": "auswählen", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "むり", "g": "Zwang, Überlastung", "j": 4},
+        {"t": "なく", "b": "ない", "g": "(むりなく = ohne Zwang)", "j": 5},
+        {"t": "つづけられる", "b": "つづける", "g": "weitermachen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn man eine passende Größe wählt, kann man es meiner Meinung nach ohne Mühe beibehalten."
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "一本", "r": "いっぽん", "g": "eine (Flasche)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "みません", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wollt ihr euch nicht auch eine Flasche mitnehmen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜なくなる",
+      "j": 4,
+      "de": "Verb (なく) + なる: etwas nicht mehr tun.",
+      "ex": "テレビを{見|み}なくなりました。",
+      "exDe": "Ich sehe nicht mehr fern."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ば",
+      "j": 4,
+      "de": "ば-Form: wenn (Bedingung).",
+      "ex": "{安|やす}ければ、{買|か}います。",
+      "exDe": "Wenn es billig ist, kaufe ich es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ボトルを持つと、お金はどうなりますか。",
+      "qDe": "Wie wirkt sich die Flasche aufs Geld aus?",
+      "options": ["前よりたくさんかかる", "使うお金が少なくなる", "毎月お金がもらえる", "お茶が高く売れる"],
+      "answer": 1,
+      "explain": "Satz 3: Man spart, weil man nichts kauft.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Es wird billiger, nicht teurer.",
+          "ja": "買わないので安くなります。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Man spart, weil man nichts kauft.",
+          "ja": "お金がのこります。",
+          "stellen": [[2, "お金がのこります"]]
+        },
+        {
+          "de": "Niemand zahlt etwas aus.",
+          "ja": "もらう話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Verkauft wird kein Tee.",
+          "ja": "お茶は売りません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "いやだと言う人の{理由|りゆう}は何ですか。",
+      "qDe": "Warum mögen manche das nicht?",
+      "options": ["お茶の味がよくないこと", "{洗|あら}うのに時間がかかること", "お茶がきらいなこと", "持ち歩くのが{大変|たいへん}なこと"],
+      "answer": 3,
+      "explain": "Satz 5: Die Flasche ist ihnen zu schwer.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Der Geschmack wird nicht kritisiert.",
+          "ja": "味の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Spülen ist keine Rede.",
+          "ja": "{洗|あら}う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Tee-Abneigung geht es nicht.",
+          "ja": "きらいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Flasche ist ihnen zu schwer.",
+          "ja": "重いからです。",
+          "stellen": [[4, "重いのがいや"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人がいちばん言いたいことは何ですか。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["{合|あ}う物をえらんで使ってみよう", "コンビニに行くのはやめよう", "大きい物を二本買って持とう", "ペットボトルを作るのをやめよう"],
+      "answer": 0,
+      "explain": "Satz 8: eine passende Flasche ausprobieren.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Richtig: eine passende Flasche ausprobieren.",
+          "ja": "一本持ってみませんかとすすめています。",
+          "stellen": [[7, "一本持ってみませんか"]]
+        },
+        {
+          "de": "Der Laden selbst wird nicht abgelehnt.",
+          "ja": "店に行くなとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zwei große werden nicht empfohlen.",
+          "ja": "二本とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Herstellung ist nicht Thema.",
+          "ja": "作る話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{自分|じぶん}」の読み方はどれですか。",
+      "qDe": "Wie liest man 自分?",
+      "options": ["きぶん", "じゅうぶん", "じぶん", "ぶぶん"],
+      "answer": 2,
+      "explain": "自分 liest man じぶん.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "きぶん schreibt man 気分.",
+          "ja": "きぶんは気分です。",
+          "stellen": []
+        },
+        {
+          "de": "じゅうぶん schreibt man 十分.",
+          "ja": "じゅうぶんは十分です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 自分 liest man じぶん.",
+          "ja": "自分（じぶん）です。",
+          "stellen": [[6, "自分"]]
+        },
+        {
+          "de": "ぶぶん schreibt man 部分.",
+          "ja": "ぶぶんは部分です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

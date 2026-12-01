@@ -1,0 +1,114 @@
+{
+ "titel": "Tentang mesin cuci",
+ "woerter": {
+  "Wäsche": "cucian",
+  "(せんたくき = Waschmaschine)": "(せんたくき = mesin cuci)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "über, wegen": "tentang",
+  "Yamada (Name)": "Yamada (nama)",
+  "an": "untuk",
+  "erster Stock": "lantai dua",
+  "wohnen": "tinggal",
+  "Lee (Name)": "Lee (nama)",
+  "ist": "adalah",
+  "Zimmer": "ruangan",
+  "(Zugehörigkeit)": "(dari)",
+  "(Subjekt)": "(subjek)",
+  "gestern": "kemarin",
+  "Nacht": "malam",
+  "aus": "dari",
+  "geschickt; うまく = gut": "dengan baik",
+  "sich bewegen": "bergerak",
+  "Knopf": "tombol",
+  "(Objekt)": "(objek)",
+  "drücken": "menekan",
+  "und": "dan",
+  "Ton": "suara",
+  "(Thema)": "(topik)",
+  "tun, machen": "melakukan",
+  "Wasser": "air",
+  "hinausgehen": "keluar",
+  "Steckdose": "stopkontak",
+  "(Partikel: und)": "dan",
+  "Wasserleitung": "saluran air",
+  "überprüfen": "memeriksa",
+  "Problem": "masalah",
+  "es gibt, sein": "ada",
+  "(Vergangenheit)": "(lampau)",
+  "Reparatur": "perbaikan",
+  "Mensch, Person": "orang",
+  "kommen": "datang",
+  "bekommen": "menerima",
+  "Sache; das, was …": "hal",
+  "können": "bisa",
+  "oder": "atau",
+  "Montag": "hari Senin",
+  "Mittwoch": "hari Rabu",
+  "Nachmittag": "sore",
+  "wenn (es nur das ist)": "kalau",
+  "Zuhause": "rumah",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "beschäftigt (höflich)": "sibuk (sopan)",
+  "Moment, Lage": "saat, keadaan",
+  "Entschuldigung": "mohon maaf",
+  "(Grußformel) mit freundlicher Bitte": "(salam penutup)",
+  "Bitte": "permohonan"
+ },
+ "fragen": [
+  {
+   "frage": "Apa masalahnya?",
+   "erklaerung": "Kalimat 4: air tidak keluar.",
+   "gruende": [
+    "Tombol bisa ditekan.",
+    "Bukan soal lampu.",
+    "Benar: air tidak keluar.",
+    "Air malah tidak keluar."
+   ]
+  },
+  {
+   "frage": "Apa yang sudah dilakukan Lee?",
+   "erklaerung": "Kalimat 5: memeriksa stopkontak dan air.",
+   "gruende": [
+    "Tidak membeli.",
+    "Benar: memeriksa stopkontak dan air.",
+    "Baru meminta.",
+    "Tidak memperbaiki sendiri."
+   ]
+  },
+  {
+   "frage": "Kapan bisa datang?",
+   "erklaerung": "Kalimat 7: Senin atau Rabu sore.",
+   "gruende": [
+    "Bukan tiap pagi.",
+    "Bukan akhir pekan.",
+    "Bukan hari itu.",
+    "Benar: Senin atau Rabu sore."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 水道?",
+   "erklaerung": "水道 dibaca すいどう.",
+   "gruende": [
+    "Benar: 水道 dibaca すいどう.",
+    "すいよう ditulis 水曜.",
+    "どうろ ditulis 道路.",
+    "すいえい ditulis 水泳."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + もらう: meminta (orang) …",
+   "beispiel": "Saya minta guru memeriksanya."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + なら: kalau …",
+   "beispiel": "Kalau Minggu, saya senggang."
+  }
+ },
+ "saetze": {
+  "3": "Kalau tombolnya ditekan, ada bunyi, tetapi airnya tidak keluar.",
+  "4": "Saya sudah memeriksa stopkontak dan keran air, tidak ada masalah.",
+  "6": "Senin dan Rabu siang saya ada di rumah."
+ }
+}

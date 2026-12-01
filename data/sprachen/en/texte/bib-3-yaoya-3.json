@@ -1,0 +1,134 @@
+{
+ "titel": "Asking at the greengrocer's",
+ "woerter": {
+  "Laden": "shop",
+  "(Zugehörigkeit)": "(of)",
+  "Mensch, Person": "person",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "fragen": "to ask",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Nachbarschaft": "neighbourhood",
+  "Jahr": "year",
+  "(Objekt)": "(object)",
+  "年を取る = alt werden": "年を取る = to grow old",
+  "Ehepaar": "married couple",
+  "(Subjekt)": "(subject)",
+  "(Laden) führen": "to run (a shop)",
+  "klein": "small",
+  "Gemüse": "vegetable",
+  "es gibt, sein": "there is, to be",
+  "Supermarkt": "supermarket",
+  "als (Vergleich)": "than",
+  "Waren": "goods",
+  "Art": "manner",
+  "(Thema)": "(topic)",
+  "wenig": "few",
+  "immer": "always",
+  "neu": "new",
+  "Sache, Ding": "thing",
+  "aufgereiht sein": "to be lined up",
+  "Tag": "day",
+  "sehen": "to see",
+  "Sache; das, was …": "thing; the act of …",
+  "nicht; es gibt nicht": "not; there is not",
+  "grün": "green",
+  "entdecken": "to discover",
+  "wie": "how",
+  "(やってくる = kommen)": "(やってくる = to arrive)",
+  "essen": "to eat",
+  "oder": "or",
+  "und": "and",
+  "fragen, hören": "to ask, hear",
+  "Ehefrau (des Inhabers)": "wife (of the owner)",
+  "Essen, Gericht": "cooking, dish",
+  "Art und Weise; 仕方がない = nichts zu machen": "way; 仕方がない = it cannot be helped",
+  "zwei": "two",
+  "auch": "also",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "sagen": "to say",
+  "so wie": "just as",
+  "Butter": "butter",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "braten": "to fry",
+  "denken": "to think",
+  "viel (mehr); die ganze Zeit": "much (more); all along",
+  "lecker": "tasty",
+  "das": "that",
+  "seitdem": "since then",
+  "kennen": "to know",
+  "unbedingt": "by all means",
+  "Frage": "question",
+  "tun, machen": "to do",
+  "Einkauf": "shopping",
+  "(ついでに) bei der Gelegenheit": "(ついでに) while at it",
+  "ein wenig": "a little",
+  "sprechen": "to speak",
+  "nur": "only",
+  "Zuhause": "home",
+  "Speisekarte": "menu",
+  "sich ausbreiten": "to spread",
+  "interessant": "interesting",
+  "kennen, wissen": "to know"
+ },
+ "fragen": [
+  {
+   "frage": "What kind of shop is it?",
+   "erklaerung": "Sentence 2: fewer kinds but always fresh.",
+   "gruende": [
+    "An elderly couple runs it.",
+    "The shop is small.",
+    "It does not sell only unusual vegetables.",
+    "It restates few but fresh items."
+   ]
+  },
+  {
+   "frage": "What did the woman at the shop do?",
+   "erklaerung": "Sentence 4: explained two ways to cook it.",
+   "gruende": [
+    "Nothing was delivered.",
+    "It restates two cooking methods.",
+    "Two refers to the methods.",
+    "Butter sales are not mentioned."
+   ]
+  },
+  {
+   "frage": "How was the vegetable fried in butter?",
+   "erklaerung": "Sentence 5: far better than expected.",
+   "gruende": [
+    "It restates the pleasant surprise.",
+    "Hardness is not mentioned.",
+    "The writer enjoyed it and kept asking.",
+    "It was tasty."
+   ]
+  },
+  {
+   "frage": "What does the writer find interesting?",
+   "erklaerung": "Sentence 7: a little chat widens the menu.",
+   "gruende": [
+    "Clothing is not mentioned.",
+    "Prices are not compared.",
+    "It restates the wider menu.",
+    "Selling out is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "どうやって…のか: how one …",
+   "beispiel": "I want to know how it is made."
+  },
+  "g2": {
+   "bedeutung": "ついでに: while at it.",
+   "beispiel": "I buy bread while out walking."
+  }
+ },
+ "saetze": {
+  "0": "In my neighborhood there's a small vegetable shop run by an elderly couple.",
+  "1": "It has fewer kinds of goods than a supermarket, but everything on display is always fresh.",
+  "3": "When I asked how to eat it, the wife taught me two ways of cooking it.",
+  "4": "I fried it in butter as she said, and it was far tastier than I expected.",
+  "5": "Since then, whenever there's a vegetable I don't know, I make sure to ask.",
+  "6": "It's fun how a short chat while shopping widens the menu at home."
+ }
+}

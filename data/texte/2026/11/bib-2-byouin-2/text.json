@@ -1,0 +1,298 @@
+{
+  "id": "bib-2-byouin-2",
+  "date": "2026-11-24",
+  "topic": "gesundheit",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Aushang: Neue Sprechzeiten in der Praxis",
+  "title": [
+    {"t": "さくら", "g": "Sakura (Name der Praxis)", "j": 3},
+    {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+    {"t": "から", "g": "von; ab"},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "さくら", "g": "Sakura (Name der Praxis)", "j": 3},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "に"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "いただき", "b": "いただく", "g": "(höflich) bekommen; 〜ていただく = dass Sie …", "j": 4, "gr": "g1"},
+        {"t": "、"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "から", "g": "von; ab"},
+        {"t": "、"},
+        {"t": "うけつけ", "b": "うけつける", "g": "Anmeldung, Empfang", "j": 1},
+        {"t": "の"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が"},
+        {"t": "かわります", "b": "かわる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ab Dezember ändern sich die Annahmezeiten."
+    },
+    {
+      "tokens": [
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "は"},
+        {"t": "八時半", "r": "はちじはん", "g": "halb neun"},
+        {"t": "から", "g": "von; ab"},
+        {"t": "十一時半", "r": "じゅういちじはん", "g": "halb zwölf"},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "は"},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "から", "g": "von; ab"},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vormittags von halb neun bis halb zwölf, nachmittags von zwei bis fünf Uhr."
+    },
+    {
+      "tokens": [
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "と"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "お休み", "r": "おやすみ", "ruby": [["お", ""], ["休", "やす"], ["み", ""]], "g": "geschlossen", "j": 2},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Samstagnachmittag und sonntags ist geschlossen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "が"},
+        {"t": "うつらないように", "b": "うつる", "g": "sich anstecken", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "マスク", "g": "Maske", "j": 2},
+        {"t": "を"},
+        {"t": "して", "b": "する", "g": "machen; (Maske) tragen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bitte tragen Sie im Krankenhaus eine Maske, damit niemand mit Erkältung angesteckt wird."
+    },
+    {
+      "tokens": [
+        {"t": "ねつ", "g": "Fieber", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "haben (Fieber)", "j": 5},
+        {"t": "方", "r": "かた", "g": "(höflich) Person", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "右", "r": "みぎ", "g": "rechts", "j": 5},
+        {"t": "の"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "から", "g": "von; ab"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer Fieber hat, geht bitte nicht durch den Haupteingang, sondern durch die rechte Tür."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen, wissen", "j": 5, "bg": "verstehen"},
+        {"t": "こと", "g": "Sache", "j": 4},
+        {"t": "が"},
+        {"t": "あれば", "b": "ある", "g": "haben (Fieber)", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "で"},
+        {"t": "お聞き", "r": "おきき", "ruby": [["お", ""], ["聞", "き"], ["き", ""]], "g": "fragen, hören"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei Fragen rufen Sie uns bitte an."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ていただく",
+      "j": 4,
+      "de": "て-Form + いただく: höflich „dass Sie (für uns) …“ – oft in Dank: 〜ていただき、ありがとうございます.",
+      "ex": "{教|おし}えていただき、ありがとうございます。",
+      "exDe": "Vielen Dank, dass Sie es mir erklärt haben."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないように",
+      "j": 4,
+      "de": "ない-Form + ように: „damit nicht …“.",
+      "ex": "{忘|わす}れないように、メモします。",
+      "exDe": "Damit ich es nicht vergesse, schreibe ich es auf."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ば",
+      "j": 4,
+      "de": "Bedingung: „wenn …“ (ある → あれば).",
+      "ex": "{時間|じかん}があれば、{行|い}きます。",
+      "exDe": "Wenn ich Zeit habe, gehe ich hin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "十二月から、何がかわりますか。",
+      "qDe": "Was ändert sich ab Dezember?",
+      "options": ["病院がある{場所|ばしょ}", "病院でみてもらえる時間", "病院の電話", "病院の先生"],
+      "answer": 1,
+      "explain": "Satz 2: うけつけの時間がかわります – die Zeiten, zu denen man angenommen wird.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von einem Umzug steht nichts da – geändert wird die Anmeldezeit.",
+          "ja": "病院の{場所|ばしょ}はかわりません。",
+          "stellen": [[1, "うけつけの時間がかわります"]]
+        },
+        {
+          "de": "うけつけの時間 sind die Zeiten, zu denen man angenommen und untersucht wird.",
+          "ja": "うけつけの時間がかわります。",
+          "stellen": [[1, "うけつけの時間がかわります"]]
+        },
+        {
+          "de": "Das Telefon wird nur für Rückfragen erwähnt, nicht als Änderung.",
+          "ja": "電話は、しつもんするときに使います。",
+          "stellen": [[6, "電話でお聞きください"]]
+        },
+        {
+          "de": "Über neue Ärztinnen oder Ärzte sagt der Aushang nichts.",
+          "ja": "先生がかわるとは書いてありません。",
+          "stellen": [[1, "時間がかわります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "土曜日に病院に行きたい人は、何時までに行けばいいですか。",
+      "qDe": "Bis wann muss man samstags in der Praxis sein?",
+      "options": ["十一時半", "二時", "五時", "土曜日は行けない"],
+      "answer": 0,
+      "explain": "Satz 3 und 4: Samstagnachmittag ist geschlossen; vormittags ist die Anmeldung bis 11:30 Uhr.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Samstagnachmittag ist zu, und vormittags geht die Anmeldung bis 11:30 Uhr.",
+          "ja": "土曜日の午後は休みです。午前は十一時半までです。",
+          "stellen": [[2, "午前は八時半から十一時半まで"], [3, "土曜日の午後と日曜日は、お休みです"]]
+        },
+        {
+          "de": "Um zwei beginnt an Werktagen erst die Nachmittagszeit – samstags gibt es sie nicht.",
+          "ja": "二時は午後です。土曜日の午後は休みです。",
+          "stellen": [[3, "土曜日の午後と日曜日は、お休みです"]]
+        },
+        {
+          "de": "Bis fünf Uhr gilt nur an Tagen mit Nachmittagszeit, nicht am Samstag.",
+          "ja": "五時までは、土曜日ではありません。",
+          "stellen": [[2, "午後は二時から五時まで"], [3, "土曜日の午後"]]
+        },
+        {
+          "de": "Nur der Nachmittag fällt aus – am Samstagvormittag kann man kommen.",
+          "ja": "土曜日の午前は行くことができます。",
+          "stellen": [[3, "土曜日の午後"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ねつがある人は、どうしますか。",
+      "qDe": "Was sollen Menschen mit Fieber tun?",
+      "options": ["いつもの入り口から入る", "マスクをしないで入る", "入り口とはべつのドアを使う", "電話だけする"],
+      "answer": 2,
+      "explain": "Satz 6: nicht durch den Eingang, sondern durch die Tür rechts – also eine andere Tür.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Genau den normalen Eingang sollen Fiebernde nicht benutzen.",
+          "ja": "入り口から入ってはいけません。",
+          "stellen": [[5, "入り口ではなく"]]
+        },
+        {
+          "de": "Das Gegenteil: Im Haus soll man eine Maske tragen.",
+          "ja": "病院の中ではマスクをします。",
+          "stellen": [[4, "マスクをしてください"]]
+        },
+        {
+          "de": "入り口ではなく、右のドアから heißt: eine andere Tür als der Eingang.",
+          "ja": "右のドアから入ります。",
+          "stellen": [[5, "入り口ではなく、右のドアから入ってください"]]
+        },
+        {
+          "de": "Anrufen soll man bei Fragen; Fiebernde dürfen durch die rechte Tür kommen.",
+          "ja": "電話は、{分|わ}からないことがあるときです。",
+          "stellen": [[6, "分からないことがあれば"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「電話」の読み方はどれですか。",
+      "qDe": "Wie liest man 電話?",
+      "options": ["でんわ", "でんは", "てんわ", "でんか"],
+      "answer": 0,
+      "explain": "電話 liest man でんわ (Telefon).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "電 = でん, 話 = わ: でんわ (Telefon).",
+          "ja": "「電話」は「でんわ」と読みます。",
+          "stellen": [[6, "電話"]]
+        },
+        {
+          "de": "Gesprochen und geschrieben wird わ – は steht nur als Partikel für diesen Laut.",
+          "ja": "「わ」です。「は」ではありません。",
+          "stellen": [[6, "電話"]]
+        },
+        {
+          "de": "Die erste Silbe ist stimmhaft: でん, nicht てん.",
+          "ja": "はじめは「てん」ではなくて「でん」です。",
+          "stellen": [[6, "電話"]]
+        },
+        {
+          "de": "電 stimmt, aber 話 liest man hier わ; でんか schreibt man z. B. 電化.",
+          "ja": "「話」は「か」と読みません。",
+          "stellen": [[6, "電話"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

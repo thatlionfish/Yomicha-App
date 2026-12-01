@@ -1,0 +1,129 @@
+{
+ "titel": "Notice: the city's evening classes",
+ "woerter": {
+  "Stadt": "city",
+  "Nacht": "night",
+  "Kurs": "class",
+  "Mitteilung": "notice",
+  "Midori-shi (erfunden)": "Midori City (invented)",
+  "nach der Arbeit": "on the way home from work",
+  "Person (höflich)": "person (polite)",
+  "für, zum Zweck": "for, in order to",
+  "anbieten": "to hold",
+  "dieses Jahr": "this year",
+  "Winter": "winter",
+  "nächste": "next",
+  "drei": "three",
+  "es gibt, sein": "there is, to be",
+  "eins": "one",
+  "Essen, Gericht": "cooking, dish",
+  "jede Woche": "every week",
+  "Montag": "Monday",
+  "Nachmittag, abends": "p.m.",
+  "sieben Uhr": "seven o'clock",
+  "Materialkosten": "cost of ingredients",
+  "ein Mal": "one time",
+  "500 Yen": "500 yen",
+  "kosten": "to cost",
+  "zwei": "two",
+  "Computer": "computer",
+  "zwei Wochen": "two weeks",
+  "einmal": "once",
+  "Mittwoch": "Wednesday",
+  "stattfinden lassen": "to hold",
+  "besitzen": "to own",
+  "verleihen": "to lend",
+  "Gebärdensprache": "sign language",
+  "Freitag": "Friday",
+  "zum ersten Mal": "for the first time",
+  "Teilnahme": "participation",
+  "können": "can, to be able",
+  "Unterricht": "class",
+  "Geld": "money",
+  "Lehrbuch": "textbook",
+  "kaufen": "to buy",
+  "nötig": "necessary",
+  "Anmeldung": "application",
+  "Dezember": "December",
+  "der zehnte": "the tenth",
+  "Webseite": "website",
+  "Rathaus": "city hall",
+  "Schalter": "counter",
+  "annehmen": "to accept",
+  "Teilnehmerzahl": "capacity",
+  "überschreiten": "to exceed",
+  "Fall": "case",
+  "Los": "lottery",
+  "Teilnehmende": "participants",
+  "bestimmen": "to decide",
+  "Ergebnis": "result",
+  "eine Woche": "one week",
+  "innerhalb": "within",
+  "E-Mail": "email",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "What does the cooking class cost?",
+   "erklaerung": "Sentences 3 and 7: no tuition, but 500 yen per session for ingredients.",
+   "gruende": [
+    "The ingredients cost money.",
+    "Tuition is free but ingredients cost.",
+    "The 500 yen is for ingredients; tuition is free.",
+    "Payment is per session."
+   ]
+  },
+  {
+   "frage": "What if you don't own a computer?",
+   "erklaerung": "Sentence 5: one is lent.",
+   "gruende": [
+    "It restates that the class lends them.",
+    "No need to buy.",
+    "That is not necessary.",
+    "They are lent in class."
+   ]
+  },
+  {
+   "frage": "Which class is not weekly?",
+   "erklaerung": "Sentence 4: every two weeks.",
+   "gruende": [
+    "It is every Monday.",
+    "It is every Friday.",
+    "Not the computer class.",
+    "It is held only every two weeks."
+   ]
+  },
+  {
+   "frage": "What happens if too many apply?",
+   "erklaerung": "Sentence 9: a lottery decides.",
+   "gruende": [
+    "Order of application does not matter.",
+    "Classes are not split.",
+    "It restates deciding by lottery.",
+    "No priority is given."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + のために: for the sake of …",
+   "beispiel": "I buy a book for the child."
+  },
+  "g2": {
+   "bedeutung": "Period + 以内に: within …",
+   "beispiel": "Please reply within three days."
+  },
+  "g3": {
+   "bedeutung": "Clause + 場合は: in case …",
+   "beispiel": "If you will be late, please call."
+  }
+ },
+ "saetze": {
+  "2": "1. Cooking class: every Monday from 7 p.m.; ingredients cost 500 yen each time.",
+  "3": "2. Computer class: held on Wednesdays every other week.",
+  "4": "Those without a computer can borrow one in class.",
+  "5": "3. Sign language class: every Friday; beginners are welcome.",
+  "6": "Lessons are free, though some classes require you to buy a textbook.",
+  "8": "If applications exceed capacity, participants will be chosen by lot."
+ }
+}

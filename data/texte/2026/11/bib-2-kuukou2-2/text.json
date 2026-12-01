@@ -1,0 +1,293 @@
+{
+  "id": "bib-2-kuukou2-2",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Viel Zeit am Flughafen",
+  "title": [
+    {"t": "エアポート", "g": "Flughafen"},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "あまった", "b": "あまる", "g": "übrig sein", "j": 2},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "国", "r": "くに", "g": "Heimatland", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimkehren", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "出発", "r": "しゅっぱつ", "g": "Abflug", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "三時間", "r": "さんじかん", "g": "drei Stunden"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "エアポート", "g": "Flughafen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "着きました", "r": "つきました", "ruby": [["着", "つ"], ["きました", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Tag meiner Heimreise kam ich drei Stunden vor dem Abflug am Flughafen an."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Ort", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪くて", "r": "わるくて", "ruby": [["悪", "わる"], ["くて", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "、"},
+        {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "おくれる", "g": "sich verspäten", "j": 4},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch wegen schlechten Wetters sollte sich der Flug um zwei Stunden verspäten."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "がっかり", "g": "enttäuscht", "j": 3},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zuerst war ich enttäuscht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "エアポート", "g": "Flughafen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "みる", "g": "ausprobieren (〜てみる)", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "おもしろい", "g": "interessant", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "屋上", "r": "おくじょう", "g": "Dachterrasse", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "とぶ", "g": "fliegen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できました", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auf dem Dach konnte ich in Ruhe zusehen, wie die Flugzeuge starteten."
+    },
+    {
+      "tokens": [
+        {"t": "おみやげ", "g": "Mitbringsel", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "えらんで", "b": "えらぶ", "g": "auswählen", "j": 4},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe Mitbringsel ausgesucht und auch japanische Süßigkeiten gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Nutzung", "gr": "g2"},
+        {"t": "しだい", "g": "je nachdem", "j": 3, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "schön", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "知りました", "r": "しりました", "ruby": [["知", "し"], ["りました", ""]], "b": "知る", "g": "erkennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich habe gelernt, dass auch Wartezeit Spaß machen kann, je nachdem, wie man sie nutzt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみると",
+      "j": 4,
+      "de": "て-Form + みると: als ich es versuchte, …",
+      "ex": "{食|た}べてみると、おいしかった。",
+      "exDe": "Als ich probierte, schmeckte es."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜しだいで",
+      "j": 3,
+      "de": "Nomen + しだいで: je nach …",
+      "ex": "{考|かんが}え{方|かた}しだいで、{楽|たの}しくなる。",
+      "exDe": "Je nach Einstellung wird es schön."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{飛行機|ひこうき}がおくれたのは、なぜですか。",
+      "qDe": "Warum verspätete sich der Flug?",
+      "options": ["「わたし」が早く着いたから", "天気がよくなかったから", "{飛行機|ひこうき}がこわれたから", "おみやげを買っていたから"],
+      "answer": 1,
+      "explain": "Satz 2: schlechtes Wetter.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das frühe Kommen verzögert nichts.",
+          "ja": "早く来たことは{関係|かんけい}ありません。",
+          "stellen": [[0, "三時間前に"]]
+        },
+        {
+          "de": "Umschreibt 天気が悪い.",
+          "ja": "天気が悪かったからです。",
+          "stellen": [[1, "天気が悪くて"]]
+        },
+        {
+          "de": "Ein Defekt kommt nicht vor.",
+          "ja": "こわれていません。",
+          "stellen": [[1, "飛行機が"]]
+        },
+        {
+          "de": "Einkaufen war erst danach.",
+          "ja": "買ったのは後です。",
+          "stellen": [[5, "おみやげ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "屋上で何をしましたか。",
+      "qDe": "Was geschah auf der Dachterrasse?",
+      "options": ["おかしを食べた", "家族に電話した", "ねてすごした", "空に上がる{飛行機|ひこうき}をながめた"],
+      "answer": 3,
+      "explain": "Satz 5: Flugzeuge beobachtet.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Gekauft, nicht dort gegessen.",
+          "ja": "買っただけです。",
+          "stellen": [[5, "おかし"]]
+        },
+        {
+          "de": "Ein Anruf kommt nicht vor.",
+          "ja": "電話は書いていません。",
+          "stellen": [[4, "屋上"]]
+        },
+        {
+          "de": "Schlafen kommt nicht vor.",
+          "ja": "ねていません。",
+          "stellen": [[4, "屋上に出ると"]]
+        },
+        {
+          "de": "Umschreibt とぶのを見る.",
+          "ja": "{飛行機|ひこうき}を見ました。",
+          "stellen": [[4, "飛行機がとぶのをゆっくり見ることができました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この日、「わたし」は何を{感|かん}じましたか。",
+      "qDe": "Was wurde „ich“ klar?",
+      "options": ["すごし方を考えれば、待つことも楽しめる", "{飛行機|ひこうき}はいつもおくれる", "エアポートには早く行かないほうがいい", "おみやげは国で買うのがいい"],
+      "answer": 0,
+      "explain": "Satz 7: Warten kann schön sein.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Umschreibt 使い方しだいで楽しい.",
+          "ja": "使い方で楽しくなります。",
+          "stellen": [[6, "待つ時間も、使い方しだいで楽しくなる"]]
+        },
+        {
+          "de": "Eine allgemeine Regel wird nicht gezogen.",
+          "ja": "いつもではありません。",
+          "stellen": [[1, "二時間おくれる"]]
+        },
+        {
+          "de": "Das rät niemand.",
+          "ja": "そうは言っていません。",
+          "stellen": [[0, "三時間前に"]]
+        },
+        {
+          "de": "Gekauft wurde in Japan.",
+          "ja": "日本で買いました。",
+          "stellen": [[5, "おみやげをえらんで"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「がっかりしました」の意味に近いのはどれですか。",
+      "qDe": "Was heißt „がっかりしました“?",
+      "options": ["とてもおどろいて、うれしかった", "すっかり安心した", "ざんねんな気持ちになった", "ねむくなった"],
+      "answer": 2,
+      "explain": "がっかり = enttäuscht.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Freude passt nicht.",
+          "ja": "うれしくありません。",
+          "stellen": [[2, "がっかり"]]
+        },
+        {
+          "de": "Erleichterung passt nicht.",
+          "ja": "安心ではありません。",
+          "stellen": [[2, "がっかり"]]
+        },
+        {
+          "de": "Enttäuschung.",
+          "ja": "思っていたようにならなくて、残念です。",
+          "stellen": [[2, "がっかりしました"]]
+        },
+        {
+          "de": "Mit Müdigkeit hat es nichts zu tun.",
+          "ja": "ねむい意味ではありません。",
+          "stellen": [[2, "はじめは"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

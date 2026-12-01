@@ -1,0 +1,140 @@
+{
+ "titel": "Dry indoor air in winter",
+ "woerter": {
+  "Winter": "winter",
+  "(Zugehörigkeit)": "(of)",
+  "Zimmer": "room",
+  "Luft": "air",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "und": "and",
+  "Morgen": "morning",
+  "aufstehen": "to get up",
+  "Zeit, wenn": "time, when",
+  "Kehle": "throat",
+  "(Subjekt)": "(subject)",
+  "schmerzhaft": "painful",
+  "empfinden": "to feel",
+  "Sache; das, was …": "thing; the act of …",
+  "es gibt, sein": "there is, to be",
+  "draußen": "outside",
+  "ursprünglich": "original",
+  "trocken sein": "to be dry",
+  "(うえに = obendrein)": "(うえに = on top of that)",
+  "Klimaanlage": "air conditioner",
+  "(Objekt)": "(object)",
+  "benutzen": "to use",
+  "Mitte, Inneres": "inside, middle",
+  "(Thema)": "(topic)",
+  "außerdem": "additionally",
+  "trocken werden": "to dry out",
+  "aus": "from",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Haut": "skin",
+  "(Partikel: und)": "(particle: and)",
+  "Augen": "eyes",
+  "auch": "also",
+  "nicht gut": "not good",
+  "sagen; 〜と言われている = man sagt, dass …": "to say; it is said that",
+  "zuerst": "first",
+  "denken": "to think",
+  "Maschine": "machine",
+  "Wasser(gehalt)": "water content",
+  "hinzufügen": "to add",
+  "Methode": "method",
+  "nicht haben": "not to have",
+  "waschen": "to wash",
+  "Kleidung": "clothes",
+  "aufhängen": "to hang",
+  "(vorher) tun": "to do in advance",
+  "ungefähr": "about",
+  "役に立つ = nützlich sein": "役に立つ = to be of use",
+  "stehen": "to stand",
+  "Wasser": "water",
+  "hineintun": "to put in",
+  "Becher, Glas": "cup",
+  "Tisch": "desk",
+  "oben, auf": "on, top",
+  "legen": "to put",
+  "nur": "only",
+  "sagen": "to say",
+  "Mensch, Person": "person",
+  "sein, da sein": "to be",
+  "allerdings": "however",
+  "erhöhen": "to increase",
+  "zu (sehr)": "too (much)",
+  "Fenster": "window",
+  "nass werden": "to get wet",
+  "Schimmel": "mould",
+  "leicht wachsen (Schimmel)": "to grow easily (mould)",
+  "Zustand": "condition",
+  "sehen": "to see",
+  "während (gleichzeitig)": "while",
+  "manchmal": "sometimes",
+  "öffnen": "to open",
+  "austauschen": "to exchange",
+  "vergessen": "to forget",
+  "なければならない = muss": "なければならない = must",
+  "gut": "good"
+ },
+ "fragen": [
+  {
+   "frage": "Why is indoor air especially dry in winter?",
+   "erklaerung": "Sentence 2: dry outdoor air plus the air conditioner.",
+   "gruende": [
+    "Drinking water is not mentioned.",
+    "Closed windows are not given as the cause.",
+    "Hung laundry adds moisture instead.",
+    "It restates dry air outside plus heating indoors."
+   ]
+  },
+  {
+   "frage": "Which method without a device is mentioned?",
+   "erklaerung": "Sentence 5: hang washed clothes indoors.",
+   "gruende": [
+    "Drinking hot water is not mentioned.",
+    "It is the same as hanging washed clothes in the room.",
+    "Airing is to exchange air, not to add moisture.",
+    "More heating would dry the air further."
+   ]
+  },
+  {
+   "frage": "What happens with too much moisture?",
+   "erklaerung": "Sentence 7: wet windows and mould.",
+   "gruende": [
+    "It matches wet windows where mould grows easily.",
+    "Cooling is not mentioned.",
+    "Damage and electricity costs are not mentioned.",
+    "Clothes not drying is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which statement matches the text?",
+   "erklaerung": "Sentences 7 and 8: add moisture but also air the room.",
+   "gruende": [
+    "On the contrary, one should sometimes open windows.",
+    "No such comparison is made.",
+    "It combines adding moisture and airing.",
+    "The text links the sore throat to dry air."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "うえに: on top of that.",
+   "beispiel": "This place is cheap and tasty besides."
+  },
+  "g2": {
+   "bedeutung": "てはならない: must not (written style).",
+   "beispiel": "One must not forget a promise."
+  }
+ },
+ "saetze": {
+  "0": "In winter, you sometimes wake up with a sore throat.",
+  "1": "That's because the outside air is already dry, and using the air conditioner makes the room even drier.",
+  "4": "Even without a machine, hanging laundry indoors helps to some extent.",
+  "5": "Some people simply put a glass of water on their desk.",
+  "6": "However, adding too much moisture makes the windows wet and encourages mold.",
+  "7": "Don't forget to watch the room's condition and open a window now and then to let in fresh air."
+ }
+}

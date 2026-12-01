@@ -1,0 +1,103 @@
+{
+ "titel": "Obral di toserba",
+ "woerter": {
+  "Kaufhaus": "toserba",
+  "(Zugehörigkeit)": "(dari)",
+  "Ausverkauf": "obral",
+  "(日よう日 = Sonntag)": "(日よう日 = hari Minggu)",
+  "Tag": "hari",
+  "(meine) Mutter": "ibu(ku)",
+  "und": "dan",
+  "an": "untuk",
+  "gehen": "pergi",
+  "dritter Stock": "lantai tiga",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Objekt)": "(objek)",
+  "tun, machen": "melakukan",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "blau": "biru",
+  "Mantel": "mantel",
+  "finden": "menemukan",
+  "anziehen": "memakai",
+  "(〜てみる) ausprobieren": "mencoba",
+  "genau": "pas, tepat",
+  "gut": "enak, harum",
+  "Größe": "ukuran",
+  "ist": "adalah",
+  "(Vergangenheit)": "(lampau)",
+  "Preis": "harga",
+  "Hälfte": "setengah",
+  "5000 Yen": "5.000 yen",
+  "rot": "merah",
+  "Tasche": "tas",
+  "kaufen": "membeli",
+  "zwei Personen; 二人とも = alle beide": "berdua; 二人とも = keduanya",
+  "sehr": "sangat",
+  "froh": "senang",
+  "Rückweg": "perjalanan pulang",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Café": "kafe",
+  "Tee": "teh",
+  "trinken": "minum",
+  "strahlend, lächelnd": "tersenyum-senyum",
+  "waren, taten": "sedang"
+ },
+ "fragen": [
+  {
+   "frage": "Obral di lantai berapa?",
+   "erklaerung": "Kalimat 2: di lantai tiga.",
+   "gruende": [
+    "Bukan lantai satu.",
+    "Benar: di lantai tiga.",
+    "Lima bagian dari harga.",
+    "Dua jumlah orang."
+   ]
+  },
+  {
+   "frage": "Berapa harga mantelnya?",
+   "erklaerung": "Kalimat 5: setengah harga, 5.000 yen.",
+   "gruende": [
+    "Itu harga penuh.",
+    "Bukan 3.000.",
+    "Benar: setengah harga, 5.000 yen.",
+    "Bukan 500."
+   ]
+  },
+  {
+   "frage": "Ibu membeli apa?",
+   "erklaerung": "Kalimat 6: tas merah.",
+   "gruende": [
+    "Mantel milik penulis.",
+    "Tidak ada sepatu.",
+    "Tidak ada kemeja.",
+    "Benar: tas merah."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 半分?",
+   "erklaerung": "半分 dibaca はんぶん.",
+   "gruende": [
+    "Benar: 半分 dibaca はんぶん.",
+    "ごふん ditulis 五分.",
+    "じぶん ditulis 自分.",
+    "はんとし ditulis 半年."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + いた: sedang … (lampau)",
+   "beispiel": "Adik saya sedang tidur."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + みる: mencoba …",
+   "beispiel": "Saya coba pakai baju ini."
+  }
+ },
+ "saetze": {
+  "1": "Di lantai tiga sedang ada obral.",
+  "4": "Harganya setengahnya, lima ribu yen.",
+  "5": "Ibu membeli tas merah."
+ }
+}

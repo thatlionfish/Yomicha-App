@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-misotsukuri-1",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Meine erste Misosuppe",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "みそ汁", "r": "みそしる", "ruby": [["みそ", ""], ["汁", "しる"]], "g": "Misosuppe"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "みそ汁", "r": "みそしる", "ruby": [["みそ", ""], ["汁", "しる"]], "g": "Misosuppe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おしえて", "b": "おしえる", "g": "beibringen", "j": 5, "gr": "g1"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Ein japanischer Freund hat mir gezeigt, wie man Misosuppe macht."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "だし", "g": "Brühe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "、"},
+        {"t": "火", "r": "ひ", "g": "Feuer", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かけます", "b": "かける", "g": "(auf den Herd) setzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Man gibt Dashi ins Wasser und stellt es auf den Herd."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "トーフ", "g": "Tofu"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Danach gibt man Gemüse und Tofu hinein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "さいご", "g": "zuletzt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zum Schluss gibt man Miso dazu."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "、"},
+        {"t": "あまり", "g": "(nicht) sehr", "j": 5},
+        {"t": "あつく", "b": "あつい", "g": "heiß", "j": 5},
+        {"t": "しないで", "b": "する", "g": "machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Danach sollte man es nicht zu stark erhitzen."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "とは", "g": "als, von (Vergleich)"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sie schmeckte anders als die Suppe aus der Heimat meiner Mutter und war lecker."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "つくりたい", "b": "つくる", "g": "kochen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "て-Form + もらう: jemand tut etwas für mich.",
+      "ex": "{友|とも}だちに{手伝|てつだ}ってもらいました。",
+      "exDe": "Ein Freund hat mir geholfen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てから／それから",
+      "j": 5,
+      "de": "それから: danach.",
+      "ex": "{食|た}べて、それから{寝|ね}ます。",
+      "exDe": "Ich esse und danach schlafe ich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はだれにみそしるをならいましたか。",
+      "qDe": "Von wem hat „ich“ das Rezept gelernt?",
+      "options": ["日本人の友だち", "お母さん", "がいこくの友だち", "レストランの人"],
+      "answer": 0,
+      "explain": "Satz 1: von einem japanischen Freund.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Satz 1: 日本の友だちにおしえてもらった.",
+          "ja": "日本の友だちにおしえてもらいました。",
+          "stellen": [[0, "日本の友だちに"]]
+        },
+        {
+          "de": "Die Mutter ist nur wegen des Vergleichs genannt.",
+          "ja": "お母さんは国のスープの話です。",
+          "stellen": [[5, "母の国"]]
+        },
+        {
+          "de": "Die Person kommt aus Japan.",
+          "ja": "日本の友だちです。",
+          "stellen": [[0, "日本の友だちに"]]
+        },
+        {
+          "de": "Ein Restaurant kommt nicht vor.",
+          "ja": "レストランはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "さいごに入れるものは何ですか。",
+      "qDe": "Was kommt zuletzt hinein?",
+      "options": ["だし", "やさい", "みそ", "水"],
+      "answer": 2,
+      "explain": "Satz 4: die Misopaste.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Brühe kommt am Anfang.",
+          "ja": "だしはさいしょです。",
+          "stellen": [[1, "だしを入れて"]]
+        },
+        {
+          "de": "Gemüse kommt davor.",
+          "ja": "やさいは前に入れます。",
+          "stellen": [[2, "やさいとトーフを入れます"]]
+        },
+        {
+          "de": "Satz 4: さいごにみそ.",
+          "ja": "さいごにみそを入れます。",
+          "stellen": [[3, "さいごにみそを入れます"]]
+        },
+        {
+          "de": "Das Wasser steht am Anfang.",
+          "ja": "水ははじめです。",
+          "stellen": [[1, "水の中に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みそを入れた後、気をつけることは何ですか。",
+      "qDe": "Worauf muss man danach achten?",
+      "options": ["もっと水を入れること", "あつくしすぎないこと", "すぐ外に出ること", "みそをもう{一回|いちかい}入れること"],
+      "answer": 1,
+      "explain": "Satz 5: nicht zu heiß werden lassen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Wasser kommt nur am Anfang.",
+          "ja": "水はさいしょです。",
+          "stellen": [[1, "水の中に"]]
+        },
+        {
+          "de": "Satz 5: あまりあつくしないで.",
+          "ja": "あまりあつくしないでください。",
+          "stellen": [[4, "あまりあつくしないでください"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "外の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nur einmal.",
+          "ja": "{二回|にかい}入れません。",
+          "stellen": [[3, "みそを入れます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ちがうあじ」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „ちがうあじ“?",
+      "options": ["まったく{同|おな}じあじ", "わるいあじ", "あまいあじ", "{同|おな}じではないあじ"],
+      "answer": 3,
+      "explain": "ちがう = anders, あじ = Geschmack.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[5, "ちがうあじ"]]
+        },
+        {
+          "de": "Schlecht heißt es nicht.",
+          "ja": "おいしかったと書いています。",
+          "stellen": [[5, "おいしかった"]]
+        },
+        {
+          "de": "Über Süße sagt es nichts.",
+          "ja": "あまいとは書いていません。",
+          "stellen": [[5, "あじ"]]
+        },
+        {
+          "de": "ちがう: nicht gleich.",
+          "ja": "同じではない、という意味です。",
+          "stellen": [[5, "ちがうあじ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

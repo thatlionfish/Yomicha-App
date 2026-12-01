@@ -1,0 +1,139 @@
+{
+ "titel": "Notice: using the public pool",
+ "woerter": {
+  "Bürger": "citizens",
+  "Schwimmbecken": "pool",
+  "Benutzung": "use",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "(Objekt)": "(object)",
+  "Benutzung (höflich)": "use (polite)",
+  "Sie alle": "everyone",
+  "an": "to",
+  "nächsten Monat": "next month",
+  "aus": "from",
+  "Methode": "method",
+  "(Subjekt)": "(subject)",
+  "Teil": "part",
+  "sich verändern": "to change",
+  "dies": "this",
+  "bis": "until",
+  "(Thema)": "(topic)",
+  "Empfang, Theke": "front desk",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Bargeld": "cash",
+  "bekommen (höflich)": "to receive (humble)",
+  "künftig": "from now on",
+  "Eingang": "entrance",
+  "Maschine": "machine",
+  "Ticket": "ticket",
+  "kaufen": "to buy",
+  "bitte": "please",
+  "Tag": "day",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "äußerst": "extremely",
+  "(何回でも = beliebig oft)": "(何回でも = any number of times)",
+  "auch, selbst": "even",
+  "Ein- und Ausgehen": "going in and out",
+  "können": "was able to",
+  "außerdem; wieder": "also; again",
+  "wöchentlich": "weekly",
+  "Mittwoch": "Wednesday",
+  "am Vormittag": "in the morning",
+  "Putzen, Kehren": "cleaning, sweeping",
+  "für, zum Zweck": "for, in order to",
+  "geschlossen": "closed",
+  "tun, machen": "to do",
+  "Grundschule": "elementary school",
+  "Drittklässler": "third grader",
+  "und darunter": "and under",
+  "Ihr Kind": "child (polite)",
+  "Erwachsene": "adults",
+  "und": "and",
+  "zusammen": "together",
+  "nicht; es gibt nicht": "not; there is not",
+  "hineintun": "to put in",
+  "Schließfach": "locker",
+  "benutzen": "to use",
+  "Fall": "case",
+  "100 Yen": "100 yen",
+  "Münze": "coin",
+  "nötig": "necessary",
+  "ist": "is",
+  "nach Gebrauch": "after use",
+  "zurückkommen": "to be returned",
+  "Beckenrand": "poolside",
+  "Mahlzeit": "meal",
+  "weil": "because",
+  "zweite Etage": "second floor",
+  "zum Essen": "for eating",
+  "Zimmer": "room",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "How will payment work from next month?",
+   "erklaerung": "Sentence 3: buy a ticket at the machine at the entrance.",
+   "gruende": [
+    "It restates buying at the machine.",
+    "That is the old way.",
+    "The lounge is for eating.",
+    "The coin is returned."
+   ]
+  },
+  {
+   "frage": "What can ticket holders do?",
+   "erklaerung": "Sentence 4: go in and out as often as they like that day.",
+   "gruende": [
+    "Valid only on the day.",
+    "It restates re-entry the same day.",
+    "Closed Wednesday mornings.",
+    "No eating poolside."
+   ]
+  },
+  {
+   "frage": "How can a second-grader use the pool?",
+   "erklaerung": "Sentence 6: only with an adult.",
+   "gruende": [
+    "Children alone are not allowed.",
+    "No form is mentioned.",
+    "It restates going with an adult.",
+    "It is possible now with an adult."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 7: the 100-yen coin is returned.",
+   "gruende": [
+    "It is only a deposit.",
+    "Only mornings are closed.",
+    "The lounge can be used.",
+    "It restates the refund."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "に限り: only on.",
+   "beispiel": "Half price today only."
+  },
+  "g2": {
+   "bedeutung": "以下: … and under.",
+   "beispiel": "Free for children aged six and under."
+  },
+  "g3": {
+   "bedeutung": "でなければ: unless.",
+   "beispiel": "You cannot use it unless you are a member."
+  }
+ },
+ "saetze": {
+  "2": "Until now we took cash at the front desk, but from now on please buy a ticket from the machine at the entrance.",
+  "3": "On the day of purchase only, you may enter and leave as often as you like.",
+  "4": "Also, we will be closed every Wednesday morning for cleaning.",
+  "5": "Children in third grade and below may not enter without an adult.",
+  "6": "A 100-yen coin is needed for the lockers, and it is returned after use.",
+  "7": "Eating poolside is not permitted, so please use the dining room on the second floor."
+ }
+}

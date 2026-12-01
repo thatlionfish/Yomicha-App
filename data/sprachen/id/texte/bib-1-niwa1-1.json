@@ -1,0 +1,101 @@
+{
+ "titel": "Bunga di halaman",
+ "woerter": {
+  "Garten": "halaman, taman",
+  "(Zugehörigkeit)": "(dari)",
+  "Blume": "bunga",
+  "Zuhause": "rumah",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Thema)": "(topik)",
+  "klein": "kecil",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "Frühling": "musim semi",
+  "werden": "menjadi",
+  "und": "dan",
+  "weiß": "putih",
+  "(Partikel: und)": "dan",
+  "rot": "merah",
+  "blühen": "mekar",
+  "(meine) Mutter": "ibu(ku)",
+  "jeden Morgen": "setiap pagi",
+  "Wasser": "air",
+  "(Objekt)": "(objek)",
+  "(やってくる = kommen)": "(datang)",
+  "ich": "aku",
+  "auch": "juga",
+  "manchmal": "kadang-kadang",
+  "helfen": "membantu",
+  "gestern": "kemarin",
+  "sauber, schön": "bersih",
+  "Tulpe": "tulip",
+  "Foto": "foto",
+  "(しゃしんをとる = fotografieren)": "(しゃしんをとる = memotret)",
+  "Großvater": "kakek",
+  "E-Mail": "email",
+  "machen": "membuat",
+  "sehr": "sangat",
+  "sich freuen": "senang",
+  "Lieblings-": "kesukaan",
+  "Platz, Ort": "tempat",
+  "ist": "adalah"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa yang menyiram tiap pagi?",
+   "erklaerung": "Kalimat 3: ibu.",
+   "gruende": [
+    "Kakek menerima email.",
+    "Ayah tidak disebut.",
+    "Benar: ibu.",
+    "Teman tidak disebut."
+   ]
+  },
+  {
+   "frage": "Kemarin apa yang mekar?",
+   "erklaerung": "Kalimat 5: tulip.",
+   "gruende": [
+    "Benar: tulip.",
+    "Bukan sakura.",
+    "Bukan bunga matahari.",
+    "Bukan mawar."
+   ]
+  },
+  {
+   "frage": "Apa yang dikirim ke kakek?",
+   "erklaerung": "Kalimat 6: foto lewat email.",
+   "gruende": [
+    "Bunga tidak dibawa.",
+    "Benar: foto lewat email.",
+    "Bukan telepon.",
+    "Tidak minta bantuan."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 白い?",
+   "erklaerung": "白い dibaca しろい.",
+   "gruende": [
+    "あかい ditulis 赤い.",
+    "あおい ditulis 青い.",
+    "Benar: 白い dibaca しろい.",
+    "くろい ditulis 黒い."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + になると: kalau sudah …",
+   "beispiel": "Kalau musim panas tiba, saya ke laut."
+  },
+  "g2": {
+   "bedeutung": "A や B: A dan B (antara lain)",
+   "beispiel": "Di meja ada buku, pena, dan lain-lain."
+  }
+ },
+ "saetze": {
+  "1": "Saat musim semi, bunga putih dan merah bermekaran.",
+  "2": "Ibu menyiramnya setiap pagi.",
+  "4": "Kemarin setangkai tulip yang cantik mekar.",
+  "5": "Saya memotretnya dan mengirimnya ke kakek lewat email."
+ }
+}

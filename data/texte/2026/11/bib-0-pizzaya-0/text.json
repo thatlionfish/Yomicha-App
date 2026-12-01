@@ -1,0 +1,56 @@
+{
+  "id": "bib-0-pizzaya-0",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Die Pizzeria",
+  "title": [
+    {"t": "ピザ", "g": "Pizza"},
+    {"t": "の", "g": "von"},
+    {"t": "おみせ", "g": "Laden"}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "マルゲリータ", "g": "Margherita"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "チーズピザ", "g": "Käsepizza"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "シーフードピザ", "g": "Meeresfrüchtepizza"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "サラダ", "g": "Salat", "j": 4}],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [{"t": "ポテト", "g": "Pommes"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "コーラ", "g": "Cola"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "サイズ", "g": "Größe", "j": 1}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "スモール", "g": "klein"}],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "ラージ", "g": "groß"}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

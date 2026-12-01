@@ -1,0 +1,266 @@
+{
+  "id": "bib-1-depato1-1",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ausverkauf im Kaufhaus",
+  "title": [
+    {"t": "デパート", "g": "Kaufhaus", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "セール", "g": "Ausverkauf", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日よう", "r": "にちよう", "ruby": [["日", "にち"], ["よう", ""]], "g": "(日よう日 = Sonntag)"},
+        {"t": "日", "r": "び", "g": "Tag", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "デパート", "g": "Kaufhaus", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "三かい", "r": "さんかい", "ruby": [["三", "さん"], ["かい", ""]], "g": "dritter Stock"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "セール", "g": "Ausverkauf", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "していました", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im dritten Stock war Schlussverkauf."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あおい", "g": "blau", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけました", "r": "みつけました", "ruby": [["見", "み"], ["つけました", ""]], "b": "見つける", "g": "finden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きて", "b": "くる", "g": "anziehen", "j": 5, "gr": "g2"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "ちょうど", "g": "genau", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ねだん", "g": "Preis", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "五千円", "r": "ごせんえん", "g": "5000 Yen"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Preis war um die Hälfte reduziert: fünftausend Yen."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Meine Mutter hat eine rote Tasche gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "二人とも", "r": "ふたりとも", "ruby": [["二人", "ふたり"], ["とも", ""]], "g": "zwei Personen; 二人とも = alle beide"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "うれしくて", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "、"},
+        {"t": "にこにこ", "g": "strahlend, lächelnd", "j": 2},
+        {"t": "していました", "b": "する", "g": "waren, taten", "bg": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かえり", "g": "Rückweg", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ていました",
+      "j": 5,
+      "de": "Verb (て-Form) + いた: etwas war gerade im Gange.",
+      "ex": "{弟|おとうと}はねていました。",
+      "exDe": "Mein Bruder schlief gerade."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "Verb (て-Form) + みる: etwas ausprobieren.",
+      "ex": "この{服|ふく}を{着|き}てみます。",
+      "exDe": "Ich probiere dieses Kleidungsstück an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "セールは何かいでしていましたか。",
+      "qDe": "In welchem Stock war der Ausverkauf?",
+      "options": ["一かい", "三かい", "五かい", "二かい"],
+      "answer": 1,
+      "explain": "Satz 2: im dritten Stock.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das Erdgeschoss steht nicht da.",
+          "ja": "一かいではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: im dritten Stock.",
+          "ja": "三かいです。",
+          "stellen": [[1, "三かい"]]
+        },
+        {
+          "de": "Fünf ist Teil des Preises.",
+          "ja": "五はねだんです。",
+          "stellen": []
+        },
+        {
+          "de": "Zwei meint die zwei Personen.",
+          "ja": "二は人の{数|かず}です。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "コートはいくらでしたか。",
+      "qDe": "Was kostete der Mantel?",
+      "options": ["一万円", "三千円", "五千円", "五百円"],
+      "answer": 2,
+      "explain": "Satz 5: halber Preis, 5000 Yen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre der volle Preis, bezahlt wurde die Hälfte.",
+          "ja": "{半分|はんぶん}になりました。",
+          "stellen": []
+        },
+        {
+          "de": "3000 steht nicht da.",
+          "ja": "三千円ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: halber Preis, 5000 Yen.",
+          "ja": "五千円です。",
+          "stellen": [[4, "五千円"]]
+        },
+        {
+          "de": "500 steht nicht da.",
+          "ja": "五百円ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母は何を{買|か}いましたか。",
+      "qDe": "Was kaufte die Mutter?",
+      "options": ["あおいコート", "{赤|あか}いくつ", "白いシャツ", "{赤|あか}いかばん"],
+      "answer": 3,
+      "explain": "Satz 6: eine rote Tasche.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Den Mantel nahm die erzählende Person.",
+          "ja": "コートはわたしのです。",
+          "stellen": []
+        },
+        {
+          "de": "Schuhe kommen nicht vor.",
+          "ja": "くつはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Hemd kommt nicht vor.",
+          "ja": "シャツはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: eine rote Tasche.",
+          "ja": "{赤|あか}いかばんです。",
+          "stellen": [[5, "赤いかばん"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{半分|はんぶん}」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 半分?",
+      "options": ["はんぶん", "ごふん", "じぶん", "はんとし"],
+      "answer": 0,
+      "explain": "半分 liest man はんぶん.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: 半分 liest man はんぶん.",
+          "ja": "半分（はんぶん）です。",
+          "stellen": [[4, "半分"]]
+        },
+        {
+          "de": "ごふん schreibt man 五分.",
+          "ja": "ごふんは五分です。",
+          "stellen": []
+        },
+        {
+          "de": "じぶん schreibt man 自分.",
+          "ja": "じぶんは自分です。",
+          "stellen": []
+        },
+        {
+          "de": "はんとし schreibt man 半年.",
+          "ja": "はんとしは半年です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

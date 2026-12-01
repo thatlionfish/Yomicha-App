@@ -1,0 +1,114 @@
+{
+ "titel": "The day my cat got sick",
+ "woerter": {
+  "Katze": "cat",
+  "(Subjekt)": "(subject)",
+  "Krankheit": "illness",
+  "werden": "to become",
+  "Tag": "day",
+  "Zuhause": "home",
+  "(Zugehörigkeit)": "(of)",
+  "Mimi (Name)": "Mimi (name)",
+  "(Thema)": "(topic)",
+  "sonst": "usually",
+  "oft": "often",
+  "essen": "to eat",
+  "gestern": "yesterday",
+  "Morgen": "morning",
+  "was": "what",
+  "auch": "also",
+  "ist": "is",
+  "Sorge": "worry",
+  "Nähe": "nearby",
+  "Tierklinik": "animal hospital",
+  "an": "to",
+  "mitnehmen": "to take",
+  "gehen": "to go",
+  "Ärztin, Arzt": "vet",
+  "Bauch": "stomach",
+  "(Objekt)": "(object)",
+  "untersuchen": "to examine",
+  "Erkältung": "cold",
+  "offenbar": "seems",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "sagen": "to say",
+  "Medizin": "medicine",
+  "bekommen": "to receive",
+  "Haus": "house",
+  "warm": "warm",
+  "machen": "to make",
+  "schlafen legen": "to put to bed",
+  "heute früh": "this morning",
+  "Futter; Mahlzeit": "food; meal",
+  "Hälfte": "half",
+  "bald": "soon",
+  "gesund": "healthy",
+  "てほしい = ich wünsche": "てほしい = I want",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "ところが = doch, aber": "ところが = however",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” go to the clinic?",
+   "erklaerung": "Sentences 2 and 3: the cat would not eat.",
+   "gruende": [
+    "No injury.",
+    "It restates that she ate nothing.",
+    "Medicine came later.",
+    "She did not overeat."
+   ]
+  },
+  {
+   "frage": "What did the vet say?",
+   "erklaerung": "Sentence 4: it seems to be a cold.",
+   "gruende": [
+    "She is not well yet.",
+    "Only a cold.",
+    "That does not fit.",
+    "It restates that it seems to be a cold."
+   ]
+  },
+  {
+   "frage": "How was Mimi this morning?",
+   "erklaerung": "Sentence 6: ate half.",
+   "gruende": [
+    "Half is progress.",
+    "Only half.",
+    "She did eat.",
+    "No second visit."
+   ]
+  },
+  {
+   "frage": "Which uses ところが correctly?",
+   "erklaerung": "ところが: an unexpected turn.",
+   "gruende": [
+    "That is the expected result.",
+    "“So” would fit here.",
+    "A sudden unexpected change.",
+    "An ordinary sequence."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + から: after doing …",
+   "beispiel": "I eat after washing my hands."
+  },
+  "g2": {
+   "bedeutung": "て-form + ほしい: I want … to …",
+   "beispiel": "I want spring to come soon."
+  }
+ },
+ "saetze": {
+  "0": "Our cat Mimi usually eats well.",
+  "1": "Yesterday, however, she ate nothing from the morning on.",
+  "2": "I got worried and took her to a nearby animal hospital.",
+  "3": "The vet examined her belly and said, \"It seems to be a cold.\"",
+  "4": "We got medicine, and I kept her warm and let her sleep at home.",
+  "5": "This morning Mimi ate half her food.",
+  "6": "I hope she gets well soon."
+ }
+}

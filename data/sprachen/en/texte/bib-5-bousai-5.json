@@ -1,0 +1,159 @@
+{
+ "titel": "Notice: disaster drill",
+ "woerter": {
+  "Katastrophenschutz": "disaster prevention",
+  "Übung": "practice",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "dieser": "this",
+  "Wohnhaus (Eigentumswohnungen)": "apartment building",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "Erdbeben": "earthquake",
+  "Eintreten": "occurrence",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich vorbereiten": "to prepare",
+  "unten genannt": "stated below",
+  "so wie": "just as",
+  "(Objekt)": "(object)",
+  "durchführen": "to carry out",
+  "Datum und Uhrzeit": "date and time",
+  "März": "March",
+  "der 9.": "the 9th",
+  "Vormittag": "a.m.",
+  "halb zehn": "half past nine",
+  "aus": "from",
+  "elf Uhr": "eleven o'clock",
+  "bis": "until",
+  "Versammlung": "assembly",
+  "Ort": "place",
+  "Erdgeschoss": "ground floor",
+  "Parkplatz": "parking lot",
+  "ist": "is",
+  "am selben Tag": "on the day",
+  "Zeichen, Signal": "signal",
+  "Klingel": "bell",
+  "(Subjekt)": "(subject)",
+  "läuten": "to ring",
+  "Aufzug": "lift",
+  "benutzen": "to use",
+  "Treppe": "stairs",
+  "hinuntergehen": "to go down",
+  "kommen": "to come",
+  "bitte": "please",
+  "nach dem Sammeln": "after assembling",
+  "Feuerlöscher": "fire extinguisher",
+  "Bedienung": "service",
+  "und": "and",
+  "Verletzung": "injury",
+  "tat, machte": "did",
+  "Mensch, Person": "person",
+  "Erste Hilfe": "first aid",
+  "über, wegen": "about",
+  "Fach-": "specialist",
+  "Person (höflich)": "person (polite)",
+  "Erklärung": "explanation",
+  "tun, machen": "to do",
+  "bekommen (höflich)": "to receive (humble)",
+  "diesmal": "this time",
+  "Haushalt": "household",
+  "wohlbehalten": "safely",
+  "nachprüfen": "to check",
+  "auch": "also",
+  "Teilnahme": "participation",
+  "können": "was able to",
+  "beigelegt": "enclosed",
+  "grün": "green",
+  "Karte, Ausweis": "card",
+  "Morgen": "morning",
+  "Tür": "door",
+  "draußen": "outside",
+  "hinausstellen, herausgeben": "to put out",
+  "Regen": "rain",
+  "Fall": "case",
+  "Absage": "cancellation",
+  "acht Uhr": "eight o'clock",
+  "Eingang": "entrance",
+  "Papier": "paper",
+  "anbringen": "to post",
+  "tun (bescheiden)": "to do (humble)",
+  "klein": "small",
+  "Ihr Kind": "child (polite)",
+  "(Partikel: und)": "(particle: and)",
+  "hochbetagt": "elderly",
+  "sein (höflich)": "to be (honorific)",
+  "vorher": "in advance",
+  "Verwalterbüro": "management office",
+  "mitteilen": "to inform",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "hilfreich sein": "to be a help",
+  "Sie alle (höflich)": "everyone (polite)",
+  "Warten (höflich)": "waiting (humble)",
+  "sein (bescheiden)": "to be (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What should residents do when the alarm rings?",
+   "erklaerung": "Sentences 2 and 3: take the stairs down to the parking lot.",
+   "gruende": [
+    "The elevator must not be used.",
+    "It restates taking the stairs to the parking lot.",
+    "Residents are to come down, not wait.",
+    "The extinguisher is explained after assembly."
+   ]
+  },
+  {
+   "frage": "What must households that cannot attend do?",
+   "erklaerung": "Sentence 6: put the green card outside the door.",
+   "gruende": [
+    "It restates putting the enclosed card outside.",
+    "The card is not returned; it is put outside on the day.",
+    "The paper at the entrance announces cancellation.",
+    "Absent households need not go there."
+   ]
+  },
+  {
+   "frage": "How is cancellation due to rain announced?",
+   "erklaerung": "Sentence 7: a paper at the entrance by 8 a.m.",
+   "gruende": [
+    "No phone calls are mentioned.",
+    "The bell signals the drill.",
+    "It restates the paper posted at the entrance.",
+    "E-mail is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 8: households with small children or elderly people are asked to say so in advance.",
+   "gruende": [
+    "Children are not excluded.",
+    "It is cancelled in rain.",
+    "Specialists explain it.",
+    "It covers households with small children or elderly members."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "に備えて: in preparation for.",
+   "beispiel": "I buy water in preparation for the typhoon."
+  },
+  "g2": {
+   "bedeutung": "下記のとおり: as stated below.",
+   "beispiel": "The meeting will be held as stated below."
+  },
+  "g3": {
+   "bedeutung": "とし: is set as … (formal).",
+   "beispiel": "Participation is free and no booking is needed."
+  }
+ },
+ "saetze": {
+  "1": "It will take place on March 9th from 9:30 to 11 a.m., and the meeting point is the ground-floor parking lot.",
+  "2": "On the day, when the signal bell rings, please do not use the elevator but come down by the stairs.",
+  "3": "After assembling, specialists will explain how to use fire extinguishers and give first aid to the injured.",
+  "4": "This time we will also practice confirming that every household is safe.",
+  "5": "Households unable to attend should put the enclosed green card outside their door that morning.",
+  "6": "In case of rain, the drill will be cancelled, and a notice will be posted at the ground-floor entrance by 8 a.m.",
+  "7": "Households with small children or elderly members are asked to let the management office know in advance."
+ }
+}

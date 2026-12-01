@@ -1,0 +1,98 @@
+{
+ "titel": "Aku mendaki gunung",
+ "woerter": {
+  "Berg": "gunung",
+  "hinaufsteigen": "mendaki, naik",
+  "letzten Monat": "bulan lalu",
+  "Freund, Freundin": "teman",
+  "Morgen": "pagi",
+  "früh": "awal, cepat",
+  "Zug": "kereta",
+  "mit (Verkehrsmittel); an (Ort)": "dengan (kendaraan); di (tempat)",
+  "unten; 山の下 = Fuß des Berges": "bawah; 山の下 = kaki gunung",
+  "bis": "sampai",
+  "gehen, fahren": "pergi",
+  "oben; 山の上 = Gipfel": "atas; 山の上 = puncak",
+  "sehr": "sangat",
+  "ruhig, still": "tenang, sunyi",
+  "Wetter": "cuaca",
+  "gut": "bagus",
+  "hoch": "tinggi",
+  "Baum": "pohon",
+  "viele": "banyak",
+  "zu sehen sein": "terlihat",
+  "Mittag": "siang",
+  "Reisbällchen (Onigiri)": "onigiri (nasi kepal)",
+  "essen": "makan",
+  "Minimarkt (Konbini)": "minimarket (konbini)",
+  "kaufen": "membeli",
+  "Tee": "teh",
+  "trinken": "minum",
+  "Rückweg": "perjalanan pulang",
+  "zwei Personen; 二人とも = alle beide": "berdua; 二人とも = keduanya",
+  "sofort, gleich": "segera, langsung",
+  "schlafen": "tidur",
+  "nächstes Mal": "lain kali",
+  "Kamera": "kamera",
+  "halten, mitnehmen": "membawa"
+ },
+ "fragen": [
+  {
+   "frage": "Naik apa mereka berdua ke kaki gunung?",
+   "erklaerung": "Kalimat 2: 電車で山の下まで行きました – naik kereta.",
+   "gruende": [
+    "Bus tidak ada dalam teks.",
+    "電車で山の下まで行きました – naik kereta sampai kaki gunung.",
+    "車 memang bagian dari 電車, tetapi 電車 artinya kereta, bukan mobil.",
+    "Mereka tidak berjalan kaki ke sana – mereka naik kereta."
+   ]
+  },
+  {
+   "frage": "Bagaimana suasana di puncak?",
+   "erklaerung": "Kalimat 3: 山の上は、とてもしずかでした – sangat tenang.",
+   "gruende": [
+    "Justru sebaliknya: di puncak sangat tenang, tidak ada soal keramaian.",
+    "山の上は、とてもしずかでした – di puncak sangat tenang.",
+    "Udara dingin tidak disebut.",
+    "Cuacanya bagus (天気がよくて), jadi tidak hujan."
+   ]
+  },
+  {
+   "frage": "Apa yang mereka makan siang itu?",
+   "erklaerung": "Kalimat 5: おにぎりを食べました. Tehnya dibeli di konbini (kalimat 6).",
+   "gruende": [
+    "Roti tidak ada dalam teks.",
+    "おひるに、山の上でおにぎりを食べました – makan onigiri di puncak gunung.",
+    "Kue tidak disebut.",
+    "Ramen tidak ada – yang dari konbini hanya tehnya."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 電車?",
+   "erklaerung": "電車 dibaca でんしゃ (kereta).",
+   "gruende": [
+    "電 = でん, 車 = しゃ: でんしゃ (kereta).",
+    "Bagian pertama bersuara: でん, bukan てん.",
+    "や ditulis kecil: しゃ satu ketukan, しや jadi dua.",
+    "車 dibaca くるま hanya bila berdiri sendiri; dalam 電車 dibaca しゃ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata sifat -i: い → くて menyambung “… dan …” atau menyebut alasan.",
+   "beispiel": "Kamar ini luas dan terang."
+  },
+  "g2": {
+   "bedeutung": "Batang kata kerja + たい: “ingin …”.",
+   "beispiel": "Aku ingin pergi ke Jepang."
+  }
+ },
+ "saetze": {
+  "1": "Pagi-pagi kami naik kereta sampai kaki gunung.",
+  "2": "Di puncak gunung sangat tenang.",
+  "3": "Cuacanya cerah, dan terlihat banyak pohon tinggi.",
+  "4": "Siang hari kami makan onigiri di puncak gunung.",
+  "5": "Saya juga minum teh yang dibeli di minimarket."
+ }
+}

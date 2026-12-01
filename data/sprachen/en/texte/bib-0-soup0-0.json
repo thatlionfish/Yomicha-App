@@ -1,0 +1,50 @@
+{
+ "titel": "Vegetable soup",
+ "woerter": {
+  "Gemüse": "vegetables",
+  "(Zugehörigkeit)": "(of)",
+  "Suppe": "soup",
+  "heute": "today",
+  "(Thema)": "(topic)",
+  "(Objekt)": "(object)",
+  "machen, zubereiten": "to make, to prepare",
+  "Karotte": "carrot",
+  "und": "and",
+  "Zwiebel": "onion",
+  "schneiden": "to cut",
+  "Eintopf": "hot pot",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Wasser": "water",
+  "hineingeben": "to put in",
+  "zuletzt": "last",
+  "Salz": "salt",
+  "ein wenig": "a little"
+ },
+ "fragen": [
+  {
+   "frage": "What is being made?",
+   "erklaerung": "Sentence 1: soup.",
+   "gruende": [
+    "Not salad.",
+    "Correct: soup.",
+    "Not bread.",
+    "Not cake."
+   ]
+  },
+  {
+   "frage": "What is added last?",
+   "erklaerung": "Sentence 4: a little salt.",
+   "gruende": [
+    "Not sugar.",
+    "Water goes in earlier.",
+    "No eggs.",
+    "Correct: salt."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Today I'm making soup.",
+  "2": "I put water in the pot.",
+  "3": "Finally, I add a little salt."
+ }
+}

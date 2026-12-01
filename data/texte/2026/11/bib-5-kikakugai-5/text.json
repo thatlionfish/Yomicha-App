@@ -1,0 +1,392 @@
+{
+  "id": "bib-5-kikakugai-5",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Wohin mit krummem Gemüse?",
+  "title": [
+    {"t": "曲がった", "r": "まがった", "ruby": [["曲", "ま"], ["がった", ""]], "b": "曲がる", "g": "schief sein"},
+    {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "行き先", "r": "いきさき", "ruby": [["行", "い"], ["き", ""], ["先", "さき"]], "g": "Reiseziel"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "畑", "r": "はたけ", "g": "Feld", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とれる", "g": "geerntet werden", "j": 3},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "並ぶ", "r": "ならぶ", "ruby": [["並", "なら"], ["ぶ", ""]], "g": "in einer Reihe stehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "曲がり方", "r": "まがりかた", "ruby": [["曲", "ま"], ["がり", ""], ["方", "かた"]], "g": "Art der Krümmung"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "重さ", "r": "おもさ", "ruby": [["重", "おも"], ["さ", ""]], "g": "Schwere"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "基準", "r": "きじゅん", "g": "Maßstab", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合った", "r": "あった", "ruby": [["合", "あ"], ["った", ""]], "b": "合う", "g": "passen", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "中心", "r": "ちゅうしん", "g": "Hauptsache", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "曲がった", "r": "まがった", "ruby": [["曲", "ま"], ["がった", ""]], "b": "曲がる", "g": "schief sein"},
+        {"t": "きゅうり", "g": "Gurke"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "表面", "r": "ひょうめん", "g": "Oberfläche", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "傷", "r": "きず", "g": "Kratzer, Wunde", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくて", "b": "ない", "g": "nicht haben", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "安く", "r": "やすく", "ruby": [["安", "やす"], ["く", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "売られ", "r": "うられ", "ruby": [["売", "う"], ["られ", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "捨てられ", "r": "すてられ", "ruby": [["捨", "す"], ["てられ", ""]], "b": "捨てる", "g": "wegwerfen", "j": 4},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Krumme Gurken oder Äpfel mit Schalenfehlern wurden billig verkauft oder weggeworfen, obwohl am Geschmack nichts fehlt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "基準", "r": "きじゅん", "g": "Maßstab", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すき間", "r": "すきま", "ruby": [["すき", ""], ["間", "ま"]], "g": "Lücke", "j": 2},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "入り", "r": "はいり", "ruby": [["入", "はい"], ["り", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "、"},
+        {"t": "運びやすい", "r": "はこびやすい", "ruby": [["運", "はこ"], ["びやすい", ""]], "g": "gut zu transportieren"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "利点", "r": "りてん", "g": "Vorteil", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Normen haben den Vorteil, dass die Ware lückenlos in Kisten passt und sich gut transportieren lässt."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "見た目", "r": "みため", "ruby": [["見", "み"], ["た", ""], ["目", "め"]], "g": "Aussehen"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "対し", "r": "たいし", "ruby": [["対", "たい"], ["し", ""]], "b": "対する", "g": "(のに対し = während dagegen)", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "疑問", "r": "ぎもん", "g": "Zweifel, Frage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "規格", "r": "きかく", "g": "Norm", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "外れた", "r": "はずれた", "ruby": [["外", "はず"], ["れた", ""]], "b": "外れる", "g": "abweichen", "j": 3},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "集めて", "r": "あつめて", "ruby": [["集", "あつ"], ["めて", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "売る", "r": "うる", "ruby": [["売", "う"], ["る", ""]], "g": "verkaufen", "j": 5},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "食堂", "r": "しょくどう", "g": "Gaststätte, Kantine", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "現れている", "r": "あらわれている", "ruby": [["現", "あらわ"], ["れている", ""]], "b": "現れる", "g": "erscheinen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Neuerdings gibt es Dienste, die Ware außerhalb der Norm sammeln und verkaufen, und Lokale, die damit kochen."
+    },
+    {
+      "tokens": [
+        {"t": "値段", "r": "ねだん", "g": "Preis", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "手ごろな", "r": "てごろな", "ruby": [["手", "て"], ["ごろな", ""]], "b": "手ごろ", "g": "erschwinglich", "j": 2},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "、"},
+        {"t": "生産者", "r": "せいさんしゃ", "g": "Erzeuger"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "収入", "r": "しゅうにゅう", "g": "Einkommen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "双方", "r": "そうほう", "g": "beide Seiten"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "利益", "r": "りえき", "g": "Nutzen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Preis ist günstig, und die Erzeuger verdienen daran, sodass beide Seiten profitieren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もっとも", "g": "allerdings", "j": 4},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大量", "r": "たいりょう", "g": "große Menge"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出回れば", "r": "でまわれば", "ruby": [["出回", "でまわ"], ["れば", ""]], "b": "出回る", "g": "in den Handel kommen"},
+        {"t": "、"},
+        {"t": "普通", "r": "ふつう", "g": "normal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "値段", "r": "ねだん", "g": "Preis", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "下がる", "r": "さがる", "ruby": [["下", "さ"], ["がる", ""]], "g": "sinken", "j": 4},
+        {"t": "おそれ", "g": "Gefahr", "j": 1, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Allerdings könnte der Preis für normales Gemüse fallen, wenn solche Ware in großen Mengen auf den Markt käme."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "むだ", "g": "Verschwendung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "売り方", "r": "うりかた", "ruby": [["売", "う"], ["り", ""], ["方", "かた"]], "g": "Verkaufsweise"},
+        {"t": "まで", "g": "bis"},
+        {"t": "含めた", "r": "ふくめた", "ruby": [["含", "ふく"], ["めた", ""]], "b": "含める", "g": "einschließen", "j": 3},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせないだろう", "r": "かかせないだろう", "ruby": [["欠", "か"], ["かせないだろう", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Um Lebensmittelverschwendung zu verringern, braucht es wohl Ideen, die auch die Verkaufsweise einschließen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に対し(て)",
+      "j": 2,
+      "de": "„gegenüber, in Bezug auf“ – Haltung zu etwas.",
+      "ex": "{客|きゃく}の{意見|いけん}に{対|たい}し、{店|みせ}はすぐに{答|こた}えた。",
+      "exDe": "Auf die Meinung der Kundschaft antwortete der Laden sofort."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜おそれがある",
+      "j": 2,
+      "de": "„es besteht die Gefahr, dass …“.",
+      "ex": "{大雨|おおあめ}になるおそれがある。",
+      "exDe": "Es besteht die Gefahr von Starkregen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "形の{整|ととの}っていない野菜や果物は、これまでどうなることが多かったか。",
+      "qDe": "Was geschah bisher mit unförmigem Obst und Gemüse?",
+      "options": ["味がよいという理由で、普通より高い値段が付けられた。", "{畑|はたけ}の{肥料|ひりょう}にするために、すべて{分|わ}けて集められた。", "箱に入れやすいので、遠くの町へ送られていた。", "食べられるのに、低い{価格|かかく}になったり{処分|しょぶん}されたりした。"],
+      "answer": 3,
+      "explain": "Satz 3: billig verkauft oder weggeworfen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Gegenteil: Sie wurden billiger.",
+          "ja": "安く売られていました。",
+          "stellen": [[2, "安く売られたり"]]
+        },
+        {
+          "de": "Düngen wird nicht erwähnt.",
+          "ja": "{肥料|ひりょう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gut in Kisten passen genormte Stücke.",
+          "ja": "箱に入りやすいのは{基準|きじゅん}に合う物です。",
+          "stellen": [[3, "箱にすき間なく入り"]]
+        },
+        {
+          "de": "Das umschreibt billig verkauft oder weggeworfen trotz gutem Geschmack.",
+          "ja": "安くなるか、捨てられていました。",
+          "stellen": [[2, "捨てられたり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{基準|きじゅん}があることの利点は何か。",
+      "qDe": "Welchen Vorteil haben die Normen?",
+      "options": ["箱への収まりがよく、輸送がしやすくなること。", "どの野菜も、いつも同じ味になること。", "作る人が、値段を自由に決められること。", "客が、{傷|きず}のある品を見つけやすいこと。"],
+      "answer": 0,
+      "explain": "Satz 4: passen lückenlos in Kisten, leicht zu transportieren.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das umschreibt „ohne Lücken in die Kiste und gut zu befördern“.",
+          "ja": "箱に入りやすく、運びやすいことです。",
+          "stellen": [[3, "運びやすい"]]
+        },
+        {
+          "de": "Geschmack wird durch Normen nicht erwähnt.",
+          "ja": "味の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von freier Preisgestaltung steht nichts da.",
+          "ja": "値段を決める話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Erkennen von Schäden ist nicht gemeint.",
+          "ja": "{傷|きず}を探す話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "規格から外れた品について、心配されていることは何か。",
+      "qDe": "Welche Sorge gibt es bei Ware außerhalb der Norm?",
+      "options": ["それを買って食べた人が、体の調子をくずすこと。", "食堂が、野菜をあまり使わなくなってしまうこと。", "安い品が増えすぎて、通常の品の{価格|かかく}が落ちること。", "生産者の収入が、急に多くなりすぎてしまうこと。"],
+      "answer": 2,
+      "explain": "Satz 8: In großen Mengen könnte sie die normalen Preise drücken.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Gesundheitsrisiken kommen nicht vor.",
+          "ja": "病気の心配は書いてありません。",
+          "stellen": [[2, "味に問題がなくても"]]
+        },
+        {
+          "de": "Gaststätten nutzen solche Ware gerade.",
+          "ja": "食堂はその野菜を使っています。",
+          "stellen": [[5, "料理に使う食堂"]]
+        },
+        {
+          "de": "Das umschreibt die Gefahr sinkender Preise bei großer Menge.",
+          "ja": "普通の野菜が安くなるおそれがあります。",
+          "stellen": [[7, "値段が下がるおそれ"]]
+        },
+        {
+          "de": "Höhere Einnahmen gelten als Vorteil.",
+          "ja": "収入は{利益|りえき}だと書いています。",
+          "stellen": [[6, "生産者の収入にもなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["{基準|きじゅん}はすべてなくして、自由に売れるようにするのがよい。", "むだを少なくするには、流通のしかたも考える必要がある。", "形の悪い野菜は味が落ちるので、捨てるのもしかたがない。", "客は、これからも見た目のよい品を選び続けるべきだ。"],
+      "answer": 1,
+      "explain": "Satz 9: Auch die Verkaufsweise muss mitgedacht werden.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Eine Abschaffung wird nicht gefordert.",
+          "ja": "{基準|きじゅん}にはいい点もあります。",
+          "stellen": [[3, "利点がある"]]
+        },
+        {
+          "de": "Das umschreibt „Ideen bis hin zur Verkaufsweise“.",
+          "ja": "売り方の工夫が必要だと言っています。",
+          "stellen": [[8, "売り方まで含めた工夫"]]
+        },
+        {
+          "de": "Der Geschmack ist laut Text in Ordnung.",
+          "ja": "味に問題はありません。",
+          "stellen": [[2, "味に問題がなくても"]]
+        },
+        {
+          "de": "Das wird nicht verlangt.",
+          "ja": "そのような意見はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

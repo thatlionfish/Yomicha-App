@@ -1,0 +1,162 @@
+{
+ "titel": "Receiving parcels the first time",
+ "woerter": {
+  "Gepäck": "luggage",
+  "(Thema)": "(topic)",
+  "einmal": "once",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "entgegennehmen": "to receive",
+  "Internet": "internet",
+  "Einkauf": "shopping",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Mensch, Person": "person",
+  "(Subjekt)": "(subject)",
+  "mehr werden": "to increase",
+  "tragen, transportieren": "to carry",
+  "Auto": "car",
+  "Stadt": "town",
+  "zu Gesicht bekommen": "to see",
+  "Tag": "day",
+  "nicht; es gibt nicht": "not; there is not",
+  "so sehr, dass": "to the extent that",
+  "jener, dieser": "that",
+  "一方で = andererseits": "一方で = on the other hand",
+  "Zustellung": "delivery",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen": "to go",
+  "auch": "also",
+  "Empfänger": "recipient",
+  "nicht zu Hause": "away from home",
+  "(Zugehörigkeit)": "(of)",
+  "für, zum Zweck": "for, in order to",
+  "gleich": "same",
+  "Zuhause": "home",
+  "wie oft auch": "many times",
+  "besuchen": "to visit",
+  "Sache; das, was …": "thing; the act of …",
+  "Problem": "problem",
+  "werden": "to become",
+  "erneute Zustellung": "redelivery",
+  "arbeiten": "to work",
+  "Belastung": "burden",
+  "nur": "only",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "Treibstoff": "fuel",
+  "Verschwendung": "waste",
+  "führen zu": "to lead to",
+  "Lösung": "solution",
+  "richten (auf)": "to direct",
+  "Seite": "page",
+  "können": "can, to be able",
+  "wenig": "few",
+  "Bestellung": "order",
+  "bei Gelegenheit": "on the occasion",
+  "Umstände, Zeitplan": "circumstances",
+  "gut": "good",
+  "Datum und Uhrzeit": "date and time",
+  "Festlegung": "designation",
+  "(vorher) tun": "to do in advance",
+  "Abwesenheit": "absence",
+  "ziemlich": "quite",
+  "verhindern können": "can be prevented",
+  "Bahnhof": "station",
+  "und so weiter": "and so on",
+  "legen, stellen": "to put",
+  "Schließfach": "locker",
+  "(Partikel: und)": "(particle: and)",
+  "Nähe": "nearby",
+  "Minimarkt (Konbini)": "convenience store",
+  "Abholung": "pickup",
+  "Ort": "place",
+  "Methode": "method",
+  "es gibt, sein": "there is, to be",
+  "Tür": "door",
+  "vor; vorher": "before; in front",
+  "bekommen": "to receive",
+  "Prinzip": "mechanism",
+  "wählen": "to choose",
+  "Gesicht": "face",
+  "(顔を合わせる = sich begegnen)": "(顔を合わせる = to meet)",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "machen": "to make",
+  "bis": "until",
+  "ankommen": "to arrive",
+  "und": "and",
+  "sagen": "to say",
+  "Bequemlichkeit": "convenience",
+  "(da) sein": "to be (there)",
+  "gerade, eben": "precisely",
+  "bestehen": "to exist",
+  "Sache, Ding": "thing",
+  "Bildschirm": "screen",
+  "wenige Sekunden": "a few seconds",
+  "Mühe, Aufwand": "effort",
+  "darüberlegen; (Zeit, Geld) aufwenden": "to put over; to spend",
+  "stützen": "to support",
+  "ein Schritt": "one step",
+  "weil": "because",
+  "oder": "or"
+ },
+ "fragen": [
+  {
+   "frage": "What problem does the text describe?",
+   "erklaerung": "Sentence 2: repeat visits because recipients are out.",
+   "gruende": [
+    "It restates redelivery because people are out.",
+    "On the contrary, vans are everywhere.",
+    "Wrong items are not mentioned.",
+    "Collecting at a shop is a suggested remedy."
+   ]
+  },
+  {
+   "frage": "Which measure is NOT suggested?",
+   "erklaerung": "Sentences 5 to 7: set a time, lockers, drop-off at the door.",
+   "gruende": [
+    "Choosing a time is suggested.",
+    "Lockers are suggested.",
+    "Hiring more carriers is never suggested.",
+    "Leaving it at the door is suggested."
+   ]
+  },
+  {
+   "frage": "What does 'that system' refer to?",
+   "erklaerung": "Sentence 8: ordered goods arriving at home.",
+   "gruende": [
+    "No special boxes are discussed.",
+    "Those seconds are the contribution, not the system.",
+    "No new technology appears.",
+    "It means the convenience of home delivery."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentence 9: a small effort by users supports it.",
+   "gruende": [
+    "Online shopping itself is not criticised.",
+    "It restates the closing idea.",
+    "Prices are not mentioned.",
+    "No such demand is made."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "てこそ: only when / thanks to.",
+   "beispiel": "Travel is fun only when you are healthy."
+  },
+  "g2": {
+   "bedeutung": "に向けて: toward.",
+   "beispiel": "I study toward the exam."
+  }
+ },
+ "saetze": {
+  "0": "With more people shopping online, hardly a day goes by without seeing delivery vehicles around town.",
+  "1": "Meanwhile, it has become a problem that couriers must visit the same home repeatedly because no one is in.",
+  "4": "Specifying a convenient date and time when ordering should prevent many missed deliveries.",
+  "5": "Another option is to collect from a locker at a station or a nearby convenience store.",
+  "6": "Choosing to have it left at the door means no face-to-face contact.",
+  "7": "The convenience of having orders delivered to your door depends entirely on those who carry them.",
+  "8": "Spending a few seconds on the screen could be a first step toward supporting that system."
+ }
+}

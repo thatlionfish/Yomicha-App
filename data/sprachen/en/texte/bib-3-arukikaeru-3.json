@@ -1,0 +1,135 @@
+{
+ "titel": "Walking one stop",
+ "woerter": {
+  "ein (一駅分 = eine Station weit)": "one",
+  "Bahnhof": "station",
+  "Anteil": "portion",
+  "(Objekt)": "(object)",
+  "gehen, laufen": "to walk",
+  "Arbeit": "work",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "den ganzen Tag": "all day",
+  "Computer": "computer",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sitzen vor": "to face",
+  "und": "and",
+  "Körper": "body",
+  "bewegen": "to move",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "fast (alles)": "almost",
+  "nicht; es gibt nicht": "not; there is not",
+  "Bewegung, Sport": "exercise",
+  "(Zugehörigkeit)": "(of)",
+  "für, zum Zweck": "for, in order to",
+  "Sporthalle": "gym",
+  "an": "to",
+  "regelmäßig hingehen": "to attend",
+  "tat, machte": "did",
+  "auch": "also",
+  "es gibt, sein": "there is, to be",
+  "beschäftigt, hektisch": "busy",
+  "durchhalten": "to last",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Heimkehr": "return home",
+  "(Thema)": "(topic)",
+  "ein": "one",
+  "vor; vorher": "before; in front",
+  "Zug": "train",
+  "aussteigen": "to get off",
+  "Turnschuhe": "sneakers",
+  "Zuhause": "home",
+  "bis": "until",
+  "Zeit": "time",
+  "20 Minuten": "20 minutes",
+  "so sehr, dass": "to the extent that",
+  "lang": "long",
+  "werden": "to become",
+  "jedoch": "however",
+  "eigens": "specially",
+  "machen, kochen": "to make",
+  "nötig": "necessary",
+  "weil": "because",
+  "Zwang, Überlastung": "strain",
+  "während (gleichzeitig)": "while",
+  "Jahreszeit": "season",
+  "Blume": "flower",
+  "(Partikel: und)": "(particle: and)",
+  "neu": "new",
+  "Laden": "shop",
+  "finden": "to find",
+  "können": "can, to be able",
+  "nach einem Monat": "a month later",
+  "Treppe": "stairs",
+  "hinaufgehen": "to climb",
+  "nicht leicht müde": "not easily tired",
+  "schlimm, arg": "terrible",
+  "Regen": "rain",
+  "Tag": "day",
+  "aufhören": "to stop",
+  "gut": "good",
+  "beschließen": "to decide",
+  "denken": "to think",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why did going to the gym not last?",
+   "erklaerung": "Sentence 2: too busy.",
+   "gruende": [
+    "No move is mentioned.",
+    "It restates being busy.",
+    "No injury is mentioned.",
+    "Fees are not mentioned."
+   ]
+  },
+  {
+   "frage": "What did the writer start doing?",
+   "erklaerung": "Sentence 3: getting off one stop early and walking.",
+   "gruende": [
+    "Weekends are not mentioned.",
+    "Stairs only show the result.",
+    "It is walking on the way home.",
+    "It restates the early stop."
+   ]
+  },
+  {
+   "frage": "Why is this method not a strain?",
+   "erklaerung": "Sentence 5: no separate exercise time needed.",
+   "gruende": [
+    "The gym is no longer used.",
+    "It takes longer.",
+    "It restates needing no extra time.",
+    "Heavy rain days may be skipped."
+   ]
+  },
+  {
+   "frage": "What changed after a month?",
+   "erklaerung": "Sentence 7: less tired on stairs.",
+   "gruende": [
+    "It restates less fatigue on stairs.",
+    "Work hours are not mentioned.",
+    "Weather does not change.",
+    "Seats are not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ながら: while.",
+   "beispiel": "I think while walking."
+  },
+  "g2": {
+   "bedeutung": "にくい: hard to; less prone to.",
+   "beispiel": "This pen is hard to write with."
+  }
+ },
+ "saetze": {
+  "1": "I once tried going to a gym for exercise, but I was too busy to keep it up.",
+  "2": "So I decided to get off the train one station early on the way home and walk home in sneakers.",
+  "3": "It takes about twenty minutes longer.",
+  "4": "However, since there's no need to set aside special time for exercise, it's no strain.",
+  "6": "After a month, I no longer got tired so easily even when climbing stairs.",
+  "7": "I think it was also good that I decided it's fine to skip it on days of heavy rain."
+ }
+}

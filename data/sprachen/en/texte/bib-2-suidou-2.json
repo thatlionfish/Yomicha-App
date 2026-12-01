@@ -1,0 +1,120 @@
+{
+ "titel": "Notice: the water will be shut off",
+ "woerter": {
+  "Wasser": "water",
+  "stoppen, abgestellt sein": "to stop, to be shut off",
+  "Mitteilung": "notice",
+  "dieser": "this, that",
+  "Wohnhaus": "apartment building",
+  "wohnen": "to live",
+  "alle (höflich)": "everyone (polite)",
+  "an (Anrede)": "to (form of address)",
+  "Dezember": "December",
+  "der Fünfzehnte": "the fifteenth",
+  "Dienstag": "Tuesday",
+  "Wasserleitung": "water supply, water pipes",
+  "Rohr": "pipe",
+  "reparieren": "to repair",
+  "nachmittags": "in the afternoon",
+  "ein Uhr": "one o’clock",
+  "von, ab; nachdem": "from; after",
+  "drei Uhr": "three o’clock",
+  "bis": "until",
+  "herauskommen": "to come out",
+  "werden": "to become",
+  "Küche": "kitchen",
+  "nur": "only",
+  "nicht": "not",
+  "Bad": "bath",
+  "Toilette": "toilet",
+  "weil, da": "because, since",
+  "Achtung, Vorsicht": "attention, caution",
+  "bitte (…)": "please (…)",
+  "verwenden, brauchen": "to use, to need",
+  "im Laufe des Vormittags": "during the morning",
+  "Eimer": "bucket",
+  "hineinfüllen": "to fill in",
+  "(vorsorglich) tun": "to do (in advance)",
+  "wieder": "again",
+  "Anfang; はじめは = anfangs": "beginning; はじめは = at first",
+  "ein wenig": "a little",
+  "braun": "brown",
+  "(in かもしれない) vielleicht": "(in かもしれない) maybe",
+  "Zeit, Fall": "time, case",
+  "eine Weile": "for a while",
+  "herauslaufen lassen": "to let run out",
+  "verstehen": "to understand",
+  "Sache": "thing",
+  "Vermieter, Vermieterin": "landlord, landlady",
+  "fragen": "to ask"
+ },
+ "fragen": [
+  {
+   "frage": "When is there no water?",
+   "erklaerung": "Sentences 2 and 3: on 15 December from 1 to 3 p.m. – two hours.",
+   "gruende": [
+    "In the morning the water still runs – that is when you should fill containers.",
+    "From one to three in the afternoon is two hours.",
+    "It is only one day.",
+    "That Tuesday is a single date, not every week."
+   ]
+  },
+  {
+   "frage": "What should you do before the water is shut off?",
+   "erklaerung": "Sentence 5: fill a bucket in the morning with the water you will need.",
+   "gruende": [
+    "The bath is only mentioned because there is no water there either.",
+    "You only contact the landlord with questions.",
+    "Filling in water means preparing for later.",
+    "In the morning you can use the toilet as usual."
+   ]
+  },
+  {
+   "frage": "What do you do if the water is brown when it comes back?",
+   "erklaerung": "Sentence 7: let it run for a while first, then use it.",
+   "gruende": [
+    "You should not use it right away – let it run first.",
+    "Nowhere does it say to wait until the next day.",
+    "You only turn to the landlord with questions.",
+    "しばらく水を出してから means: let it run for a while."
+   ]
+  },
+  {
+   "frage": "How do you read 台所?",
+   "erklaerung": "台所 is read だいどころ (kitchen).",
+   "gruende": [
+    "台 = だい, 所 = どころ: だいどころ.",
+    "The first syllable is voiced: だい, not たい.",
+    "In this word ところ becomes voiced: どころ.",
+    "しょ is the on reading of 所; in 台所 it is どころ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ない-form without い + くなる: something is then no longer so.",
+   "beispiel": "Because of the rain the mountain could no longer be seen."
+  },
+  "g2": {
+   "bedeutung": "ご + noun + ください: polite request in notices.",
+   "beispiel": "Please use this one."
+  },
+  "g3": {
+   "bedeutung": "て-form + おく: to do something in advance.",
+   "beispiel": "I will book the hotel before the trip."
+  },
+  "g4": {
+   "bedeutung": "“maybe …”, “it may be that …”.",
+   "beispiel": "It may rain in the afternoon."
+  }
+ },
+ "saetze": {
+  "1": "On Tuesday, December 15th, the water pipes will be repaired.",
+  "2": "There will be no water from 1 to 3 p.m.",
+  "3": "Please note that water will be off not only in the kitchen but also in the bath and toilet.",
+  "4": "Please put the water you need into buckets in the morning.",
+  "5": "When the water comes back, it may be a little brown at first.",
+  "6": "In that case, let it run for a while before using it.",
+  "7": "If you have questions, please ask the landlord."
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Saat kena flu",
+ "woerter": {
+  "Erkältung": "masuk angin, flu",
+  "Tag": "hari",
+  "gestern": "kemarin",
+  "Morgen": "pagi",
+  "Kopf": "kepala",
+  "wehtun": "sakit",
+  "Fieber": "demam",
+  "haben, geben": "ada, mempunyai",
+  "deshalb": "karena itu",
+  "Schule": "sekolah",
+  "fehlen, sich ausruhen": "izin tidak masuk, beristirahat",
+  "Arztpraxis, Krankenhaus": "klinik, rumah sakit",
+  "gehen": "pergi",
+  "Lehrerin, Lehrer": "guru",
+  "E-Mail": "email",
+  "machen, schreiben": "melakukan, mengirim",
+  "Arzt, Ärztin": "dokter",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "Zuhause": "rumah (sendiri)",
+  "in Ruhe": "dengan santai",
+  "bitte (…)": "tolong (…)",
+  "sagen": "berkata",
+  "Medizin": "obat",
+  "Abend, Nacht": "malam",
+  "Essen, Mahlzeit": "makanan, masakan",
+  "essen": "makan",
+  "(Medizin) einnehmen": "minum (obat)",
+  "Mittag": "siang",
+  "(meine) Mutter": "ibu(ku)",
+  "Suppe": "sup",
+  "Fruchtgelee": "jeli buah",
+  "mitnehmen, tragen": "membawa",
+  "kommen": "datang",
+  "(für mich) tun": "(melakukan untukku)",
+  "viel": "banyak",
+  "schlafen": "tidur",
+  "heute": "hari ini",
+  "ziemlich, deutlich": "jauh, cukup",
+  "gesund, munter": "sehat, bersemangat",
+  "aber": "tetapi",
+  "noch": "masih",
+  "draußen": "di luar",
+  "hinausgehen": "keluar",
+  "wackelig, benommen": "pusing, sempoyongan",
+  "tun; sein": "melakukan; merasa"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa kemarin “aku” tidak masuk sekolah?",
+   "erklaerung": "Kalimat 1 dan 2: sakit kepala dan demam, jadi (それで) tidak masuk.",
+   "gruende": [
+    "Yang sakit “aku”, bukan ibu – ibu yang membawakan makanan.",
+    "Demam dan sakit kepala berarti badan tidak enak.",
+    "Sekolah tidak libur – “aku” yang izin dan mengirim email kepada guru.",
+    "“Aku” ke klinik sebagai pasien, bukan untuk bekerja."
+   ]
+  },
+  {
+   "frage": "Berapa kali sehari obatnya diminum?",
+   "erklaerung": "Kalimat 5: あさとよる – pagi dan malam, jadi dua kali.",
+   "gruende": [
+    "Satu kali kurang: yang disebut pagi dan malam.",
+    "Tidak disebut minum obat siang hari.",
+    "あさとよる berarti dua kali sehari.",
+    "Empat kali tidak ada dalam teks."
+   ]
+  },
+  {
+   "frage": "Bagaimana keadaan “aku” hari ini?",
+   "erklaerung": "Kalimat 7 dan 8: sudah jauh lebih baik, tetapi belum keluar rumah.",
+   "gruende": [
+    "Hari ini sudah jauh lebih sehat (だいぶげんき).",
+    "Hanya setengah benar: sudah membaik, tetapi belum ke sekolah – bahkan belum keluar.",
+    "“Aku” di rumah; ke klinik hanya untuk diperiksa.",
+    "“Membaik tetapi masih di rumah” merangkum げんきです dan まだ外へは出ません."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 外?",
+   "erklaerung": "外 di sini dibaca そと (luar).",
+   "gruende": [
+    "外 dibaca そと: luar.",
+    "うち berarti rumah atau dalam – kebalikannya.",
+    "なか adalah bacaan huruf 中.",
+    "まえ adalah bacaan huruf 前."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て: bisa juga menghubungkan alasan atau keadaan.",
+   "beispiel": "Kepala saya sakit, jadi saya tidur."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + くれる: seseorang melakukan sesuatu untuk saya.",
+   "beispiel": "Teman membantu saya."
+  },
+  "g3": {
+   "bedeutung": "Alasan + から: “karena …, jadi …”.",
+   "beispiel": "Karena panas, saya membuka jendela."
+  }
+ },
+ "saetze": {
+  "0": "Kemarin pagi saya pusing sempoyongan, sakit kepala, dan juga demam.",
+  "1": "Karena itu, saya tidak masuk sekolah dan pergi ke rumah sakit.",
+  "2": "Saya mengirim email kepada guru.",
+  "3": "Dokter berkata, “Ini masuk angin. Istirahatlah yang cukup di rumah.”",
+  "4": "Obatnya diminum pagi dan malam, setelah makan.",
+  "5": "Siang hari ibu membawakan sup dan jeli buah.",
+  "6": "Saya sudah banyak tidur, jadi hari ini jauh lebih sehat.",
+  "7": "Tetapi saya belum keluar rumah."
+ }
+}

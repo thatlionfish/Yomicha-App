@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-yasai-1",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Der Supermarkt am Dienstag",
+  "title": [
+    {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "スーパー", "g": "Supermarkt", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やすい", "g": "billig", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mein üblicher Supermarkt ist dienstags günstig."
+    },
+    {
+      "tokens": [
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十こ", "r": "じゅっこ", "ruby": [["十", "じゅっ"], ["こ", ""]], "g": "zehn (Stück)", "gr": "g1", "say": "じゅっこ"},
+        {"t": "で", "g": "(Preis) für", "gr": "g1"},
+        {"t": "百五十円", "r": "ひゃくごじゅうえん", "g": "150 Yen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Zehn Eier kosten 150 Yen."
+    },
+    {
+      "tokens": [
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "やすい", "g": "billig", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "バッグ", "g": "Tasche", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もって", "b": "もつ", "g": "halten, tragen", "j": 5},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "バナナ", "g": "Banane"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Heute habe ich Tomaten und Bananen gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よる", "g": "Abend", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カレー", "g": "Curry", "j": 5, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Heute Abend gibt es Curry."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おくりました", "b": "おくる", "g": "schicken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "食べたい", "r": "たべたい", "ruby": [["食", "た"], ["べたい", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜で",
+      "j": 5,
+      "de": "Menge + で + Preis: … zusammen für …",
+      "ex": "{三|みっ}つで{百円|ひゃくえん}です。",
+      "exDe": "Drei Stück kosten 100 Yen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にします",
+      "j": 5,
+      "de": "Nomen + にします: sich für etwas entscheiden.",
+      "ex": "コーヒーにします。",
+      "exDe": "Ich nehme Kaffee."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "スーパーがやすいのはいつですか。",
+      "qDe": "Wann ist es günstig?",
+      "options": ["{月曜日|げつようび}", "{火曜日|かようび}", "{日曜日|にちようび}", "毎日"],
+      "answer": 1,
+      "explain": "Satz 1: dienstags.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Montag steht nicht da.",
+          "ja": "{月曜日|げつようび}ではありません。",
+          "stellen": [[0, "火曜日"]]
+        },
+        {
+          "de": "Satz 1: 火曜日がやすい.",
+          "ja": "{火曜日|かようび}がやすいです。",
+          "stellen": [[0, "火曜日がやすいです"]]
+        },
+        {
+          "de": "Sonntag steht nicht da.",
+          "ja": "{日曜日|にちようび}ではありません。",
+          "stellen": [[0, "火曜日"]]
+        },
+        {
+          "de": "Nur dienstags.",
+          "ja": "毎日ではありません。",
+          "stellen": [[0, "火曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "たまご十こはいくらですか。",
+      "qDe": "Was kosten zehn Eier?",
+      "options": ["百円", "三百五十円", "百五十円", "千円"],
+      "answer": 2,
+      "explain": "Satz 2: 150 Yen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "100 steht nicht da.",
+          "ja": "百円ではありません。",
+          "stellen": [[1, "百五十円"]]
+        },
+        {
+          "de": "350 steht nicht da.",
+          "ja": "三百五十円ではありません。",
+          "stellen": [[1, "百五十円"]]
+        },
+        {
+          "de": "Satz 2: 百五十円.",
+          "ja": "百五十円です。",
+          "stellen": [[1, "百五十円"]]
+        },
+        {
+          "de": "1000 steht nicht da.",
+          "ja": "千円ではありません。",
+          "stellen": [[1, "百五十円"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今日のばんごはんは何ですか。",
+      "qDe": "Was gibt es heute Abend?",
+      "options": ["カレー", "バナナ", "トマトのスープ", "たまごやき"],
+      "answer": 0,
+      "explain": "Satz 6: Curry.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Satz 6: カレーにします.",
+          "ja": "カレーにします。",
+          "stellen": [[5, "カレーにします"]]
+        },
+        {
+          "de": "Bananen wurden nur gekauft.",
+          "ja": "バナナはかっただけです。",
+          "stellen": [[4, "バナナをかいました"]]
+        },
+        {
+          "de": "Eine Suppe kommt nicht vor.",
+          "ja": "スープはでてきません。",
+          "stellen": [[4, "トマト"]]
+        },
+        {
+          "de": "Ein Omelett kommt nicht vor.",
+          "ja": "たまごやきはでてきません。",
+          "stellen": [[1, "たまご"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「やすい」の{反対|はんたい}のことばはどれですか。",
+      "qDe": "Was ist das Gegenteil von „やすい“?",
+      "options": ["ひろい", "{新|あたら}しい", "{近|ちか}い", "高い"],
+      "answer": 3,
+      "explain": "やすい (billig) ↔ 高い (teuer).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "ひろい heißt weit.",
+          "ja": "ひろいは大きさです。",
+          "stellen": [[0, "やすい"]]
+        },
+        {
+          "de": "新しい heißt neu.",
+          "ja": "新しいは反対ではありません。",
+          "stellen": [[0, "やすい"]]
+        },
+        {
+          "de": "近い heißt nah.",
+          "ja": "近いはきょりの話です。",
+          "stellen": [[0, "やすい"]]
+        },
+        {
+          "de": "高い heißt hier teuer.",
+          "ja": "ねだんが高い、という意味です。",
+          "stellen": [[0, "やすい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

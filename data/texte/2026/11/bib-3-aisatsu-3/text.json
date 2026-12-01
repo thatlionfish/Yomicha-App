@@ -1,0 +1,345 @@
+{
+  "id": "bib-3-aisatsu-3",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Was ein Gruß anfangen kann",
+  "title": [
+    {"t": "あいさつ", "g": "Gruß"},
+    {"t": "から"},
+    {"t": "始まる", "r": "はじまる", "ruby": [["始", "はじ"], ["まる", ""]], "g": "beginnen", "j": 5},
+    {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "引っ越して", "r": "ひっこして", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["して", ""]], "b": "引っ越す", "g": "umziehen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "アパート", "g": "Mietwohnung, Wohnhaus", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "で"},
+        {"t": "会って", "r": "あって", "ruby": [["会", "あ"], ["って", ""]], "b": "会う", "g": "treffen", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "頭", "r": "あたま", "g": "Kopf", "j": 5},
+        {"t": "を"},
+        {"t": "下げる", "r": "さげる", "ruby": [["下", "さ"], ["げる", ""]], "g": "senken; 頭を下げる = nicken", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich gerade eingezogen war, habe ich nur den Kopf geneigt, wenn ich Leute aus demselben Haus im Aufzug traf."
+    },
+    {
+      "tokens": [
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "に"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "が"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "も"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "nicht kennen", "j": 5, "gr": "g1", "bg": "kennen, wissen"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g1"},
+        {"t": "、"},
+        {"t": "半年", "r": "はんとし", "g": "ein halbes Jahr"},
+        {"t": "が"},
+        {"t": "過ぎた", "r": "すぎた", "ruby": [["過", "す"], ["ぎた", ""]], "b": "過ぎる", "g": "vergehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ein halbes Jahr verging, ohne dass ich auch nur wusste, wer nebenan wohnt."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "思い切って", "r": "おもいきって", "ruby": [["思", "おも"], ["い", ""], ["切", "き"], ["って", ""]], "b": "思い切る", "g": "sich ein Herz fassen", "gr": "g2"},
+        {"t": "「"},
+        {"t": "おはようございます", "g": "Guten Morgen"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を"},
+        {"t": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "は"},
+        {"t": "にこにこ", "g": "strahlend, lächelnd", "j": 2},
+        {"t": "笑って", "r": "わらって", "ruby": [["笑", "わら"], ["って", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eines Morgens fasste ich mir ein Herz und sagte „Guten Morgen“, und die Frau von nebenan antwortete mit einem strahlenden Lächeln."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "nach und nach"},
+        {"t": "話すように", "r": "はなすように", "ruby": [["話", "はな"], ["すように", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "で"},
+        {"t": "留守", "r": "るす", "g": "nicht zu Hause", "j": 4},
+        {"t": "に"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "の"},
+        {"t": "水やり", "r": "みずやり", "ruby": [["水", "みず"], ["やり", ""]], "g": "Blumengießen"},
+        {"t": "を"},
+        {"t": "頼める", "r": "たのめる", "ruby": [["頼", "たの"], ["める", ""]], "g": "bitten können"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Seitdem kamen wir nach und nach ins Gespräch, und heute kann ich sie bitten, meine Blumen zu gießen, wenn ich verreist bin."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "natürlich", "j": 4},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と"},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief, eng", "j": 4},
+        {"t": "付き合う", "r": "つきあう", "ruby": [["付", "つ"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "umgehen mit", "j": 3},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "苦手", "r": "にがて", "g": "nicht liegen", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も"},
+        {"t": "いるだろう", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Natürlich gibt es sicher auch Menschen, denen enge Nachbarschaftskontakte nicht liegen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "あいさつ", "g": "Gruß"},
+        {"t": "を"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おけば", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "、"},
+        {"t": "台風", "r": "たいふう", "g": "Taifun", "j": 4},
+        {"t": "など"},
+        {"t": "で"},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Schwierigkeiten sein", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を"},
+        {"t": "かけやすく", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Trotzdem: Wenn man sich grüßt, fällt es leichter, einander anzusprechen, wenn man etwa bei einem Taifun in Not ist."
+    },
+    {
+      "tokens": [
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "一言", "r": "ひとこと", "g": "ein Wort", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "思っている", "r": "おもっている", "ruby": [["思", "おも"], ["っている", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g3"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung", "j": 5},
+        {"t": "を"},
+        {"t": "持っている", "r": "もっている", "ruby": [["持", "も"], ["っている", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein kurzes Wort hat eine größere Bedeutung, als man denkt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないまま",
+      "j": 3,
+      "de": "ない-Form + まま: ohne dass sich etwas ändert.",
+      "ex": "{名前|なまえ}を{聞|き}かないまま、{別|わか}れた。",
+      "exDe": "Wir trennten uns, ohne dass ich nach dem Namen gefragt hatte."
+    },
+    {
+      "id": "g2",
+      "pattern": "思い切って",
+      "j": 3,
+      "de": "思い切って + Verb: sich ein Herz fassen und …",
+      "ex": "{思|おも}い{切|き}って、{先生|せんせい}に{質問|しつもん}した。",
+      "exDe": "Ich fasste mir ein Herz und stellte der Lehrkraft eine Frage."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜以上に",
+      "j": 3,
+      "de": "Wörterbuchform/Nomen + 以上に: mehr als …",
+      "ex": "この{仕事|しごと}は{思|おも}っていた{以上|いじょう}に{大変|たいへん}だった。",
+      "exDe": "Diese Arbeit war anstrengender als gedacht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "引っ越したころの「わたし」の様子として、合うのはどれか。",
+      "qDe": "Wie war „ich“ kurz nach dem Umzug?",
+      "options": ["毎朝、となりの人と長く話していた", "近所の人のことをほとんど知らなかった", "花の世話を近所の人にお願いしていた", "人に会わないように、夜だけ出かけていた"],
+      "answer": 1,
+      "explain": "Sätze 1 und 2: nur nicken, nichts über die Nachbarn wissen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Damals wurde nur genickt.",
+          "ja": "そのころは話していません。",
+          "stellen": [[0, "頭を下げるだけだった"]]
+        },
+        {
+          "de": "Umschreibt となりにだれがいるのかも知らない.",
+          "ja": "となりの人も知りませんでした。",
+          "stellen": [[1, "だれがいるのかも知らないまま"]]
+        },
+        {
+          "de": "Das passiert erst heute.",
+          "ja": "それは今の話です。",
+          "stellen": [[3, "今では"]]
+        },
+        {
+          "de": "So etwas steht nicht da.",
+          "ja": "夜の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "となりの人と親しくなったきっかけは何か。",
+      "qDe": "Was brachte die beiden einander näher?",
+      "options": ["旅行のおみやげをわたしたこと", "台風のときに助けてもらったこと", "となりの人がパーティーによんでくれたこと", "{勇気|ゆうき}を出して、{自分|じぶん}から朝の言葉をかけたこと"],
+      "answer": 3,
+      "explain": "Satz 3: der eigene Gruß am Morgen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Ein Mitbringsel kommt nicht vor.",
+          "ja": "おみやげの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Taifun ist nur ein Beispiel.",
+          "ja": "台風は例です。",
+          "stellen": [[5, "台風などで困ったとき"]]
+        },
+        {
+          "de": "Eine Einladung steht nicht da.",
+          "ja": "パーティーは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 思い切って「おはようございます」と声をかける.",
+          "ja": "{自分|じぶん}から声をかけました。",
+          "stellen": [[2, "思い切って「おはようございます」と声をかける"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今の二人は、どんな関係か。",
+      "qDe": "Wie stehen die beiden heute zueinander?",
+      "options": ["出かけている間の花の世話をお願いできる", "会っても、頭を下げるだけだ", "毎週いっしょに旅行している", "同じ会社で働いている"],
+      "answer": 0,
+      "explain": "Satz 4: Blumengießen während der Abwesenheit.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 留守にするとき花の水やりを頼める.",
+          "ja": "花の水やりを頼めます。",
+          "stellen": [[3, "花の水やりを頼める"]]
+        },
+        {
+          "de": "Das war früher.",
+          "ja": "それは前の話です。",
+          "stellen": [[0, "頭を下げるだけだった"]]
+        },
+        {
+          "de": "Gemeinsam verreist wird nicht.",
+          "ja": "旅行はいっしょではありません。",
+          "stellen": [[3, "旅行で留守にするとき"]]
+        },
+        {
+          "de": "Arbeit kommt nicht vor.",
+          "ja": "仕事の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["だれとでも、深く付き合うべきだ", "近所付き合いが苦手な人は、あいさつもしなくていい", "あいさつは小さなことだが、人とつながる大きな力がある", "引っ越すときは、近所の人に手伝ってもらうとよい"],
+      "answer": 2,
+      "explain": "Satz 7: Ein kurzes Wort bedeutet mehr, als man denkt.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Enge Bekanntschaft wird nicht verlangt.",
+          "ja": "苦手な人もいると書いています。",
+          "stellen": [[4, "苦手な人もいるだろう"]]
+        },
+        {
+          "de": "Gerade der Gruß wird empfohlen.",
+          "ja": "あいさつはしたほうがいいです。",
+          "stellen": [[5, "あいさつをしておけば"]]
+        },
+        {
+          "de": "Umschreibt 短い一言は大きな意味を持つ.",
+          "ja": "{短|みじか}い言葉にも大きな意味があります。",
+          "stellen": [[6, "短い一言は、思っている以上に大きな意味を持っている"]]
+        },
+        {
+          "de": "Hilfe beim Umzug ist kein Thema.",
+          "ja": "引っ越しの手伝いの話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

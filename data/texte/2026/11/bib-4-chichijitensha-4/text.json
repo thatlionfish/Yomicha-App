@@ -1,0 +1,369 @@
+{
+  "id": "bib-4-chichijitensha-4",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Als ich Radfahren lernte",
+  "title": [
+    {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "乗れた", "r": "のれた", "ruby": [["乗", "の"], ["れた", ""]], "b": "乗れる", "g": "fahren können"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "乗れた", "r": "のれた", "ruby": [["乗", "の"], ["れた", ""]], "b": "乗れる", "g": "fahren können"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "はっきり", "g": "deutlich", "j": 4},
+        {"t": "覚えている", "r": "おぼえている", "ruby": [["覚", "おぼ"], ["えている", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "六歳", "r": "ろくさい", "g": "sechs Jahre alt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "広場", "r": "ひろば", "g": "freier Platz", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "連れて", "r": "つれて", "ruby": [["連", "つ"], ["れて", ""]], "b": "連れる", "g": "mitnehmen", "j": 4},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Frühling, als ich sechs war, nahm mich mein Vater jeden Sonntag auf einen Platz in der Nähe mit."
+    },
+    {
+      "tokens": [
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "後ろ", "r": "うしろ", "ruby": [["後", "うし"], ["ろ", ""]], "g": "hinten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持っている", "r": "もっている", "ruby": [["持", "も"], ["っている", ""]], "b": "持つ", "g": "festhalten", "j": 5, "gr": "g1"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "走れる", "r": "はしれる", "ruby": [["走", "はし"], ["れる", ""]], "g": "fahren können"},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "放される", "r": "はなされる", "ruby": [["放", "はな"], ["される", ""]], "b": "放す", "g": "loslassen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "倒れた", "r": "たおれた", "ruby": [["倒", "たお"], ["れた", ""]], "b": "倒れる", "g": "umfallen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Solange er hinten festhielt, konnte ich fahren, doch sobald er losließ, fiel ich sofort um."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "三週目", "r": "さんしゅうめ", "g": "dritte Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "ペダル", "g": "Pedal"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "こぎ", "b": "こぐ", "g": "treten (Pedal)"},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "「"},
+        {"t": "放さないで", "r": "はなさないで", "ruby": [["放", "はな"], ["さないで", ""]], "b": "放す", "g": "nicht freilassen", "j": 3, "gr": "g2", "bg": "loslassen, freilassen"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "An einem Tag in der dritten Woche trat ich wie immer in die Pedale und rief immer wieder: „Nicht loslassen!“"
+    },
+    {
+      "tokens": [
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ふり返る", "r": "ふりかえる", "ruby": [["ふり", ""], ["返", "かえ"], ["る", ""]], "g": "sich umdrehen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ふっていた", "b": "ふる", "g": "winken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als keine Antwort kam, drehte ich mich um, und mein Vater winkte weit hinten."
+    },
+    {
+      "tokens": [
+        {"t": "おどろいた", "b": "おどろく", "g": "erschrecken", "j": 4},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "転んだ", "r": "ころんだ", "ruby": [["転", "ころ"], ["んだ", ""]], "b": "転ぶ", "g": "hinfallen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "一人", "r": "ひとり", "g": "allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "走れた", "r": "はしれた", "ruby": [["走", "はし"], ["れた", ""]], "b": "走れる", "g": "fahren können"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "確かだった", "r": "たしかだった", "ruby": [["確", "たし"], ["かだった", ""]], "b": "確か", "g": "sicher", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Erschrocken stürzte ich, doch ich war tatsächlich allein bis dorthin gefahren."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支え", "r": "ささえ", "ruby": [["支", "ささ"], ["え", ""]], "b": "支える", "g": "stützen", "j": 3},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "放す", "r": "はなす", "ruby": [["放", "はな"], ["す", ""]], "g": "nicht freilassen", "j": 3},
+        {"t": "タイミング", "g": "Zeitpunkt", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "乗る", "r": "のる", "ruby": [["乗", "の"], ["る", ""]], "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Vielleicht ist es schwieriger, den Moment zum Loslassen zu wählen, als selbst zu fahren."
+    },
+    {
+      "tokens": [
+        {"t": "見守る", "r": "みまもる", "ruby": [["見守", "みまも"], ["る", ""]], "g": "behutsam zusehen"},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "勇気", "r": "ゆうき", "g": "Mut", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch wer zuschaut, braucht ein wenig Mut."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜間は",
+      "j": 3,
+      "de": "„solange …“.",
+      "ex": "{雨|あめ}が{降|ふ}っている{間|あいだ}は{出|で}かけない。",
+      "exDe": "Solange es regnet, gehe ich nicht los."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないで",
+      "j": 4,
+      "de": "„bitte nicht …“ (vertraut).",
+      "ex": "まだ{帰|かえ}らないで。",
+      "exDe": "Geh noch nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{練習|れんしゅう}のとき、父が手を放すとどうなったか。",
+      "qDe": "Was geschah beim Loslassen?",
+      "options": ["こわくて、自転車を降りた。", "すぐにたおれてしまった。", "父のほうへもどって行った。", "そのまま遠くまで走れた。"],
+      "answer": 1,
+      "explain": "Satz 3: sofort umgefallen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Absteigen kommt nicht vor.",
+          "ja": "降りる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Genau das steht da.",
+          "ja": "手を放すと、すぐにたおれました。",
+          "stellen": [[2, "手を放されるとすぐに倒れた"]]
+        },
+        {
+          "de": "Umgekehrt wird nicht.",
+          "ja": "もどる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das gelang erst in der dritten Woche.",
+          "ja": "それは三週目のことです。",
+          "stellen": [[5, "一人で走れた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{振|ふ}り{返|かえ}ったのは、なぜか。",
+      "qDe": "Warum drehte sich das Kind um?",
+      "options": ["広場に友だちが来たから。", "父が大きな声で呼んだから。", "後ろから車の音が聞こえたから。", "話しかけても、父が答えなかったから。"],
+      "answer": 3,
+      "explain": "Satz 5: Es kam keine Antwort.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Vater rief nicht.",
+          "ja": "父は遠くで手を{振|ふ}っていました。",
+          "stellen": [[4, "手をふっていた"]]
+        },
+        {
+          "de": "Autos kommen nicht vor.",
+          "ja": "車の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Keine Antwort“ ist der Grund.",
+          "ja": "返事がなかったからです。",
+          "stellen": [[4, "返事がないので"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「そこまで一人で走れたことは確かだった」とは、どういうことか。",
+      "qDe": "Was ist damit gemeint?",
+      "options": ["転びはしたが、支えなしで進めていた。", "転ばずに、最後まで上手に走った。", "父がずっと後ろを持っていてくれた。", "一人で広場まで来ることができた。"],
+      "answer": 0,
+      "explain": "Satz 6: gestürzt, aber bis dahin allein gefahren.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Sturz und Alleinfahrt sind beide richtig.",
+          "ja": "転びましたが、一人で走れました。",
+          "stellen": [[5, "転んだが、そこまで一人で走れた"]]
+        },
+        {
+          "de": "Das Kind stürzte.",
+          "ja": "最後は転びました。",
+          "stellen": [[5, "転んだ"]]
+        },
+        {
+          "de": "Der Vater war weit weg.",
+          "ja": "父は遠くにいました。",
+          "stellen": [[4, "ずっと遠くで"]]
+        },
+        {
+          "de": "Es geht ums Fahren, nicht um den Weg zum Platz.",
+          "ja": "自転車で走ったことです。",
+          "stellen": [[1, "連れて行ってくれた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が今、考えていることはどれか。",
+      "qDe": "Was denkt die Person heute?",
+      "options": ["乗る子どもだけが、{勇気|ゆうき}を出せばよいということ。", "子どもには、手を放さないのが一番だということ。", "見守る人にも、思い切る心がいるということ。", "自転車の{練習|れんしゅう}は、父親がするべきだということ。"],
+      "answer": 2,
+      "explain": "Sätze 8 und 9: Auch wer zusieht, braucht Mut.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das Gegenteil steht da.",
+          "ja": "見守る人にも{勇気|ゆうき}が必要です。",
+          "stellen": [[8, "見守る側にも"]]
+        },
+        {
+          "de": "Loslassen gehört dazu.",
+          "ja": "いつ放すかを考えています。",
+          "stellen": [[7, "手を放すタイミング"]]
+        },
+        {
+          "de": "„Auch Zusehende brauchen Mut“ ist umschrieben.",
+          "ja": "手を放すほうにも{勇気|ゆうき}が必要です。",
+          "stellen": [[8, "見守る側にも、小さな勇気が必要"]]
+        },
+        {
+          "de": "Das wird nicht gefordert.",
+          "ja": "父親でなければならない話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

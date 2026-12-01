@@ -1,0 +1,457 @@
+{
+  "id": "bib-6-shippai-6",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Ein Arbeitsplatz, an dem man über Fehler sprechen kann",
+  "title": [
+    {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "話せる", "r": "はなせる", "ruby": [["話", "はな"], ["せる", ""]], "g": "sprechen können"},
+    {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "進んで", "r": "すすんで", "ruby": [["進", "すす"], ["んで", ""]], "b": "進む", "g": "von sich aus", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "話したい", "r": "はなしたい", "ruby": [["話", "はな"], ["したい", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "者", "r": "もの", "g": "Person, Wesen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "いない", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wer bei der Arbeit einen Fehler gemacht hat, will ihn wohl kaum freiwillig anderen erzählen."
+    },
+    {
+      "tokens": [
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "能力", "r": "のうりょく", "g": "Fähigkeit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "見なされる", "r": "みなされる", "ruby": [["見", "み"], ["なされる", ""]], "b": "見なす", "g": "angesehen werden als", "j": 1},
+        {"t": "おそれ", "g": "Gefahr", "j": 1, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn man könnte gerügt werden oder als unfähig gelten."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "(ところが = doch)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "ミス", "g": "Fehler", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "表", "r": "おもて", "say": "おもて", "g": "(表に出る = ans Licht kommen)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出ない", "r": "でない", "ruby": [["出", "で"], ["ない", ""]], "b": "出る", "g": "(表に出ない = verborgen bleiben)", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "起こり", "r": "おこり", "ruby": [["起", "お"], ["こり", ""]], "b": "起こる", "g": "passieren", "j": 3},
+        {"t": "、"},
+        {"t": "やがて", "g": "schließlich", "j": 3},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "事故", "r": "じこ", "g": "Unfall", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つながりかねない", "b": "つながる", "g": "führen zu"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bleiben kleine Fehler jedoch verborgen, passiert dasselbe auch anderswo und kann schließlich zu einem großen Unfall führen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "社員", "r": "しゃいん", "g": "Mitarbeitende"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "責めない", "r": "せめない", "ruby": [["責", "せ"], ["めない", ""]], "b": "責める", "g": "nicht beschuldigen", "j": 3, "bg": "Vorwürfe machen"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "g": "Regel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "設けた", "r": "もうけた", "ruby": [["設", "もう"], ["けた", ""]], "b": "設ける", "g": "einrichten", "j": 1},
+        {"t": "ところ", "g": "(たところ = als)", "j": 5},
+        {"t": "、"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "件数", "r": "けんすう", "g": "Anzahl der Fälle"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als eine Firma die Regel einführte, Beschäftigte, die Fehler melden, nicht zu tadeln, stieg die Zahl der Meldungen plötzlich."
+    },
+    {
+      "tokens": [
+        {"t": "件数", "r": "けんすう", "g": "Anzahl der Fälle"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "なったように", "b": "なる", "g": "werden", "j": 5},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "逆", "r": "ぎゃく", "g": "Gegenteil", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Hört man von mehr Meldungen, meint man, die Lage am Arbeitsplatz habe sich verschlechtert, doch es ist umgekehrt."
+    },
+    {
+      "tokens": [
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "起きていた", "r": "おきていた", "ruby": [["起", "お"], ["きていた", ""]], "b": "起きる", "g": "passieren", "j": 5},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ようやく", "g": "endlich", "j": 2},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見えるように", "r": "みえるように", "ruby": [["見", "み"], ["えるように", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Probleme, die es schon vorher gab, wurden endlich sichtbar."
+    },
+    {
+      "tokens": [
+        {"t": "集まった", "r": "あつまった", "ruby": [["集", "あつ"], ["まった", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "データ", "g": "Daten", "j": 3},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "もと", "g": "ursprünglich", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手順", "r": "てじゅん", "g": "Ablauf", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見直した", "r": "みなおした", "ruby": [["見直", "みなお"], ["した", ""]], "b": "見直す", "g": "überdenken", "j": 2},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "、"},
+        {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
+        {"t": "事故", "r": "じこ", "g": "Unfall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "むしろ", "g": "vielmehr", "j": 3},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nachdem man die Abläufe anhand der gesammelten Daten überprüft hatte, sollen schwere Unfälle sogar abgenommen haben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もっとも", "g": "allerdings", "j": 4},
+        {"t": "、"},
+        {"t": "規則", "r": "きそく", "g": "Vorschrift", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "g": "aufstellen", "j": 1},
+        {"t": "さえ", "g": "sogar"},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "話すように", "r": "はなすように", "ruby": [["話", "はな"], ["すように", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Allerdings beginnen Menschen nicht schon deshalb zu reden, weil man Regeln aufstellt."
+    },
+    {
+      "tokens": [
+        {"t": "上", "r": "うえ", "g": "(上に立つ = führen)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立つ", "r": "たつ", "ruby": [["立", "た"], ["つ", ""]], "g": "stehen", "j": 5},
+        {"t": "者", "r": "もの", "g": "Person, Wesen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "語り", "r": "かたり", "ruby": [["語", "かた"], ["り", ""]], "b": "語る", "g": "erzählen", "j": 3},
+        {"t": "、"},
+        {"t": "他人", "r": "たにん", "g": "andere Menschen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen, hören", "j": 5, "gr": "g3"},
+        {"t": "こそ", "gr": "g3"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "口", "r": "くち", "g": "Mund; 口を開く = reden", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Erst wenn Vorgesetzte zuerst von eigenen Fehlern erzählen und anderen bis zum Ende zuhören, sind auch die Übrigen bereit, den Mund aufzumachen."
+    },
+    {
+      "tokens": [
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本人", "r": "ほんにん", "g": "die Person selbst", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "するべきで", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Sollte man Fehler nicht zum Lernstoff für den ganzen Betrieb machen statt zum Material für die Beurteilung Einzelner?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜おそれがある",
+      "j": 2,
+      "de": "„es besteht die Gefahr, dass“.",
+      "ex": "{大雨|おおあめ}のため、{川|かわ}があふれるおそれがある。",
+      "exDe": "Wegen des Starkregens droht der Fluss über die Ufer zu treten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜をもとに",
+      "j": 2,
+      "de": "„auf der Grundlage von“.",
+      "ex": "アンケートをもとに、メニューを{決|き}める。",
+      "exDe": "Die Speisekarte anhand der Umfrage festlegen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てこそ",
+      "j": 2,
+      "de": "„erst wenn …“.",
+      "ex": "{使|つか}ってこそ、{便利|べんり}さが{分|わ}かる。",
+      "exDe": "Erst beim Benutzen merkt man, wie praktisch es ist."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "人が{自分|じぶん}の失敗を話したがらないのは、なぜか。",
+      "qDe": "Warum sprechen Menschen ungern über eigene Fehler?",
+      "options": ["周りから悪く見られることを、心配するから。", "失敗の内容を、すぐに忘れてしまうから。", "報告の手続きが複雑で、時間がかかるから。", "同じ失敗は、二度と起こらないと考えるから。"],
+      "answer": 0,
+      "explain": "Satz 2: Angst vor Tadel und schlechtem Urteil.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das umschreibt Tadel und das Urteil, unfähig zu sein.",
+          "ja": "能力がないと思われるのがこわいからです。",
+          "stellen": [[1, "能力がないと見なされるおそれ"]]
+        },
+        {
+          "de": "Vergessen wird nicht genannt.",
+          "ja": "忘れる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über den Aufwand steht nichts da.",
+          "ja": "手続きの話は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 3 warnt vor Wiederholungen; das ist kein Motiv der Schweigenden.",
+          "ja": "それは理由として書かれていません。",
+          "stellen": [[2, "同じことが別の場所でも起こり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「実際はその逆である」とは、どういうことか。",
+      "qDe": "Was bedeutet „in Wirklichkeit ist es umgekehrt“?",
+      "options": ["報告は増えたが、実際に起きた問題は一つもない。", "社員の能力が下がったために、失敗が急に増えた。", "新しい決まりのせいで、かえって{事故|じこ}が多くなった。", "報告の増加は、見えなかった{事柄|ことがら}が表に出た{結果|けっか}で、悪化ではない。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Mehr Meldungen zeigen nur verborgene Probleme.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Probleme gab es durchaus, schon vorher.",
+          "ja": "問題は以前から起きていました。",
+          "stellen": [[5, "以前から起きていた問題"]]
+        },
+        {
+          "de": "Gestiegen ist die Zahl der Meldungen, nicht die der Fehler.",
+          "ja": "増えたのは報告の数です。",
+          "stellen": [[3, "報告の件数が急に増えた"]]
+        },
+        {
+          "de": "Satz 7: Schwere Unfälle wurden weniger.",
+          "ja": "重い{事故|じこ}は減りました。",
+          "stellen": [[6, "事故はむしろ減った"]]
+        },
+        {
+          "de": "Satz 6: Schon vorhandene Probleme sind sichtbar geworden.",
+          "ja": "前からの問題が見えるようになったのです。",
+          "stellen": [[5, "目に見えるようになった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "周りの人が口を開く気になるためには、何が必要だと述べられているか。",
+      "qDe": "Was ist nötig, damit die anderen zu sprechen beginnen?",
+      "options": ["失敗した社員を、皆の前できびしく注意すること。", "指導する立場の人が先に体験を話し、耳を傾けること。", "報告の件数に{応|おう}じて、社員に特別な手当を出すこと。", "規則の文章を、できるだけ細かく定めておくこと。"],
+      "answer": 1,
+      "explain": "Satz 9: Vorgesetzte erzählen zuerst selbst und hören zu.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das Gegenteil: Niemand soll beschuldigt werden.",
+          "ja": "社員を責めないことが大切です。",
+          "stellen": [[3, "責めない"]]
+        },
+        {
+          "de": "Das umschreibt Satz 9: oben beginnt und hört zu.",
+          "ja": "上の人がまず話して、よく聞くことです。",
+          "stellen": [[8, "上に立つ者がまず自分の失敗を語り"]]
+        },
+        {
+          "de": "Belohnungen kommen nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 8: Regeln allein genügen nicht.",
+          "ja": "規則を作るだけでは足りません。",
+          "stellen": [[7, "規則を作りさえすれば"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Ansicht des Verfassers?",
+      "options": ["{事故|じこ}を防ぐには、失敗した人の責任を明らかにするのが一番だ。", "失敗の報告が少なければ少ないほど、よい職場だと言える。", "失敗の情報は、個人を判定するためでなく、皆の{改善|かいぜん}に生かすべきだ。", "失敗は、本人が一人で反省して解決すればよいものだ。"],
+      "answer": 2,
+      "explain": "Satz 10: Fehler als Lernstoff für den ganzen Betrieb.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Der Verfasser will gerade keine Bewertung der Person.",
+          "ja": "本人を{評価|ひょうか}する材料にしないという考えです。",
+          "stellen": [[9, "本人を評価するための材料ではなく"]]
+        },
+        {
+          "de": "Wenige Meldungen können bedeuten, dass etwas verborgen bleibt.",
+          "ja": "報告が少ないと問題が{隠|かく}れます。",
+          "stellen": [[2, "表に出ないままになる"]]
+        },
+        {
+          "de": "Das umschreibt Satz 10.",
+          "ja": "失敗は会社全体の学びに使うべきだということです。",
+          "stellen": [[9, "職場全体が学ぶための材料"]]
+        },
+        {
+          "de": "Alle sollen daraus lernen.",
+          "ja": "皆で学ぶべきだと言っています。",
+          "stellen": [[9, "職場全体が学ぶ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

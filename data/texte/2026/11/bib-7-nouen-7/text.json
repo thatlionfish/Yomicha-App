@@ -1,0 +1,470 @@
+{
+  "id": "bib-7-nouen-7",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "infoblatt",
+  "stufe": 7,
+  "titleDe": "Infoblatt: städtische Mietgärten",
+  "title": [
+    {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+    {"t": "農園", "r": "のうえん", "g": "Garten (Anbaufläche)"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+    {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "づくり", "g": "Anbau, Herstellung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しみたい", "r": "たのしみたい", "ruby": [["楽", "たの"], ["しみたい", ""]], "b": "楽しむ", "g": "genießen"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+        {"t": "農園", "r": "のうえん", "g": "Garten (Anbaufläche)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "農園", "r": "のうえん", "g": "Garten (Anbaufläche)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "北町", "r": "きたまち", "g": "Kitamachi (Ortsteil)"},
+        {"t": "と", "g": "und"},
+        {"t": "南町", "r": "みなみまち", "g": "Minamimachi (Ortsteil)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二か所", "r": "にかしょ", "ruby": [["二", "に"], ["か", ""], ["所", "しょ"]], "g": "an zwei Orten"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あり", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "一", "r": "いっ", "say": "いっ", "g": "eins", "j": 5},
+        {"t": "区画", "r": "くかく", "g": "Parzelle", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "広さ", "r": "ひろさ", "ruby": [["広", "ひろ"], ["さ", ""]], "g": "Größe", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いずれ", "g": "beide", "j": 3, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "同じで", "r": "おなじで", "ruby": [["同", "おな"], ["じで", ""]], "b": "同じ", "g": "gleich", "j": 5},
+        {"t": "、"},
+        {"t": "長さ", "r": "ながさ", "ruby": [["長", "なが"], ["さ", ""]], "g": "Länge"},
+        {"t": "5メートル", "g": "5 Meter"},
+        {"t": "、"},
+        {"t": "幅", "r": "はば", "g": "Breite, Spanne", "j": 3},
+        {"t": "4メートル", "g": "4 Meter"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "北町", "r": "きたまち", "g": "Kitamachi (Ortsteil)"},
+        {"t": "農園", "r": "のうえん", "g": "Garten (Anbaufläche)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "貸し出し所", "r": "かしだししょ", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["し", ""], ["所", "しょ"]], "g": "Verleih"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Garten in Kitamachi hat Wasseranschluss und Geräteverleih, aber keinen Parkplatz."
+    },
+    {
+      "tokens": [
+        {"t": "南町", "r": "みなみまち", "g": "Minamimachi (Ortsteil)"},
+        {"t": "農園", "r": "のうえん", "g": "Garten (Anbaufläche)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "各自", "r": "かくじ", "g": "jeder selbst", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご用意", "r": "ごようい", "ruby": [["ご", ""], ["用意", "ようい"]], "g": "Bereitstellung"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In Minamimachi gibt es einen Parkplatz, Geräte bringen Sie jedoch selbst mit."
+    },
+    {
+      "tokens": [
+        {"t": "年間", "r": "ねんかん", "g": "jährlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用料", "r": "りようりょう", "g": "Nutzungsgebühr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "北", "r": "きた", "g": "Norden", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "八千円", "r": "はっせんえん", "g": "8000 Yen"},
+        {"t": "、"},
+        {"t": "南町", "r": "みなみまち", "g": "Minamimachi (Ortsteil)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "六千円", "r": "ろくせんえん", "g": "6000 Yen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Jahresgebühr beträgt in Kitamachi 8000 Yen, in Minamimachi 6000 Yen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "から", "g": "aus"},
+        {"t": "翌年", "r": "よくねん", "g": "das folgende Jahr"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "まで", "g": "bis"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "二回", "r": "にかい", "g": "zweimal"},
+        {"t": "まで", "g": "bis"},
+        {"t": "更新", "r": "こうしん", "g": "Verlängerung", "j": 1},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Nutzung läuft von April bis März des Folgejahres und kann auf Wunsch bis zu zweimal verlängert werden."
+    },
+    {
+      "tokens": [
+        {"t": "申し込める", "r": "もうしこめる", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["める", ""]], "g": "sich anmelden können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "市内", "r": "しない", "g": "im Stadtgebiet"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お住まい", "r": "おすまい", "ruby": [["お", ""], ["住", "す"], ["まい", ""]], "g": "wohnend (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "十八歳", "r": "じゅうはっさい", "say": "じゅうはっさい", "g": "18 Jahre"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一", "r": "いっ", "say": "いっ", "g": "eins", "j": 5},
+        {"t": "世帯", "r": "せたい", "g": "Haushalt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つき", "b": "つく", "g": "につき = pro", "j": 5},
+        {"t": "一", "r": "いっ", "say": "いっ", "g": "eins", "j": 5},
+        {"t": "区画", "r": "くかく", "g": "Parzelle", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "限ります", "r": "かぎります", "ruby": [["限", "かぎ"], ["ります", ""]], "b": "限る", "g": "(に限ります = beschränkt auf)", "j": 3, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Anmelden können sich Einwohner der Stadt ab 18 Jahren, eine Parzelle pro Haushalt."
+    },
+    {
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行う", "r": "おこなう", "ruby": [["行", "おこな"], ["う", ""]], "g": "durchführen", "j": 4},
+        {"t": "講習会", "r": "こうしゅうかい", "g": "Einführungskurs"},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer zum ersten Mal nutzt, muss am Kurs im März teilnehmen."
+    },
+    {
+      "tokens": [
+        {"t": "申し込み", "r": "もうしこみ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "はがき", "g": "Postkarte", "j": 5},
+        {"t": "か"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "受け付けます", "r": "うけつけます", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["けます", ""]], "b": "受け付ける", "g": "annehmen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Anmeldungen werden vom 10. Januar bis 5. Februar per Postkarte oder über die Website der Stadt angenommen."
+    },
+    {
+      "tokens": [
+        {"t": "希望者", "r": "きぼうしゃ", "g": "Interessenten"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "区画", "r": "くかく", "g": "Parzelle", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "超えた", "r": "こえた", "ruby": [["超", "こ"], ["えた", ""]], "b": "超える", "g": "übersteigen", "j": 3},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "くじ", "g": "Los", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決め", "r": "きめ", "ruby": [["決", "き"], ["め", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "、"},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二月末", "r": "にがつまつ", "g": "Ende Februar"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Gibt es mehr Interessierte als Parzellen, entscheidet das Los; das Ergebnis teilen wir Ende Februar mit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "農薬", "r": "のうやく", "g": "Pflanzenschutzmittel", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "区画", "r": "くかく", "g": "Parzelle", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "迷惑", "r": "めいわく", "g": "Unannehmlichkeit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ならないよう", "b": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "ご注意", "r": "ごちゅうい", "ruby": [["ご", ""], ["注意", "ちゅうい"]], "g": "Achtung, Vorsicht"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Wenn Sie Pflanzenschutzmittel verwenden, achten Sie darauf, die Nachbarparzellen nicht zu beeinträchtigen."
+    },
+    {
+      "tokens": [
+        {"t": "草", "r": "くさ", "g": "Gras, Unkraut", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "伸びた", "r": "のびた", "ruby": [["伸", "の"], ["びた", ""]], "b": "伸びる", "g": "wachsen", "j": 3},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "手入れ", "r": "ていれ", "ruby": [["手入", "てい"], ["れ", ""]], "g": "Pflege", "j": 2},
+        {"t": "されていない", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "区画", "r": "くかく", "g": "Parzelle", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り消す", "r": "とりけす", "ruby": [["取", "と"], ["り", ""], ["消", "け"], ["す", ""]], "g": "widerrufen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Bei Parzellen, die lange nicht gepflegt wurden und verkrautet sind, kann die Nutzung entzogen werden."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "いずれも",
+      "j": 2,
+      "de": "„beide / alle gleichermaßen“.",
+      "ex": "{二|ふた}つの{店|みせ}はいずれも{駅|えき}の{近|ちか}くにある。",
+      "exDe": "Beide Läden liegen in Bahnhofsnähe."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に限る",
+      "j": 2,
+      "de": "„beschränkt auf“.",
+      "ex": "{参加|さんか}は{会員|かいいん}に{限|かぎ}る。",
+      "exDe": "Teilnahme nur für Mitglieder."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ないよう",
+      "j": 2,
+      "de": "„damit nicht“.",
+      "ex": "{忘|わす}れないようメモする。",
+      "exDe": "Ich notiere es, um es nicht zu vergessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "車で通うことができ、道具も借りられる農園を探している人について、正しいものはどれか。",
+      "qDe": "Jemand will mit dem Auto kommen und Geräte leihen. Was stimmt?",
+      "options": ["北町農園を選べば、両方の望みがかなう。", "両方の望みを満たす農園は、どちらにもない。", "南町農園を選べば、両方の望みがかなう。", "どちらの農園を選んでも、両方の望みがかなう。"],
+      "answer": 1,
+      "explain": "Sätze 3 und 4: Norden hat Leihgeräte ohne Parkplatz, Süden umgekehrt.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Im Norden fehlt der Parkplatz.",
+          "ja": "北町には駐車場がありません。",
+          "stellen": [[2, "駐車場はありません"]]
+        },
+        {
+          "de": "Jeder Garten erfüllt nur eine der beiden Bedingungen.",
+          "ja": "一つの農園では両方そろいません。",
+          "stellen": [[2, "駐車場はありません"], [3, "道具は各自で"]]
+        },
+        {
+          "de": "Im Süden muss man Geräte mitbringen.",
+          "ja": "南町では道具を{自分|じぶん}で用意します。",
+          "stellen": [[3, "道具は各自でご用意"]]
+        },
+        {
+          "de": "Beide haben jeweils eine Lücke.",
+          "ja": "どちらにも足りないものがあります。",
+          "stellen": [[2, "駐車場はありません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "市内に住む二十歳の田中さんが初めて利用する場合、必ずしなければならないことは何か。",
+      "qDe": "Was muss Tanaka (20, wohnt in der Stadt) beim ersten Mal unbedingt tun?",
+      "options": ["三月に開かれる講習会に出席すること。", "家族の{分|ぶん}と合わせて、二区画を申し込むこと。", "一月十日より前に、はがきを市に送ること。", "利用料のほかに、道具の代金を支払うこと。"],
+      "answer": 0,
+      "explain": "Satz 8: am Kurs im März teilnehmen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Für Neue ist der Kurs Bedingung.",
+          "ja": "最初の人は講習会に出る必要があります。",
+          "stellen": [[7, "講習会への参加が条件"]]
+        },
+        {
+          "de": "Pro Haushalt gibt es nur eine Parzelle.",
+          "ja": "一世帯は一区画だけです。",
+          "stellen": [[6, "一区画に限ります"]]
+        },
+        {
+          "de": "Die Anmeldung beginnt erst am 10. Januar.",
+          "ja": "受け付けは一月十日からです。",
+          "stellen": [[8, "一月十日から"]]
+        },
+        {
+          "de": "Gerätekosten werden nicht verlangt.",
+          "ja": "道具の代金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "南町農園の一区画を、更新を二回して使い続けた場合、利用料は合わせていくらになるか。",
+      "qDe": "Was kostet eine Parzelle im Süden insgesamt bei zwei Verlängerungen?",
+      "options": ["六千円。", "一万二千円。", "二万四千円。", "一万八千円。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: drei Jahre zu je 6000 Yen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das ist nur ein Jahr.",
+          "ja": "一年{分|ぶん}だけの金額です。",
+          "stellen": [[4, "六千円"]]
+        },
+        {
+          "de": "Das wären nur zwei Jahre.",
+          "ja": "二年{分|ぶん}の金額です。",
+          "stellen": []
+        },
+        {
+          "de": "Mit den Preisen im Norden über drei Jahre wäre es so viel; gefragt ist der Süden.",
+          "ja": "北町の三年{分|ぶん}の金額です。",
+          "stellen": [[4, "北町が八千円"]]
+        },
+        {
+          "de": "Ein Jahr plus zwei Verlängerungen sind drei Jahre zu 6000 Yen.",
+          "ja": "三年{分|ぶん}で、六千円の三倍です。",
+          "stellen": [[4, "南町が六千円"], [5, "二回まで更新"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{案内|あんない}の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Infoblatt?",
+      "options": ["申し込みが多い場合は、早く申し込んだ人が選ばれる。", "農園では、農薬を使うことが一切認められていない。", "草の世話を長く{怠|おこた}ると、使えなくなる{可能性|かのうせい}がある。", "市の外に住んでいても、市内で働いていれば申し込める。"],
+      "answer": 2,
+      "explain": "Satz 12: Bei lange stehendem Unkraut kann die Nutzung entzogen werden.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Entschieden wird durch Los.",
+          "ja": "くじで決めます。",
+          "stellen": [[9, "くじで決め"]]
+        },
+        {
+          "de": "Pestizide sind mit Rücksicht erlaubt.",
+          "ja": "注意すれば使えます。",
+          "stellen": [[10, "農薬を使う場合は"]]
+        },
+        {
+          "de": "Das umschreibt Satz 12.",
+          "ja": "草をそのままにすると、利用が取り消されることがあります。",
+          "stellen": [[11, "利用を取り消すことがあります"]]
+        },
+        {
+          "de": "Nur Einwohner können sich anmelden.",
+          "ja": "申し込めるのは市内に住む人です。",
+          "stellen": [[6, "市内にお住まい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

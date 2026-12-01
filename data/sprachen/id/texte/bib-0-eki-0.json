@@ -1,0 +1,47 @@
+{
+ "titel": "Di stasiun",
+ "woerter": {
+  "Bahnhof": "stasiun",
+  "hier": "di sini",
+  "Mensch, Leute": "orang",
+  "viele": "banyak",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "ich": "aku",
+  "Fahrkarte": "karcis",
+  "kaufen": "membeli",
+  "billig": "murah",
+  "Bahnsteig": "peron",
+  "gehen, fahren": "pergi",
+  "Zug": "kereta",
+  "kommen": "datang",
+  "einsteigen, fahren mit": "naik (kendaraan)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang aku beli?",
+   "erklaerung": "Kalimat 3: わたしはきっぷをかいます – aku membeli karcis.",
+   "gruende": [
+    "Teksnya mengatakan persis ini: きっぷをかいます – aku membeli tiket.",
+    "Keretanya tidak dibeli – keretanya dinaiki (でんしゃにのります).",
+    "Peron (ホーム) adalah tempat yang dituju, bukan barang yang dibeli.",
+    "Stasiun adalah tempat kejadiannya, bukan barang yang dibeli."
+   ]
+  },
+  {
+   "frage": "Aku naik apa?",
+   "erklaerung": "Kalimat 7: でんしゃにのります – aku naik kereta.",
+   "gruende": [
+    "Bus tidak ada dalam teks.",
+    "Taksi tidak disebut – semuanya terjadi di stasiun.",
+    "Kereta datang, lalu aku naik: でんしゃにのります.",
+    "Kapal (ふね) tidak ada dalam cerita di stasiun ini."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Ini stasiun.",
+  "2": "Saya membeli tiket.",
+  "4": "Saya pergi ke peron.",
+  "6": "Saya naik kereta."
+ }
+}

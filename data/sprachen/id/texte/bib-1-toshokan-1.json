@@ -1,0 +1,102 @@
+{
+ "titel": "Pengumuman: Perpustakaan libur",
+ "woerter": {
+  "Bibliothek": "perpustakaan",
+  "Mitteilung": "pemberitahuan",
+  "von, ab": "dari, mulai",
+  "alle (Anrede)": "semuanya (sapaan)",
+  "an (Empfänger)": "kepada",
+  "Dezember": "Desember",
+  "der 29.": "tanggal 29",
+  "Januar": "Januari",
+  "der 3.": "tanggal 3",
+  "bis": "sampai",
+  "geschlossen": "tutup",
+  "Buch": "buku",
+  "der 28.": "tanggal 28",
+  "zurückgeben": "mengembalikan",
+  "bitte (…)": "tolong (…)",
+  "während; 休みの間 = während der Schließzeit": "selama; 休みの間 = selama tutup",
+  "Tür": "pintu",
+  "rechts": "kanan",
+  "sich befinden": "ada",
+  "Briefkasten, Rückgabekasten": "kotak pengembalian",
+  "hineinlegen, einwerfen": "memasukkan",
+  "der 4.": "tanggal 4",
+  "vormittags": "pagi (sebelum tengah hari)",
+  "zehn Uhr": "pukul sepuluh",
+  "nachmittags": "siang/sore hari",
+  "sechs Uhr": "pukul enam",
+  "geöffnet sein": "buka",
+  "neu": "baru",
+  "viele": "banyak",
+  "hereinkommen, neu dazukommen": "masuk, datang (barang baru)",
+  "Computer": "komputer",
+  "Raum, Zimmer": "ruangan",
+  "benutzen können": "bisa dipakai",
+  "bitte": "silakan",
+  "gut, freundlich": "baik, ramah",
+  "Bitte": "permohonan",
+  "machen, tun": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan perpustakaan tutup?",
+   "erklaerung": "Kalimat 2: 十二月二十九日から一月三日まで – dari 29 Desember sampai 3 Januari.",
+   "gruende": [
+    "Hari pertamanya salah: tanggal 28 masih buka, dan buku harus dikembalikan sebelum itu.",
+    "十二月二十九日から一月三日まで – persis rentang di pengumuman.",
+    "Hari terakhirnya salah: tanggal 4 Januari perpustakaan sudah buka lagi.",
+    "Mulai 4 Januari perpustakaan buka – kebalikan dari libur."
+   ]
+  },
+  {
+   "frage": "Bagaimana mengembalikan buku selama perpustakaan tutup?",
+   "erklaerung": "Kalimat 4: ドアの右にあるポストに本を入れてください – masukkan ke kotak pengembalian di sebelah kanan pintu.",
+   "gruende": [
+    "ドアの右にあるポストに本を入れてください – masukkan buku ke kotak di samping pintu.",
+    "Tidak disebut bahwa buku disimpan di rumah – buku dimasukkan ke kotak.",
+    "Loket tidak disebut; selama libur perpustakaan tutup.",
+    "Buku tidak perlu dibawa ke stasiun."
+   ]
+  },
+  {
+   "frage": "Apa yang bisa dipakai mulai 4 Januari?",
+   "erklaerung": "Kalimat 7: パソコンのへやも、一月四日からつかえます.",
+   "gruende": [
+    "パソコンのへやも、一月四日からつかえます – ruang komputer bisa dipakai mulai hari itu.",
+    "Kotak pengembalian dipakai selama libur, bukan mulai 4 Januari.",
+    "Bioskop tidak ada dalam pengumuman.",
+    "Kafe tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 図書館?",
+   "erklaerung": "図書館 dibaca としょかん (perpustakaan).",
+   "gruende": [
+    "図 = と, 書 = しょ, 館 = かん: としょかん.",
+    "Di sini 書 dibaca pendek: しょ, bukan しょう.",
+    "Dalam kata ini 図 dibaca と, bukan ず (ず seperti dalam 地図 ちず).",
+    "よ ditulis kecil: しょ satu ketukan, しよ jadi dua."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "“dari … sampai …” (waktu atau tempat).",
+   "beispiel": "Aku bekerja dari Senin sampai Jumat."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + ください: permintaan sopan.",
+   "beispiel": "Silakan duduk di sini."
+  }
+ },
+ "saetze": {
+  "0": "Pengumuman dari perpustakaan untuk semua.",
+  "1": "Perpustakaan tutup dari 29 Desember sampai 3 Januari.",
+  "2": "Harap kembalikan buku paling lambat 28 Desember.",
+  "3": "Selama tutup, harap masukkan buku ke kotak di sebelah kanan pintu.",
+  "4": "Mulai 4 Januari, buka dari pukul 10 pagi sampai 6 sore.",
+  "6": "Ruang komputer juga bisa digunakan mulai 4 Januari."
+ }
+}

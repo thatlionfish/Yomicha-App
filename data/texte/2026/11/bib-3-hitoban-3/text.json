@@ -1,0 +1,361 @@
+{
+  "id": "bib-3-hitoban-3",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Vor dem Kauf eine Nacht warten",
+  "title": [
+    {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+    {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+    {"t": "に"},
+    {"t": "ひと", "g": "ein (vor Zählwörtern); Mensch", "j": 5},
+    {"t": "晩", "r": "ばん", "g": "Abend, Nacht", "j": 5},
+    {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "を"},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "いらない", "b": "いる", "g": "unnötig", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "まで"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit ich online einkaufe, kaufe ich häufiger sogar Dinge, die ich nicht brauche."
+    },
+    {
+      "tokens": [
+        {"t": "アプリ", "g": "App"},
+        {"t": "を"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "と"},
+        {"t": "「", "gr": "g1"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5, "gr": "g1"},
+        {"t": "だけ", "gr": "g1"},
+        {"t": "」", "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5, "gr": "g1"},
+        {"t": "が"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "、"},
+        {"t": "急いで", "r": "いそいで", "ruby": [["急", "いそ"], ["いで", ""]], "b": "急ぐ", "g": "sich beeilen", "j": 4},
+        {"t": "決めなければ", "r": "きめなければ", "ruby": [["決", "き"], ["めなければ", ""]], "b": "決める", "g": "entscheiden", "j": 4},
+        {"t": "と"},
+        {"t": "思わせる", "r": "おもわせる", "ruby": [["思", "おも"], ["わせる", ""]], "b": "思う", "g": "denken lassen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Öffnet man die App, erscheinen Worte wie „nur heute“ und geben einem das Gefühl, sich schnell entscheiden zu müssen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "見つけて", "r": "みつけて", "ruby": [["見", "み"], ["つけて", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "も"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "せず", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ひと", "g": "ein (vor Zählwörtern); Mensch", "j": 5},
+        {"t": "晩", "r": "ばん", "g": "Abend, Nacht", "j": 5},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb bestelle ich nicht sofort, wenn ich etwas Schönes finde, sondern warte eine Nacht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "あんなに", "b": "あんな", "g": "so sehr", "j": 4},
+        {"t": "ほしかった", "b": "ほしい", "g": "haben wollen", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が"},
+        {"t": "消えている", "r": "きえている", "ruby": [["消", "き"], ["えている", ""]], "b": "消える", "g": "verschwinden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am nächsten Morgen ist der große Wunsch gar nicht selten verschwunden."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だけ"},
+        {"t": "を"},
+        {"t": "買うように", "r": "かうように", "ruby": [["買", "か"], ["うように", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "したら", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が"},
+        {"t": "あふれなく", "b": "あふれる", "g": "überquellen", "j": 2},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seit ich nur noch das kaufe, was ich dann immer noch nötig finde, quillt mein Zimmer nicht mehr über."
+    },
+    {
+      "tokens": [
+        {"t": "たしかに", "b": "たしか", "g": "zwar, gewiss", "j": 3},
+        {"t": "、"},
+        {"t": "待っている", "r": "まっている", "ruby": [["待", "ま"], ["っている", ""]], "b": "待つ", "g": "warten", "j": 5},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に"},
+        {"t": "売り切れて", "r": "うりきれて", "ruby": [["売", "う"], ["り", ""], ["切", "き"], ["れて", ""]], "b": "売り切れる", "g": "ausverkauft sein", "j": 2},
+        {"t": "、"},
+        {"t": "くやしい", "g": "ärgerlich", "j": 3},
+        {"t": "思い", "r": "おもい", "ruby": [["思", "おも"], ["い", ""]], "g": "Gefühl", "j": 5},
+        {"t": "を"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zugegeben, es kam auch vor, dass etwas während des Wartens ausverkauft war und ich mich geärgert habe."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ような", "b": "よう", "g": "wie", "j": 4},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "は"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5, "gr": "g2"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5, "gr": "g2"},
+        {"t": "くる", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "もの", "g": "Ding; ものだ = so ist das nun einmal", "j": 5, "gr": "g2"},
+        {"t": "だ", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5, "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "を"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "より"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "もの", "g": "Ding; ものだ = so ist das nun einmal", "j": 5},
+        {"t": "を"},
+        {"t": "守って", "r": "まもって", "ruby": [["守", "まも"], ["って", ""]], "b": "守る", "g": "schützen", "j": 3},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich glaube, die Zeit, in der man überlegt, ob man etwas wirklich will, schützt etwas Wichtigeres als Geld."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜といった",
+      "j": 3,
+      "de": "Beispiele + といった + Nomen: … wie etwa …",
+      "ex": "「{無料|むりょう}」といった{言葉|ことば}に{弱|よわ}い。",
+      "exDe": "Bei Wörtern wie „gratis“ werde ich schwach."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ものだ",
+      "j": 3,
+      "de": "Wörterbuchform + ものだ: so ist es üblicherweise.",
+      "ex": "{子|こ}どもはすぐに{大|おお}きくなるものだ。",
+      "exDe": "Kinder werden eben schnell groß."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かどうか",
+      "j": 4,
+      "de": "Satz + かどうか: ob … oder nicht.",
+      "ex": "{行|い}けるかどうか、まだ{分|わ}からない。",
+      "exDe": "Ob ich gehen kann, weiß ich noch nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}に、急いで決めなければと思わせるのは何か。",
+      "qDe": "Was drängt zur schnellen Entscheidung?",
+      "options": ["アプリに出る、今を逃すと{損|そん}だと感じさせる表現", "店の人がする長い説明", "友だちからの強いすすめ", "商品の高いねだん"],
+      "answer": 0,
+      "explain": "Satz 2: Wörter wie „nur heute“.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Umschreibt 「今日だけ」といった言葉.",
+          "ja": "「今日だけ」という言葉です。",
+          "stellen": [[1, "「今日だけ」といった言葉"]]
+        },
+        {
+          "de": "Es geht um die App, nicht um Personal.",
+          "ja": "店の人は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Preis wird nicht genannt.",
+          "ja": "ねだんの話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ひと晩待つと、どんなことがよく起こるか。",
+      "qDe": "Was passiert oft nach einer Nacht?",
+      "options": ["商品のねだんが安くなっている", "もっと高い物がほしくなっている", "買いたいという思いがなくなっている", "注文したことを忘れている"],
+      "answer": 2,
+      "explain": "Satz 4: Der Wunsch ist oft weg.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Zum Preis steht nichts da.",
+          "ja": "ねだんは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Wunsch wird nicht größer.",
+          "ja": "ほしい気持ちはへります。",
+          "stellen": [[3, "気持ちが消えている"]]
+        },
+        {
+          "de": "Umschreibt ほしかった気持ちが消えている.",
+          "ja": "ほしい気持ちが消えます。",
+          "stellen": [[3, "あんなにほしかった気持ちが消えている"]]
+        },
+        {
+          "de": "Bestellt wurde noch gar nicht.",
+          "ja": "まだ注文していません。",
+          "stellen": [[2, "すぐには注文せず"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "くやしい思いをしたのは、なぜか。",
+      "qDe": "Warum gab es auch Ärger?",
+      "options": ["同じ物を二つ買ってしまったから", "考えているうちに、ほしい物がなくなったから", "注文した物がこわれていたから", "ひと晩待たずに買ってしまったから"],
+      "answer": 1,
+      "explain": "Satz 6: in der Wartezeit ausverkauft.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Doppelkäufe kommen nicht vor.",
+          "ja": "二つ買った話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 待っている間に売り切れて.",
+          "ja": "待っている間に売り切れたからです。",
+          "stellen": [[5, "待っている間に売り切れて"]]
+        },
+        {
+          "de": "Defekte Ware kommt nicht vor.",
+          "ja": "こわれた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es ging gerade ums Warten.",
+          "ja": "待ったから起こりました。",
+          "stellen": [[5, "待っている間に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["安いときは、すぐに買うべきだ", "インターネットでは、買い物をしないほうがいい", "部屋を広くするには、物を全部すてるのがいい", "すぐに買わずに考えることで、{金額|きんがく}では表せないものも大事にできる"],
+      "answer": 3,
+      "explain": "Satz 8: Nachdenken schützt etwas Wichtigeres als Geld.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Der Text rät zum Warten.",
+          "ja": "ひと晩待つのがいいと言っています。",
+          "stellen": [[2, "ひと晩待つ"]]
+        },
+        {
+          "de": "Online kaufen wird nicht verboten.",
+          "ja": "やめるとは書いてありません。",
+          "stellen": [[0, "インターネットで買い物をする"]]
+        },
+        {
+          "de": "Vom Wegwerfen aller Dinge ist nicht die Rede.",
+          "ja": "すてる話ではありません。",
+          "stellen": [[4, "物があふれなくなった"]]
+        },
+        {
+          "de": "Umschreibt お金より大切なものを守る.",
+          "ja": "考える時間は大切なものを守ります。",
+          "stellen": [[7, "お金より大切なものを守ってくれる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

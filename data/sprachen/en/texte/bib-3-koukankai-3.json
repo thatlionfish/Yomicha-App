@@ -1,0 +1,120 @@
+{
+ "titel": "Notice: book swap",
+ "woerter": {
+  "Buch": "book",
+  "Tausch": "exchange",
+  "Treffen": "event",
+  "Mitteilung": "notice",
+  "Bürger": "citizens",
+  "Zentrum": "centre",
+  "lesen": "to read",
+  "enden, fertig sein": "to finish",
+  "tun, machen": "to do",
+  "veranstalten": "to hold",
+  "Datum und Uhrzeit": "date and time",
+  "nächster Monat": "next month",
+  "zweite(s) Mal": "second",
+  "Samstag": "Saturday",
+  "Vormittag": "a.m.",
+  "zehn Uhr": "ten o'clock",
+  "Nachmittag": "p.m.",
+  "zwei Uhr": "two o'clock",
+  "Ort": "place",
+  "Erdgeschoss": "ground floor",
+  "Eingangshalle": "lobby",
+  "Teilnahme": "participation",
+  "Person (höflich)": "person (polite)",
+  "持ってくる = mitbringen": "持ってくる = to bring",
+  "kommen": "to come",
+  "Anmeldung": "reservation",
+  "Karte": "card",
+  "entgegennehmen": "to receive",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "ein Buch": "one book",
+  "につき = pro": "につき = per",
+  "eine (Karte)": "one (card)",
+  "Ausgabe (bescheiden)": "handing over",
+  "Veranstaltungsraum": "venue",
+  "beliebig, Lieblings-": "any one you like",
+  "können": "can, to be able",
+  "Mitbringen": "bringing in",
+  "pro Person": "per person",
+  "zehn (Bücher)": "ten (books)",
+  "Zeitschriften": "magazines",
+  "Notizen im Buch": "writing in a book",
+  "es gibt, sein": "there is, to be",
+  "annehmen": "to accept",
+  "übrig bleiben": "to be left",
+  "Nähe": "nearby",
+  "Grundschule": "primary school",
+  "Geschenk": "gift",
+  "nötig": "necessary"
+ },
+ "fragen": [
+  {
+   "frage": "What happens if you bring three books?",
+   "erklaerung": "Sentences 5 and 6: three cards, three books.",
+   "gruende": [
+    "One card per book.",
+    "Ten is the maximum number of books.",
+    "It restates one card per book.",
+    "It is a swap, not a sale."
+   ]
+  },
+  {
+   "frage": "Which item is accepted?",
+   "erklaerung": "Sentence 8: no magazines or written-in books.",
+   "gruende": [
+    "A clean, read book is fine.",
+    "Magazines are refused.",
+    "Written-in books are refused.",
+    "More than ten is not allowed."
+   ]
+  },
+  {
+   "frage": "What happens to leftover books?",
+   "erklaerung": "Sentence 9: donated to primary schools.",
+   "gruende": [
+    "They are not returned.",
+    "They are not sold.",
+    "They are not stored.",
+    "It restates donating to local primary schools."
+   ]
+  },
+  {
+   "frage": "Which statement agrees with the text?",
+   "erklaerung": "Sentence 10: no reservation needed.",
+   "gruende": [
+    "Only the second Saturday is given.",
+    "It restates that no reservation is needed.",
+    "It is the ground-floor lobby.",
+    "Schools only receive leftovers."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Quantity + につき: per …",
+   "beispiel": "Up to two per person."
+  },
+  "g2": {
+   "bedeutung": "Quantity + まで: up to …",
+   "beispiel": "Use is limited to one hour."
+  },
+  "g3": {
+   "bedeutung": "お + stem + します: humble form.",
+   "beispiel": "I'll carry your luggage."
+  }
+ },
+ "saetze": {
+  "0": "The Civic Center will hold an exchange event for books you've finished reading.",
+  "1": "It runs from 10 a.m. to 2 p.m. on the second Saturday of next month.",
+  "2": "The venue is the first-floor lobby.",
+  "4": "We'll give you one card per book.",
+  "5": "Each card can be exchanged for any one book at the venue.",
+  "6": "Each person may bring up to ten books.",
+  "7": "Magazines and books with writing in them are not accepted.",
+  "8": "Leftover books will be donated to a nearby elementary school.",
+  "9": "No reservation is necessary."
+ }
+}

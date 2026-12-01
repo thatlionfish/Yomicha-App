@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-hirugohan-1",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Die Mittagspause",
+  "title": [
+    {"t": "昼休み", "r": "ひるやすみ", "ruby": [["昼休", "ひるやす"], ["み", ""]], "g": "Mittagspause", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "昼休み", "r": "ひるやすみ", "ruby": [["昼休", "ひるやす"], ["み", ""]], "g": "Mittagspause", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十二時半", "r": "じゅうにじはん", "g": "halb eins"},
+        {"t": "から", "g": "aus"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Die Mittagspause an der Schule beginnt um halb eins."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich esse oft mit Freunden draußen."
+    },
+    {
+      "tokens": [
+        {"t": "ベンチ", "g": "Bank", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すわって", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "、"},
+        {"t": "サンドイッチ", "g": "Sandwich", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "食べた", "r": "たべた", "ruby": [["食", "た"], ["べた", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読みます", "r": "よみます", "ruby": [["読", "よ"], ["みます", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Nach dem Essen lese ich ein wenig."
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "わるい", "g": "schlecht", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "きょうしつ", "g": "Klassenzimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "An Tagen mit schlechtem Wetter bin ich im Klassenzimmer."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "半", "r": "はん", "g": "halb", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "たのしい", "g": "schön", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜た後",
+      "j": 5,
+      "de": "Verb (た-Form) + 後(で): nachdem …",
+      "ex": "{食|た}べた{後|あと}で、{歩|ある}きます。",
+      "exDe": "Nach dem Essen gehe ich spazieren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のは・のも",
+      "j": 4,
+      "de": "Verb + の: macht aus dem Satz ein Nomen („das …“).",
+      "ex": "{歌|うた}うのは{楽|たの}しいです。",
+      "exDe": "Singen macht Spaß."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{昼休|ひるやす}みは何時からですか。",
+      "qDe": "Ab wann ist Pause?",
+      "options": ["十二時半", "十二時", "一時半", "十一時半"],
+      "answer": 0,
+      "explain": "Satz 1: ab halb eins.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Richtig: ab halb eins.",
+          "ja": "十二時半からです。",
+          "stellen": [[0, "十二時半"]]
+        },
+        {
+          "de": "Punkt zwölf steht nicht da.",
+          "ja": "半があります。",
+          "stellen": []
+        },
+        {
+          "de": "Dann beginnt wieder der Unterricht.",
+          "ja": "一時半はじゅぎょうです。",
+          "stellen": []
+        },
+        {
+          "de": "Elf Uhr dreißig steht nicht da.",
+          "ja": "十一時ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "食べた後、何をしますか。",
+      "qDe": "Was folgt nach dem Essen?",
+      "options": ["さんぽ", "そうじ", "読書", "ゲーム"],
+      "answer": 2,
+      "explain": "Satz 4: ein wenig lesen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Spazieren kommt nicht vor.",
+          "ja": "さんぽは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Putzen kommt nicht vor.",
+          "ja": "そうじはしません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ein wenig lesen.",
+          "ja": "本を読みます。",
+          "stellen": [[3, "本を読みます"]]
+        },
+        {
+          "de": "Spiele kommen nicht vor.",
+          "ja": "ゲームはありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "天気がわるい日はどこにいますか。",
+      "qDe": "Wo ist man bei schlechtem Wetter?",
+      "options": ["外のベンチ", "きょうしつの中", "としょかん", "{家|いえ}"],
+      "answer": 1,
+      "explain": "Satz 5: im Klassenzimmer.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Bank ist für gute Tage.",
+          "ja": "ベンチは外です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: im Klassenzimmer.",
+          "ja": "きょうしつです。",
+          "stellen": [[4, "きょうしつにいます"]]
+        },
+        {
+          "de": "Eine Bibliothek kommt nicht vor.",
+          "ja": "としょかんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nach Hause geht man nicht.",
+          "ja": "{帰|かえ}りません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「外」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 外?",
+      "options": ["なか", "うえ", "まえ", "そと"],
+      "answer": 3,
+      "explain": "外 liest man そと.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "なか schreibt man 中.",
+          "ja": "なかは中です。",
+          "stellen": []
+        },
+        {
+          "de": "うえ schreibt man 上.",
+          "ja": "うえは上です。",
+          "stellen": []
+        },
+        {
+          "de": "まえ schreibt man 前.",
+          "ja": "まえは前です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 外 liest man そと.",
+          "ja": "外（そと）です。",
+          "stellen": [[1, "外"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

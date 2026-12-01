@@ -1,0 +1,58 @@
+{
+  "id": "bib-0-gakki-0",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Musikgeschäft",
+  "title": [
+    {"t": "がっき", "g": "Musikinstrument", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "みせ", "b": "みせる", "g": "Laden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ピアノ", "g": "Klavier", "j": 4},
+        {"t": "、"},
+        {"t": "ギター", "g": "Gitarre", "j": 5},
+        {"t": "、"},
+        {"t": "バイオリン", "g": "Geige", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ドラム", "g": "Schlagzeug"},
+        {"t": "、"},
+        {"t": "フルート", "g": "Flöte"},
+        {"t": "、"},
+        {"t": "ハーモニカ", "g": "Mundharmonika"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "レッスン", "g": "Unterricht", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ケース", "g": "Behälter, Hülle", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

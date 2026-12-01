@@ -1,0 +1,99 @@
+{
+ "titel": "Pengumuman: Kolam renang dibuka",
+ "woerter": {
+  "Schwimmbad, Freibad": "kolam renang",
+  "Mitteilung, Bekanntmachung": "pemberitahuan",
+  "alle (Anrede)": "semuanya (sapaan)",
+  "guten Tag": "halo, selamat siang",
+  "Juli": "Juli",
+  "der Erste (Datum)": "tanggal satu",
+  "ab, von": "mulai, dari",
+  "beginnen": "mulai",
+  "Zeit; Öffnungszeit": "waktu; jam buka",
+  "vormittags": "pagi (sebelum tengah hari)",
+  "neun Uhr": "pukul sembilan",
+  "nachmittags": "siang/sore hari",
+  "fünf Uhr": "pukul lima",
+  "bis": "sampai",
+  "Mittwoch": "hari Rabu",
+  "geschlossen, Ruhetag": "libur, tutup",
+  "Kind": "anak-anak",
+  "Erwachsene": "orang dewasa",
+  "zusammen; いっしょに = zusammen": "bersama; いっしょに = bersama-sama",
+  "kommen": "datang",
+  "bitte (…)": "tolong (…)",
+  "Handtuch": "handuk",
+  "Mütze, Hut": "topi",
+  "vergessen": "lupa",
+  "draußen": "di luar",
+  "lang": "lama, panjang",
+  "sein, sich aufhalten": "berada",
+  "wenn, als": "kalau, saat",
+  "Wasser": "air",
+  "trinken": "minum",
+  "viele, zahlreich": "banyak",
+  "(Satzende, freundlich) nicht wahr": "(akhir kalimat, ramah) ya"
+ },
+ "fragen": [
+  {
+   "frage": "Mulai kapan kolam renang buka?",
+   "erklaerung": "Kalimat 2: 七月一日から – mulai 1 Juli.",
+   "gruende": [
+    "Bulannya salah: mulai bulan Juli (七月), bukan Juni.",
+    "七月一日から – mulai tanggal 1 Juli.",
+    "Tanggalnya salah: tanggal satu (ついたち), bukan tujuh (なのか).",
+    "Pada bulan Agustus kolamnya sudah lama buka."
+   ]
+  },
+  {
+   "frage": "Hari apa kolam renang tutup?",
+   "erklaerung": "Kalimat 4: 水曜日は休みです – tutup setiap Rabu.",
+   "gruende": [
+    "Hari Senin tidak disebut dalam pengumuman.",
+    "Selasa tidak ada – hari liburnya Rabu.",
+    "水曜日は休みです – libur setiap Rabu.",
+    "Minggu tidak disebut sebagai hari libur."
+   ]
+  },
+  {
+   "frage": "Anak-anak harus datang dengan siapa?",
+   "erklaerung": "Kalimat 5: 子どもは大人といっしょに来てください – bersama orang dewasa.",
+   "gruende": [
+    "Anak tidak boleh datang sendiri – harus bersama orang dewasa.",
+    "Teman saja tidak cukup: 大人 berarti orang dewasa.",
+    "子どもは大人といっしょに来てください – anak datang bersama orang dewasa.",
+    "Guru tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 午前?",
+   "erklaerung": "午前 dibaca ごぜん (pagi, sebelum tengah hari).",
+   "gruende": [
+    "午 = ご, 前 = ぜん: ごぜん (pagi, a.m.).",
+    "午 dibaca pendek: ご, bukan ごう.",
+    "Suku pertama bersuara: ご, bukan こ.",
+    "Di sini 前 dibaca ぜん, bukan せん."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + ください: permintaan sopan “tolong …”.",
+   "beispiel": "Tolong tulis nama Anda di sini."
+  },
+  "g2": {
+   "bedeutung": "Bentuk ない + でください: “tolong jangan …”.",
+   "beispiel": "Tolong jangan memotret di sini."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + ましょう: “ayo …”, usulan yang ramah.",
+   "beispiel": "Ayo pergi bersama."
+  }
+ },
+ "saetze": {
+  "1": "Kolam renang dibuka mulai 1 Juli.",
+  "2": "Jam buka dari pukul 9 pagi sampai 5 sore.",
+  "3": "Hari Rabu tutup.",
+  "4": "Anak-anak harap datang bersama orang dewasa."
+ }
+}

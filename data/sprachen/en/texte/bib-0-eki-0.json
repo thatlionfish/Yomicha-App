@@ -1,0 +1,47 @@
+{
+ "titel": "At the station",
+ "woerter": {
+  "Bahnhof": "station",
+  "hier": "here",
+  "Mensch, Leute": "person, people",
+  "viele": "many",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "ich": "I",
+  "Fahrkarte": "ticket",
+  "kaufen": "to buy",
+  "billig": "cheap",
+  "Bahnsteig": "platform",
+  "gehen, fahren": "to go",
+  "Zug": "train",
+  "kommen": "to come",
+  "einsteigen, fahren mit": "to get on, to ride"
+ },
+ "fragen": [
+  {
+   "frage": "What do I buy?",
+   "erklaerung": "Sentence 3: わたしはきっぷをかいます – I buy a ticket.",
+   "gruende": [
+    "The text says exactly this: きっぷをかいます – I buy a ticket.",
+    "Nobody buys the train – you get on it (でんしゃにのります).",
+    "The platform (ホーム) is where you go, not something you buy.",
+    "The station is where everything happens, not the thing being bought."
+   ]
+  },
+  {
+   "frage": "What do I ride?",
+   "erklaerung": "Sentence 7: でんしゃにのります – I get on the train.",
+   "gruende": [
+    "There is no bus in the text.",
+    "No taxi is mentioned – everything happens at the station.",
+    "The train arrives and I get on: でんしゃにのります.",
+    "There is no boat (ふね) at this station."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "This is the station.",
+  "2": "I buy a ticket.",
+  "4": "I go to the platform.",
+  "6": "I get on the train."
+ }
+}

@@ -1,0 +1,430 @@
+{
+  "id": "bib-6-kawagishi-6",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Wie schützt man ein Flussufer?",
+  "title": [
+    {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "岸", "r": "きし", "g": "Ufer", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "どう", "g": "wie", "j": 5},
+    {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こうずい", "g": "Hochwasser", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "防ぐ", "r": "ふせぐ", "ruby": [["防", "ふせ"], ["ぐ", ""]], "g": "verhindern", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "コンクリート", "g": "Beton", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "壁", "r": "かべ", "g": "Mauer", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "固められた", "r": "かためられた", "ruby": [["固", "かた"], ["められた", ""]], "b": "固める", "g": "befestigen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele Flüsse wurden einst zum Hochwasserschutz mit Betonwänden befestigt."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "速く", "r": "はやく", "ruby": [["速", "はや"], ["く", ""]], "b": "速い", "g": "schnell", "j": 5},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "流す", "r": "ながす", "ruby": [["流", "なが"], ["す", ""]], "g": "laufen lassen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "おいて", "b": "おく", "g": "(vorsorglich) tun", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "成果", "r": "せいか", "g": "Ergebnis", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "上げた", "r": "あげた", "ruby": [["上", "あ"], ["げた", ""]], "b": "上げる", "g": "erheben", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言える", "r": "いえる", "ruby": [["言", "い"], ["える", ""]], "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Gemessen am Ziel, das Wasser rasch ins Meer zu leiten, war das ein großer Erfolg."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "水辺", "r": "みずべ", "g": "Ufer, Wassernähe"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "植物", "r": "しょくぶつ", "g": "Pflanze", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "消え", "r": "きえ", "ruby": [["消", "き"], ["え", ""]], "b": "消える", "g": "verschwinden", "j": 5},
+        {"t": "、"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "身", "r": "み", "g": "(身に付く = sich aneignen)", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "寄せる", "r": "よせる", "ruby": [["寄", "よ"], ["せる", ""]], "g": "(身を寄せる = Zuflucht suchen)", "j": 3},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "失われて", "r": "うしなわれて", "ruby": [["失", "うしな"], ["われて", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "いった", "b": "いく", "g": "sagen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Andererseits verschwanden die Uferpflanzen, und auch die Rückzugsorte der Fische gingen verloren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "近年", "r": "きんねん", "g": "in den letzten Jahren"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "保ち", "r": "たもち", "ruby": [["保", "たも"], ["ち", ""]], "b": "保つ", "g": "beibehalten", "j": 1},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "環境", "r": "かんきょう", "g": "Umwelt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り戻そう", "r": "とりもどそう", "ruby": [["取", "と"], ["り", ""], ["戻", "もど"], ["そう", ""]], "b": "取り戻す", "g": "zurückgewinnen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "行われている", "r": "おこなわれている", "ruby": [["行", "おこな"], ["われている", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In jüngerer Zeit gibt es Bauarbeiten, die die Sicherheit wahren und zugleich die natürliche Umgebung zurückholen sollen."
+    },
+    {
+      "tokens": [
+        {"t": "石", "r": "いし", "g": "Stein", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "組んで", "r": "くんで", "ruby": [["組", "く"], ["んで", ""]], "b": "組む", "g": "zusammensetzen", "j": 3},
+        {"t": "すき間", "r": "すきま", "ruby": [["すき", ""], ["間", "ま"]], "g": "Lücke", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残し", "r": "のこし", "ruby": [["残", "のこ"], ["し", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "岸", "r": "きし", "g": "Ufer", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "傾き", "r": "かたむき", "ruby": [["傾", "かたむ"], ["き", ""]], "g": "Neigung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ゆるやかに", "b": "ゆるやか", "g": "sanft", "j": 1},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "生やし", "r": "はやし", "ruby": [["生", "は"], ["やし", ""]], "b": "生やす", "g": "wachsen lassen", "j": 3},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Etwa indem man Steine so schichtet, dass Lücken bleiben, oder das Ufer abflacht und bewachsen lässt."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "数年後", "r": "すうねんご", "g": "einige Jahre später"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "トンボ", "g": "Libelle"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "戻り", "r": "もどり", "ruby": [["戻", "もど"], ["り", ""]], "b": "戻る", "g": "zurückkehren", "j": 4},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "水辺", "r": "みずべ", "g": "Ufer, Wassernähe"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "遊ぶ", "r": "あそぶ", "ruby": [["遊", "あそ"], ["ぶ", ""]], "g": "zu Besuch kommen", "j": 5},
+        {"t": "姿", "r": "すがた", "g": "Gestalt, Aufzug", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "見られるように", "r": "みられるように", "ruby": [["見", "み"], ["られるように", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "通用", "r": "つうよう", "g": "Gültigkeit", "j": 2, "gr": "g2"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Allerdings passt nicht dieselbe Methode für jeden Ort."
+    },
+    {
+      "tokens": [
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "速い", "r": "はやい", "ruby": [["速", "はや"], ["い", ""]], "g": "schnell", "j": 5},
+        {"t": "所", "r": "ところ", "g": "Ort, Stelle", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "住宅", "r": "じゅうたく", "g": "Wohnhaus", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "岸", "r": "きし", "g": "Ufer", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "所", "r": "ところ", "g": "Ort, Stelle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "構造", "r": "こうぞう", "g": "Bauweise", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wo die Strömung stark ist oder Häuser direkt am Ufer stehen, sind robuste Bauwerke unverzichtbar."
+    },
+    {
+      "tokens": [
+        {"t": "地形", "r": "ちけい", "g": "Gelände", "j": 1},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "過去", "r": "かこ", "g": "Vergangenheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "被害", "r": "ひがい", "g": "Schaden", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べた", "r": "しらべた", "ruby": [["調", "しら"], ["べた", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "場所ごと", "r": "ばしょごと", "ruby": [["場所", "ばしょ"], ["ごと", ""]], "g": "Ort"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "組み合わせ", "r": "くみあわせ", "ruby": [["組", "く"], ["み", ""], ["合", "あ"], ["わせ", ""]], "g": "Kombination", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Man muss Gelände und frühere Schäden untersuchen und dann für jede Stelle eine Kombination erwägen."
+    },
+    {
+      "tokens": [
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "か", "g": "oder"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "両立", "r": "りょうりつ", "g": "Vereinbarkeit", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探る", "r": "さぐる", "ruby": [["探", "さぐ"], ["る", ""]], "g": "ertasten, suchen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "求められている", "r": "もとめられている", "ruby": [["求", "もと"], ["められている", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Gefordert ist also nicht Sicherheit oder Natur, sondern die Suche nach einem Weg, beides zu vereinen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜においては",
+      "j": 2,
+      "de": "förmlich „in Bezug auf, bei“.",
+      "ex": "この{分野|ぶんや}においては、{彼|かれ}が{一番|いちばん}だ。",
+      "exDe": "Auf diesem Gebiet ist er der Beste."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜わけではない",
+      "j": 2,
+      "de": "„nicht (grundsätzlich)“.",
+      "ex": "{全部|ぜんぶ}が{正|ただ}しいわけではない。",
+      "exDe": "Nicht alles ist richtig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "コンクリートの{壁|かべ}によって失われたものは何か。",
+      "qDe": "Was ging durch die Betonmauern verloren?",
+      "options": ["川の水を、海へ速く流す力。", "{洪水|こうずい}を防ぐための、地域の仕組み。", "岸辺の草木や、魚が{隠|かく}れられる場所。", "川の近くに住宅を建てる土地。"],
+      "answer": 2,
+      "explain": "Satz 3: Uferpflanzen und Verstecke der Fische.",
+      "evidence": [0, 2],
+      "why": [
+        {
+          "de": "Gerade das wurde erreicht.",
+          "ja": "速く流すことはできました。",
+          "stellen": [[1, "大きな成果を上げた"]]
+        },
+        {
+          "de": "Der Hochwasserschutz wurde gestärkt.",
+          "ja": "{洪水|こうずい}を防ぐためのものです。",
+          "stellen": [[0, "こうずいを防ぐため"]]
+        },
+        {
+          "de": "Das umschreibt Pflanzen und Rückzugsorte.",
+          "ja": "植物と魚の場所が失われました。",
+          "stellen": [[2, "水辺の植物が消え"]]
+        },
+        {
+          "de": "Bauland ist kein Thema.",
+          "ja": "土地の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "近年の工事の方法として、述べられているのはどれか。",
+      "qDe": "Welche neue Bauweise wird genannt?",
+      "options": ["{傾斜|けいしゃ}をなだらかにして、植物が育つようにする。", "{壁|かべ}をさらに高くして、川を見えなくする。", "川の水をすべて、地下の管に流し込む。", "魚を別の川に移してから、岸を固める。"],
+      "answer": 0,
+      "explain": "Satz 5: Steine mit Lücken, sanfte bewachsene Böschung.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt sanfte Böschung mit Gras.",
+          "ja": "岸をゆるやかにして草を生やします。",
+          "stellen": [[4, "傾きをゆるやかにして草を生やしたり"]]
+        },
+        {
+          "de": "Höhere Mauern werden nicht genannt.",
+          "ja": "{壁|かべ}を高くする話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Verrohrung kommt nicht vor.",
+          "ja": "地下に流す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umsiedeln von Fischen kommt nicht vor.",
+          "ja": "魚を移す話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "同じ方法がすべての場所に使えないのは、なぜか。",
+      "qDe": "Warum passt nicht überall dieselbe Methode?",
+      "options": ["石や草の値段が、地域ごとに大きく違うから。", "住民の全員が、工事に反対しているから。", "魚の種類が少ない川では、工事が禁止されているから。", "水の勢いや家との近さで、必要な強さが変わるから。"],
+      "answer": 3,
+      "explain": "Satz 8: Bei starker Strömung oder nahen Häusern braucht es feste Bauten.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Preise spielen keine Rolle.",
+          "ja": "値段の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Widerstand wird nicht erwähnt.",
+          "ja": "反対の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Strömung und Nähe der Häuser.",
+          "ja": "流れや住宅の場所で、強さが必要だからです。",
+          "stellen": [[7, "流れの速い所や"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["自然を守るためには、安全はある程度あきらめるべきだ。", "場所の{条件|じょうけん}に合わせ、安全と{環境|かんきょう}を両方成り立たせたい。", "{洪水|こうずい}の{対策|たいさく}には、コンクリート以外は使えない。", "昔の川の形に、すべて戻すことが{唯一|ゆいいつ}の答えだ。"],
+      "answer": 1,
+      "explain": "Sätze 9 und 10: je nach Ort Sicherheit und Natur verbinden.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Auf Sicherheit zu verzichten wird nicht verlangt.",
+          "ja": "安全も大切です。",
+          "stellen": [[9, "どちらか一方ではなく"]]
+        },
+        {
+          "de": "Das umschreibt die Vereinbarkeit je nach Ort.",
+          "ja": "場所ごとに両立を考えます。",
+          "stellen": [[9, "両立の道を探る"]]
+        },
+        {
+          "de": "Andere Methoden werden gerade beschrieben.",
+          "ja": "石や草の方法もあります。",
+          "stellen": [[4, "方法である"]]
+        },
+        {
+          "de": "Eine vollständige Rückkehr wird nicht gefordert.",
+          "ja": "全部戻すとは言っていません。",
+          "stellen": [[6, "同じやり方が通用するわけではない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

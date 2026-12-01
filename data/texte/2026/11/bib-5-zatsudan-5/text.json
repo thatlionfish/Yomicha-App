@@ -1,0 +1,421 @@
+{
+  "id": "bib-5-zatsudan-5",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Homeoffice und Plaudern",
+  "title": [
+    {"t": "在宅勤務", "r": "ざいたくきんむ", "g": "Homeoffice"},
+    {"t": "と", "g": "und"},
+    {"t": "雑談", "r": "ざつだん", "g": "Plauderei", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "自宅", "r": "じたく", "g": "eigene Wohnung", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "在宅勤務", "r": "ざいたくきんむ", "g": "Homeoffice"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がり", "r": "ひろがり", "ruby": [["広", "ひろ"], ["がり", ""]], "b": "広がる", "g": "sich verbreiten", "j": 3},
+        {"t": "、"},
+        {"t": "通勤", "r": "つうきん", "g": "Arbeitsweg", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "喜ぶ", "r": "よろこぶ", "ruby": [["喜", "よろこ"], ["ぶ", ""]], "g": "sich freuen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Das Arbeiten von zu Hause hat sich verbreitet, und viele freuen sich, dass die Last des Pendelns kleiner ist."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "満員", "r": "まんいん", "g": "voll besetzt", "j": 2},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "乗らず", "r": "のらず", "ruby": [["乗", "の"], ["らず", ""]], "b": "乗る", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "始まり", "r": "はじまり", "ruby": [["始", "はじ"], ["まり", ""]], "g": "Beginn", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ずいぶん", "g": "deutlich", "j": 4},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Allein nicht mehr in den überfüllten Morgenzug zu müssen, hat den Tagesbeginn deutlich erleichtert."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g1"},
+        {"t": "反面", "r": "はんめん", "g": "andererseits", "gr": "g1"},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仲間", "r": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "合わせる", "r": "あわせる", "ruby": [["合", "あ"], ["わせる", ""]], "g": "(顔を合わせる = sich sehen)", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "減り", "r": "へり", "ruby": [["減", "へ"], ["り", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "、"},
+        {"t": "仕事上", "r": "しごとじょう", "g": "beruflich"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "しにくく", "b": "する", "g": "tun, machen"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Andererseits habe ich das Gefühl, dass man Kollegen seltener sieht und kleine berufliche Fragen schwerer klären kann."
+    },
+    {
+      "tokens": [
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いれば", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "隣", "r": "となり", "g": "nebenan", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "解決", "r": "かいけつ", "g": "Lösung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通す", "r": "とおす", "ruby": [["通", "とお"], ["す", ""]], "g": "durch … hindurch", "j": 3},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "わざわざ", "g": "eigens", "j": 1},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "連絡", "r": "れんらく", "g": "Kontakt", "j": 4},
+        {"t": "しなければ", "b": "する", "g": "(しなければならない = tun müssen)", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "(しなければならない = tun müssen)", "j": 5, "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Was im Büro mit einer Frage an den Nachbarplatz gelöst wäre, verlangt über den Bildschirm, eigens eine Zeit zu vereinbaren und sich zu melden."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "休み時間", "r": "やすみじかん", "ruby": [["休", "やす"], ["み", ""], ["時間", "じかん"]], "g": "Pause"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "何", "r": "なん", "g": "(何でもない = beiläufig)", "j": 5},
+        {"t": "でも", "g": "(何でもない = beiläufig)", "j": 5},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によって = durch)", "j": 5},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "企画", "r": "きかく", "g": "Projekt, Idee", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生まれる", "r": "うまれる", "ruby": [["生", "う"], ["まれる", ""]], "g": "entstehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "珍しくなかった", "r": "めずらしくなかった", "ruby": [["珍", "めずら"], ["しくなかった", ""]], "b": "珍しい", "g": "selten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Außerdem entstanden früher nicht selten neue Vorhaben aus beiläufigen Pausengesprächen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一見", "r": "いっけん", "g": "auf den ersten Blick", "j": 1},
+        {"t": "むだ", "g": "Verschwendung", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "おしゃべり", "g": "Geplauder", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "互い", "r": "たがい", "ruby": [["互", "たが"], ["い", ""]], "g": "gegenseitig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "役割", "r": "やくわり", "g": "Aufgabe, Rolle", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Scheinbar nutzloses Plaudern hatte die Aufgabe, Informationen auszutauschen und voneinander zu erfahren, wie es geht."
+    },
+    {
+      "tokens": [
+        {"t": "在宅勤務", "r": "ざいたくきんむ", "g": "Homeoffice"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "ので", "g": "weil", "gr": "g3"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "用件", "r": "ようけん", "g": "Anliegen", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "チーム", "g": "Team", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あるだろう", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer beim Homeoffice bleibt, muss wohl im Team bewusst Räume für Gespräche ohne Anliegen schaffen."
+    },
+    {
+      "tokens": [
+        {"t": "例えば", "r": "たとえば", "ruby": [["例", "たと"], ["えば", ""]], "g": "zum Beispiel", "j": 4},
+        {"t": "、"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "オンライン", "g": "online", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "設ける", "r": "もうける", "ruby": [["設", "もう"], ["ける", ""]], "g": "einrichten", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案", "r": "あん", "g": "Einfall, Vorschlag", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ein Vorschlag wäre zum Beispiel, einmal pro Woche eine Online-Zeit ohne Arbeitsthemen einzurichten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜反面",
+      "j": 2,
+      "de": "„einerseits …, andererseits“ – die Kehrseite.",
+      "ex": "{便利|べんり}な{反面|はんめん}、お{金|かね}がかかる。",
+      "exDe": "Es ist praktisch, kostet aber andererseits Geld."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜となると",
+      "j": 2,
+      "de": "„wenn es darum geht, dass …“, „sobald es … ist“.",
+      "ex": "{一人|ひとり}で{行|い}くとなると、{少|すこ}し{不安|ふあん}だ。",
+      "exDe": "Wenn ich allein gehen soll, bin ich etwas unsicher."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜のであれば",
+      "j": 2,
+      "de": "„wenn (tatsächlich) …, dann“.",
+      "ex": "{参加|さんか}するのであれば、{早|はや}く{申|もう}し{込|こ}んだほうがいい。",
+      "exDe": "Wenn du teilnehmen willst, melde dich besser früh an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "筆者が在宅勤務のよい点として{挙|あ}げているのは何か。",
+      "qDe": "Welchen Vorteil des Homeoffice nennt der Verfasser?",
+      "options": ["職場の仲間に、相談しやすくなったこと。", "混んだ車両で通う苦労がなくなったこと。", "一日に働く時間が、短くなったこと。", "新しい{企画|きかく}が、生まれやすくなったこと。"],
+      "answer": 1,
+      "explain": "Satz 3: keine überfüllten Züge mehr am Morgen.",
+      "evidence": [0, 2],
+      "why": [
+        {
+          "de": "Satz 4: Das Fragen ist schwerer geworden.",
+          "ja": "相談はしにくくなりました。",
+          "stellen": [[3, "相談がしにくくなった"]]
+        },
+        {
+          "de": "Das umschreibt „nicht mehr in den vollen Zug steigen müssen“.",
+          "ja": "満員電車で通わなくてよくなったことです。",
+          "stellen": [[2, "満員電車に乗らずに済む"]]
+        },
+        {
+          "de": "Von der Arbeitszeit steht nichts da.",
+          "ja": "働く時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Neue Ideen entstanden früher beim Plaudern im Büro.",
+          "ja": "{企画|きかく}は以前の会話から生まれていました。",
+          "stellen": [[5, "以前は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "仕事上の小さな相談がしにくくなったのは、なぜか。",
+      "qDe": "Warum sind kleine Rückfragen schwieriger geworden?",
+      "options": ["{隣|となり}の席の人が、以前より忙しくなったから。", "画面を使うと、相手の声が聞こえにくいから。", "ささいなことでも、前もって予定をそろえる必要があるから。", "家で働く間は、相談が認められていないから。"],
+      "answer": 2,
+      "explain": "Satz 5: Man muss eigens eine Zeit vereinbaren.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Im Homeoffice gibt es keinen Sitznachbarn; von Zeitdruck steht nichts da.",
+          "ja": "忙しくなったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Technische Probleme werden nicht genannt.",
+          "ja": "音の問題は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „eigens eine Zeit festlegen und Kontakt aufnehmen“.",
+          "ja": "時間を決めて連絡しなければならないからです。",
+          "stellen": [[4, "わざわざ時間を決めて連絡しなければならない"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おしゃべりの役割として述べられているものはどれか。",
+      "qDe": "Welche Aufgabe hatte das Plaudern laut Text?",
+      "options": ["仲間がどんな状況かを知り、知らせ合う場になる。", "仕事の疲れを、すっかり取り除いてくれる。", "長くなりがちな会議の時間を、短くする。", "上の人が、部下を{評価|ひょうか}する材料になる。"],
+      "answer": 0,
+      "explain": "Satz 7: Informationen tauschen und voneinander wissen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das fasst Austausch und Wissen um den anderen zusammen.",
+          "ja": "情報や相手の様子がわかる役割です。",
+          "stellen": [[6, "情報を交換し、互いの様子を知る"]]
+        },
+        {
+          "de": "Erholung wird nicht erwähnt.",
+          "ja": "疲れの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Besprechungen ist keine Rede.",
+          "ja": "会議の話は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Beurteilungen kommen nicht vor.",
+          "ja": "{評価|ひょうか}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Ansicht des Verfassers?",
+      "options": ["在宅勤務をやめて、全員が毎日会社へ通うべきだ。", "むだな会話が減るので、在宅勤務をさらに広げるべきだ。", "仕事の相談は、週に一度にまとめて行えばよい。", "家で働くなら、用事と関係なく交流できる機会も用意したほうがよい。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: bewusst Raum für Gespräche ohne Anlass schaffen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Er will das Homeoffice behalten und ergänzen.",
+          "ja": "やめるべきだとは言っていません。",
+          "stellen": [[7, "在宅勤務を続けるのであれば"]]
+        },
+        {
+          "de": "Er hält das Plaudern gerade nicht für nutzlos.",
+          "ja": "雑談には役割があると言っています。",
+          "stellen": [[6, "役割があった"]]
+        },
+        {
+          "de": "Die wöchentliche Zeit ist ausdrücklich ohne Arbeitsthemen.",
+          "ja": "週に一度の時間は仕事の話をしない時間です。",
+          "stellen": [[8, "仕事の話をしない"]]
+        },
+        {
+          "de": "Das umschreibt „Gespräche ohne Anliegen bewusst einrichten“.",
+          "ja": "{目的|もくてき}のない会話の場を作るべきだという考えです。",
+          "stellen": [[7, "用件のない会話ができる場"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

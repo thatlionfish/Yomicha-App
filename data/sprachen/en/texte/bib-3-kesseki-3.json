@@ -1,0 +1,122 @@
+{
+ "titel": "Missing the cooking class",
+ "woerter": {
+  "Essen, Gericht": "cooking, dish",
+  "Kurs": "class",
+  "(Objekt)": "(object)",
+  "fehlen; sich ausruhen": "to be absent; to rest",
+  "bitte": "please",
+  "Tanaka (Name)": "Tanaka (name)",
+  "Lehrerin, Lehrer": "teacher",
+  "immer": "always",
+  "Fürsorge": "kindness",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "sein (bescheiden)": "to be (humble)",
+  "(Zugehörigkeit)": "(of)",
+  "Lin (Name)": "Lin (name)",
+  "ist": "is",
+  "diese Woche": "this week",
+  "Samstag": "Saturday",
+  "(Subjekt)": "(subject)",
+  "Firma": "company",
+  "Arbeit": "work",
+  "hineingehen, eintreten": "to enter",
+  "(〜てしまう) leider tun": "(〜てしまう) to end up doing",
+  "Teilnahme": "participation",
+  "können": "can, to be able",
+  "plötzlich": "sudden",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Mitteilung": "notice",
+  "Entschuldigung; 申しわけありません = es tut mir leid": "excuse; I am very sorry",
+  "es gibt, sein": "there is, to be",
+  "Freude": "pleasure",
+  "tun, machen": "to do",
+  "Kuchen": "cake",
+  "Kurstermin": "session",
+  "weil": "because",
+  "sehr": "very",
+  "schade": "a pity",
+  "falls": "if",
+  "andere": "other",
+  "Tag": "day",
+  "gleich": "same",
+  "Inhalt": "content",
+  "Klasse": "class",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "(Frage)": "(question)",
+  "Mittwoch": "Wednesday",
+  "und": "and",
+  "Freitag": "Friday",
+  "Nacht": "night",
+  "kommen (bescheiden)": "to visit (humble)",
+  "Sache; das, was …": "thing; the act of …",
+  "Zutaten": "ingredients",
+  "Geld": "money",
+  "(Thema)": "(topic)",
+  "nächste": "next",
+  "Zeit, wenn": "time, when",
+  "bezahlen": "to pay",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main point of this e-mail?",
+   "erklaerung": "Sentences 3 and 6: cancelling and asking for another date.",
+   "gruende": [
+    "They do not ask to move the class.",
+    "The writer wants to keep attending.",
+    "No recipe is requested.",
+    "It combines the cancellation and the request."
+   ]
+  },
+  {
+   "frage": "Why will Lin be absent?",
+   "erklaerung": "Sentence 3: work came up.",
+   "gruende": [
+    "It restates the work commitment.",
+    "Illness is not mentioned.",
+    "No trip is mentioned.",
+    "Money is not the reason."
+   ]
+  },
+  {
+   "frage": "When can Lin attend?",
+   "erklaerung": "Sentence 7 names Wednesday and Friday evenings.",
+   "gruende": [
+    "Sunday is not mentioned.",
+    "These are the times given.",
+    "Saturday is the missed day.",
+    "Lunch breaks are not mentioned."
+   ]
+  },
+  {
+   "frage": "What does Lin say about the ingredient fee?",
+   "erklaerung": "Sentence 8: payment at the next class.",
+   "gruende": [
+    "It has not been paid yet.",
+    "Lin intends to pay.",
+    "It restates paying next time.",
+    "Nothing will be sent."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "させていただけないでしょうか: might I be allowed to.",
+   "beispiel": "Might I be allowed to leave early?"
+  },
+  "g2": {
+   "bedeutung": "でしたら: if it is.",
+   "beispiel": "In the afternoon I have time."
+  }
+ },
+ "saetze": {
+  "2": "About this Saturday's class: work has come up at my company, and I can no longer attend.",
+  "5": "If there's a class with the same content on another day, might I join it?",
+  "6": "I can come on Wednesday or Friday evenings.",
+  "7": "I'll pay for the ingredients the next time I attend."
+ }
+}

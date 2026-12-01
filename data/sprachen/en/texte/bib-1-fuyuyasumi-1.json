@@ -1,0 +1,104 @@
+{
+ "titel": "Winter holiday plans",
+ "woerter": {
+  "Winterferien": "winter holidays",
+  "(Zugehörigkeit)": "(of)",
+  "Plan": "plan",
+  "Dezember": "December",
+  "der 25.": "the 25th",
+  "aus": "from",
+  "ist": "is",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Norden": "north",
+  "Stadt, Ort": "town",
+  "an": "to",
+  "gehen": "to go",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "groß": "big",
+  "Skigebiet": "ski resort",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "dieses Jahr": "this year",
+  "zum ersten Mal": "for the first time",
+  "Ski": "skiing",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "(〜てみる = ausprobieren)": "(〜てみる = to try)",
+  "Nacht": "night",
+  "Hotel": "hotel",
+  "heiße Quelle, Thermalbad": "hot spring",
+  "hineingehen (ins Bad)": "to get into (the bath)",
+  "Januar": "January",
+  "der 4.": "the 4th",
+  "nach Hause kommen": "to come home",
+  "sehr": "very",
+  "Vorfreude": "looking forward",
+  "Familie": "family",
+  "auch": "also",
+  "zusammen": "together",
+  "jetzt": "now",
+  "seit, ab": "from",
+  "voller Vorfreude": "excited",
+  "sein (Gefühl)": "feeling"
+ },
+ "fragen": [
+  {
+   "frage": "When do the holidays start?",
+   "erklaerung": "Sentence 1: from 25 December.",
+   "gruende": [
+    "That is the return date.",
+    "Correct: from 25 December.",
+    "Not the 5th.",
+    "Not November."
+   ]
+  },
+  {
+   "frage": "What will be tried for the first time?",
+   "erklaerung": "Sentence 4: skiing.",
+   "gruende": [
+    "No fishing.",
+    "No tennis.",
+    "Correct: skiing.",
+    "No cooking."
+   ]
+  },
+  {
+   "frage": "What will happen at night?",
+   "erklaerung": "Sentence 5: the hotel hot spring.",
+   "gruende": [
+    "Skiing is not at night.",
+    "No TV.",
+    "The return is in January.",
+    "Correct: the hotel hot spring."
+   ]
+  },
+  {
+   "frage": "How is 北 read?",
+   "erklaerung": "北 is read きた.",
+   "gruende": [
+    "Correct: 北 is read きた.",
+    "みなみ is written 南.",
+    "ひがし is written 東.",
+    "にし is written 西."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Time + から: from …",
+   "beispiel": "It starts from nine."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + みる: to try …ing",
+   "beispiel": "I'll try these clothes on."
+  }
+ },
+ "saetze": {
+  "0": "Winter vacation starts on December 25th.",
+  "1": "I'm going to a town in the north.",
+  "3": "This year I'm going to try skiing for the first time.",
+  "4": "At night I'll bathe in the hotel's hot spring."
+ }
+}

@@ -1,0 +1,288 @@
+{
+  "id": "bib-2-kyuuryou-2",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Mein erster Lohn",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "給料", "r": "きゅうりょう", "g": "Gehalt", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "、"},
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "給料", "r": "きゅうりょう", "g": "Gehalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Letzten Monat habe ich angefangen zu jobben, und gestern habe ich meinen ersten Lohn bekommen."
+    },
+    {
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viel"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "selbst", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "はたらいて", "b": "はたらく", "g": "arbeiten", "j": 5},
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "とくべつな", "b": "とくべつ", "g": "besonders", "j": 4},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es war nicht viel, aber weil ich es selbst verdient hatte, war es ein besonderes Gefühl."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "ausgeben", "j": 5},
+        {"t": "か"},
+        {"t": "、"},
+        {"t": "ひとばん", "g": "eine Nacht"},
+        {"t": "考えました", "r": "かんがえました", "ruby": [["考", "かんが"], ["えました", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eine Nacht lang habe ich überlegt, wofür ich es ausgebe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "くつ", "g": "Schuhe", "j": 5, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5, "gr": "g1"},
+        {"t": "し", "gr": "g1"},
+        {"t": "、"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich hätte gern neue Schuhe und möchte auch verreisen."
+    },
+    {
+      "tokens": [
+        {"t": "けれども", "g": "aber", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "国", "r": "くに", "g": "Heimatland", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "おくる", "g": "schicken", "j": 4},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Trotzdem habe ich beschlossen, zuerst meinen Eltern in der Heimat etwas zu schicken."
+    },
+    {
+      "tokens": [
+        {"t": "デパート", "g": "Kaufhaus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "くつ下", "r": "くつした", "ruby": [["くつ", ""], ["下", "した"]], "g": "Socken", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二足", "r": "にそく", "g": "zwei Paar"},
+        {"t": "えらびました", "b": "えらぶ", "g": "auswählen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Im Kaufhaus habe ich zwei Paar warme Socken ausgesucht."
+    },
+    {
+      "tokens": [
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "erzählen, sprechen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "よろこんで", "b": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als ich am Telefon davon erzählte, hat sich meine Mutter sehr gefreut."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜し",
+      "j": 4,
+      "de": "Satz + し: Aufzählung von Gründen.",
+      "ex": "{安|やす}いし、おいしいです。",
+      "exDe": "Es ist billig, und gut ist es auch."
+    },
+    {
+      "id": "g2",
+      "pattern": "けれども",
+      "j": 4,
+      "de": "けれども: aber (etwas förmlicher).",
+      "ex": "{行|い}きたいです。けれども、{時間|じかん}がありません。",
+      "exDe": "Ich möchte gehen. Aber ich habe keine Zeit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "きのう、何がありましたか。",
+      "qDe": "Was geschah gestern?",
+      "options": ["アルバイトをはじめた", "国へ帰った", "はじめて仕事のお金をもらった", "新しいくつを買った"],
+      "answer": 2,
+      "explain": "Satz 1: der erste Lohn.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Das war letzten Monat.",
+          "ja": "はじめたのは先月です。",
+          "stellen": [[0, "先月、アルバイトをはじめて"]]
+        },
+        {
+          "de": "Eine Heimreise kommt nicht vor.",
+          "ja": "帰っていません。",
+          "stellen": [[4, "国の父と母"]]
+        },
+        {
+          "de": "Umschreibt 給料をもらう.",
+          "ja": "{給料|きゅうりょう}をもらいました。",
+          "stellen": [[0, "きのうはじめての給料をもらいました"]]
+        },
+        {
+          "de": "Der Wunsch blieb ein Wunsch.",
+          "ja": "ほしいと思っただけです。",
+          "stellen": [[3, "くつもほしい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "お金をとくべつに{感|かん}じたのは、なぜですか。",
+      "qDe": "Warum fühlte sich das Geld besonders an?",
+      "options": ["{自分|じぶん}の力でかせいだものだから", "とても多い金がくだったから", "父と母がくれたから", "はじめて日本のお金を見たから"],
+      "answer": 0,
+      "explain": "Satz 2: selbst verdient.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Umschreibt 自分ではたらいて.",
+          "ja": "{自分|じぶん}ではたらいてもらったからです。",
+          "stellen": [[1, "自分ではたらいてもらったお金"]]
+        },
+        {
+          "de": "Viel war es nicht.",
+          "ja": "多くはありません。",
+          "stellen": [[1, "多くはありません"]]
+        },
+        {
+          "de": "Die Eltern bekommen etwas.",
+          "ja": "もらうのは父と母です。",
+          "stellen": [[4, "父と母に"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[1, "お金なので"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{給料|きゅうりょう}で、まず何をしましたか。",
+      "qDe": "Was geschah zuerst mit dem Lohn?",
+      "options": ["旅行のきっぷを買った", "すべてをちょ金した", "母に電話代をはらった", "お父さんとお母さんへのおくり物を買った"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Socken für die Eltern.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das ist nur ein Wunsch.",
+          "ja": "行きたいと思っただけです。",
+          "stellen": [[3, "旅行にも行きたい"]]
+        },
+        {
+          "de": "Sie hat etwas verschickt.",
+          "ja": "おくり物を買いました。",
+          "stellen": [[4, "おくることにしました"]]
+        },
+        {
+          "de": "Telefonkosten kommen nicht vor.",
+          "ja": "電話代の話はありません。",
+          "stellen": [[6, "電話で話すと"]]
+        },
+        {
+          "de": "Zwei Paar Socken für die Eltern.",
+          "ja": "父と母にくつ下を買いました。",
+          "stellen": [[5, "くつ下を二足えらびました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ひとばん考えました」の意味はどれですか。",
+      "qDe": "Was heißt „ひとばん考えました“?",
+      "options": ["{一回|いちかい}だけ考えた", "夜の間ずっと考えた", "一週間考えた", "考えるのをやめた"],
+      "answer": 1,
+      "explain": "ひとばん = eine Nacht lang.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "ひとばん ist eine Zeitspanne, kein Mal.",
+          "ja": "回数ではありません。",
+          "stellen": [[2, "ひとばん"]]
+        },
+        {
+          "de": "Eine ganze Nacht darüber.",
+          "ja": "夜じゅう考えた、という意味です。",
+          "stellen": [[2, "ひとばん考えました"]]
+        },
+        {
+          "de": "Nicht eine Woche.",
+          "ja": "一週間ではありません。",
+          "stellen": [[2, "ひとばん"]]
+        },
+        {
+          "de": "Nachgedacht wurde.",
+          "ja": "考えました。",
+          "stellen": [[2, "考えました"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

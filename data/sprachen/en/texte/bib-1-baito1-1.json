@@ -1,0 +1,97 @@
+{
+ "titel": "My first part-time job",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "(Zugehörigkeit)": "(of)",
+  "Nebenjob": "part-time job",
+  "letzten Monat": "last month",
+  "Brot": "bread",
+  "Laden": "shop",
+  "(Objekt)": "(object)",
+  "machen": "to make",
+  "Arbeit": "work",
+  "(Thema)": "(topic)",
+  "Samstag": "Saturday",
+  "Morgen": "morning",
+  "nur": "only",
+  "ist": "is",
+  "aufreihen": "to line up",
+  "Kasse": "register",
+  "auch": "also",
+  "Anfang, zuerst": "beginning, first",
+  "(Subjekt)": "(subject)",
+  "schwierig": "difficult",
+  "aber": "however",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "freundlich, lieb": "kind, friendly",
+  "erklären": "to teach",
+  "(für mich) tun": "to do (for me)",
+  "heimgehen": "to go home",
+  "wenn": "when",
+  "warm": "warm",
+  "bekommen": "to receive",
+  "Familie": "family",
+  "sich freuen": "to be glad",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "When is the job?",
+   "erklaerung": "Sentence 2: Saturday morning only.",
+   "gruende": [
+    "Sunday night is not stated.",
+    "It restates Saturday morning.",
+    "Only on Saturdays.",
+    "It is in the morning."
+   ]
+  },
+  {
+   "frage": "What was hard at first?",
+   "erklaerung": "Sentence 4: the register.",
+   "gruende": [
+    "“パンを作ること” is not in the text.",
+    "“そうじ” is not in the text.",
+    "Sentence 4: the register.",
+    "“電話” is not in the text."
+   ]
+  },
+  {
+   "frage": "What happens when leaving?",
+   "erklaerung": "Sentence 6: warm bread.",
+   "gruende": [
+    "It restates receiving warm bread.",
+    "Pay is not mentioned.",
+    "That is not an end-of-shift task.",
+    "Not stated."
+   ]
+  },
+  {
+   "frage": "What does よろこんでいます mean?",
+   "erklaerung": "よろこぶ = to be glad.",
+   "gruende": [
+    "That means angry.",
+    "That means sleeping.",
+    "That means working.",
+    "よろこぶ means be glad."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + だけ: only …",
+   "beispiel": "I'm off only on Sundays."
+  },
+  "g2": {
+   "bedeutung": "て-form + くれる: someone does something for me.",
+   "beispiel": "My mother helped me."
+  }
+ },
+ "saetze": {
+  "1": "I only work on Saturday mornings.",
+  "2": "I set out the bread and also work the register.",
+  "3": "At first, the register was difficult.",
+  "5": "When I go home, I get some warm bread.",
+  "6": "My family is happy about it too."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "titel": "Bawa botol sendiri",
+ "woerter": {
+  "eigene Trinkflasche": "botol sendiri",
+  "(Zugehörigkeit)": "(dari)",
+  "Empfehlung": "saran",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "jeden Tag": "setiap hari",
+  "(Objekt)": "(objek)",
+  "halten; 持ってくる = mitbringen": "membawa",
+  "losgehen": "berangkat",
+  "Morgen": "pagi",
+  "Zuhause": "rumah (sendiri)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Tee": "teh",
+  "machen, kochen": "membuat, memasak",
+  "Tasche": "tas",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "hineintun": "memasukkan",
+  "nur": "hanya",
+  "ist": "adalah",
+  "Minimarkt (Konbini)": "minimarket (konbini)",
+  "Getränk": "minuman",
+  "kaufen": "membeli",
+  "werden": "menjadi",
+  "weil": "karena",
+  "Geld": "uang",
+  "(Subjekt)": "(subjek)",
+  "übrig bleiben": "tersisa",
+  "PET-Flasche": "botol plastik",
+  "Müll": "sampah",
+  "auch": "juga",
+  "hinausgehen": "keluar",
+  "schwer": "berat",
+  "unangenehm": "tidak enak",
+  "und": "dan",
+  "sagen": "berkata",
+  "Mensch, Person": "orang",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "jedoch": "namun",
+  "jetzt": "sekarang",
+  "leicht": "ringan",
+  "klein": "kecil",
+  "Sache, Ding": "barang",
+  "viele": "banyak",
+  "verkaufen": "menjual",
+  "man selbst, eigen": "sendiri",
+  "passen": "cocok",
+  "Größe": "ukuran",
+  "auswählen": "memilih",
+  "Zwang, Überlastung": "paksaan",
+  "(むりなく = ohne Zwang)": "(むりなく = tanpa memaksa)",
+  "weitermachen": "melanjutkan",
+  "denken": "berpikir",
+  "alle (Anrede)": "semuanya (sapaan)",
+  "eine (Flasche)": "satu (botol)",
+  "(〜てみる) ausprobieren": "mencoba",
+  "oder": "atau"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana dengan uangnya?",
+   "erklaerung": "Kalimat 3: uang tersisa.",
+   "gruende": [
+    "Lebih hemat.",
+    "Benar: uang tersisa.",
+    "Tidak diberi uang.",
+    "Teh tidak dijual."
+   ]
+  },
+  {
+   "frage": "Mengapa ada yang tidak suka?",
+   "erklaerung": "Kalimat 5: karena berat.",
+   "gruende": [
+    "Rasa tidak disebut.",
+    "Mencuci tidak disebut.",
+    "Bukan tidak suka teh.",
+    "Benar: karena berat."
+   ]
+  },
+  {
+   "frage": "Apa pesan utamanya?",
+   "erklaerung": "Kalimat 8: cobalah membawa botol yang cocok.",
+   "gruende": [
+    "Benar: cobalah membawa botol yang cocok.",
+    "Toko tidak dilarang.",
+    "Tidak menyarankan dua.",
+    "Bukan soal produksi."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 自分?",
+   "erklaerung": "自分 dibaca じぶん.",
+   "gruende": [
+    "きぶん ditulis 気分.",
+    "じゅうぶん ditulis 十分.",
+    "Benar: 自分 dibaca じぶん.",
+    "ぶぶん ditulis 部分."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk なく + なる: tidak lagi …",
+   "beispiel": "Saya tidak lagi menonton TV."
+  },
+  "g2": {
+   "bedeutung": "Bentuk ば: jika …",
+   "beispiel": "Kalau murah, saya beli."
+  }
+ },
+ "saetze": {
+  "2": "Karena tidak lagi membeli minuman di minimarket, uang saya jadi tersisa.",
+  "4": "Ada juga yang bilang tidak suka karena berat.",
+  "6": "Kalau memilih ukuran yang cocok, saya rasa bisa dijalani tanpa terpaksa.",
+  "7": "Bagaimana kalau Anda semua juga mencoba membawa satu?"
+ }
+}

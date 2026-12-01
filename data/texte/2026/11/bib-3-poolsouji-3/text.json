@@ -1,0 +1,342 @@
+{
+  "id": "bib-3-poolsouji-3",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Aushang: Regeln im Stadtbad",
+  "title": [
+    {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+    {"t": "プール", "g": "Schwimmbecken", "j": 5},
+    {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+        {"t": "プール", "g": "Schwimmbecken", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みなさま", "g": "Sie alle"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "現金", "r": "げんきん", "g": "Bargeld", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただいていました", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "今後", "r": "こんご", "g": "künftig", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "チケット", "g": "Ticket"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bisher haben wir am Empfang Bargeld angenommen, künftig kaufen Sie bitte eine Eintrittskarte am Automaten am Eingang."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "チケット", "g": "Ticket"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "b": "限る", "g": "äußerst", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "出入り", "r": "でいり", "ruby": [["出入", "でい"], ["り", ""]], "g": "Ein- und Ausgehen", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Nur am Kauftag können Sie damit beliebig oft hinein und hinaus."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "毎週", "r": "まいしゅう", "g": "wöchentlich", "j": 5},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そうじ", "g": "Putzen, Kehren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お休み", "r": "おやすみ", "ruby": [["お", ""], ["休", "やす"], ["み", ""]], "g": "geschlossen", "j": 2},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Außerdem bleibt das Bad jeden Mittwochvormittag zur Reinigung geschlossen."
+    },
+    {
+      "tokens": [
+        {"t": "小学", "r": "しょうがく", "g": "Grundschule"},
+        {"t": "三年生", "r": "さんねんせい", "g": "Drittklässler"},
+        {"t": "以下", "r": "いか", "g": "und darunter", "j": 4, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お子様", "r": "おこさま", "ruby": [["お", ""], ["子様", "こさま"]], "g": "Ihr Kind"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g3"},
+        {"t": "なければ", "b": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "入れません", "r": "いれません", "ruby": [["入", "い"], ["れません", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Kinder bis zur dritten Grundschulklasse dürfen nur in Begleitung eines Erwachsenen hinein."
+    },
+    {
+      "tokens": [
+        {"t": "ロッカー", "g": "Schließfach", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コイン", "g": "Münze"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "使用後", "r": "しようご", "g": "nach Gebrauch"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "もどります", "b": "もどる", "g": "zurückkommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Für die Schließfächer brauchen Sie eine 100-Yen-Münze, die Sie nach der Benutzung zurückbekommen."
+    },
+    {
+      "tokens": [
+        {"t": "プールサイド", "g": "Beckenrand"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "食事用", "r": "しょくじよう", "g": "zum Essen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Essen am Beckenrand ist nicht erlaubt; nutzen Sie bitte den Essraum in der zweiten Etage."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に限り",
+      "j": 2,
+      "de": "„nur …, ausschließlich“.",
+      "ex": "{本日|ほんじつ}に{限|かぎ}り、{半額|はんがく}です。",
+      "exDe": "Nur heute zum halben Preis."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜以下",
+      "j": 3,
+      "de": "„… und darunter“.",
+      "ex": "{六|ろく}さい{以下|いか}は{無料|むりょう}です。",
+      "exDe": "Kinder bis 6 Jahre frei."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜でなければ",
+      "j": 3,
+      "de": "„wenn nicht …, dann nicht“.",
+      "ex": "{会員|かいいん}でなければ、{使|つか}えない。",
+      "exDe": "Nur Mitglieder können es nutzen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "来月から、料金の払い方はどうなるか。",
+      "qDe": "Wie wird ab nächstem Monat bezahlt?",
+      "options": ["出入り口に置かれた{装置|そうち}で、料金を支払う。", "受付の人に、{直接|ちょくせつ}お金をわたす。", "{二階|にかい}の食事用の部屋で、まとめて払う。", "ロッカーに{百円玉|ひゃくえんだま}を入れて払う。"],
+      "answer": 0,
+      "explain": "Satz 3: Ticket am Automaten.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 3.",
+          "ja": "{機械|きかい}でチケットを買います。",
+          "stellen": [[2, "機械でチケットを買って"]]
+        },
+        {
+          "de": "Das war bisher so.",
+          "ja": "それは今までの方法です。",
+          "stellen": [[2, "これまでは"]]
+        },
+        {
+          "de": "Der Ruheraum ist zum Essen da.",
+          "ja": "その部屋は食事をするための場所です。",
+          "stellen": [[7, "食事用の部屋"]]
+        },
+        {
+          "de": "Die Münze wird zurückgegeben; sie ist kein Eintritt.",
+          "ja": "百円は後でもどります。",
+          "stellen": [[6, "使用後にもどります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "チケットを買った人ができることはどれか。",
+      "qDe": "Was darf, wer ein Ticket gekauft hat?",
+      "options": ["次の週にも、同じチケットでもう一度入れる。", "その日のうちなら、外に出てもまた入れる。", "水曜日の午前中にも、プールに入れる。", "プールのそばで、食べ物を食べられる。"],
+      "answer": 1,
+      "explain": "Satz 4: am selben Tag beliebig oft ein und aus.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Gültig nur am Kauftag.",
+          "ja": "買った日だけ使えます。",
+          "stellen": [[3, "買った日に限り"]]
+        },
+        {
+          "de": "Das umschreibt „am Kauftag beliebig oft“.",
+          "ja": "同じ日は何回でも入れます。",
+          "stellen": [[3, "何回でも出入り"]]
+        },
+        {
+          "de": "Dann ist geschlossen.",
+          "ja": "水曜日の午前は休みです。",
+          "stellen": [[4, "お休み"]]
+        },
+        {
+          "de": "Essen am Becken ist nicht erlaubt.",
+          "ja": "プールサイドでは食事ができません。",
+          "stellen": [[7, "食事はできません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "小学二年生の子どもがプールに入るには、どうすればよいか。",
+      "qDe": "Wie kommt ein Zweitklässler ins Bad?",
+      "options": ["子どもだけで、午後の時間に入る。", "受付で、親の名前を書いてから入る。", "大人に付きそってもらって入る。", "三年生になるまで、待たなければならない。"],
+      "answer": 2,
+      "explain": "Satz 6: nur mit Erwachsenen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Allein ist es nicht erlaubt.",
+          "ja": "子どもだけでは入れません。",
+          "stellen": [[5, "入れません"]]
+        },
+        {
+          "de": "Eine Unterschrift reicht nicht.",
+          "ja": "名前を書く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zweite Klasse fällt unter „dritte Klasse und darunter“.",
+          "ja": "大人といっしょに入ります。",
+          "stellen": [[5, "大人といっしょ"]]
+        },
+        {
+          "de": "Mit Begleitung geht es jetzt schon.",
+          "ja": "大人がいれば入れます。",
+          "stellen": [[5, "大人といっしょでなければ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容と合っているものはどれか。",
+      "qDe": "Was passt zum Aushang?",
+      "options": ["ロッカーを使うには、百円の料金がかかる。", "毎週水曜日は、一日中休みになる。", "飲食は、建物の中ではできない。", "ロッカーに入れたお金は、使い終われば返ってくる。"],
+      "answer": 3,
+      "explain": "Satz 7: Die Münze kommt zurück.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Es ist nur ein Pfand.",
+          "ja": "お金はもどります。",
+          "stellen": [[6, "もどります"]]
+        },
+        {
+          "de": "Nur der Vormittag ist geschlossen.",
+          "ja": "休みは午前中だけです。",
+          "stellen": [[4, "午前中"]]
+        },
+        {
+          "de": "Im Ruheraum darf man essen.",
+          "ja": "{二階|にかい}の部屋が使えます。",
+          "stellen": [[7, "二階の食事用の部屋"]]
+        },
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "百円は後でもどります。",
+          "stellen": [[6, "使用後にもどります"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

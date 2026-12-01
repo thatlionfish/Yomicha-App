@@ -1,0 +1,124 @@
+{
+ "titel": "Foto lama nenek",
+ "woerter": {
+  "Großmutter": "nenek",
+  "(Zugehörigkeit)": "(dari)",
+  "alt": "lama",
+  "Foto": "foto",
+  "Neujahr": "Tahun Baru",
+  "Haus": "rumah",
+  "an": "untuk",
+  "hingegangen": "pergi",
+  "wenn": "saat",
+  "(Objekt)": "(objek)",
+  "ein (Flaches)": "selembar",
+  "zeigen": "memperlihatkan",
+  "bekommen": "menerima",
+  "dort": "di situ",
+  "(Thema)": "(topik)",
+  "jung": "muda",
+  "weiblich, Frau": "perempuan",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "(Subjekt)": "(subjek)",
+  "Fahrrad": "sepeda",
+  "fahren": "naik",
+  "lachen": "tersenyum",
+  "dies": "ini",
+  "wer": "siapa",
+  "fragen": "bertanya",
+  "ich": "aku",
+  "(Nachdruck)": "(penegasan)",
+  "sagen": "berkata",
+  "früher": "dahulu",
+  "Dorf": "desa",
+  "als erste": "pertama",
+  "früh": "awal",
+  "wie es heißt": "katanya",
+  "ist": "adalah",
+  "Umgebung": "sekitar",
+  "Sorge": "khawatir",
+  "machen": "membuat",
+  "jeder, jede": "setiap",
+  "Morgen": "pagi",
+  "deshalb": "karena itu",
+  "Stadt": "kota",
+  "Arbeit": "kerja",
+  "pendeln": "pergi rutin",
+  "jetzt": "sekarang",
+  "Beine": "kaki",
+  "schlecht": "buruk",
+  "fahren können": "bisa naik",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "Gesicht": "wajah",
+  "sehr": "sangat",
+  "froh": "gembira",
+  "kennen": "tahu, kenal",
+  "Seite (eines Menschen)": "sisi",
+  "entdecken": "menemukan",
+  "Gefühl": "perasaan",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa wanita di foto?",
+   "erklaerung": "Kalimat 3: nenek sendiri.",
+   "gruende": [
+    "Nenek bilang itu dirinya.",
+    "Nenek sendiri.",
+    "Ibu tidak disebut.",
+    "Bukan guru."
+   ]
+  },
+  {
+   "frage": "Apa yang benar tentang nenek dulu?",
+   "erklaerung": "Kalimat 4 dan 5.",
+   "gruende": [
+    "Tidak membuat.",
+    "Orang justru khawatir.",
+    "Tidak membuka toko.",
+    "Pergi kerja tiap pagi."
+   ]
+  },
+  {
+   "frage": "Apa yang dirasakan?",
+   "erklaerung": "Kalimat 7: menemukan sisi baru.",
+   "gruende": [
+    "Nenek tampak senang.",
+    "Yang khawatir orang lain.",
+    "Menemukan sisi baru.",
+    "Tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa arti まわり?",
+   "erklaerung": "まわり = sekitar.",
+   "gruende": [
+    "Bukan jauh.",
+    "Orang di sekitar.",
+    "Bukan diri sendiri.",
+    "Bukan minggu."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + もらう: seseorang melakukan untukku.",
+   "beispiel": "Saya diperlihatkan foto."
+  },
+  "g2": {
+   "bedeutung": "Kalimat + そうです: katanya …",
+   "beispiel": "Katanya akan hujan."
+  }
+ },
+ "saetze": {
+  "0": "Saat berkunjung ke rumah nenek pada Tahun Baru, saya diperlihatkan sebuah foto lama.",
+  "1": "Di foto itu, seorang wanita muda sedang naik sepeda sambil tersenyum.",
+  "2": "Ketika saya bertanya, “Ini siapa?”, nenek menjawab, “Itu nenek.”",
+  "3": "Katanya, dulu nenek adalah wanita pertama di desa yang naik sepeda.",
+  "4": "Orang sekitarnya khawatir, tetapi setiap pagi nenek memakainya untuk bekerja di kota.",
+  "5": "Sekarang kakinya sakit sehingga tidak bisa naik sepeda, tetapi wajahnya tampak gembira saat bercerita.",
+  "6": "Saya merasa menemukan sisi nenek yang belum saya ketahui."
+ }
+}

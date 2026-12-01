@@ -1,0 +1,160 @@
+{
+ "titel": "Thank-you email after a company visit",
+ "woerter": {
+  "Arbeitsplatz": "workplace",
+  "Besuch": "visit",
+  "(Zugehörigkeit)": "(of)",
+  "Dank": "thanks",
+  "Herr/Frau Yamamoto": "Mr/Ms Yamamoto",
+  "neulich": "the other day",
+  "(Thema)": "(topic)",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Mitte, Inneres": "inside, middle",
+  "(Objekt)": "(object)",
+  "aufnehmen, empfangen": "to receive",
+  "bitte": "please",
+  "wirklich": "truly",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "danke": "thank you",
+  "(höflich) sein": "(polite) to be",
+  "Stadt": "town",
+  "Oberschule": "high school",
+  "zweiter Jahrgang": "second-year student",
+  "Vertretung": "representative",
+  "tun, machen": "to do",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "Broschüre": "brochure",
+  "lesen": "to read",
+  "nur": "only",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "verstehen; wissen": "to understand",
+  "Ort des Geschehens, Betrieb": "actual site",
+  "Zustand": "condition",
+  "direkt, persönlich": "directly, in person",
+  "wissen, kennen": "to know",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "können, schaffen": "can, to manage",
+  "besonders": "special",
+  "Eindruck": "impression",
+  "übrig bleiben": "to be left over",
+  "Bauteil": "part",
+  "nachprüfen": "to check",
+  "bei Gelegenheit": "on the occasion",
+  "unbedingt": "by all means",
+  "zwei Personen": "two people",
+  "Prüfung": "check",
+  "ist": "is",
+  "Fehler": "failure",
+  "verhindern": "to prevent",
+  "Prinzip": "mechanism",
+  "machen, kochen": "to make",
+  "und": "and",
+  "sagen": "to say",
+  "Denkweise": "way of thinking",
+  "Schule": "school",
+  "Tätigkeit": "activity",
+  "auch": "also",
+  "nutzen können": "can make use of",
+  "empfinden": "to feel",
+  "außerdem; wieder": "also; again",
+  "Frage": "question",
+  "Zeit": "time",
+  "ein": "one",
+  "sorgfältig": "careful",
+  "antworten (höflich)": "to answer (polite)",
+  "bekommen (höflich)": "to receive (humble)",
+  "arbeiten": "to work",
+  "an": "to",
+  "Sorge, Angst": "anxiety",
+  "leicht": "light",
+  "werden": "to become",
+  "diesmal": "this time",
+  "lernen": "to learn",
+  "Inhalt": "content",
+  "nächsten Monat": "next month",
+  "Vortragsveranstaltung": "presentation event",
+  "Bericht": "report",
+  "Plan, Vorhaben": "plan",
+  "Unterlagen": "materials",
+  "können": "can, to be able",
+  "noch einmal gesondert": "again, separately",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "tun (bescheiden)": "to do (humble)",
+  "weil": "because",
+  "lesen (höflich)": "to read (polite)",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "dankbar, froh": "grateful",
+  "Kälte": "coldness",
+  "streng, hart": "severe",
+  "(bescheiden) tun, gehen": "(humble) to do, to go",
+  "Ihre Gesundheit": "your health",
+  "wichtig; 大切にする = schätzen": "precious; 大切にする = to cherish",
+  "tun (höflich)": "to do (honorific)",
+  "zuerst": "first",
+  "E-Mail": "email",
+  "mit, per (förmlich)": "by (formal)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose of the email?",
+   "erklaerung": "Sentences 1, 2 and 10: thanks for the visit.",
+   "gruende": [
+    "No further visit is planned.",
+    "It is not a job application.",
+    "The opening and closing express thanks.",
+    "No one is invited."
+   ]
+  },
+  {
+   "frage": "What left the strongest impression?",
+   "erklaerung": "Sentence 4: parts are always checked by two people.",
+   "gruende": [
+    "It restates checking in pairs.",
+    "Cleanliness is not mentioned.",
+    "Reading the brochure was not enough.",
+    "No exercise is mentioned."
+   ]
+  },
+  {
+   "frage": "What did the question time do for the students?",
+   "erklaerung": "Sentence 6: worries about working eased.",
+   "gruende": [
+    "No new confusion is mentioned.",
+    "Nobody feels discouraged.",
+    "No such request is made.",
+    "It restates that the anxiety eased."
+   ]
+  },
+  {
+   "frage": "Which matches the email?",
+   "erklaerung": "Sentences 7 and 8: report next month and send materials.",
+   "gruende": [
+    "The presentation is next month.",
+    "It restates presenting and sending materials later.",
+    "No lesson invitation appears.",
+    "The material is not ready yet."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "にて: by, at (formal).",
+   "beispiel": "Details will be given at the reception."
+  },
+  "g2": {
+   "bedeutung": "いただければ幸いです: I would be grateful if.",
+   "beispiel": "I would be grateful for a reply."
+  }
+ },
+ "saetze": {
+  "0": "Dear Yamamoto, thank you very much for welcoming our workplace visit the other day despite your busy schedule.",
+  "1": "On behalf of the second-year students of the municipal high school, I would like to express our thanks.",
+  "2": "We were able to learn firsthand about conditions on site, which reading the brochure alone could not convey.",
+  "3": "What impressed us most was that two people always check whenever parts are inspected.",
+  "5": "You also answered each question carefully, which eased our worries about working life.",
+  "6": "We plan to report what we learned at next month's presentation.",
+  "7": "We will send you the materials once they are ready and would be grateful if you would read them.",
+  "9": "For now, please accept our thanks by email."
+ }
+}

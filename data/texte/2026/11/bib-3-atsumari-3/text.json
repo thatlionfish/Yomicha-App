@@ -1,0 +1,370 @@
+{
+  "id": "bib-3-atsumari-3",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "E-Mail: Wiedersehen nach drei Jahren",
+  "title": [
+    {"t": "三年ぶり", "r": "さんねんぶり", "ruby": [["三年", "さんねん"], ["ぶり", ""]], "g": "nach drei Jahren wieder"},
+    {"t": "に"},
+    {"t": "会いません", "r": "あいません", "ruby": [["会", "あ"], ["いません", ""]], "b": "会う", "g": "treffen", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "ihr alle", "j": 5},
+        {"t": "、"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "wohlauf (höflich)"},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "で"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "田中", "r": "たなか", "g": "Tanaka (Name)"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich bin Tanaka, wir waren an der Japanischschule in derselben Klasse."
+    },
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "を"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "三年", "r": "さんねん", "g": "drei Jahre"},
+        {"t": "に"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bald sind drei Jahre vergangen, seit wir die Schule verlassen haben."
+    },
+    {
+      "tokens": [
+        {"t": "リンさん", "g": "Rin (Name)"},
+        {"t": "が"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "と"},
+        {"t": "聞いた", "r": "きいた", "ruby": [["聞", "き"], ["いた", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ひさしぶり", "g": "nach langer Zeit", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "集まりたい", "r": "あつまりたい", "ruby": [["集", "あつ"], ["まりたい", ""]], "b": "集まる", "g": "sich treffen", "j": 4},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich habe gehört, dass Lin beruflich nach Japan kommt, deshalb möchte ich, dass wir uns nach langer Zeit wieder treffen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "二十一日", "r": "にじゅういちにち", "g": "der einundzwanzigste"},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "から"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "北口", "r": "きたぐち", "g": "Nordausgang"},
+        {"t": "に"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "タイ", "g": "Thailand"},
+        {"t": "料理", "r": "りょうり", "g": "Küche, Gericht", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "「"},
+        {"t": "ひまわり", "g": "Himawari (Name eines Lokals)"},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4, "gr": "g2"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe vor, im thailändischen Restaurant „Himawari“ am Nordausgang des Bahnhofs zu reservieren."
+    },
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Küche, Gericht", "j": 5},
+        {"t": "と"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "三千円", "r": "さんぜんえん", "g": "dreitausend Yen"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "予定", "r": "よてい", "g": "voraussichtlich", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Essen und Getränke werden voraussichtlich etwa 3000 Yen pro Person kosten."
+    },
+    {
+      "tokens": [
+        {"t": "出席", "r": "しゅっせき", "g": "Teilnahme", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "、"},
+        {"t": "今月", "r": "こんげつ", "g": "diesen Monat", "j": 5},
+        {"t": "の"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を"},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bitte antworte bis Ende dieses Monats, ob du teilnehmen kannst."
+    },
+    {
+      "tokens": [
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に"},
+        {"t": "来られなく", "r": "こられなく", "ruby": [["来", "こ"], ["られなく", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "早めに", "r": "はやめに", "ruby": [["早", "はや"], ["めに", ""]], "b": "早め", "g": "etwas früher"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "gr": "g3"},
+        {"t": "もらえる", "g": "bekommen können", "gr": "g3"},
+        {"t": "と", "gr": "g3"},
+        {"t": "助かります", "r": "たすかります", "ruby": [["助", "たす"], ["かります", ""]], "b": "助かる", "g": "hilfreich sein", "j": 3, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Falls du plötzlich doch nicht kommen kannst, wäre es hilfreich, wenn du früh Bescheid gibst."
+    },
+    {
+      "tokens": [
+        {"t": "昔", "r": "むかし", "g": "früher, alt", "j": 4},
+        {"t": "の"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ぜひ", "g": "unbedingt", "j": 4},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "持ってくる = mitbringen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wer alte Fotos hat, bringt sie bitte unbedingt mit."
+    },
+    {
+      "tokens": [
+        {"t": "会える", "r": "あえる", "ruby": [["会", "あ"], ["える", ""]], "g": "sehen können"},
+        {"t": "の"},
+        {"t": "を"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Vorfreude", "j": 4},
+        {"t": "に"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ぶりに",
+      "j": 3,
+      "de": "Zeitraum + ぶりに: nach … zum ersten Mal wieder.",
+      "ex": "{一年|いちねん}ぶりに{国|くに}へ{帰|かえ}った。",
+      "exDe": "Nach einem Jahr bin ich wieder in die Heimat gefahren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜つもり",
+      "j": 4,
+      "de": "Wörterbuchform + つもり: vorhaben zu …",
+      "ex": "{夏休|なつやす}みは{北海道|ほっかいどう}へ{行|い}くつもりです。",
+      "exDe": "In den Sommerferien will ich nach Hokkaidō."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てもらえると助かる",
+      "j": 3,
+      "de": "て-Form + もらえると助かります: Es wäre mir eine Hilfe, wenn …",
+      "ex": "{先|さき}に{連絡|れんらく}してもらえると{助|たす}かります。",
+      "exDe": "Es wäre eine Hilfe, wenn Sie vorher Bescheid geben."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "田中さんがこのメールを書いたのは、何のためか。",
+      "qDe": "Wozu schreibt Tanaka die E-Mail?",
+      "options": ["リンさんに仕事をしょうかいするため", "昔の{仲間|なかま}を食事の会にさそうため", "新しいクラスに入る人を集めるため", "料理の店を開いたことを知らせるため"],
+      "answer": 1,
+      "explain": "Sätze 4 bis 7: Einladung zum gemeinsamen Essen.",
+      "evidence": [3, 5],
+      "why": [
+        {
+          "de": "Die Arbeit ist nur der Anlass des Besuchs.",
+          "ja": "仕事はリンさんが来る理由です。",
+          "stellen": [[3, "仕事で日本に来る"]]
+        },
+        {
+          "de": "Umschreibt ひさしぶりに集まりたい.",
+          "ja": "いっしょに集まりたいと書いています。",
+          "stellen": [[3, "ひさしぶりに集まりたい"]]
+        },
+        {
+          "de": "Eine neue Klasse gibt es nicht.",
+          "ja": "新しいクラスではありません。",
+          "stellen": [[1, "同じクラスだった"]]
+        },
+        {
+          "de": "Tanaka reserviert nur ein Lokal.",
+          "ja": "田中さんの店ではありません。",
+          "stellen": [[5, "タイ料理の店"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、集まることにしたきっかけは何か。",
+      "qDe": "Was ist der Anlass für das Treffen?",
+      "options": ["学校が新しくなったから", "田中さんが国へ帰ることになったから", "三年前に約束した日が来たから", "遠くにいる友だちが日本へ来ることになったから"],
+      "answer": 3,
+      "explain": "Satz 4: Rin kommt nach Japan.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Von Umbau ist nicht die Rede.",
+          "ja": "学校は変わっていません。",
+          "stellen": []
+        },
+        {
+          "de": "Tanaka reist nicht ab.",
+          "ja": "田中さんは帰りません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Versprechen wird nicht erwähnt.",
+          "ja": "約束の話はありません。",
+          "stellen": [[2, "もうすぐ三年"]]
+        },
+        {
+          "de": "Umschreibt リンさんが仕事で日本に来る.",
+          "ja": "リンさんが日本に来るからです。",
+          "stellen": [[3, "リンさんが仕事で日本に来ると聞いたので"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "返事は、いつまでにしなければならないか。",
+      "qDe": "Bis wann soll man antworten?",
+      "options": ["今の月が終わる前", "集まりがある当日", "店の予約をした次の日", "会が終わった一週間後"],
+      "answer": 0,
+      "explain": "Satz 8: bis Monatsende.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Umschreibt 今月の終わりまでに.",
+          "ja": "今月の終わりまでです。",
+          "stellen": [[7, "今月の終わりまでに"]]
+        },
+        {
+          "de": "Das wäre viel zu spät.",
+          "ja": "もっと早く返事します。",
+          "stellen": [[7, "今月の終わりまでに"]]
+        },
+        {
+          "de": "Ein solcher Termin steht nicht da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geantwortet wird vor dem Treffen.",
+          "ja": "会の前に返事します。",
+          "stellen": [[7, "出席できるかどうか"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "行くと返事した後で行けなくなった人は、どうするとよいか。",
+      "qDe": "Was soll tun, wer nach der Zusage doch nicht kann?",
+      "options": ["{自分|じぶん}で店に三千円を送る", "代わりの人に写真をわたす", "なるべく早く田中さんに伝える", "当日の夜に、店へ電話する"],
+      "answer": 2,
+      "explain": "Satz 9: früh Bescheid geben.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Geld an das Lokal zu schicken wird nicht verlangt.",
+          "ja": "お金を送る話はありません。",
+          "stellen": [[6, "三千円ぐらい"]]
+        },
+        {
+          "de": "Die Fotos sind eine andere Bitte.",
+          "ja": "写真は別の話です。",
+          "stellen": [[9, "昔の写真"]]
+        },
+        {
+          "de": "Umschreibt 早めに知らせてもらえる.",
+          "ja": "早めに知らせます。",
+          "stellen": [[8, "早めに知らせてもらえると"]]
+        },
+        {
+          "de": "Früh, nicht erst am Abend.",
+          "ja": "早いほうがいいです。",
+          "stellen": [[8, "早めに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,425 @@
+{
+  "id": "bib-6-kaigi-6",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Plädoyer für kurze Besprechungen",
+  "title": [
+    {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+    {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "すすめ", "b": "すすめる", "g": "Empfehlung", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "オフィス", "g": "Büro", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長", "r": "なが", "b": "長い", "g": "lang", "j": 5},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "不満", "r": "ふまん", "g": "Unzufriedenheit, Klage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In vielen Büros hört man die Klage, Besprechungen dauerten zu lange."
+    },
+    {
+      "tokens": [
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "結論", "r": "けつろん", "g": "Ergebnis, Schlussfolgerung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ず", "r": "でず", "ruby": [["出", "で"], ["ず", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "決まる", "r": "きまる", "ruby": [["決", "き"], ["まる", ""]], "g": "feststehen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "具合", "r": "ぐあい", "g": "Art", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "原因", "r": "げんいん", "g": "Ursache", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意欲", "r": "いよく", "g": "Antrieb", "j": 1},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不足", "r": "ふそく", "g": "Mangel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多いように", "r": "おおいように", "ruby": [["多", "おお"], ["いように", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5, "gr": "g1"},
+        {"t": "思われる", "r": "おもわれる", "ruby": [["思", "おも"], ["われる", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Ursache liegt offenbar häufig weniger am Eifer der Teilnehmenden als an mangelnder Vorbereitung."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "例えば", "r": "たとえば", "ruby": [["例", "たと"], ["えば", ""]], "g": "zum Beispiel", "j": 4},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "示されていなければ", "r": "しめされていなければ", "ruby": [["示", "しめ"], ["されていなければ", ""]], "b": "示す", "g": "zeigen", "j": 3},
+        {"t": "、"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あちこち", "g": "hierhin und dorthin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "広がって", "r": "ひろがって", "ruby": [["広", "ひろ"], ["がって", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn man die Unterlagen auf dem Computer erst an Ort und Stelle liest, vergeht allein mit Erklärungen die halbe Zeit."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "前もって", "r": "まえもって", "ruby": [["前", "まえ"], ["もって", ""]], "g": "im Voraus", "j": 3},
+        {"t": "共有", "r": "きょうゆう", "g": "gemeinsame Nutzung"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "終了", "r": "しゅうりょう", "g": "Ende", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時刻", "r": "じこく", "g": "Uhrzeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "提案", "r": "ていあん", "g": "Vorschlag", "j": 3},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Daher schlage ich vor, Zweck und Unterlagen vorab zu teilen und die Endzeit einzuhalten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "区切る", "r": "くぎる", "ruby": [["区切", "くぎ"], ["る", ""]], "g": "abgrenzen", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "十分な", "r": "じゅうぶんな", "ruby": [["十分", "じゅうぶん"], ["な", ""]], "b": "十分", "g": "genügend", "j": 4},
+        {"t": "議論", "r": "ぎろん", "g": "Diskussion", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "あるだろう", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es wird auch den Einwand geben, mit Zeitbegrenzung sei keine ausreichende Diskussion möglich."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "生み出す", "r": "うみだす", "ruby": [["生", "う"], ["み", ""], ["出", "だ"], ["す", ""]], "g": "hervorbringen"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "確かに", "r": "たしかに", "ruby": [["確", "たし"], ["かに", ""]], "b": "確か", "g": "freilich", "j": 4},
+        {"t": "ゆとり", "g": "Spielraum", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Andererseits ist dort, wo neue Ideen entstehen sollen, Spielraum tatsächlich unerlässlich."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "知恵", "r": "ちえ", "g": "Weisheit, Klugheit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出し合う", "r": "だしあう", "ruby": [["出", "だ"], ["し", ""], ["合", "あ"], ["う", ""]], "g": "zusammentragen"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分ければ", "r": "わければ", "ruby": [["分", "わ"], ["ければ", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "議論", "r": "ぎろん", "g": "Diskussion", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "むしろ", "g": "vielmehr", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "回せる", "r": "まわせる", "ruby": [["回", "まわ"], ["せる", ""]], "g": "verwenden können für"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trennt man aber reine Berichte von Themen, bei denen gemeinsam gedacht wird, sollte für nötige Debatten sogar mehr Zeit bleiben."
+    },
+    {
+      "tokens": [
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "長さ", "r": "ながさ", "ruby": [["長", "なが"], ["さ", ""]], "g": "Länge"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "熱意", "r": "ねつい", "g": "Eifer", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Die Länge einer Besprechung ist kein Maß für den Arbeitseifer."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ように思われる",
+      "j": 2,
+      "de": "vorsichtig: „es scheint, dass …“.",
+      "ex": "{問題|もんだい}は{他|ほか}にあるように{思|おも}われる。",
+      "exDe": "Das Problem scheint woanders zu liegen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のであれば",
+      "j": 2,
+      "de": "„wenn es so ist, dass …“.",
+      "ex": "{行|い}くのであれば、{早|はや}いほうがいい。",
+      "exDe": "Wenn du schon gehst, dann besser früh."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "会議が長くなる主な原因として、筆者は何を{挙|あ}げているか。",
+      "qDe": "Worin sieht der Verfasser die Hauptursache?",
+      "options": ["始まる前の段取りが、{十分|じゅうぶん}にできていないこと。", "参加する人の、やる気が足りないこと。", "会議の回数が、月ごとに決まっていないこと。", "意見を言う人が、ほとんどいないこと。"],
+      "answer": 0,
+      "explain": "Satz 3: mangelnde Vorbereitung.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "„段取り“ umschreibt Vorbereitung.",
+          "ja": "準備が足りないことです。",
+          "stellen": [[2, "準備の不足"]]
+        },
+        {
+          "de": "Gerade nicht der Wille ist der Hauptgrund.",
+          "ja": "意欲より準備の問題です。",
+          "stellen": [[2, "意欲よりも"]]
+        },
+        {
+          "de": "Die Häufigkeit wird nicht als Ursache genannt.",
+          "ja": "回数の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schweigen kommt nicht vor.",
+          "ja": "意見がないという話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が{提案|ていあん}していることはどれか。",
+      "qDe": "Was schlägt der Verfasser vor?",
+      "options": ["会議を完全になくして、すべて文書で決めること。", "資料はその場で配り、全員で声に出して読むこと。", "ねらいと配布物を事前に知らせ、定時に終えること。", "{結論|けつろん}が出るまで、時間を決めずに続けること。"],
+      "answer": 2,
+      "explain": "Satz 6: Ziel und Unterlagen vorab teilen, Ende einhalten.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Abschaffen will der Text nicht.",
+          "ja": "会議をなくすとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das gilt gerade als Zeitverschwendung.",
+          "ja": "その場で読むと時間がかかります。",
+          "stellen": [[4, "半分の時間が過ぎてしまう"]]
+        },
+        {
+          "de": "Das umschreibt Vorab-Information und pünktliches Ende.",
+          "ja": "{目的|もくてき}と資料を前に共有して、時間を守ります。",
+          "stellen": [[5, "前もって共有し、終了の時刻を守る"]]
+        },
+        {
+          "de": "Das Gegenteil wird vorgeschlagen.",
+          "ja": "終わる時間を守ります。",
+          "stellen": [[5, "時刻を守る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "反対意見に対して、筆者はどう答えているか。",
+      "qDe": "Wie begegnet der Verfasser dem Einwand?",
+      "options": ["新しい考えは、短い会議でしか生まれないと述べている。", "反対する人は、会議に参加させないほうがよいと述べている。", "議論は不要なので、報告だけにすればよいと述べている。", "内容を種類で{分|わ}ければ、大事な話し合いに時間を使えると述べている。"],
+      "answer": 3,
+      "explain": "Satz 9: Berichte und Ideensammeln trennen.",
+      "evidence": [6, 7, 8],
+      "why": [
+        {
+          "de": "Der Text räumt ein, dass Ideen Muße brauchen.",
+          "ja": "ゆとりが必要だと認めています。",
+          "stellen": [[7, "ゆとりが欠かせない"]]
+        },
+        {
+          "de": "Niemand soll ausgeschlossen werden.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Diskussion bleibt wichtig.",
+          "ja": "必要な議論には時間を使います。",
+          "stellen": [[8, "必要な議論"]]
+        },
+        {
+          "de": "Das umschreibt das Trennen der Inhalte.",
+          "ja": "{分|わ}ければ、議論の時間ができます。",
+          "stellen": [[8, "分ければ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["長い会議ほど、社員の熱心さがよく表れる。", "時間の長短より、{目的|もくてき}に合った進め方が大切だ。", "会議の不満は、がまんして聞き流すのがよい。", "資料を作る時間を減らせば、会議は短くなる。"],
+      "answer": 1,
+      "explain": "Sätze 6 und 10: Gute Vorbereitung statt Länge.",
+      "evidence": [5, 9],
+      "why": [
+        {
+          "de": "Genau das bestreitet der Schlusssatz.",
+          "ja": "長さは熱意を表しません。",
+          "stellen": [[9, "熱意を示すものではない"]]
+        },
+        {
+          "de": "Das umschreibt: Es kommt auf Ziel und Ablauf an.",
+          "ja": "{目的|もくてき}を決めて進めることが大切です。",
+          "stellen": [[5, "目的と資料を前もって共有し"]]
+        },
+        {
+          "de": "Die Unzufriedenheit soll gelöst werden.",
+          "ja": "がまんする話ではありません。",
+          "stellen": [[0, "不満"]]
+        },
+        {
+          "de": "Vorbereitung ist gerade nötig.",
+          "ja": "準備は大切です。",
+          "stellen": [[2, "準備の不足"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

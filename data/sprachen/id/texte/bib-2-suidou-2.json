@@ -1,0 +1,120 @@
+{
+ "titel": "Pengumuman: air akan dimatikan",
+ "woerter": {
+  "Wasser": "air",
+  "stoppen, abgestellt sein": "berhenti, mati",
+  "Mitteilung": "pengumuman",
+  "dieser": "ini, itu",
+  "Wohnhaus": "apartemen",
+  "wohnen": "tinggal",
+  "alle (höflich)": "bapak dan ibu sekalian",
+  "an (Anrede)": "kepada",
+  "Dezember": "bulan Desember",
+  "der Fünfzehnte": "tanggal lima belas",
+  "Dienstag": "hari Selasa",
+  "Wasserleitung": "saluran air",
+  "Rohr": "pipa",
+  "reparieren": "memperbaiki",
+  "nachmittags": "siang, sore",
+  "ein Uhr": "pukul satu",
+  "von, ab; nachdem": "dari; setelah",
+  "drei Uhr": "pukul tiga",
+  "bis": "sampai",
+  "herauskommen": "keluar",
+  "werden": "menjadi",
+  "Küche": "dapur",
+  "nur": "hanya",
+  "nicht": "tidak",
+  "Bad": "kamar mandi",
+  "Toilette": "toilet",
+  "weil, da": "karena",
+  "Achtung, Vorsicht": "perhatian",
+  "bitte (…)": "silakan, tolong (…)",
+  "verwenden, brauchen": "memakai, membutuhkan",
+  "im Laufe des Vormittags": "selama pagi hari",
+  "Eimer": "ember",
+  "hineinfüllen": "mengisi",
+  "(vorsorglich) tun": "melakukan (lebih dulu)",
+  "wieder": "lagi",
+  "Anfang; はじめは = anfangs": "awal; はじめは = awalnya",
+  "ein wenig": "sedikit",
+  "braun": "cokelat",
+  "(in かもしれない) vielleicht": "(dalam かもしれない) mungkin",
+  "Zeit, Fall": "waktu, saat",
+  "eine Weile": "beberapa saat",
+  "herauslaufen lassen": "mengalirkan",
+  "verstehen": "mengerti",
+  "Sache": "barang",
+  "Vermieter, Vermieterin": "pemilik kontrakan",
+  "fragen": "bertanya"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan air tidak keluar?",
+   "erklaerung": "Kalimat 2 dan 3: tanggal 15 Desember pukul 13.00 sampai 15.00 – dua jam.",
+   "gruende": [
+    "Pagi hari air masih mengalir – saat itulah air ditampung.",
+    "Dari pukul satu sampai pukul tiga siang adalah dua jam.",
+    "Hanya satu hari.",
+    "Hari Selasa itu satu tanggal saja, bukan setiap minggu."
+   ]
+  },
+  {
+   "frage": "Apa yang sebaiknya dilakukan sebelum air dimatikan?",
+   "erklaerung": "Kalimat 5: pagi harinya, tampung air yang akan dipakai di ember.",
+   "gruende": [
+    "Kamar mandi disebut hanya karena di sana air juga tidak keluar.",
+    "Pemilik kontrakan dihubungi hanya kalau ada pertanyaan.",
+    "Menampung air berarti menyiapkannya untuk nanti.",
+    "Pagi hari toilet boleh dipakai seperti biasa."
+   ]
+  },
+  {
+   "frage": "Kalau air yang keluar lagi berwarna cokelat, apa yang dilakukan?",
+   "erklaerung": "Kalimat 7: alirkan dulu beberapa saat, baru dipakai.",
+   "gruende": [
+    "Jangan langsung dipakai – alirkan dulu.",
+    "Tidak disebut harus menunggu sampai besok.",
+    "Pemilik kontrakan hanya untuk bertanya.",
+    "しばらく水を出してから artinya: alirkan air beberapa saat."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 台所?",
+   "erklaerung": "台所 dibaca だいどころ (dapur).",
+   "gruende": [
+    "台 = だい, 所 = どころ: だいどころ.",
+    "Suku kata pertama bersuara: だい, bukan たい.",
+    "Dalam kata ini ところ menjadi bersuara: どころ.",
+    "しょ adalah bacaan on 所; dalam 台所 dibaca どころ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk ない tanpa い + くなる: menjadi tidak … lagi.",
+   "beispiel": "Karena hujan, gunungnya jadi tidak kelihatan."
+  },
+  "g2": {
+   "bedeutung": "ご + kata benda + ください: permintaan sopan dalam pengumuman.",
+   "beispiel": "Silakan gunakan yang di sini."
+  },
+  "g3": {
+   "bedeutung": "Bentuk て + おく: melakukan sesuatu lebih dulu.",
+   "beispiel": "Sebelum bepergian, saya pesan hotel dulu."
+  },
+  "g4": {
+   "bedeutung": "“mungkin …”, “bisa jadi …”.",
+   "beispiel": "Siang nanti mungkin hujan."
+  }
+ },
+ "saetze": {
+  "1": "Pada hari Selasa, 15 Desember, pipa air akan diperbaiki.",
+  "2": "Dari pukul 1 sampai 3 siang, air tidak akan keluar.",
+  "3": "Perhatikan bahwa air tidak hanya mati di dapur, tetapi juga di kamar mandi dan toilet.",
+  "4": "Air yang akan dipakai harap ditampung di ember pada pagi hari.",
+  "5": "Saat air mengalir lagi, awalnya mungkin agak kecokelatan.",
+  "6": "Jika demikian, alirkan air beberapa saat sebelum dipakai.",
+  "7": "Jika ada yang tidak jelas, tanyakan kepada pemilik apartemen."
+ }
+}

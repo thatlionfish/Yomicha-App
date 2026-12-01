@@ -1,0 +1,136 @@
+{
+ "titel": "A hand-drawn map",
+ "woerter": {
+  "handgezeichnet": "hand-drawn",
+  "Karte": "map",
+  "Freund, Freundin": "friend",
+  "neu": "new",
+  "Zuhause": "home",
+  "einladen": "to invite",
+  "Zeit, wenn": "time, when",
+  "Adresse": "address",
+  "schicken": "to send",
+  "der Rest": "the rest",
+  "Smartphone": "smartphone",
+  "Weg": "road",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "das": "that",
+  "um zu; obwohl": "for doing; although",
+  "neulich": "the other day",
+  "ich": "I",
+  "absichtlich": "on purpose",
+  "Papier": "paper",
+  "zeichnen": "to draw",
+  "Foto": "photo",
+  "(Foto) machen": "to take (a photo)",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Brot": "bread",
+  "Ecke": "corner",
+  "rechts": "right",
+  "rot": "red",
+  "Briefkasten": "postbox",
+  "vorbeigehen": "to pass",
+  "dritte": "third",
+  "sagen": "to say",
+  "Art": "manner",
+  "während": "while",
+  "jeden Tag": "every day",
+  "entlanggehen": "to pass along",
+  "was": "what",
+  "es gibt, sein": "there is, to be",
+  "überraschend": "surprisingly",
+  "wissen, kennen": "to know",
+  "Sache; das, was …": "thing; the act of …",
+  "bemerken": "to notice",
+  "nachprüfen": "to check",
+  "für, zum Zweck": "for, in order to",
+  "noch einmal ablaufen": "to walk again",
+  "klein": "small",
+  "Blumenladen": "flower shop",
+  "alt": "old",
+  "Brunnen": "well",
+  "目に入る = ins Auge fallen": "目に入る = to catch the eye",
+  "hineinkommen": "to come into",
+  "am Tag selbst": "on the day",
+  "ein wenig": "a little",
+  "sich verspäten": "to be late",
+  "ankommen": "to arrive",
+  "それでも = trotzdem": "それでも = even so",
+  "unterwegs": "on the way",
+  "reizend": "lovely",
+  "vorbeischauen": "to drop in",
+  "kommen": "to come",
+  "Blume": "flower",
+  "eine (Blume)": "one (flower)",
+  "überreichen": "to hold out",
+  "kennen, wissen": "to know",
+  "strahlend, lächelnd": "smiling",
+  "tun; sein": "to do; to feel"
+ },
+ "fragen": [
+  {
+   "frage": "What did the writer do the other day?",
+   "erklaerung": "Sentence 2: drew a map on purpose.",
+   "gruende": [
+    "Nobody was picked up.",
+    "No mistake.",
+    "No phone lesson.",
+    "It restates drawing a map and sending it."
+   ]
+  },
+  {
+   "frage": "What did drawing reveal?",
+   "erklaerung": "Sentence 4: knows little of the daily route.",
+   "gruende": [
+    "Distance plays no part.",
+    "It restates not really knowing the daily road.",
+    "No talent is mentioned.",
+    "That is not what was noticed."
+   ]
+  },
+  {
+   "frage": "Why was the friend a little late?",
+   "erklaerung": "Sentence 7: stopped at the flower shop.",
+   "gruende": [
+    "It restates dropping into the shop.",
+    "No getting lost.",
+    "No train.",
+    "Not stated."
+   ]
+  },
+  {
+   "frage": "What does the episode show?",
+   "erklaerung": "Sentences 5 and 7: both discovered things on the way.",
+   "gruende": [
+    "The friend arrived later.",
+    "It proved worthwhile.",
+    "It restates noticing shops and the well.",
+    "Sales are not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "それなのに: and yet.",
+   "beispiel": "I had a map. And yet I got lost."
+  },
+  "g2": {
+   "bedeutung": "〜ているうちに: while …",
+   "beispiel": "It got dark while we talked."
+  },
+  "g3": {
+   "bedeutung": "… といった具合だ: that's the sort of thing.",
+   "beispiel": "Bread in the morning, noodles at noon, that sort of thing."
+  }
+ },
+ "saetze": {
+  "0": "When you invite a friend to your new home, you just send the address and their phone shows the way.",
+  "1": "And yet the other day I deliberately drew a map on paper, photographed it and sent it.",
+  "2": "Something like: turn right at the bakery corner, go past the red mailbox, third house.",
+  "3": "As I drew it, I realized I knew surprisingly little about what was along the road I walk every day.",
+  "4": "When I walked it again to check, a little flower shop and an old well caught my eye.",
+  "5": "On the day, my friend arrived a little late.",
+  "6": "Still, my friend beamed and handed me a flower, saying, \"The flower shop on the way was lovely, so I stopped by.\""
+ }
+}

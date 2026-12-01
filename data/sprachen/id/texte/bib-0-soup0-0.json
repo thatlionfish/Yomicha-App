@@ -1,0 +1,50 @@
+{
+ "titel": "Sup sayur",
+ "woerter": {
+  "Gemüse": "sayur",
+  "(Zugehörigkeit)": "(dari)",
+  "Suppe": "sup",
+  "heute": "hari ini",
+  "(Thema)": "(topik)",
+  "(Objekt)": "(objek)",
+  "machen, zubereiten": "membuat, menyiapkan",
+  "Karotte": "wortel",
+  "und": "dan",
+  "Zwiebel": "bawang bombai",
+  "schneiden": "memotong",
+  "Eintopf": "makanan panci",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Wasser": "air",
+  "hineingeben": "memasukkan",
+  "zuletzt": "terakhir",
+  "Salz": "garam",
+  "ein wenig": "sedikit"
+ },
+ "fragen": [
+  {
+   "frage": "Sedang memasak apa?",
+   "erklaerung": "Kalimat 1: sup.",
+   "gruende": [
+    "Bukan salad.",
+    "Benar: sup.",
+    "Bukan roti.",
+    "Bukan kue."
+   ]
+  },
+  {
+   "frage": "Apa yang dimasukkan terakhir?",
+   "erklaerung": "Kalimat 4: sedikit garam.",
+   "gruende": [
+    "Bukan gula.",
+    "Air dimasukkan lebih dulu.",
+    "Bukan telur.",
+    "Benar: garam."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Hari ini saya membuat sup.",
+  "2": "Saya memasukkan air ke panci.",
+  "3": "Terakhir, saya menambahkan sedikit garam."
+ }
+}

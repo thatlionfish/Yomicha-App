@@ -1,0 +1,133 @@
+{
+  "id": "bib-0-kotori0-0",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Ein niedlicher Vogel",
+  "title": [
+    {"t": "かわいい", "g": "niedlich, hübsch", "j": 5},
+    {"t": "ことり", "g": "Vögelchen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "まい", "g": "jeder, jede"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ことり", "g": "Vögelchen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "きます", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Jeden Morgen kommt ein kleiner Vogel ans Fenster."
+    },
+    {
+      "tokens": [
+        {"t": "ことり", "g": "Vögelchen", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ちいさくて", "b": "ちいさい", "g": "klein", "j": 5},
+        {"t": "、"},
+        {"t": "きいろ", "g": "Gelb", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Der Vogel ist klein und gelb."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "あげます", "b": "あげる", "g": "geben (an andere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ことり", "g": "Vögelchen", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "うたいます", "b": "うたう", "g": "singen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ことりはなにいろですか。",
+      "qDe": "Welche Farbe hat der Vogel?",
+      "options": ["みどり", "あお", "きいろ", "ちゃいろ"],
+      "answer": 2,
+      "explain": "Satz 2: gelb.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Grün ist er nicht.",
+          "ja": "みどりではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Blau ist er nicht.",
+          "ja": "あおではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Er ist gelb.",
+          "ja": "きいろです。",
+          "stellen": [[1, "きいろ"]]
+        },
+        {
+          "de": "Braun ist er nicht.",
+          "ja": "ちゃいろではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ことりはいつきますか。",
+      "qDe": "Wann kommt der Vogel?",
+      "options": ["まいあさ", "まいばん", "にちようびだけ", "ふゆだけ"],
+      "answer": 0,
+      "explain": "Satz 1: jeden Morgen.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Richtig: Er kommt jeden Morgen.",
+          "ja": "まいあさきます。",
+          "stellen": [[0, "まいあさ"]]
+        },
+        {
+          "de": "Abends steht nicht da.",
+          "ja": "よるではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nicht nur sonntags.",
+          "ja": "にちようびだけではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Winter wird nicht genannt.",
+          "ja": "ふゆだけではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

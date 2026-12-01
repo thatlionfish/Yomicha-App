@@ -1,0 +1,122 @@
+{
+ "titel": "By train to the hot spring",
+ "woerter": {
+  "(Höflichkeitsvorsilbe)": "(polite prefix)",
+  "Zug, Bahn": "train",
+  "heiße Quelle, Thermalbad": "hot spring",
+  "letzte Woche": "last week",
+  "Sonntag": "Sunday",
+  "Freundin, Freund": "friend",
+  "Lin (Name)": "Lin (name)",
+  "Herr, Frau": "Mr., Ms.",
+  "fahren, gehen": "to go",
+  "neun Uhr": "nine o'clock",
+  "neun": "nine",
+  "Uhr": "o'clock",
+  "Schnellzug (Express)": "limited express",
+  "einsteigen, mitfahren": "to get on, to ride",
+  "Absicht": "intention",
+  "ich": "I",
+  "Verschlafen": "oversleeping",
+  "verschlafen": "to oversleep",
+  "tun, machen": "to do",
+  "(leider) …": "to end up (unfortunately)",
+  "nichts zu machen": "it cannot be helped",
+  "Art und Weise; 仕方がない = nichts zu machen": "way; 仕方がない = it cannot be helped",
+  "nicht (vorhanden)": "not (existing)",
+  "weil, da": "because, since",
+  "normal; Bummelzug": "ordinary; local",
+  "Sache; 〜ことにする = beschließen": "thing; 〜ことにする = to decide",
+  "eine Stunde": "one hour",
+  "Stunde, Zeit": "hour, time",
+  "eins": "one",
+  "lang": "long",
+  "(Zeit) dauern": "to take (time)",
+  "Fenster": "window",
+  "Meer": "sea",
+  "gut": "good",
+  "zu sehen sein": "to be visible",
+  "Bahnhof": "station",
+  "Sandwich": "sandwich",
+  "kaufen": "to buy",
+  "sehen, schauen": "to see, to look",
+  "während": "while",
+  "essen": "to eat",
+  "gemütlich, langsam": "slowly, leisurely",
+  "schön, macht Spaß": "fun",
+  "sagen": "to say",
+  "(für mich) tun": "to do (for me)",
+  "ankommen": "to arrive",
+  "Mittag": "noon",
+  "kurz nach Mittag": "just after noon",
+  "nach, vorbei": "past",
+  "Handtuch": "towel",
+  "leihen": "to borrow",
+  "heißes Wasser": "hot water",
+  "hineingehen": "to get in",
+  "sehr": "very",
+  "Gefühl; 気持ちがいい = angenehm": "feeling; 気持ちがいい = pleasant"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the two not take the express?",
+   "erklaerung": "Sentence 2: “I” overslept.",
+   "gruende": [
+    "The price is not mentioned.",
+    "The sea was a bonus on the way, not the reason.",
+    "朝おそくまでねていた restates ねぼうして.",
+    "There is no rain or stopped train."
+   ]
+  },
+  {
+   "frage": "What was the ride on the local train like?",
+   "erklaerung": "Sentences 4 and 5: longer, but with a view of the sea.",
+   "gruende": [
+    "けしきを楽しめた sums up the sea view.",
+    "It took longer, not shorter.",
+    "They did eat: sandwiches with a sea view.",
+    "It was long but not boring."
+   ]
+  },
+  {
+   "frage": "What do Lin's words show?",
+   "erklaerung": "Sentence 6: Lin enjoys the slow trip too.",
+   "gruende": [
+    "Someone enjoying a slow trip does not want to rush home.",
+    "“Going slowly is fun too” – no blame for oversleeping.",
+    "Lin says nothing about next time.",
+    "Lin says nothing about the bath itself."
+   ]
+  },
+  {
+   "frage": "What does ねぼうする mean?",
+   "erklaerung": "ねぼうする = to oversleep.",
+   "gruende": [
+    "That would be staying up late.",
+    "That is a nap.",
+    "Yes: sleeping past the time you meant to get up.",
+    "That is the opposite."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + しまう: something (unfortunately) happened.",
+   "beispiel": "I left my umbrella on the train."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことにする: “to decide to …”.",
+   "beispiel": "I decided to walk every morning."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + ながら: doing two things at once.",
+   "beispiel": "I study while listening to music."
+  }
+ },
+ "saetze": {
+  "1": "We meant to take the nine o'clock limited express, but I overslept.",
+  "3": "It took a whole hour longer, but we had a good view of the sea from the window.",
+  "4": "We bought sandwiches at the station and ate them while looking at the sea.",
+  "5": "Lin said, \"Taking it slow is fun too.\""
+ }
+}

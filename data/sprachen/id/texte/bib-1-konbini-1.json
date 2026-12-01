@@ -1,0 +1,99 @@
+{
+ "titel": "Minimarket di pagi hari",
+ "woerter": {
+  "Morgen": "pagi",
+  "(Zugehörigkeit)": "(dari)",
+  "Minimarkt (Konbini)": "minimarket (konbini)",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "jeder, jede": "setiap",
+  "gehen": "pergi",
+  "Reisbällchen": "onigiri",
+  "(Objekt)": "(objek)",
+  "zwei (Stück)": "dua",
+  "Tee": "teh",
+  "eine (Flasche)": "satu botol",
+  "kaufen": "membeli",
+  "Kasse": "kasir",
+  "Mensch": "orang",
+  "immer": "selalu",
+  "Lächeln": "senyum",
+  "ist": "adalah",
+  "Guten Morgen": "selamat pagi",
+  "heute": "hari ini",
+  "auch": "juga",
+  "kalt": "dingin",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "sagen": "berkata",
+  "kurz": "singkat",
+  "Gespräch; 話をする = sich unterhalten": "obrolan; 話をする = mengobrol",
+  "(Subjekt)": "(subjek)",
+  "froh": "senang",
+  "Gefühl": "perasaan",
+  "werden": "menjadi",
+  "danach": "setelah, nanti",
+  "Zug": "kereta",
+  "einsteigen": "naik",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "so; そうですね = ja, stimmt": "begitu; そうですね = benar"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dibeli “aku”?",
+   "erklaerung": "Kalimat 2: dua onigiri dan sebotol teh.",
+   "gruende": [
+    "Roti dan kopi tidak disebut.",
+    "Kalimat 2 menyebut keduanya.",
+    "Dua, ditambah teh.",
+    "Jus tidak disebut."
+   ]
+  },
+  {
+   "frage": "Seperti apa petugas kasirnya?",
+   "erklaerung": "Kalimat 3: selalu tersenyum.",
+   "gruende": [
+    "Sibuk tidak disebut.",
+    "Orangnya menyapa.",
+    "Orang di kasir.",
+    "Kalimat 3: selalu tersenyum."
+   ]
+  },
+  {
+   "frage": "Bagaimana perasaan “aku” setelah obrolan singkat?",
+   "erklaerung": "Kalimat 6: senang.",
+   "gruende": [
+    "Kalimat 6: senang.",
+    "Dingin itu soal cuaca.",
+    "Mengantuk tidak disebut.",
+    "Kebalikannya."
+   ]
+  },
+  {
+   "frage": "Apa arti えがお?",
+   "erklaerung": "えがお = wajah tersenyum.",
+   "gruende": [
+    "Itu wajah marah.",
+    "Itu wajah tidur.",
+    "Wajah yang tersenyum.",
+    "Bukan soal warna."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + も: juga …",
+   "beispiel": "Saya juga pergi."
+  },
+  "g2": {
+   "bedeutung": "ね di akhir: minta persetujuan.",
+   "beispiel": "Cuacanya bagus ya."
+  }
+ },
+ "saetze": {
+  "1": "Saya membeli dua onigiri dan sebotol teh.",
+  "2": "Kasirnya selalu tersenyum.",
+  "3": "Dia berkata, “Selamat pagi. Hari ini dingin lagi, ya.”",
+  "5": "Obrolannya singkat, tetapi membuat saya senang."
+ }
+}

@@ -1,0 +1,477 @@
+{
+  "id": "bib-7-ryoukinsa-7",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Zwei Meinungen: höhere Preise für Touristen?",
+  "title": [
+    {"t": "観光客", "r": "かんこうきゃく", "g": "Touristen"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "高く", "r": "たかく", "ruby": [["高", "たか"], ["く", ""]], "b": "高い", "g": "hoch", "j": 5},
+    {"t": "する", "g": "tun, machen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "公平", "r": "こうへい", "g": "gerecht", "j": 3},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "観光地", "r": "かんこうち", "g": "Touristenort"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "訪問者", "r": "ほうもんしゃ", "g": "Besuchende"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "差", "r": "さ", "g": "Unterschied", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つける", "g": "(Namen) geben", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "賛成", "r": "さんせい", "g": "Zustimmung", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "大勢", "r": "おおぜい", "g": "viele Menschen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "訪れれば", "r": "おとずれれば", "ruby": [["訪", "おとず"], ["れれば", ""]], "b": "訪れる", "g": "besuchen", "j": 1},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "掃除", "r": "そうじ", "g": "Fegen, Reinigung", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Kommen viele Gäste mit Bussen, kosten Straßenreinigung, Toilettenpflege und die Reparatur alter Bauten viel Geld."
+    },
+    {
+      "tokens": [
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ふだん", "g": "sonst", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "税金", "r": "ぜいきん", "g": "Steuer", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通して", "r": "とおして", "ruby": [["通", "とお"], ["して", ""]], "b": "通す", "g": "durch … hindurch", "j": 3},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Anwohner tragen diese Kosten ohnehin ständig über ihre Steuern."
+    },
+    {
+      "tokens": [
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "応分", "r": "おうぶん", "g": "angemessen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "支払い", "r": "しはらい", "ruby": [["支払", "しはら"], ["い", ""]], "g": "Bezahlung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求める", "r": "もとめる", "ruby": [["求", "もと"], ["める", ""]], "g": "verlangen, bitten um", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "むしろ", "g": "vielmehr", "j": 3, "gr": "g2"},
+        {"t": "公平", "r": "こうへい", "g": "gerecht", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "言えるだろう", "r": "いえるだろう", "ruby": [["言", "い"], ["えるだろう", ""]], "b": "言える", "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch von Besuchern einen angemessenen Beitrag zu verlangen, ist wohl eher gerecht zu nennen."
+    },
+    {
+      "tokens": [
+        {"t": "集めた", "r": "あつめた", "ruby": [["集", "あつ"], ["めた", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い道", "r": "つかいみち", "ruby": [["使", "つか"], ["い", ""], ["道", "みち"]], "g": "Verwendung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "明らかに", "r": "あきらかに", "ruby": [["明", "あき"], ["らかに", ""]], "b": "明らか", "g": "klar", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "得やすい", "r": "えやすい", "ruby": [["得", "え"], ["やすい", ""]], "g": "leicht zu gewinnen"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Legt man offen, wofür das Geld verwendet wird, dürfte man auch leichter das Verständnis der Gäste gewinnen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "集める", "r": "あつめる", "ruby": [["集", "あつ"], ["める", ""]], "g": "sammeln", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "出身", "r": "しゅっしん", "g": "Herkunft", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "値段", "r": "ねだん", "g": "Preis", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変える", "r": "かえる", "ruby": [["変", "か"], ["える", ""]], "g": "ändern", "j": 4},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "考えた", "r": "かんがえた", "ruby": [["考", "かんが"], ["えた", ""]], "b": "考える", "g": "nachdenken", "j": 4},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dass man Gebühren einnehmen muss, verstehe ich, doch den Preis nach Herkunft zu staffeln, sollte man gut überlegen."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "倍", "r": "ばい", "g": "doppelt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示されれば", "r": "しめされれば", "ruby": [["示", "しめ"], ["されれば", ""]], "b": "示す", "g": "zeigen", "j": 3},
+        {"t": "、"},
+        {"t": "喜んで", "r": "よろこんで", "ruby": [["喜", "よろこ"], ["んで", ""]], "b": "喜ぶ", "g": "sich freuen", "j": 4},
+        {"t": "迎えられていない", "r": "むかえられていない", "ruby": [["迎", "むか"], ["えられていない", ""]], "b": "迎える", "g": "empfangen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いるだろう", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn für dieselbe Aussicht der doppelte Preis verlangt wird, fühlen sich manche wohl nicht willkommen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "、"},
+        {"t": "線", "r": "せん", "g": "Linie", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引く", "r": "ひく", "ruby": [["引", "ひ"], ["く", ""]], "g": "nachschlagen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "簡単で", "r": "かんたんで", "ruby": [["簡単", "かんたん"], ["で", ""]], "b": "簡単", "g": "einfach", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Außerdem ist es nicht einfach, die Grenze zu ziehen, wer als Anwohner gilt."
+    },
+    {
+      "tokens": [
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "通う", "r": "かよう", "ruby": [["通", "かよ"], ["う", ""]], "g": "regelmäßig hingehen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "住んでいた", "r": "すんでいた", "ruby": [["住", "す"], ["んでいた", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Wie steht es mit Pendlern aus Nachbarorten oder mit früheren Bewohnern?"
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "混雑", "r": "こんざつ", "g": "Andrang", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "時間帯", "r": "じかんたい", "g": "Zeitfenster"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "全員", "r": "ぜんいん", "g": "alle", "j": 3},
+        {"t": "一律", "r": "いちりつ", "g": "einheitlich", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "上げる", "r": "あげる", "ruby": [["上", "あ"], ["げる", ""]], "g": "erheben", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
+        {"t": "、"},
+        {"t": "不公平感", "r": "ふこうへいかん", "g": "Gefühl der Ungerechtigkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分散", "r": "ぶんさん", "g": "Verteilung", "j": 1},
+        {"t": "させる", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "効果", "r": "こうか", "g": "Wirkung", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "期待", "r": "きたい", "g": "Erwartung", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Erhöht man dagegen an vollen Tagen oder Uhrzeiten den Preis für alle gleich, ist das Ungerechtigkeitsgefühl gering, und man kann auf eine Entzerrung der Besucherströme hoffen."
+    },
+    {
+      "tokens": [
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "照らして", "r": "てらして", "ruby": [["照", "て"], ["らして", ""]], "b": "照らす", "g": "(に照らして = im Licht von)", "j": 2, "gr": "g1"},
+        {"t": "、"},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大切で", "r": "たいせつで", "ruby": [["大切", "たいせつ"], ["で", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s13.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に照らして",
+      "j": 2,
+      "de": "„gemessen an“.",
+      "ex": "{目的|もくてき}に{照|て}らして{考|かんが}える。",
+      "exDe": "Man überlegt gemessen am Ziel."
+    },
+    {
+      "id": "g2",
+      "pattern": "むしろ",
+      "j": 2,
+      "de": "„eher, im Gegenteil“.",
+      "ex": "{休|やす}むより、むしろ{動|うご}きたい。",
+      "exDe": "Statt zu ruhen möchte ich mich eher bewegen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが料金に差をつけることに賛成する理由は何か。",
+      "qDe": "Warum befürwortet A den Preisunterschied?",
+      "options": ["住民のほうが、観光地をよく知っているから。", "料金を上げれば、住民が増えるから。", "客が増えてかかる費用を、訪れる側も{分|わ}け{合|あ}うべきだから。", "観光客は、値段が高いほど喜ぶから。"],
+      "answer": 2,
+      "explain": "Sätze 3 bis 5: Besucher verursachen Kosten, die Anwohner schon tragen.",
+      "evidence": [2, 3, 4],
+      "why": [
+        {
+          "de": "Ortskenntnis spielt keine Rolle.",
+          "ja": "知識の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zuzug ist kein Argument.",
+          "ja": "住民が増える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den angemessenen Beitrag der Besucher.",
+          "ja": "訪れる人も費用を払うべきだからです。",
+          "stellen": [[4, "応分の支払いを求める"]]
+        },
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "喜ぶとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが{指摘|してき}する難しさは、どれか。",
+      "qDe": "Welche Schwierigkeit nennt B?",
+      "options": ["住民とそうでない人の境目を、決めること。", "掃除をする人を、毎日集めること。", "古い建物を、{修理|しゅうり}できる技術を探すこと。", "お金の使い道を、{秘密|ひみつ}にすること。"],
+      "answer": 0,
+      "explain": "Sätze 10 und 11: Wer zählt als Einwohner?",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Das umschreibt die Grenzziehung.",
+          "ja": "だれを住民とするかが難しいのです。",
+          "stellen": [[9, "線を引くのは簡単ではない"]]
+        },
+        {
+          "de": "Personal ist kein Thema bei B.",
+          "ja": "人を集める話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Technik wird nicht erwähnt.",
+          "ja": "技術の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geheimhaltung will niemand.",
+          "ja": "Aは明らかにすると言っています。",
+          "stellen": [[5, "使い道を明らかにすれば"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが{比較的|ひかくてき}よいと考える方法はどれか。",
+      "qDe": "Welche Methode hält B für besser?",
+      "options": ["住民の料金だけを、{無料|むりょう}にする方法。", "{出身|しゅっしん}の国ごとに、細かく値段を決める方法。", "観光客の人数を、{抽選|ちゅうせん}で一日百人にする方法。", "込み合う時期に、だれに対しても同じく値段を上げる方法。"],
+      "answer": 3,
+      "explain": "Satz 12: höhere Preise zu Stoßzeiten für alle.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Das schlägt B nicht vor.",
+          "ja": "{無料|むりょう}にする話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade das lehnt B ab.",
+          "ja": "{出身|しゅっしん}で変えることに{慎重|しんちょう}です。",
+          "stellen": [[7, "出身によって値段を変えるやり方"]]
+        },
+        {
+          "de": "Eine Auslosung kommt nicht vor.",
+          "ja": "{抽選|ちゅうせん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt einheitlich höhere Preise zu Stoßzeiten.",
+          "ja": "全員の料金を同じように上げる方法です。",
+          "stellen": [[11, "全員一律に上げる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの両方が認めていることは何か。",
+      "qDe": "Was erkennen beide an?",
+      "options": ["観光客は、これ以上受け入れるべきではないこと。", "観光地を{保|たも}つためのお金を、集める必要があること。", "住民には、税金の負担がないこと。", "料金の差は、必ず客の理解を得られること。"],
+      "answer": 1,
+      "explain": "Sätze 3 und 8: Es muss Geld eingenommen werden.",
+      "evidence": [2, 7],
+      "why": [
+        {
+          "de": "Keiner will Gäste abweisen.",
+          "ja": "断る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "A begründet es, B räumt es ein.",
+          "ja": "二人ともお金が必要だと言っています。",
+          "stellen": [[7, "費用を集める必要があることは分かる"]]
+        },
+        {
+          "de": "Anwohner zahlen laut A Steuern.",
+          "ja": "住民は税金を払っています。",
+          "stellen": [[3, "税金を通して"]]
+        },
+        {
+          "de": "B bezweifelt gerade das.",
+          "ja": "Bは{歓迎|かんげい}されないと感じる人もいると言います。",
+          "stellen": [[8, "喜んで迎えられていないと感じる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

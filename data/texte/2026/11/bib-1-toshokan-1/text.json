@@ -1,0 +1,289 @@
+{
+  "id": "bib-1-toshokan-1",
+  "date": "2026-11-24",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 1,
+  "titleDe": "Aushang: Die Bibliothek macht Ferien",
+  "title": [
+    {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+    {"t": "の"},
+    {"t": "おしらせ", "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "から", "g": "von, ab"},
+        {"t": "、"},
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "へ", "g": "an (Empfänger)"},
+        {"t": "の"},
+        {"t": "おしらせ", "g": "Mitteilung"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Eine Mitteilung der Bibliothek an alle."
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "二十九日", "r": "にじゅうくにち", "g": "der 29."},
+        {"t": "から", "g": "von, ab", "gr": "g1"},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "三日", "r": "みっか", "g": "der 3.", "j": 5},
+        {"t": "まで", "g": "bis", "gr": "g1"},
+        {"t": "、"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "は"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "geschlossen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Vom 29. Dezember bis zum 3. Januar ist die Bibliothek geschlossen."
+    },
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "二十八日", "r": "にじゅうはちにち", "g": "der 28."},
+        {"t": "まで", "g": "bis"},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "かえして", "b": "かえす", "g": "zurückgeben", "j": 5, "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bitte geben Sie Ihre Bücher bis zum 28. Dezember zurück."
+    },
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "geschlossen", "j": 5},
+        {"t": "の"},
+        {"t": "間", "r": "あいだ", "g": "während; 休みの間 = während der Schließzeit", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の"},
+        {"t": "右", "r": "みぎ", "g": "rechts", "j": 5},
+        {"t": "に"},
+        {"t": "ある", "g": "sich befinden", "j": 5},
+        {"t": "ポスト", "g": "Briefkasten, Rückgabekasten", "j": 5},
+        {"t": "に"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineinlegen, einwerfen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Werfen Sie Bücher während der Schließzeit bitte in den Kasten rechts neben der Tür."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "四日", "r": "よっか", "g": "der 4.", "j": 5},
+        {"t": "から", "g": "von, ab"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "von, ab"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "あいています", "b": "あく", "g": "geöffnet sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ab dem 4. Januar ist von zehn Uhr vormittags bis sechs Uhr abends geöffnet."
+    },
+    {
+      "tokens": [
+        {"t": "あたらしい", "g": "neu", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "も"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "入ります", "r": "はいります", "ruby": [["入", "はい"], ["ります", ""]], "b": "入る", "g": "hereinkommen, neu dazukommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "の"},
+        {"t": "へや", "g": "Raum, Zimmer", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "四日", "r": "よっか", "g": "der 4.", "j": 5},
+        {"t": "から", "g": "von, ab"},
+        {"t": "つかえます", "b": "つかえる", "g": "benutzen können", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch der Computerraum kann ab dem 4. Januar benutzt werden."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "gut, freundlich", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜から〜まで",
+      "j": 5,
+      "de": "„von … bis …“ (Zeit oder Ort).",
+      "ex": "{月曜日|げつようび}から{金曜日|きんようび}まではたらきます。",
+      "exDe": "Ich arbeite von Montag bis Freitag."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てください",
+      "j": 5,
+      "de": "て-Form + ください: höfliche Bitte.",
+      "ex": "ここにすわってください。",
+      "exDe": "Bitte setzen Sie sich hierhin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{図書館|としょかん}はいつ休みですか。",
+      "qDe": "Wann ist die Bibliothek geschlossen?",
+      "options": ["{十二月|じゅうにがつ}{二十八日|にじゅうはちにち}から{一月|いちがつ}{三日|みっか}まで", "{十二月|じゅうにがつ}{二十九日|にじゅうくにち}から{一月|いちがつ}{三日|みっか}まで", "{十二月|じゅうにがつ}{二十九日|にじゅうくにち}から{一月|いちがつ}{四日|よっか}まで", "{一月|いちがつ}{四日|よっか}から"],
+      "answer": 1,
+      "explain": "Satz 2: 十二月二十九日から一月三日まで – vom 29.12. bis zum 3.1.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Der erste Tag stimmt nicht: Am 28. ist noch offen, bis dahin sollen die Bücher zurück.",
+          "ja": "二十八日は休みではありません。本をかえす日です。",
+          "stellen": [[1, "十二月二十九日から"], [2, "十二月二十八日までに"]]
+        },
+        {
+          "de": "十二月二十九日から一月三日まで – genau diese Spanne nennt der Aushang.",
+          "ja": "休みは十二月二十九日から一月三日までです。",
+          "stellen": [[1, "十二月二十九日から一月三日まで"]]
+        },
+        {
+          "de": "Der letzte Tag stimmt nicht: Am 4. Januar ist die Bibliothek wieder offen.",
+          "ja": "一月四日は休みではありません。あいています。",
+          "stellen": [[4, "一月四日からは"]]
+        },
+        {
+          "de": "Ab dem 4. Januar ist wieder geöffnet – das ist das Gegenteil von Ruhezeit.",
+          "ja": "一月四日からはあいています。",
+          "stellen": [[4, "一月四日からは、午前十時から午後六時まであいています"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "休みの間、本はどうしますか。",
+      "qDe": "Was macht man in der Schließzeit mit den Büchern?",
+      "options": ["ポストに入れる", "うちにおいておく", "まどぐちにもっていく", "えきにもっていく"],
+      "answer": 0,
+      "explain": "Satz 4: ドアの右にあるポストに本を入れてください – in den Rückgabekasten rechts neben der Tür.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "ドアの右にあるポストに本を入れてください – in den Kasten neben der Tür.",
+          "ja": "本はポストに入れます。",
+          "stellen": [[3, "ポストに本を入れてください"]]
+        },
+        {
+          "de": "Davon, die Bücher zu Hause zu behalten, steht nichts da – man gibt sie in den Kasten.",
+          "ja": "うちにおいておくとは書いてありません。",
+          "stellen": [[3, "ポストに本を入れてください"]]
+        },
+        {
+          "de": "Ein Schalter kommt nicht vor; während der Ferien ist die Bibliothek zu.",
+          "ja": "休みの間、{図書館|としょかん}の中には入りません。",
+          "stellen": [[3, "ポストに本を入れてください"]]
+        },
+        {
+          "de": "Zum Bahnhof müssen die Bücher nicht.",
+          "ja": "えきは出てきません。",
+          "stellen": [[3, "ドアの右にあるポスト"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一月四日から何がつかえますか。",
+      "qDe": "Was kann man ab dem 4. Januar benutzen?",
+      "options": ["パソコンのへや", "ポスト", "えいがかん", "カフェ"],
+      "answer": 0,
+      "explain": "Satz 7: パソコンのへやも、一月四日からつかえます.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "パソコンのへやも、一月四日からつかえます – der Computerraum ist ab dann nutzbar.",
+          "ja": "一月四日からパソコンのへやがつかえます。",
+          "stellen": [[6, "パソコンのへやも、一月四日からつかえます"]]
+        },
+        {
+          "de": "Den Rückgabekasten benutzt man während der Ferien, nicht erst ab dem 4. Januar.",
+          "ja": "ポストは休みの間につかいます。",
+          "stellen": [[3, "休みの間は"]]
+        },
+        {
+          "de": "Ein Kino kommt in dem Aushang nicht vor.",
+          "ja": "えいがかんは出てきません。",
+          "stellen": [[6, "パソコンのへや"]]
+        },
+        {
+          "de": "Von einem Café ist nicht die Rede.",
+          "ja": "カフェは出てきません。",
+          "stellen": [[6, "パソコンのへや"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「図書館」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 図書館?",
+      "options": ["としょかん", "としょうかん", "ずしょかん", "としよかん"],
+      "answer": 0,
+      "explain": "図書館 liest man としょかん (Bibliothek).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "図 = と, 書 = しょ, 館 = かん: としょかん.",
+          "ja": "「図書館」は「としょかん」と読みます。",
+          "stellen": [[0, "図書館"]]
+        },
+        {
+          "de": "書 wird hier kurz gesprochen: しょ, nicht しょう.",
+          "ja": "「しょ」はみじかいです。",
+          "stellen": [[0, "図書館"]]
+        },
+        {
+          "de": "図 liest man in diesem Wort と, nicht ず (ず ist 地図 ちず).",
+          "ja": "ここの「図」は「と」です。「ず」は「地図（ちず）」です。",
+          "stellen": [[0, "図書館"]]
+        },
+        {
+          "de": "Das よ ist klein: しょ ist eine Silbe, しよ wären zwei.",
+          "ja": "小さい「ょ」をつかいます。",
+          "stellen": [[0, "図書館"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

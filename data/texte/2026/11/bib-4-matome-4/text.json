@@ -1,0 +1,364 @@
+{
+  "id": "bib-4-matome-4",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Mitschreiben in eigenen Worten",
+  "title": [
+    {"t": "ノート", "g": "Heft", "j": 5},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+    {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "授業中", "r": "じゅぎょうちゅう", "g": "während des Unterrichts"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "文字", "r": "もじ", "g": "Schrift", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "写す", "r": "うつす", "ruby": [["写", "うつ"], ["す", ""]], "g": "abschreiben", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一生", "r": "いっしょう", "g": "(一生けんめい = mit aller Kraft)", "j": 3},
+        {"t": "けんめいに", "b": "けんめい", "g": "eifrig", "j": 2},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "beschäftigt", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "耳", "r": "みみ", "g": "Ohr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残りにくい", "r": "のこりにくい", "ruby": [["残", "のこ"], ["りにくい", ""]], "g": "schwer hängen bleiben"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ist man jedoch mit den Händen beschäftigt, bleiben die Erklärungen kaum im Ohr."
+    },
+    {
+      "tokens": [
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "できて", "b": "できる", "g": "entstehen; (jemanden) gewinnen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "nicht verstehen", "j": 5, "bg": "verstehen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch wenn die Mitschrift ordentlich wird, versteht man beim späteren Lesen manchmal den Inhalt nicht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大学生", "r": "だいがくせい", "g": "Student, Studentin", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "サトウさん", "g": "Satō (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "書き方", "r": "かきかた", "ruby": [["書", "か"], ["き", ""], ["方", "かた"]], "g": "Art zu schreiben"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変えた", "r": "かえた", "ruby": [["変", "か"], ["えた", ""]], "b": "変える", "g": "wechseln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞き", "r": "きき", "ruby": [["聞", "き"], ["き", ""]], "b": "聞く", "g": "zuhören", "j": 5},
+        {"t": "、"},
+        {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "まとめるように", "b": "まとめる", "g": "zusammenstellen", "j": 3, "gr": "g1"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g1", "bg": "tun, machen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Sato hört nun zuerst zu und fasst nur das, was wichtig erscheint, kurz in eigenen Worten zusammen."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "nicht verstehen", "j": 5, "bg": "verstehen"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "マーク", "g": "Markierung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つけて", "b": "つける", "g": "befestigen", "j": 5},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Unklare Stellen bekommen eine kleine Markierung."
+    },
+    {
+      "tokens": [
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べ", "r": "しらべ", "ruby": [["調", "しら"], ["べ", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たずね", "b": "たずねる", "g": "fragen", "j": 4},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "深まる", "r": "ふかまる", "ruby": [["深", "ふか"], ["まる", ""]], "g": "tiefer werden", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn man diese Stellen nach dem Unterricht nachschlägt oder Freunde fragt, vertiefe sich das Verständnis."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "umformulieren", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "gründlich", "j": 5},
+        {"t": "考えなければ", "r": "かんがえなければ", "ruby": [["考", "かんが"], ["えなければ", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Um etwas in eigene Worte zu fassen, muss man gründlich über den Inhalt nachdenken."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "覚える", "r": "おぼえる", "ruby": [["覚", "おぼ"], ["える", ""]], "g": "sich merken", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近道", "r": "ちかみち", "g": "Abkürzung"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Gerade diese Mühe ist vielleicht die Abkürzung zum Behalten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようにする",
+      "j": 3,
+      "de": "„darauf achten, … zu tun“ – eine Gewohnheit, die man sich vornimmt.",
+      "ex": "{毎朝|まいあさ}、{野菜|やさい}を{食|た}べるようにしている。",
+      "exDe": "Ich achte darauf, jeden Morgen Gemüse zu essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜こそ",
+      "j": 2,
+      "de": "Betonung: „gerade … (und nichts anderes)“.",
+      "ex": "{今年|ことし}こそ{旅行|りょこう}に{行|い}きたい。",
+      "exDe": "Dieses Jahr aber wirklich möchte ich verreisen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "文字をそのまま写すことの問題は何か。",
+      "qDe": "Was ist das Problem beim bloßen Abschreiben?",
+      "options": ["書くことに気を取られて、説明が頭に入りにくくなる。", "字がだんだん小さくなって、読み返すのが難しくなる。", "先生が書くのが速すぎて、とても写し終わらなくなる。", "ノートがきたなくなって、友人に貸せなくなってしまう。"],
+      "answer": 0,
+      "explain": "Satz 2: Wer mit der Hand beschäftigt ist, behält die Erklärung schlecht.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das sagt mit anderen Worten, dass die Erklärung nicht im Ohr bleibt.",
+          "ja": "書くのに忙しくて、説明が残らないからです。",
+          "stellen": [[1, "説明は耳に残りにくい"]]
+        },
+        {
+          "de": "Die Schriftgröße spielt keine Rolle.",
+          "ja": "字の大きさの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Tempo der Lehrkraft steht nichts da.",
+          "ja": "先生の速さは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Hefte können sogar schön werden.",
+          "ja": "ノートはきれいにできることもあります。",
+          "stellen": [[2, "ノートはきれいにできても"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "サトウさんの新しい書き方はどれか。",
+      "qDe": "Wie schreibt Satō jetzt mit?",
+      "options": ["説明を聞きながら、すべての文を急いで書き取る。", "友人のノートを借りて、後で家できれいに写し直す。", "聞いた内容から要点を選び、{自分|じぶん}の表現で{短|みじか}く書く。", "{授業中|じゅぎょうちゅう}は何も書かず、帰ってから思い出して書く。"],
+      "answer": 2,
+      "explain": "Satz 5: zuhören, Wichtiges auswählen, selbst formulieren.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Genau das tut Satō nicht mehr.",
+          "ja": "全部書くのはやめました。",
+          "stellen": [[4, "大切だと思った点だけ"]]
+        },
+        {
+          "de": "Abschreiben von Freunden kommt nicht vor.",
+          "ja": "友だちのノートは借りません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „Wichtiges in eigenen Worten kurz zusammenfassen“.",
+          "ja": "大切な点を{自分|じぶん}の言葉でまとめます。",
+          "stellen": [[4, "自分の言葉で短くまとめる"]]
+        },
+        {
+          "de": "Satō schreibt sehr wohl im Unterricht, nur weniger.",
+          "ja": "{授業中|じゅぎょうちゅう}にも{短|みじか}く書いています。",
+          "stellen": [[4, "短くまとめる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "マークをつけた{部分|ぶぶん}を、サトウさんはどうするか。",
+      "qDe": "Was macht Satō mit den markierten Stellen?",
+      "options": ["次の{授業|じゅぎょう}で、先生がもう一度説明するまで待っておく。", "{授業|じゅぎょう}が終わってから、{自分|じぶん}で確かめるか、だれかに聞く。", "試験の前の日に、まとめて何度も声に出して読んでみる。", "大切ではない{部分|ぶぶん}だと考えて、後で全部消してしまう。"],
+      "answer": 1,
+      "explain": "Satz 7: nach dem Unterricht nachschlagen oder fragen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Satō wartet nicht, sondern wird selbst aktiv.",
+          "ja": "先生を待つとは書いてありません。",
+          "stellen": [[6, "授業の後で"]]
+        },
+        {
+          "de": "Das entspricht „nachschlagen oder Freunde fragen“.",
+          "ja": "後で調べたり、友だちに聞いたりします。",
+          "stellen": [[6, "調べたり、友人にたずねたり"]]
+        },
+        {
+          "de": "Lautes Lesen vor Prüfungen kommt nicht vor.",
+          "ja": "声に出して読む話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Stellen sind unverstanden, nicht unwichtig.",
+          "ja": "マークは{分|わ}からない所の{印|しるし}です。",
+          "stellen": [[5, "分からないところ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その手間」とは、何を指すか。",
+      "qDe": "Worauf bezieht sich „diese Mühe“?",
+      "options": ["黒い文字と赤い文字を、場所によって{使|つか}い{分|わ}けること。", "ノートをきれいにするために、ていねいに{線|せん}を引くこと。", "{分|わ}からない言葉を、一つ残らず辞書で調べていくこと。", "頭を使って、聞いたことを{自分|じぶん}の表現に言いかえること。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: nachdenken, um es selbst zu formulieren.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Von Farben ist nicht die Rede.",
+          "ja": "色の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Linien ziehen kommt nicht vor.",
+          "ja": "{線|せん}を引く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nachschlagen aller Wörter wird nicht verlangt.",
+          "ja": "全部の言葉を調べるとは言っていません。",
+          "stellen": [[7, "自分の言葉に直す"]]
+        },
+        {
+          "de": "Gemeint ist das Nachdenken beim Umformulieren aus dem Satz davor.",
+          "ja": "{自分|じぶん}の言葉に直すために考えることです。",
+          "stellen": [[7, "内容をよく考えなければならない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

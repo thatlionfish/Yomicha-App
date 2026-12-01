@@ -1,0 +1,53 @@
+{
+ "titel": "Photos of the sea",
+ "woerter": {
+  "Meer": "sea",
+  "(Zugehörigkeit)": "(of)",
+  "Foto": "photo",
+  "Sommerferien": "summer holidays",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "an": "to",
+  "gehen": "to go",
+  "Wasser": "water",
+  "(Thema)": "(topic)",
+  "blau": "blue",
+  "schön": "fun",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "Freund, Freundin": "friend",
+  "und": "and",
+  "Eis": "ice cream",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Kamera": "camera",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "viele": "many",
+  "(Foto) machen": "to take (a photo)"
+ },
+ "fragen": [
+  {
+   "frage": "Where did they go?",
+   "erklaerung": "Sentence 1: the sea.",
+   "gruende": [
+    "Not the mountains.",
+    "Correct: to the sea.",
+    "Not the town.",
+    "Not the river."
+   ]
+  },
+  {
+   "frage": "What did they eat?",
+   "erklaerung": "Sentence 3: ice cream.",
+   "gruende": [
+    "Not ramen.",
+    "Not pizza.",
+    "No rice balls.",
+    "Correct: ice cream."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "During summer vacation, I went to the sea.",
+  "2": "I ate ice cream with friends."
+ }
+}

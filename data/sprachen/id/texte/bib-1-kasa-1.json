@@ -1,0 +1,108 @@
+{
+ "titel": "Orang yang baik hati",
+ "woerter": {
+  "freundlich, lieb": "ramah, baik hati",
+  "Person": "orang",
+  "gestern": "kemarin",
+  "Nachmittag": "siang, sore",
+  "plötzlich": "tiba-tiba",
+  "Regen": "hujan",
+  "fallen (Regen)": "turun (hujan)",
+  "ich": "aku",
+  "Regenschirm": "payung",
+  "nicht haben": "tidak punya",
+  "Bahnhof": "stasiun",
+  "vor": "sebelum",
+  "in Not sein": "kebingungan",
+  "diese, jene": "itu, tersebut",
+  "Zeitpunkt": "saat",
+  "weiblich, Frau": "perempuan",
+  "bitte (beim Anbieten)": "silakan",
+  "dieser": "ini",
+  "benutzen": "memakai",
+  "bitte (…)": "tolong (…)",
+  "sagen": "berkata",
+  "Auto": "mobil",
+  "nach Hause fahren": "pulang kampung",
+  "lächeln, lachen": "tersenyum, tertawa",
+  "heute Morgen": "tadi pagi",
+  "Nähe, neben": "dekat, samping",
+  "Konbini (kleiner Laden)": "konbini (toko serba ada)",
+  "zurückgeben": "mengembalikan",
+  "gehen": "pergi",
+  "dort": "di sana",
+  "arbeiten": "bekerja",
+  "hören": "mendengar",
+  "Dank, Dankeschön": "ucapan terima kasih",
+  "klein": "kecil",
+  "Schokolade": "cokelat",
+  "überreichen": "menyerahkan",
+  "in Strömen (Regen)": "deras (hujan)",
+  "(Partikel: auf diese Weise)": "(partikel: dengan cara)"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa “aku” kebingungan di depan stasiun?",
+   "erklaerung": "Kalimat 1 dan 2: tiba-tiba hujan dan “aku” tidak punya payung.",
+   "gruende": [
+    "Kereta tidak disebut.",
+    "Hujan turun dan payungnya tidak ada.",
+    "Uang tidak dibahas dalam cerita ini.",
+    "Tidak ada yang tersesat."
+   ]
+  },
+  {
+   "frage": "Mengapa wanita itu tidak memerlukan payungnya?",
+   "erklaerung": "Kalimat 4: わたしは車でかえりますから – ia pulang naik mobil.",
+   "gruende": [
+    "Tidak disebut hujannya sudah reda.",
+    "Tidak disebut ada dua payung.",
+    "車でかえります – di mobil ia tidak akan basah.",
+    "Ia tidak menunggu siapa pun; ia pulang."
+   ]
+  },
+  {
+   "frage": "Apa alasan utama “aku” pergi ke konbini pagi ini?",
+   "erklaerung": "Kalimat 5: かさを返しに行きました – untuk mengembalikan payung pinjaman.",
+   "gruende": [
+    "Cokelat itu hanya tambahan sebagai ucapan terima kasih.",
+    "Tidak ada yang membeli payung baru.",
+    "“Aku” tidak mencari kerja – wanita itu yang bekerja di sana.",
+    "“Mengembalikan barang pinjaman” sama dengan かさを返しに行きました."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 女の人?",
+   "erklaerung": "女の人 dibaca おんなのひと (wanita).",
+   "gruende": [
+    "女 = おんな, 人 = ひと: おんなのひと.",
+    "おとこのひと adalah pria (男の人).",
+    "女 dibaca じょ dalam kata gabungan seperti 女性.",
+    "Setelah の, 人 di sini dibaca ひと."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + ください: permintaan atau tawaran yang sopan.",
+   "beispiel": "Silakan masuk."
+  },
+  "g2": {
+   "bedeutung": "Batang kata kerja + に行く: pergi untuk melakukan sesuatu.",
+   "beispiel": "Saya pergi membeli roti."
+  },
+  "g3": {
+   "bedeutung": "Memberi alasan untuk kalimat sebelumnya (“karena …”).",
+   "beispiel": "Hari ini saya izin, karena demam."
+  }
+ },
+ "saetze": {
+  "0": "Kemarin sore tiba-tiba hujan turun deras.",
+  "1": "Saya tidak membawa payung dan kebingungan di depan stasiun.",
+  "2": "Saat itu seorang wanita berkata, “Silakan, pakai payung ini.”",
+  "3": "“Saya pulang naik mobil,” katanya sambil tersenyum.",
+  "4": "Tadi pagi saya pergi ke minimarket dekat stasiun untuk mengembalikan payung.",
+  "5": "Sebab kemarin saya dengar dia bekerja di sana.",
+  "6": "Sebagai tanda terima kasih, saya juga memberinya cokelat kecil."
+ }
+}

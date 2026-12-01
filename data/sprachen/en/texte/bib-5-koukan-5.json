@@ -1,0 +1,155 @@
+{
+ "titel": "Email: request to exchange an item",
+ "woerter": {
+  "Ware": "product",
+  "Tausch": "exchange",
+  "(Zugehörigkeit)": "(of)",
+  "Bitte": "request",
+  "Hidamari (Name, Sonnenplatz)": "Hidamari (name, sunny spot)",
+  "Haushaltswarenladen": "general goods shop",
+  "zuständige Person (höflich)": "person in charge (polite)",
+  "an": "to",
+  "(お世話になっております = Grußformel)": "(お世話になっております = standard greeting)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "sein (bescheiden)": "to be (humble)",
+  "letzte Woche": "last week",
+  "bei Ihnen": "in your hands",
+  "Webseite": "website",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Geschirr": "tableware",
+  "Set": "set",
+  "(Objekt)": "(object)",
+  "Bestellung": "order",
+  "tat, machte": "did",
+  "Wald": "forest",
+  "und": "and",
+  "heißen (bescheiden)": "to be called (humble)",
+  "heute (förmlich)": "today (formal)",
+  "entgegennehmen": "to receive",
+  "(Subjekt)": "(subject)",
+  "Kasten": "box",
+  "öffnen": "to open",
+  "Moment, Lage": "moment, situation",
+  "sechs (flache Stücke)": "six (flat items)",
+  "Teller": "plate",
+  "(のうち = von den)": "(のうち = out of)",
+  "ein Stück (Flaches)": "one (flat thing)",
+  "zerbrechen": "to break",
+  "Außenseite": "outside",
+  "(Thema)": "(topic)",
+  "auffallen": "to stand out",
+  "Kratzer, Wunde": "blemish",
+  "(Partikel: und)": "(particle: and)",
+  "Delle": "dent",
+  "zu finden sein": "to be found",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "Foto": "photo",
+  "zwei": "two",
+  "Anhang": "attachment",
+  "tun (bescheiden)": "to do (humble)",
+  "weil": "because",
+  "Prüfung": "check",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "oder": "or",
+  "nächsten Monat": "next month",
+  "Anfang": "beginning",
+  "Freund, Freundin": "friend",
+  "einladen": "to invite",
+  "Plan, Vorhaben": "plan",
+  "es gibt, sein": "there is, to be",
+  "für, zum Zweck": "for, in order to",
+  "wenn möglich": "if possible",
+  "noch in diesem Monat": "within this month",
+  "neu": "new",
+  "Ware, Stück": "item",
+  "schicken": "to send",
+  "bekommen (höflich)": "to receive (humble)",
+  "(bescheiden) denken": "(humble) to think",
+  "Lagerbestand": "stock",
+  "nicht; es gibt nicht": "not; there is not",
+  "Fall": "case",
+  "jener, dieser": "that",
+  "Anteil": "portion",
+  "Betrag": "price",
+  "zurückerstatten": "to refund",
+  "Form": "form",
+  "auch, selbst": "even",
+  "かまいません = macht nichts": "かまいません = it's fine",
+  "Rücksendung": "return shipment",
+  "nötig": "necessary",
+  "wie": "how",
+  "auch": "also",
+  "(あわせて = zugleich)": "(あわせて = also)",
+  "mitteilen": "to inform",
+  "(お知らせ = mitteilen)": "(お知らせ = to inform)",
+  "bitte": "please",
+  "beschäftigt (höflich)": "busy (polite)",
+  "恐れ入ります = entschuldigen Sie": "恐れ入ります = excuse me",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why is Mori writing?",
+   "erklaerung": "Sentence 4: one plate arrived broken.",
+   "gruende": [
+    "No larger order is wanted.",
+    "The goods have arrived.",
+    "Colour is not an issue.",
+    "It restates that part of the delivery was broken."
+   ]
+  },
+  {
+   "frage": "What is attached?",
+   "erklaerung": "Sentence 6: two photos of the plate.",
+   "gruende": [
+    "The plate has not been sent back.",
+    "It restates the attached photos.",
+    "No receipt is mentioned.",
+    "No schedule is attached."
+   ]
+  },
+  {
+   "frage": "What does Mori mainly want?",
+   "erklaerung": "Sentence 7: a replacement within this month.",
+   "gruende": [
+    "It restates getting a new one before month's end.",
+    "A refund is only the fallback.",
+    "Next month would be too late.",
+    "No visit is requested."
+   ]
+  },
+  {
+   "frage": "Which matches the email?",
+   "erklaerung": "Sentence 5: the box showed no obvious damage.",
+   "gruende": [
+    "Only one of six is broken.",
+    "The box showed no damage.",
+    "It restates no visible damage outside.",
+    "Mori is still asking whether to return it."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "たところ: upon doing.",
+   "beispiel": "When I checked, I found a mistake."
+  },
+  "g2": {
+   "bedeutung": "いただきたく存じます: I would humbly ask.",
+   "beispiel": "I would humbly ask for your reply."
+  }
+ },
+ "saetze": {
+  "2": "My name is Mori, and I ordered a tableware set on your website last week.",
+  "3": "I received it today, but on opening the box I found that one of the six plates was broken.",
+  "4": "There were no noticeable scratches or dents on the outside of the box.",
+  "5": "I am attaching two photos of the broken plate; could you please check them?",
+  "6": "As I plan to have friends over early next month, I would appreciate a replacement within this month if possible.",
+  "7": "If it is out of stock, a refund for that item would also be acceptable.",
+  "8": "Please also let me know whether I need to return the broken plate."
+ }
+}

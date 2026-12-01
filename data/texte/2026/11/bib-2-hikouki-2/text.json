@@ -1,0 +1,286 @@
+{
+  "id": "bib-2-hikouki-2",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Zum ersten Mal im Flugzeug",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のりました", "b": "のる", "g": "einsteigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "行き先", "r": "いきさき", "ruby": [["行", "い"], ["き", ""], ["先", "さき"]], "g": "Reiseziel"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "南", "r": "みなみ", "g": "Süden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しま", "g": "Insel", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "出発", "r": "しゅっぱつ", "g": "Abfahrt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どきどき", "g": "mit Herzklopfen", "j": 2},
+        {"t": "して", "b": "する", "g": "sein (Gefühl)", "bg": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "こわい", "g": "furchteinflößend, ängstlich", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思っていました", "r": "おもっていました", "ruby": [["思", "おも"], ["っていました", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor dem Abflug hatte ich Herzklopfen und dachte, dass es ein bisschen unheimlich ist."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "上がる", "r": "あがる", "ruby": [["上", "あ"], ["がる", ""]], "g": "hinaufgehen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "見えました", "r": "みえました", "ruby": [["見", "み"], ["えました", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "くも", "g": "Wolke", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がっていて", "r": "ひろがっていて", "ruby": [["広", "ひろ"], ["がっていて", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "、"},
+        {"t": "きれいだった", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とりました", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Über den Wolken erstreckte sich blauer Himmel; es war so schön, dass ich es fotografiert habe."
+    },
+    {
+      "tokens": [
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲んでいる", "r": "のんでいる", "ruby": [["飲", "の"], ["んでいる", ""]], "b": "飲む", "g": "trinken", "j": 5, "gr": "g1"},
+        {"t": "うち", "g": "(〜ているうちに = während)", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "着いて", "r": "ついて", "ruby": [["着", "つ"], ["いて", ""]], "b": "着く", "g": "ankommen", "j": 5, "gr": "g2"},
+        {"t": "しまいました", "b": "しまう", "g": "(ungewollt) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Heimkehr", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "せき", "g": "Sitzplatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すわりたい", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auf dem Rückflug möchte ich wieder auf einem Platz mit Aussicht sitzen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ているうちに",
+      "j": 3,
+      "de": "Verb + ているうちに: während …, ehe man sich versieht.",
+      "ex": "{話|はな}しているうちに、{朝|あさ}になりました。",
+      "exDe": "Während wir redeten, wurde es Morgen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "Verb (て-Form) + しまう: ganz fertig – oder leider passiert.",
+      "ex": "さいふをわすれてしまいました。",
+      "exDe": "Ich habe leider mein Portemonnaie vergessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "出発の前、この人はどう{感|かん}じていましたか。",
+      "qDe": "Wie fühlte sich die Person vor dem Start?",
+      "options": ["早く帰りたかったです。", "ちょっと不安でした。", "おなかがすいていました。", "とてもねむかったです。"],
+      "answer": 1,
+      "explain": "Satz 3: Sie hatte etwas Angst.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von Heimweh ist nicht die Rede.",
+          "ja": "帰りたいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Sie hatte etwas Angst.",
+          "ja": "少しこわいと思っていました。",
+          "stellen": [[2, "少しこわい"]]
+        },
+        {
+          "de": "Hunger kommt nicht vor.",
+          "ja": "おなかの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "くもの上で何が見えましたか。",
+      "qDe": "Was sah man über den Wolken?",
+      "options": ["大きい町の明かり", "南のしまの山", "雨と風", "広くて青い空"],
+      "answer": 3,
+      "explain": "Satz 5: weiter blauer Himmel.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Stadt sah man beim Aufstieg.",
+          "ja": "町は上がる時に見えました。",
+          "stellen": []
+        },
+        {
+          "de": "Berge werden nicht erwähnt.",
+          "ja": "山はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Regen kommt nicht vor.",
+          "ja": "雨の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: weiter blauer Himmel.",
+          "ja": "青い空です。",
+          "stellen": [[4, "青い空が広がっていて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "帰りに、この人は何をしたいですか。",
+      "qDe": "Was wünscht sich die Person für den Rückflug?",
+      "options": ["またまどのそばに{座|すわ}ること", "ジュースを二本飲むこと", "{船|ふね}で帰ること", "ずっとねていること"],
+      "answer": 0,
+      "explain": "Satz 7: wieder einen Fensterplatz.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: wieder einen Fensterplatz.",
+          "ja": "外が見えるせきがいいです。",
+          "stellen": [[6, "外が見えるせき"]]
+        },
+        {
+          "de": "Zwei Säfte werden nicht gewünscht.",
+          "ja": "二本とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Schiff kommt nicht vor.",
+          "ja": "{船|ふね}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schlafen wird nicht gewünscht.",
+          "ja": "ねたいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「出発」の読み方はどれですか。",
+      "qDe": "Wie liest man 出発?",
+      "options": ["とうちゃく", "しゅっせき", "しゅっぱつ", "はつおん"],
+      "answer": 2,
+      "explain": "出発 liest man しゅっぱつ.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "とうちゃく schreibt man 到着.",
+          "ja": "とうちゃくは到着です。",
+          "stellen": []
+        },
+        {
+          "de": "しゅっせき schreibt man 出せき.",
+          "ja": "しゅっせきは出せきです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 出発 liest man しゅっぱつ.",
+          "ja": "出発（しゅっぱつ）です。",
+          "stellen": [[2, "出発"]]
+        },
+        {
+          "de": "はつおん schreibt man 発音.",
+          "ja": "はつおんは発音です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

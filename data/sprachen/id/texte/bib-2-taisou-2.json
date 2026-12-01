@@ -1,0 +1,121 @@
+{
+ "titel": "Senam pagi di taman",
+ "woerter": {
+  "Morgen": "pagi",
+  "(Zugehörigkeit)": "(dari)",
+  "Park": "taman",
+  "Gymnastik": "senam",
+  "Nähe": "dekat",
+  "(Thema)": "(topik)",
+  "jeden Morgen": "setiap pagi",
+  "halb sieben": "jam setengah tujuh",
+  "(Objekt)": "(objek)",
+  "machen": "membuat",
+  "Teilnahme": "ikut serta",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "fast alle": "sebagian besar",
+  "(Subjekt)": "(subjek)",
+  "ältere Menschen": "orang tua",
+  "ist": "adalah",
+  "da sein, haben": "ada",
+  "Tag": "hari",
+  "früh": "awal, cepat",
+  "Auge; 目がさめる = aufwachen": "mata; 目がさめる = terbangun",
+  "目がさめる = aufwachen": "目がさめる = terbangun",
+  "weil": "karena",
+  "ich": "aku",
+  "auch": "juga",
+  "hinten": "belakang",
+  "sich stellen": "berdiri",
+  "ausprobieren (〜てみる)": "mencoba (〜てみる)",
+  "nur": "hanya",
+  "zehn Minuten": "sepuluh menit",
+  "Körper": "tubuh",
+  "warm": "hangat",
+  "werden": "menjadi",
+  "Gefühl": "perasaan",
+  "gut": "enak, harum",
+  "zu Ende sein": "selesai",
+  "ältere Dame": "nenek",
+  "morgen": "besok",
+  "kommen": "datang",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "Stimme": "suara",
+  "こえをかける = ansprechen": "こえをかける = menyapa",
+  "(für mich) tun": "melakukan (untukku)",
+  "danach": "setelah, nanti",
+  "Woche": "minggu",
+  "dreimal": "tiga kali",
+  "ungefähr": "sekitar",
+  "regelmäßig hingehen": "rutin datang",
+  "vor": "sebelum",
+  "von (Absender)": "dari",
+  "Nacht": "malam",
+  "oft": "sering",
+  "schlafen können": "bisa tidur",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa yang kebanyakan ikut?",
+   "erklaerung": "Kalimat 2: orang tua.",
+   "gruende": [
+    "Orang lanjut usia.",
+    "Pelajar tidak disebut.",
+    "Anak tidak disebut.",
+    "Karyawan tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mengapa pertama kali ikut?",
+   "erklaerung": "Kalimat 3: bangun pagi.",
+   "gruende": [
+    "Dokter tidak disebut.",
+    "Nenek menyapa setelahnya.",
+    "Karena bangun lebih awal.",
+    "Itu hasilnya."
+   ]
+  },
+  {
+   "frage": "Apa perubahannya?",
+   "erklaerung": "Kalimat 7: tidur lebih nyenyak.",
+   "gruende": [
+    "Tidak disebut.",
+    "Hanya ikut.",
+    "Justru rutin datang.",
+    "Tidur lebih baik."
+   ]
+  },
+  {
+   "frage": "Apa arti たった?",
+   "erklaerung": "たった = hanya.",
+   "gruende": [
+    "もっと = lebih.",
+    "Menekankan sedikit.",
+    "やっと = akhirnya.",
+    "いつも = selalu."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + みる: mencoba.",
+   "beispiel": "Saya coba sekali."
+  },
+  "g2": {
+   "bedeutung": "Periode + に + jumlah: … kali per …",
+   "beispiel": "Saya pergi dua kali sebulan."
+  }
+ },
+ "saetze": {
+  "1": "Pesertanya hampir semua orang lanjut usia.",
+  "2": "Suatu hari saya bangun lebih awal, jadi saya mencoba ikut berdiri di belakang.",
+  "3": "Hanya sepuluh menit, tetapi badan jadi hangat dan terasa enak.",
+  "4": "Setelah selesai, seorang nenek menyapa saya, “Besok datang lagi, ya.”",
+  "5": "Sejak itu, saya datang kira-kira tiga kali seminggu.",
+  "6": "Tidur malam saya juga jadi lebih nyenyak daripada dulu."
+ }
+}

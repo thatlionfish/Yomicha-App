@@ -1,0 +1,47 @@
+{
+ "titel": "Cuaca",
+ "woerter": {
+  "Wetter": "cuaca",
+  "heute": "hari ini",
+  "Regen": "hujan",
+  "draußen": "luar",
+  "ein bisschen": "sedikit",
+  "kalt": "dingin",
+  "ich": "aku",
+  "Regenschirm": "payung",
+  "halten, tragen": "membawa, memegang",
+  "gehen": "pergi",
+  "morgen": "besok",
+  "sonnig, schönes Wetter": "cerah",
+  "Freund, Freundin": "teman",
+  "mit": "bersama, dengan",
+  "Park": "taman"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana cuaca hari ini?",
+   "erklaerung": "Kalimat 1: きょうはあめです – hari ini hujan.",
+   "gruende": [
+    "Harinya salah: cerah (はれ) itu baru besok.",
+    "きょうはあめです – hari ini hujan.",
+    "Memang agak dingin, tetapi salju tidak disebut.",
+    "Mendung tidak disebut – hari ini hujan."
+   ]
+  },
+  {
+   "frage": "Besok pergi ke taman dengan siapa?",
+   "erklaerung": "Kalimat 5: ともだちとこうえんにいきます – dengan teman.",
+   "gruende": [
+    "Keluarga tidak disebut.",
+    "Tidak sendirian: ともだちと berarti “bersama teman”.",
+    "ともだちとこうえんにいきます – pergi bersama teman.",
+    "Guru tidak ada dalam teks."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Hari ini hujan.",
+  "3": "Besok cerah.",
+  "4": "Besok saya pergi ke taman bersama teman."
+ }
+}

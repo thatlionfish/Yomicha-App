@@ -1,0 +1,411 @@
+{
+  "id": "bib-5-gairoju-5",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Wozu Straßenbäume da sind",
+  "title": [
+    {"t": "街路樹", "r": "がいろじゅ", "g": "Straßenbäume"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "役割", "r": "やくわり", "g": "Aufgabe, Rolle", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "沿って", "r": "そって", "ruby": [["沿", "そ"], ["って", ""]], "b": "沿う", "g": "entlang verlaufen", "j": 3},
+        {"t": "並ぶ", "r": "ならぶ", "ruby": [["並", "なら"], ["ぶ", ""]], "g": "in einer Reihe stehen", "j": 5},
+        {"t": "街路樹", "r": "がいろじゅ", "g": "Straßenbäume"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "風景", "r": "ふうけい", "g": "Landschaft, Anblick", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "見過ごされがちで", "r": "みすごされがちで", "ruby": [["見過", "みす"], ["ごされがちで", ""]], "b": "見過ごす", "g": "oft übersehen", "gr": "g1", "bg": "übersehen"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "役割", "r": "やくわり", "g": "Aufgabe, Rolle", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "見た目", "r": "みため", "ruby": [["見", "み"], ["た", ""], ["目", "め"]], "g": "Aussehen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整える", "r": "ととのえる", "ruby": [["整", "ととの"], ["える", ""]], "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "とどまらない", "b": "とどまる", "g": "sich beschränken", "j": 2, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch ihre Aufgabe erschöpft sich nicht darin, das Stadtbild zu verschönern."
+    },
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "日差し", "r": "ひざし", "ruby": [["日差", "ひざ"], ["し", ""]], "g": "Sonnenstrahlen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "さえぎり", "b": "さえぎる", "g": "abhalten, abschirmen", "j": 1},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "表面", "r": "ひょうめん", "g": "Oberfläche", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "上がる", "r": "あがる", "ruby": [["上", "あ"], ["がる", ""]], "g": "hinaufgehen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "防いでいる", "r": "ふせいでいる", "ruby": [["防", "ふせ"], ["いでいる", ""]], "b": "防ぐ", "g": "verhindern", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Im Sommer halten die Blätter die Sonne ab und verhindern, dass sich die Straßenoberfläche aufheizt."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "降れば", "r": "ふれば", "ruby": [["降", "ふ"], ["れば", ""]], "b": "降る", "g": "fallen (Regen)", "j": 5},
+        {"t": "、"},
+        {"t": "根", "r": "ね", "g": "Wurzel", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土", "r": "つち", "g": "Erde", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "吸い込み", "r": "すいこみ", "ruby": [["吸", "す"], ["い", ""], ["込", "こ"], ["み", ""]], "b": "吸い込む", "g": "aufsaugen"},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たまりにくく", "b": "たまりにくい", "g": "sammelt sich nicht so leicht"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bei Regen saugt die Erde um die Wurzeln das Wasser auf, sodass sich auf der Straße weniger Pfützen bilden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Andererseits macht die Pflege Arbeit."
+    },
+    {
+      "tokens": [
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "掃除", "r": "そうじ", "g": "Fegen, Reinigung", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "伸びた", "r": "のびた", "ruby": [["伸", "の"], ["びた", ""]], "b": "伸びる", "g": "wachsen, lang werden", "j": 3},
+        {"t": "枝", "r": "えだ", "g": "Zweig", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "切っ", "r": "きっ", "ruby": [["切", "き"], ["っ", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "弱った", "r": "よわった", "ruby": [["弱", "よわ"], ["った", ""]], "b": "弱る", "g": "schwach werden", "j": 1},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べ", "r": "しらべ", "ruby": [["調", "しら"], ["べ", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コスト", "g": "Kosten"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らすべきだ", "r": "へらすべきだ", "ruby": [["減", "へ"], ["らすべきだ", ""]], "b": "減らす", "g": "verringern sollte", "j": 3, "bg": "verringern"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es gibt durchaus auch die Meinung, wegen der Kosten solle man Bäume entfernen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "bilden, gründen", "j": 5},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "役所", "r": "やくしょ", "g": "Amt", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知らせる", "r": "しらせる", "ruby": [["知", "し"], ["らせる", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "取り組み", "r": "とりくみ", "ruby": [["取", "と"], ["り", ""], ["組", "く"], ["み", ""]], "g": "Initiative"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "In einer Stadt haben Anwohner Gruppen gebildet, die dem Amt den Zustand der Bäume vor ihren Häusern melden."
+    },
+    {
+      "tokens": [
+        {"t": "世話", "r": "せわ", "g": "Pflege", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引き受ける", "r": "ひきうける", "ruby": [["引", "ひ"], ["き", ""], ["受", "う"], ["ける", ""]], "g": "übernehmen", "j": 2},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不満", "r": "ふまん", "g": "Unzufriedenheit, Klage", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "減って", "r": "へって", "ruby": [["減", "へ"], ["って", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "いった", "b": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Während sie einen Teil der Pflege übernahmen, nahm angeblich die Unzufriedenheit über das Laub ab."
+    },
+    {
+      "tokens": [
+        {"t": "街路樹", "r": "がいろじゅ", "g": "Straßenbäume"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守れる", "r": "まもれる", "ruby": [["守", "まも"], ["れる", ""]], "g": "schützen können"},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "私たち", "r": "わたしたち", "ruby": [["私", "わたし"], ["たち", ""]], "g": "wir"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "恩恵", "r": "おんけい", "g": "Nutzen, Wohltat", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "気づける", "r": "きづける", "ruby": [["気", "き"], ["づける", ""]], "g": "bemerken können"},
+        {"t": "か"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "かかっている", "b": "かかる", "g": "abhängen (von)", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ob wir die Straßenbäume erhalten können, hängt davon ab, wie sehr wir ihren Nutzen wahrnehmen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜がち",
+      "j": 2,
+      "de": "がち: neigt dazu, passiert leicht.",
+      "ex": "{忙|いそが}しいと、{食事|しょくじ}を{忘|わす}れがちだ。",
+      "exDe": "Wenn man viel zu tun hat, vergisst man leicht das Essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にとどまらない",
+      "j": 2,
+      "de": "にとどまらない: beschränkt sich nicht auf.",
+      "ex": "{彼女|かのじょ}の{活動|かつどう}は{国内|こくない}にとどまらない。",
+      "exDe": "Ihre Arbeit beschränkt sich nicht auf das eigene Land."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にかかっている",
+      "j": 2,
+      "de": "にかかっている: hängt davon ab.",
+      "ex": "{成功|せいこう}は{準備|じゅんび}にかかっている。",
+      "exDe": "Der Erfolg hängt von der Vorbereitung ab."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{街路樹|がいろじゅ}の役割として、この文章で述べられているのはどれか。",
+      "qDe": "Welche Aufgabe der Straßenbäume nennt der Text?",
+      "options": ["町を訪れる客を増やすこと", "{暑|あつ}さをやわらげ、大雨のときの道の水を減らすこと", "車の音を小さくすること", "鳥にすむ場所を与えること"],
+      "answer": 1,
+      "explain": "Satz 3 und 4: Schatten gegen die Hitze, Erde, die Regenwasser aufnimmt.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Gäste kommen im Text nicht vor.",
+          "ja": "客の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 温度が上がるのを防ぐ und 水がたまりにくくなる.",
+          "ja": "{暑|あつ}さと雨の水の話と同じです。",
+          "stellen": [[2, "温度が上がるのを防いでいる"], [3, "水がたまりにくくなる"]]
+        },
+        {
+          "de": "Lärm wird nicht erwähnt.",
+          "ja": "音の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vögel werden nicht erwähnt.",
+          "ja": "鳥の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "木を減らすべきだという意見が出るのはなぜか。",
+      "qDe": "Warum meinen manche, es sollte weniger Bäume geben?",
+      "options": ["夏の日差しをさえぎってしまうから", "雨の日に道がよごれるから", "住民がグループを作るのが難しいから", "木を守り育てるのにお金がかかるから"],
+      "answer": 3,
+      "explain": "Satz 7: Die Kosten werden als Grund genannt.",
+      "evidence": [4, 6],
+      "why": [
+        {
+          "de": "Schatten wird als Vorteil beschrieben.",
+          "ja": "日差しをさえぎるのは良い点です。",
+          "stellen": [[2, "日差しをさえぎり"]]
+        },
+        {
+          "de": "Von schmutzigen Straßen steht nichts da.",
+          "ja": "道がよごれる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Gruppe ist eine Lösung, kein Grund.",
+          "ja": "グループは取り組みの例です。",
+          "stellen": [[7, "住民がグループを作り"]]
+        },
+        {
+          "de": "Umschreibt コストを理由に.",
+          "ja": "コストはかかるお金のことです。",
+          "stellen": [[6, "コストを理由に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「落ち葉への不満は減っていった」とあるが、その理由として考えられるものはどれか。",
+      "qDe": "Warum gab es wohl weniger Klagen über das Laub?",
+      "options": ["落ち葉が出ない木に植えかえたから", "役所が掃除をすべてするようになったから", "住民が{自分|じぶん}たちも木の世話に関わるようになったから", "町の木の数が少なくなったから"],
+      "answer": 2,
+      "explain": "Satz 8 und 9: Die Anwohner übernahmen einen Teil der Pflege.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Neue Bäume wurden nicht gepflanzt.",
+          "ja": "植えかえた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Anwohner übernahmen selbst etwas, nicht das Amt alles.",
+          "ja": "世話をしたのは住民です。",
+          "stellen": [[8, "世話の一部を引き受ける"]]
+        },
+        {
+          "de": "Umschreibt 世話の一部を引き受けるうちに.",
+          "ja": "世話の一部を引き受けた、と同じです。",
+          "stellen": [[8, "世話の一部を引き受けるうちに"]]
+        },
+        {
+          "de": "Dass es weniger Bäume wurden, steht nicht da.",
+          "ja": "木が減ったとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["木が役に立っているとみんなが知ることが、町の木を残すことにつながる", "お金のかかる{街路樹|がいろじゅ}は減らすほうがよい", "落ち葉の掃除は役所が責任を持つべきだ", "{街路樹|がいろじゅ}は町の見た目のためだけに植えられている"],
+      "answer": 0,
+      "explain": "Satz 10: Ob die Bäume bleiben, hängt davon ab, wie sehr wir ihren Nutzen bemerken.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Umschreibt 恩恵にどれだけ気づけるかにかかっている.",
+          "ja": "{恩恵|おんけい}に気づくことが大切だ、と同じです。",
+          "stellen": [[9, "その恩恵にどれだけ気づけるか"]]
+        },
+        {
+          "de": "Diese Meinung wird nur als eine Stimme erwähnt.",
+          "ja": "これは一部の意見です。",
+          "stellen": [[6, "意見もないわけではない"]]
+        },
+        {
+          "de": "Dazu äußert sich der Verfasser nicht.",
+          "ja": "役所の責任の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2 sagt das Gegenteil.",
+          "ja": "役割は見た目だけではありません。",
+          "stellen": [[1, "見た目を整えることにとどまらない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

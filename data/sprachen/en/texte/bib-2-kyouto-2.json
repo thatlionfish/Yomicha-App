@@ -1,0 +1,118 @@
+{
+ "titel": "Planning a trip to Kyoto",
+ "woerter": {
+  "Kyoto": "Kyoto",
+  "Reise": "trip",
+  "(Zugehörigkeit)": "(of)",
+  "Plan": "plan",
+  "November": "November",
+  "ältere Schwester": "elder sister",
+  "an": "to",
+  "gehen": "to walk",
+  "(Erfahrung)": "(experience)",
+  "werden": "to become",
+  "zwei Personen": "two people",
+  "auch": "also",
+  "hingegangen": "gone",
+  "(Subjekt)": "(subject)",
+  "nicht haben": "not to have",
+  "weil": "because",
+  "Bibliothek": "library",
+  "Buch": "book",
+  "(Objekt)": "(object)",
+  "ausleihen": "to borrow",
+  "(Thema)": "(topic)",
+  "Tempel": "temple",
+  "viele": "many",
+  "sehen wollen": "want to see",
+  "sagen": "to say",
+  "ich": "I",
+  "Tee": "tea",
+  "genießen": "to enjoy",
+  "Zeit": "hours",
+  "haben wollen": "to want",
+  "ist": "is",
+  "deshalb": "because of that",
+  "pro Tag": "per day",
+  "Orte": "places",
+  "drei": "three",
+  "bis": "until",
+  "machen": "to make",
+  "Hotel": "hotel",
+  "Bahnhof": "station",
+  "fünf Minuten": "five minutes",
+  "auswählen": "to choose",
+  "Abfahrt": "departure",
+  "Tag": "day",
+  "kaum erwarten können": "can't wait",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "von, aus, ab; weil": "from; because",
+  "jetzt": "now",
+  "seit, ab": "from",
+  "voller Vorfreude": "excited",
+  "sein (Gefühl)": "feeling",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why did they borrow books?",
+   "erklaerung": "Sentence 2: neither had been there.",
+   "gruende": [
+    "Nobody writes a book.",
+    "The sister wants temples.",
+    "It restates that it is new to both.",
+    "Price is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why only three places a day?",
+   "erklaerung": "Sentences 4 and 5: to have time for tea.",
+   "gruende": [
+    "It restates wanting time to relax.",
+    "There are many temples.",
+    "No dislike is mentioned.",
+    "No buses."
+   ]
+  },
+  {
+   "frage": "What is the hotel like?",
+   "erklaerung": "Sentence 6: five minutes' walk from the station.",
+   "gruende": [
+    "Not inside a temple.",
+    "The library is not in Kyoto.",
+    "On foot, not by car.",
+    "Only five minutes on foot."
+   ]
+  },
+  {
+   "frage": "What does まちどおしい mean?",
+   "erklaerung": "One can hardly wait.",
+   "gruende": [
+    "The opposite.",
+    "Eager anticipation.",
+    "Not about distance.",
+    "Not dislike."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + ことになる: it has been decided.",
+   "beispiel": "I'm going to move next month."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことにする: decide to.",
+   "beispiel": "I decided to walk daily."
+  }
+ },
+ "saetze": {
+  "1": "Neither of us has been there, so we borrowed a travel book from the library.",
+  "2": "My older sister says she wants to see lots of temples.",
+  "3": "I also want some time to enjoy tea.",
+  "4": "So we decided to visit no more than three places a day.",
+  "5": "We chose a hotel a five-minute walk from the station.",
+  "6": "I'm already excited and can't wait for the day we leave."
+ }
+}

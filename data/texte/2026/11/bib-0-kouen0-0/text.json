@@ -1,0 +1,131 @@
+{
+  "id": "bib-0-kouen0-0",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Im Park spielen",
+  "title": [
+    {"t": "こうえん", "g": "Park", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "あそぶ", "g": "spielen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おおきい", "g": "groß", "j": 5},
+        {"t": "き", "g": "Baum", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Park steht ein großer Baum."
+    },
+    {
+      "tokens": [
+        {"t": "こども", "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あそんでいます", "b": "あそぶ", "g": "spielen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ein Kind spielt mit einem Ball."
+    },
+    {
+      "tokens": [
+        {"t": "おとうさん", "g": "Vater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ベンチ", "g": "Bank", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "みています", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Vater liest auf der Bank ein Buch."
+    },
+    {
+      "tokens": [
+        {"t": "いぬ", "g": "Hund", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "はしっています", "b": "はしる", "g": "rennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auch ein Hund läuft herum."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おとうさんはなにをしていますか。",
+      "qDe": "Was tut der Vater?",
+      "options": ["ほんをみている", "ボールであそんでいる", "はしっている", "ねている"],
+      "answer": 0,
+      "explain": "Satz 3: Er sieht in ein Buch.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: Er sieht sich auf der Bank ein Buch an.",
+          "ja": "ほんをみています。",
+          "stellen": [[2, "ほんをみています"]]
+        },
+        {
+          "de": "Mit dem Ball spielen die Kinder.",
+          "ja": "あそんでいるのはこどもです。",
+          "stellen": [[1, "ボールであそんで"]]
+        },
+        {
+          "de": "Der Hund läuft.",
+          "ja": "はしっているのはいぬです。",
+          "stellen": [[3, "はしっています"]]
+        },
+        {
+          "de": "Niemand schläft.",
+          "ja": "ねていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "こうえんになにがありますか。",
+      "qDe": "Was gibt es im Park?",
+      "options": ["ちいさいいけ", "あかいくるま", "ながいはし", "おおきいき"],
+      "answer": 3,
+      "explain": "Satz 1: ein großer Baum.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Ein Teich wird nicht genannt.",
+          "ja": "いけはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Auto wird nicht genannt.",
+          "ja": "くるまはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Brücke wird nicht genannt.",
+          "ja": "はしはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ein großer Baum wird genannt.",
+          "ja": "おおきいきがあります。",
+          "stellen": [[0, "おおきいき"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

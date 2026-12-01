@@ -1,0 +1,129 @@
+{
+ "titel": "Ikut kelas memasak",
+ "woerter": {
+  "Gericht, Kochen": "masakan, memasak",
+  "Kurs, Klassenraum": "kelas, kursus",
+  "regelmäßig hingehen": "rutin mengikuti",
+  "letzter Monat": "bulan lalu",
+  "seit": "sejak",
+  "Monat": "bulan",
+  "zweimal": "dua kali",
+  "Lehrerin, Lehrer": "guru",
+  "in der Nähe": "di dekat sini",
+  "klein": "kecil",
+  "Restaurant": "restoran",
+  "machen; (ein Lokal) führen": "melakukan; mengelola (usaha)",
+  "Frau": "perempuan",
+  "Person": "orang",
+  "letzte Woche": "minggu lalu",
+  "Fisch": "ikan",
+  "verwenden": "memakai",
+  "Italien": "Italia",
+  "lernen (bei jemandem)": "belajar (dari seseorang)",
+  "ich": "aku",
+  "schneiden": "memotong",
+  "ungeschickt": "tidak pandai",
+  "weil, da": "karena",
+  "Anfang; はじめは = anfangs": "awal; はじめは = awalnya",
+  "sehr": "sangat",
+  "Zeit": "waktu",
+  "(Zeit) brauchen": "memakan (waktu)",
+  "das": "itu",
+  "sehen": "melihat",
+  "Hand": "tangan",
+  "Art, etwas zu benutzen": "cara memakai",
+  "noch": "lagi",
+  "einmal": "sekali",
+  "sorgfältig": "dengan teliti",
+  "zeigen, beibringen": "menunjukkan, mengajarkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "dieser": "ini, itu",
+  "so wie": "persis seperti",
+  "vorher": "sebelumnya",
+  "als; mehr als": "daripada",
+  "geschickt": "pandai",
+  "schneiden können": "bisa memotong",
+  "werden": "menjadi",
+  "fertig werden": "jadi, matang",
+  "alle": "semua orang",
+  "essen": "makan",
+  "selbst": "sendiri",
+  "machen, kochen": "membuat, memasak",
+  "sonst, immer": "biasanya, selalu",
+  "lecker": "enak",
+  "nächstes Mal": "lain kali",
+  "Haus, Zuhause": "rumah",
+  "auch (zu Hause)": "juga (di rumah)",
+  "(meine) Mutter": "ibu(ku)",
+  "bekommen; 〜てもらう = jemanden etwas tun lassen": "menerima; 〜てもらう = meminta seseorang melakukan sesuatu",
+  "Absicht": "niat, rencana"
+ },
+ "fragen": [
+  {
+   "frage": "Seberapa sering “aku” ke kelas memasak?",
+   "erklaerung": "Kalimat 1: 月に二回 – dua kali sebulan.",
+   "gruende": [
+    "Bukan per minggu: 月に artinya “dalam sebulan”.",
+    "ひと月に二度 sama artinya dengan 月に二回: dua kali sebulan.",
+    "Angkanya tertukar: dua kali dalam sebulan, bukan sekali dalam dua bulan.",
+    "“Aku” tidak pergi setiap hari."
+   ]
+  },
+  {
+   "frage": "Mengapa awalnya butuh waktu lama?",
+   "erklaerung": "Kalimat 4: 魚を切るのが下手なので – karena “aku” tidak pandai memotong ikan.",
+   "gruende": [
+    "Teks tidak menyebut kesulitan memahami.",
+    "Tidak disebut pisaunya tidak ada – guru menjelaskan cara memakai tangan.",
+    "うまく切れない mengatakan arti 下手 dengan kata lain.",
+    "Jumlah orang di kelas tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mana yang sesuai dengan isi teks?",
+   "erklaerung": "Kalimat 5 dan 6: setelah penjelasan guru, “aku” memotong lebih baik daripada sebelumnya.",
+   "gruende": [
+    "Gurunya seorang perempuan yang punya restoran kecil.",
+    "Memasak di rumah masih rencana.",
+    "Yang tidak pandai adalah “aku”, bukan gurunya.",
+    "Guru menunjukkan cara memakai tangan, lalu hasilnya lebih baik – persis seperti jawaban ini."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 下手?",
+   "erklaerung": "下手 dalam arti “tidak pandai” dibaca へた.",
+   "gruende": [
+    "へた adalah bacaan khusus untuk “tidak pandai”.",
+    "したて artinya lain dan tidak cocok di sini.",
+    "げて tidak cocok di sini.",
+    "しもて adalah istilah teater (sisi panggung)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Batang kata kerja + 方（かた）: “cara …”.",
+   "beispiel": "Tolong beri tahu cara membaca kanji ini."
+  },
+  "g2": {
+   "bedeutung": "Bentuk potensial + ようになる: lama-lama bisa melakukan sesuatu.",
+   "beispiel": "Saya sudah mulai bisa berbicara sedikit bahasa Jepang."
+  },
+  "g3": {
+   "bedeutung": "Bentuk て + もらう: seseorang melakukan sesuatu dan saya mendapat manfaatnya.",
+   "beispiel": "Saya minta kakak memotretkan."
+  },
+  "g4": {
+   "bedeutung": "Bentuk kamus + つもり: “saya berniat …”.",
+   "beispiel": "Tahun depan saya berniat pergi ke Jepang."
+  }
+ },
+ "saetze": {
+  "0": "Sejak bulan lalu, saya ikut kelas memasak dua kali sebulan.",
+  "1": "Gurunya seorang wanita yang mengelola restoran kecil di dekat sini.",
+  "3": "Saya tidak pandai memotong ikan, jadi awalnya butuh waktu lama sekali.",
+  "4": "Melihat itu, guru mengajari saya sekali lagi cara menggunakan tangan dengan teliti.",
+  "5": "Setelah mengikutinya, saya bisa memotong lebih baik daripada sebelumnya.",
+  "8": "Nanti saya berencana memasaknya di rumah agar ibu mencicipinya."
+ }
+}

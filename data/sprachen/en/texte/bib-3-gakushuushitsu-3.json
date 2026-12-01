@@ -1,0 +1,126 @@
+{
+ "titel": "Notice about the study room",
+ "woerter": {
+  "Lernraum": "study room",
+  "(Zugehörigkeit)": "(of)",
+  "Benutzung": "use",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "über, wegen": "about",
+  "Mitteilung": "notice",
+  "Bibliothek": "library",
+  "zweite Etage": "second floor",
+  "(Thema)": "(topic)",
+  "nächsten Monat": "next month",
+  "der Erste (Monatstag)": "the first of the month",
+  "aus": "from",
+  "Methode": "method",
+  "(Subjekt)": "(subject)",
+  "sich ändern": "to change",
+  "dies": "this",
+  "bis": "until",
+  "Freiheit": "freedom",
+  "Platz": "seat",
+  "(Objekt)": "(object)",
+  "benutzen": "to use",
+  "Sache; das, was …": "thing; the act of …",
+  "können, schaffen": "can, to manage",
+  "von nun an": "from now on",
+  "Empfang, Theke": "front desk",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Nummer": "number",
+  "Karte": "map",
+  "entgegennehmen": "to receive",
+  "bitte": "please",
+  "können": "can, to be able",
+  "Zeit": "time",
+  "ein Mal": "one time",
+  "drei Stunden": "three hours",
+  "ist": "is",
+  "weitermachen": "to continue",
+  "Fall": "case",
+  "frei sein": "to be free",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "einmal": "once",
+  "Formalität": "procedure",
+  "verlassen": "to leave",
+  "Zeit, wenn": "time, when",
+  "drei": "three",
+  "zehn Minuten (三十分 = 30 Minuten)": "minutes (三十分 = thirty minutes)",
+  "innerhalb": "within",
+  "zurückkommen": "to come back",
+  "Bitte": "request",
+  "tun, machen": "to do",
+  "das": "that",
+  "als (Vergleich)": "than",
+  "lang": "long",
+  "Gepäck": "luggage",
+  "aufbewahren (bescheiden)": "to keep (humble)",
+  "außerdem; wieder": "also; again",
+  "Computer": "computer",
+  "Person (höflich)": "person (polite)",
+  "Fenster": "window",
+  "Nähe": "nearby",
+  "Benutzung (höflich)": "use (polite)"
+ },
+ "fragen": [
+  {
+   "frage": "What will be true from next month?",
+   "erklaerung": "Sentence 2: get a number card at the desk first.",
+   "gruende": [
+    "No fee is mentioned.",
+    "The room does not move.",
+    "It restates collecting the card.",
+    "There is a three-hour limit."
+   ]
+  },
+  {
+   "frage": "What should someone do to stay longer than three hours?",
+   "erklaerung": "Sentence 4: re-register if a seat is free.",
+   "gruende": [
+    "One can continue the same day.",
+    "It matches the condition and the procedure.",
+    "Thirty minutes refers to breaks.",
+    "Registration is required."
+   ]
+  },
+  {
+   "frage": "What happens if you are away for forty minutes?",
+   "erklaerung": "Sentences 5 and 6: after more than thirty minutes the desk takes your things.",
+   "gruende": [
+    "The things do not stay at the seat.",
+    "No ban is announced.",
+    "No extra time is given.",
+    "Forty minutes exceeds the limit."
+   ]
+  },
+  {
+   "frage": "What are computer users asked to do?",
+   "erklaerung": "Sentence 7: use the seats near the window.",
+   "gruende": [
+    "It restates the window seats.",
+    "Everyone needs the card.",
+    "Seats by the desk are not mentioned.",
+    "Computers may be used inside."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "場合は: in case.",
+   "beispiel": "In case of rain it is cancelled."
+  },
+  "g2": {
+   "bedeutung": "お〜する: humble form.",
+   "beispiel": "I'll carry your luggage."
+  }
+ },
+ "saetze": {
+  "0": "Starting on the 1st of next month, the rules for using the study room on the library's second floor will change.",
+  "1": "Until now you could use seats freely, but from now on please collect a numbered card at the desk.",
+  "2": "Each session is limited to three hours.",
+  "3": "If you wish to continue, you can register again at the desk provided a seat is available.",
+  "4": "If you leave your seat, please return within thirty minutes.",
+  "5": "If you are away longer than that, we will keep your belongings at the desk.",
+  "6": "Those using computers, please use the seats near the windows."
+ }
+}

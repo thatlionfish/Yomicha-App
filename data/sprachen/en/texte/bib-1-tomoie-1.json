@@ -1,0 +1,96 @@
+{
+ "titel": "At a friend's home",
+ "woerter": {
+  "Freund, Freundin": "friend",
+  "(Zugehörigkeit)": "(of)",
+  "Zuhause": "home",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "gestern": "yesterday",
+  "Ken (Name)": "Ken (name)",
+  "an": "to",
+  "gehen": "to go",
+  "(Thema)": "(topic)",
+  "Fluss": "river",
+  "Nähe; 〜のちかく = in der Nähe von …": "near; 〜のちかく = near …",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "es gibt, sein": "there is, to be",
+  "Mutter": "mother",
+  "(Subjekt)": "(subject)",
+  "Curry": "curry",
+  "(Objekt)": "(object)",
+  "machen, zubereiten": "to make, to prepare",
+  "(für mich) tun": "to do (for me)",
+  "nicht scharf": "not spicy",
+  "sehr": "very",
+  "lecker": "tasty",
+  "ist": "is",
+  "essen": "to eat",
+  "danach": "after",
+  "alle": "everyone",
+  "Spiel": "game",
+  "machen": "to make",
+  "heimgehen": "to go home",
+  "(時には = manchmal)": "(時には = sometimes)",
+  "Apfel": "apple",
+  "außerdem; wieder": "also; again",
+  "gehen, fahren": "to go",
+  "scharf": "spicy"
+ },
+ "fragen": [
+  {
+   "frage": "Where does Ken live?",
+   "erklaerung": "Sentence 2: near the river.",
+   "gruende": [
+    "No station.",
+    "Correct: near the river.",
+    "No mountain.",
+    "No school."
+   ]
+  },
+  {
+   "frage": "How was the curry?",
+   "erklaerung": "Sentence 4: mild and tasty.",
+   "gruende": [
+    "It was not spicy.",
+    "Not cold.",
+    "Correct: mild and tasty.",
+    "Not too little."
+   ]
+  },
+  {
+   "frage": "What was given on leaving?",
+   "erklaerung": "Sentence 6: apples, that is fruit.",
+   "gruende": [
+    "Correct: apples, that is fruit.",
+    "They only played.",
+    "No pot.",
+    "No letter."
+   ]
+  },
+  {
+   "frage": "How is 川 read?",
+   "erklaerung": "川 is read かわ.",
+   "gruende": [
+    "やま is written 山.",
+    "うみ is written 海.",
+    "そら is written 空.",
+    "Correct: 川 is read かわ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + くれる: someone does something for me",
+   "beispiel": "My brother took a photo for me."
+  },
+  "g2": {
+   "bedeutung": "た-form + 後(で): after …ing",
+   "beispiel": "After eating, I take a walk."
+  }
+ },
+ "saetze": {
+  "1": "Ken's house is near the river.",
+  "3": "It was a mild curry, and very delicious.",
+  "5": "When I left, his mother gave me some apples."
+ }
+}

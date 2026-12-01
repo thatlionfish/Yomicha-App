@@ -1,0 +1,116 @@
+{
+ "titel": "Down with a cold",
+ "woerter": {
+  "Erkältung": "cold (illness)",
+  "Tag": "day",
+  "gestern": "yesterday",
+  "Morgen": "morning",
+  "Kopf": "head",
+  "wehtun": "to hurt",
+  "Fieber": "fever",
+  "haben, geben": "to have, there is",
+  "deshalb": "so, therefore",
+  "Schule": "school",
+  "fehlen, sich ausruhen": "to be absent, to rest",
+  "Arztpraxis, Krankenhaus": "clinic, hospital",
+  "gehen": "to go",
+  "Lehrerin, Lehrer": "teacher",
+  "E-Mail": "e-mail",
+  "machen, schreiben": "to do, to send",
+  "Arzt, Ärztin": "doctor",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "Zuhause": "home",
+  "in Ruhe": "slowly, restfully",
+  "bitte (…)": "please (…)",
+  "sagen": "to say",
+  "Medizin": "medicine",
+  "Abend, Nacht": "evening, night",
+  "Essen, Mahlzeit": "meal, food",
+  "essen": "to eat",
+  "(Medizin) einnehmen": "to take (medicine)",
+  "Mittag": "midday",
+  "(meine) Mutter": "(my) mother",
+  "Suppe": "soup",
+  "Fruchtgelee": "fruit jelly",
+  "mitnehmen, tragen": "to take along, to carry",
+  "kommen": "to come",
+  "(für mich) tun": "(do for me)",
+  "viel": "a lot",
+  "schlafen": "to sleep",
+  "heute": "today",
+  "ziemlich, deutlich": "much, quite",
+  "gesund, munter": "well, healthy",
+  "aber": "but",
+  "noch": "still, yet",
+  "draußen": "outside",
+  "hinausgehen": "to go out",
+  "wackelig, benommen": "dizzy, unsteady",
+  "tun; sein": "to do; to feel"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” miss school yesterday?",
+   "erklaerung": "Sentences 1 and 2: headache and fever, so (それで) no school.",
+   "gruende": [
+    "“I” was ill, not the mother – she brings food.",
+    "Fever and headache mean feeling unwell.",
+    "School was not closed – “I” stayed away and wrote to the teacher.",
+    "“I” went to the clinic as a patient, not to work."
+   ]
+  },
+  {
+   "frage": "How many times a day is the medicine taken?",
+   "erklaerung": "Sentence 5: あさとよる – morning and evening, so twice.",
+   "gruende": [
+    "Once is not enough: both morning and evening are named.",
+    "No medicine at noon is mentioned.",
+    "あさとよる means two times a day.",
+    "Four times appears nowhere."
+   ]
+  },
+  {
+   "frage": "How is “I” today?",
+   "erklaerung": "Sentences 7 and 8: much better, but not going out yet.",
+   "gruende": [
+    "Today “I” am already much better (だいぶげんき).",
+    "Only half right: better, yes, but not back at school – not even outside yet.",
+    "“I” stay at home; the clinic visit was only for a check-up.",
+    "“Better but still at home” sums up げんきです and まだ外へは出ません."
+   ]
+  },
+  {
+   "frage": "How do you read 外?",
+   "erklaerung": "外 is read そと here (outside).",
+   "gruende": [
+    "外 is read そと: outside.",
+    "うち is home or inside – the opposite.",
+    "なか is the reading of 中.",
+    "まえ is the reading of 前."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form: can also link a reason or circumstance.",
+   "beispiel": "My head hurt, so I went to bed."
+  },
+  "g2": {
+   "bedeutung": "て-form + くれる: someone does something for me.",
+   "beispiel": "A friend helped me."
+  },
+  "g3": {
+   "bedeutung": "Reason + から: “because …, so …”.",
+   "beispiel": "It’s hot, so I’ll open the window."
+  }
+ },
+ "saetze": {
+  "0": "Yesterday morning I felt dizzy, had a headache and also a fever.",
+  "1": "So I stayed home from school and went to the hospital.",
+  "2": "I sent an email to my teacher.",
+  "3": "The doctor said, \"It's a cold. Please get plenty of rest at home.\"",
+  "4": "I take the medicine morning and night, after meals.",
+  "5": "At lunchtime my mother brought me soup and fruit jelly.",
+  "6": "I slept a lot, so I feel much better today.",
+  "7": "But I'm not going out yet."
+ }
+}

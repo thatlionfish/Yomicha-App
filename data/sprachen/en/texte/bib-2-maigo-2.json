@@ -1,0 +1,119 @@
+{
+ "titel": "The boy in the park",
+ "woerter": {
+  "Park": "park",
+  "an": "to",
+  "treffen": "to meet",
+  "Junge": "boy",
+  "Sonntag": "Sunday",
+  "(Objekt)": "(object)",
+  "zu Fuß gehen": "to walk",
+  "klein": "small",
+  "(Subjekt)": "(subject)",
+  "nicht haben": "not to have",
+  "Name": "name",
+  "fragen": "to ask",
+  "Ken (Name)": "Ken (name)",
+  "Stimme": "voice",
+  "sagen": "to say",
+  "Mutter": "mother",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "werden": "to become",
+  "(leider) geschehen": "to end up",
+  "wie es heißt; wirkend": "apparently; looking",
+  "ist": "is",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Hand": "hand",
+  "halten (Hand)": "to hold (hands)",
+  "(Zugehörigkeit)": "(of)",
+  "Eingang": "entrance",
+  "zuständige Person": "person in charge",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "Ort": "place",
+  "gehen": "to go",
+  "sofort": "right away",
+  "Durchsage": "announcement",
+  "machen": "to make",
+  "(für uns) tun": "to do (for us)",
+  "fünf Minuten": "five minutes",
+  "ungefähr": "about",
+  "rennen": "to run",
+  "kommen": "to come",
+  "froh": "happy",
+  "lachen": "to smile",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "いなくなる = verschwinden": "いなくなる = to go missing",
+  "endlich": "at last",
+  "strahlend, lächelnd": "smiling",
+  "sein (Gefühl)": "being",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why was the boy crying?",
+   "erklaerung": "Sentence 3: his mother was gone.",
+   "gruende": [
+    "No pain is mentioned.",
+    "No quarrel.",
+    "It restates that his mother was gone.",
+    "No hunger."
+   ]
+  },
+  {
+   "frage": "Where did they go?",
+   "erklaerung": "Sentence 4: to the office at the entrance.",
+   "gruende": [
+    "Sentence 4.",
+    "Nobody went to his home.",
+    "No station staff.",
+    "No station."
+   ]
+  },
+  {
+   "frage": "How did the mother find him?",
+   "erklaerung": "Sentences 5 and 6: thanks to the announcement.",
+   "gruende": [
+    "Nobody phoned.",
+    "They went to the office.",
+    "No map.",
+    "She came after the announcement."
+   ]
+  },
+  {
+   "frage": "What does うれしそうにわらいました mean?",
+   "erklaerung": "そうに = looking.",
+   "gruende": [
+    "He did not cry.",
+    "そう describes how it looked.",
+    "It does not mean pretending.",
+    "He did smile."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "〜ていると: while I was …, …",
+   "beispiel": "While I was walking, it started to rain."
+  },
+  "g2": {
+   "bedeutung": "て-form + しまう: unfortunately happen.",
+   "beispiel": "I lost my key."
+  },
+  "g3": {
+   "bedeutung": "Adj. stem + そうに: looking …",
+   "beispiel": "He eats as if it's tasty."
+  }
+ },
+ "saetze": {
+  "0": "When I was walking in the park on Sunday, a little boy was crying.",
+  "1": "When I asked his name, he said \"Ken\" in a small voice.",
+  "2": "He said he had lost his mother.",
+  "3": "I took Ken by the hand and went to the staff member at the park entrance.",
+  "4": "The staff member made an announcement right away.",
+  "5": "After about five minutes, his mother came running.",
+  "6": "Ken finally beamed and laughed happily."
+ }
+}

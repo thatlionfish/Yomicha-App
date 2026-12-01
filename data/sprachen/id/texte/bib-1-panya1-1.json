@@ -1,0 +1,99 @@
+{
+ "titel": "Toko roti di pagi hari",
+ "woerter": {
+  "Morgen": "pagi",
+  "(Zugehörigkeit)": "(dari)",
+  "Brot": "roti",
+  "Laden": "toko",
+  "Haus, Zuhause": "rumah",
+  "Nähe; 〜のちかく = in der Nähe von …": "dekat; 〜のちかく = di dekat …",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "klein": "kecil",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "sieben Uhr": "jam tujuh",
+  "aus": "dari",
+  "geöffnet sein": "buka",
+  "am meisten": "paling",
+  "beliebt": "populer",
+  "(Thema)": "(topik)",
+  "Melonen-Brötchen (süß)": "roti melon",
+  "ist": "adalah",
+  "neun Uhr": "jam sembilan",
+  "etwa um": "sekitar",
+  "schon; もう一度 = noch einmal": "sudah",
+  "heute": "hari ini",
+  "früh": "pagi-pagi",
+  "aufstehen": "bangun",
+  "zwei": "dua",
+  "kaufen": "membeli",
+  "ein": "satu",
+  "(meine) Mutter": "ibu(ku)",
+  "geben (an andere)": "memberi (kepada orang lain)",
+  "sehr": "sangat",
+  "süß": "manis",
+  "lecker": "enak",
+  "Kaffee": "kopi",
+  "und": "dan",
+  "zusammen": "bersama",
+  "essen": "makan"
+ },
+ "fragen": [
+  {
+   "frage": "Jam berapa toko buka?",
+   "erklaerung": "Kalimat 2: mulai jam tujuh.",
+   "gruende": [
+    "Bukan jam enam.",
+    "Jam sembilan roti habis.",
+    "Bukan siang.",
+    "Benar: jam tujuh pagi."
+   ]
+  },
+  {
+   "frage": "Jam sembilan roti melon bagaimana?",
+   "erklaerung": "Kalimat 4: sudah habis.",
+   "gruende": [
+    "Diskon tidak disebut.",
+    "Benar: sudah tidak ada.",
+    "Pasokan baru tidak disebut.",
+    "Ukuran tidak disebut."
+   ]
+  },
+  {
+   "frage": "Rotinya akan diapakan?",
+   "erklaerung": "Kalimat 5 dan 6: beli dua, satu untuk ibu.",
+   "gruende": [
+    "Satu diberikan.",
+    "Ibu hanya satu.",
+    "Benar: masing-masing satu.",
+    "Teman tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 二つ?",
+   "erklaerung": "二つ dibaca ふたつ.",
+   "gruende": [
+    "Benar: ふたつ artinya dua.",
+    "ひとつ adalah satu.",
+    "みっつ adalah tiga.",
+    "よっつ adalah empat."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "もう + negatif: sudah tidak …",
+   "beispiel": "Uang saya sudah habis."
+  },
+  "g2": {
+   "bedeutung": "Orang + にあげる: memberi kepada …",
+   "beispiel": "Saya memberi adik sebuah pena."
+  }
+ },
+ "saetze": {
+  "1": "Toko itu buka mulai jam tujuh pagi.",
+  "3": "Sekitar jam sembilan sudah habis.",
+  "4": "Hari ini saya bangun pagi dan membeli dua.",
+  "5": "Satu saya berikan kepada ibu."
+ }
+}

@@ -1,0 +1,392 @@
+{
+  "id": "bib-5-saihai-5",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Pakete beim ersten Mal annehmen",
+  "title": [
+    {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増え", "r": "ふえ", "ruby": [["増", "ふ"], ["え", ""]], "b": "増える", "g": "mehr werden", "j": 4},
+        {"t": "、"},
+        {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見かけない", "r": "みかけない", "ruby": [["見", "み"], ["かけない", ""]], "b": "見かける", "g": "zu Gesicht bekommen"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Immer mehr Menschen kaufen online ein, und es vergeht kaum ein Tag, an dem man in der Stadt keinen Lieferwagen sieht."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "配達", "r": "はいたつ", "g": "Zustellung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "受取人", "r": "うけとりにん", "g": "Empfänger"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "留守", "r": "るす", "g": "nicht zu Hause", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "訪ねる", "r": "たずねる", "ruby": [["訪", "たず"], ["ねる", ""]], "g": "besuchen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Zugleich ist es ein Problem, dass dasselbe Haus mehrmals angefahren werden muss, weil bei der Zustellung niemand da ist."
+    },
+    {
+      "tokens": [
+        {"t": "再配達", "r": "さいはいたつ", "g": "erneute Zustellung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "燃料", "r": "ねんりょう", "g": "Treibstoff", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "むだづかい", "g": "Verschwendung", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "解決", "r": "かいけつ", "g": "Lösung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "向けて", "r": "むけて", "ruby": [["向", "む"], ["けて", ""]], "b": "向ける", "g": "richten (auf)", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "都合", "r": "つごう", "g": "Umstände, Zeitplan", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "指定", "r": "してい", "g": "Festlegung", "j": 2},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おけば", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "、"},
+        {"t": "不在", "r": "ふざい", "g": "Abwesenheit", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かなり", "g": "ziemlich", "j": 3},
+        {"t": "防げるだろう", "r": "ふせげるだろう", "ruby": [["防", "ふせ"], ["げるだろう", ""]], "b": "防げる", "g": "verhindern können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn man beim Bestellen eine passende Zeit angibt, lassen sich viele verpasste Zustellungen vermeiden."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置かれた", "r": "おかれた", "ruby": [["置", "お"], ["かれた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "ロッカー", "g": "Schließfach", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け取り", "r": "うけとり", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["り", ""]], "b": "受け取る", "g": "Abholung", "j": 3},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Man kann auch Schließfächer an Bahnhöfen oder den nahen Konbini als Abholort nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選べば", "r": "えらべば", "ruby": [["選", "えら"], ["べば", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "、"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "合わせず", "r": "あわせず", "ruby": [["合", "あ"], ["わせず", ""]], "b": "合わせる", "g": "(顔を合わせる = sich begegnen)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wählt man die Ablage vor der Tür, muss man niemandem begegnen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "届く", "r": "とどく", "ruby": [["届", "とど"], ["く", ""]], "g": "ankommen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "便利さ", "r": "べんりさ", "ruby": [["便利", "べんり"], ["さ", ""]], "g": "Bequemlichkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いて", "b": "いる", "g": "(da) sein", "j": 5, "gr": "g1"},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g1"},
+        {"t": "成り立つ", "r": "なりたつ", "ruby": [["成", "な"], ["り", ""], ["立", "た"], ["つ", ""]], "g": "bestehen", "j": 1},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Bequemlichkeit, dass Bestelltes nach Hause kommt, besteht nur dank der Menschen, die es liefern."
+    },
+    {
+      "tokens": [
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "数秒", "r": "すうびょう", "g": "wenige Sekunden"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支える", "r": "ささえる", "ruby": [["支", "ささ"], ["える", ""]], "g": "stützen", "j": 3},
+        {"t": "一歩", "r": "いっぽ", "g": "ein Schritt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenige Sekunden Mühe am Bildschirm könnten ein erster Schritt sein, dieses System zu stützen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てこそ",
+      "j": 2,
+      "de": "„erst wenn / nur dank …“.",
+      "ex": "{健康|けんこう}であってこそ、{旅|たび}は{楽|たの}しい。",
+      "exDe": "Nur wenn man gesund ist, macht Reisen Freude."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に向けて",
+      "j": 2,
+      "de": "„im Hinblick auf, um … zu erreichen“.",
+      "ex": "{試験|しけん}に{向|む}けて{勉強|べんきょう}する。",
+      "exDe": "Ich lerne für die Prüfung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "何が問題になっていると述べているか。",
+      "qDe": "Was ist laut Text das Problem?",
+      "options": ["受け取る人がいないために、配達をやり直していること。", "町を走る車が足りず、荷物の届くのが遅れていること。", "注文した品と違う物が、家に届いてしまっていること。", "店で荷物を受け取る人が、急に増えすぎていること。"],
+      "answer": 0,
+      "explain": "Satz 2: Weil niemand da ist, muss man mehrfach kommen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das umschreibt wiederholte Zustellung wegen Abwesenheit.",
+          "ja": "留守のため、何度も行くからです。",
+          "stellen": [[1, "受取人が留守のため"]]
+        },
+        {
+          "de": "Autos sieht man im Gegenteil überall.",
+          "ja": "車はよく見かけます。",
+          "stellen": [[0, "見かけない日はない"]]
+        },
+        {
+          "de": "Falsche Lieferungen kommen nicht vor.",
+          "ja": "違う物が届く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Abholen im Laden ist ein Lösungsvorschlag.",
+          "ja": "店で受け取るのは解決の方法です。",
+          "stellen": [[5, "コンビニを受け取り場所にする"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者があげている{対策|たいさく}ではないものはどれか。",
+      "qDe": "Welche Maßnahme wird NICHT genannt?",
+      "options": ["注文するときに、受け取れる時間を選んでおくこと。", "駅にあるロッカーを使って、品物を引き取ること。", "荷物を運ぶ人の数を、今よりも大きく増やすこと。", "部屋の入り口の前に置くように、頼んでおくこと。"],
+      "answer": 2,
+      "explain": "Sätze 5 bis 7 nennen Wunschtermin, Schließfach und Ablage.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Der Wunschtermin wird genannt.",
+          "ja": "日時を指定する方法があります。",
+          "stellen": [[4, "日時を指定して"]]
+        },
+        {
+          "de": "Schließfächer werden genannt.",
+          "ja": "ロッカーの方法があります。",
+          "stellen": [[5, "ロッカー"]]
+        },
+        {
+          "de": "Mehr Personal wird nirgends vorgeschlagen.",
+          "ja": "人を増やす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Ablage vor der Tür wird genannt.",
+          "ja": "ドアの前に置く方法があります。",
+          "stellen": [[6, "ドアの前に置いてもらう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その仕組み」とは、何を指しているか。",
+      "qDe": "Worauf bezieht sich „dieses System“?",
+      "options": ["荷物を安全に置いておくための、特別な箱の仕組み。", "注文の画面に出てくる、数秒で終わる手続き。", "燃料を使わずに車を走らせる、新しい技術。", "頼んだ物が自宅まで運ばれてくる、便利な体制。"],
+      "answer": 3,
+      "explain": "Satz 8: dass Bestelltes bis ins Haus kommt.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Von besonderen Kisten ist nicht die Rede.",
+          "ja": "特別な箱の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die paar Sekunden sind der Beitrag, nicht das System.",
+          "ja": "手続きは支える方の行動です。",
+          "stellen": [[8, "数秒の手間"]]
+        },
+        {
+          "de": "Neue Antriebstechnik kommt nicht vor.",
+          "ja": "新しい技術の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gemeint ist die Bequemlichkeit der Hauszustellung aus dem Satz davor.",
+          "ja": "家まで届く便利さのことです。",
+          "stellen": [[7, "家まで届くという便利さ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["画面を使った買い物は、なるべくやめるようにすべきだ。", "利用者のわずかな心がけが、配達の現場の助けになる。", "配達の料金を高くすれば、問題はすぐに解決する。", "留守がちな人には、荷物を送らないほうがよい。"],
+      "answer": 1,
+      "explain": "Satz 9: Eine kleine Mühe der Kunden stützt das System.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Der Einkauf selbst wird nicht kritisiert.",
+          "ja": "買い物をやめろとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den Schlussgedanken.",
+          "ja": "少しの手間が仕組みを支えます。",
+          "stellen": [[8, "支える一歩"]]
+        },
+        {
+          "de": "Preise werden nicht erwähnt.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine solche Forderung gibt es nicht.",
+          "ja": "そのような意見はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

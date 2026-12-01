@@ -1,0 +1,99 @@
+{
+ "titel": "The day before the test",
+ "woerter": {
+  "Test": "test",
+  "(Zugehörigkeit)": "(of)",
+  "der Tag davor": "the day before",
+  "morgen": "tomorrow",
+  "(Thema)": "(topic)",
+  "Japanisch": "Japanese",
+  "(Subjekt)": "(subject)",
+  "da sein, haben": "to have",
+  "Kanji": "kanji",
+  "gestern Abend": "last night",
+  "Freund, Freundin": "friend",
+  "online": "online",
+  "Lernen": "study",
+  "machen": "to make",
+  "Heft": "notebook",
+  "wie oft; なんども = viele Male": "how often; なんども = many times",
+  "auch": "also",
+  "schreiben": "to write",
+  "Wasser": "water",
+  "Baum": "tree",
+  "schon": "already",
+  "kein Problem": "fine",
+  "ist": "is",
+  "enden": "to finish",
+  "Eis": "ice cream",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Absicht": "intention",
+  "Brot": "bread",
+  "kaufen": "to buy",
+  "heimgehen": "to go home",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(im Test) vorkommen": "to appear (on a test)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "What is happening tomorrow?",
+   "erklaerung": "Sentence 1: a Japanese test.",
+   "gruende": [
+    "Sentence 1 names the test.",
+    "No party is mentioned.",
+    "No trip is mentioned.",
+    "No part-time job is mentioned."
+   ]
+  },
+  {
+   "frage": "How did “I” study last night?",
+   "erklaerung": "Sentence 3: online with a friend.",
+   "gruende": [
+    "Not alone, no café.",
+    "No visit to a teacher.",
+    "It restates studying online with a friend.",
+    "No bookshop."
+   ]
+  },
+  {
+   "frage": "What will “I” eat after the test?",
+   "erklaerung": "Sentence 6: ice cream.",
+   "gruende": [
+    "Bread is only bought to take home.",
+    "No cake.",
+    "No ramen.",
+    "Sentence 6: ice cream."
+   ]
+  },
+  {
+   "frage": "What does だいじょうぶ mean here?",
+   "erklaerung": "Those characters are already learned.",
+   "gruende": [
+    "The opposite.",
+    "The two kanji are learned.",
+    "That is not the point.",
+    "Not about unwillingness."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + が出る: to appear (on a test).",
+   "beispiel": "This character will be on the test."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + つもり: to plan to.",
+   "beispiel": "I plan to go to Japan."
+  }
+ },
+ "saetze": {
+  "0": "Tomorrow I have a Japanese test.",
+  "2": "Last night I studied online with a friend.",
+  "4": "I've already got 水 and 木 down.",
+  "5": "When the test is over, I plan to eat ice cream.",
+  "6": "I'll also buy some bread on the way home."
+ }
+}

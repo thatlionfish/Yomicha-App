@@ -1,0 +1,396 @@
+{
+  "id": "bib-5-michinoeki-5",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "infoblatt",
+  "stufe": 5,
+  "titleDe": "Infoblatt: Raststation mit Markt",
+  "title": [
+    {"t": "道の駅", "r": "みちのえき", "ruby": [["道", "みち"], ["の", ""], ["駅", "えき"]], "g": "Raststation mit Markt"},
+    {"t": "ゆうやけ", "g": "Yūyake (Name, Abendrot)", "j": 1},
+    {"t": "へ", "g": "an"},
+    {"t": "ようこそ", "g": "willkommen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "道の駅", "r": "みちのえき", "ruby": [["道", "みち"], ["の", ""], ["駅", "えき"]], "g": "Raststation mit Markt"},
+        {"t": "「"},
+        {"t": "ゆうやけ", "g": "Yūyake (Name, Abendrot)", "j": 1},
+        {"t": "」"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ひと休み", "r": "ひとやすみ", "ruby": [["ひと", ""], ["休", "やす"], ["み", ""]], "g": "kurze Rast", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "通して", "r": "とおして", "ruby": [["通", "とお"], ["して", ""]], "b": "通す", "g": "durch … hindurch", "j": 3, "gr": "g1"},
+        {"t": "二十四時間", "r": "にじゅうよじかん", "g": "24 Stunden"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なれます", "b": "なれる", "g": "(ご利用になれます = Sie können nutzen)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Parkplatz und Toiletten stehen das ganze Jahr über rund um die Uhr zur Verfügung."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "直売所", "r": "ちょくばいじょ", "g": "Hofverkauf"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "農家", "r": "のうか", "g": "Bauernfamilie", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "届ける", "r": "とどける", "ruby": [["届", "とど"], ["ける", ""]], "g": "abgeben, melden", "j": 4},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "果物", "r": "くだもの", "g": "Obst", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "手ごろな", "r": "てごろな", "ruby": [["手", "て"], ["ごろな", ""]], "b": "手ごろ", "g": "erschwinglich", "j": 2},
+        {"t": "値段", "r": "ねだん", "g": "Preis", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "販売", "r": "はんばい", "g": "Verkauf", "j": 3},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "営業", "r": "えいぎょう", "g": "Öffnung, Betrieb", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "閉めます", "r": "しめます", "ruby": [["閉", "し"], ["めます", ""]], "b": "閉める", "g": "schließen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Geöffnet ist von neun Uhr vormittags bis sechs Uhr abends, im Winter wird um fünf Uhr geschlossen."
+    },
+    {
+      "tokens": [
+        {"t": "食堂", "r": "しょくどう", "g": "Gaststätte, Kantine", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "きのこ", "g": "Pilze"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "うどん", "g": "Udon-Nudeln", "j": 2},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "g": "Grenze", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "昼過ぎ", "r": "ひるすぎ", "ruby": [["昼過", "ひるす"], ["ぎ", ""]], "g": "früher Nachmittag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "売り切れる", "r": "うりきれる", "ruby": [["売", "う"], ["り", ""], ["切", "き"], ["れる", ""]], "g": "ausverkauft sein", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Da die Menge begrenzt ist, kann es nach Mittag ausverkauft sein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "毎月", "r": "まいつき", "g": "jeden Monat", "j": 5},
+        {"t": "第二", "r": "だいに", "g": "zweite(r)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "手作り", "r": "てづくり", "ruby": [["手作", "てづく"], ["り", ""]], "g": "selbst gemacht"},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体験", "r": "たいけん", "g": "Mitmach-", "j": 1},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "anbieten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Jeden zweiten Sonntag im Monat bieten wir einen Mitmachkurs zur Herstellung von hausgemachtem Miso an."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お申し込み", "r": "おもうしこみ", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anfrage, Anmeldung"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer teilnehmen möchte, meldet sich bitte bis Freitag der Vorwoche telefonisch an."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "大雨", "r": "おおあめ", "g": "starker Regen"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "大雪", "r": "おおゆき", "g": "starker Schneefall"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Bei starkem Regen oder Schneefall informieren wir außerdem auf dem Bildschirm am Eingang über den Straßenzustand."
+    },
+    {
+      "tokens": [
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "ruhen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "テント", "g": "Zelt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "張る", "r": "はる", "ruby": [["張", "は"], ["る", ""]], "g": "anbringen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ご遠慮", "r": "ごえんりょ", "ruby": [["ご", ""], ["遠慮", "えんりょ"]], "g": "bitte unterlassen", "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Längeres Ausruhen im Auto ist möglich, Zelte aufzuschlagen bitten wir jedoch zu unterlassen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜を通して",
+      "j": 2,
+      "de": "„das ganze … hindurch“.",
+      "ex": "この{地方|ちほう}は{一年|いちねん}を{通|とお}して{暖|あたた}かい。",
+      "exDe": "In dieser Gegend ist es das ganze Jahr warm."
+    },
+    {
+      "id": "g2",
+      "pattern": "ご〜ください (ご遠慮ください)",
+      "j": 2,
+      "de": "höfliches Verbot: „bitte unterlassen Sie“.",
+      "ex": "{館内|かんない}での{飲食|いんしょく}はご{遠慮|えんりょ}ください。",
+      "exDe": "Bitte essen und trinken Sie nicht im Haus."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "一年中、いつでも利用できるのはどれか。",
+      "qDe": "Was ist jederzeit nutzbar?",
+      "options": ["野菜や果物を売っている直売所。", "うどんが食べられる食堂。", "車を止める場所と、お手洗い。", "みそ作りを学べる教室。"],
+      "answer": 2,
+      "explain": "Satz 2: Parkplatz und Toiletten.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Der Markt hat Öffnungszeiten.",
+          "ja": "直売所は時間が決まっています。",
+          "stellen": [[3, "午前九時から"]]
+        },
+        {
+          "de": "Beim Essen gibt es Grenzen und Zeiten.",
+          "ja": "食堂はいつでもではありません。",
+          "stellen": [[5, "売り切れる"]]
+        },
+        {
+          "de": "Das sind Parkplatz und Toilette, rund um die Uhr.",
+          "ja": "駐車場とトイレは二十四時間使えます。",
+          "stellen": [[1, "二十四時間ご利用"]]
+        },
+        {
+          "de": "Der Kurs findet nur einmal im Monat statt.",
+          "ja": "教室は月に一回です。",
+          "stellen": [[6, "毎月第二日曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "冬の直売所について、正しいものはどれか。",
+      "qDe": "Was gilt im Winter für den Hofladen?",
+      "options": ["ほかの{季節|きせつ}より、一時間早く営業が終わる。", "午前の開店時間が、一時間おそくなる。", "野菜は売らず、果物だけを並べている。", "寒い間は、ずっと休みになっている。"],
+      "answer": 0,
+      "explain": "Satz 4: Im Winter eine Stunde früher Schluss.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Statt um sechs wird um fünf geschlossen.",
+          "ja": "冬は午後五時に閉まります。",
+          "stellen": [[3, "冬の間は午後五時に閉めます"]]
+        },
+        {
+          "de": "Am Morgen ändert sich nichts Genanntes.",
+          "ja": "朝の時間は変わりません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Sortiment wird nicht eingeschränkt.",
+          "ja": "果物だけとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Laden bleibt geöffnet.",
+          "ja": "冬も開いています。",
+          "stellen": [[3, "閉めます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みそ作りに参加したい人は、どうすればよいか。",
+      "qDe": "Wie meldet man sich zum Miso-Kurs an?",
+      "options": ["当日の朝、直売所の受付で名前を書く。", "毎月一日に、入り口の画面で予約する。", "{第二|だいに}日曜日の後で、手紙を送って知らせる。", "{開催|かいさい}の前の週のうちに、電話で伝える。"],
+      "answer": 3,
+      "explain": "Satz 8: bis Freitag der Vorwoche anrufen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Anmeldung am selben Tag reicht nicht.",
+          "ja": "当日では間に合いません。",
+          "stellen": [[7, "前の週の金曜日までに"]]
+        },
+        {
+          "de": "Der Bildschirm zeigt Straßeninfos.",
+          "ja": "画面は道路の情報です。",
+          "stellen": [[8, "道路の状況"]]
+        },
+        {
+          "de": "Briefe werden nicht erwähnt.",
+          "ja": "手紙の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„In der Vorwoche anrufen“ entspricht der Frist bis Freitag.",
+          "ja": "前の週の金曜日までに電話します。",
+          "stellen": [[7, "電話でお申し込み"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{案内|あんない}の内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Infoblatt?",
+      "options": ["駐車場にテントを立てて、泊まることができる。", "車内で休んでもよいが、外で{幕|まく}を{張|は}ってはいけない。", "きのこうどんは、閉店まで必ず食べられる。", "大雪の日は、道路の情報を電話で聞くしかない。"],
+      "answer": 1,
+      "explain": "Satz 10: Im Auto ruhen ja, Zelte nein.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Zelte sind unerwünscht.",
+          "ja": "テントは{遠慮|えんりょ}します。",
+          "stellen": [[9, "テントを張ることはご遠慮ください"]]
+        },
+        {
+          "de": "Das umschreibt: im Auto ja, Zelt aufspannen nein.",
+          "ja": "車で休めますが、テントはだめです。",
+          "stellen": [[9, "車の中で長く休むことはできます"]]
+        },
+        {
+          "de": "Das Gericht kann ausverkauft sein.",
+          "ja": "売り切れることがあります。",
+          "stellen": [[5, "売り切れることもございます"]]
+        },
+        {
+          "de": "Die Lage zeigt ein Bildschirm am Eingang.",
+          "ja": "画面で{分|わ}かります。",
+          "stellen": [[8, "入り口の画面"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

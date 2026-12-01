@@ -1,0 +1,291 @@
+{
+  "id": "bib-2-kyouto-2",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Reiseplan Kyoto",
+  "title": [
+    {"t": "京都", "r": "きょうと", "g": "Kyoto"},
+    {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "けいかく", "g": "Plan"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "姉", "r": "あね", "g": "ältere Schwester", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "京都", "r": "きょうと", "g": "Kyoto"},
+        {"t": "へ", "g": "an"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "(Erfahrung)", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "も", "g": "auch"},
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "hingegangen", "j": 4},
+        {"t": "こと", "g": "(Erfahrung)", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht haben", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りました", "r": "かりました", "ruby": [["借", "か"], ["りました", ""]], "b": "借りる", "g": "ausleihen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil wir beide noch nie dort waren, haben wir in der Bibliothek ein Reisebuch ausgeliehen."
+    },
+    {
+      "tokens": [
+        {"t": "姉", "r": "あね", "g": "ältere Schwester", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おてら", "g": "Tempel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "見たい", "r": "みたい", "ruby": [["見", "み"], ["たい", ""]], "b": "見る", "g": "sehen wollen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言っています", "r": "いっています", "ruby": [["言", "い"], ["っています", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Meine ältere Schwester sagt, dass sie viele Tempel sehen möchte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しむ", "r": "たのしむ", "ruby": [["楽", "たの"], ["しむ", ""]], "g": "genießen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich möchte auch Zeit haben, um Tee zu genießen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "pro Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "ところ", "g": "Orte", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "(Erfahrung)", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Deshalb haben wir beschlossen, höchstens drei Orte pro Tag zu besuchen."
+    },
+    {
+      "tokens": [
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen", "j": 5},
+        {"t": "五分", "r": "ごふん", "say": "ごふん", "g": "fünf Minuten"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Orte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "えらびました", "b": "えらぶ", "g": "auswählen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als Hotel haben wir eines gewählt, das fünf Gehminuten vom Bahnhof entfernt ist."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "から", "g": "seit, ab"},
+        {"t": "わくわく", "g": "voller Vorfreude"},
+        {"t": "して", "b": "する", "g": "sein (Gefühl)", "bg": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "出発", "r": "しゅっぱつ", "g": "Abfahrt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まちどおしい", "g": "kaum erwarten können", "j": 1},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich bin jetzt schon voller Vorfreude und kann den Abreisetag kaum erwarten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになる",
+      "j": 4,
+      "de": "Wörterbuchform + ことになる: es steht fest, dass …",
+      "ex": "{来月|らいげつ}、{引|ひ}っこすことになりました。",
+      "exDe": "Es steht fest: Nächsten Monat ziehe ich um."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Wörterbuchform + ことにする: sich entscheiden.",
+      "ex": "{毎日|まいにち}{歩|ある}くことにしました。",
+      "exDe": "Ich habe beschlossen, täglich zu gehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "図書館で本を借りたのは、なぜですか。",
+      "qDe": "Warum liehen sie Bücher aus?",
+      "options": ["本を書くため", "おてらの勉強がきらいだから", "二人にとって、はじめてのところだから", "ホテルの代金が高いから"],
+      "answer": 2,
+      "explain": "Satz 2: Beide waren noch nie dort.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Geschrieben wird nichts.",
+          "ja": "書くためではありません。",
+          "stellen": [[1, "本を借りました"]]
+        },
+        {
+          "de": "Die Schwester will viele Tempel sehen.",
+          "ja": "きらいではありません。",
+          "stellen": [[2, "おてらをたくさん見たい"]]
+        },
+        {
+          "de": "Umschreibt 行ったことがない.",
+          "ja": "行ったことがないからです。",
+          "stellen": [[1, "二人とも行ったことがないので"]]
+        },
+        {
+          "de": "Der Preis ist kein Thema.",
+          "ja": "お金の話はありません。",
+          "stellen": [[5, "ホテル"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一日に行くところを三つまでにしたのは、なぜですか。",
+      "qDe": "Warum nur drei Orte pro Tag?",
+      "options": ["ゆっくり休みたいから", "おてらが三つしかないから", "歩くのがきらいだから", "バスが{三回|さんかい}しか来ないから"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: Zeit für Tee in Ruhe.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Umschreibt お茶を飲む時間.",
+          "ja": "ゆっくりしたいからです。",
+          "stellen": [[3, "お茶を楽しむ時間もほしい"]]
+        },
+        {
+          "de": "Es gibt viele Tempel.",
+          "ja": "おてらはたくさんあります。",
+          "stellen": [[2, "おてらをたくさん見たい"]]
+        },
+        {
+          "de": "Vom Nicht-Mögen steht nichts da.",
+          "ja": "きらいとは書いていません。",
+          "stellen": [[5, "歩いて五分"]]
+        },
+        {
+          "de": "Busse kommen nicht vor.",
+          "ja": "バスはでてきません。",
+          "stellen": [[4, "三つまで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "えらんだホテルはどんな{所|ところ}ですか。",
+      "qDe": "Wie liegt das Hotel?",
+      "options": ["おてらの中", "図書館のとなり", "駅から車で{五分|ごぶん}の{所|ところ}", "駅に近い{所|ところ}"],
+      "answer": 3,
+      "explain": "Satz 6: fünf Gehminuten vom Bahnhof.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Im Tempel liegt es nicht.",
+          "ja": "おてらの中ではありません。",
+          "stellen": [[2, "おてら"]]
+        },
+        {
+          "de": "Die Bibliothek ist zu Hause.",
+          "ja": "図書館は{関係|かんけい}ありません。",
+          "stellen": [[1, "図書館"]]
+        },
+        {
+          "de": "Zu Fuß, nicht mit dem Auto.",
+          "ja": "歩いて{五分|ごふん}です。",
+          "stellen": [[5, "歩いて五分"]]
+        },
+        {
+          "de": "Nur fünf Minuten zu Fuß.",
+          "ja": "駅から近いです。",
+          "stellen": [[5, "駅から歩いて五分のところ"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「まちどおしい」の意味はどれですか。",
+      "qDe": "Was heißt „まちどおしい“?",
+      "options": ["まだ来てほしくない", "早くその日になってほしい", "{遠|とお}くてつかれる", "待つのがきらいだ"],
+      "answer": 1,
+      "explain": "Man freut sich und kann es kaum erwarten.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいです。",
+          "stellen": [[6, "まちどおしい"]]
+        },
+        {
+          "de": "Ungeduldige Vorfreude.",
+          "ja": "早く来てほしい、という意味です。",
+          "stellen": [[6, "出発の日がまちどおしいです"]]
+        },
+        {
+          "de": "Mit Entfernung hat es nichts zu tun.",
+          "ja": "きょりの話ではありません。",
+          "stellen": [[6, "どおしい"]]
+        },
+        {
+          "de": "Abneigung heißt es nicht.",
+          "ja": "きらいという意味ではありません。",
+          "stellen": [[6, "まちどおしい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

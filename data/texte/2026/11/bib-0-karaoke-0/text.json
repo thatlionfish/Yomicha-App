@@ -1,0 +1,55 @@
+{
+  "id": "bib-0-karaoke-0",
+  "date": "2026-11-25",
+  "topic": "kultur",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Beim Karaoke",
+  "title": [{"t": "カラオケ", "g": "Karaoke"}],
+  "sentences": [
+    {
+      "tokens": [{"t": "フリータイム", "g": "Tarif ohne Zeitlimit"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パーティー", "g": "Party", "j": 5},
+        {"t": "ルーム", "g": "Zimmer"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "ドリンクバー", "g": "Getränke zum Selbstzapfen"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "マイク", "g": "Mikrofon", "j": 3}],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [{"t": "リモコン", "g": "Fernbedienung"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "タンバリン", "g": "Tamburin"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "フライドポテト", "g": "Pommes frites"}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "ピザ", "g": "Pizza"}],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "ソフトクリーム", "g": "Softeis"}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

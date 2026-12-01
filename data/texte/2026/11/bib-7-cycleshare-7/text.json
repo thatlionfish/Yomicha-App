@@ -1,0 +1,438 @@
+{
+  "id": "bib-7-cycleshare-7",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "infoblatt",
+  "stufe": 7,
+  "titleDe": "Infoblatt: Leihräder in der Stadt",
+  "title": [
+    {"t": "貸し自転車", "r": "かしじてんしゃ", "ruby": [["貸", "か"], ["し", ""], ["自転車", "じてんしゃ"]], "g": "Leihfahrrad"},
+    {"t": "「"},
+    {"t": "まちりん", "g": "Machirin (Name)"},
+    {"t": "」"},
+    {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+    {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "まちりん", "g": "Machirin (Name)"},
+        {"t": "」"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "市内", "r": "しない", "g": "Stadt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "四十か所", "r": "よんじゅっかしょ", "ruby": [["四十", "よんじゅっ"], ["か", ""], ["所", "しょ"]], "g": "40 Stellen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置かれた", "r": "おかれた", "ruby": [["置", "お"], ["かれた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "借りて", "r": "かりて", "ruby": [["借", "か"], ["りて", ""]], "b": "借りる", "g": "leihen", "j": 5},
+        {"t": "返せる", "r": "かえせる", "ruby": [["返", "かえ"], ["せる", ""]], "g": "zurückgeben können"},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十六歳", "r": "じゅうろくさい", "g": "16 Jahre"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アプリ", "g": "App"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "登録", "r": "とうろく", "g": "Registrierung", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "プラン", "g": "Tarif", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es gibt drei Tarife."
+    },
+    {
+      "tokens": [
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "プラン", "g": "Tarif", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "三十分", "r": "さんじゅっぷん", "g": "dreißig Minuten"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "百五十円", "r": "ひゃくごじゅうえん", "g": "150 Yen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "その後", "r": "そのあと", "ruby": [["その", ""], ["後", "あと"]], "g": "danach"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三十分ごと", "r": "さんじゅっぷんごと", "ruby": [["三十分", "さんじゅっぷん"], ["ごと", ""]], "g": "alle 30 Minuten", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "加わります", "r": "くわわります", "ruby": [["加", "くわ"], ["わります", ""]], "b": "加わる", "g": "hinzukommen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Beim Einzeltarif kosten die ersten 30 Minuten 150 Yen, danach kommen je 30 Minuten 100 Yen hinzu."
+    },
+    {
+      "tokens": [
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "プラン", "g": "Tarif", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "千二百円", "r": "せんにひゃくえん", "g": "1200 Yen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "零時", "r": "れいじ", "g": "null Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Tagestarif kostet 1200 Yen und erlaubt bis Mitternacht beliebig viele Fahrten."
+    },
+    {
+      "tokens": [
+        {"t": "月ぎめ", "r": "つきぎめ", "ruby": [["月", "つき"], ["ぎめ", ""]], "g": "monatlich"},
+        {"t": "プラン", "g": "Tarif", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "月額", "r": "げつがく", "g": "Monatsbetrag"},
+        {"t": "千八百円", "r": "せんはっぴゃくえん", "g": "1800 Yen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "三", "r": "さん", "g": "drei", "j": 5},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "以内", "r": "いない", "g": "innerhalb", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "超えた", "r": "こえた", "ruby": [["超", "こ"], ["えた", ""]], "b": "超える", "g": "übersteigen", "j": 3},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三十分ごと", "r": "さんじゅっぷんごと", "ruby": [["三十分", "さんじゅっぷん"], ["ごと", ""]], "g": "alle 30 Minuten"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Beim Monatstarif für 1800 Yen sind beliebig viele Fahrten bis 30 Minuten kostenlos; darüber hinaus kosten je 30 Minuten 100 Yen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "決められた", "r": "きめられた", "ruby": [["決", "き"], ["められた", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "止めて", "r": "とめて", "ruby": [["止", "と"], ["めて", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "かぎ", "g": "Schloss, Schlüssel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけ", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "、"},
+        {"t": "アプリ", "g": "App"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "押して", "r": "おして", "ruby": [["押", "お"], ["して", ""]], "b": "押す", "g": "drücken", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いた", "r": "おいた", "ruby": [["置", "お"], ["いた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "返した", "r": "かえした", "ruby": [["返", "かえ"], ["した", ""]], "b": "返す", "g": "zurückgeben", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "認められず", "r": "みとめられず", "ruby": [["認", "みと"], ["められず", ""]], "b": "認める", "g": "anerkannt werden", "j": 3},
+        {"t": "、"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかり", "b": "かかる", "g": "zuständige Person", "j": 5, "gr": "g2"},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4, "gr": "g2"},
+        {"t": "うえ", "g": "oben, auf", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "回収", "r": "かいしゅう", "g": "Abholung, Einsammeln", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "二千円", "r": "にせんえん", "g": "2000 Yen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Stellt man das Rad außerhalb einer Station ab, gilt es nicht als zurückgegeben: Die Gebühr läuft weiter, und für die Abholung berechnen wir 2000 Yen."
+    },
+    {
+      "tokens": [
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "不具合", "r": "ふぐあい", "g": "Störung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "使わず", "r": "つかわず", "ruby": [["使", "つか"], ["わず", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "アプリ", "g": "App"},
+        {"t": "から", "g": "aus"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn Sie einen Defekt bemerken, benutzen Sie das Rad nicht, sondern melden Sie ihn über die App."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "強風", "r": "きょうふう", "g": "starker Wind"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "運転", "r": "うんてん", "g": "Fahren", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しないで", "b": "する", "g": "machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "事故", "r": "じこ", "g": "Unfall", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "警察", "r": "けいさつ", "g": "Polizei", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "連絡", "r": "れんらく", "g": "Kontakt", "j": 4},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "その後", "r": "そのあと", "ruby": [["その", ""], ["後", "あと"]], "g": "danach"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "当社", "r": "とうしゃ", "g": "unsere Firma"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Bei einem Unfall verständigen Sie zuerst die Polizei und informieren dann unseren Kundendienst."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ごとに",
+      "j": 3,
+      "de": "„alle … , je“.",
+      "ex": "{一時間|いちじかん}ごとに{休|やす}む。",
+      "exDe": "Man pausiert jede Stunde."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜うえ",
+      "j": 2,
+      "de": "„und obendrein“.",
+      "ex": "{道|みち}に{迷|まよ}ったうえ、{雨|あめ}も{降|ふ}った。",
+      "exDe": "Ich verirrte mich, und obendrein regnete es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ある日、朝と昼と夕方にそれぞれ一時間ずつ乗る人にとって、一回プランと一日プランではどちらが安いか。",
+      "qDe": "Dreimal je eine Stunde an einem Tag: Welcher Tarif ist günstiger?",
+      "options": ["一回プランのほうが安い。", "一日プランのほうが安い。", "どちらも同じ金額になる。", "この乗り方では、どちらも使えない。"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: dreimal 250 = 750 Yen, Tageskarte 1200.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Je Fahrt 150 + 100 = 250, zusammen 750 Yen.",
+          "ja": "三回で七百五十円です。",
+          "stellen": [[3, "三十分ごとに百円"]]
+        },
+        {
+          "de": "1200 Yen sind mehr als 750.",
+          "ja": "千二百円のほうが高いです。",
+          "stellen": [[4, "千二百円"]]
+        },
+        {
+          "de": "Die Beträge unterscheiden sich.",
+          "ja": "金額は違います。",
+          "stellen": []
+        },
+        {
+          "de": "Beide Tarife sind nutzbar.",
+          "ja": "どちらも使えます。",
+          "stellen": [[2, "料金プランは三つ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "月ぎめプランの人が一回に五{十分|じゅうぶん}乗った場合、月額以外にいくら必要か。",
+      "qDe": "Monatstarif, eine Fahrt von 50 Minuten: Zusatzkosten?",
+      "options": ["かからない", "五十円", "百円", "二百五十円"],
+      "answer": 2,
+      "explain": "Satz 6: 30 Minuten frei, die angefangenen nächsten 30 kosten 100 Yen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Frei sind nur 30 Minuten.",
+          "ja": "{三十分|さんじゅうふん}を超えています。",
+          "stellen": [[5, "一回三十分以内"]]
+        },
+        {
+          "de": "Abgerechnet wird in 100-Yen-Schritten.",
+          "ja": "五十円という料金はありません。",
+          "stellen": [[5, "三十分ごとに百円"]]
+        },
+        {
+          "de": "Die überschüssigen 20 Minuten kosten 100 Yen.",
+          "ja": "超えた{分|ぶん}は百円です。",
+          "stellen": [[5, "超えた分は三十分ごとに百円"]]
+        },
+        {
+          "de": "Das wäre der Einzeltarif-Preis.",
+          "ja": "一回プランの計算です。",
+          "stellen": [[3, "百五十円"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "決められた場所の外に自転車を置くと、どうなるか。",
+      "qDe": "Was passiert bei Abstellen außerhalb?",
+      "options": ["料金は止まり、二千円だけを払う。", "次の利用が、一か月{無料|むりょう}になる。", "アプリの登録が、すぐに消される。", "利用料が増え続け、別に費用も{請求|せいきゅう}される。"],
+      "answer": 3,
+      "explain": "Satz 8: Miete läuft weiter plus 2000 Yen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Miete läuft weiter.",
+          "ja": "料金は止まりません。",
+          "stellen": [[7, "料金がかかり続ける"]]
+        },
+        {
+          "de": "Eine Belohnung gibt es nicht.",
+          "ja": "{無料|むりょう}になる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Löschung wird nicht genannt.",
+          "ja": "登録の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt laufende Miete und Zusatzgebühr.",
+          "ja": "料金が続き、回収費もかかります。",
+          "stellen": [[7, "回収の費用として二千円"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "自転車の調子が悪いことに気づいたときは、どうすればよいか。",
+      "qDe": "Was tun bei einem Defekt?",
+      "options": ["{自分|じぶん}で{修理|しゅうり}してから、利用する。", "乗るのをやめて、アプリで知らせる。", "警察に連絡して、指示を待つ。", "そのまま乗り、返すときに口で伝える。"],
+      "answer": 1,
+      "explain": "Satz 9: nicht benutzen, per App melden.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Selbst reparieren soll man nicht.",
+          "ja": "{自分|じぶん}で直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Nichtbenutzen und Melden.",
+          "ja": "使わずに報告します。",
+          "stellen": [[8, "使わずにアプリから報告"]]
+        },
+        {
+          "de": "Die Polizei ist für Unfälle.",
+          "ja": "警察は{事故|じこ}のときです。",
+          "stellen": [[10, "事故の際は"]]
+        },
+        {
+          "de": "Gefahren werden soll es nicht.",
+          "ja": "乗ってはいけません。",
+          "stellen": [[8, "使わずに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

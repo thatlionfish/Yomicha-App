@@ -1,0 +1,52 @@
+{
+ "titel": "A cute little bird",
+ "woerter": {
+  "niedlich, hübsch": "cute, pretty",
+  "Vögelchen": "little bird",
+  "jeder, jede": "every",
+  "Morgen": "morning",
+  "Fenster": "window",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Subjekt)": "(subject)",
+  "kommen": "to come",
+  "(Thema)": "(topic)",
+  "klein": "small",
+  "Gelb": "yellow",
+  "ist": "is",
+  "ich": "I",
+  "Brot": "bread",
+  "(Objekt)": "(object)",
+  "ein wenig": "a little",
+  "geben (an andere)": "to give (to others)",
+  "gut": "good",
+  "Stimme": "voice",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "singen": "to sing"
+ },
+ "fragen": [
+  {
+   "frage": "What colour is the bird?",
+   "erklaerung": "Sentence 2: yellow.",
+   "gruende": [
+    "Not green.",
+    "Not blue.",
+    "Correct: yellow.",
+    "Not brown."
+   ]
+  },
+  {
+   "frage": "When does the bird come?",
+   "erklaerung": "Sentence 1: every morning.",
+   "gruende": [
+    "Correct: every morning.",
+    "Not in the evening.",
+    "Not only on Sundays.",
+    "Not only in winter."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Every morning a little bird comes to the window.",
+  "1": "The bird is small and yellow."
+ }
+}

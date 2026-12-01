@@ -1,0 +1,111 @@
+{
+ "titel": "Pengumuman: Jam praktik baru",
+ "woerter": {
+  "Sakura (Name der Praxis)": "Sakura (nama klinik)",
+  "Krankenhaus, Arztpraxis": "rumah sakit, klinik",
+  "von; ab": "dari",
+  "Mitteilung": "pemberitahuan",
+  "immer": "selalu",
+  "kommen": "datang",
+  "(höflich) bekommen; 〜ていただく = dass Sie …": "(sopan) menerima; 〜ていただく = Anda berkenan …",
+  "danke": "terima kasih",
+  "(höflich) ist": "(sopan) adalah",
+  "Dezember": "Desember",
+  "Anmeldung, Empfang": "pendaftaran, resepsionis",
+  "Zeit": "waktu",
+  "sich ändern": "berubah",
+  "vormittags": "pagi (sebelum tengah hari)",
+  "halb neun": "pukul setengah sembilan",
+  "halb zwölf": "pukul setengah dua belas",
+  "bis": "sampai",
+  "nachmittags": "siang/sore hari",
+  "zwei Uhr": "pukul dua",
+  "fünf Uhr": "pukul lima",
+  "Samstag": "hari Sabtu",
+  "Sonntag": "hari Minggu",
+  "geschlossen": "tutup",
+  "Erkältung": "masuk angin, flu",
+  "sich anstecken": "tertular",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "Maske": "masker",
+  "machen; (Maske) tragen": "melakukan; memakai (masker)",
+  "bitte (…)": "tolong (…)",
+  "Fieber": "demam",
+  "haben (Fieber)": "(sedang) demam",
+  "(höflich) Person": "(sopan) orang",
+  "Eingang": "pintu masuk",
+  "nicht; ではなく = nicht …, sondern": "bukan; ではなく = bukan …, melainkan",
+  "rechts": "kanan",
+  "Tür": "pintu",
+  "hineingehen": "masuk",
+  "verstehen, wissen": "mengerti, tahu",
+  "Sache": "hal",
+  "Telefon": "telepon",
+  "fragen, hören": "bertanya, mendengar",
+  "verstehen": "mengerti"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang berubah mulai Desember?",
+   "erklaerung": "Kalimat 2: うけつけの時間がかわります – jam pendaftarannya.",
+   "gruende": [
+    "Tidak ada soal pindah tempat – yang berubah jam pendaftaran.",
+    "うけつけの時間 adalah jam pasien diterima untuk diperiksa.",
+    "Telepon hanya disebut untuk bertanya, bukan sebagai perubahan.",
+    "Pengumuman tidak menyebut pergantian dokter."
+   ]
+  },
+  {
+   "frage": "Pada hari Sabtu, paling lambat jam berapa harus sampai di klinik?",
+   "erklaerung": "Kalimat 3 dan 4: Sabtu siang tutup; pagi hari pendaftaran sampai pukul 11.30.",
+   "gruende": [
+    "Sabtu sore libur, dan pendaftaran pagi sampai pukul 11.30.",
+    "Pukul dua adalah awal jam sore pada hari lain – hari Sabtu tidak ada.",
+    "Sampai pukul lima hanya untuk hari yang ada jam sore, bukan Sabtu.",
+    "Yang libur hanya sorenya – Sabtu pagi masih bisa datang."
+   ]
+  },
+  {
+   "frage": "Apa yang harus dilakukan orang yang demam?",
+   "erklaerung": "Kalimat 6: jangan lewat pintu masuk, tetapi lewat pintu di sebelah kanan.",
+   "gruende": [
+    "Justru pintu masuk biasa tidak boleh dipakai oleh yang demam.",
+    "Justru sebaliknya: di dalam harus memakai masker.",
+    "入り口ではなく、右のドアから berarti lewat pintu lain, bukan pintu masuk.",
+    "Telepon untuk bertanya; yang demam boleh masuk lewat pintu kanan."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 電話?",
+   "erklaerung": "電話 dibaca でんわ (telepon).",
+   "gruende": [
+    "電 = でん, 話 = わ: でんわ (telepon).",
+    "Ditulis dan dibaca わ – は dibaca wa hanya sebagai partikel.",
+    "Bagian pertama bersuara: でん, bukan てん.",
+    "電 sudah benar, tetapi 話 di sini dibaca わ; でんか adalah kata lain, misalnya 電化."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + いただく: ungkapan sopan “Anda berkenan …” – sering dalam ucapan terima kasih: 〜ていただき、ありがとうございます.",
+   "beispiel": "Terima kasih sudah berkenan menjelaskannya."
+  },
+  "g2": {
+   "bedeutung": "Bentuk ない + ように: “supaya tidak …”.",
+   "beispiel": "Supaya tidak lupa, aku mencatatnya."
+  },
+  "g3": {
+   "bedeutung": "Pengandaian: “kalau …” (ある → あれば).",
+   "beispiel": "Kalau ada waktu, aku akan pergi."
+  }
+ },
+ "saetze": {
+  "1": "Mulai Desember, jam pendaftaran akan berubah.",
+  "2": "Pagi pukul 8.30 sampai 11.30, siang pukul 2 sampai 5.",
+  "3": "Sabtu siang dan hari Minggu libur.",
+  "4": "Harap memakai masker di dalam rumah sakit agar flu tidak menular.",
+  "5": "Bagi yang demam, harap masuk lewat pintu kanan, bukan pintu utama.",
+  "6": "Jika ada yang tidak jelas, silakan tanyakan lewat telepon."
+ }
+}

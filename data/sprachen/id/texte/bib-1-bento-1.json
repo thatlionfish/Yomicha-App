@@ -1,0 +1,99 @@
+{
+ "titel": "Bekal makanku",
+ "woerter": {
+  "ich": "aku",
+  "Lunchbox (mitgebrachtes Essen)": "bekal makan",
+  "jeden Tag": "setiap hari",
+  "selbst": "sendiri",
+  "machen, zubereiten": "membuat, menyiapkan",
+  "Schule": "sekolah",
+  "tragen; もっていく = mitnehmen": "membawa; もっていく = membawa pergi",
+  "gehen": "pergi",
+  "Mittag": "siang",
+  "Freund, Freundin": "teman",
+  "essen": "makan",
+  "heute": "hari ini",
+  "Reis, Essen": "nasi, makanan",
+  "Ei": "telur",
+  "Tomate": "tomat",
+  "Fleisch": "daging",
+  "klein": "kecil",
+  "schneiden": "memotong",
+  "hineintun": "memasukkan",
+  "Lisa (mit höflichem さん)": "Lisa (dengan さん yang sopan)",
+  "sehen": "melihat",
+  "sieht lecker aus": "kelihatannya enak",
+  "sagen": "berkata",
+  "ein Stück": "satu buah",
+  "geben (an andere)": "memberi (kepada orang lain)",
+  "Apfel": "apel",
+  "(mir) geben": "memberi (kepadaku)",
+  "morgen": "besok",
+  "Sandwich": "roti lapis, sandwich",
+  "machen; …にする = … nehmen": "melakukan; …にする = memilih …"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa yang membuat bekal “aku”?",
+   "erklaerung": "Kalimat 1: じぶんでおべんとうをつくります – “aku” membuatnya sendiri.",
+   "gruende": [
+    "Teks tidak menyebut ibu – “aku” membuat bekal sendiri.",
+    "じぶんで artinya “sendiri”: “aku” menyiapkan makanannya sendiri.",
+    "Lisa hanya mendapat satu telur lalu memberi apel – bukan dia yang membuat bekal.",
+    "Ayah tidak muncul dalam teks."
+   ]
+  },
+  {
+   "frage": "Apa yang sejak awal tidak ada dalam bekal hari ini?",
+   "erklaerung": "Kalimat 3 dan 4 menyebut nasi, telur, tomat, dan daging. Apel baru diberikan Lisa (kalimat 7).",
+   "gruende": [
+    "Telur termasuk bekal hari ini.",
+    "Tomat disebut sebagai isi bekal.",
+    "Daging dipotong kecil oleh “aku” lalu dimasukkan.",
+    "Apel baru “aku” terima dari Lisa saat makan siang."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan Lisa?",
+   "erklaerung": "Kalimat 6 dan 7: Lisa menerima telur dan memberi apel – yaitu buah.",
+   "gruende": [
+    "Sandwich adalah rencana “aku” untuk besok.",
+    "Yang ditukar adalah telur dan apel, bukan tomat dan daging.",
+    "Lisa menerima telur, dan りんご adalah buah (くだもの).",
+    "Lisa hanya menerima satu telur, bukan semuanya."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 毎日?",
+   "erklaerung": "毎日 dibaca まいにち (setiap hari).",
+   "gruende": [
+    "毎 = まい, 日 = にち: まいにち (setiap hari).",
+    "日 dalam 毎日 tidak berbunyi び.",
+    "じつ bukan bacaan 日 di sini.",
+    "ひ adalah 日 sendirian (matahari, hari); dalam 毎日 dibaca にち."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て: menghubungkan dua kegiatan (“… lalu …”).",
+   "beispiel": "Saya membeli roti lalu pulang."
+  },
+  "g2": {
+   "bedeutung": "Kata sifat-い tanpa い + そう: “kelihatannya …”.",
+   "beispiel": "Kue ini kelihatannya enak."
+  },
+  "g3": {
+   "bedeutung": "Kata benda + にします: memilih sesuatu (“saya pilih …”).",
+   "beispiel": "Saya pilih kopi."
+  }
+ },
+ "saetze": {
+  "0": "Setiap hari saya membuat bekal sendiri.",
+  "2": "Bekal hari ini nasi, telur, dan tomat.",
+  "3": "Saya juga memasukkan daging yang dipotong kecil-kecil.",
+  "5": "Saya memberinya satu telur.",
+  "6": "Lisa memberi saya apel.",
+  "7": "Besok saya akan membuat roti lapis."
+ }
+}

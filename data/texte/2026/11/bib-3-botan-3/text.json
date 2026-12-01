@@ -1,0 +1,318 @@
+{
+  "id": "bib-3-botan-3",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Der abgerissene Knopf",
+  "title": [
+    {"t": "取れた", "r": "とれた", "ruby": [["取", "と"], ["れた", ""]], "b": "取れる", "g": "abgehen", "j": 3},
+    {"t": "ボタン", "g": "Knopf", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "出かけよう", "r": "でかけよう", "ruby": [["出", "で"], ["かけよう", ""]], "b": "出かける", "g": "losgehen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "、"},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "取れて", "r": "とれて", "ruby": [["取", "と"], ["れて", ""]], "b": "取れる", "g": "abgehen", "j": 3},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "なら", "b": "だ", "g": "wenn (ich früher)"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "頼む", "r": "たのむ", "ruby": [["頼", "たの"], ["む", ""]], "g": "bitten", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "、"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "着ていただろう", "r": "きていただろう", "ruby": [["着", "き"], ["ていただろう", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früher hätte ich wohl meine Mutter gebeten oder den Mantel einfach so getragen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "reparieren", "j": 4, "gr": "g2"},
+        {"t": "しか", "g": "nur (mit Verneinung)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aber jetzt, wo ich allein lebe, bleibt mir nichts übrig, als es selbst zu reparieren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べ", "r": "しらべ", "ruby": [["調", "しら"], ["べ", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "、"},
+        {"t": "針", "r": "はり", "g": "Nadel", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "糸", "r": "いと", "g": "Faden, Garn", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "つけて", "b": "つける", "g": "befestigen", "j": 5},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Abends habe ich im Internet nachgesehen, wie es geht, und den Knopf mit Nadel und Faden angenäht."
+    },
+    {
+      "tokens": [
+        {"t": "たった", "g": "nur", "j": 3},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "三十分", "r": "さんじゅっぷん", "g": "dreißig Minuten"},
+        {"t": "も", "g": "auch"},
+        {"t": "かかった", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Für einen einzigen Knopf habe ich ganze dreißig Minuten gebraucht."
+    },
+    {
+      "tokens": [
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "曲がっている", "r": "まがっている", "ruby": [["曲", "ま"], ["がっている", ""]], "b": "曲がる", "g": "schief sein"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "引いて", "r": "ひいて", "ruby": [["引", "ひ"], ["いて", ""]], "b": "引く", "g": "ziehen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "落ちない", "r": "おちない", "ruby": [["落", "お"], ["ちない", ""]], "b": "落ちる", "g": "abfallen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Er sitzt etwas schief, fällt aber auch beim Ziehen nicht ab."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ついたように", "b": "つく", "g": "(力がつく = Kraft gewinnen)", "j": 5},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn ich selbst etwas Kleines schaffe, habe ich das Gefühl, allein im Leben besser zurechtzukommen."
+    },
+    {
+      "tokens": [
+        {"t": "次の日", "r": "つぎのひ", "ruby": [["次", "つぎ"], ["の", ""], ["日", "ひ"]], "g": "der nächste Tag"},
+        {"t": "、"},
+        {"t": "うきうき", "g": "beschwingt, voller Vorfreude"},
+        {"t": "し", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "ながら", "g": "während"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "楽しかった", "r": "たのしかった", "ruby": [["楽", "たの"], ["しかった", ""]], "b": "楽しい", "g": "schön", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Am nächsten Tag hat es mir ein wenig Freude gemacht, beschwingt in diesem Mantel herumzulaufen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜（よ）うとする",
+      "j": 3,
+      "de": "„gerade … wollen“.",
+      "ex": "{寝|ね}ようとすると、{電話|でんわ}が{鳴|な}った。",
+      "exDe": "Als ich schlafen wollte, klingelte es."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜しかない",
+      "j": 3,
+      "de": "„es bleibt nur …“.",
+      "ex": "{歩|ある}いて{帰|かえ}るしかない。",
+      "exDe": "Es bleibt nur, zu Fuß heimzugehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がボタンを{自分|じぶん}でつけることにしたのは、なぜか。",
+      "qDe": "Warum nähte die Person selbst?",
+      "options": ["一人で住んでいて、代わりにしてくれる人がいないから。", "店に頼むと、時間がかかりすぎるから。", "母に、{自分|じぶん}でやるように言われたから。", "{針|はり}と{糸|いと}を新しく買ったばかりだから。"],
+      "answer": 0,
+      "explain": "Satz 3: Allein lebend bleibt nur Selbermachen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "„Allein leben“ ist der Grund.",
+          "ja": "一人で生活しているからです。",
+          "stellen": [[2, "一人で生活している今は、自分で直すしかない"]]
+        },
+        {
+          "de": "Ein Laden kommt nicht vor.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Mutter sagte nichts.",
+          "ja": "母の言葉は書いてありません。",
+          "stellen": [[1, "母に頼む"]]
+        },
+        {
+          "de": "Vom Neukauf steht nichts da.",
+          "ja": "買った話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ボタンをつけた{結果|けっか}は、どうだったか。",
+      "qDe": "Wie war das Ergebnis?",
+      "options": ["きれいにできたが、すぐにまた取れた。", "見た目はまっすぐではないが、しっかりついた。", "{三分|さんふん}で、上手につけることができた。", "時間がなくて、とちゅうでやめた。"],
+      "answer": 1,
+      "explain": "Satz 6: etwas schief, aber fest.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Er hält.",
+          "ja": "引いても落ちません。",
+          "stellen": [[5, "落ちない"]]
+        },
+        {
+          "de": "„Schief, aber fällt nicht“ ist umschrieben.",
+          "ja": "少し曲がっていますが、落ちません。",
+          "stellen": [[5, "少し曲がっているが、引いても落ちない"]]
+        },
+        {
+          "de": "Es dauerte dreißig Minuten.",
+          "ja": "三{十分|じゅうぶん}かかりました。",
+          "stellen": [[4, "三十分もかかった"]]
+        },
+        {
+          "de": "Die Person wurde fertig.",
+          "ja": "最後までつけました。",
+          "stellen": [[4, "三十分もかかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「小さなことでも」とあるが、ここでは何を指すか。",
+      "qDe": "Worauf bezieht sich „etwas Kleines“?",
+      "options": ["コートを{一枚|いちまい}、新しく買ったこと。", "母に毎日電話をかけること。", "朝早く起きて出かけること。", "{自分|じぶん}の手でボタンを一つ直したこと。"],
+      "answer": 3,
+      "explain": "Gemeint ist das Annähen des einen Knopfs.",
+      "evidence": [3, 4, 6],
+      "why": [
+        {
+          "de": "Der Mantel ist nicht neu.",
+          "ja": "コートは買っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Anrufe kommen nicht vor.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Frühes Aufstehen ist nicht gemeint.",
+          "ja": "早起きの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der eine Knopf ist gemeint.",
+          "ja": "ボタンを{自分|じぶん}でつけたことです。",
+          "stellen": [[4, "たった一つのボタン"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この出来事の後、{筆者|ひっしゃ}はどう感じたか。",
+      "qDe": "Wie fühlte sich die Person danach?",
+      "options": ["コートを着るのがはずかしくなった。", "二度とやりたくないと思った。", "自立できたようで、うれしさがあった。", "母がいないと何もできないと思った。"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: selbstständiger und froh.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das Tragen machte Freude.",
+          "ja": "着て歩くのは楽しかったです。",
+          "stellen": [[7, "少し楽しかった"]]
+        },
+        {
+          "de": "Abneigung wird nicht erwähnt.",
+          "ja": "いやだとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Kraft, allein zu leben“ wird zu „selbstständig“.",
+          "ja": "力がついて、楽しい気持ちになりました。",
+          "stellen": [[6, "一人で生活する力がついた"], [7, "少し楽しかった"]]
+        },
+        {
+          "de": "Das Gegenteil ist der Fall.",
+          "ja": "{自分|じぶん}でできました。",
+          "stellen": [[6, "自分でできる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

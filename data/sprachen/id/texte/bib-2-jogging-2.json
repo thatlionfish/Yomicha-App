@@ -1,0 +1,126 @@
+{
+ "titel": "Joging pagi",
+ "woerter": {
+  "Morgen": "pagi",
+  "(Zugehörigkeit)": "(dari)",
+  "Joggen": "joging",
+  "drei Monate": "tiga bulan",
+  "vor; vorher": "di depan; sebelum",
+  "aus": "dari",
+  "(Objekt)": "(objek)",
+  "weitermachen": "melanjutkan",
+  "sechs Uhr": "pukul enam",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "aufstehen": "bangun",
+  "Fluss": "sungai",
+  "Nähe": "dekat",
+  "Weg": "jalan",
+  "drei (三十分 = 30 Minuten)": "tiga (三十分 = 30 menit)",
+  "(三十分 = 30 Minuten)": "(三十分 = 30 menit)",
+  "rennen": "berlari",
+  "heimgehen": "pulang",
+  "Dusche": "pancuran",
+  "(シャワーをあびる = duschen)": "(シャワーをあびる = mandi)",
+  "Firma": "perusahaan",
+  "an": "untuk",
+  "gehen": "pergi",
+  "Anfang": "awal",
+  "eine Woche": "satu minggu",
+  "(Thema)": "(topik)",
+  "Fuß": "kaki",
+  "(Subjekt)": "(subjek)",
+  "wehtun": "sakit",
+  "aufhören": "berhenti",
+  "oder": "atau",
+  "und": "dan",
+  "denken": "berpikir",
+  "jedoch": "namun",
+  "jeden Morgen": "setiap pagi",
+  "gleich": "sama",
+  "alter Herr": "kakek",
+  "treffen": "bertemu",
+  "Begrüßung, sich vorstellen": "salam perkenalan",
+  "tun, machen": "melakukan",
+  "werden": "menjadi",
+  "jener, dieser": "itu",
+  "Mensch, Person": "orang",
+  "70 Jahre alt": "berusia 70 tahun",
+  "ist": "adalah",
+  "ich": "aku",
+  "als (Vergleich)": "daripada",
+  "lang": "lama, panjang",
+  "außerdem; wieder": "lagi",
+  "morgen": "besok",
+  "sagen": "berkata",
+  "ruhen": "beristirahat",
+  "(わけにはいかない = man kann nicht einfach)": "(わけにはいかない = tidak bisa begitu saja)",
+  "(hin)gehen": "pergi",
+  "jetzt": "sekarang",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Nacht": "malam",
+  "oft; gut": "sering",
+  "schlafen können": "bisa tidur",
+  "Reis, Essen": "nasi, makanan",
+  "auch": "juga",
+  "lecker": "enak",
+  "völlig erschöpft": "capek sekali"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana pada awalnya?",
+   "erklaerung": "Kalimat 4: kakinya sakit.",
+   "gruende": [
+    "Awalnya berat.",
+    "Kesiangan tidak disebut.",
+    "Benar: kakinya sakit.",
+    "Jalan bukan masalah."
+   ]
+  },
+  {
+   "frage": "Mengapa tidak libur?",
+   "erklaerung": "Kalimat 7: kakek itu bilang “sampai besok”.",
+   "gruende": [
+    "Benar: kakek itu bilang “sampai besok”.",
+    "Bukan disuruh kantor.",
+    "Tidak ada uang.",
+    "Stasiun tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa manfaatnya?",
+   "erklaerung": "Kalimat 8: tidur nyenyak dan makan enak.",
+   "gruende": [
+    "Kecepatan tidak disebut.",
+    "Tidak ada lomba.",
+    "Jam kerja tidak disebut.",
+    "Benar: tidur nyenyak dan makan enak."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 毎朝?",
+   "erklaerung": "毎朝 dibaca まいあさ.",
+   "gruende": [
+    "まいばん ditulis 毎晩.",
+    "Benar: 毎朝 dibaca まいあさ.",
+    "まいしゅう ditulis 毎週.",
+    "こんや ditulis 今夜."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk ajakan + と思う: berniat …",
+   "beispiel": "Saya berniat tidur cepat."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + わけにはいかない: tidak bisa begitu saja …",
+   "beispiel": "Sudah berjanji, jadi tidak bisa absen."
+  }
+ },
+ "saetze": {
+  "3": "Minggu pertama saya capek sekali, kaki sakit, dan sempat ingin berhenti.",
+  "4": "Namun, setiap pagi saya bertemu kakek yang sama, dan kami jadi saling menyapa.",
+  "6": "Kalau dia bilang “sampai besok”, saya tidak mungkin bolos.",
+  "7": "Sekarang saya tidur nyenyak di malam hari, dan makan pun terasa lebih enak."
+ }
+}

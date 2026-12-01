@@ -1,0 +1,117 @@
+{
+ "titel": "I will miss the study group",
+ "woerter": {
+  "(höflich) bekommen können": "(humble) to be able to receive",
+  "Lerngruppe": "study group",
+  "Lernen": "study",
+  "fehlen; sich ausruhen": "to be absent; to rest",
+  "Kimura (Familienname)": "Kimura (family name)",
+  "Lehrerin, Lehrer": "teacher",
+  "guten Tag": "hello",
+  "Mira (Name)": "Mira (name)",
+  "Entschuldigung": "I am sorry",
+  "es tut mir leid, aber": "I am sorry, but",
+  "morgen": "tomorrow",
+  "bitte": "please",
+  "gestern": "yesterday",
+  "Nacht, Abend": "night, evening",
+  "Fieber": "fever",
+  "es gibt; (Fieber) haben": "there is; to have (a fever)",
+  "Hals": "throat",
+  "rot": "red",
+  "werden": "to become",
+  "heute Morgen": "this morning",
+  "Krankenhaus, Praxis": "hospital, clinic",
+  "gehen": "to go",
+  "drei Tage": "three days",
+  "etwa": "about",
+  "Zuhause": "home",
+  "dass (etwas tun soll)": "(told) to",
+  "sagen": "to say",
+  "Hausaufgabe": "homework",
+  "Aufsatz": "composition",
+  "noch (nicht)": "(not) yet",
+  "fertig werden": "to be finished",
+  "sinken": "to go down",
+  "schreiben": "to write",
+  "Freitag": "Friday",
+  "bis spätestens": "by (no later than)",
+  "E-Mail": "e-mail",
+  "schicken": "to send",
+  "außerdem": "also",
+  "Anna (Name)": "Anna (name)",
+  "Herr, Frau": "Mr., Ms.",
+  "Wörterbuch": "dictionary",
+  "zurückgeben": "to give back",
+  "nächste Woche": "next week",
+  "ausrichten": "to pass on (a message)",
+  "(höflich) bekommen": "(humble) to receive",
+  "bitte (Schlussformel)": "thank you in advance",
+  "ich bitte höflich darum": "I humbly ask",
+  "Bitte": "request",
+  "(bescheiden) tun": "(humble) to do"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main message of this e-mail?",
+   "erklaerung": "Sentence 3: Mira asks to be excused tomorrow.",
+   "gruende": [
+    "Mira does not ask how to write; the essay is just unfinished.",
+    "勉強会に行けない restates 勉強会を休ませてください.",
+    "The hospital only appears because Mira went there.",
+    "Mira wants to return a dictionary, not borrow one."
+   ]
+  },
+  {
+   "frage": "What will happen with the composition?",
+   "erklaerung": "Sentence 7: after the fever has gone down.",
+   "gruende": [
+    "Mira will be absent tomorrow and the essay is not done.",
+    "Anna is only to be given a message.",
+    "It says the same as ねつが下がってから書いて…送ります.",
+    "The composition is not written yet."
+   ]
+  },
+  {
+   "frage": "What should the teacher tell Anna?",
+   "erklaerung": "Sentence 8: the dictionary will be returned next week.",
+   "gruende": [
+    "That is exactly the request.",
+    "Mira cannot come tomorrow, and Anna need not bring anything.",
+    "Friday is Mira's own deadline.",
+    "Nothing says Mira will be absent next week."
+   ]
+  },
+  {
+   "frage": "What does 休ませてください mean?",
+   "erklaerung": "休ませてください = please let me be absent.",
+   "gruende": [
+    "That would be 休んでください – the other person rests.",
+    "Mira does want to be absent.",
+    "〜させてください asks for permission.",
+    "No place is asked about."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Causative て-form + ください: asking permission (“please let me …”).",
+   "beispiel": "Please let me go home early today."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ように言う: to tell someone to do something.",
+   "beispiel": "My mother told me to get up early."
+  },
+  "g3": {
+   "bedeutung": "A very polite request: “Could you possibly …?”",
+   "beispiel": "Could you possibly say that again?"
+  }
+ },
+ "saetze": {
+  "2": "I'm sorry, but please excuse me from tomorrow's study session.",
+  "4": "When I went to the hospital this morning, I was told to rest at home for about three days.",
+  "5": "I haven't finished the homework essay yet.",
+  "6": "I'll write it once my fever goes down and email it by Friday.",
+  "7": "Also, could you please tell Anna that it will be next week before I return the dictionary?"
+ }
+}

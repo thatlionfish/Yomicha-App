@@ -1,0 +1,140 @@
+{
+  "id": "bib-0-konbini-0",
+  "date": "2026-11-24",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Im Konbini",
+  "title": [{"t": "コンビニ", "g": "Minimarkt (Konbini)"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen; morgens", "j": 5},
+        {"t": "、"},
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "に"},
+        {"t": "いきました", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "べんり", "g": "praktisch", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"},
+        {"t": "と", "g": "und; (Zitat:) „…“"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe Reisbällchen und Tee gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "で", "g": "an, bei (Ort einer Handlung)"},
+        {"t": "おかね", "g": "Geld", "j": 5},
+        {"t": "を"},
+        {"t": "はらいました", "b": "はらう", "g": "bezahlen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "An der Kasse habe ich bezahlt."
+    },
+    {
+      "tokens": [
+        {"t": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "ひと", "g": "Mensch; みせのひと = Verkäufer/in", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und; (Zitat:) „…“"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "わたしはなにをかいましたか。",
+      "qDe": "Was habe ich gekauft?",
+      "options": ["おにぎりとおちゃ", "パンとコーヒー", "おにぎりとジュース", "おかしとおちゃ"],
+      "answer": 0,
+      "explain": "Satz 3: おにぎりとおちゃをかいました – Onigiri und Tee.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Genau das steht im Text: おにぎりとおちゃをかいました.",
+          "ja": "ほんぶんに「おにぎりとおちゃをかいました」とあります。",
+          "stellen": [[2, "おにぎりとおちゃ"]]
+        },
+        {
+          "de": "Weder Brot noch Kaffee kommen vor.",
+          "ja": "パンもコーヒーもでてきません。",
+          "stellen": [[2, "おにぎりとおちゃ"]]
+        },
+        {
+          "de": "Nur halb richtig: Reisbällchen stimmen, aber dazu gibt es Tee (おちゃ), keinen Saft.",
+          "ja": "おにぎりはあっています。でも、ジュースではなくて、おちゃです。",
+          "stellen": [[2, "おにぎりとおちゃ"]]
+        },
+        {
+          "de": "Nur halb richtig: Tee stimmt, aber gekauft werden Reisbällchen, keine Süßigkeiten.",
+          "ja": "おちゃはあっています。でも、おかしではなくて、おにぎりです。",
+          "stellen": [[2, "おにぎりとおちゃ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おかねはどこではらいましたか。",
+      "qDe": "Wo habe ich bezahlt?",
+      "options": ["えき", "レジ", "うち", "ホーム"],
+      "answer": 1,
+      "explain": "Satz 4: レジでおかねをはらいました – an der Kasse.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Ein Bahnhof kommt im Text nicht vor.",
+          "ja": "えきはでてきません。レジではらいました。",
+          "stellen": [[3, "レジで"]]
+        },
+        {
+          "de": "レジでおかねをはらいました – bezahlt wird an der Kasse.",
+          "ja": "おかねはレジではらいました。",
+          "stellen": [[3, "レジでおかねをはらいました"]]
+        },
+        {
+          "de": "Zu Hause wird nicht bezahlt – das passiert noch im Laden an der Kasse.",
+          "ja": "うちではありません。おみせのレジです。",
+          "stellen": [[3, "レジで"]]
+        },
+        {
+          "de": "ホーム ist hier ein Wort vom Bahnhof (Bahnsteig) und kommt im Text nicht vor.",
+          "ja": "ホームはえきのことばです。このはなしにはでてきません。",
+          "stellen": [[3, "レジで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

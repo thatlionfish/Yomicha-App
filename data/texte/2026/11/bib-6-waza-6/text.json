@@ -1,0 +1,466 @@
+{
+  "id": "bib-6-waza-6",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Ein Handwerk weitergeben",
+  "title": [
+    {"t": "技", "r": "わざ", "g": "Fertigkeit", "j": 1},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "器", "r": "うつわ", "g": "Gefäß", "j": 1},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "手すき", "r": "てすき", "ruby": [["手", "て"], ["すき", ""]], "g": "handgeschöpft"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "各地", "r": "かくち", "g": "vielerorts", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝わる", "r": "つたわる", "ruby": [["伝", "つた"], ["わる", ""]], "g": "sich übertragen", "j": 3},
+        {"t": "手仕事", "r": "てしごと", "g": "Handwerk"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引き受ける", "r": "ひきうける", "ruby": [["引", "ひ"], ["き", ""], ["受", "う"], ["ける", ""]], "g": "übernehmen", "j": 2},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不足", "r": "ふそく", "g": "Mangel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "悩んでいる", "r": "なやんでいる", "ruby": [["悩", "なや"], ["んでいる", ""]], "b": "悩む", "g": "sich plagen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele überlieferte Handwerke wie Holzgefäße oder handgeschöpftes Papier leiden unter Nachwuchsmangel."
+    },
+    {
+      "tokens": [
+        {"t": "長年", "r": "ながねん", "g": "lange Jahre"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "修業", "r": "しゅぎょう", "g": "Lehrzeit", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "うえ", "g": "(うえに = zudem)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "収入", "r": "しゅうにゅう", "g": "Einkommen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "安定", "r": "あんてい", "g": "Stabilität", "j": 3},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "あって", "b": "ある", "g": "(とあっては = wenn es so ist)", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "若者", "r": "わかもの", "g": "junge Leute"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ためらう", "g": "zögern", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn jahrelange Lehre nötig ist und das Einkommen unsicher, ist es kein Wunder, dass junge Leute zögern."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "職人", "r": "しょくにん", "g": "Handwerker", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ビデオ", "g": "Video", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "技", "r": "わざ", "g": "Fertigkeit", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残そう", "r": "のこそう", "ruby": [["残", "のこ"], ["そう", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "試み", "r": "こころみ", "ruby": [["試", "こころ"], ["み", ""]], "g": "Versuch", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "データ", "g": "Daten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "後", "r": "のち", "g": "danach", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "手順", "r": "てじゅん", "g": "Ablauf", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Mit solchen Daten können auch Spätere die Arbeitsschritte nachprüfen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "ビデオ", "g": "Video", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "作れるように", "r": "つくれるように", "ruby": [["作", "つく"], ["れるように", ""]], "b": "作れる", "g": "machen können"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "か"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "簡単で", "r": "かんたんで", "ruby": [["簡単", "かんたん"], ["で", ""]], "b": "簡単", "g": "einfach", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ob man aber allein durch das Ansehen eines Videos dasselbe herstellen kann: So einfach ist es nicht."
+    },
+    {
+      "tokens": [
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "変わり", "r": "かわり", "ruby": [["変", "か"], ["わり", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "、"},
+        {"t": "湿り", "r": "しめり", "ruby": [["湿", "しめ"], ["り", ""]], "b": "湿る", "g": "Feuchtigkeit", "j": 3},
+        {"t": "具合", "r": "ぐあい", "g": "Zustand", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "固さ", "r": "かたさ", "ruby": [["固", "かた"], ["さ", ""]], "g": "Härte"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "応じて", "r": "おうじて", "ruby": [["応", "おう"], ["じて", ""]], "b": "応ずる", "g": "(に応じて = je nach)", "j": 2},
+        {"t": "、"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "加え方", "r": "くわえかた", "ruby": [["加", "くわ"], ["え", ""], ["方", "かた"]], "g": "Art der Anwendung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調整", "r": "ちょうせい", "g": "Anpassung", "j": 2},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Denn das Material verändert sich fast täglich, und der Krafteinsatz muss an Feuchte und Härte angepasst werden."
+    },
+    {
+      "tokens": [
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "積んだ", "r": "つんだ", "ruby": [["積", "つ"], ["んだ", ""]], "b": "積む", "g": "(経験を積む = Erfahrung sammeln)", "j": 3},
+        {"t": "職人", "r": "しょくにん", "g": "Handwerker", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "感じ取っている", "r": "かんじとっている", "ruby": [["感", "かん"], ["じ", ""], ["取", "と"], ["っている", ""]], "b": "感じ取る", "g": "wahrnehmen"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Erfahrene Handwerker spüren das mit den Händen, bevor sie die Entscheidung in Worte fassen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "技", "r": "わざ", "g": "Fertigkeit", "j": 1},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "、"},
+        {"t": "決まった", "r": "きまった", "ruby": [["決", "き"], ["まった", ""]], "b": "決まる", "g": "feststehen", "j": 4},
+        {"t": "手順", "r": "てじゅん", "g": "Ablauf", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "集まり", "r": "あつまり", "ruby": [["集", "あつ"], ["まり", ""]], "g": "Ansammlung", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "対応", "r": "たいおう", "g": "Bearbeitung", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "言えよう", "r": "いえよう", "ruby": [["言", "い"], ["えよう", ""]], "b": "言える", "g": "sagen können", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Können ist wohl nicht eine Sammlung fester Handgriffe, sondern die Fähigkeit, auf Veränderungen zu reagieren."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5, "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "以上", "r": "いじょう", "g": "(そうである以上 = da dem so ist)", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "育てる", "r": "そだてる", "ruby": [["育", "そだ"], ["てる", ""]], "g": "heranbilden", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn dem so ist, ersetzt eine Aufzeichnung nicht das Heranbilden von Menschen."
+    },
+    {
+      "tokens": [
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "学びたい", "r": "まなびたい", "ruby": [["学", "まな"], ["びたい", ""]], "b": "学ぶ", "g": "lernen wollen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "せず", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "修業", "r": "しゅぎょう", "g": "Lehrzeit", "j": 1},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "System, Einrichtung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整え", "r": "ととのえ", "ruby": [["整", "ととの"], ["え", ""]], "b": "整える", "g": "schaffen, einrichten", "j": 1},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "と", "g": "und"},
+        {"t": "伝わる", "r": "つたわる", "ruby": [["伝", "つた"], ["わる", ""]], "g": "sich übertragen", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Braucht es nicht vielmehr Strukturen, in denen Lernwillige ohne Geldsorgen in die Lehre gehen können, und den Schutz der Gelegenheiten, bei denen Wissen von Hand zu Hand geht?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とあっては",
+      "j": 1,
+      "de": "„wenn es nun einmal so ist, dass …“ – kein Wunder, dass.",
+      "ex": "{雨|あめ}とあっては、{中止|ちゅうし}もやむを{得|え}ない。",
+      "exDe": "Bei Regen ist eine Absage eben unvermeidlich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜以上",
+      "j": 2,
+      "de": "„da nun einmal …, (folgt)“.",
+      "ex": "{約束|やくそく}した{以上|いじょう}、{守|まも}らなければならない。",
+      "exDe": "Da ich es versprochen habe, muss ich es halten."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜と言えよう",
+      "j": 1,
+      "de": "„man darf wohl sagen“.",
+      "ex": "これは{大|おお}きな{進歩|しんぽ}と{言|い}えよう。",
+      "exDe": "Man darf dies wohl einen großen Fortschritt nennen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "若者がためらうのも{無理|むり}はない、とあるが、なぜか。",
+      "qDe": "Warum ist das Zögern junger Leute verständlich?",
+      "options": ["一人前になるまで時間がかかり、暮らしの見通しも立ちにくいから。", "手仕事で作られた品物が、まったく売れなくなったから。", "職人が、若い人に技を教えたがらないから。", "ビデオを見れば、{自分|じぶん}で学べるようになったから。"],
+      "answer": 0,
+      "explain": "Satz 2: lange Lehre und unsicheres Einkommen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das umschreibt lange Ausbildung und unsicheres Einkommen.",
+          "ja": "{修業|しゅぎょう}が長く、お金も安定しないからです。",
+          "stellen": [[1, "収入が安定しない"]]
+        },
+        {
+          "de": "Dass sich nichts mehr verkauft, steht nicht da.",
+          "ja": "全然売れないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von unwilligen Meistern ist keine Rede.",
+          "ja": "教えたくないという話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Videos genügen laut Satz 5 nicht.",
+          "ja": "ビデオだけでは作れません。",
+          "stellen": [[4, "そう簡単ではない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ビデオを見るだけでは同じ物を作るのが難しいのは、なぜか。",
+      "qDe": "Warum reicht das Anschauen von Videos nicht?",
+      "options": ["ビデオでは、手の動きがはっきりと映らないから。", "職人が、大事な手順をビデオに残そうとしないから。", "{素材|そざい}のその場の具合に合わせて、やり方を変える必要があるから。", "使う材料が、今ではもう手に入らないから。"],
+      "answer": 2,
+      "explain": "Sätze 6 und 7: Das Material verändert sich; man muss mit der Hand anpassen.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Die Bildqualität wird nicht erwähnt.",
+          "ja": "ビデオの画質の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Schritte lassen sich laut Satz 4 nachprüfen.",
+          "ja": "手順は記録できます。",
+          "stellen": [[3, "手順を確かめることができる"]]
+        },
+        {
+          "de": "Das umschreibt das Anpassen der Kraft an Feuchte und Härte.",
+          "ja": "材料によって力を変えなければならないからです。",
+          "stellen": [[5, "力の加え方を調整"]]
+        },
+        {
+          "de": "Fehlendes Material wird nicht genannt.",
+          "ja": "材料がないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は、技とはどのようなものだと考えているか。",
+      "qDe": "Was ist für den Verfasser eine Fertigkeit?",
+      "options": ["決められた順番を、正確にくり返すための知識。", "状況の違いに気づき、うまく合わせていく能力。", "言葉で説明して、だれにでも教えられる方法。", "長く使える道具を、{自分|じぶん}で用意する工夫。"],
+      "answer": 1,
+      "explain": "Satz 8: die Kraft, auf Veränderungen zu reagieren.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Genau das verneint Satz 8.",
+          "ja": "決まった手順の集まりではありません。",
+          "stellen": [[7, "決まった手順の集まりではなく"]]
+        },
+        {
+          "de": "Das umschreibt „auf Veränderungen reagieren“.",
+          "ja": "変化に合わせられる力のことです。",
+          "stellen": [[7, "変化に対応する力"]]
+        },
+        {
+          "de": "Meister spüren es, bevor sie es in Worte fassen.",
+          "ja": "言葉にする前に手で感じるものです。",
+          "stellen": [[6, "言葉にする前に"]]
+        },
+        {
+          "de": "Werkzeuge sind nicht das Thema.",
+          "ja": "道具の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["ビデオの記録を増やせば、後を{継|つ}ぐ人は必要なくなる。", "手仕事は、収入が少ないので、やめていくしかない。", "若者は、苦しくても{修業|しゅぎょう}に{耐|た}えなければならない。", "記録に頼るだけでなく、人が安心して学べる{環境|かんきょう}を作るべきだ。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 10: Aufzeichnungen ersetzen die Ausbildung nicht; nötig sind sichere Lernbedingungen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 9 sagt, Aufnahmen ersetzen niemanden.",
+          "ja": "記録は人の代わりになりません。",
+          "stellen": [[8, "代わりにはならない"]]
+        },
+        {
+          "de": "Er will das Handwerk gerade erhalten.",
+          "ja": "筆者は技を守りたいと考えています。",
+          "stellen": [[9, "機会を守ること"]]
+        },
+        {
+          "de": "Er will die Sorgen ums Auskommen beseitigen.",
+          "ja": "生活の心配をなくすべきだと言っています。",
+          "stellen": [[9, "生活の心配をせずに"]]
+        },
+        {
+          "de": "Das verbindet Satz 9 und 10.",
+          "ja": "安心して{修業|しゅぎょう}できる仕組みが大切です。",
+          "stellen": [[9, "生活の心配をせずに修業できる仕組み"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

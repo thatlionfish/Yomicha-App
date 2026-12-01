@@ -1,0 +1,382 @@
+{
+  "id": "bib-5-houmon-5",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 5,
+  "titleDe": "Dankesmail nach dem Firmenbesuch",
+  "title": [
+    {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+    {"t": "訪問", "r": "ほうもん", "g": "Besuch", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "山本様", "r": "やまもとさま", "g": "Herr/Frau Yamamoto"},
+        {"t": "、"},
+        {"t": "先日", "r": "せんじつ", "g": "neulich", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "お忙しい", "r": "おいそがしい", "ruby": [["お", ""], ["忙", "いそが"], ["しい", ""]], "g": "beschäftigt (höflich)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "訪問", "r": "ほうもん", "g": "Besuch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け入れて", "r": "うけいれて", "ruby": [["受", "う"], ["け", ""], ["入", "い"], ["れて", ""]], "b": "受け入れる", "g": "aufnehmen, empfangen", "j": 1},
+        {"t": "くださり", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "、"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございました", "b": "ござる", "g": "(höflich) sein"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Sehr geehrte Frau Yamamoto, sehr geehrter Herr Yamamoto, vielen herzlichen Dank, dass Sie neulich trotz Ihrer vielen Arbeit unseren Betriebsbesuch ermöglicht haben."
+    },
+    {
+      "tokens": [
+        {"t": "市立", "r": "しりつ", "g": "Stadt", "j": 2},
+        {"t": "高校", "r": "こうこう", "g": "Oberschule", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二年生", "r": "にねんせい", "g": "zweiter Jahrgang"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "代表", "r": "だいひょう", "g": "Vertretung", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Namen des zweiten Jahrgangs der städtischen Oberschule möchte ich Ihnen danken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "パンフレット", "g": "Broschüre"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読んだ", "r": "よんだ", "ruby": [["読", "よ"], ["んだ", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "分からなかった", "r": "わからなかった", "ruby": [["分", "わ"], ["からなかった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "現場", "r": "げんば", "g": "Ort des Geschehens, Betrieb", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "直接", "r": "ちょくせつ", "g": "direkt, persönlich", "j": 3},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できました", "b": "できる", "g": "können, schaffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wir konnten unmittelbar erfahren, wie es vor Ort zugeht, was man allein aus der Broschüre nicht verstanden hätte."
+    },
+    {
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "印象", "r": "いんしょう", "g": "Eindruck", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "übrig bleiben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "部品", "r": "ぶひん", "g": "Bauteil", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "確認", "r": "かくにん", "g": "Prüfung", "j": 3},
+        {"t": "されていた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Besonders beeindruckt hat uns, dass beim Prüfen der Teile immer zwei Personen kontrollieren."
+    },
+    {
+      "tokens": [
+        {"t": "失敗", "r": "しっぱい", "g": "Fehler", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "防ぐ", "r": "ふせぐ", "ruby": [["防", "ふせ"], ["ぐ", ""]], "g": "verhindern", "j": 3},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "生かせる", "r": "いかせる", "ruby": [["生", "い"], ["かせる", ""]], "g": "nutzen können"},
+        {"t": "と", "g": "und"},
+        {"t": "感じました", "r": "かんじました", "ruby": [["感", "かん"], ["じました", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "お答え", "r": "おこたえ", "ruby": [["お", ""], ["答", "こた"], ["え", ""]], "g": "antworten (höflich)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "軽く", "r": "かるく", "ruby": [["軽", "かる"], ["く", ""]], "b": "軽い", "g": "leicht", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Außerdem haben Sie in der Fragerunde alles einzeln und sorgfältig beantwortet, sodass unsere Sorge vor dem Arbeitsleben kleiner geworden ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "学んだ", "r": "まなんだ", "ruby": [["学", "まな"], ["んだ", ""]], "b": "学ぶ", "g": "lernen", "j": 3},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "発表会", "r": "はっぴょうかい", "g": "Vortragsveranstaltung"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Was wir gelernt haben, wollen wir bei der Präsentation nächsten Monat vorstellen."
+    },
+    {
+      "tokens": [
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できましたら", "b": "できる", "g": "können", "j": 5},
+        {"t": "改めて", "r": "あらためて", "ruby": [["改", "あらた"], ["めて", ""]], "g": "noch einmal gesondert", "j": 2},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "お読み", "r": "およみ", "ruby": [["お", ""], ["読", "よ"], ["み", ""]], "g": "lesen (höflich)"},
+        {"t": "いただければ", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g2"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn die Unterlagen fertig sind, schicken wir sie Ihnen zu und würden uns freuen, wenn Sie sie lesen."
+    },
+    {
+      "tokens": [
+        {"t": "寒さ", "r": "さむさ", "ruby": [["寒", "さむ"], ["さ", ""]], "g": "Kälte"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "厳しく", "r": "きびしく", "ruby": [["厳", "きび"], ["しく", ""]], "b": "厳しい", "g": "streng, hart", "j": 4},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "まいります", "b": "まいる", "g": "(bescheiden) tun, gehen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "お体", "r": "おからだ", "ruby": [["お", ""], ["体", "からだ"]], "g": "Ihre Gesundheit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "なさって", "b": "なさる", "g": "tun (höflich)", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "にて", "g": "mit, per (förmlich)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Zunächst möchte ich Ihnen auf diesem Weg per E-Mail danken."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にて",
+      "j": 2,
+      "de": "förmlich für „mit, per, in“.",
+      "ex": "{詳|くわ}しくは{受付|うけつけ}にてご{案内|あんない}します。",
+      "exDe": "Näheres erfahren Sie am Empfang."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただければ幸いです",
+      "j": 2,
+      "de": "höfliche Bitte: „ich würde mich freuen, wenn Sie …“.",
+      "ex": "ご{返事|へんじ}いただければ{幸|さいわ}いです。",
+      "exDe": "Über eine Antwort würde ich mich freuen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールを書いた一番の{目的|もくてき}は何か。",
+      "qDe": "Wozu wurde die Mail vor allem geschrieben?",
+      "options": ["来月に予定している、次の訪問の日を相談するため。", "この会社で働きたいという希望を、正式に伝えるため。", "会社を訪ねさせてもらったことに、{感謝|かんしゃ}を伝えるため。", "学校の発表会への出席を、あらためて依頼するため。"],
+      "answer": 2,
+      "explain": "Sätze 1, 2 und 10: Dank für den Besuch.",
+      "evidence": [0, 1, 9],
+      "why": [
+        {
+          "de": "Ein neuer Besuch wird nicht geplant.",
+          "ja": "次の訪問の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Bewerbung enthält die Mail nicht.",
+          "ja": "{就職|しゅうしょく}の申し込みではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Anfang und Schluss sprechen den Dank aus.",
+          "ja": "お礼を伝えるメールです。",
+          "stellen": [[9, "お礼を申し上げます"]]
+        },
+        {
+          "de": "Eingeladen wird niemand.",
+          "ja": "出席のお願いはありません。",
+          "stellen": [[6, "発表会で報告する"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "生徒の心に特に残ったのは、どんなことか。",
+      "qDe": "Was beeindruckte besonders?",
+      "options": ["部品の{点検|てんけん}が、いつも二人の目で行われていたこと。", "工場の中が、すみずみまできれいに掃除されていたこと。", "会社の{案内|あんない}の冊子が、とても{分|わ}かりやすかったこと。", "社員の人たちが、昼休みにいっしょに運動していたこと。"],
+      "answer": 0,
+      "explain": "Satz 4: Bauteile werden immer zu zweit geprüft.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das umschreibt die Prüfung zu zweit.",
+          "ja": "二人で確かめていたことです。",
+          "stellen": [[3, "必ず二人で確認"]]
+        },
+        {
+          "de": "Sauberkeit wird nicht erwähnt.",
+          "ja": "そうじの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade die Broschüre reichte nicht aus.",
+          "ja": "読むだけでは{分|わ}かりませんでした。",
+          "stellen": [[2, "パンフレットを読んだだけでは分からなかった"]]
+        },
+        {
+          "de": "Sport kommt nicht vor.",
+          "ja": "運動の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "質問の時間を経て、生徒はどうなったか。",
+      "qDe": "Was bewirkte die Fragerunde?",
+      "options": ["{分|わ}からないことが増えて、調べ直す必要が出てきた。", "会社の仕事は{自分|じぶん}には難しすぎると感じるようになった。", "社員の人に、もう一度来てほしいと頼むことにした。", "社会に出て仕事をすることへの心配が、前より小さくなった。"],
+      "answer": 3,
+      "explain": "Satz 6: Die Angst vor dem Arbeiten wurde kleiner.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Neue Unklarheiten werden nicht erwähnt.",
+          "ja": "{分|わ}からないことが増えたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Entmutigt ist niemand.",
+          "ja": "難しすぎるとは感じていません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine solche Bitte fehlt.",
+          "ja": "また来てほしいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt, dass die Unsicherheit leichter wurde.",
+          "ja": "働く不安が軽くなりました。",
+          "stellen": [[5, "不安が軽くなりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was passt zum Inhalt?",
+      "options": ["発表会は、会社を訪ねる前の週にすでに開かれた。", "訪問で学んだことを発表し、その資料を後で会社に送る。", "山本さんを学校に招いて、{授業|じゅぎょう}をしてもらう予定である。", "このメールといっしょに、完成した資料が送られている。"],
+      "answer": 1,
+      "explain": "Sätze 7 und 8: Vortrag nächsten Monat, Material wird nachgeschickt.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Der Vortrag kommt erst nächsten Monat.",
+          "ja": "発表会は来月です。",
+          "stellen": [[6, "来月の発表会"]]
+        },
+        {
+          "de": "Das umschreibt Vortrag und späteren Versand.",
+          "ja": "発表してから資料を送ります。",
+          "stellen": [[7, "改めてお送りいたします"]]
+        },
+        {
+          "de": "Eine Einladung zum Unterricht fehlt.",
+          "ja": "{授業|じゅぎょう}のお願いはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Material ist noch nicht fertig.",
+          "ja": "資料はまだできていません。",
+          "stellen": [[7, "資料ができましたら"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

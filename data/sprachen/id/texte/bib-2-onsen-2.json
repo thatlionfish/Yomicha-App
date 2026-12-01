@@ -1,0 +1,122 @@
+{
+ "titel": "Naik kereta ke pemandian air panas",
+ "woerter": {
+  "(Höflichkeitsvorsilbe)": "(awalan sopan)",
+  "Zug, Bahn": "kereta",
+  "heiße Quelle, Thermalbad": "pemandian air panas",
+  "letzte Woche": "minggu lalu",
+  "Sonntag": "hari Minggu",
+  "Freundin, Freund": "teman",
+  "Lin (Name)": "Lin (nama)",
+  "Herr, Frau": "Bapak, Ibu",
+  "fahren, gehen": "pergi",
+  "neun Uhr": "pukul sembilan",
+  "neun": "sembilan",
+  "Uhr": "pukul",
+  "Schnellzug (Express)": "kereta ekspres",
+  "einsteigen, mitfahren": "naik (kendaraan)",
+  "Absicht": "niat",
+  "ich": "saya",
+  "Verschlafen": "bangun kesiangan",
+  "verschlafen": "bangun kesiangan",
+  "tun, machen": "melakukan",
+  "(leider) …": "(terlanjur) …",
+  "nichts zu machen": "apa boleh buat",
+  "Art und Weise; 仕方がない = nichts zu machen": "cara; 仕方がない = apa boleh buat",
+  "nicht (vorhanden)": "tidak ada",
+  "weil, da": "karena",
+  "normal; Bummelzug": "biasa",
+  "Sache; 〜ことにする = beschließen": "hal; 〜ことにする = memutuskan",
+  "eine Stunde": "satu jam",
+  "Stunde, Zeit": "jam, waktu",
+  "eins": "satu",
+  "lang": "lama, panjang",
+  "(Zeit) dauern": "memakan (waktu)",
+  "Fenster": "jendela",
+  "Meer": "laut",
+  "gut": "baik, enak",
+  "zu sehen sein": "terlihat",
+  "Bahnhof": "stasiun",
+  "Sandwich": "roti lapis",
+  "kaufen": "membeli",
+  "sehen, schauen": "melihat",
+  "während": "sambil",
+  "essen": "makan",
+  "gemütlich, langsam": "pelan-pelan, santai",
+  "schön, macht Spaß": "menyenangkan",
+  "sagen": "berkata",
+  "(für mich) tun": "(melakukan) untuk saya",
+  "ankommen": "tiba",
+  "Mittag": "siang",
+  "kurz nach Mittag": "lewat tengah hari",
+  "nach, vorbei": "lewat",
+  "Handtuch": "handuk",
+  "leihen": "meminjam",
+  "heißes Wasser": "air panas",
+  "hineingehen": "masuk",
+  "sehr": "sangat",
+  "Gefühl; 気持ちがいい = angenehm": "perasaan; 気持ちがいい = nyaman"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa mereka berdua tidak naik kereta ekspres?",
+   "erklaerung": "Kalimat 2: “saya” bangun kesiangan.",
+   "gruende": [
+    "Harga tidak disebut.",
+    "Laut hanya bonus di jalan, bukan alasan.",
+    "朝おそくまでねていた sama dengan ねぼうして.",
+    "Tidak ada hujan atau kereta berhenti."
+   ]
+  },
+  {
+   "frage": "Bagaimana perjalanan dengan kereta biasa?",
+   "erklaerung": "Kalimat 4 dan 5: lebih lama, tetapi bisa melihat laut.",
+   "gruende": [
+    "けしきを楽しめた merangkum pemandangan laut.",
+    "Justru lebih lama.",
+    "Mereka makan roti lapis sambil melihat laut.",
+    "Memang lama, tetapi tidak membosankan."
+   ]
+  },
+  {
+   "frage": "Apa yang bisa diketahui dari kata-kata Lin?",
+   "erklaerung": "Kalimat 6: Lin juga menikmati perjalanan santai.",
+   "gruende": [
+    "Orang yang menikmati perjalanan santai tidak ingin buru-buru pulang.",
+    "“Pergi santai juga asyik” – tidak menyalahkan.",
+    "Lin tidak bicara soal lain kali.",
+    "Lin tidak berkomentar soal pemandian."
+   ]
+  },
+  {
+   "frage": "Apa arti ねぼうする?",
+   "erklaerung": "ねぼうする = bangun kesiangan.",
+   "gruende": [
+    "Itu artinya begadang.",
+    "Itu tidur siang.",
+    "Benar: tidur melewati waktu bangun.",
+    "Itu kebalikannya."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + しまう: sesuatu (sayangnya) terjadi.",
+   "beispiel": "Payung saya tertinggal di kereta."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ことにする: “memutuskan untuk …”.",
+   "beispiel": "Saya memutuskan untuk berjalan setiap pagi."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + ながら: melakukan dua hal sekaligus.",
+   "beispiel": "Saya belajar sambil mendengarkan musik."
+  }
+ },
+ "saetze": {
+  "1": "Rencananya naik kereta ekspres jam sembilan, tetapi saya kesiangan.",
+  "3": "Perjalanannya satu jam lebih lama, tetapi laut terlihat jelas dari jendela.",
+  "4": "Kami membeli roti lapis di stasiun dan memakannya sambil memandang laut.",
+  "5": "Lin berkata, “Pergi pelan-pelan juga menyenangkan, ya.”"
+ }
+}

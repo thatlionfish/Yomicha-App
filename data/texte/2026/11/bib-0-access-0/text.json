@@ -1,0 +1,51 @@
+{
+  "id": "bib-0-access-0",
+  "date": "2026-11-25",
+  "topic": "reisen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Anreise: So kommt man hin",
+  "title": [{"t": "アクセス", "g": "Anfahrt, Zugang"}],
+  "sentences": [
+    {
+      "tokens": [{"t": "バス", "g": "Bus", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "タクシー", "g": "Taxi", "j": 5}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "モノレール", "g": "Einschienenbahn", "j": 2}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "フェリー", "g": "Fähre"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ケーブルカー", "g": "Standseilbahn"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "ロープウェイ", "g": "Seilbahn (Gondel)"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "レンタカー", "g": "Mietwagen", "j": 1}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "レンタサイクル", "g": "Leihfahrrad"}],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "シャトルバス", "g": "Pendelbus"}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

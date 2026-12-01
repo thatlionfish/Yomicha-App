@@ -1,0 +1,126 @@
+{
+ "titel": "Morning jogging",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "Joggen": "jogging",
+  "drei Monate": "three months",
+  "vor; vorher": "before; in front",
+  "aus": "from",
+  "(Objekt)": "(object)",
+  "weitermachen": "to continue",
+  "sechs Uhr": "six o'clock",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "aufstehen": "to get up",
+  "Fluss": "river",
+  "Nähe": "nearby",
+  "Weg": "road",
+  "drei (三十分 = 30 Minuten)": "three (三十分 = 30 minutes)",
+  "(三十分 = 30 Minuten)": "(三十分 = 30 minutes)",
+  "rennen": "to run",
+  "heimgehen": "to go home",
+  "Dusche": "shower",
+  "(シャワーをあびる = duschen)": "(シャワーをあびる = to shower)",
+  "Firma": "company",
+  "an": "to",
+  "gehen": "to go",
+  "Anfang": "beginning",
+  "eine Woche": "one week",
+  "(Thema)": "(topic)",
+  "Fuß": "foot",
+  "(Subjekt)": "(subject)",
+  "wehtun": "to hurt",
+  "aufhören": "to stop",
+  "oder": "or",
+  "und": "and",
+  "denken": "to think",
+  "jedoch": "however",
+  "jeden Morgen": "every morning",
+  "gleich": "same",
+  "alter Herr": "old man",
+  "treffen": "to meet",
+  "Begrüßung, sich vorstellen": "greeting",
+  "tun, machen": "to do",
+  "werden": "to become",
+  "jener, dieser": "that",
+  "Mensch, Person": "person",
+  "70 Jahre alt": "70 years old",
+  "ist": "is",
+  "ich": "I",
+  "als (Vergleich)": "than",
+  "lang": "long",
+  "außerdem; wieder": "also; again",
+  "morgen": "tomorrow",
+  "sagen": "to say",
+  "ruhen": "to rest",
+  "(わけにはいかない = man kann nicht einfach)": "(わけにはいかない = can't just)",
+  "(hin)gehen": "to go",
+  "jetzt": "now",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Nacht": "night",
+  "oft; gut": "often; well",
+  "schlafen können": "to be able to sleep",
+  "Reis, Essen": "rice, meal",
+  "auch": "also",
+  "lecker": "tasty",
+  "völlig erschöpft": "exhausted"
+ },
+ "fragen": [
+  {
+   "frage": "How was it at first?",
+   "erklaerung": "Sentence 4: their legs hurt.",
+   "gruende": [
+    "It was hard at first.",
+    "Oversleeping is not mentioned.",
+    "Correct: their legs hurt.",
+    "The route was no problem."
+   ]
+  },
+  {
+   "frage": "Why not take a day off?",
+   "erklaerung": "Sentence 7: the old man says “see you tomorrow”.",
+   "gruende": [
+    "Correct: the old man says “see you tomorrow”.",
+    "No colleague asked them.",
+    "No money is involved.",
+    "No station is mentioned."
+   ]
+  },
+  {
+   "frage": "What good has it done?",
+   "erklaerung": "Sentence 8: better sleep and tastier meals.",
+   "gruende": [
+    "Speed is not mentioned.",
+    "No race.",
+    "Work hours are not mentioned.",
+    "Correct: better sleep and tastier meals."
+   ]
+  },
+  {
+   "frage": "How is 毎朝 read?",
+   "erklaerung": "毎朝 is read まいあさ.",
+   "gruende": [
+    "まいばん is written 毎晩.",
+    "Correct: 毎朝 is read まいあさ.",
+    "まいしゅう is written 毎週.",
+    "こんや is written 今夜."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Volitional + と思う: to be thinking of …ing",
+   "beispiel": "I think I'll go to bed early."
+  },
+  "g2": {
+   "bedeutung": "Verb + わけにはいかない: can't very well …",
+   "beispiel": "I have a promise, so I can't just skip it."
+  }
+ },
+ "saetze": {
+  "3": "The first week I was exhausted and my legs hurt, and I thought about quitting.",
+  "4": "However, I met the same old man every morning, and we started greeting each other.",
+  "6": "When he says \"See you tomorrow,\" I can't very well skip.",
+  "7": "Now I sleep well at night, and food tastes better too."
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "titel": "Email to Mum",
+ "woerter": {
+  "(meine) Mutter": "(my) mother",
+  "an": "to",
+  "(Zugehörigkeit)": "(of)",
+  "E-Mail": "email",
+  "Mutter": "mother",
+  "(おげんきですか = wie geht es?)": "(おげんきですか = how are you?)",
+  "ist": "is",
+  "oder": "or",
+  "hier bei uns": "here",
+  "(Thema)": "(topic)",
+  "jeden Tag": "every day",
+  "gut": "good",
+  "Wetter": "weather",
+  "letzte Woche": "last week",
+  "aus": "from",
+  "Bahnhof": "station",
+  "vor; vorher": "before; in front",
+  "Café": "café",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Nebenjob": "part-time job",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Laden": "shop",
+  "Mensch, Person": "person",
+  "alle": "everyone",
+  "freundlich, lieb": "kind, friendly",
+  "August": "August",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(hin)gehen": "to go",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = one week)",
+  "freier Tag, Ferien": "day off, holiday",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "jener, dieser": "that",
+  "(時には = manchmal)": "(時には = sometimes)",
+  "nach Hause kommen": "to come home",
+  "lecker": "tasty",
+  "Süßigkeiten": "sweets",
+  "kaufen": "to buy",
+  "außerdem; wieder": "also; again",
+  "Anruf": "phone call",
+  "Ihre Gesundheit": "your health",
+  "(気をつける = aufpassen)": "(気をつける = to take care)",
+  "befestigen": "to attach",
+  "bitte": "please",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it"
+ },
+ "fragen": [
+  {
+   "frage": "What is the writer doing now?",
+   "erklaerung": "Sentence 3: a part-time job at a café.",
+   "gruende": [
+    "Teaching is not mentioned.",
+    "Correct: they work part-time at a café.",
+    "The station only gives the location.",
+    "It is not the mother's shop."
+   ]
+  },
+  {
+   "frage": "When will the writer go home?",
+   "erklaerung": "Sentence 5: during the week off in August.",
+   "gruende": [
+    "Last week the job started.",
+    "No weekly visit is mentioned.",
+    "Correct: in the August break.",
+    "January is not mentioned."
+   ]
+  },
+  {
+   "frage": "What are the people at the shop like?",
+   "erklaerung": "Sentence 4: kind.",
+   "gruende": [
+    "Nothing says they are scary.",
+    "Quietness is not mentioned.",
+    "Age is not mentioned.",
+    "Correct: everyone is kind."
+   ]
+  },
+  {
+   "frage": "How is 毎日 read?",
+   "erklaerung": "毎日 is read まいにち.",
+   "gruende": [
+    "Correct: まいにち means every day.",
+    "まいあさ is every morning.",
+    "いちにち is one day.",
+    "まいばん is every night."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + いる: ongoing or habitual action",
+   "beispiel": "My brother works at a bank."
+  },
+  "g2": {
+   "bedeutung": "Clause + から: because",
+   "beispiel": "I have no time, so I'll hurry."
+  }
+ },
+ "saetze": {
+  "1": "The weather here is nice every day.",
+  "2": "Since last week I've been working part-time at a café in front of the station.",
+  "3": "Everyone at the café is kind.",
+  "4": "I have a week off in August, so I'll come home then."
+ }
+}

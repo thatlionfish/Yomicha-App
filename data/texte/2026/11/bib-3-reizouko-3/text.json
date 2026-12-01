@@ -1,0 +1,363 @@
+{
+  "id": "bib-3-reizouko-3",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Ein kleiner Kniff vor dem Einkauf",
+  "title": [
+    {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+    {"t": "の"},
+    {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+    {"t": "の"},
+    {"t": "ひと", "j": 5},
+    {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "以前", "r": "いぜん", "g": "früher", "j": 3},
+        {"t": "の"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5, "gr": "g1"},
+        {"t": "から", "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "いって", "b": "いう", "g": "からといって = bloß weil", "j": 5, "gr": "g1"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を"},
+        {"t": "買い", "r": "かい", "ruby": [["買", "か"], ["い", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "すぎて", "b": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "、"},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5, "gr": "g2"},
+        {"t": "切れず", "r": "きれず", "ruby": [["切", "き"], ["れず", ""]], "b": "切れる", "g": "使い切れる = ganz verbrauchen können", "j": 3, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "すてる", "g": "wegwerfen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Früher kaufte ich oft zu viel Gemüse, nur weil es billig war, konnte es nicht aufbrauchen und warf es weg."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "に"},
+        {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "losgehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "れいぞうこ", "g": "Kühlschrank", "j": 5},
+        {"t": "を"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "を"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "で"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "に"},
+        {"t": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Deshalb öffne ich jetzt vor dem Einkaufen den Kühlschrank und fotografiere den Inhalt mit dem Smartphone."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を"},
+        {"t": "見れば", "r": "みれば", "ruby": [["見", "み"], ["れば", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が"},
+        {"t": "残っている", "r": "のこっている", "ruby": [["残", "のこ"], ["っている", ""]], "b": "残る", "g": "bleiben, übrig sein", "j": 4},
+        {"t": "か"},
+        {"t": "が"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn ich mir im Laden das Foto ansehe, weiß ich sofort, was noch da ist."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "しまうような", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "なくなった", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Fehler wie denselben Artikel noch einmal zu kaufen passieren fast gar nicht mehr."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "さらに", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "残っている", "r": "のこっている", "ruby": [["残", "のこ"], ["っている", ""]], "b": "残る", "g": "bleiben, übrig sein", "j": 4},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "から"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "か"},
+        {"t": "迷う", "r": "まよう", "ruby": [["迷", "まよ"], ["う", ""]], "g": "unschlüssig sein", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も"},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Außerdem überlege ich vom Vorhandenen aus, was ich koche, sodass ich auch weniger lange grüble."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "を"},
+        {"t": "むだ", "g": "Verschwendung", "j": 3},
+        {"t": "に", "b": "だ"},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "が"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5, "gr": "g3"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "だけ", "gr": "g3"},
+        {"t": "で", "b": "だ", "gr": "g3"},
+        {"t": "なく", "b": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "も"},
+        {"t": "残る", "r": "のこる", "ruby": [["残", "のこ"], ["る", ""]], "g": "bleiben, übrig sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を"},
+        {"t": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ほんの", "g": "nur (ein bisschen)", "j": 2},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "の"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Fotografieren dauert nur einen kleinen Moment."
+    },
+    {
+      "tokens": [
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "を"},
+        {"t": "かけず", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "に"},
+        {"t": "続けられる", "r": "つづけられる", "ruby": [["続", "つづ"], ["けられる", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "の"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich finde, das Gute an dieser Methode ist, dass man sie ohne Aufwand beibehalten kann."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜からといって",
+      "j": 3,
+      "de": "Satz + からといって: bloß weil …",
+      "ex": "{安|やす}いからといって、{買|か}いすぎてはいけない。",
+      "exDe": "Bloß weil es billig ist, sollte man nicht zu viel kaufen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜切れない",
+      "j": 3,
+      "de": "Verbstamm + 切れる／切れない: etwas (nicht) ganz schaffen.",
+      "ex": "{料理|りょうり}が{多|おお}くて、{食|た}べ{切|き}れなかった。",
+      "exDe": "Es war so viel Essen, dass ich nicht alles geschafft habe."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜だけでなく",
+      "j": 3,
+      "de": "… だけでなく …も: nicht nur …, sondern auch …",
+      "ex": "この{店|みせ}は{安|やす}いだけでなく、おいしい。",
+      "exDe": "Dieser Laden ist nicht nur billig, sondern auch gut."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前の「わたし」には、どんな問題があったか。",
+      "qDe": "Welches Problem gab es früher?",
+      "options": ["{野菜|やさい}が高くて、あまり買えなかった", "必要より多く買って、食べ物をむだにしていた", "料理をする時間がまったくなかった", "店が遠くて、買い物が不便だった"],
+      "answer": 1,
+      "explain": "Satz 1: zu viel gekauft und weggeworfen.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Die Preise waren niedrig, deshalb wurde zu viel gekauft.",
+          "ja": "安いので買いすぎました。",
+          "stellen": [[0, "安いからといって"]]
+        },
+        {
+          "de": "Umschreibt 買いすぎて、使い切れずにすてる.",
+          "ja": "買いすぎて、すてていました。",
+          "stellen": [[0, "買いすぎて、使い切れずにすてる"]]
+        },
+        {
+          "de": "Zeitmangel kommt nicht vor.",
+          "ja": "時間の問題ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Entfernung spielt keine Rolle.",
+          "ja": "店の場所は書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "写真をとるようになって、どうなったか。",
+      "qDe": "Was hat sich durch das Fotografieren geändert?",
+      "options": ["料理の写真を集めるようになった", "毎日ちがう店へ行くようになった", "{野菜|やさい}をまったく買わなくなった", "家にある物を二度買うことが少なくなった"],
+      "answer": 3,
+      "explain": "Satz 4: kaum noch doppelte Einkäufe.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Fotografiert wird das Innere des Kühlschranks.",
+          "ja": "写真はれいぞうこの中です。",
+          "stellen": [[1, "中をスマホで写真にとる"]]
+        },
+        {
+          "de": "Von verschiedenen Läden ist nicht die Rede.",
+          "ja": "店をかえた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gemüse wird weiter gekauft; nur nichts doppelt.",
+          "ja": "{野菜|やさい}をやめたのではありません。",
+          "stellen": [[3, "同じ物をまた買ってしまう"]]
+        },
+        {
+          "de": "Umschreibt 同じ物をまた買う失敗はほとんどなくなった.",
+          "ja": "同じ物を買う失敗がへりました。",
+          "stellen": [[3, "ほとんどなくなった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "料理に迷う時間が{短|みじか}くなったのは、なぜか。",
+      "qDe": "Warum dauert das Überlegen, was man kocht, nicht mehr so lange?",
+      "options": ["家にある物をどう使うかを出発点にするから", "友だちに料理を教えてもらったから", "毎晩同じ料理を作ることにしたから", "料理の本を何さつも買ったから"],
+      "answer": 0,
+      "explain": "Satz 5: Man geht von den Resten aus.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 残っている物を使う料理から考える.",
+          "ja": "残っている物から考えるからです。",
+          "stellen": [[4, "残っている物を使う料理から考える"]]
+        },
+        {
+          "de": "Eine Freundin oder ein Freund kommt nicht vor.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Immer dasselbe zu kochen ist nicht gemeint.",
+          "ja": "同じ料理とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kochbücher werden nicht erwähnt.",
+          "ja": "本の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこのやり方をいいと思うのは、どんな点か。",
+      "qDe": "Was gefällt an dieser Methode?",
+      "options": ["写真がきれいにとれること", "店の人と話す時間がふえること", "かんたんで、長くむりなくできること", "特別な道具を使うので、楽しいこと"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: wenig Aufwand, gut durchzuhalten.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Auf die Qualität der Fotos kommt es nicht an.",
+          "ja": "写真のきれいさではありません。",
+          "stellen": [[6, "写真をとる"]]
+        },
+        {
+          "de": "Gespräche kommen nicht vor.",
+          "ja": "店の人の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 手間をかけずに続けられる.",
+          "ja": "手間がかからず、続けられます。",
+          "stellen": [[7, "手間をかけずに続けられる"]]
+        },
+        {
+          "de": "Man braucht nur das Handy.",
+          "ja": "使うのはスマホです。",
+          "stellen": [[1, "スマホで写真にとる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

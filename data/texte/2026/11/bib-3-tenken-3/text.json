@@ -1,0 +1,350 @@
+{
+  "id": "bib-3-tenken-3",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Aushang: Wartung des Aufzugs",
+  "title": [
+    {"t": "エレベーター", "g": "Aufzug", "j": 5},
+    {"t": "点検", "r": "てんけん", "g": "Wartung, Prüfung", "j": 1},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "マンション", "g": "Wohnhaus (Eigentumswohnungen)", "j": 2},
+        {"t": "に"},
+        {"t": "お住まい", "r": "おすまい", "ruby": [["お", ""], ["住", "す"], ["まい", ""]], "g": "wohnend (höflich)"},
+        {"t": "の"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "へ"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "日程", "r": "にってい", "g": "Zeitplan", "j": 2},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "の"},
+        {"t": "点検", "r": "てんけん", "g": "Wartung, Prüfung", "j": 1},
+        {"t": "を"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Zum folgenden Termin wird der Aufzug gewartet."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十日", "r": "とうか", "g": "der zehnte", "j": 5},
+        {"t": "の"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "まで"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Termin ist der 10. Dezember von neun Uhr vormittags bis drei Uhr nachmittags."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "間", "r": "あいだ", "say": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "を"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In dieser Zeit kann der Aufzug nicht benutzt werden."
+    },
+    {
+      "tokens": [
+        {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit"},
+        {"t": "を"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "かいだん", "g": "Treppe", "j": 5},
+        {"t": "を"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)", "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wir bitten um Entschuldigung für die Umstände; benutzen Sie bitte die Treppe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "Vortag"},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "済ませて", "r": "すませて", "ruby": [["済", "す"], ["ませて", ""]], "b": "済む", "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を"},
+        {"t": "おすすめ", "g": "empfehlen (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer vorhat, Schweres zu tragen, sollte das möglichst bis zum Vortag erledigen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Bein, Fuß", "j": 5},
+        {"t": "が"},
+        {"t": "不自由", "r": "ふじゆう", "g": "eingeschränkt", "j": 3},
+        {"t": "など"},
+        {"t": "の"},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "で"},
+        {"t": "かいだん", "g": "Treppe", "j": 5},
+        {"t": "を"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "管理人室", "r": "かんりにんしつ", "g": "Büro der Hausverwaltung"},
+        {"t": "まで"},
+        {"t": "ご相談", "r": "ごそうだん", "ruby": [["ご", ""], ["相談", "そうだん"]], "g": "Rücksprache (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer etwa wegen einer Gehbehinderung die Treppe schlecht benutzen kann, wende sich bitte an das Verwalterbüro."
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "は"},
+        {"t": "管理人", "r": "かんりにん", "g": "Hausverwalter"},
+        {"t": "が"},
+        {"t": "お手伝い", "r": "おてつだい", "ruby": [["お", ""], ["手伝", "てつだ"], ["い", ""]], "g": "Hilfe (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Am Tag selbst hilft der Hausverwalter."
+    },
+    {
+      "tokens": [
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "が"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh, schnell", "j": 5},
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein", "gr": "g2"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g2"},
+        {"t": "は", "gr": "g2"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "使えるように", "r": "つかえるように", "ruby": [["使", "つか"], ["えるように", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Sind die Arbeiten früher fertig, kann der Aufzug sofort wieder benutzt werden."
+    },
+    {
+      "tokens": [
+        {"t": "ご理解", "r": "ごりかい", "ruby": [["ご", ""], ["理解", "りかい"]], "g": "Verständnis (höflich)"},
+        {"t": "を"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "gr": "g3"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "ご〜ください",
+      "j": 4,
+      "de": "ご + Verbalnomen + ください: höfliche Bitte.",
+      "ex": "こちらでご{記入|きにゅう}ください。",
+      "exDe": "Bitte füllen Sie das hier aus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "Satz + 場合は: falls …, im Fall, dass …",
+      "ex": "{雨|あめ}の{場合|ばあい}は、{中止|ちゅうし}します。",
+      "exDe": "Bei Regen fällt es aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "お〜いたします",
+      "j": 3,
+      "de": "お／ご + Verbstamm + いたします: bescheidene Höflichkeitsform.",
+      "ex": "{後|あと}でお{電話|でんわ}いたします。",
+      "exDe": "Ich rufe Sie später an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせで一番伝えたいことは何か。",
+      "qDe": "Was will dieser Aushang vor allem mitteilen?",
+      "options": ["{管理人室|かんりにんしつ}の場所が変わること", "マンションのかいだんを直すこと", "決まった時間はエレベーターが使えないこと", "重い物をすててはいけないこと"],
+      "answer": 2,
+      "explain": "Sätze 2 und 4: Wartung, dabei ist der Aufzug außer Betrieb.",
+      "evidence": [1, 3],
+      "why": [
+        {
+          "de": "Das Verwalterbüro zieht nicht um.",
+          "ja": "引っこしの話はありません。",
+          "stellen": [[6, "管理人室までご相談ください"]]
+        },
+        {
+          "de": "Geprüft wird der Aufzug, nicht die Treppe.",
+          "ja": "{点検|てんけん}するのはエレベーターです。",
+          "stellen": [[1, "エレベーターの点検を行います"]]
+        },
+        {
+          "de": "Umschreibt この間は利用することができません.",
+          "ja": "{点検|てんけん}の間は使えません。",
+          "stellen": [[3, "利用することができません"]]
+        },
+        {
+          "de": "Vom Wegwerfen ist nicht die Rede.",
+          "ja": "すてる話ではありません。",
+          "stellen": [[5, "重い物を運ぶ予定"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "重い物を前の日までに運んでおくようにすすめているのは、なぜか。",
+      "qDe": "Warum wird empfohlen, schwere Dinge schon vorher zu transportieren?",
+      "options": ["十日はエレベーターで運べない時間があるから", "十日は{管理人|かんりにん}が一日休むから", "十日はかいだんも使えなくなるから", "十日は午前中しかマンションに入れないから"],
+      "answer": 0,
+      "explain": "Sätze 4 und 6: Am Prüftag müsste man die Treppe nehmen.",
+      "evidence": [3, 5],
+      "why": [
+        {
+          "de": "Von 9 bis 15 Uhr fährt der Aufzug nicht.",
+          "ja": "九時から三時まで使えないからです。",
+          "stellen": [[2, "午前九時から午後三時まで"], [3, "利用することができません"]]
+        },
+        {
+          "de": "Der Verwalter hilft am Prüftag sogar.",
+          "ja": "{管理人|かんりにん}は手伝います。",
+          "stellen": [[7, "管理人がお手伝いします"]]
+        },
+        {
+          "de": "Die Treppe soll gerade benutzt werden.",
+          "ja": "かいだんは使えます。",
+          "stellen": [[4, "かいだんをご利用ください"]]
+        },
+        {
+          "de": "Eine Zugangssperre gibt es nicht.",
+          "ja": "入れないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{管理人室|かんりにんしつ}に相談するのは、どんな人か。",
+      "qDe": "Wer soll sich an das Verwalterbüro wenden?",
+      "options": ["{点検|てんけん}の時間に仕事で家にいない人", "エレベーターの使い方が{分|わ}からない人", "{点検|てんけん}の作業を手伝いたい人", "かいだんの上り下りが大変な人"],
+      "answer": 3,
+      "explain": "Satz 7: wem die Treppe schwerfällt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Abwesende werden nicht angesprochen.",
+          "ja": "るすの人の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Bedienung ist kein Thema.",
+          "ja": "使い方の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Helfen will der Verwalter, nicht die Bewohner.",
+          "ja": "手伝うのは{管理人|かんりにん}です。",
+          "stellen": [[7, "管理人がお手伝いします"]]
+        },
+        {
+          "de": "Umschreibt かいだんを使うのが難しい方.",
+          "ja": "かいだんを使うのが難しい人です。",
+          "stellen": [[6, "かいだんを使うのが難しい方"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の内容と合っているものはどれか。",
+      "qDe": "Was stimmt mit dem Inhalt überein?",
+      "options": ["{点検|てんけん}は二日間続けて行われる", "三時より前に、また乗れることもある", "{点検|てんけん}の日は、だれもマンションから出てはいけない", "エレベーターは新しい物に取りかえられる"],
+      "answer": 1,
+      "explain": "Satz 9: Bei früherem Ende fährt der Aufzug sofort wieder.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Genannt wird nur der 10. Dezember.",
+          "ja": "{点検|てんけん}は十日だけです。",
+          "stellen": [[2, "十二月十日"]]
+        },
+        {
+          "de": "Umschreibt 作業が早く終わった場合はすぐに使える.",
+          "ja": "早く終われば、すぐ使えます。",
+          "stellen": [[8, "作業が早く終わった場合は"]]
+        },
+        {
+          "de": "Ein Ausgehverbot steht nirgends.",
+          "ja": "かいだんを使って出られます。",
+          "stellen": [[4, "かいだんをご利用ください"]]
+        },
+        {
+          "de": "Es wird nur geprüft, nicht ersetzt.",
+          "ja": "{点検|てんけん}をするだけです。",
+          "stellen": [[1, "点検を行います"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

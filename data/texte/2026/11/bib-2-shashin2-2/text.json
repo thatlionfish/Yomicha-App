@@ -1,0 +1,321 @@
+{
+  "id": "bib-2-shashin2-2",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Omas altes Foto",
+  "title": [
+    {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+    {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "hingegangen", "j": 5},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein (Flaches)"},
+        {"t": "見せて", "r": "みせて", "ruby": [["見", "み"], ["せて", ""]], "b": "見せる", "g": "zeigen", "j": 5, "gr": "g1"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich an Neujahr bei meiner Großmutter war, zeigte sie mir ein altes Foto."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わかい", "g": "jung", "j": 5},
+        {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のって", "b": "のる", "g": "fahren", "j": 5},
+        {"t": "わらっていました", "b": "わらう", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Darauf saß eine junge Frau auf einem Fahrrad und lachte."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als ich fragte: „Wer ist das?“, sagte meine Großmutter: „Das bin ich.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "むかし", "g": "früher", "j": 4},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "むら", "g": "Dorf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "いちばん", "g": "als erste", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のった", "b": "のる", "g": "fahren", "j": 5},
+        {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5, "gr": "g2"},
+        {"t": "だっ", "b": "だ", "gr": "g2"},
+        {"t": "た", "gr": "g2"},
+        {"t": "そう", "g": "wie es heißt", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Früher soll meine Großmutter die erste Frau im Dorf gewesen sein, die Fahrrad fuhr."
+    },
+    {
+      "tokens": [
+        {"t": "まわり", "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しんぱい", "g": "Sorge"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まい", "g": "jeder, jede", "j": 1},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "通いました", "r": "かよいました", "ruby": [["通", "かよ"], ["いました", ""]], "b": "通う", "g": "pendeln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Leute um sie herum machten sich Sorgen, aber sie fuhr damit jeden Morgen zur Arbeit in die Stadt."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "足", "r": "あし", "g": "Beine", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪くて", "r": "わるくて", "ruby": [["悪", "わる"], ["くて", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "のれません", "b": "のれる", "g": "fahren können"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "erzählen, sprechen", "j": 5},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かお", "g": "Gesicht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "楽しそう", "r": "たのしそう", "ruby": [["楽", "たの"], ["しそう", ""]], "b": "楽しい", "g": "froh", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Jetzt kann sie wegen ihrer Beine nicht mehr fahren, aber beim Erzählen sah sie sehr fröhlich aus."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "知らなかった", "r": "しらなかった", "ruby": [["知", "し"], ["らなかった", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "いちめん", "g": "Seite (eines Menschen)", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "気", "r": "き", "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich hatte das Gefühl, eine Seite meiner Großmutter entdeckt zu haben, die ich nicht kannte."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "て-Form + もらう: mir wird etwas getan.",
+      "ex": "{写真|しゃしん}を{見|み}せてもらいました。",
+      "exDe": "Man hat mir die Fotos gezeigt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ（伝聞）",
+      "j": 4,
+      "de": "Satz + そうです: wie ich hörte.",
+      "ex": "{雨|あめ}が{降|ふ}るそうです。",
+      "exDe": "Es soll regnen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "写真の女の人はだれでしたか。",
+      "qDe": "Wer ist die Frau auf dem Foto?",
+      "options": ["わかいころの{祖母|そぼ}", "{祖母|そぼ}のお母さん", "「わたし」の母", "むらの先生"],
+      "answer": 0,
+      "explain": "Satz 3: die Großmutter selbst.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Sie sagte: Das bin ich.",
+          "ja": "{祖母|そぼ}が「わたし」と言いました。",
+          "stellen": [[2, "祖母は「わたしよ」と言いました"]]
+        },
+        {
+          "de": "Die Urgroßmutter ist nicht gemeint.",
+          "ja": "{祖母|そぼ}{自身|じしん}です。",
+          "stellen": [[1, "わかい女の人"]]
+        },
+        {
+          "de": "Die Mutter kommt nicht vor.",
+          "ja": "母は出てきません。",
+          "stellen": [[2, "だれ"]]
+        },
+        {
+          "de": "Eine Lehrerin kommt nicht vor.",
+          "ja": "先生ではありません。",
+          "stellen": [[3, "むらで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "むかしの{祖母|そぼ}について、正しいものはどれですか。",
+      "qDe": "Was stimmt über die junge Großmutter?",
+      "options": ["むらの人といっしょに自転車を作った", "まわりの人にすすめられてのり始めた", "町で自転車の店を開いた", "自転車でまい日、町へ{働|はたら}きに行った"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: früh Fahrrad, damit zur Arbeit.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Gebaut wurde nicht.",
+          "ja": "作っていません。",
+          "stellen": [[3, "自転車にのった"]]
+        },
+        {
+          "de": "Die Leute waren besorgt.",
+          "ja": "しんぱいされました。",
+          "stellen": [[4, "まわりの人はしんぱいしましたが"]]
+        },
+        {
+          "de": "Ein Laden kommt nicht vor.",
+          "ja": "店は開いていません。",
+          "stellen": [[4, "町の仕事"]]
+        },
+        {
+          "de": "Umschreibt まい朝通う.",
+          "ja": "毎朝仕事へ通いました。",
+          "stellen": [[4, "まい朝それで町の仕事に通いました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどんな気がしましたか。",
+      "qDe": "Was empfand „ich“?",
+      "options": ["{祖母|そぼ}がかわいそうだと思った", "自転車がこわいと{感|かん}じた", "{祖母|そぼ}の新しいところを知った", "写真がほしくなった"],
+      "answer": 2,
+      "explain": "Satz 7: eine neue Seite entdeckt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Sie wirkte froh.",
+          "ja": "楽しそうでした。",
+          "stellen": [[5, "楽しそうでした"]]
+        },
+        {
+          "de": "Das war die Sorge anderer.",
+          "ja": "しんぱいしたのはまわりの人です。",
+          "stellen": [[4, "しんぱいしました"]]
+        },
+        {
+          "de": "Umschreibt 知らなかったいちめん.",
+          "ja": "知らなかったことが{分|わ}かりました。",
+          "stellen": [[6, "祖母の知らなかったいちめんを見つけた"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[0, "写真を一まい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「まわり」の意味はどれですか。",
+      "qDe": "Was heißt „まわり“?",
+      "options": ["{遠|とお}くの国の人", "近くにいる人たち", "{自分|じぶん}だけ", "毎週"],
+      "answer": 1,
+      "explain": "まわり = die Umgebung.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Gegenteil von nahe.",
+          "ja": "近くの意味です。",
+          "stellen": [[4, "まわり"]]
+        },
+        {
+          "de": "Die Menschen ringsum.",
+          "ja": "まわりにいる人、という意味です。",
+          "stellen": [[4, "まわりの人"]]
+        },
+        {
+          "de": "Gerade andere.",
+          "ja": "自分ではありません。",
+          "stellen": [[4, "まわり"]]
+        },
+        {
+          "de": "Mit Wochen hat es nichts zu tun.",
+          "ja": "週の意味ではありません。",
+          "stellen": [[4, "まわり"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

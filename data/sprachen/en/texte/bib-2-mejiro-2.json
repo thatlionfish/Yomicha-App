@@ -1,0 +1,132 @@
+{
+ "titel": "The bird outside my window",
+ "woerter": {
+  "dieser": "that",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "tun, machen": "to do",
+  "(jemanden etwas tun) lassen": "to make (someone do)",
+  "Fenster": "window",
+  "draußen": "outside",
+  "klein": "small",
+  "Vogel": "bird",
+  "ich": "I",
+  "Zimmer": "room",
+  "groß": "big",
+  "Baum": "tree",
+  "zu sehen sein": "to be visible",
+  "Frühling": "spring",
+  "werden": "to become",
+  "jeden Morgen": "every morning",
+  "kommen": "to come",
+  "Körper": "body",
+  "Grün": "green",
+  "Auge": "eye",
+  "Umgebung; um … herum": "around",
+  "Ring": "ring",
+  "weiß": "white",
+  "Bibliothek": "library",
+  "Buch": "book",
+  "nachschlagen": "to look up",
+  "Brillenvogel": "white-eye (bird)",
+  "namens": "called",
+  "Name": "name",
+  "herausfinden, verstehen": "to find out",
+  "süß": "sweet",
+  "Ding": "thing",
+  "gern mögen": "to like",
+  "soll … sein (Gehörtes)": "I hear that …",
+  "wohl, wie es aussieht": "seeming",
+  "deshalb, also": "so, therefore",
+  "Hälfte": "half",
+  "schneiden": "to cut",
+  "Mandarine": "mandarin orange",
+  "jüngerer Bruder": "younger brother",
+  "befestigen": "to attach",
+  "(in 〜てみる) ausprobieren": "(in 〜てみる) to try",
+  "nächste": "next",
+  "Morgen": "morning",
+  "zwei (Vögel)": "two (birds)",
+  "lecker": "tasty",
+  "genüsslich": "looking like they enjoy it",
+  "essen": "to eat",
+  "erschrecken": "to be startled",
+  "Erschrecken": "surprise",
+  "damit": "so that",
+  "öffnen": "to open",
+  "leise": "quiet",
+  "schauen": "to watch",
+  "Foto": "photo",
+  "(ein Foto) machen": "to take (a photo)",
+  "weil": "because",
+  "jetzt": "now",
+  "Vater": "father",
+  "Kamera": "camera",
+  "Bedienung": "how to use",
+  "lernen (bei jemandem)": "to learn (from someone)"
+ },
+ "fragen": [
+  {
+   "frage": "What does the white-eye look like?",
+   "erklaerung": "Sentence 3: green body, white around the eyes.",
+   "gruende": [
+    "The colours are swapped.",
+    "That is how the text describes it.",
+    "The bird is small.",
+    "The mandarin is its food, not its colour."
+   ]
+  },
+  {
+   "frage": "Why was a mandarin put on the tree?",
+   "erklaerung": "Sentences 5 and 6: because the bird likes sweet things.",
+   "gruende": [
+    "It restates あまい物がすき.",
+    "The brother's tastes are not mentioned.",
+    "It was not for decoration.",
+    "The library was only used to look things up."
+   ]
+  },
+  {
+   "frage": "Why is the window kept shut while watching?",
+   "erklaerung": "Sentence 8: so as not to startle the birds.",
+   "gruende": [
+    "Cold is not mentioned.",
+    "Photos are something “I” still wants to learn.",
+    "It restates びっくりさせないように.",
+    "The father only teaches the camera."
+   ]
+  },
+  {
+   "frage": "What does そうです mean in すきだそうです?",
+   "erklaerung": "Plain form + そうです passes on information.",
+   "gruende": [
+    "That would be stem + そうです.",
+    "After the plain form it marks information from elsewhere.",
+    "A wish would be 〜たい.",
+    "An obligation would be 〜なければならない."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + みる: to try doing something.",
+   "beispiel": "Please try this dish."
+  },
+  "g2": {
+   "bedeutung": "Plain form + そうだ: passing on what you heard or read.",
+   "beispiel": "I hear it will rain tomorrow."
+  },
+  "g3": {
+   "bedeutung": "ない-stem + ずに: “without …-ing”.",
+   "beispiel": "I left without eating breakfast."
+  }
+ },
+ "saetze": {
+  "1": "When spring comes, a small bird visits that tree every morning.",
+  "2": "It has a green body and white around its eyes.",
+  "3": "When I looked in a library book, I found it is called a mejiro (white-eye).",
+  "4": "White-eyes apparently like sweet things.",
+  "5": "So my little brother and I tried putting halved mandarins on the tree.",
+  "7": "So as not to startle them, I watch quietly without opening the window.",
+  "8": "I want to take a photo, so my father is teaching me how to use the camera now."
+ }
+}

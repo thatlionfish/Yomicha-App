@@ -1,0 +1,378 @@
+{
+  "id": "bib-4-ondoaji-4",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Geschmack ändert sich mit der Temperatur",
+  "title": [
+    {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+    {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "温かい", "r": "あたたかい", "ruby": [["温", "あたた"], ["かい", ""]], "g": "warm", "j": 3},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "冷める", "r": "さめる", "ruby": [["冷", "さ"], ["める", ""]], "g": "abkühlen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "塩からく", "r": "しおからく", "ruby": [["塩", "しお"], ["からく", ""]], "b": "塩からい", "g": "salzig"},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Eine Suppe, die warm gut schmeckte, kommt einem abgekühlt manchmal plötzlich salzig vor."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "塩", "r": "しお", "g": "Salz", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "増えていない", "r": "ふえていない", "ruby": [["増", "ふ"], ["えていない", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4, "gr": "g1"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Salz darin ist doch kein bisschen mehr geworden."
+    },
+    {
+      "tokens": [
+        {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感じ方", "r": "かんじかた", "ruby": [["感", "かん"], ["じ", ""], ["方", "かた"]], "g": "empfinden", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Verändert hat sich vielmehr die Wahrnehmung dessen, der es schmeckt."
+    },
+    {
+      "tokens": [
+        {"t": "ふつう", "g": "normalerweise", "j": 4},
+        {"t": "、"},
+        {"t": "あまさ", "g": "Süße", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "体温", "r": "たいおん", "g": "Körpertemperatur", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "近い", "r": "ちかい", "ruby": [["近", "ちか"], ["い", ""]], "g": "nah", "j": 5},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "強く", "r": "つよく", "ruby": [["強", "つよ"], ["く", ""]], "b": "強い", "g": "stark", "j": 5},
+        {"t": "感じられ", "r": "かんじられ", "ruby": [["感", "かん"], ["じられ", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "、"},
+        {"t": "冷たく", "r": "つめたく", "ruby": [["冷", "つめ"], ["たく", ""]], "b": "冷たい", "g": "kalt", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "よわく", "b": "よわい", "g": "schwach", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "man sagt", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gewöhnlich soll Süße bei Temperaturen nahe der Körperwärme stark empfunden werden und bei Kälte schwächer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "アイスクリーム", "g": "Eiscreme", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "見た目", "r": "みため", "ruby": [["見", "み"], ["た", ""], ["目", "め"]], "g": "Aussehen"},
+        {"t": "から", "g": "aus"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "さとう", "g": "Zucker", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "使われている", "r": "つかわれている", "ruby": [["使", "つか"], ["われている", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Deshalb steckt in Eiscreme viel mehr Zucker, als man vom Aussehen her denkt."
+    },
+    {
+      "tokens": [
+        {"t": "とけた", "b": "とける", "g": "auftauen", "j": 3},
+        {"t": "アイス", "g": "Eis"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "なめる", "g": "lecken", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "あま", "b": "あまい", "g": "süß", "j": 5},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "性質", "r": "せいしつ", "g": "Beschaffenheit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "役", "r": "やく", "g": "役に立つ = nützlich sein", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立つ", "r": "たつ", "ruby": [["立", "た"], ["つ", ""]], "g": "stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch beim Kochen zu Hause hilft es, diese Eigenschaft zu kennen."
+    },
+    {
+      "tokens": [
+        {"t": "冷やして", "r": "ひやして", "ruby": [["冷", "ひ"], ["やして", ""]], "b": "冷やす", "g": "kühlen", "j": 3},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "サラダ", "g": "Salat", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "servieren", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bei Salaten und Suppen, die kalt gegessen werden, prüft man den Geschmack am besten bei der Serviertemperatur."
+    },
+    {
+      "tokens": [
+        {"t": "作っている", "r": "つくっている", "ruby": [["作", "つく"], ["っている", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "物足り", "r": "ものたり", "ruby": [["物足", "ものた"], ["り", ""]], "b": "物足りる", "g": "(nicht ganz) genügen"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern"},
+        {"t": "なっ", "b": "なる", "g": "werden", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "強", "r": "つよ", "b": "強い", "g": "stark", "j": 5},
+        {"t": "すぎ", "b": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Entscheidet man nur nach dem Geschmack während der Zubereitung, kann es beim Essen fad oder zu kräftig sein."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜はずだ",
+      "j": 3,
+      "de": "„eigentlich müsste …“ (Schlussfolgerung).",
+      "ex": "{彼|かれ}はもう{着|つ}いたはずだ。",
+      "exDe": "Er müsste schon angekommen sein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と言われている",
+      "j": 3,
+      "de": "„man sagt, dass …“.",
+      "ex": "この{町|まち}は{古|ふる}いと{言|い}われている。",
+      "exDe": "Der Ort gilt als alt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "冷めたスープが{塩|しお}からく感じられるのは、なぜか。",
+      "qDe": "Warum schmeckt die kalte Suppe salziger?",
+      "options": ["{温|あたた}かいうちに、{塩|しお}を後から足してしまうから。", "{温度|おんど}によって、人の味の感じ方が変化するから。", "冷める間に、水が{減|へ}って{塩|しお}だけが増えるから。", "冷たい料理には、もともと{塩|しお}が多く使われるから。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: Nicht das Salz, sondern die Wahrnehmung ändert sich.",
+      "evidence": [0, 1, 2],
+      "why": [
+        {
+          "de": "Vom Nachsalzen steht nichts da.",
+          "ja": "{塩|しお}を足す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „verändert hat sich das Empfinden“.",
+          "ja": "変わったのは、人の感じ方だからです。",
+          "stellen": [[2, "感じ方のほうである"]]
+        },
+        {
+          "de": "Die Salzmenge ändert sich laut Text nicht.",
+          "ja": "{塩|しお}の{量|りょう}は変わりません。",
+          "stellen": [[1, "少しも増えていない"]]
+        },
+        {
+          "de": "Es geht um dieselbe Suppe, nicht um kalte Gerichte allgemein.",
+          "ja": "同じスープの話です。",
+          "stellen": [[0, "スープが、冷めると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "アイスクリームにさとうがたくさん使われているのは、なぜだと考えられるか。",
+      "qDe": "Warum enthält Eis viel Zucker?",
+      "options": ["見た目を、よりきれいにするため。", "{体温|たいおん}を早く下げるために必要だから。", "冷たいと、あまさが感じにくくなるから。", "さとうが多いほど、とけにくくなるから。"],
+      "answer": 2,
+      "explain": "Sätze 4 und 5: Süße wirkt in der Kälte schwächer.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das Aussehen wird nur zum Vergleich genannt.",
+          "ja": "見た目のためではありません。",
+          "stellen": [[4, "見た目から考えるよりも"]]
+        },
+        {
+          "de": "Die Körpertemperatur soll nicht sinken.",
+          "ja": "{体温|たいおん}を下げる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„In der Kälte schwächer“ ist der Grund.",
+          "ja": "冷たくなると、あまさがよわく感じられます。",
+          "stellen": [[3, "冷たくなるとよわくなる"]]
+        },
+        {
+          "de": "Vom Schmelzen als Grund steht nichts da.",
+          "ja": "とけにくさの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「この性質」とは、どんなことか。",
+      "qDe": "Welche Eigenschaft ist gemeint?",
+      "options": ["食べる物の{温度|おんど}で、味の強さが違って感じられること。", "冷たい料理は、{温|あたた}かい料理より早く悪くなること。", "{塩|しお}は、冷たい水にはとけないということ。", "さとうを入れると、料理が冷めにくくなること。"],
+      "answer": 0,
+      "explain": "Gemeint ist das Beschriebene: Temperatur beeinflusst den Geschmack.",
+      "evidence": [2, 3, 6],
+      "why": [
+        {
+          "de": "Das fasst den ersten Teil zusammen.",
+          "ja": "{温度|おんど}で味の感じ方が変わることです。",
+          "stellen": [[0, "冷めると急に塩からく"], [3, "冷たくなるとよわくなる"]]
+        },
+        {
+          "de": "Vom Verderben ist keine Rede.",
+          "ja": "悪くなる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Auflösen des Salzes steht nichts da.",
+          "ja": "{塩|しお}がとける話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zucker und Abkühlen hängen im Text nicht so zusammen.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめていることはどれか。",
+      "qDe": "Wozu wird geraten?",
+      "options": ["料理は、作っている途中の味だけで決める。", "サラダは、{温|あたた}かいうちに{食卓|しょくたく}に出す。", "味が{濃|こ}くならないように、{塩|しお}を使わない。", "冷たい料理は、食べるときの冷たさで味を見る。"],
+      "answer": 3,
+      "explain": "Satz 8: bei der Serviertemperatur abschmecken.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Davor warnt der letzte Satz.",
+          "ja": "途中の味だけで決めるのはよくありません。",
+          "stellen": [[8, "途中の味だけで決めてしまうと"]]
+        },
+        {
+          "de": "Der Salat wird kalt gegessen.",
+          "ja": "サラダは冷やして食べます。",
+          "stellen": [[7, "冷やして食べるサラダ"]]
+        },
+        {
+          "de": "Auf Salz zu verzichten wird nicht verlangt.",
+          "ja": "{塩|しお}をやめる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Temperatur beim Servieren“ ist umschrieben.",
+          "ja": "出すときの{温度|おんど}で味を確かめます。",
+          "stellen": [[7, "出すときの温度で味を確かめる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

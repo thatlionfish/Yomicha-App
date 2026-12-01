@@ -1,0 +1,262 @@
+{
+  "id": "bib-1-tori-1",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Der kleine Vogel im Park",
+  "title": [
+    {"t": "こうえん", "g": "Park", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+    {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いました", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auf einem Baum saß ein kleiner Vogel."
+    },
+    {
+      "tokens": [
+        {"t": "あたま", "g": "Kopf", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "くろくて", "b": "くろい", "g": "schwarz", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "白かった", "r": "しろかった", "ruby": [["白", "しろ"], ["かった", ""]], "b": "白い", "g": "weiß", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Sein Kopf war schwarz und sein Bauch weiß."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ないていました", "b": "ない", "g": "zwitschern, rufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ベンチ", "g": "Bank", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すわって", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich habe mich auf eine Bank gesetzt und eine Weile zugehört."
+    },
+    {
+      "tokens": [
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もっていなかった", "b": "もつ", "g": "dabeihaben", "j": 5, "gr": "g2"},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "え", "g": "Bild", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かきました", "b": "かく", "g": "zeichnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Weil ich keine Kamera dabeihatte, habe ich ein Bild gezeichnet."
+    },
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ずかん", "g": "Bestimmungsbuch", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しらべて", "b": "しらべる", "g": "nachschlagen", "j": 4},
+        {"t": "みます", "b": "みる", "g": "ausprobieren (〜てみる)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Zu Hause schlage ich im Bestimmungsbuch nach."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜くて",
+      "j": 5,
+      "de": "い-Adjektiv: く + て verbindet Eigenschaften.",
+      "ex": "この{部屋|へや}は{広|ひろ}くて、{明|あか}るいです。",
+      "exDe": "Das Zimmer ist groß und hell."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Satz + ので: weil …",
+      "ex": "{雨|あめ}なので、{行|い}きません。",
+      "exDe": "Weil es regnet, gehe ich nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{鳥|とり}はどこにいましたか。",
+      "qDe": "Wo saß der Vogel?",
+      "options": ["ベンチの下", "木の上", "いけの中", "うちのまど"],
+      "answer": 1,
+      "explain": "Satz 2: auf einem Baum.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "„ベンチの下“ steht nicht im Text.",
+          "ja": "「ベンチの下」とは書いていません。",
+          "stellen": [[1, "木の上に"]]
+        },
+        {
+          "de": "Satz 2: 木の上.",
+          "ja": "木の上にいました。",
+          "stellen": [[1, "木の上に"]]
+        },
+        {
+          "de": "„いけの中“ steht nicht im Text.",
+          "ja": "「いけの中」とは書いていません。",
+          "stellen": [[1, "木の上に"]]
+        },
+        {
+          "de": "„うちのまど“ steht nicht im Text.",
+          "ja": "「うちのまど」とは書いていません。",
+          "stellen": [[1, "木の上に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{鳥|とり}はどんな{色|いろ}でしたか。",
+      "qDe": "Welche Farben hatte der Vogel?",
+      "options": ["あたまが白で、おなかがくろ", "ぜんぶ{赤|あか}", "あたまがくろで、おなかが白", "{青|あお}と{黄色|きいろ}"],
+      "answer": 2,
+      "explain": "Satz 3: Kopf schwarz, Bauch weiß.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vertauscht.",
+          "ja": "はんたいです。",
+          "stellen": [[2, "あたまはくろくて"]]
+        },
+        {
+          "de": "Rot kommt nicht vor.",
+          "ja": "{赤|あか}はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 3 sagt das so.",
+          "ja": "あたまはくろ、おなかは白です。",
+          "stellen": [[2, "あたまはくろくて、おなかは白かった"]]
+        },
+        {
+          "de": "Blau und Gelb kommen nicht vor.",
+          "ja": "{青|あお}や{黄色|きいろ}はでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどうしてえをかきましたか。",
+      "qDe": "Warum hat „ich“ gezeichnet?",
+      "options": ["しゃしんがとれなかったから", "{鳥|とり}がえをほしがったから", "ずかんにえがなかったから", "先生にたのまれたから"],
+      "answer": 0,
+      "explain": "Satz 6: keine Kamera dabei.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ohne Kamera kein Foto, also eine Zeichnung.",
+          "ja": "カメラがありませんでした。",
+          "stellen": [[5, "カメラをもっていなかったので"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Buch kommt erst danach.",
+          "ja": "ずかんは後で見ます。",
+          "stellen": [[6, "ずかん"]]
+        },
+        {
+          "de": "Eine Lehrkraft kommt nicht vor.",
+          "ja": "先生はでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「しばらく」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „しばらく“?",
+      "options": ["一年中", "はじめて", "大きいこえで", "{少|すこ}しの間"],
+      "answer": 3,
+      "explain": "しばらく = eine Weile.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre „das ganze Jahr“.",
+          "ja": "一年の意味ではありません。",
+          "stellen": [[4, "しばらく"]]
+        },
+        {
+          "de": "Das wäre „zum ersten Mal“.",
+          "ja": "はじめての意味ではありません。",
+          "stellen": [[4, "しばらく"]]
+        },
+        {
+          "de": "Das beschreibt Lautstärke.",
+          "ja": "こえの話ではありません。",
+          "stellen": [[4, "しばらく"]]
+        },
+        {
+          "de": "しばらく: eine Zeit lang.",
+          "ja": "ある時間のあいだ、という意味です。",
+          "stellen": [[4, "しばらく"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

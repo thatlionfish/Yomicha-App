@@ -1,0 +1,104 @@
+{
+ "titel": "Sehari di kebun binatang",
+ "woerter": {
+  "Zoo": "kebun binatang",
+  "(Zugehörigkeit)": "(dari)",
+  "ein Tag": "satu hari",
+  "(金よう日 = Freitag)": "(金よう日 = Jumat)",
+  "Tag": "hari",
+  "Schule": "sekolah",
+  "alle": "semua",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "an": "untuk",
+  "gehen": "pergi",
+  "am meisten": "paling",
+  "beliebt": "populer",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "(Thema)": "(topik)",
+  "Panda": "panda",
+  "ist": "adalah",
+  "viele": "banyak",
+  "Mensch, Person": "orang",
+  "aufgereiht sein": "berbaris",
+  "ich": "aku",
+  "groß": "besar",
+  "Elefant": "gajah",
+  "gern haben": "suka",
+  "lang": "lama, panjang",
+  "Nase, Rüssel": "hidung, belalai",
+  "Wasser": "air",
+  "(Objekt)": "(objek)",
+  "trinken": "minum",
+  "Mittag": "siang",
+  "Baum": "pohon",
+  "unten": "bawah",
+  "Lunchbox (mitgebrachtes Essen)": "bekal makan",
+  "essen": "makan",
+  "heimgehen": "pulang",
+  "vor; vorher": "di depan; sebelum",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Foto": "foto",
+  "(Foto) machen": "memotret",
+  "außerdem; wieder": "lagi",
+  "gehen, fahren": "pergi",
+  "in großen Schlucken": "dengan tegukan besar"
+ },
+ "fragen": [
+  {
+   "frage": "Pergi dengan siapa?",
+   "erklaerung": "Kalimat 1: dengan teman sekolah.",
+   "gruende": [
+    "Bukan kantor.",
+    "Bukan keluarga.",
+    "Benar: dengan teman sekolah.",
+    "Tidak sendirian."
+   ]
+  },
+  {
+   "frage": "Hewan apa yang disukai?",
+   "erklaerung": "Kalimat 4: gajah.",
+   "gruende": [
+    "Benar: gajah.",
+    "Panda populer, bukan favorit penulis.",
+    "Tidak ada singa.",
+    "Tidak ada monyet."
+   ]
+  },
+  {
+   "frage": "Makan bekal di mana?",
+   "erklaerung": "Kalimat 6: di bawah pohon.",
+   "gruende": [
+    "Bukan restoran.",
+    "Bukan bus.",
+    "Makan di kebun binatang.",
+    "Benar: di bawah pohon."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 木?",
+   "erklaerung": "木 dibaca き.",
+   "gruende": [
+    "みず ditulis 水.",
+    "Benar: 木 dibaca き.",
+    "ひ ditulis 火.",
+    "つち ditulis 土."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + が好き: suka …",
+   "beispiel": "Saya suka kucing."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + 前に: sebelum …",
+   "beispiel": "Saya membaca sebelum tidur."
+  }
+ },
+ "saetze": {
+  "0": "Pada hari Jumat, kami satu sekolah pergi ke kebun binatang.",
+  "3": "Saya suka gajah yang besar.",
+  "5": "Siang hari kami makan bekal di bawah pohon."
+ }
+}

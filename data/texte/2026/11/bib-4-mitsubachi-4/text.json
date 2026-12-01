@@ -1,0 +1,357 @@
+{
+  "id": "bib-4-mitsubachi-4",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Wie Honigbienen Bescheid sagen",
+  "title": [
+    {"t": "ミツバチ", "g": "Honigbiene"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "知らせ", "r": "しらせ", "ruby": [["知", "し"], ["らせ", ""]], "g": "Nachricht", "j": 3},
+    {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ミツバチ", "g": "Honigbiene"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つける", "r": "みつける", "ruby": [["見", "み"], ["つける", ""]], "g": "finden", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知らせる", "r": "しらせる", "ruby": [["知", "し"], ["らせる", ""]], "b": "知る", "g": "mitteilen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持たない", "r": "もたない", "ruby": [["持", "も"], ["たない", ""]], "b": "持つ", "g": "haben", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ダンス", "g": "Tanz", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Was diese kleinen Insekten ohne Sprache benutzen, ist ein Tanz."
+    },
+    {
+      "tokens": [
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "帰った", "r": "かえった", "ruby": [["帰", "かえ"], ["った", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "ハチ", "g": "Biene"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "巣", "r": "す", "g": "Nest, Stock", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ふるわせ", "b": "ふるう", "g": "zittern lassen", "gr": "g2"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くり返す", "r": "くりかえす", "ruby": [["くり", ""], ["返", "かえ"], ["す", ""]], "g": "wiederholen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die von den Blumen zurückgekehrte Biene wiederholt im Stock dieselbe Bewegung und lässt dabei ihren Körper zittern."
+    },
+    {
+      "tokens": [
+        {"t": "進む", "r": "すすむ", "ruby": [["進", "すす"], ["む", ""]], "g": "vorangehen", "j": 4},
+        {"t": "向き", "r": "むき", "ruby": [["向", "む"], ["き", ""]], "g": "Richtung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "方向", "r": "ほうこう", "g": "Himmelsrichtung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "表し", "r": "あらわし", "ruby": [["表", "あらわ"], ["し", ""]], "b": "表す", "g": "ausdrücken, anzeigen", "j": 3},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ふるわせる", "b": "ふるう", "g": "zittern lassen", "j": 1},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "遠さ", "r": "とおさ", "ruby": [["遠", "とお"], ["さ", ""]], "g": "Entfernung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "表している", "r": "あらわしている", "ruby": [["表", "あらわ"], ["している", ""]], "b": "表す", "g": "ausdrücken, anzeigen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Laufrichtung gibt an, wo die Blumen sind, und die Dauer des Zitterns, wie weit sie entfernt sind."
+    },
+    {
+      "tokens": [
+        {"t": "まわり", "g": "Umgebung; um … herum", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ハチ", "g": "Biene"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "感じ取り", "r": "かんじとり", "ruby": [["感", "かん"], ["じ", ""], ["取", "と"], ["り", ""]], "b": "感じ取る", "g": "wahrnehmen"},
+        {"t": "、"},
+        {"t": "教えられた", "r": "おしえられた", "ruby": [["教", "おし"], ["えられた", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "へ", "g": "(Partikel: nach, zu)"},
+        {"t": "飛んで", "r": "とんで", "ruby": [["飛", "と"], ["んで", ""]], "b": "飛ぶ", "g": "fliegen", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Bienen ringsum nehmen die Bewegung aus der Nähe wahr und fliegen zum mitgeteilten Ort."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一ぴき", "r": "いっぴき", "ruby": [["一", "いっ"], ["ぴき", ""]], "g": "eins (kleines Tier)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "finden", "j": 4},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "むだ", "g": "Verschwendung", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "探し回らず", "r": "さがしまわらず", "ruby": [["探", "さが"], ["し", ""], ["回", "まわ"], ["らず", ""]], "b": "探し回る", "g": "herumsuchen", "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4, "gr": "g3"},
+        {"t": "わけ", "g": "わけだ = so kommt es, dass", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "So kann das ganze Volk nutzen, was eine einzelne gefunden hat, und niemand muss vergeblich suchen."
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分かりやすく", "r": "わかりやすく", "ruby": [["分", "わ"], ["かりやすく", ""]], "b": "分かりやすい", "g": "verständlich"},
+        {"t": "伝え", "r": "つたえ", "ruby": [["伝", "つた"], ["え", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "、"},
+        {"t": "受け取った", "r": "うけとった", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["った", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "者", "r": "もの", "g": "Person, Wesen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行動", "r": "こうどう", "g": "Handeln", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das eigene Wissen verständlich weitergeben, und wer es empfängt, handelt sofort."
+    },
+    {
+      "tokens": [
+        {"t": "人間", "r": "にんげん", "g": "Mensch", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "社会", "r": "しゃかい", "g": "Gesellschaft", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "ハチ", "g": "Biene"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行っている", "r": "おこなっている", "ruby": [["行", "おこな"], ["っている", ""]], "say": "おこなっている", "b": "行う", "g": "durchführen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Was auch in der menschlichen Gesellschaft wichtig ist, leisten die Bienen allein mit ihrem Körper."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜という",
+      "j": 3,
+      "de": "〜という: wie man sagt.",
+      "ex": "あの{山|やま}には{熊|くま}がいるという。",
+      "exDe": "Auf dem Berg soll es Bären geben."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "ながら: während man …",
+      "ex": "{歩|ある}きながら{話|はな}す。",
+      "exDe": "Beim Gehen reden."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ずに済む",
+      "j": 3,
+      "de": "ずに済む: um … herumkommen.",
+      "ex": "かさを{借|か}りたので、ぬれずに{済|す}んだ。",
+      "exDe": "Dank des geliehenen Schirms wurde ich nicht nass."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ハチの体をふるわせる時間は、何を知らせているか。",
+      "qDe": "Was zeigt die Dauer des Zitterns an?",
+      "options": ["花がどちらの方向にあるか", "花がどのくらい{離|はな}れているか", "花の色がどんな色か", "{巣|す}に帰るまで{何分|なにぶん}かかったか"],
+      "answer": 1,
+      "explain": "Satz 4: die Entfernung zur Blüte.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Richtung zeigt die Laufrichtung an, nicht die Dauer.",
+          "ja": "方向は進む向きで{分|わ}かります。",
+          "stellen": [[3, "進む向きは花がある方向"]]
+        },
+        {
+          "de": "Umschreibt 花までの遠さ.",
+          "ja": "花が遠いか近いかです。",
+          "stellen": [[3, "体をふるわせる時間は花までの遠さ"]]
+        },
+        {
+          "de": "Farben kommen nicht vor.",
+          "ja": "色の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es geht um den Weg zur Blüte, nicht um die Rückkehrdauer.",
+          "ja": "帰る時間ではありません。",
+          "stellen": [[2, "花から帰ったハチ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "むだに探し回らずに済むとあるが、なぜか。",
+      "qDe": "Warum müssen sie nicht vergeblich suchen?",
+      "options": ["花はいつも{巣|す}のすぐ近くにあるから", "ハチは生まれた時から場所を知っているから", "人間がハチに花の場所を教えるから", "一ぴきの発見がなかまみんなに役立つから"],
+      "answer": 3,
+      "explain": "Satz 6: Ein Fund nützt allen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Blüten sind unterschiedlich weit entfernt.",
+          "ja": "近くにあるとは限りません。",
+          "stellen": [[3, "花までの遠さ"]]
+        },
+        {
+          "de": "Der Ort wird erst durch den Tanz gelernt.",
+          "ja": "ダンスで教えてもらいます。",
+          "stellen": [[4, "教えられた場所"]]
+        },
+        {
+          "de": "Menschen spielen dabei keine Rolle.",
+          "ja": "人間は教えません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 一ぴきが見つけた情報を全体で利用できる.",
+          "ja": "一ぴきの知らせをみんなが使えるからです。",
+          "stellen": [[5, "一ぴきが見つけた情報を全体で利用できる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "花から帰ったハチは、どのようになかまに伝えるか。",
+      "qDe": "Wie teilt die Biene es mit?",
+      "options": ["決まった動きを何度も見せる", "大きな声を出して呼び集める", "花を{巣|す}まで運んで見せる", "なかまを一ぴきずつ花まで連れていく"],
+      "answer": 0,
+      "explain": "Satz 3: durch wiederholte Bewegungen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Umschreibt 同じ動きをくり返す.",
+          "ja": "同じ動きを何回もします。",
+          "stellen": [[2, "同じ動きをくり返す"]]
+        },
+        {
+          "de": "Bienen haben keine Worte; es ist ein Tanz.",
+          "ja": "使うのはダンスです。",
+          "stellen": [[1, "ダンスである"]]
+        },
+        {
+          "de": "Das Mitbringen der Blume steht nicht da.",
+          "ja": "花を運ぶとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die anderen fliegen selbst dorthin.",
+          "ja": "なかまは{自分|じぶん}で飛んでいきます。",
+          "stellen": [[4, "飛んでいく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこの{文章|ぶんしょう}で言いたいことは何か。",
+      "qDe": "Was will die Person sagen?",
+      "options": ["人間もことばをやめて、ダンスで話すべきだ", "ハチの社会は、人間の社会よりも苦労が多い", "ハチは、人にも大事な情報の{分|わ}け{合|あ}いを見事にしている", "花が{減|へ}ると、ハチはおどれなくなってしまう"],
+      "answer": 2,
+      "explain": "Satz 7 und 8: klares Mitteilen und Handeln, wie es auch Menschen brauchen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das fordert der Text nicht.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Mühen werden nicht verglichen.",
+          "ja": "くらべていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 人間の社会でも大切なことを … 行っている.",
+          "ja": "ハチは大切なことを上手にしています。",
+          "stellen": [[7, "人間の社会でも大切なことを"]]
+        },
+        {
+          "de": "Ein Rückgang der Blumen kommt nicht vor.",
+          "ja": "花が{減|へ}る話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

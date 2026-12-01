@@ -1,0 +1,290 @@
+{
+  "id": "bib-2-yoyakumail-2",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Tisch reservieren",
+  "title": [
+    {"t": "レストラン", "g": "Restaurant", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "グリーン", "g": "Green (Name des Cafés)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みなさま", "g": "Sie alle"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "、"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "四人", "r": "よんにん", "g": "vier Personen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich möchte für Samstag, den 10. nächsten Monats, um sechs Uhr abends für vier Personen reservieren."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "たんじょう", "g": "Geburt; たんじょうび = Geburtstag", "j": 3},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おいわい", "g": "Feier, Glückwunsch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "An dem Tag hat mein Vater Geburtstag, deshalb feiern wir mit der Familie."
+    },
+    {
+      "tokens": [
+        {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
+        {"t": "、"},
+        {"t": "にわ", "g": "Garten", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "せき", "g": "Sitzplatz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "肉", "r": "にく", "g": "Fleisch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "食べられない", "r": "たべられない", "ruby": [["食", "た"], ["べられない", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "のです", "g": "es ist nämlich so, dass …"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コース", "g": "Menü (mehrere Gänge)", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Meine Mutter kann kein Fleisch essen; gibt es ein Menü nur mit Gemüse?"
+    },
+    {
+      "tokens": [
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "servieren", "j": 5, "gr": "g2"},
+        {"t": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wir würden uns freuen, wenn Sie nach dem Essen einen kleinen Kuchen servieren könnten."
+    },
+    {
+      "tokens": [
+        {"t": "おへんじ", "g": "Antwort"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まっています", "b": "まつ", "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "サラ", "g": "Sara (Name)"},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜られない（可能）",
+      "j": 4,
+      "de": "Potenzialform, verneint: nicht … können.",
+      "ex": "わたしは{魚|さかな}が{食|た}べられません。",
+      "exDe": "Ich kann keinen Fisch essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただけると",
+      "j": 3,
+      "de": "Verb (て-Form) + いただけるとうれしい: sehr höfliche Bitte.",
+      "ex": "{教|おし}えていただけるとうれしいです。",
+      "exDe": "Ich würde mich freuen, wenn Sie es mir erklären."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "何人で、いつ行きたいですか。",
+      "qDe": "Wie viele Personen und wann?",
+      "options": ["六人で、土曜日の昼", "四人で、土曜日の夜", "二人で、日曜日の夜", "四人で、金曜日の朝"],
+      "answer": 1,
+      "explain": "Satz 2: vier Personen am Samstagabend.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Sechs ist die Uhrzeit, nicht die Anzahl.",
+          "ja": "六は時間です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: vier Personen am Samstagabend.",
+          "ja": "土曜日の夜に四人です。",
+          "stellen": [[1, "四人で予約"]]
+        },
+        {
+          "de": "Weder zwei noch Sonntag.",
+          "ja": "日曜日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Tag und Zeit stimmen nicht.",
+          "ja": "金曜日の朝ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母のために聞いていることは何ですか。",
+      "qDe": "Was wird für die Mutter erfragt?",
+      "options": ["にわの近くにすわれるか", "ケーキを持って行けるか", "肉を使わない食事があるか", "車を止める{場所|ばしょ}があるか"],
+      "answer": 2,
+      "explain": "Satz 5: ein rein pflanzliches Menü.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Der Platzwunsch gilt nicht der Mutter allein.",
+          "ja": "せきは別のおねがいです。",
+          "stellen": []
+        },
+        {
+          "de": "Mitbringen wird nicht gefragt.",
+          "ja": "持って行くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ein rein pflanzliches Menü.",
+          "ja": "やさいだけのコースを聞いています。",
+          "stellen": [[4, "やさいだけのコース"]]
+        },
+        {
+          "de": "Parken kommt nicht vor.",
+          "ja": "車の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ケーキはいつ出してほしいですか。",
+      "qDe": "Wann soll der Kuchen kommen?",
+      "options": ["ごはんを食べ終わってから", "店に着いてすぐのとき", "食事が始まる少し前", "帰るときにレジの前で"],
+      "answer": 0,
+      "explain": "Satz 6: nach dem Essen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: nach dem Essen.",
+          "ja": "食事のあとです。",
+          "stellen": [[5, "食事のあとで"]]
+        },
+        {
+          "de": "Nicht zu Beginn.",
+          "ja": "はじめではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nicht vor dem Essen.",
+          "ja": "前ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nicht beim Gehen.",
+          "ja": "帰る時ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「家族」の読み方はどれですか。",
+      "qDe": "Wie liest man 家族?",
+      "options": ["かてい", "かない", "みんぞく", "かぞく"],
+      "answer": 3,
+      "explain": "家族 liest man かぞく.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "かてい schreibt man 家庭.",
+          "ja": "かていは家庭です。",
+          "stellen": []
+        },
+        {
+          "de": "かない schreibt man 家内.",
+          "ja": "かないは家内です。",
+          "stellen": []
+        },
+        {
+          "de": "みんぞく schreibt man 民族.",
+          "ja": "みんぞくは民族です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 家族 liest man かぞく.",
+          "ja": "家族（かぞく）です。",
+          "stellen": [[2, "家族"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

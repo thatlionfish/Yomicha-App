@@ -1,0 +1,48 @@
+{
+ "titel": "Topi baru",
+ "woerter": {
+  "neu": "baru",
+  "Mütze": "topi",
+  "Kaufhaus": "toserba",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Objekt)": "(objek)",
+  "kaufen": "membeli",
+  "Farbe": "warna",
+  "(Thema)": "(topik)",
+  "Blau": "biru",
+  "ist": "adalah",
+  "leicht": "ringan",
+  "sehr": "sangat",
+  "gut": "enak, harum",
+  "morgen": "besok",
+  "(Zugehörigkeit)": "(dari)",
+  "Picknick": "piknik",
+  "aufsetzen": "memakai (di kepala)"
+ },
+ "fragen": [
+  {
+   "frage": "Topinya warna apa?",
+   "erklaerung": "Kalimat 2: biru.",
+   "gruende": [
+    "Benar: biru.",
+    "Bukan merah.",
+    "Bukan putih.",
+    "Bukan hitam."
+   ]
+  },
+  {
+   "frage": "Kapan akan dipakai?",
+   "erklaerung": "Kalimat 4: besok saat piknik.",
+   "gruende": [
+    "Bukan malam ini.",
+    "Bukan tahun depan.",
+    "Benar: besok saat piknik.",
+    "Bukan kemarin."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "Warnanya biru.",
+  "3": "Saya akan memakainya di piknik besok."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "titel": "New shoes",
+ "woerter": {
+  "neu": "new",
+  "Schuhe": "shoes",
+  "Samstag": "Saturday",
+  "(meine) Mutter": "(my) mother",
+  "Kaufhaus": "department store",
+  "gehen, fahren": "to go",
+  "ich": "I",
+  "alt (Dinge)": "old (things)",
+  "werden": "to become",
+  "Anfang, zuerst": "beginning, first",
+  "rot": "red",
+  "(Schuhe) anziehen": "to put on (shoes)",
+  "ausprobieren (〜てみる)": "to try (〜てみる)",
+  "niedlich, hübsch": "cute, pretty",
+  "ein wenig": "a little",
+  "klein": "small",
+  "als Nächstes": "next",
+  "weiß": "white",
+  "Turnschuhe": "sneakers",
+  "Größe": "size",
+  "genau": "just, exactly",
+  "gut": "well",
+  "Preis": "price",
+  "billig, günstig": "cheap",
+  "weil": "because",
+  "das, diese": "that, those",
+  "kaufen": "to buy",
+  "morgen": "tomorrow",
+  "Schule": "school"
+ },
+ "fragen": [
+  {
+   "frage": "Why did they go to the department store?",
+   "erklaerung": "Sentence 2: わたしのくつがふるくなったからです – the old shoes were no longer new.",
+   "gruende": [
+    "Nothing is said about a birthday.",
+    "No bag appears; the story is about shoes.",
+    "“The current shoes are not new” says the same as くつがふるくなった.",
+    "White is the colour of the new sneakers, not of any clothing."
+   ]
+  },
+  {
+   "frage": "Why were the red shoes not bought?",
+   "erklaerung": "Sentence 4: すこし小さかったです – the size was wrong.",
+   "gruende": [
+    "The text says nothing about the price of the red shoes.",
+    "すこし小さかった means the size did not fit.",
+    "“I” thought the red shoes were cute (かわいかった).",
+    "Nowhere does the mother forbid anything."
+   ]
+  },
+  {
+   "frage": "What kind of shoes were bought?",
+   "erklaerung": "Sentences 5 and 6: the white sneakers, which were cheap.",
+   "gruende": [
+    "The red shoes were cute but too small.",
+    "Only half right: white is correct, but they were cheap, not expensive.",
+    "No black shoes appear.",
+    "White (白いスニーカー) and cheap (やすかった) – “not expensive” says the same."
+   ]
+  },
+  {
+   "frage": "How do you read 学校?",
+   "erklaerung": "学校 is read がっこう (school).",
+   "gruende": [
+    "がく and こう merge into がっこう with a small っ.",
+    "学校 is read がっこう.",
+    "The long う at the end is missing.",
+    "The first sound is voiced: が, not か."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Gives the reason for the previous statement (“because …”).",
+   "beispiel": "I’m going to bed early, because there is a test tomorrow."
+  },
+  "g2": {
+   "bedeutung": "て-form + みる: try doing something.",
+   "beispiel": "I’ll try this dish."
+  },
+  "g3": {
+   "bedeutung": "Reason + ので: “because …, so …” (polite and factual).",
+   "beispiel": "It’s raining, so I’m staying home."
+  }
+ },
+ "saetze": {
+  "1": "It was because my shoes had gotten old.",
+  "3": "They were cute, but a little small.",
+  "4": "Next I tried on white sneakers.",
+  "5": "The size was just right and they were cheap, so I bought them.",
+  "6": "From tomorrow I'll go to school in my new shoes."
+ }
+}

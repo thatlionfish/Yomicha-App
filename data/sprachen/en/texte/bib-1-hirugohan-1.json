@@ -1,0 +1,103 @@
+{
+ "titel": "Lunch break",
+ "woerter": {
+  "Mittagspause": "lunch break",
+  "(Zugehörigkeit)": "(of)",
+  "Zeit": "time",
+  "Schule": "school",
+  "(Thema)": "(topic)",
+  "halb eins": "half past twelve",
+  "aus": "from",
+  "ist": "is",
+  "ich": "I",
+  "oft; gut": "often; well",
+  "Freund, Freundin": "friend",
+  "und": "and",
+  "draußen": "outside",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "essen": "to eat",
+  "Bank": "bench",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich setzen": "to sit",
+  "Sandwich": "sandwich",
+  "(Partikel: und)": "(particle: and)",
+  "Reisbällchen (Onigiri)": "rice ball (onigiri)",
+  "(Objekt)": "(object)",
+  "danach": "after",
+  "ein wenig": "a little",
+  "Buch": "book",
+  "lesen": "to read",
+  "Wetter": "weather",
+  "(Subjekt)": "(subject)",
+  "schlecht": "bad",
+  "Tag": "day",
+  "Klassenzimmer": "classroom",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "Nachmittag": "p.m.",
+  "Unterricht": "class",
+  "ein Uhr": "one o'clock",
+  "halb": "half",
+  "sprechen": "to speak",
+  "auch": "also",
+  "sehr": "very",
+  "schön": "fun"
+ },
+ "fragen": [
+  {
+   "frage": "When does the break start?",
+   "erklaerung": "Sentence 1: from 12:30.",
+   "gruende": [
+    "Correct: from 12:30.",
+    "It is half past.",
+    "Class starts at 1:30.",
+    "Not 11:30."
+   ]
+  },
+  {
+   "frage": "What happens after eating?",
+   "erklaerung": "Sentence 4: some reading.",
+   "gruende": [
+    "No walk.",
+    "No cleaning.",
+    "Correct: some reading.",
+    "No games."
+   ]
+  },
+  {
+   "frage": "Where on bad weather days?",
+   "erklaerung": "Sentence 5: in the classroom.",
+   "gruende": [
+    "The bench is outside.",
+    "Correct: in the classroom.",
+    "No library.",
+    "They do not go home."
+   ]
+  },
+  {
+   "frage": "How is 外 read?",
+   "erklaerung": "外 is read そと.",
+   "gruende": [
+    "なか is written 中.",
+    "うえ is written 上.",
+    "まえ is written 前.",
+    "Correct: 外 is read そと."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + 後(で): after …ing",
+   "beispiel": "After eating, I take a walk."
+  },
+  "g2": {
+   "bedeutung": "Verb + の: turns a clause into a noun",
+   "beispiel": "Singing is fun."
+  }
+ },
+ "saetze": {
+  "0": "Lunch break at school starts at half past twelve.",
+  "1": "I often eat outside with friends.",
+  "3": "After eating, I read a little.",
+  "4": "On days with bad weather, I stay in the classroom."
+ }
+}

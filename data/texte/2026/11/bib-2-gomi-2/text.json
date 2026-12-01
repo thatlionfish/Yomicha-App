@@ -1,0 +1,314 @@
+{
+  "id": "bib-2-gomi-2",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Hinweise zum Müll",
+  "title": [
+    {"t": "ごみ", "g": "Müll", "j": 4},
+    {"t": "の"},
+    {"t": "出し方", "r": "だしかた", "ruby": [["出", "だ"], ["し", ""], ["方", "かた"]], "g": "Art, etwas hinauszustellen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "アパート", "g": "Wohnhaus, Mietshaus", "j": 5},
+        {"t": "の"},
+        {"t": "みなさん", "g": "alle (höflich)", "j": 5},
+        {"t": "へ"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "の"},
+        {"t": "出し方", "r": "だしかた", "ruby": [["出", "だ"], ["し", ""], ["方", "かた"]], "g": "Art, etwas hinauszustellen"},
+        {"t": "に", "gr": "g1"},
+        {"t": "ついて", "b": "つく", "g": "über, zu", "j": 5, "gr": "g1"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の"},
+        {"t": "一日", "r": "ついたち", "say": "ついたち", "g": "der Erste (des Monats)", "j": 5},
+        {"t": "から", "g": "weil"},
+        {"t": "、"},
+        {"t": "プラスチック", "g": "Plastik", "j": 3},
+        {"t": "の"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "を"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen", "j": 5},
+        {"t": "曜日", "r": "ようび", "g": "Wochentag", "j": 3},
+        {"t": "が"},
+        {"t": "かわります", "b": "かわる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今まで", "r": "いままで", "ruby": [["今", "いま"], ["まで", ""]], "g": "bisher"},
+        {"t": "は"},
+        {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "は"},
+        {"t": "金曜日", "r": "きんようび", "say": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "に"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bisher war es Dienstag, ab jetzt ist es Freitag."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "八時半", "r": "はちじはん", "g": "halb neun"},
+        {"t": "まで", "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Inneres", "j": 5},
+        {"t": "が"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "ふくろ", "g": "Beutel, Tüte", "j": 3},
+        {"t": "に"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "hinausstellen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte stellen Sie ihn bis halb neun morgens in einem durchsichtigen Beutel hinaus."
+    },
+    {
+      "tokens": [
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "の"},
+        {"t": "夜", "r": "よる", "g": "Nacht, Abend", "j": 5},
+        {"t": "に"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が"},
+        {"t": "ふくろ", "g": "Beutel, Tüte", "j": 3},
+        {"t": "を"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache; 〜ことがある = manchmal", "j": 4, "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "あります", "b": "ある", "g": "es gibt; vorkommen", "j": 5, "gr": "g3"},
+        {"t": "から", "g": "weil"},
+        {"t": "、"},
+        {"t": "やめて", "b": "やめる", "g": "lassen, aufhören", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bitte stellen Sie nichts am Vorabend hinaus, weil Vögel sonst die Beutel öffnen können."
+    },
+    {
+      "tokens": [
+        {"t": "よごれた", "b": "よごれる", "g": "schmutzig werden", "j": 4},
+        {"t": "物", "r": "もの", "g": "Ding", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "で"},
+        {"t": "あらった", "b": "あらう", "g": "waschen", "j": 5},
+        {"t": "あと", "g": "nachdem", "j": 5},
+        {"t": "で"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Verschmutzte Dinge bitte erst mit Wasser abspülen, bevor Sie sie hineintun."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことがある = manchmal", "j": 4},
+        {"t": "が"},
+        {"t": "あれば", "b": "ある", "g": "es gibt; vorkommen", "j": 5},
+        {"t": "、"},
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "に"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "大家", "r": "おおや", "say": "おおや", "g": "Vermieterin, Vermieter", "j": 3},
+        {"t": "の"},
+        {"t": "山下", "r": "やました", "g": "Yamashita (Familienname)"},
+        {"t": "に"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei Fragen wenden Sie sich bitte an den Vermieter Yamashita, der im Nebenhaus wohnt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜について",
+      "j": 4,
+      "de": "Nomen + について: „über …, zu …“.",
+      "ex": "{日本|にほん}の{文化|ぶんか}について{話|はな}します。",
+      "exDe": "Ich spreche über die japanische Kultur."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜までに",
+      "j": 4,
+      "de": "Zeitpunkt + までに: spätestens bis dahin.",
+      "ex": "{五時|ごじ}までに{帰|かえ}ってください。",
+      "exDe": "Komm bitte bis spätestens fünf zurück."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことがある",
+      "j": 4,
+      "de": "Wörterbuchform + ことがある: „es kommt vor, dass …“.",
+      "ex": "{冬|ふゆ}は{電車|でんしゃ}が{止|と}まることがあります。",
+      "exDe": "Im Winter kommt es vor, dass der Zug stehen bleibt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "来月から、プラスチックのごみはいつ出しますか。",
+      "qDe": "Wann stellt man ab nächstem Monat den Plastikmüll hinaus?",
+      "options": ["火曜日の朝", "木曜日の夜", "金曜日の朝", "金曜日の夜"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: neuer Tag Freitag, morgens bis halb neun.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Dienstag galt bisher.",
+          "ja": "火曜日は今までの日です。",
+          "stellen": [[2, "今までは火曜日"]]
+        },
+        {
+          "de": "Donnerstagabend wäre der Vorabend – das soll man gerade nicht.",
+          "ja": "前の夜に出してはいけません。",
+          "stellen": [[4, "前の日の夜に出すと"]]
+        },
+        {
+          "de": "Neuer Tag ist Freitag, hinausgestellt wird morgens.",
+          "ja": "金曜日の朝に出します。",
+          "stellen": [[2, "これからは金曜日になります"]]
+        },
+        {
+          "de": "Bis halb neun morgens muss der Müll draußen sein, abends ist zu spät.",
+          "ja": "朝八時半までです。",
+          "stellen": [[3, "朝八時半までに"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "前の日の夜にごみを出してはいけないのは、どうしてですか。",
+      "qDe": "Warum soll man den Müll nicht am Vorabend hinausstellen?",
+      "options": ["鳥にふくろをやぶられるかもしれないから", "夜は大家がねているから", "雨でごみがぬれるから", "夜は道がくらくてあぶないから"],
+      "answer": 0,
+      "explain": "Satz 5: Vögel öffnen manchmal die Beutel.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "ふくろをやぶられるかもしれない umschreibt 鳥がふくろを開けることがあります.",
+          "ja": "鳥がふくろを開けることがあるからです。",
+          "stellen": [[4, "鳥がふくろを開けることがありますから"]]
+        },
+        {
+          "de": "Ob jemand schläft, wird nicht erwähnt.",
+          "ja": "大家のことはりゆうではありません。",
+          "stellen": [[6, "大家の山下"]]
+        },
+        {
+          "de": "Von Regen steht nichts im Text.",
+          "ja": "雨のことは書いてありません。",
+          "stellen": [[4, "前の日の夜"]]
+        },
+        {
+          "de": "Dunkle Wege werden nicht erwähnt.",
+          "ja": "道のことは書いてありません。",
+          "stellen": [[4, "夜に出すと"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "よごれた物は、どうしますか。",
+      "qDe": "Was macht man mit schmutzigen Dingen?",
+      "options": ["別のふくろに入れて出す", "そのまま火曜日に出す", "大家の家へ持って行く", "きれいにしてからふくろに入れる"],
+      "answer": 3,
+      "explain": "Satz 6: erst mit Wasser waschen, dann in den Beutel.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ein eigener Beutel wird nicht verlangt.",
+          "ja": "別のふくろとは書いてありません。",
+          "stellen": [[3, "ふくろに入れて"]]
+        },
+        {
+          "de": "Dienstag gilt nicht mehr, und ungewaschen soll nichts hinein.",
+          "ja": "あらわないといけません。",
+          "stellen": [[5, "水であらったあとで"]]
+        },
+        {
+          "de": "Zum Vermieter geht man nur mit Fragen.",
+          "ja": "大家には、{分|わ}からないことを聞きます。",
+          "stellen": [[6, "分からないことがあれば"]]
+        },
+        {
+          "de": "きれいにしてから umschreibt 水であらったあとで.",
+          "ja": "水であらったあとで入れます。",
+          "stellen": [[5, "水であらったあとで入れてください"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「八時半までに」と同じ意味はどれですか。",
+      "qDe": "Was bedeutet „八時半までに“?",
+      "options": ["八時半より後で", "八時半か、それより早く", "八時半ちょうどにだけ", "八時半からずっと"],
+      "answer": 1,
+      "explain": "までに = spätestens zu dieser Zeit.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Nach halb neun ist zu spät.",
+          "ja": "後ではおそいです。",
+          "stellen": [[3, "までに"]]
+        },
+        {
+          "de": "までに: zu diesem Zeitpunkt oder früher.",
+          "ja": "八時半より前でもいいです。",
+          "stellen": [[3, "八時半までに"]]
+        },
+        {
+          "de": "Man darf auch früher kommen.",
+          "ja": "ちょうどでなくてもいいです。",
+          "stellen": [[3, "八時半までに"]]
+        },
+        {
+          "de": "„Ab halb neun“ wäre 八時半から.",
+          "ja": "「から」とはちがいます。",
+          "stellen": [[3, "までに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

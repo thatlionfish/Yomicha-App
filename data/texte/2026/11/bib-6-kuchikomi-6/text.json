@@ -1,0 +1,431 @@
+{
+  "id": "bib-6-kuchikomi-6",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Sterne richtig lesen",
+  "title": [
+    {"t": "星", "r": "ほし", "g": "Stern", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "読み解く", "r": "よみとく", "ruby": [["読", "よ"], ["み", ""], ["解", "と"], ["く", ""]], "g": "deuten"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ネット", "g": "Netz"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "星", "r": "ほし", "g": "Stern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感想", "r": "かんそう", "g": "Eindruck", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "参考", "r": "さんこう", "g": "Anhaltspunkt", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Beim Online-Einkauf richten sich viele nach Sternen und Nutzerstimmen."
+    },
+    {
+      "tokens": [
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "広告", "r": "こうこく", "g": "Werbung", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "信用", "r": "しんよう", "g": "Vertrauen", "j": 3},
+        {"t": "できるように", "b": "できる", "g": "können", "j": 5},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn die Stimmen derer, die etwas benutzt haben, wirken glaubwürdiger als Werbung des Ladens."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "平均", "r": "へいきん", "g": "Durchschnitt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "点数", "r": "てんすう", "g": "Punktzahl", "j": 2},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "やや", "g": "etwas", "j": 3},
+        {"t": "危険", "r": "きけん", "g": "gefährlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "言わざる", "r": "いわざる", "ruby": [["言", "い"], ["わざる", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "得ない", "r": "えない", "ruby": [["得", "え"], ["ない", ""]], "b": "得る", "g": "(ざるを得ない = müssen)", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Allein nach der Durchschnittsnote zu urteilen ist jedoch, muss man sagen, etwas riskant."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "感想", "r": "かんそう", "g": "Eindruck", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "非常に", "r": "ひじょうに", "ruby": [["非常", "ひじょう"], ["に", ""]], "b": "非常", "g": "äußerst", "j": 3},
+        {"t": "満足", "r": "まんぞく", "g": "Zufriedenheit", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "、"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "不満", "r": "ふまん", "g": "Unzufriedenheit, Klage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持った", "r": "もった", "ruby": [["持", "も"], ["った", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かたよりがちだ", "b": "かたよる", "g": "oft einseitig", "bg": "einseitig sein"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bewertungen schreiben tendenziell vor allem sehr Zufriedene oder stark Unzufriedene."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "件数", "r": "けんすう", "g": "Anzahl der Fälle"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なければ", "r": "すくなければ", "ruby": [["少", "すく"], ["なければ", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "、"},
+        {"t": "数人", "r": "すうにん", "g": "einige Personen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "点数", "r": "てんすう", "g": "Punktzahl", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "上下", "r": "じょうげ", "g": "steigen und fallen", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Außerdem schwankt die Note bei wenigen Einträgen schon durch einige Meinungen stark."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "値引き", "r": "ねびき", "ruby": [["値引", "ねび"], ["き", ""]], "g": "Preisnachlass", "j": 1},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "サービス", "g": "Service, Zugabe", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "引き換え", "r": "ひきかえ", "ruby": [["引", "ひ"], ["き", ""], ["換", "か"], ["え", ""]], "g": "Gegenleistung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求める", "r": "もとめる", "ruby": [["求", "もと"], ["める", ""]], "g": "verlangen, bitten um", "j": 3},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Manche Läden sollen sogar im Tausch gegen Rabatte und Ähnliches gute Noten verlangen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "注目", "r": "ちゅうもく", "g": "Beachtung", "j": 3},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "点数", "r": "てんすう", "g": "Punktzahl", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "高さ", "r": "たかさ", "ruby": [["高", "たか"], ["さ", ""]], "g": "Höhe"},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "書かれている", "r": "かかれている", "ruby": [["書", "か"], ["かれている", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "文章", "r": "ぶんしょう", "g": "Text", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中身", "r": "なかみ", "g": "Inhalt", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Beachtenswert ist daher weniger die Höhe der Note als der Inhalt der Texte."
+    },
+    {
+      "tokens": [
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "具体的", "r": "ぐたいてき", "g": "konkret"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書かれていれば", "r": "かかれていれば", "ruby": [["書", "か"], ["かれていれば", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "当てはまる", "r": "あてはまる", "ruby": [["当", "あ"], ["てはまる", ""]], "g": "zutreffen", "j": 2},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Steht konkret da, wofür man etwas benutzt hat und womit man Probleme hatte, kann man überlegen, ob es auf den eigenen Fall zutrifft."
+    },
+    {
+      "tokens": [
+        {"t": "他人", "r": "たにん", "g": "andere Menschen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あくまで", "g": "letztlich nur", "j": 2, "gr": "g2"},
+        {"t": "手がかり", "r": "てがかり", "ruby": [["手", "て"], ["がかり", ""]], "g": "Anhaltspunkt", "j": 1},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "結論", "r": "けつろん", "g": "Ergebnis, Schlussfolgerung", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Fremde Urteile sind nur Anhaltspunkte, keine Schlussfolgerung."
+    },
+    {
+      "tokens": [
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はっきり", "g": "deutlich", "j": 4},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Am Ende braucht es Klarheit darüber, was einem selbst wichtig ist."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ざるを得ない",
+      "j": 2,
+      "de": "„man muss wohl / kommt nicht umhin“.",
+      "ex": "{認|みと}めざるを{得|え}ない。",
+      "exDe": "Man muss es wohl anerkennen."
+    },
+    {
+      "id": "g2",
+      "pattern": "あくまで",
+      "j": 2,
+      "de": "„letztlich nur, durchaus“.",
+      "ex": "これはあくまで{私|わたし}の{意見|いけん}です。",
+      "exDe": "Das ist nur meine persönliche Meinung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "利用者の感想が参考にされやすいのは、なぜか。",
+      "qDe": "Warum vertraut man Bewertungen?",
+      "options": ["店が内容を一つ一つ確認して、{保証|ほしょう}しているから。", "広告に比べて、本当のことが書かれている気がするから。", "点数の高い品物は、必ず値段が安いから。", "感想を読むと、割引の券がもらえるから。"],
+      "answer": 1,
+      "explain": "Satz 2: Sie wirken glaubwürdiger als Werbung.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Eine Garantie des Ladens kommt nicht vor.",
+          "ja": "店の{保証|ほしょう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: glaubwürdiger als die Werbung des Ladens.",
+          "ja": "{宣伝|せんでん}よりも信じやすいからです。",
+          "stellen": [[1, "広告よりも信用できる"]]
+        },
+        {
+          "de": "Über Preise sagt der Text hier nichts.",
+          "ja": "値段の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gutscheine fürs Lesen gibt es nicht.",
+          "ja": "券の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "平均の点数だけで判断するのが危険な理由として、述べられていないものはどれか。",
+      "qDe": "Welcher Grund wird NICHT genannt?",
+      "options": ["感想を書く人が、{極端|きょくたん}な気持ちの人に傾きやすいから。", "{投稿|とうこう}が少ないと、わずかな意見で数字が動くから。", "得をさせる代わりに、よい点を頼む店があるから。", "点数の計算のしかたが、国の決まりで定められているから。"],
+      "answer": 3,
+      "explain": "Sätze 4 bis 6 nennen Extreme, wenige Stimmen und Rabattgeschäfte.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Das Ungleichgewicht der Schreibenden wird genannt.",
+          "ja": "満足か不満の強い人が多いのです。",
+          "stellen": [[3, "かたよりがち"]]
+        },
+        {
+          "de": "Die Wirkung weniger Stimmen wird genannt.",
+          "ja": "件数が少ないと点が変わります。",
+          "stellen": [[4, "件数が少なければ"]]
+        },
+        {
+          "de": "Gekaufte Bewertungen werden genannt.",
+          "ja": "値引きで{評価|ひょうか}を求める店があります。",
+          "stellen": [[5, "サービスと引き換えに"]]
+        },
+        {
+          "de": "Eine staatliche Berechnungsregel kommt nirgends vor.",
+          "ja": "国の決まりの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "点数よりも注目したいのは、どんな点か。",
+      "qDe": "Worauf soll man mehr achten?",
+      "options": ["書き手の使い方や困った点が、{自分|じぶん}に合うかどうか。", "感想を書いた日付が、どれほど新しいかということ。", "文章の長さが、決まった字数を超えているかどうか。", "書いた人の名前が、よく知られているかどうか。"],
+      "answer": 0,
+      "explain": "Satz 8: Zweck und konkrete Probleme.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt: konkrete Nutzung und Probleme mit der eigenen Lage vergleichen.",
+          "ja": "{自分|じぶん}の場合に合うかを考えることです。",
+          "stellen": [[7, "自分の場合に当てはまるか"]]
+        },
+        {
+          "de": "Das Datum wird nicht erwähnt.",
+          "ja": "日付の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Länge ist kein Kriterium im Text.",
+          "ja": "長さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bekanntheit spielt keine Rolle.",
+          "ja": "有名かどうかは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["ネットの感想は信用できないので、読まないほうがよい。", "星の数がいちばん多い品を選べば、失敗することはない。", "他人の声は参考にとどめ、{自分|じぶん}の{基準|きじゅん}を持つことが大切だ。", "買った人は、必ず感想を書いて協力するべきである。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: Bewertungen sind Hinweise; man braucht eigene Prioritäten.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Völlig verworfen werden Bewertungen nicht.",
+          "ja": "手がかりにはなります。",
+          "stellen": [[8, "手がかり"]]
+        },
+        {
+          "de": "Davor wird gerade gewarnt.",
+          "ja": "点数だけで決めるのは危険です。",
+          "stellen": [[2, "危険"]]
+        },
+        {
+          "de": "Das umschreibt: Hinweis nutzen und selbst gewichten.",
+          "ja": "{自分|じぶん}が何を大事にするかを決めることです。",
+          "stellen": [[9, "自分が何を大切にするのか"]]
+        },
+        {
+          "de": "Eine Pflicht zu schreiben wird nicht verlangt.",
+          "ja": "書くことは求めていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

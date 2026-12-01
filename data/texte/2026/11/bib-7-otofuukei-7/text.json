@@ -1,0 +1,465 @@
+{
+  "id": "bib-7-otofuukei-7",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Verschwindende Klanglandschaften",
+  "title": [
+    {"t": "消えて", "r": "きえて", "ruby": [["消", "き"], ["えて", ""]], "b": "消える", "g": "verschwinden", "j": 5},
+    {"t": "いく", "g": "(hin)gehen", "j": 2},
+    {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "風景", "r": "ふうけい", "g": "Landschaft, Anblick", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残そう", "r": "のこそう", "ruby": [["残", "のこ"], ["そう", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "運動", "r": "うんどう", "g": "Bewegung, Sport", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "各地", "r": "かくち", "g": "vielerorts", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残そう", "r": "のこそう", "ruby": [["残", "のこ"], ["そう", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あまり", "g": "nicht besonders", "j": 5},
+        {"t": "聞かれない", "r": "きかれない", "ruby": [["聞", "き"], ["かれない", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "思い出", "r": "おもいで", "ruby": [["思", "おも"], ["い", ""], ["出", "で"]], "g": "Erinnerung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "できている", "b": "できる", "g": "bestehen aus", "j": 5, "gr": "g1"},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch die Erinnerungen an eine Stadt bestehen nicht nur aus Sichtbarem."
+    },
+    {
+      "tokens": [
+        {"t": "とうふ売り", "r": "とうふうり", "ruby": [["とうふ", ""], ["売", "う"], ["り", ""]], "g": "Tofuverkäufer"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ラッパ", "g": "Horn, Trompete"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "はたおり", "g": "Weberei"},
+        {"t": "工場", "r": "こうじょう", "g": "Fabrik", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "、"},
+        {"t": "田んぼ", "r": "たんぼ", "ruby": [["田", "た"], ["んぼ", ""]], "g": "Reisfeld", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "いっせい", "g": "alle zugleich", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "鳴く", "r": "なく", "ruby": [["鳴", "な"], ["く", ""]], "g": "zirpen, rufen", "j": 5},
+        {"t": "かえる", "g": "heimgehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "なつかしく", "b": "なつかしい", "g": "wehmütig, nostalgisch", "j": 2},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "違って", "r": "ちがって", "ruby": [["違", "ちが"], ["って", ""]], "b": "違う", "g": "verschieden sein", "j": 5},
+        {"t": "、"},
+        {"t": "失われた", "r": "うしなわれた", "ruby": [["失", "うしな"], ["われた", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づきにくい", "r": "きづきにくい", "ruby": [["気", "き"], ["づきにくい", ""]], "g": "schwer zu bemerken"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Anders als bei Gebäuden merkt man bei solchen Klängen schwer, dass sie verloren gegangen sind."
+    },
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わり", "r": "かわり", "ruby": [["変", "か"], ["わり", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "、"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使われ方", "r": "つかわれかた", "ruby": [["使", "つか"], ["われ", ""], ["方", "かた"]], "g": "Art der Nutzung"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "聞こえなく", "r": "きこえなく", "ruby": [["聞", "き"], ["こえなく", ""]], "b": "聞こえる", "g": "klingen", "j": 4},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ändern sich Arbeitsweisen und Landnutzung, hört man sie unversehens nicht mehr."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残したい", "r": "のこしたい", "ruby": [["残", "のこ"], ["したい", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たずね", "b": "たずねる", "g": "fragen", "j": 4},
+        {"t": "、"},
+        {"t": "録音", "r": "ろくおん", "g": "Aufnahme", "j": 2},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行っている", "r": "おこなっている", "ruby": [["行", "おこな"], ["っている", ""]], "b": "行う", "g": "durchführen, tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine Forschungsgruppe fragt Anwohner nach Klängen, die sie bewahren möchten, nimmt sie auf und fasst sie in einer Karte zusammen."
+    },
+    {
+      "tokens": [
+        {"t": "集まった", "r": "あつまった", "ruby": [["集", "あつ"], ["まった", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "珍しい", "r": "めずらしい", "ruby": [["珍", "めずら"], ["しい", ""]], "g": "selten", "j": 4},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "寺", "r": "てら", "g": "Tempel", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かね", "g": "Glocke", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "商店", "r": "しょうてん", "g": "Handelsgeschäft", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "シャッター", "g": "Rollladen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "ありふれた", "b": "ありふれる", "g": "alltäglich sein", "j": 1},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Unter dem Gesammelten sollen alltägliche Klänge wie die morgendliche Tempelglocke oder das Hochziehen der Ladenrollläden häufiger gewesen sein als seltene."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "うるさい", "g": "laut, störend", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Andererseits kann ein Klang, der dem einen wichtig ist, dem anderen lärmend vorkommen."
+    },
+    {
+      "tokens": [
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "保つ", "r": "たもつ", "ruby": [["保", "たも"], ["つ", ""]], "g": "erhalten wollen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "し", "g": "tun, machen"},
+        {"t": "、"},
+        {"t": "望ましい", "r": "のぞましい", "ruby": [["望", "のぞ"], ["ましい", ""]], "g": "wünschenswert", "j": 1, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "gr": "g2", "bg": "begrenzen"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Man kann nicht alles unverändert erhalten, und es wäre auch nicht unbedingt wünschenswert."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "囲まれて", "r": "かこまれて", "ruby": [["囲", "かこ"], ["まれて", ""]], "b": "囲む", "g": "sich versammeln um", "j": 3},
+        {"t": "暮らしたい", "r": "くらしたい", "ruby": [["暮", "く"], ["らしたい", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話し合う", "r": "はなしあう", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["う", ""]], "g": "sich beraten", "j": 3},
+        {"t": "過程", "r": "かてい", "g": "Prozess", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "将来", "r": "しょうらい", "g": "Zukunft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Trotzdem bietet das Gespräch darüber, von welchen Klängen umgeben man leben möchte, Gelegenheit, über die Zukunft der Stadt nachzudenken."
+    },
+    {
+      "tokens": [
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すます", "g": "(耳をすます = lauschen)", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "改めて", "r": "あらためて", "ruby": [["改", "あらた"], ["めて", ""]], "g": "noch einmal gesondert", "j": 2},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Genau hinzuhören heißt nichts anderes, als den eigenen Wohnort neu kennenzulernen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけではない",
+      "j": 2,
+      "de": "„nicht (unbedingt)“.",
+      "ex": "{嫌|きら}っているわけではない。",
+      "exDe": "Es ist nicht so, dass ich es ablehne."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜とも限らない",
+      "j": 3,
+      "de": "„muss auch nicht …“.",
+      "ex": "{正|ただ}しいとも{限|かぎ}らない。",
+      "exDe": "Es muss auch nicht richtig sein."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "音の風景が建物と違う点として、述べられているのはどれか。",
+      "qDe": "Worin unterscheiden sich Klänge von Gebäuden?",
+      "options": ["作り直すのに、非常に多くの費用がかかる。", "なくなっても、そのことが意識されにくい。", "古いものほど、住民に{嫌|きら}われやすい。", "地図の上に、まったく示すことができない。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: Ihr Verlust fällt kaum auf.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Kosten werden nicht verglichen.",
+          "ja": "費用の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das unbemerkte Verschwinden.",
+          "ja": "失われたことに気づきにくいのです。",
+          "stellen": [[3, "気づきにくい"]]
+        },
+        {
+          "de": "Eine Abneigung wird nicht behauptet.",
+          "ja": "{嫌|きら}われる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade eine Karte wird erstellt.",
+          "ja": "地図にまとめています。",
+          "stellen": [[5, "地図にまとめる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "住民が残したいとあげた音には、どんな{特徴|とくちょう}があったか。",
+      "qDe": "Welche Klänge nannten die Anwohner vor allem?",
+      "options": ["ほかの町にはない、非常に珍しい音が中心だった。", "工場の機械の音は、一つも選ばれなかった。", "日常の中で何度も耳にする、{身近|みじか}な音が多かった。", "録音するのが難しい、小さな虫の声だけだった。"],
+      "answer": 2,
+      "explain": "Satz 7: eher alltägliche als seltene.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Gerade Seltenes überwog nicht.",
+          "ja": "珍しい音は少なかったのです。",
+          "stellen": [[6, "珍しい音よりも"]]
+        },
+        {
+          "de": "Darüber wird nichts gesagt.",
+          "ja": "工場の音の{結果|けっか}は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die gewöhnlichen Alltagsklänge.",
+          "ja": "ありふれた音が多かったのです。",
+          "stellen": [[6, "ありふれたものが多かった"]]
+        },
+        {
+          "de": "Insekten sind nicht das Ergebnis.",
+          "ja": "虫の声だけではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "音を残すことの難しさとして、筆者があげているのはどれか。",
+      "qDe": "Welche Schwierigkeit nennt der Verfasser?",
+      "options": ["同じ音でも、人によって受け止め方が{分|わ}かれること。", "録音の機械が、高くて使えないこと。", "住民が、音の話にまったく関心を持たないこと。", "法律で、録音が禁じられていること。"],
+      "answer": 0,
+      "explain": "Satz 8: Was einem lieb ist, ist anderen Lärm.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das umschreibt: lieb für die einen, störend für andere.",
+          "ja": "大切な人もいれば、うるさい人もいます。",
+          "stellen": [[7, "別の人にはうるさい音に感じられる"]]
+        },
+        {
+          "de": "Geräte werden nicht als Problem genannt.",
+          "ja": "機械の値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Interesse ist vorhanden.",
+          "ja": "住民は音をあげています。",
+          "stellen": [[5, "住民に残したい音をたずね"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["昔の音は、すべてそのまま{保存|ほぞん}しなければならない。", "音は景色より{価値|かち}が低いので、調べる必要はない。", "うるさいと感じる人がいる音は、記録から消すべきだ。", "音について考えることは、地域を見つめ直すことにつながる。"],
+      "answer": 3,
+      "explain": "Sätze 10 und 11: Das Gespräch über Klänge hilft, den Ort zu verstehen.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Alles zu bewahren hält der Text weder für möglich noch nötig.",
+          "ja": "全部は{保|たも}てないと言っています。",
+          "stellen": [[8, "すべてをそのまま保つことはできない"]]
+        },
+        {
+          "de": "Der Wert von Klängen wird betont.",
+          "ja": "音も町の思い出です。",
+          "stellen": [[1, "目に見えるものだけでできているわけではない"]]
+        },
+        {
+          "de": "Löschen wird nicht vorgeschlagen.",
+          "ja": "消すとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das neue Kennenlernen des Wohnorts.",
+          "ja": "音を聞くことは町を知ることです。",
+          "stellen": [[10, "改めて知る"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,388 @@
+{
+  "id": "bib-6-soubetsu-6",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 6,
+  "titleDe": "Mail: Einladung zur Abschiedsfeier",
+  "title": [
+    {"t": "送別会", "r": "そうべつかい", "g": "Abschiedsfeier"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ご案内", "r": "ごあんない", "ruby": [["ご", ""], ["案内", "あんない"]], "g": "Führung (bescheiden)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "営業部", "r": "えいぎょうぶ", "g": "Vertriebsabteilung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "、"},
+        {"t": "お疲れさま", "r": "おつかれさま", "ruby": [["お", ""], ["疲", "つか"], ["れさま", ""]], "g": "Gruß unter Kollegen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"},
+        {"t": "総務課", "r": "そうむか", "g": "Verwaltungsabteilung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "石川", "r": "いしかわ", "g": "Ishikawa (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3},
+        {"t": "、"},
+        {"t": "田中", "r": "たなか", "g": "Tanaka (Name)"},
+        {"t": "課長", "r": "かちょう", "g": "Abteilungsleiter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "三月末", "r": "さんがつまつ", "g": "Ende März", "gr": "g1"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen", "j": 5, "gr": "g1"},
+        {"t": "退職", "r": "たいしょく", "g": "Ausscheiden", "j": 1},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Abteilungsleiter Tanaka wird Ende März aus dem Unternehmen ausscheiden."
+    },
+    {
+      "tokens": [
+        {"t": "二十年", "r": "にじゅうねん", "g": "zwanzig Jahre", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "わたり", "b": "わたる", "g": "(にわたり = über)", "j": 5, "gr": "g2"},
+        {"t": "部", "r": "ぶ", "g": "Teil", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支えて", "r": "ささえて", "ruby": [["支", "ささ"], ["えて", ""]], "b": "支える", "g": "stützen", "j": 3},
+        {"t": "こられた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Herr/Frau Tanaka"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "下記", "r": "かき", "g": "unten genannt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "ささやかな", "b": "ささやか", "g": "bescheiden"},
+        {"t": "送別会", "r": "そうべつかい", "g": "Abschiedsfeier"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Um Tanaka, der die Abteilung zwanzig Jahre lang getragen hat, unseren Dank zu zeigen, veranstalten wir wie folgt eine kleine Abschiedsfeier."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "二十六日", "r": "にじゅうろくにち", "g": "der 26."},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "「"},
+        {"t": "かざみ", "g": "(かざみどり = Wetterhahn)"},
+        {"t": "どり", "g": "(かざみどり = Wetterhahn)"},
+        {"t": "」"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie beginnt am Freitag, dem 26. März, um 19 Uhr im Restaurant „Kazamidori“ vor dem Bahnhof."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "会費", "r": "かいひ", "g": "Teilnahmebeitrag"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五千円", "r": "ごせんえん", "g": "5000 Yen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "お手数", "r": "おてすう", "ruby": [["お", ""], ["手数", "てすう"]], "g": "Ihre Mühe"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "にて", "g": "mit, per (förmlich)"},
+        {"t": "お支払い", "r": "おしはらい", "ruby": [["お", ""], ["支払", "しはら"], ["い", ""]], "g": "Zahlung (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Beitrag beträgt 5000 Yen; zahlen Sie ihn bitte am Abend am Empfang."
+    },
+    {
+      "tokens": [
+        {"t": "記念", "r": "きねん", "g": "Andenken", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "アルバム", "g": "Album", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Herr/Frau Tanaka"},
+        {"t": "と", "g": "und"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "写した", "r": "うつした", "ruby": [["写", "うつ"], ["した", ""]], "b": "写す", "g": "abschreiben", "j": 4},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "十二日", "r": "じゅうににち", "g": "der 12."},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "石川", "r": "いしかわ", "g": "Ishikawa (Name)"},
+        {"t": "へ", "g": "an"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wir planen ein Erinnerungsgeschenk und ein Album; wer Fotos mit Tanaka hat, schickt sie bitte bis zum 12. an Ishikawa."
+    },
+    {
+      "tokens": [
+        {"t": "出欠", "r": "しゅっけつ", "g": "Zu- oder Absage", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返信", "r": "へんしん", "g": "Antwort"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "いただけますよう", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bitte teilen Sie bis zum 5. als Antwort auf diese E-Mail mit, ob Sie teilnehmen."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "ご本人", "r": "ごほんにん", "ruby": [["ご", ""], ["本人", "ほんにん"]], "g": "Sie selbst"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "品物", "r": "しなもの", "g": "Waren", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おりません", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご注意", "r": "ごちゅうい", "ruby": [["ご", ""], ["注意", "ちゅうい"]], "g": "Achtung, Vorsicht"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Beachten Sie, dass Tanaka bis zum Abend nichts über das Geschenk erfahren soll."
+    },
+    {
+      "tokens": [
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "お誘い合わせ", "r": "おさそいあわせ", "ruby": [["お", ""], ["誘", "さそ"], ["い", ""], ["合", "あ"], ["わせ", ""]], "g": "gemeinsames Kommen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご参加", "r": "ごさんか", "ruby": [["ご", ""], ["参加", "さんか"]], "g": "Teilnahme"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜をもって",
+      "j": 2,
+      "de": "förmlich: „mit (Ablauf von)“.",
+      "ex": "{本日|ほんじつ}をもって{閉店|へいてん}いたします。",
+      "exDe": "Mit dem heutigen Tag schließen wir."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にわたり",
+      "j": 2,
+      "de": "„über … hinweg“.",
+      "ex": "{三日間|みっかかん}にわたり{会議|かいぎ}が{開|ひら}かれた。",
+      "exDe": "Die Konferenz ging über drei Tage."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この会は、何のために開かれるのか。",
+      "qDe": "Wozu dient die Feier?",
+      "options": ["新しく課長になる人を、部に迎えるため。", "長く勤めた人の退職に際し、礼を伝えるため。", "営業部の二十周年を、社外の人と祝うため。", "駅前に開店した店を、社員で利用するため。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: Dank zum Abschied nach zwanzig Jahren.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Eine Begrüßung ist es nicht.",
+          "ja": "{歓迎会|かんげいかい}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den Dank zum Ausscheiden.",
+          "ja": "退職する田中さんに{感謝|かんしゃ}するためです。",
+          "stellen": [[2, "お礼の気持ちを伝えるため"]]
+        },
+        {
+          "de": "Die zwanzig Jahre meinen Satōs Dienstzeit.",
+          "ja": "二十年は田中さんの働いた時間です。",
+          "stellen": [[2, "二十年にわたり"]]
+        },
+        {
+          "de": "Das Lokal ist nur der Ort.",
+          "ja": "店は会場です。",
+          "stellen": [[3, "会場は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "出席するかどうかは、いつまでに知らせる必要があるか。",
+      "qDe": "Bis wann zu- oder absagen?",
+      "options": ["三月五日まで。", "三月十二日まで。", "三月二十六日の当日まで。", "三月の末日まで。"],
+      "answer": 0,
+      "explain": "Satz 7: bis zum 5.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Für Zu- oder Absage gilt der Fünfte.",
+          "ja": "出欠は五日までです。",
+          "stellen": [[6, "五日までに"]]
+        },
+        {
+          "de": "Der 12. ist die Frist für Fotos.",
+          "ja": "十二日は写真の期限です。",
+          "stellen": [[5, "十二日までに"]]
+        },
+        {
+          "de": "Das ist der Tag der Feier.",
+          "ja": "二十六日は送別会の日です。",
+          "stellen": [[3, "三月二十六日"]]
+        },
+        {
+          "de": "Ende März ist das Ausscheiden.",
+          "ja": "月末は退職の時期です。",
+          "stellen": [[1, "三月末"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "田中さんとの写真を持っている人は、どうするか。",
+      "qDe": "Was tun mit Fotos?",
+      "options": ["当日、会場の受付に持って行く。", "田中さん本人に、直接渡す。", "営業部の全員に、メールで見せる。", "担当の石川さんに、期限までに届ける。"],
+      "answer": 3,
+      "explain": "Satz 6: an Ishikawa schicken.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Am Empfang zahlt man nur.",
+          "ja": "受付ではお金を払います。",
+          "stellen": [[4, "受付にて"]]
+        },
+        {
+          "de": "Die Überraschung soll geheim bleiben.",
+          "ja": "本人には{秘密|ひみつ}です。",
+          "stellen": [[7, "お知らせしておりません"]]
+        },
+        {
+          "de": "Ein Rundversand wird nicht verlangt.",
+          "ja": "全員に送る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Zusenden an Ishikawa bis zur Frist.",
+          "ja": "石川さんに送ります。",
+          "stellen": [[5, "石川へお送りください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["会費は、前の週までに石川さんに払う。", "記念の品は、田中さんと相談して決めた。", "何を贈るかは、本人に知られないようにする。", "送別会は、会社の会議室で昼に開かれる。"],
+      "answer": 2,
+      "explain": "Satz 8: Das Geschenk bleibt bis zum Tag geheim.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Bezahlt wird am Abend selbst.",
+          "ja": "会費は当日払います。",
+          "stellen": [[4, "当日会場の受付にて"]]
+        },
+        {
+          "de": "Satō weiß nichts davon.",
+          "ja": "本人には{秘密|ひみつ}です。",
+          "stellen": [[7, "お知らせしておりません"]]
+        },
+        {
+          "de": "Das umschreibt die Geheimhaltung.",
+          "ja": "品物の内容は{秘密|ひみつ}です。",
+          "stellen": [[7, "当日まで品物の内容をお知らせして"]]
+        },
+        {
+          "de": "Es ist abends in einem Restaurant.",
+          "ja": "夜にレストランで開きます。",
+          "stellen": [[3, "午後七時"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

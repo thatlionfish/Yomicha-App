@@ -1,0 +1,130 @@
+{
+ "titel": "Reading the weather in clouds",
+ "woerter": {
+  "Wolke": "cloud",
+  "(Objekt)": "(object)",
+  "sehen": "to see",
+  "Wetter": "weather",
+  "wissen, kennen": "to know",
+  "jetzt": "now",
+  "(Thema)": "(topic)",
+  "Smartphone": "smartphone",
+  "stündlich": "hour by hour",
+  "(Zugehörigkeit)": "(of)",
+  "(Subjekt)": "(subject)",
+  "sofort, gleich": "right away",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "verstehen; wissen": "to understand",
+  "それでも = trotzdem": "それでも = even so",
+  "auch": "also",
+  "Feld, Acker": "field",
+  "Arbeit": "work",
+  "tun, machen": "to do",
+  "Großvater": "grandfather",
+  "jeden Morgen": "every morning",
+  "unbedingt": "by all means",
+  "Himmel": "sky",
+  "hinaufschauen": "to look up at",
+  "Form": "form",
+  "(Partikel: und)": "(particle: and)",
+  "Art der Bewegung": "way of moving",
+  "Wind": "breeze",
+  "Richtung": "direction",
+  "aus": "from",
+  "Nachmittag": "p.m.",
+  "überlegen": "to think",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "niedrig": "low",
+  "schwarz": "black",
+  "plötzlich": "sudden",
+  "sich ausbreiten": "to spread",
+  "kommen": "to come",
+  "und": "and",
+  "(もうすぐ = bald)": "(もうすぐ = soon)",
+  "fallen (Regen)": "to fall",
+  "sagen": "to say",
+  "Reihenfolge": "order",
+  "ändern": "to change",
+  "jener, dieser": "that",
+  "Vermutung": "guess",
+  "seltsam; 不思議と = merkwürdigerweise": "strange; 不思議と = strangely",
+  "so sehr, dass": "to the extent that",
+  "oft; gut": "often; well",
+  "auftreffen": "to hit",
+  "(によると = laut)": "(によると = according to)",
+  "besonders": "special",
+  "Kraft, Fähigkeit": "ability",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "viele Jahrzehnte": "decades",
+  "gleich": "same",
+  "Ort": "place",
+  "Ergebnis": "result",
+  "wie man hört": "they say",
+  "ich": "I",
+  "Heimweg": "way home",
+  "Bildschirm": "screen",
+  "Hochhaus": "building",
+  "zwischen": "between",
+  "werden": "to become",
+  "immer mehr, rasch": "rapidly, more and more"
+ },
+ "fragen": [
+  {
+   "frage": "Why does the grandfather look at the sky each morning?",
+   "erklaerung": "Sentences 2 and 3: he works out the afternoon weather.",
+   "gruende": [
+    "It restates judging the weather.",
+    "No photos are taken.",
+    "Birds are not mentioned.",
+    "Resting the eyes is not the point."
+   ]
+  },
+  {
+   "frage": "What does he do when low dark clouds spread?",
+   "erklaerung": "Sentence 4: he changes the order of his work.",
+   "gruende": [
+    "He does adjust.",
+    "He does not stop working or leave.",
+    "He does not check his phone.",
+    "It restates changing the order."
+   ]
+  },
+  {
+   "frage": "Why, according to him, are his guesses accurate?",
+   "erklaerung": "Sentence 6: decades of watching the same sky.",
+   "gruende": [
+    "He denies a special power.",
+    "It restates long observation.",
+    "Books are not mentioned.",
+    "Television is not mentioned."
+   ]
+  },
+  {
+   "frage": "How did the writer change?",
+   "erklaerung": "Sentence 7: now looks at the sky on the way home.",
+   "gruende": [
+    "They look away from the screen.",
+    "Helping is not mentioned.",
+    "It restates looking at the real sky.",
+    "Staying in is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ごと: every.",
+   "beispiel": "The bus comes every ten minutes."
+  },
+  "g2": {
+   "bedeutung": "によると: according to.",
+   "beispiel": "According to the news it will snow."
+  }
+ },
+ "saetze": {
+  "1": "Even so, my grandfather, who works in the fields, always looks up at the sky every morning.",
+  "2": "From the shape and movement of the clouds and the direction of the wind, he figures out the afternoon's weather.",
+  "3": "When low, dark clouds spread rapidly, he says, \"It's going to rain soon,\" and changes the order of his work.",
+  "5": "According to him, it's no special power but the result of watching the sky in the same place for decades.",
+  "6": "On my way home, I too now look at the sky between the buildings instead of my screen."
+ }
+}

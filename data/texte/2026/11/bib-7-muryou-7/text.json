@@ -1,0 +1,469 @@
+{
+  "id": "bib-7-muryou-7",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Der Preis von „gratis“",
+  "title": [
+    {"t": "「"},
+    {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+    {"t": "」"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "値段", "r": "ねだん", "g": "Preis", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "書かれている", "r": "かかれている", "ruby": [["書", "か"], ["かれている", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伸ばしたく", "r": "のばしたく", "ruby": [["伸", "の"], ["ばしたく", ""]], "b": "伸ばす", "g": "ausstrecken wollen", "j": 3},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "動画", "r": "どうが", "g": "Video"},
+        {"t": "も", "g": "auch"},
+        {"t": "辞書", "r": "じしょ", "g": "Wörterbuch", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "一円", "r": "いちえん", "g": "ein Yen"},
+        {"t": "も", "g": "auch"},
+        {"t": "払わず", "r": "はらわず", "ruby": [["払", "はら"], ["わず", ""]], "b": "払う", "g": "ohne zu zahlen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "bilden, gründen", "j": 5},
+        {"t": "、"},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch solche Dienste zu schaffen und fortzuführen kostet Geld."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どこか", "g": "irgendwohin", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Diese Kosten trägt zweifellos irgendwo irgendjemand."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "、"},
+        {"t": "支えている", "r": "ささえている", "ruby": [["支", "ささ"], ["えている", ""]], "b": "支える", "g": "stützen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "広告", "r": "こうこく", "g": "Werbung", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あり", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "差し出している", "r": "さしだしている", "ruby": [["差", "さ"], ["し", ""], ["出", "だ"], ["している", ""]], "b": "差し出す", "g": "überreichen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In vielen Fällen stützt die Werbung sie, und die Nutzer geben anstelle einer Gebühr ihre Zeit und Aufmerksamkeit her."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べ", "r": "しらべ", "ruby": [["調", "しら"], ["べ", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "gegangen sein", "j": 5},
+        {"t": "か"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "データ", "g": "Daten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "広告", "r": "こうこく", "g": "Werbung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "届ける", "r": "とどける", "ruby": [["届", "とど"], ["ける", ""]], "g": "abgeben, melden", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使われる", "r": "つかわれる", "ruby": [["使", "つか"], ["われる", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Manchmal werden auch Daten darüber, was man gesucht hat und wo man war, genutzt, um Werbung zuzustellen."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "System", "j": 1, "gr": "g2"},
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g2"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein solches System ist an sich nicht schlecht."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "困っている", "r": "こまっている", "ruby": [["困", "こま"], ["っている", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "触れられる", "r": "ふれられる", "ruby": [["触", "ふ"], ["れられる", ""]], "b": "触れる", "g": "berühren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "利益", "r": "りえき", "g": "Nutzen", "j": 3},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dass auch Menschen mit Geldsorgen an Informationen kommen, ist ein großer Gewinn."
+    },
+    {
+      "tokens": [
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "引き換え", "r": "ひきかえ", "ruby": [["引", "ひ"], ["き", ""], ["換", "か"], ["え", ""]], "g": "Gegenleistung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "便利さ", "r": "べんりさ", "ruby": [["便利", "べんり"], ["さ", ""]], "g": "Bequemlichkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "得ている", "r": "えている", "ruby": [["得", "え"], ["ている", ""]], "b": "得る", "g": "erhalten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "見えにくい", "r": "みえにくい", "ruby": [["見", "み"], ["えにくい", ""]], "g": "zu sehen sein"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Das Problem ist, dass Nutzer schwer erkennen, wogegen sie die Bequemlichkeit eintauschen."
+    },
+    {
+      "tokens": [
+        {"t": "規約", "r": "きやく", "g": "Nutzungsbedingungen", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "文章", "r": "ぶんしょう", "g": "Text", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "いないだろう", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Kaum jemand liest wohl die langen Nutzungsbedingungen bis zum Ende."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "せめて", "g": "wenigstens", "j": 2, "gr": "g3"},
+        {"t": "、"},
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "Gedanke", "j": 4},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "渡している", "r": "わたしている", "ruby": [["渡", "わた"], ["している", ""]], "b": "渡す", "g": "übergeben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持ちたい", "r": "もちたい", "ruby": [["持", "も"], ["ちたい", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Wenigstens sollten wir davon ausgehen, dass nichts umsonst ist, und uns angewöhnen, ab und zu zu prüfen, was wir hergeben."
+    },
+    {
+      "tokens": [
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向ければ", "r": "むければ", "ruby": [["向", "む"], ["ければ", ""]], "b": "向ける", "g": "(目を向ける = Acht geben)", "j": 3},
+        {"t": "、"},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分かりやすく", "r": "わかりやすく", "ruby": [["分", "わ"], ["かりやすく", ""]], "b": "分かりやすい", "g": "verständlich"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "努力", "r": "どりょく", "g": "Bemühung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "せざる", "b": "する", "g": "(せざるを得ない = gezwungen sein)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "得なく", "r": "えなく", "ruby": [["得", "え"], ["なく", ""]], "b": "得る", "g": "(せざるを得なくなる = gezwungen sein)", "j": 3},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになる",
+      "j": 3,
+      "de": "„das läuft darauf hinaus, dass“.",
+      "ex": "{毎日|まいにち}{飲|の}めば、かなりの{出費|しゅっぴ}ということになる。",
+      "exDe": "Täglich getrunken, kommt das auf viel Geld hinaus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そのもの",
+      "j": 2,
+      "de": "„… an sich“.",
+      "ex": "{制度|せいど}そのものを{見直|みなお}す。",
+      "exDe": "Das System an sich überprüfen."
+    },
+    {
+      "id": "g3",
+      "pattern": "せめて",
+      "j": 2,
+      "de": "„wenigstens“.",
+      "ex": "せめて{一度|いちど}は{行|い}ってみたい。",
+      "exDe": "Wenigstens einmal möchte ich hin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "多くの{無料|むりょう}のサービスで、利用者は料金の代わりに何を出していると述べられているか。",
+      "qDe": "Was geben Nutzende statt Geld?",
+      "options": ["広告を目にするために使う、時間や関心。", "毎月決められた、少しの額の料金。", "サービスを作るために必要な、専門の技術。", "地図や辞書の内容を直す、作業の手間。"],
+      "answer": 0,
+      "explain": "Satz 5: Zeit und Aufmerksamkeit.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt „Zeit und Aufmerksamkeit“.",
+          "ja": "{自分|じぶん}の時間と注意です。",
+          "stellen": [[4, "時間と注意"]]
+        },
+        {
+          "de": "Es heißt statt einer Gebühr.",
+          "ja": "料金は払いません。",
+          "stellen": [[4, "料金の代わりに"]]
+        },
+        {
+          "de": "Nutzende liefern keine Technik.",
+          "ja": "技術を出す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mitarbeit wird nicht erwähnt.",
+          "ja": "作業の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は、こうした仕組みのよい点は何だと述べているか。",
+      "qDe": "Welchen Vorzug nennt der Text?",
+      "options": ["利用した記録が、どこにもまったく残らないこと。", "広告が、ほとんど表示されずに済むこと。", "会社が、費用をかけずに続けられること。", "支払う力が小さい人も、知識を手に入れられること。"],
+      "answer": 3,
+      "explain": "Satz 8: auch ärmere Menschen erreichen Informationen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Aufzeichnungen werden gerade genutzt.",
+          "ja": "記録は使われることがあります。",
+          "stellen": [[5, "記録のデータ"]]
+        },
+        {
+          "de": "Werbung trägt das System.",
+          "ja": "広告が支えています。",
+          "stellen": [[4, "広告であり"]]
+        },
+        {
+          "de": "Es kostet durchaus.",
+          "ja": "費用はかかります。",
+          "stellen": [[2, "費用がかかる"]]
+        },
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "お金がない人も情報が得られることです。",
+          "stellen": [[7, "情報に触れられる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は何が問題だと考えているか。",
+      "qDe": "Was ist laut Text das Problem?",
+      "options": ["広告によって支えられているという、仕組み自体。", "{無料|むりょう}で使えるサービスの数が、多すぎること。", "利用者が何を差し出しているのかが、{分|わ}かりにくいこと。", "利用の規約が短くて、説明が足りないこと。"],
+      "answer": 2,
+      "explain": "Satz 9: Der Tausch ist schwer zu erkennen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 7: Das System an sich ist nicht schlecht.",
+          "ja": "仕組みが悪いわけではありません。",
+          "stellen": [[6, "悪いわけではない"]]
+        },
+        {
+          "de": "Die Menge wird nicht kritisiert.",
+          "ja": "数の多さは問題にされていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "何を渡しているかが見えにくいことです。",
+          "stellen": [[8, "見えにくい"]]
+        },
+        {
+          "de": "Die Bedingungen sind gerade lang.",
+          "ja": "規約は長いと書いてあります。",
+          "stellen": [[9, "規約の長い文章"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Ansicht des Textes?",
+      "options": ["{無料|むりょう}で使えるサービスは、一切利用するべきではない。", "{代価|だいか}があると意識して、{自分|じぶん}の支払うものを折にふれて{点検|てんけん}したい。", "規約は、利用するたびに必ず全部読まなければならない。", "料金を払うサービスを選べば、何の心配もいらない。"],
+      "answer": 1,
+      "explain": "Satz 11: gelegentlich prüfen, was man hergibt.",
+      "evidence": [10],
+      "why": [
+        {
+          "de": "Der Text nennt auch Vorteile.",
+          "ja": "よい点もあると言っています。",
+          "stellen": [[7, "大きな利益"]]
+        },
+        {
+          "de": "Das umschreibt Satz 11.",
+          "ja": "ただではないと考えて、ときどき確かめることが大切です。",
+          "stellen": [[10, "ときどき確かめる"]]
+        },
+        {
+          "de": "Das hält der Text selbst kaum für realistisch.",
+          "ja": "そこまでは求めていません。",
+          "stellen": [[9, "まずいないだろう"]]
+        },
+        {
+          "de": "Bezahlte Dienste werden nicht bewertet.",
+          "ja": "有料サービスの話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

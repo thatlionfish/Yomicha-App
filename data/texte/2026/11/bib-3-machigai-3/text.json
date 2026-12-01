@@ -1,0 +1,354 @@
+{
+  "id": "bib-3-machigai-3",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Wozu Fehler im Unterricht gut sind",
+  "title": [
+    {"t": "教室", "r": "きょうしつ", "g": "Klassenzimmer", "j": 5},
+    {"t": "で"},
+    {"t": "まちがえる", "g": "sich irren, Fehler machen", "j": 4},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4},
+    {"t": "の"},
+    {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "外国語", "r": "がいこくご", "g": "Fremdsprache"},
+        {"t": "の"},
+        {"t": "クラス", "g": "Klasse, Kurs", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "まちがえる", "g": "sich irren, Fehler machen", "j": 4},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "こわくて", "b": "こわい", "g": "furchteinflößend, ängstlich", "j": 4},
+        {"t": "話さない", "r": "はなさない", "ruby": [["話", "はな"], ["さない", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "が"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Fremdsprachenkursen gibt es nicht wenige Studierende, die aus Angst vor Fehlern nicht sprechen."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "以前", "r": "いぜん", "g": "früher", "j": 3},
+        {"t": "は"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "に"},
+        {"t": "聞かれて", "r": "きかれて", "ruby": [["聞", "き"], ["かれて", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "も"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "を"},
+        {"t": "向いていた", "r": "むいていた", "ruby": [["向", "む"], ["いていた", ""]], "b": "向く", "g": "sich wenden, blicken", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früher war ich auch so jemand und schaute zu Boden, selbst wenn die Lehrkraft mich fragte."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5, "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が"},
+        {"t": "ひどく", "b": "ひどい", "g": "schlimm, arg", "j": 4},
+        {"t": "まちがった", "b": "まちがう", "g": "falsch sein"},
+        {"t": "文", "r": "ぶん", "g": "Satz", "j": 3},
+        {"t": "を"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eines Tages sagte jedoch eine Freundin mit lauter Stimme einen völlig falschen Satz."
+    },
+    {
+      "tokens": [
+        {"t": "教室中", "r": "きょうしつちゅう", "g": "das ganze Klassenzimmer"},
+        {"t": "が"},
+        {"t": "笑った", "r": "わらった", "ruby": [["笑", "わら"], ["った", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "まちがい", "g": "Fehler", "j": 3},
+        {"t": "を"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "正しい", "r": "ただしい", "ruby": [["正", "ただ"], ["しい", ""]], "g": "richtig", "j": 4},
+        {"t": "言い方", "r": "いいかた", "ruby": [["言", "い"], ["い", ""], ["方", "かた"]], "g": "Ausdrucksweise"},
+        {"t": "を"},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die ganze Klasse lachte, aber die Lehrkraft nutzte den Fehler, um die richtige Ausdrucksweise sorgfältig zu erklären."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "で"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "より"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "に"},
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "bleiben, übrig sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Diese Erklärung blieb viel besser im Kopf als das Lesen im Buch vor einem Test."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まちがい", "g": "Fehler", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を"},
+        {"t": "分かっていない", "r": "わかっていない", "ruby": [["分", "わ"], ["かっていない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "だまっていれば", "b": "だまる", "g": "schweigen", "j": 3},
+        {"t": "恥ずかしい", "r": "はずかしい", "ruby": [["恥", "は"], ["ずかしい", ""]], "g": "peinlich", "j": 4},
+        {"t": "思い", "r": "おもい", "ruby": [["思", "おも"], ["い", ""]], "g": "Gefühl", "j": 5},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "も"},
+        {"t": "失って", "r": "うしなって", "ruby": [["失", "うしな"], ["って", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer schweigt, blamiert sich zwar nicht, verliert aber auch die Chance, etwas Neues zu bemerken."
+    },
+    {
+      "tokens": [
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "に"},
+        {"t": "自信", "r": "じしん", "g": "Selbstvertrauen", "j": 4, "gr": "g2"},
+        {"t": "が", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5, "gr": "g2"},
+        {"t": "ほど", "gr": "g2"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5, "gr": "g3"},
+        {"t": "を", "gr": "g3"},
+        {"t": "上げるように", "r": "あげるように", "ruby": [["上", "あ"], ["げるように", ""]], "b": "上げる", "g": "heben", "j": 5, "gr": "g3"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Gerade deshalb melde ich mich heute umso mehr, wenn ich mir bei der Antwort unsicher bin."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "ところが",
+      "j": 3,
+      "de": "ところが: doch dann, wider Erwarten.",
+      "ex": "{早|はや}く{着|つ}いた。ところが、{店|みせ}は{休|やす}みだった。",
+      "exDe": "Ich war früh da. Doch der Laden hatte zu."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ときほど",
+      "j": 3,
+      "de": "とき + ほど: gerade dann besonders …",
+      "ex": "{忙|いそが}しいときほど、{朝|あさ}ご{飯|はん}が{大切|たいせつ}だ。",
+      "exDe": "Gerade wenn man viel zu tun hat, ist das Frühstück wichtig."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようにしている",
+      "j": 3,
+      "de": "Wörterbuchform + ようにしている: sich bemühen, etwas regelmäßig zu tun.",
+      "ex": "{毎日|まいにち}{野菜|やさい}を{食|た}べるようにしている。",
+      "exDe": "Ich achte darauf, jeden Tag Gemüse zu essen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「その一人」とは、どんな人か。",
+      "qDe": "Was für eine Person ist mit „その一人“ gemeint?",
+      "options": ["いつも大きな声で話す学生", "{授業|じゅぎょう}をよく休む学生", "失敗をおそれて、口を開こうとしない人", "友だちのまちがいを笑う学生"],
+      "answer": 2,
+      "explain": "Sätze 1 und 2: jemand, der aus Angst vor Fehlern schweigt.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Laut sprach später der Freund.",
+          "ja": "大きな声は友だちです。",
+          "stellen": [[2, "大きな声で言った"]]
+        },
+        {
+          "de": "Fehlzeiten kommen nicht vor.",
+          "ja": "休む話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt まちがえるのがこわくて話さない.",
+          "ja": "まちがえるのがこわくて話さない学生です。",
+          "stellen": [[0, "まちがえるのがこわくて話さない学生"]]
+        },
+        {
+          "de": "Das Lachen kommt erst später und ist nicht gemeint.",
+          "ja": "笑う学生のことではありません。",
+          "stellen": [[3, "教室中が笑った"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "よく頭に残ったのは、どんな説明か。",
+      "qDe": "Welche Erklärung blieb besonders im Gedächtnis?",
+      "options": ["実際に出たまちがいをもとにした説明", "本の例を一人で読んで{分|わ}かった説明", "テストの後でもらった答えの紙", "友だちが一人でした長い説明"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: die Erklärung anhand des Fehlers.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Umschreibt そのまちがいを使って説明してくれた.",
+          "ja": "友だちのまちがいを使った説明です。",
+          "stellen": [[3, "そのまちがいを使って"]]
+        },
+        {
+          "de": "Das Lesen im Buch blieb weniger haften.",
+          "ja": "本より先生の説明がよく残りました。",
+          "stellen": [[4, "本で読むよりずっと"]]
+        },
+        {
+          "de": "Ein Lösungsblatt gibt es nicht.",
+          "ja": "紙の話はありません。",
+          "stellen": [[4, "テストの前に"]]
+        },
+        {
+          "de": "Erklärt hat die Lehrkraft.",
+          "ja": "説明したのは先生です。",
+          "stellen": [[3, "先生はそのまちがいを使って"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}は、だまっていることをどう考えているか。",
+      "qDe": "Wie denkt der Text über das Schweigen?",
+      "options": ["恥ずかしくないので、いちばんいい方法だ", "先生に失礼なので、してはいけない", "話すより聞くほうが、早く上手になる", "楽に見えるが、学ぶチャンスをなくしている"],
+      "answer": 3,
+      "explain": "Satz 7: keine Blamage, aber verpasste Gelegenheiten.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Nur die erste Hälfte stimmt; der Preis ist hoch.",
+          "ja": "学ぶ機会をなくします。",
+          "stellen": [[6, "機会も失ってしまう"]]
+        },
+        {
+          "de": "Um Höflichkeit geht es nicht.",
+          "ja": "失礼だとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das behauptet der Text nicht.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 新しいことに気づく機会も失ってしまう.",
+          "ja": "新しいことに気づけなくなります。",
+          "stellen": [[6, "新しいことに気づく機会も失ってしまう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今の{筆者|ひっしゃ}の行動に合うのはどれか。",
+      "qDe": "Wie verhält sich die schreibende Person heute?",
+      "options": ["自信のある問題だけに答えている", "答えに迷うときこそ、進んで発言しようとしている", "友だちが答えた後で、手を上げている", "家で答えを覚えてから、話すようにしている"],
+      "answer": 1,
+      "explain": "Satz 8: gerade bei Unsicherheit melden.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es ist umgekehrt.",
+          "ja": "自信がないときに手を上げます。",
+          "stellen": [[7, "自信がないときほど"]]
+        },
+        {
+          "de": "Umschreibt 自信がないときほど手を上げる.",
+          "ja": "自信がないときも手を上げます。",
+          "stellen": [[7, "答えに自信がないときほど手を上げる"]]
+        },
+        {
+          "de": "Eine solche Reihenfolge steht nicht da.",
+          "ja": "友だちの後だとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vorbereitung zu Hause kommt nicht vor.",
+          "ja": "覚えてから話すのではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

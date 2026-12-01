@@ -1,0 +1,102 @@
+{
+ "titel": "To the sea by bus",
+ "woerter": {
+  "Bus": "bus",
+  "Meer": "sea",
+  "letztes Jahr": "last year",
+  "Sommer": "summer",
+  "Familie": "family",
+  "gehen, fahren": "to go",
+  "Zuhause": "home",
+  "eine Stunde": "one hour",
+  "halb": "half",
+  "dauern": "to take (time)",
+  "Fenster": "window",
+  "zu sehen sein": "to be visible",
+  "jüngere Schwester": "younger sister",
+  "groß; laut": "big; loud",
+  "Stimme": "voice",
+  "sagen": "to say",
+  "Wasser": "water",
+  "ein wenig": "a little",
+  "kalt": "cold",
+  "ich": "I",
+  "(mein) Vater": "(my) father",
+  "schwimmen": "to swim",
+  "(meine) Mutter": "(my) mother",
+  "Sand": "sand",
+  "spielen": "to play",
+  "Mittag": "midday",
+  "Laden, Lokal": "shop, eatery",
+  "Eis": "ice cream",
+  "essen": "to eat",
+  "Rückweg": "way back",
+  "alle": "everyone",
+  "schlafen": "to sleep",
+  "dieses Jahr": "this year",
+  "wieder": "again"
+ },
+ "fragen": [
+  {
+   "frage": "How long did it take from home to the sea?",
+   "erklaerung": "Sentence 2: 一時間半 – an hour and a half is 90 minutes.",
+   "gruende": [
+    "Thirty minutes is far too short.",
+    "The half hour is missing.",
+    "一時間半 is the same as 90 minutes.",
+    "Two and a half hours would be one hour too many."
+   ]
+  },
+  {
+   "frage": "Who swam in the sea?",
+   "erklaerung": "Sentence 5: わたしは父とおよいで – “I” and the father.",
+   "gruende": [
+    "Those two played in the sand.",
+    "Not everyone: mother and sister stayed in the sand.",
+    "わたしは父とおよいで – “I” swam with the father.",
+    "The sister did not join in swimming – she played in the sand."
+   ]
+  },
+  {
+   "frage": "What was the family doing on the bus home?",
+   "erklaerung": "Sentence 7: かえりのバスでは、みんなねていました – everyone was asleep.",
+   "gruende": [
+    "The ice cream was at lunchtime in a shop, not on the bus.",
+    "The loud voice was the sister on the way there.",
+    "Seeing the sea from the window happened on the way there.",
+    "みんなねていました – everyone was sleeping; ねむる also means to sleep."
+   ]
+  },
+  {
+   "frage": "How do you read 時間?",
+   "erklaerung": "時間 is read じかん (time, hours).",
+   "gruende": [
+    "Here 間 stays unvoiced: かん, not がん.",
+    "時 = じ, 間 = かん: じかん.",
+    "時 is voiced: じ, not し.",
+    "じけん is a different word (事件, an incident)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Time or money + かかる: it takes that long or costs that much.",
+   "beispiel": "It takes ten minutes to walk to the station."
+  },
+  "g2": {
+   "bedeutung": "Verb + と: “when/as soon as …, then …”.",
+   "beispiel": "When spring comes, the flowers bloom."
+  },
+  "g3": {
+   "bedeutung": "て-form + いました: something was going on.",
+   "beispiel": "My brother was watching TV."
+  }
+ },
+ "saetze": {
+  "1": "It took an hour and a half by bus from home to the sea.",
+  "2": "When the sea came into view, my little sister shouted, \"The sea!\"",
+  "4": "I swam with my father, and my mother and sister played in the sand.",
+  "5": "At lunchtime we ate ice cream at a shop.",
+  "6": "On the bus home, everyone was asleep."
+ }
+}

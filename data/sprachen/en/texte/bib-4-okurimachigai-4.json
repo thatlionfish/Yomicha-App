@@ -1,0 +1,138 @@
+{
+ "titel": "Email: the wrong item was sent",
+ "woerter": {
+  "Ware": "product",
+  "(Zugehörigkeit)": "(of)",
+  "Versand": "sending",
+  "Fehler": "mistake",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "über, wegen": "about",
+  "Yamada (Name)": "Yamada (name)",
+  "dieser": "this",
+  "このたび = diesmal": "このたび = on this occasion",
+  "(Thema)": "(topic)",
+  "unser Geschäft": "our shop",
+  "(Objekt)": "(object)",
+  "Bestellung (höflich)": "order (polite)",
+  "bekommen (höflich)": "to receive (humble)",
+  "danke": "thank you",
+  "sein (höflich)": "to be (polite)",
+  "Nachricht (höflich)": "message (polite)",
+  "Angelegenheit": "matter",
+  "Überprüfung": "check",
+  "tun, machen": "to do",
+  "Punkt, Stelle": "point, place",
+  "blau": "blue",
+  "Becher, Glas": "cup",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "Grün": "green",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "verstehen; wissen": "to understand",
+  "hier bei uns": "here",
+  "Unannehmlichkeit (höflich)": "trouble (polite)",
+  "bereiten (höflich)": "to cause (humble)",
+  "申しわけございません = bitte verzeihen Sie": "申しわけございません = we are very sorry",
+  "richtig": "correct",
+  "heute (förmlich)": "today (formal)",
+  "tun (bescheiden)": "to do (humble)",
+  "übermorgen": "the day after tomorrow",
+  "im Laufe des Vormittags": "during the morning",
+  "ankommen": "to arrive",
+  "Plan, Vorhaben": "plan",
+  "ist": "is",
+  "bei Ihnen": "in your hands",
+  "gleich": "same",
+  "Kasten": "box",
+  "hineintun": "to put in",
+  "Zustellung": "delivery",
+  "zuständige Stelle": "person in charge",
+  "Person, Wesen": "one, person",
+  "Übergabe; おわたしください = bitte geben Sie mit": "handing over; おわたしください = please hand over",
+  "bitte": "please",
+  "schicken": "to send",
+  "Gebühr": "fee",
+  "alles": "all of it",
+  "bezahlen": "to pay",
+  "Entschuldigung": "apology",
+  "und": "and",
+  "nächstes Mal": "next time",
+  "benutzbar sein": "can be used",
+  "Gutschein": "coupon",
+  "unklar (höflich)": "unclear (polite)",
+  "Punkt": "point",
+  "E-Mail": "email",
+  "Antwort (höflich)": "reply (polite)",
+  "zuständig": "in charge",
+  "Person (höflich)": "person (polite)",
+  "entgegennehmen (höflich)": "to take on (humble)",
+  "Versandkosten": "shipping costs",
+  "Zahlung (höflich)": "payment (polite)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main point of the email?",
+   "erklaerung": "Sentences 4 and 5: apology and dispatch of the right item.",
+   "gruende": [
+    "Cancellation is not mentioned.",
+    "No extra charge arises.",
+    "It sums up the apology and today's dispatch.",
+    "No new colour is announced."
+   ]
+  },
+  {
+   "frage": "What had Yamada received?",
+   "erklaerung": "Sentence 3: a green cup instead of a blue one.",
+   "gruende": [
+    "It restates green instead of blue.",
+    "Nothing was broken.",
+    "Quantity is not an issue.",
+    "Used goods do not appear."
+   ]
+  },
+  {
+   "frage": "What should be done with the green cup?",
+   "erklaerung": "Sentence 7: pack it in the same box and give it to the delivery person.",
+   "gruende": [
+    "The shop bears the cost.",
+    "No shop visit is asked for.",
+    "It should be returned.",
+    "It restates boxing it and handing it to the courier."
+   ]
+  },
+  {
+   "frage": "What does the shop do to make amends?",
+   "erklaerung": "Sentence 9: a coupon for next time.",
+   "gruende": [
+    "No refund is offered.",
+    "It restates a coupon for next time.",
+    "This is not stated.",
+    "No home visit is mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "たところ: when we …, we found.",
+   "beispiel": "When we checked, we found the cause."
+  },
+  "g2": {
+   "bedeutung": "ではなく: not … but.",
+   "beispiel": "I'll go tomorrow, not today."
+  },
+  "g3": {
+   "bedeutung": "として: as.",
+   "beispiel": "I sent sweets as thanks."
+  }
+ },
+ "saetze": {
+  "2": "Having looked into the matter you contacted us about, we found that we sent you a green cup instead of a blue one.",
+  "3": "We sincerely apologize for the trouble caused by our mistake.",
+  "4": "The correct item was shipped today.",
+  "6": "Please put the green cup you have in the same box and hand it to the delivery person.",
+  "7": "Our shop will cover all shipping costs.",
+  "8": "As an apology, we are sending you a coupon for your next purchase."
+ }
+}

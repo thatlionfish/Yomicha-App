@@ -1,0 +1,119 @@
+{
+ "titel": "Carry your own bottle",
+ "woerter": {
+  "eigene Trinkflasche": "own bottle",
+  "(Zugehörigkeit)": "(of)",
+  "Empfehlung": "recommendation",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "jeden Tag": "every day",
+  "(Objekt)": "(object)",
+  "halten; 持ってくる = mitbringen": "to hold; 持ってくる = to bring",
+  "losgehen": "to go out",
+  "Morgen": "morning",
+  "Zuhause": "home",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Tee": "tea",
+  "machen, kochen": "to make",
+  "Tasche": "bag",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "hineintun": "to put in",
+  "nur": "only",
+  "ist": "is",
+  "Minimarkt (Konbini)": "convenience store",
+  "Getränk": "drink",
+  "kaufen": "to buy",
+  "werden": "to become",
+  "weil": "because",
+  "Geld": "money",
+  "(Subjekt)": "(subject)",
+  "übrig bleiben": "to be left over",
+  "PET-Flasche": "plastic bottle",
+  "Müll": "rubbish",
+  "auch": "also",
+  "hinausgehen": "to go out",
+  "schwer": "heavy",
+  "unangenehm": "unpleasant",
+  "und": "and",
+  "sagen": "to say",
+  "Mensch, Person": "person",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "jedoch": "however",
+  "jetzt": "now",
+  "leicht": "light",
+  "klein": "small",
+  "Sache, Ding": "thing",
+  "viele": "many",
+  "verkaufen": "to sell",
+  "man selbst, eigen": "oneself, own",
+  "passen": "to go with",
+  "Größe": "size",
+  "auswählen": "to choose",
+  "Zwang, Überlastung": "strain",
+  "(むりなく = ohne Zwang)": "(むりなく = without strain)",
+  "weitermachen": "to continue",
+  "denken": "to think",
+  "alle (Anrede)": "everyone (greeting)",
+  "eine (Flasche)": "one (bottle)",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "oder": "or"
+ },
+ "fragen": [
+  {
+   "frage": "What happens to the money?",
+   "erklaerung": "Sentence 3: money is saved.",
+   "gruende": [
+    "It costs less.",
+    "Correct: money is saved.",
+    "Nobody pays them.",
+    "No tea is sold."
+   ]
+  },
+  {
+   "frage": "Why do some people dislike it?",
+   "erklaerung": "Sentence 5: it is heavy.",
+   "gruende": [
+    "Taste is not mentioned.",
+    "Washing is not mentioned.",
+    "No dislike of tea.",
+    "Correct: it is heavy."
+   ]
+  },
+  {
+   "frage": "What is the main point?",
+   "erklaerung": "Sentence 8: try carrying a fitting bottle.",
+   "gruende": [
+    "Correct: try carrying a fitting bottle.",
+    "Shops are not rejected.",
+    "Two big ones are not suggested.",
+    "Production is not discussed."
+   ]
+  },
+  {
+   "frage": "How is 自分 read?",
+   "erklaerung": "自分 is read じぶん.",
+   "gruende": [
+    "きぶん is written 気分.",
+    "じゅうぶん is written 十分.",
+    "Correct: 自分 is read じぶん.",
+    "ぶぶん is written 部分."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ない-form (なく) + なる: to stop …ing",
+   "beispiel": "I no longer watch TV."
+  },
+  "g2": {
+   "bedeutung": "ば-form: if …",
+   "beispiel": "I'll buy it if it's cheap."
+  }
+ },
+ "saetze": {
+  "2": "Since I no longer buy drinks at convenience stores, I save money.",
+  "4": "Some people say they don't like it because it's heavy.",
+  "6": "If you choose a size that suits you, I think you can keep it up without strain.",
+  "7": "Why don't you all try carrying one too?"
+ }
+}

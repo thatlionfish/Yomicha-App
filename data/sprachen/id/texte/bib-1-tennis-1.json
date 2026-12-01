@@ -1,0 +1,107 @@
+{
+ "titel": "Saya mulai tenis",
+ "woerter": {
+  "Tennis": "tenis",
+  "(Objekt)": "(objek)",
+  "anfangen": "mulai",
+  "dieses Jahr": "tahun ini",
+  "(Zugehörigkeit)": "(dari)",
+  "April": "April",
+  "aus": "dari",
+  "jeder, jede": "setiap",
+  "Woche": "minggu",
+  "Samstag": "hari Sabtu",
+  "Morgen": "pagi",
+  "Park": "taman",
+  "Platz (Tennis)": "lapangan",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Übung": "latihan",
+  "tun, machen": "melakukan",
+  "Lehrerin, Lehrer": "guru",
+  "(Thema)": "(topik)",
+  "Firma": "kantor",
+  "ältere Kollegin, älterer Kollege": "senior",
+  "Herr/Frau Yamamoto": "Pak/Bu Yamamoto",
+  "ist": "adalah",
+  "Anfang": "awal",
+  "Ball": "bola",
+  "(Subjekt)": "(subjek)",
+  "überhaupt (nicht)": "sama sekali",
+  "treffen": "mengenai",
+  "(Vergangenheit)": "(lampau)",
+  "jetzt": "sekarang",
+  "manchmal": "kadang-kadang",
+  "Ballwechsel": "reli",
+  "können": "bisa",
+  "Körper": "tubuh",
+  "bewegen": "menggerakkan",
+  "danach": "setelah, nanti",
+  "Dusche": "pancuran",
+  "Gefühl": "perasaan",
+  "gut": "enak, harum",
+  "nächsten Monat": "bulan depan",
+  "Wettkampf": "pertandingan",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "auch": "juga",
+  "teilnehmen": "ikut",
+  "(てみたい = möchte gern)": "(ingin mencoba)"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan bermain tenis?",
+   "erklaerung": "Kalimat 2: Sabtu pagi.",
+   "gruende": [
+    "Bukan Minggu malam.",
+    "Bukan setiap hari.",
+    "Benar: Sabtu pagi.",
+    "Bukan Jumat."
+   ]
+  },
+  {
+   "frage": "Siapa Yamamoto?",
+   "erklaerung": "Kalimat 3: senior kantor yang mengajar.",
+   "gruende": [
+    "Bukan teman kuliah.",
+    "Benar: senior kantor yang mengajar.",
+    "Taman hanya tempatnya.",
+    "Tidak ada toko."
+   ]
+  },
+  {
+   "frage": "Sekarang bagaimana?",
+   "erklaerung": "Kalimat 5: kadang bisa reli.",
+   "gruende": [
+    "Itu hanya di awal.",
+    "Tidak berhenti.",
+    "Tidak disebut.",
+    "Benar: kadang bisa reli."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 今年?",
+   "erklaerung": "今年 dibaca ことし.",
+   "gruende": [
+    "Benar: 今年 dibaca ことし.",
+    "きょう ditulis 今日.",
+    "こんげつ ditulis 今月.",
+    "らいねん ditulis 来年."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + ができる: bisa …",
+   "beispiel": "Ibu saya bisa memasak."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + みる: mencoba …",
+   "beispiel": "Saya coba pakai baju ini."
+  }
+ },
+ "saetze": {
+  "0": "Sejak April tahun ini saya mulai bermain tenis.",
+  "1": "Setiap Sabtu pagi saya berlatih di lapangan di taman.",
+  "2": "Pelatih saya Pak Yamamoto, senior di kantor.",
+  "4": "Sekarang kadang saya sudah bisa reli."
+ }
+}

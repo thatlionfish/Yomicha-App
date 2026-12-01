@@ -1,0 +1,51 @@
+{
+ "titel": "Surat untuk teman",
+ "woerter": {
+  "Freund, Freundin": "teman",
+  "an": "untuk",
+  "(Zugehörigkeit)": "(dari)",
+  "Brief": "surat",
+  "Lisa (mit höflichem さん)": "Lisa (dengan さん yang sopan)",
+  "(おげんきですか = wie geht es?)": "(おげんきですか = apa kabar?)",
+  "ist": "adalah",
+  "(Frage)": "(kata tanya)",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "jeden Tag": "setiap hari",
+  "gesund, munter": "sehat, bersemangat",
+  "nächstes Mal": "lain kali",
+  "zusammen": "bersama",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Pfannkuchen": "panekuk",
+  "(Objekt)": "(objek)",
+  "essen": "makan",
+  "freier Tag": "hari libur",
+  "wie": "seperti"
+ },
+ "fragen": [
+  {
+   "frage": "Mereka mau makan apa?",
+   "erklaerung": "Kalimat 3: panekuk.",
+   "gruende": [
+    "Kari tidak disebut.",
+    "Benar: surat mengajak makan panekuk.",
+    "Ramen tidak disebut.",
+    "Pizza tidak disebut."
+   ]
+  },
+  {
+   "frage": "Kapan yang diusulkan?",
+   "erklaerung": "Kalimat 4: pada hari libur berikutnya.",
+   "gruende": [
+    "Malam ini tidak ada dalam surat.",
+    "Besok pagi tidak ada dalam surat.",
+    "Benar: yang diusulkan hari libur berikutnya.",
+    "Tahun depan tidak ada dalam surat."
+   ]
+  }
+ ],
+ "saetze": {
+  "2": "Maukah lain kali kita makan panekuk bersama?",
+  "3": "Bagaimana kalau di hari libur berikutnya?"
+ }
+}

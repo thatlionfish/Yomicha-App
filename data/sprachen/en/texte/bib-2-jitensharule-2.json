@@ -1,0 +1,104 @@
+{
+ "titel": "Notice: bicycle parking",
+ "woerter": {
+  "Fahrrad": "bicycle",
+  "Abstellplatz": "parking area",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Wohnhaus": "apartment building",
+  "wohnen": "to live",
+  "Sie alle": "everyone",
+  "an": "to",
+  "nächster Monat": "next month",
+  "Nutzungsweise": "how to use",
+  "(Subjekt)": "(subject)",
+  "sich ändern": "to change",
+  "(Thema)": "(topic)",
+  "Vermieter": "landlord",
+  "bekommen": "to receive",
+  "Aufkleber": "sticker",
+  "(Objekt)": "(object)",
+  "aufkleben": "to stick on",
+  "bitte": "please",
+  "nicht haben": "not to have",
+  "April": "April",
+  "der Erste": "the first",
+  "anderer": "another",
+  "Ort": "place",
+  "wegbringen": "to move",
+  "ein (Fahrzeug)": "one (vehicle)",
+  "ein (Flaches)": "one (flat thing)",
+  "Geld": "money",
+  "kosten": "to cost",
+  "nicht mehr": "any more",
+  "benutzen": "to use",
+  "da sein, haben": "to have",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "noch in diesem Monat": "within this month",
+  "kennen": "to know",
+  "Ihre Mithilfe": "your cooperation",
+  "Bitte": "request",
+  "machen": "to make",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "What must you do with your bicycle?",
+   "erklaerung": "Sentence 3: put on a sticker.",
+   "gruende": [
+    "The landlord only gives out stickers.",
+    "It restates putting on the sticker.",
+    "No name tag is requested.",
+    "It is free."
+   ]
+  },
+  {
+   "frage": "What happens to bikes without stickers from April?",
+   "erklaerung": "Sentence 4: they are moved elsewhere.",
+   "gruende": [
+    "They are not thrown away.",
+    "No fine is mentioned.",
+    "They do not stay.",
+    "It restates being moved."
+   ]
+  },
+  {
+   "frage": "What about bikes no longer used?",
+   "erklaerung": "Sentence 6: report it this month.",
+   "gruende": [
+    "It restates informing within the month.",
+    "You are only asked to report.",
+    "One sticker per bike.",
+    "A report is requested."
+   ]
+  },
+  {
+   "frage": "What does お金はかかりません mean?",
+   "erklaerung": "It costs nothing.",
+   "gruende": [
+    "You don't receive money.",
+    "Not about lacking money.",
+    "Free of charge.",
+    "You don't pay later either."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Time + から: from …",
+   "beispiel": "It starts from next week."
+  },
+  "g2": {
+   "bedeutung": "今月中に: within this month.",
+   "beispiel": "Please hand it in today."
+  }
+ },
+ "saetze": {
+  "2": "Please put on your bicycle the sticker you receive from the landlord.",
+  "3": "Bicycles without a sticker will be moved elsewhere from April 1st.",
+  "4": "There is one sticker per bicycle, free of charge.",
+  "5": "If you have a bicycle you no longer use, please let us know by the end of this month."
+ }
+}

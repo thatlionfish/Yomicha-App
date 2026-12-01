@@ -1,0 +1,118 @@
+{
+ "titel": "A night of home cooking",
+ "woerter": {
+  "Land": "country",
+  "(Zugehörigkeit)": "(of)",
+  "Gericht, Kochen": "cooking",
+  "Tag": "day",
+  "Samstag": "Saturday",
+  "Freund, Freundin": "friend",
+  "Haus": "house",
+  "jeweilig": "each",
+  "(Objekt)": "(object)",
+  "machen, kochen": "to make, to cook",
+  "Treffen": "party",
+  "machen": "to make",
+  "Vietnam": "Vietnam",
+  "Lan": "Lan",
+  "(Thema)": "(topic)",
+  "Frühlingsrollen": "spring rolls",
+  "Mexiko": "Mexico",
+  "Carlos (Name)": "Carlos (name)",
+  "Tacos": "tacos",
+  "ich": "I",
+  "(meine) Mutter": "(my) mother",
+  "Telefon": "telephone",
+  "Rezept": "how to make",
+  "fragen": "to ask",
+  "Curry": "curry",
+  "Suppe": "soup",
+  "Geschmack": "taste",
+  "(Subjekt)": "(subject)",
+  "ein wenig": "a little",
+  "anders sein": "to differ",
+  "alle": "everyone",
+  "Nachschlag": "second helping",
+  "(für mich) tun": "to do (for me)",
+  "essen": "to eat",
+  "während": "while",
+  "Kind": "child",
+  "Zeit": "time",
+  "Gespräch; 話をする = sich unterhalten": "talk; 話をする = to chat",
+  "viele": "many",
+  "auch": "also",
+  "wichtig; 大切にする = schätzen": "precious; 大切にする = to cherish",
+  "Gefühl": "feeling",
+  "gleich": "same",
+  "denken": "to think",
+  "nächstes Mal": "next",
+  "Japan": "Japan",
+  "zusammen": "together",
+  "lernen": "to learn",
+  "Absicht": "intention",
+  "ist": "is",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)"
+ },
+ "fragen": [
+  {
+   "frage": "How did “I” learn the recipe?",
+   "erklaerung": "Sentence 3: from mum by phone.",
+   "gruende": [
+    "No book.",
+    "Lan made spring rolls.",
+    "No internet.",
+    "It restates asking mum by phone."
+   ]
+  },
+  {
+   "frage": "How did the others react?",
+   "erklaerung": "Sentence 4: they had seconds.",
+   "gruende": [
+    "Nobody left it.",
+    "It restates having seconds.",
+    "Not stated.",
+    "They did react."
+   ]
+  },
+  {
+   "frage": "What did “I” realise?",
+   "erklaerung": "Sentence 6: everyone cherishes home flavours.",
+   "gruende": [
+    "It restates that the feeling is shared.",
+    "No ranking.",
+    "Not stated.",
+    "They talked a lot."
+   ]
+  },
+  {
+   "frage": "What does それぞれ mean?",
+   "erklaerung": "それぞれ = each their own.",
+   "gruende": [
+    "The opposite.",
+    "That would be any one.",
+    "Each person's own.",
+    "Not demonstratives."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "それぞれ: each.",
+   "beispiel": "Each reads a favourite book."
+  },
+  "g2": {
+   "bedeutung": "て-form + も: even if …",
+   "beispiel": "I'll go even if it rains."
+  }
+ },
+ "saetze": {
+  "0": "On Saturday, at a friend's house, we held a gathering where everyone cooked food from their own country.",
+  "1": "Lan from Vietnam made spring rolls, and Carlos from Mexico made tacos.",
+  "2": "I asked my mother on the phone how to make it and cooked a curry soup.",
+  "3": "It tasted a bit different from my mother's, but everyone had seconds.",
+  "4": "While eating, we talked a lot about our childhoods.",
+  "5": "I felt that even though our countries differ, we all cherish the taste of home in the same way."
+ }
+}

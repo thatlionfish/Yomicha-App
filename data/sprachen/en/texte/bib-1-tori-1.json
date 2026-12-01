@@ -1,0 +1,102 @@
+{
+ "titel": "The little bird in the park",
+ "woerter": {
+  "Park": "park",
+  "(Zugehörigkeit)": "(of)",
+  "klein": "small",
+  "Vogel": "bird",
+  "Sonntag": "Sunday",
+  "Morgen": "morning",
+  "gehen": "to go",
+  "Baum": "tree",
+  "oben, über": "above, over",
+  "(Subjekt)": "(subject)",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "Kopf": "head",
+  "(Thema)": "(topic)",
+  "schwarz": "black",
+  "Bauch": "belly",
+  "weiß": "white",
+  "ist": "is",
+  "sehr": "very",
+  "gut": "good",
+  "Stimme": "voice",
+  "ich": "I",
+  "Bank": "bench",
+  "sich setzen": "to sit",
+  "eine Weile": "for a while",
+  "fragen": "to ask",
+  "Kamera": "camera",
+  "(Objekt)": "(object)",
+  "dabeihaben": "to carry",
+  "weil": "because",
+  "Bild": "picture",
+  "zeichnen": "to draw",
+  "Zuhause": "home",
+  "Bestimmungsbuch": "field guide",
+  "nachschlagen": "to look up",
+  "ausprobieren (〜てみる)": "to try (〜てみる)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "zwitschern, rufen": "to chirp"
+ },
+ "fragen": [
+  {
+   "frage": "Where was the bird?",
+   "erklaerung": "Sentence 2: on a tree.",
+   "gruende": [
+    "“ベンチの下” is not in the text.",
+    "Sentence 2: on a tree.",
+    "“いけの中” is not in the text.",
+    "“うちのまど” is not in the text."
+   ]
+  },
+  {
+   "frage": "What colours was the bird?",
+   "erklaerung": "Sentence 3: black head, white belly.",
+   "gruende": [
+    "The other way round.",
+    "Red is not mentioned.",
+    "Sentence 3 says this.",
+    "Blue and yellow are not mentioned."
+   ]
+  },
+  {
+   "frage": "Why did “I” draw it?",
+   "erklaerung": "Sentence 6: no camera.",
+   "gruende": [
+    "No camera, so a drawing.",
+    "Not stated.",
+    "The book comes later.",
+    "No teacher."
+   ]
+  },
+  {
+   "frage": "What does しばらく mean?",
+   "erklaerung": "しばらく = for a while.",
+   "gruende": [
+    "That would be all year.",
+    "That would be first time.",
+    "That is about volume.",
+    "しばらく: for a while."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "い-adjective: く + て links qualities.",
+   "beispiel": "This room is big and bright."
+  },
+  "g2": {
+   "bedeutung": "Clause + ので: because …",
+   "beispiel": "It's raining, so I won't go."
+  }
+ },
+ "saetze": {
+  "1": "There was a small bird in a tree.",
+  "2": "Its head was black and its belly was white.",
+  "4": "I sat on a bench and listened for a while.",
+  "5": "I didn't have a camera, so I drew a picture.",
+  "6": "I'll look it up in a field guide at home."
+ }
+}

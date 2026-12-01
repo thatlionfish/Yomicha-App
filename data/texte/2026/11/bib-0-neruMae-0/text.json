@@ -1,0 +1,127 @@
+{
+  "id": "bib-0-neruMae-0",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Vor dem Schlafen",
+  "title": [
+    {"t": "ねる", "g": "schlafen gehen", "j": 5},
+    {"t": "まえ", "g": "vor", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "はいります", "b": "はいる", "g": "hineingehen, enthalten sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のみます", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Danach trinke ich Milch."
+    },
+    {
+      "tokens": [
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つくえ", "g": "Schreibtisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おきます", "b": "おく", "g": "(vorsorglich) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Das Smartphone lege ich auf den Schreibtisch."
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "はやく", "b": "はやい", "g": "bald", "j": 5},
+        {"t": "ねむります", "b": "ねむる", "g": "schlafen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おふろのあと、なにをのみますか。",
+      "qDe": "Was trinkt die Person nach dem Bad?",
+      "options": ["コーヒー", "ミルク", "ビール", "こうちゃ"],
+      "answer": 1,
+      "explain": "Satz 2: Milch.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Kaffee kommt nicht vor.",
+          "ja": "コーヒーではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Danach wird Milch getrunken.",
+          "ja": "ミルクをのみます。",
+          "stellen": [[1, "ミルク"]]
+        },
+        {
+          "de": "Bier kommt nicht vor.",
+          "ja": "ビールではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schwarztee kommt nicht vor.",
+          "ja": "こうちゃではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "スマートフォンはどこですか。",
+      "qDe": "Wo liegt das Handy?",
+      "options": ["ベッド", "かばん", "おふろ", "つくえ"],
+      "answer": 3,
+      "explain": "Satz 3: auf dem Tisch.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Aufs Bett kommt es nicht.",
+          "ja": "ベッドではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Tasche kommt nicht vor.",
+          "ja": "かばんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ins Bad kommt es nicht.",
+          "ja": "おふろではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es wird auf den Tisch gelegt.",
+          "ja": "つくえにおきます。",
+          "stellen": [[2, "つくえにおきます"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

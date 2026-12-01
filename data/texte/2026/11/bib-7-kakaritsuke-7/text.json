@@ -1,0 +1,455 @@
+{
+  "id": "bib-7-kakaritsuke-7",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Zwei Meinungen: Eine feste Hausarztpraxis?",
+  "title": [
+    {"t": "身近な", "r": "みじかな", "ruby": [["身近", "みじか"], ["な", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+    {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "身近に", "r": "みじかに", "ruby": [["身近", "みじか"], ["に", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ふだん", "g": "sonst", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "過去", "r": "かこ", "g": "Vergangenheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知っていれば", "r": "しっていれば", "ruby": [["知", "し"], ["っていれば", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "気づいて", "r": "きづいて", "ruby": [["気", "き"], ["づいて", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "もらえる", "g": "bekommen können"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Denn kennt jemand den normalen Zustand und frühere Krankheiten, fallen auch kleine Veränderungen auf."
+    },
+    {
+      "tokens": [
+        {"t": "専門的", "r": "せんもんてき", "g": "fachlich"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "治療", "r": "ちりょう", "g": "Behandlung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "適した", "r": "てきした", "ruby": [["適", "てき"], ["した", ""]], "b": "適する", "g": "geeignet sein", "j": 3},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "紹介", "r": "しょうかい", "g": "Vorstellung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "もらえる", "g": "bekommen können"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Beruhigend ist auch, dass man bei nötiger Fachbehandlung an eine geeignete Klinik überwiesen wird."
+    },
+    {
+      "tokens": [
+        {"t": "熱", "r": "ねつ", "g": "Wärme", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "痛み", "r": "いたみ", "ruby": [["痛", "いた"], ["み", ""]], "g": "Schmerz", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "nach vorn kommen", "j": 5, "gr": "g1"},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
+        {"t": "医院", "r": "いいん", "g": "Arztpraxis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "回る", "r": "まわる", "ruby": [["回", "まわ"], ["る", ""]], "g": "besuchen, herumreisen", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "、"},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "節約", "r": "せつやく", "g": "Sparen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "信頼", "r": "しんらい", "g": "Vertrauen", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利点", "r": "りてん", "g": "Vorteil", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ためらい", "g": "Zögern"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Den Vorteil eines vertrauenswürdigen Arztes verstehe ich, doch ich zögere, mich auf eine Person festzulegen."
+    },
+    {
+      "tokens": [
+        {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "相性", "r": "あいしょう", "g": "Passung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "通って", "r": "かよって", "ruby": [["通", "かよ"], ["って", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4, "gr": "g2"},
+        {"t": "みなければ", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "gr": "g2", "bg": "verstehen"},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ob man mit einem Arzt zurechtkommt, weiß man zum großen Teil erst, wenn man hingeht."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "引っ越し", "r": "ひっこし", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["し", ""]], "g": "Umzug", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "若くて", "r": "わかくて", "ruby": [["若", "わか"], ["くて", ""]], "b": "若い", "g": "jung", "j": 5},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "行かない", "r": "いかない", "ruby": [["行", "い"], ["かない", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "、"},
+        {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "現実的", "r": "げんじつてき", "g": "realistisch"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Außerdem ist es für Menschen, die oft umziehen, oder Junge, die kaum zum Arzt gehen, realistisch schwer, die Beziehung aufrechtzuerhalten."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "特定", "r": "とくてい", "g": "bestimmt", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "正確", "r": "せいかく", "g": "genau", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝えられるように", "r": "つたえられるように", "ruby": [["伝", "つた"], ["えられるように", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist es nicht wichtiger, die eigenen Unterlagen selbst zu führen und bei jeder Klinik korrekt Auskunft geben zu können, als eine bestimmte Person zu haben?"
+    },
+    {
+      "tokens": [
+        {"t": "薬", "r": "くすり", "g": "Medikament", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "アレルギー", "g": "Allergie"},
+        {"t": "、"},
+        {"t": "過去", "r": "かこ", "g": "Vergangenheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一冊", "r": "いっさつ", "g": "ein Buch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "いざというとき", "g": "im Ernstfall"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Schon ein einziges Heft mit Medikamentennamen, Allergien und früheren Krankheiten dürfte die Lage im Ernstfall stark verändern."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たびに",
+      "j": 3,
+      "de": "„jedes Mal, wenn“.",
+      "ex": "{会|あ}うたびに{背|せ}が{伸|の}びている。",
+      "exDe": "Bei jedem Wiedersehen ist das Kind größer."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみなければ分からない",
+      "j": 3,
+      "de": "„weiß man erst, wenn man es probiert“.",
+      "ex": "{食|た}べてみなければ{分|わ}からない。",
+      "exDe": "Das weiß man erst nach dem Probieren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが医者を一人決めておくことを{勧|すす}める理由はどれか。",
+      "qDe": "Warum rät A zu einer festen Praxis?",
+      "options": ["日ごろの{状態|じょうたい}を知る人がいれば、{異常|いじょう}に気づきやすいから。", "どんな専門の治療も、その医院ですべて受けられるから。", "薬の代金が、一切かからなくなるから。", "引っ越しをしても、同じ医者に通えるから。"],
+      "answer": 0,
+      "explain": "Satz 3: Wer einen kennt, bemerkt kleine Veränderungen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt Kenntnis der Vorgeschichte.",
+          "ja": "普段を知っていると、変化が{分|わ}かるからです。",
+          "stellen": [[2, "小さな変化にも気づいてもらえる"]]
+        },
+        {
+          "de": "Spezialbehandlung erfolgt per Überweisung.",
+          "ja": "専門の病院は紹介です。",
+          "stellen": [[3, "紹介してもらえる"]]
+        },
+        {
+          "de": "Kosten werden nicht erwähnt.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umzug ist Bs Einwand.",
+          "ja": "引っ越しはBの話です。",
+          "stellen": [[8, "引っ越しの多い人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bがためらう理由として、述べられていないものはどれか。",
+      "qDe": "Welchen Einwand nennt B NICHT?",
+      "options": ["医者との合う合わないは、行ってみないと{分|わ}からないこと。", "住まいが変わる人には、続けにくいこと。", "一人の医者に通うと、治療の費用が高くなること。", "あまり{受診|じゅしん}しない人には、関係を{保|たも}ちにくいこと。"],
+      "answer": 2,
+      "explain": "Sätze 8 und 9 nennen Passung, Umzug und seltene Besuche.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Die Passung nennt B.",
+          "ja": "相性の問題を{挙|あ}げています。",
+          "stellen": [[7, "相性"]]
+        },
+        {
+          "de": "Umzüge nennt B.",
+          "ja": "引っ越しを{挙|あ}げています。",
+          "stellen": [[8, "引っ越しの多い人"]]
+        },
+        {
+          "de": "Von höheren Kosten spricht B nicht.",
+          "ja": "費用の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Seltene Besuche nennt B.",
+          "ja": "病院に行かない人の話があります。",
+          "stellen": [[8, "病院にほとんど行かない人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが特に大切だと考えているのは何か。",
+      "qDe": "Was ist B besonders wichtig?",
+      "options": ["有名な病院を、できるだけ多く知ること。", "薬を、なるべく飲まないようにすること。", "{症状|しょうじょう}が出るたびに、違う医院を選ぶこと。", "{自分|じぶん}の情報を{整理|せいり}し、どの医者にも伝えられるようにすること。"],
+      "answer": 3,
+      "explain": "Satz 10: die eigenen Unterlagen selbst führen.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Bekannte Häuser spielen keine Rolle.",
+          "ja": "有名な病院の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Medikamente zu meiden schlägt B nicht vor.",
+          "ja": "薬を飲むなとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Häufiges Wechseln ist nicht Bs Ziel.",
+          "ja": "そのような{勧|すす}めはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt eigene Aufzeichnungen zum Weitergeben.",
+          "ja": "記録を{自分|じぶん}で管理して伝えることです。",
+          "stellen": [[9, "自分の記録を自分で管理し"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの両方の意見に当てはまるのはどれか。",
+      "qDe": "Was gilt für beide?",
+      "options": ["医者は、必ず一人に決めるべきだと考えている。", "過去の体の情報が、医者に伝わることを{重視|じゅうし}している。", "病院には、できるだけ行かないほうがよいとする。", "専門の治療は、必要ないと考えている。"],
+      "answer": 1,
+      "explain": "Sätze 3 und 10: Beide halten Information über die Vorgeschichte für wichtig.",
+      "evidence": [2, 9],
+      "why": [
+        {
+          "de": "B zögert gerade dabei.",
+          "ja": "Bはためらっています。",
+          "stellen": [[6, "ためらいがある"]]
+        },
+        {
+          "de": "A über die Praxis, B über eigene Unterlagen.",
+          "ja": "二人とも情報が大切だと考えています。",
+          "stellen": [[9, "正確に伝えられる"]]
+        },
+        {
+          "de": "Das fordert niemand.",
+          "ja": "行くなとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "A erwähnt gerade Überweisungen.",
+          "ja": "Aは専門の治療にも触れています。",
+          "stellen": [[3, "専門的な治療"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

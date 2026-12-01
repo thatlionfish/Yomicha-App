@@ -1,0 +1,311 @@
+{
+  "id": "bib-2-tegami-2",
+  "date": "2026-11-24",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Ein Brief an Oma",
+  "title": [
+    {"t": "おばあちゃん", "say": "おばーちゃん", "g": "Oma"},
+    {"t": "へ", "g": "an"},
+    {"t": "の"},
+    {"t": "手紙", "r": "てがみ", "g": "Brief", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "おばあちゃん", "say": "おばーちゃん", "g": "Oma"},
+        {"t": "、"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter"},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "東京", "r": "とうきょう", "g": "Tokio"},
+        {"t": "は"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "さむく", "b": "さむい", "g": "kalt", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "と", "g": "(Zitat:) „…“; mit"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "は"},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "が"},
+        {"t": "いります", "b": "いる", "g": "brauchen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In Tokio ist es schon kalt geworden, morgens und abends braucht man einen Mantel."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "おばあちゃん", "say": "おばーちゃん", "g": "Oma"},
+        {"t": "が"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "が"},
+        {"t": "とどきました", "b": "とどく", "g": "ankommen (Post)", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Letzte Woche sind die Äpfel angekommen, die du geschickt hast, Oma."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "赤くて", "r": "あかくて", "ruby": [["赤", "あか"], ["くて", ""]], "b": "赤い", "g": "rot", "j": 5},
+        {"t": "、"},
+        {"t": "あまくて", "b": "あまい", "g": "süß", "j": 5},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "eins, ein Stück", "j": 5, "gr": "g1"},
+        {"t": "ずつ", "g": "je", "gr": "g1"},
+        {"t": "食べています", "r": "たべています", "ruby": [["食", "た"], ["べています", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie sind sehr rot und süß, und ich esse jeden Tag einen."
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "あげたら", "b": "あげる", "g": "geben, schenken", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "こんなに", "b": "こんな", "g": "so (sehr)", "j": 5},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "食べた", "r": "たべた", "ruby": [["食", "た"], ["べた", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "(Zitat:) „…“; mit"},
+        {"t": "よろこんでいました", "b": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich auch einem Freund welche gab, sagte er begeistert: „So leckere Äpfel habe ich noch nie gegessen.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr"},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "と", "g": "(Zitat:) „…“; mit"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "そちら", "g": "dorthin (zu dir)", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "帰ります", "r": "かえります", "ruby": [["帰", "かえ"], ["ります", ""]], "b": "帰る", "g": "nach Hause fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "An Neujahr komme ich mit der Familie zu dir."
+    },
+    {
+      "tokens": [
+        {"t": "おばあちゃん", "say": "おばーちゃん", "g": "Oma"},
+        {"t": "の"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "おぞうに", "g": "Ozōni (Neujahrssuppe mit Reiskuchen)"},
+        {"t": "が"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Vorfreude; 〜が楽しみです = ich freue mich auf …", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "さむい", "g": "kalt", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "を"},
+        {"t": "ひかないように", "b": "ひく", "g": "sich (eine Erkältung) holen", "j": 5, "gr": "g3"},
+        {"t": "気", "r": "き", "g": "Geist, Aufmerksamkeit", "j": 4},
+        {"t": "を"},
+        {"t": "つけて", "b": "つける", "g": "anbringen; 気をつける = aufpassen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ハナ", "g": "Hana (Name)"},
+        {"t": "より", "g": "von (am Briefende)"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ずつ",
+      "j": 4,
+      "de": "Menge + ずつ: „je …“, „… für …“.",
+      "ex": "{一人|ひとり}{二|ふた}つずつ{取|と}ってください。",
+      "exDe": "Bitte nehmt euch jeder zwei Stück."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たら",
+      "j": 4,
+      "de": "„als / wenn … (dann)“: nach A geschah B.",
+      "ex": "{家|いえ}に{帰|かえ}ったら、{手紙|てがみ}がとどいていました。",
+      "exDe": "Als ich nach Hause kam, war ein Brief angekommen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ないように",
+      "j": 4,
+      "de": "ない-Form + ように: „damit nicht …“, gute Wünsche und Ratschläge.",
+      "ex": "{遅|おく}れないように、{早|はや}く{出|で}ます。",
+      "exDe": "Damit ich nicht zu spät komme, gehe ich früh los."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この手紙を書いた人は、今どこに住んでいますか。",
+      "qDe": "Wo wohnt die Person, die den Brief geschrieben hat?",
+      "options": ["おばあちゃんの家", "東京", "いなか", "友だちの家"],
+      "answer": 1,
+      "explain": "Satz 2: 東京はもうさむくなって – Hana schreibt aus Tokio.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Hana schreibt an die Oma und will sie erst zu Neujahr besuchen.",
+          "ja": "おばあちゃんの家には、お正月に帰ります。",
+          "stellen": [[5, "そちらへ帰ります"]]
+        },
+        {
+          "de": "東京はもうさむくなって – sie berichtet vom Wetter an ihrem Wohnort Tokio.",
+          "ja": "「東京はもうさむくなって」と書いています。",
+          "stellen": [[1, "東京はもうさむくなって"]]
+        },
+        {
+          "de": "Vom Land ist nicht die Rede – genannt wird die Großstadt Tokio.",
+          "ja": "いなかとは書いてありません。東京です。",
+          "stellen": [[1, "東京"]]
+        },
+        {
+          "de": "Die Freunde bekommen nur Äpfel; Hana wohnt nicht bei ihnen.",
+          "ja": "友だちには、りんごをあげただけです。",
+          "stellen": [[4, "友だちにもあげたら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "りんごについて、手紙の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt laut Brief über die Äpfel?",
+      "options": ["ハナさんがお店で買った", "おばあちゃんから送られてきた", "まだとどいていない", "すっぱくて、あまり食べていない"],
+      "answer": 1,
+      "explain": "Satz 3: おばあちゃんが送ってくれたりんごがとどきました – Oma hat sie geschickt.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Gekauft hat Hana sie nicht – die Oma hat sie geschickt.",
+          "ja": "買ったのではありません。おばあちゃんが送りました。",
+          "stellen": [[2, "おばあちゃんが送ってくれたりんご"]]
+        },
+        {
+          "de": "„Von der Oma geschickt worden“ umschreibt おばあちゃんが送ってくれた.",
+          "ja": "「おばあちゃんが送ってくれた」と同じ意味です。",
+          "stellen": [[2, "おばあちゃんが送ってくれたりんごがとどきました"]]
+        },
+        {
+          "de": "Die Äpfel sind schon letzte Woche angekommen.",
+          "ja": "りんごは先週とどきました。",
+          "stellen": [[2, "とどきました"]]
+        },
+        {
+          "de": "Das Gegenteil: Sie sind süß, und Hana isst jeden Tag einen.",
+          "ja": "あまくて、毎日食べています。",
+          "stellen": [[3, "あまくて、毎日一つずつ食べています"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ハナさんの友だちは、りんごを食べてどう思いましたか。",
+      "qDe": "Was dachte Hanas Freundin über die Äpfel?",
+      "options": ["前にも食べたことがある味だと思った", "今まで食べた中でいちばんおいしいと思った", "あまくないと思った", "もういらないと思った"],
+      "answer": 1,
+      "explain": "Satz 5: „So leckere Äpfel habe ich zum ersten Mal gegessen“ – die besten bisher.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "初めて食べた heißt gerade, dass dieser Geschmack neu war.",
+          "ja": "「はじめて食べた」ので、前に食べたことはありません。",
+          "stellen": [[4, "はじめて食べた"]]
+        },
+        {
+          "de": "„So Leckeres zum ersten Mal“ heißt: die besten Äpfel bisher.",
+          "ja": "今までで{一番|いちばん}おいしいりんごだと思いました。",
+          "stellen": [[4, "こんなにおいしいりんごは、はじめて食べた"]]
+        },
+        {
+          "de": "Dass die Äpfel nicht süß seien, sagt niemand; Hana nennt sie süß.",
+          "ja": "りんごはあまいです。",
+          "stellen": [[3, "あまくて"]]
+        },
+        {
+          "de": "Der Freund oder die Freundin hat sich gefreut – von Ablehnung keine Spur.",
+          "ja": "友だちはよろこんでいました。",
+          "stellen": [[4, "よろこんでいました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「お正月」の読み方はどれですか。",
+      "qDe": "Wie liest man お正月?",
+      "options": ["おしょうがつ", "おせいがつ", "おしょうげつ", "おまさつき"],
+      "answer": 0,
+      "explain": "お正月 liest man おしょうがつ (Neujahr).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "お = お, 正 = しょう, 月 = がつ: おしょうがつ (Neujahr).",
+          "ja": "「お正月」は「おしょうがつ」と読みます。",
+          "stellen": [[5, "お正月"]]
+        },
+        {
+          "de": "正 liest man hier しょう, nicht せい (せい wie in 正式).",
+          "ja": "ここの「正」は「しょう」です。",
+          "stellen": [[5, "お正月"]]
+        },
+        {
+          "de": "月 heißt in diesem Wort がつ, nicht げつ.",
+          "ja": "ここの「月」は「がつ」です。",
+          "stellen": [[5, "お正月"]]
+        },
+        {
+          "de": "まさ und つき sind Einzellesungen der beiden Zeichen; zusammen heißt es しょうがつ.",
+          "ja": "二つの漢字をいっしょに「しょうがつ」と読みます。",
+          "stellen": [[5, "お正月"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

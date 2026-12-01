@@ -1,0 +1,101 @@
+{
+ "titel": "Kamar baruku",
+ "woerter": {
+  "neu": "baru",
+  "Zimmer": "ruangan",
+  "letzte Woche": "minggu lalu",
+  "umziehen": "pindah rumah",
+  "(Thema)": "(topik)",
+  "klein": "kecil",
+  "ist": "adalah",
+  "(Subjekt)": "(subjek)",
+  "Fenster": "jendela",
+  "groß": "besar",
+  "hell": "terang",
+  "Park": "taman",
+  "(Zugehörigkeit)": "(dari)",
+  "Baum": "pohon",
+  "zu sehen sein": "terlihat",
+  "Bett": "tempat tidur",
+  "Schreibtisch": "meja belajar",
+  "Bücherregal": "rak buku",
+  "(Objekt)": "(objek)",
+  "stellen": "meletakkan",
+  "nebenan": "sebelah",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "sehr": "sangat",
+  "freundlich": "baik hati",
+  "gestern": "kemarin",
+  "Kuchen": "kue",
+  "bekommen": "menerima",
+  "nächstes Mal": "lain kali",
+  "ich": "aku",
+  "auch": "juga",
+  "Tee": "teh",
+  "mitbringen": "membawa",
+  "gehen": "pergi",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)"
+ },
+ "fragen": [
+  {
+   "frage": "Seperti apa kamar barunya?",
+   "erklaerung": "Kalimat 2: kecil tapi terang.",
+   "gruende": [
+    "Dua-duanya salah.",
+    "Tidak gelap.",
+    "Kecil tapi terang.",
+    "Jendelanya besar."
+   ]
+  },
+  {
+   "frage": "Apa yang terlihat dari jendela?",
+   "erklaerung": "Kalimat 3: pohon di taman.",
+   "gruende": [
+    "Kalimat 3: pohon taman.",
+    "“うみ” tidak ada di teks.",
+    "“大きいビル” tidak ada di teks.",
+    "“えき” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Apa yang akan dilakukan lain kali?",
+   "erklaerung": "Kalimat 7: membawa teh.",
+   "gruende": [
+    "Kue sudah diterima.",
+    "Tidak membeli.",
+    "Tidak disebut.",
+    "Membawakan teh."
+   ]
+  },
+  {
+   "frage": "Apa yang dekat dengan しんせつ?",
+   "erklaerung": "しんせつ = baik hati.",
+   "gruende": [
+    "Artinya berisik.",
+    "Baik hati.",
+    "Artinya sibuk.",
+    "Artinya membosankan."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kalimat + が: …, tetapi …",
+   "beispiel": "Mahal tapi bagus."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + を もらう: menerima.",
+   "beispiel": "Saya menerima buku dari teman."
+  }
+ },
+ "saetze": {
+  "1": "Kamarnya kecil, tetapi jendelanya besar dan terang.",
+  "2": "Dari jendela terlihat pohon-pohon di taman.",
+  "3": "Saya menaruh tempat tidur, meja, dan rak buku.",
+  "4": "Tetangga sebelah sangat baik hati.",
+  "5": "Kemarin saya diberi kue.",
+  "6": "Lain kali saya juga akan membawakan teh."
+ }
+}

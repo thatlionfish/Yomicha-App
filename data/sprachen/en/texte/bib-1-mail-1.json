@@ -1,0 +1,93 @@
+{
+ "titel": "Email: Shall we see a film?",
+ "woerter": {
+  "Film; えいがに行く = ins Kino gehen": "film; えいがに行く = to go to the cinema",
+  "gehen": "to go",
+  "Mira (Name)": "Mira (name)",
+  "hallo, guten Tag": "hello",
+  "nächstes Mal, demnächst": "next time, soon",
+  "freier Tag": "day off",
+  "Tag": "day",
+  "zusammen; いっしょに = zusammen": "together; いっしょに = together",
+  "sehen, schauen": "to watch",
+  "Bahnhof": "station",
+  "vor; 〜の前 = vor …": "front; 〜の前 = in front of …",
+  "groß": "big",
+  "Kino": "cinema",
+  "es gibt, sich befinden": "there is",
+  "nachmittags": "afternoon",
+  "zwei Uhr": "two o’clock",
+  "kommen": "to come",
+  "bitte (…)": "please (…)",
+  "danach; 〜のあとで = nach …": "after; 〜のあとで = after …",
+  "Café": "café",
+  "Kuchen": "cake",
+  "essen": "to eat",
+  "was für ein": "what kind of",
+  "Antwort": "reply",
+  "Yuki (Name)": "Yuki (name)",
+  "von (am Briefende)": "from (end of a letter)"
+ },
+ "fragen": [
+  {
+   "frage": "What does Yuki mainly want to say in this email?",
+   "erklaerung": "Sentence 2: いっしょにえいがを見ませんか – an invitation to the cinema.",
+   "gruende": [
+    "えいがを見ませんか is the invitation – the whole e-mail is about it.",
+    "Nothing is said about working at the cinema.",
+    "Yuki wants to eat cake after the film, not bake it.",
+    "The opposite: the station is the meeting point."
+   ]
+  },
+  {
+   "frage": "Where will they meet?",
+   "erklaerung": "Sentence 4: 午後二時に、えきの前に来てください – in front of the station.",
+   "gruende": [
+    "The cinema is by the station, but they meet in front of the station, not inside the cinema.",
+    "午後二時に、えきの前に来てください – they meet in front of the station.",
+    "The café only comes after the film.",
+    "Mira’s home is not mentioned."
+   ]
+  },
+  {
+   "frage": "What will they do after the film?",
+   "erklaerung": "Sentence 5: カフェでケーキを食べましょう – eat cake at a café.",
+   "gruende": [
+    "The station comes before the film, as the meeting point.",
+    "えいがのあとで、カフェでケーキを食べましょう – cake at the café afterwards.",
+    "Nothing is said about going home – the plan is the café.",
+    "TV does not appear; the e-mail is about a film at the cinema."
+   ]
+  },
+  {
+   "frage": "How do you read 大きい?",
+   "erklaerung": "大きい is read おおきい (big).",
+   "gruende": [
+    "大きい has a long お: おおきい.",
+    "The お has to be long: おお, not just お.",
+    "だい is how 大 is read in words like 大学, not in the adjective 大きい.",
+    "たい appears in words like 大切; here it is おお."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Invitation: “Won’t you …?”, “Shall we …?”",
+   "beispiel": "Shall we drink tea together?"
+  },
+  "g2": {
+   "bedeutung": "Noun + のあとで: “after …”.",
+   "beispiel": "After work I go shopping."
+  },
+  "g3": {
+   "bedeutung": "“Let’s …”: a friendly suggestion.",
+   "beispiel": "Let’s take a short break."
+  }
+ },
+ "saetze": {
+  "1": "Would you like to watch a movie together on our next day off?",
+  "2": "There is a big cinema in front of the station.",
+  "3": "Please come to the front of the station at two in the afternoon.",
+  "4": "After the movie, let's have cake at a café."
+ }
+}

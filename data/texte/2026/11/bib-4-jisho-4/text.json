@@ -1,0 +1,412 @@
+{
+  "id": "bib-4-jisho-4",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Die Mühe, im Wörterbuch nachzuschlagen",
+  "title": [
+    {"t": "辞書", "r": "じしょ", "g": "Wörterbuch", "j": 5},
+    {"t": "を"},
+    {"t": "引く", "r": "ひく", "ruby": [["引", "ひ"], ["く", ""]], "g": "nachschlagen", "j": 5},
+    {"t": "手間", "r": "てま", "g": "Mühe", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "外国語", "r": "がいこくご", "g": "Fremdsprache"},
+        {"t": "の"},
+        {"t": "文", "r": "ぶん", "g": "Satz", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ほんやく", "g": "Übersetzung", "j": 4},
+        {"t": "アプリ", "g": "App"},
+        {"t": "を"},
+        {"t": "使えば", "r": "つかえば", "ruby": [["使", "つか"], ["えば", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung", "j": 5},
+        {"t": "が"},
+        {"t": "わかる", "g": "verstehen", "j": 5},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "に"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で"},
+        {"t": "急いでいる", "r": "いそいでいる", "ruby": [["急", "いそ"], ["いでいる", ""]], "b": "急ぐ", "g": "es eilig haben", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "ほど"},
+        {"t": "助かる", "r": "たすかる", "ruby": [["助", "たす"], ["かる", ""]], "g": "hilfreich sein", "j": 3},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn man es bei der Arbeit eilig hat, gibt es kein hilfreicheres Werkzeug."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "言葉", "r": "ことば", "g": "Sprache, Wörter", "j": 5},
+        {"t": "を"},
+        {"t": "学びたい", "r": "まなびたい", "ruby": [["学", "まな"], ["びたい", ""]], "b": "学ぶ", "g": "lernen wollen", "j": 3},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "便利さ", "r": "べんりさ", "ruby": [["便利", "べんり"], ["さ", ""]], "g": "Bequemlichkeit"},
+        {"t": "が"},
+        {"t": "そのまま", "g": "unmittelbar", "j": 3},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "に"},
+        {"t": "つながる", "g": "führen zu", "j": 3, "gr": "g1"},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt", "gr": "g1"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "gr": "g1", "bg": "begrenzen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Will man jedoch eine Sprache lernen, führt Bequemlichkeit nicht unbedingt zu mehr Können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "学生", "r": "がくせい", "g": "Student", "j": 5},
+        {"t": "の"},
+        {"t": "ころ", "g": "Zeit", "j": 5},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "unbekannt", "j": 5, "bg": "kennen, wissen"},
+        {"t": "単語", "r": "たんご", "g": "Vokabel", "j": 3},
+        {"t": "に"},
+        {"t": "出会う", "r": "であう", "ruby": [["出会", "であ"], ["う", ""]], "g": "begegnen", "j": 3, "gr": "g2"},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "、"},
+        {"t": "いちいち", "g": "jedes Mal einzeln", "j": 2},
+        {"t": "辞書", "r": "じしょ", "g": "Wörterbuch", "j": 5},
+        {"t": "を"},
+        {"t": "引いていた", "r": "ひいていた", "ruby": [["引", "ひ"], ["いていた", ""]], "b": "引く", "g": "nachschlagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als Studentin schlug ich bei jedem unbekannten Wort einzeln im Wörterbuch nach."
+    },
+    {
+      "tokens": [
+        {"t": "目当て", "r": "めあて", "ruby": [["目当", "めあ"], ["て", ""]], "g": "gesucht"},
+        {"t": "の"},
+        {"t": "語", "r": "ご", "g": "Wort", "j": 5},
+        {"t": "を"},
+        {"t": "探す", "r": "さがす", "ruby": [["探", "さが"], ["す", ""]], "g": "suchen", "j": 4},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "となり", "g": "benachbart", "j": 5},
+        {"t": "の"},
+        {"t": "語", "r": "ご", "g": "Wort", "j": 5},
+        {"t": "や"},
+        {"t": "例文", "r": "れいぶん", "g": "Beispielsatz"},
+        {"t": "まで"},
+        {"t": "目", "r": "め", "g": "目に入る = ins Auge fallen", "j": 5},
+        {"t": "に"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineinkommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Während man das gesuchte Wort sucht, fallen einem auch benachbarte Wörter und Beispielsätze ins Auge."
+    },
+    {
+      "tokens": [
+        {"t": "意味", "r": "いみ", "g": "Bedeutung", "j": 5},
+        {"t": "が"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "も"},
+        {"t": "出ていれば", "r": "でていれば", "ruby": [["出", "で"], ["ていれば", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "、"},
+        {"t": "文", "r": "ぶん", "g": "Satz", "j": 3},
+        {"t": "に"},
+        {"t": "合う", "r": "あう", "ruby": [["合", "あ"], ["う", ""]], "g": "passen", "j": 4},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "かかった", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "苦労", "r": "くろう", "g": "Mühe", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "覚えた", "r": "おぼえた", "ruby": [["覚", "おぼ"], ["えた", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "語", "r": "ご", "g": "Wort", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "忘れていない", "r": "わすれていない", "ruby": [["忘", "わす"], ["れていない", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es kostete Zeit, aber die so mühsam gelernten Wörter habe ich bis heute nicht vergessen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もちろん", "g": "natürlich", "j": 4},
+        {"t": "、"},
+        {"t": "辞書", "r": "じしょ", "g": "Wörterbuch", "j": 5},
+        {"t": "だけ"},
+        {"t": "が"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "だ"},
+        {"t": "と", "gr": "g3"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g3"},
+        {"t": "わけ", "g": "わけではない = heißt nicht, dass", "j": 4, "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Natürlich ist das Wörterbuch nicht die einzige gute Methode."
+    },
+    {
+      "tokens": [
+        {"t": "アプリ", "g": "App"},
+        {"t": "を"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "を"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung", "j": 5},
+        {"t": "を"},
+        {"t": "予想", "r": "よそう", "g": "Vermutung", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch wenn man eine App benutzt, kann man die Bedeutung erraten, bevor man die Antwort ansieht."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "の"},
+        {"t": "新しさ", "r": "あたらしさ", "ruby": [["新", "あたら"], ["しさ", ""]], "g": "Neuheit"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なく", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の"},
+        {"t": "頭", "r": "あたま", "g": "Kopf", "j": 5},
+        {"t": "を"},
+        {"t": "働かせる", "r": "はたらかせる", "ruby": [["働", "はたら"], ["かせる", ""]], "b": "働く", "g": "anstrengen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "lassen, bewahren", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist nicht das Wichtige weniger, wie neu das Werkzeug ist, als sich Zeit zu bewahren, in der der eigene Kopf arbeitet?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とは限らない",
+      "j": 3,
+      "de": "Satz + とは限らない: nicht unbedingt …",
+      "ex": "{高|たか}い{物|もの}がいい{物|もの}とは{限|かぎ}らない。",
+      "exDe": "Teures ist nicht unbedingt gut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たびに",
+      "j": 3,
+      "de": "Wörterbuchform + たびに: jedes Mal, wenn …",
+      "ex": "この{写真|しゃしん}を{見|み}るたびに、{旅行|りょこう}を{思|おも}い{出|だ}す。",
+      "exDe": "Jedes Mal, wenn ich das Foto sehe, denke ich an die Reise."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜というわけではない",
+      "j": 3,
+      "de": "Satz + というわけではない: das heißt nicht, dass …",
+      "ex": "{嫌|きら}いというわけではない。",
+      "exDe": "Es ist nicht so, dass ich es nicht mag."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ほんやくアプリについて、{筆者|ひっしゃ}はどう考えているか。",
+      "qDe": "Wie denkt der Text über Übersetzungs-Apps?",
+      "options": ["まちがいが多いので、使わないほうがよい", "急ぐときには役立つが、勉強の力がつくかは別の問題だ", "勉強する人には、いちばんよい方法だ", "仕事では使いにくく、学校でだけ便利だ"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: bei Eile nützlich, beim Lernen nicht unbedingt.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Fehler werden nicht erwähnt.",
+          "ja": "まちがいの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 助かる道具 und とは限らない.",
+          "ja": "便利でも、勉強になるとは限りません。",
+          "stellen": [[1, "これほど助かる道具はない"], [2, "力につながるとは限らない"]]
+        },
+        {
+          "de": "Genau das wird bezweifelt.",
+          "ja": "そうとは限りません。",
+          "stellen": [[2, "とは限らない"]]
+        },
+        {
+          "de": "Es ist eher umgekehrt.",
+          "ja": "仕事で役に立ちます。",
+          "stellen": [[1, "仕事で急いでいるとき"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "辞書を引いていたころ、{筆者|ひっしゃ}にはどんなことが起きたか。",
+      "qDe": "Was geschah beim Nachschlagen?",
+      "options": ["探していた語がいつも見つからなかった", "となりの席の友だちに意味を教えてもらった", "例文を読むのがめんどうで、飛ばしていた", "調べたい語のほかの情報にも、自然にふれることになった"],
+      "answer": 3,
+      "explain": "Satz 5: Nachbarwörter und Beispiele fielen auf.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Von Misserfolg ist nicht die Rede.",
+          "ja": "見つからないとは書いてありません。",
+          "stellen": [[4, "目当ての語を探す"]]
+        },
+        {
+          "de": "Mit となり ist das Nachbarwort gemeint.",
+          "ja": "となりの語です。",
+          "stellen": [[4, "となりの語"]]
+        },
+        {
+          "de": "Die Beispiele fielen sogar ins Auge.",
+          "ja": "例文も目に入りました。",
+          "stellen": [[4, "例文まで目に入る"]]
+        },
+        {
+          "de": "Umschreibt となりの語や例文まで目に入る.",
+          "ja": "ほかの語や例文も見ました。",
+          "stellen": [[4, "となりの語や例文まで目に入る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "アプリを使う場合について、{筆者|ひっしゃ}はどんな工夫をすすめているか。",
+      "qDe": "Welchen Kniff empfiehlt der Text für Apps?",
+      "options": ["{結果|けっか}を確かめる前に、まず{自分|じぶん}で考えてみる", "二つ以上のアプリの答えをくらべる", "出てきた答えを、紙に何度も書く", "むずかしい文のときだけ使う"],
+      "answer": 0,
+      "explain": "Satz 9: erst raten, dann nachsehen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Umschreibt 答えを見る前に意味を予想してみる.",
+          "ja": "先に意味を考えます。",
+          "stellen": [[8, "答えを見る前に意味を予想してみる"]]
+        },
+        {
+          "de": "Ein Vergleich von Apps kommt nicht vor.",
+          "ja": "くらべる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Abschreiben wird nicht empfohlen.",
+          "ja": "書く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine solche Regel gibt es nicht.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["紙の辞書は、アプリよりいつもすぐれている", "新しい道具が出たら、早く使い始めるべきだ", "何を使うにしても、{自分|じぶん}で考える過程をなくさないことが重要だ", "外国語は、時間をかけなくても覚えられる"],
+      "answer": 2,
+      "explain": "Satz 10: Wichtig ist Zeit zum eigenen Denken.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Das bestreitet Satz 8 selbst.",
+          "ja": "辞書だけがいいのではありません。",
+          "stellen": [[7, "辞書だけがよい方法だというわけではない"]]
+        },
+        {
+          "de": "Neuheit ist gerade nicht entscheidend.",
+          "ja": "新しさは大切ではありません。",
+          "stellen": [[9, "道具の新しさではなく"]]
+        },
+        {
+          "de": "Umschreibt 自分の頭を働かせる時間を残す.",
+          "ja": "{自分|じぶん}で考える時間が大切です。",
+          "stellen": [[9, "自分の頭を働かせる時間を残すこと"]]
+        },
+        {
+          "de": "Mühe half beim Behalten.",
+          "ja": "苦労して覚えた語は忘れません。",
+          "stellen": [[6, "苦労して覚えた語"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,100 @@
+{
+ "titel": "Topinya di mana?",
+ "woerter": {
+  "Mütze": "topi",
+  "(Thema)": "(topik)",
+  "wo": "di mana",
+  "Morgen": "pagi",
+  "ich": "aku",
+  "(Nachfrage)": "(tanya)",
+  "rot": "merah",
+  "(Subjekt)": "(subjek)",
+  "da sein, haben": "ada",
+  "ist": "adalah",
+  "Tasche": "tas",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "auch": "juga",
+  "Schreibtisch": "meja",
+  "unten; 山の下 = Fuß des Berges": "bawah; 山の下 = kaki gunung",
+  "(meine) Mutter": "ibu(ku)",
+  "fragen": "bertanya",
+  "wissen": "tahu",
+  "zufällig": "tiba-tiba",
+  "Tür": "pintu",
+  "Richtung": "arah",
+  "(Objekt)": "(objek)",
+  "sehen": "melihat",
+  "Hund": "anjing",
+  "Moko (Name)": "Moko (nama)",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "oben, über": "atas",
+  "schlafen": "tidur",
+  "hier": "di sini",
+  "lachen": "tertawa",
+  "Kopf": "kepala",
+  "aufsetzen": "meletakkan",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang tidak ada pagi itu?",
+   "erklaerung": "Kalimat 1: topi merah.",
+   "gruende": [
+    "“かばん” tidak ada di teks.",
+    "“つくえ” tidak ada di teks.",
+    "“かさ” tidak ada di teks.",
+    "Kalimat 1: topi merah."
+   ]
+  },
+  {
+   "frage": "Di mana topinya?",
+   "erklaerung": "Kalimat 5: di bawah anjing.",
+   "gruende": [
+    "Tidak ada di tas.",
+    "Anjing tidur di atasnya.",
+    "Tidak ada di bawah meja.",
+    "Kamar ibu tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan “aku” di akhir?",
+   "erklaerung": "Kalimat 7: memakaikan topi ke anjing.",
+   "gruende": [
+    "Tidak dimarahi.",
+    "Tidak membeli.",
+    "Meletakkan topi di kepala anjing.",
+    "Tidak diberikan ke ibu."
+   ]
+  },
+  {
+   "frage": "Apa yang paling dekat dengan ふと?",
+   "erklaerung": "ふと = tiba-tiba.",
+   "gruende": [
+    "Tanpa sengaja.",
+    "Itu berarti berkali-kali.",
+    "Itu berarti terus.",
+    "Itu berarti pelan."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A にも B にも + negatif: tidak di A maupun di B.",
+   "beispiel": "Buku itu tidak di meja maupun di kursi."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + と: ketika …",
+   "beispiel": "Waktu jendela dibuka, ada burung."
+  }
+ },
+ "saetze": {
+  "0": "Pagi itu topi merah saya tidak ada.",
+  "1": "Tidak ada di dalam tas maupun di bawah meja.",
+  "3": "Ketika saya tiba-tiba melihat ke arah pintu, di sana ada anjing saya, Moko.",
+  "4": "Moko sedang tidur di atas topi itu.",
+  "5": "“Ternyata di sini,” kata saya sambil tertawa.",
+  "6": "Saya juga menaruh topi itu di kepala Moko."
+ }
+}

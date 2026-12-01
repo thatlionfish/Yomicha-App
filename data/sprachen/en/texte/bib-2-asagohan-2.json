@@ -1,0 +1,110 @@
+{
+ "titel": "Now I eat breakfast",
+ "woerter": {
+  "Frühstück": "breakfast",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "werden": "to become",
+  "vor; vorher": "before; in front",
+  "(Thema)": "(topic)",
+  "fast (alles)": "almost",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "bis zur letzten Minute": "until the last minute",
+  "bis": "until",
+  "schlafen": "to sleep",
+  "aus": "from",
+  "auch, selbst": "even",
+  "während des Unterrichts": "during class",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Bauch": "stomach",
+  "(Subjekt)": "(subject)",
+  "(おなかがすく = Hunger bekommen)": "(おなかがすく = to get hungry)",
+  "Lernen": "study",
+  "Konzentration": "concentration",
+  "können": "can, to be able",
+  "deshalb": "so",
+  "letzten Monat": "last month",
+  "15 Minuten": "15 minutes",
+  "früh": "early",
+  "aufstehen": "to get up",
+  "Sache; das, was …": "thing; the act of …",
+  "machen": "to make",
+  "Speisekarte": "menu",
+  "Brot": "bread",
+  "und": "and",
+  "Banane": "banana",
+  "Joghurt": "yogurt",
+  "einfach": "simple",
+  "Mittagessen": "lunch",
+  "munter, fit": "energetic",
+  "(つもりでいる = glauben zu)": "(つもりでいる = to think one is)",
+  "(können)": "(can)",
+  "(höflich)": "(polite)",
+  "manchmal": "sometimes",
+  "der Tag davor": "the day before",
+  "(Zugehörigkeit)": "(of)",
+  "Nacht": "night",
+  "machen, kochen": "to make",
+  "Suppe": "soup",
+  "auch": "also",
+  "(Medizin) einnehmen": "to take (medicine)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer skip breakfast?",
+   "erklaerung": "Sentence 2: they slept until the last minute.",
+   "gruende": [
+    "No dislike is mentioned.",
+    "Correct: they slept until the last minute.",
+    "Who cooks is not the point.",
+    "Money is not mentioned."
+   ]
+  },
+  {
+   "frage": "What happened without breakfast?",
+   "erklaerung": "Sentence 3: they could not concentrate.",
+   "gruende": [
+    "Lateness is not mentioned.",
+    "Friends do not appear.",
+    "No teacher scolding.",
+    "Correct: they could not concentrate."
+   ]
+  },
+  {
+   "frage": "What is true of breakfast now?",
+   "erklaerung": "Sentence 6: it is simple.",
+   "gruende": [
+    "Correct: it is simple.",
+    "It is bread-based.",
+    "No shop is mentioned.",
+    "It is quick and easy."
+   ]
+  },
+  {
+   "frage": "How is 勉強 read?",
+   "erklaerung": "勉強 is read べんきょう.",
+   "gruende": [
+    "けんきゅう is written 研究.",
+    "べんり is written 便利.",
+    "Correct: 勉強 is read べんきょう.",
+    "りょこう is written 旅行."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + からです: it's because …",
+   "beispiel": "I'm sleepy. It's because I stayed up late."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことにする: to decide to …",
+   "beispiel": "I decided to walk every day."
+  }
+ },
+ "saetze": {
+  "1": "That was because I slept until the last possible moment.",
+  "2": "But I got hungry during class and couldn't concentrate on studying.",
+  "5": "It's simple, but it keeps me going until lunch."
+ }
+}

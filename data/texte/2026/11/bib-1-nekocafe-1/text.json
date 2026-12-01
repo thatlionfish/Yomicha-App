@@ -1,0 +1,259 @@
+{
+  "id": "bib-1-nekocafe-1",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Im Katzencafé",
+  "title": [
+    {"t": "ねこ", "g": "Katze", "j": 5},
+    {"t": "カフェ", "g": "Café"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g1"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "十ぴき", "r": "じゅっぴき", "ruby": [["十", "じゅっ"], ["ぴき", ""]], "g": "zehn (Tiere)", "say": "じゅっぴき"},
+        {"t": "いました", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Raum waren zehn Katzen."
+    },
+    {
+      "tokens": [
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しずか", "g": "ruhig", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Alle Katzen waren sehr ruhig."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ひざ", "g": "Schoß", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のりました", "b": "のる", "g": "sich setzen auf", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine weiße Katze ist auf meinen Schoß gestiegen."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "あたたかくて", "b": "あたたかい", "g": "warm", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "うごけません", "b": "うごける", "g": "sich bewegen können"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Sie war sehr warm, und ich konnte mich nicht bewegen."
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のんで", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "、"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "とりました", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe Kaffee getrunken und viele Fotos gemacht."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と",
+      "j": 5,
+      "de": "Person + と: zusammen mit …",
+      "ex": "{友|とも}だちと{行|い}きます。",
+      "exDe": "Ich gehe mit Freunden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜て",
+      "j": 5,
+      "de": "て-Form + Satz: Grund oder Reihenfolge.",
+      "ex": "{疲|つか}れて、{寝|ね}ました。",
+      "exDe": "Ich war müde und ging schlafen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "へやに、ねこは何びきいましたか。",
+      "qDe": "Wie viele Katzen waren im Raum?",
+      "options": ["二ひき", "三びき", "十ぴき", "五ひき"],
+      "answer": 2,
+      "explain": "Satz 2: zehn Katzen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Zwei steht nicht da.",
+          "ja": "二ひきではありません。",
+          "stellen": [[1, "十ぴき"]]
+        },
+        {
+          "de": "Drei steht nicht da.",
+          "ja": "三びきではありません。",
+          "stellen": [[1, "十ぴき"]]
+        },
+        {
+          "de": "Satz 2: ねこが十ぴき.",
+          "ja": "「ねこが十ぴきいました」とあります。",
+          "stellen": [[1, "十ぴき"]]
+        },
+        {
+          "de": "Fünf steht nicht da.",
+          "ja": "五ひきではありません。",
+          "stellen": [[1, "十ぴき"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "白いねこは、何をしましたか。",
+      "qDe": "Was hat die weiße Katze getan?",
+      "options": ["「わたし」のひざにのりました", "コーヒーをのみました", "へやの外へ行きました", "大きいこえでなきました"],
+      "answer": 0,
+      "explain": "Satz 4: Sie stieg auf den Schoß.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Satz 4: ひざの上にのりました.",
+          "ja": "ひざの上にのりました。",
+          "stellen": [[3, "ひざの上にのりました"]]
+        },
+        {
+          "de": "Den Kaffee trinkt „ich“.",
+          "ja": "コーヒーは「わたし」がのみました。",
+          "stellen": [[5, "コーヒーをのんで"]]
+        },
+        {
+          "de": "Die Katze bleibt da.",
+          "ja": "外へは行きません。",
+          "stellen": [[3, "上にのりました"]]
+        },
+        {
+          "de": "Die Katzen waren ruhig.",
+          "ja": "ねこはしずかでした。",
+          "stellen": [[2, "とてもしずかでした"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はねこカフェで何をしましたか。",
+      "qDe": "Was hat „ich“ im Café gemacht?",
+      "options": ["ひるねをしました", "本を読みました", "ごはんを{作|つく}りました", "しゃしんをとりました"],
+      "answer": 3,
+      "explain": "Satz 6: viele Fotos gemacht.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Schlafen kommt nicht vor.",
+          "ja": "ねていません。",
+          "stellen": []
+        },
+        {
+          "de": "Lesen kommt nicht vor.",
+          "ja": "本はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Gekocht wird nicht.",
+          "ja": "ごはんは{作|つく}っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 6: しゃしんをたくさんとりました.",
+          "ja": "しゃしんをとりました。",
+          "stellen": [[5, "しゃしんをたくさんとりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「うごけませんでした」と{同|おな}じ{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „うごけませんでした“?",
+      "options": ["うごきたかったです", "うごくことができませんでした", "たくさんうごきました", "うごいてもよかったです"],
+      "answer": 1,
+      "explain": "うごける = sich bewegen können, verneint.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre ein Wunsch.",
+          "ja": "「たい」の意味はありません。",
+          "stellen": [[4, "うごけません"]]
+        },
+        {
+          "de": "Potentialform verneint: konnte nicht.",
+          "ja": "できなかった、という意味です。",
+          "stellen": [[4, "うごけませんでした"]]
+        },
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[4, "うごけません"]]
+        },
+        {
+          "de": "Das wäre eine Erlaubnis.",
+          "ja": "ゆるしの意味ではありません。",
+          "stellen": [[4, "うごけません"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

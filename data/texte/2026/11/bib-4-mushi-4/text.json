@@ -1,0 +1,377 @@
+{
+  "id": "bib-4-mushi-4",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Insektengesang in Herbstnächten",
+  "title": [
+    {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+    {"t": "の"},
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+    {"t": "に"},
+    {"t": "鳴く", "r": "なく", "ruby": [["鳴", "な"], ["く", ""]], "g": "zirpen, rufen", "j": 5},
+    {"t": "虫", "r": "むし", "g": "Insekt", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "が"},
+        {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "enden, fertig sein", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "草", "r": "くさ", "g": "Gras", "j": 4},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "から"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "の"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が"},
+        {"t": "聞こえて", "r": "きこえて", "ruby": [["聞", "き"], ["こえて", ""]], "b": "聞こえる", "g": "zu hören sein", "j": 4},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn der Sommer zu Ende geht, hört man abends aus dem Gras die Stimmen der Insekten."
+    },
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を"},
+        {"t": "楽しむ", "r": "たのしむ", "ruby": [["楽", "たの"], ["しむ", ""]], "g": "genießen", "j": 4},
+        {"t": "習慣", "r": "しゅうかん", "g": "Brauch", "j": 4},
+        {"t": "が"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In Japan gibt es seit alters den Brauch, diese Stimmen zu genießen."
+    },
+    {
+      "tokens": [
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "歌", "r": "うた", "g": "Gedicht, Lied", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "の"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "に"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の"},
+        {"t": "さびしさ", "g": "Einsamkeit"},
+        {"t": "を"},
+        {"t": "重ねた", "r": "かさねた", "ruby": [["重", "かさ"], ["ねた", ""]], "b": "重ねる", "g": "verbinden mit", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が"},
+        {"t": "数多く", "r": "かずおおく", "ruby": [["数多", "かずおお"], ["く", ""]], "g": "zahlreich"},
+        {"t": "残っている", "r": "のこっている", "ruby": [["残", "のこ"], ["っている", ""]], "b": "残る", "g": "erhalten sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch viele alte Gedichte sind erhalten, die in die Insektenstimmen die Wehmut des Herbstes legen."
+    },
+    {
+      "tokens": [
+        {"t": "鳴いている", "r": "ないている", "ruby": [["鳴", "な"], ["いている", ""]], "b": "鳴く", "g": "zirpen, rufen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "が"},
+        {"t": "おす", "g": "Männchen", "j": 5},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "めす", "g": "Weibchen", "j": 1},
+        {"t": "を"},
+        {"t": "呼ん", "r": "よん", "ruby": [["呼", "よ"], ["ん", ""]], "b": "呼ぶ", "g": "rufen", "j": 5},
+        {"t": "だり"},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の"},
+        {"t": "おす", "g": "Männchen", "j": 5},
+        {"t": "を"},
+        {"t": "遠ざけ", "r": "とおざけ", "ruby": [["遠", "とお"], ["ざけ", ""]], "b": "遠ざける", "g": "fernhalten"},
+        {"t": "たり"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es zirpen fast nur Männchen; sie sollen damit Weibchen rufen oder andere Männchen fernhalten."
+    },
+    {
+      "tokens": [
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "は"},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "よって", "b": "よる", "g": "によって = je nach", "j": 5, "gr": "g3"},
+        {"t": "ちがい", "g": "Unterschied", "j": 3},
+        {"t": "、"},
+        {"t": "りんりん", "g": "hell klingend (Glöckchen)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "鳴く", "r": "なく", "ruby": [["鳴", "な"], ["く", ""]], "g": "zirpen, rufen", "j": 5},
+        {"t": "スズムシ", "g": "Glockengrille"},
+        {"t": "は"},
+        {"t": "すんだ", "b": "すむ", "g": "klar sein", "j": 5},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "、"},
+        {"t": "コオロギ", "g": "Grille"},
+        {"t": "は"},
+        {"t": "やわらかい", "g": "weich", "j": 4},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hervorbringen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Stimmen unterscheiden sich je nach Art: Die hell klingende Glockengrille gibt einen klaren hohen Ton von sich, die Grille einen weichen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "を"},
+        {"t": "閉めて", "r": "しめて", "ruby": [["閉", "し"], ["めて", ""]], "b": "閉める", "g": "schließen", "j": 5},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "を"},
+        {"t": "つける", "g": "einschalten", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "が"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "、"},
+        {"t": "気づかない", "r": "きづかない", "ruby": [["気", "き"], ["づかない", ""]], "b": "気づく", "g": "bemerken", "gr": "g1"},
+        {"t": "うち", "g": "während", "j": 5, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "が"},
+        {"t": "深まっている", "r": "ふかまっている", "ruby": [["深", "ふか"], ["まっている", ""]], "b": "深まる", "g": "tiefer werden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In letzter Zeit schließen viele die Fenster und schalten die Klimaanlage ein, sodass der Herbst manchmal unbemerkt voranschreitet."
+    },
+    {
+      "tokens": [
+        {"t": "たまに", "g": "ab und zu", "j": 4},
+        {"t": "は"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "を"},
+        {"t": "消し", "r": "けし", "ruby": [["消", "け"], ["し", ""]], "b": "消す", "g": "ausschalten", "j": 5},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "を"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5, "gr": "g2"},
+        {"t": "を", "gr": "g2"},
+        {"t": "すませて", "b": "すませる", "g": "耳をすませる = lauschen", "j": 3, "gr": "g2"},
+        {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "は", "gr": "g2"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g2"},
+        {"t": "だろう", "b": "だ", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wie wäre es, ab und zu den Fernseher auszuschalten, das Fenster zu öffnen und zu lauschen?"
+    },
+    {
+      "tokens": [
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "hektisch", "j": 5},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "の"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "を"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "手がかり", "r": "てがかり", "ruby": [["手", "て"], ["がかり", ""]], "g": "Anhaltspunkt", "j": 1},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "に"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないうちに",
+      "j": 3,
+      "de": "ない + うちに: ehe man es merkt.",
+      "ex": "{知|し}らないうちに、{雨|あめ}がやんでいた。",
+      "exDe": "Ohne dass ich es merkte, hatte der Regen aufgehört."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てはどうだろう",
+      "j": 3,
+      "de": "て-Form + はどうだろう: Wie wäre es, wenn …?",
+      "ex": "{一度|いちど}、{相談|そうだん}してみてはどうだろう。",
+      "exDe": "Wie wäre es, sich einmal zu beraten?"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "Nomen + によって: je nach …",
+      "ex": "{人|ひと}によって、{考|かんが}え{方|かた}がちがう。",
+      "exDe": "Je nach Person denkt man anders."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{虫|むし}が鳴く理由として、本文で{述|の}べられているのはどれか。",
+      "qDe": "Warum zirpen die Insekten laut Text?",
+      "options": ["人に秋が来たことを知らせるため", "{暑|あつ}さから{自分|じぶん}の体を守るため", "相手を引きよせたり、ライバルを近づけないようにしたりするため", "{仲間|なかま}といっしょに眠るため"],
+      "answer": 2,
+      "explain": "Satz 4: Weibchen anlocken, Männchen fernhalten.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Tiere rufen nicht für Menschen.",
+          "ja": "人のためではありません。",
+          "stellen": [[1, "この声を楽しむ"]]
+        },
+        {
+          "de": "Hitzeschutz kommt nicht vor.",
+          "ja": "{暑|あつ}さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt めすを呼ぶ und ほかのおすを遠ざける.",
+          "ja": "めすを呼び、ほかのおすを遠くするためです。",
+          "stellen": [[3, "めすを呼んだり、ほかのおすを遠ざけたり"]]
+        },
+        {
+          "de": "Vom Schlafen ist nicht die Rede.",
+          "ja": "眠る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{虫|むし}の声のちがいについて、合うのはどれか。",
+      "qDe": "Was stimmt zu den Unterschieden der Stimmen?",
+      "options": ["スズムシは、すきとおった高い声で鳴く", "コオロギは、いちばん大きな声で鳴く", "どの{虫|むし}も、同じ高さの声で鳴く", "スズムシは、夏の昼にしか鳴かない"],
+      "answer": 0,
+      "explain": "Satz 5: Die Glockengrille klingt klar und hoch.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt すんだ高い音.",
+          "ja": "高くてきれいな音です。",
+          "stellen": [[4, "スズムシはすんだ高い音"]]
+        },
+        {
+          "de": "Über die Lautstärke steht nichts da.",
+          "ja": "大きさは書いてありません。",
+          "stellen": [[4, "コオロギはやわらかい音"]]
+        },
+        {
+          "de": "Die Stimmen unterscheiden sich.",
+          "ja": "種類でちがいます。",
+          "stellen": [[4, "声は種類によってちがい"]]
+        },
+        {
+          "de": "Es geht um Herbstnächte.",
+          "ja": "夜の話です。",
+          "stellen": [[0, "夜になると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{季節|きせつ}が進んでいることに気づきにくいのは、なぜか。",
+      "qDe": "Warum bemerkt man den Wandel oft nicht?",
+      "options": ["町から{虫|むし}がまったくいなくなったから", "秋の期間がとても{短|みじか}くなったから", "夜おそくまで働く人が多いから", "部屋を閉め切って、{冷房|れいぼう}などを使って過ごすから"],
+      "answer": 3,
+      "explain": "Satz 6: geschlossene Fenster und Klimaanlage.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Insekten sind noch da.",
+          "ja": "{虫|むし}の声は聞こえます。",
+          "stellen": [[0, "虫の声が聞こえてくる"]]
+        },
+        {
+          "de": "Über die Länge des Herbstes steht nichts da.",
+          "ja": "秋の長さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Arbeitszeiten kommen nicht vor.",
+          "ja": "仕事の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 窓を閉めてエアコンをつける.",
+          "ja": "窓を閉めてエアコンを使うからです。",
+          "stellen": [[5, "窓を閉めてエアコンをつける家が多く"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめていることは何か。",
+      "qDe": "Was wird empfohlen?",
+      "options": ["{虫|むし}をつかまえて、家で育てること", "静かな時間を作って、外の音に注意を向けてみること", "{虫|むし}をよんだ古い歌を覚えること", "夜はできるだけ早く眠ること"],
+      "answer": 1,
+      "explain": "Satz 7: Fernseher aus, Fenster auf, lauschen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Halten wird nicht vorgeschlagen.",
+          "ja": "{飼|か}う話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt テレビを消し、窓を開けて耳をすませる.",
+          "ja": "音を静かに聞くことです。",
+          "stellen": [[6, "テレビを消し、窓を開けて耳をすませて"]]
+        },
+        {
+          "de": "Die Gedichte sind nur ein Beispiel.",
+          "ja": "歌は例です。",
+          "stellen": [[2, "古い歌にも"]]
+        },
+        {
+          "de": "Vom Schlafen ist nicht die Rede.",
+          "ja": "眠る話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

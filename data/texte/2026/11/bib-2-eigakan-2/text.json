@@ -1,0 +1,295 @@
+{
+  "id": "bib-2-eigakan-2",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Im Kino",
+  "title": [
+    {"t": "映画館", "r": "えいがかん", "g": "Kino", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "映画館", "r": "えいがかん", "g": "Kino", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Sonntagnachmittag bin ich mit einem Freund ins Kino gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "アメリカ", "g": "Amerika, USA", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Gesehen haben wir einen amerikanischen Tierfilm."
+    },
+    {
+      "tokens": [
+        {"t": "始まる", "r": "はじまる", "ruby": [["始", "はじ"], ["まる", ""]], "g": "beginnen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "ポップコーン", "g": "Popcorn"},
+        {"t": "と", "g": "und"},
+        {"t": "コーラ", "g": "Cola"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なくて", "b": "ない", "g": "(ではなくて = nicht …, sondern)", "j": 5},
+        {"t": "、"},
+        {"t": "英語", "r": "えいご", "g": "Englisch", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "字", "r": "じ", "g": "Schrift", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "小さかった", "r": "ちいさかった", "ruby": [["小", "ちい"], ["さかった", ""]], "b": "小さい", "g": "klein", "j": 5, "gr": "g1"},
+        {"t": "ので", "g": "weil", "gr": "g1"},
+        {"t": "、"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "たいへん", "g": "mühsam", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Schrift war klein, deshalb war das Lesen etwas anstrengend."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "おわり", "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰った", "r": "かえった", "ruby": [["帰", "かえ"], ["った", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "なみだ", "g": "Tränen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ました", "r": "でました", "ruby": [["出", "で"], ["ました", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "字", "r": "じ", "g": "Schrift", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見ないで", "r": "みないで", "ruby": [["見", "み"], ["ないで", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "分かるように", "r": "わかるように", "ruby": [["分", "わ"], ["かるように", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "gr": "g2"},
+        {"t": "なりたい", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nächstes Mal möchte ich es verstehen, ohne die Schrift zu lesen."
+    },
+    {
+      "tokens": [
+        {"t": "帰り道", "r": "かえりみち", "ruby": [["帰", "かえ"], ["り", ""], ["道", "みち"]], "g": "Heimweg"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Satz + ので: weil, da (sachliche Begründung).",
+      "ex": "{雨|あめ}なので、うちにいます。",
+      "exDe": "Weil es regnet, bleibe ich zu Hause."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "j": 4,
+      "de": "Verb + ようになる: dahin kommen, dass man etwas tut oder kann.",
+      "ex": "{漢字|かんじ}が{読|よ}めるようになりました。",
+      "exDe": "Ich kann jetzt Kanji lesen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "見た映画は何の映画でしたか。",
+      "qDe": "Wovon handelte der Film?",
+      "options": ["車で旅行する話", "学校の先生の話", "どうぶつが出る話", "りょうりを作る話"],
+      "answer": 2,
+      "explain": "Satz 2: ein Tierfilm.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Um eine Autoreise geht es nicht.",
+          "ja": "車は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "学校の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ein Tierfilm.",
+          "ja": "動物の映画です。",
+          "stellen": [[1, "動物の映画"]]
+        },
+        {
+          "de": "Ums Kochen geht es nicht.",
+          "ja": "りょうりは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "何がたいへんでしたか。",
+      "qDe": "Was war mühsam?",
+      "options": ["小さい文字を読むこと", "長い時間すわること", "コーラを買うこと", "映画館を見つけること"],
+      "answer": 0,
+      "explain": "Satz 5: Die Untertitel waren klein.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: Die Untertitel waren klein.",
+          "ja": "字が小さかったです。",
+          "stellen": [[4, "字が小さかった"]]
+        },
+        {
+          "de": "Vom langen Sitzen ist keine Rede.",
+          "ja": "すわる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Kaufen war kein Problem.",
+          "ja": "買うのはたいへんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Kino suchen musste man nicht.",
+          "ja": "道の問題はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人がこれからしたいことは何ですか。",
+      "qDe": "Was nimmt sich die Person vor?",
+      "options": ["同じ映画をまた見ること", "アメリカに住むこと", "大きい犬をかうこと", "字にたよらず意味を知ること"],
+      "answer": 3,
+      "explain": "Satz 7: ohne Untertitel verstehen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Denselben Film will sie nicht erneut sehen.",
+          "ja": "また見るとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Auswandern kommt nicht vor.",
+          "ja": "住むとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Hundekauf kommt nicht vor.",
+          "ja": "犬は映画の中だけです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ohne Untertitel verstehen.",
+          "ja": "字を見ないで{分|わ}かりたいです。",
+          "stellen": [[6, "字を見ないで"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「映画館」の読み方はどれですか。",
+      "qDe": "Wie liest man 映画館?",
+      "options": ["としょかん", "えいがかん", "びじゅつかん", "たいいくかん"],
+      "answer": 1,
+      "explain": "映画館 liest man えいがかん.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "としょかん schreibt man 図書館.",
+          "ja": "としょかんは図書館です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 映画館 liest man えいがかん.",
+          "ja": "映画館（えいがかん）です。",
+          "stellen": [[0, "映画館"]]
+        },
+        {
+          "de": "びじゅつかん schreibt man 美術館.",
+          "ja": "びじゅつかんは美術館です。",
+          "stellen": []
+        },
+        {
+          "de": "たいいくかん schreibt man 体育館.",
+          "ja": "たいいくかんは体育館です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

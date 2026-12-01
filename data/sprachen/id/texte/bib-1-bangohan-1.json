@@ -1,0 +1,102 @@
+{
+ "titel": "Makan malam hari ini",
+ "woerter": {
+  "heute Abend": "malam ini",
+  "(Zugehörigkeit)": "(dari)",
+  "Abendessen": "makan malam",
+  "heute": "hari ini",
+  "(Thema)": "(topik)",
+  "ich": "aku",
+  "(Subjekt)": "(subjek)",
+  "(Objekt)": "(objek)",
+  "machen, zubereiten": "membuat, menyiapkan",
+  "Kühlschrank": "kulkas",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Ei": "telur",
+  "und": "dan",
+  "Tomate": "tomat",
+  "da sein, haben": "ada",
+  "Omelett": "omelet",
+  "Salat": "salad",
+  "tun, machen": "melakukan",
+  "Vater": "ayah",
+  "Reis, Essen": "nasi, makanan",
+  "viele": "banyak",
+  "essen": "makan",
+  "weil": "karena",
+  "etwas mehr": "agak banyak",
+  "sieben Uhr": "jam tujuh",
+  "(meine) Mutter": "ibu(ku)",
+  "nach Hause kommen": "pulang",
+  "lecker": "enak",
+  "sagen": "berkata",
+  "(für mich) tun": "melakukan (untukku)",
+  "froh": "senang",
+  "ist": "adalah",
+  "Nachtisch": "pencuci mulut",
+  "Apfel": "apel",
+  "ausgeben, servieren": "menyajikan, membagikan",
+  "jetzt": "sekarang",
+  "aus": "dari",
+  "kochen, zubereiten": "memasak",
+  "anfangen": "mulai"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa yang memasak malam ini?",
+   "erklaerung": "Kalimat 1: penulisnya sendiri.",
+   "gruende": [
+    "Ayah yang makan.",
+    "Benar: penulisnya sendiri.",
+    "Ibu pulang nanti.",
+    "Tidak ada teman."
+   ]
+  },
+  {
+   "frage": "Akan memasak apa?",
+   "erklaerung": "Kalimat 3: omelet dan salad.",
+   "gruende": [
+    "Bukan kari.",
+    "Tidak ada ikan.",
+    "Benar: omelet dan salad.",
+    "Bukan ramen."
+   ]
+  },
+  {
+   "frage": "Mengapa memasak lebih banyak?",
+   "erklaerung": "Kalimat 4: ayah makan banyak.",
+   "gruende": [
+    "Benar: ayah makan banyak.",
+    "Tidak ada tamu.",
+    "Besok tidak disebut.",
+    "Telur lama tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 七時?",
+   "erklaerung": "七時 dibaca しちじ.",
+   "gruende": [
+    "いちじ ditulis 一時.",
+    "はちじ ditulis 八時.",
+    "くじ ditulis 九時.",
+    "Benar: 七時 dibaca しちじ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + にする: memilih …",
+   "beispiel": "Saya pilih kopi."
+  },
+  "g2": {
+   "bedeutung": "Klausa + ので: karena",
+   "beispiel": "Karena hujan, saya di rumah."
+  }
+ },
+ "saetze": {
+  "0": "Hari ini saya yang memasak makan malam.",
+  "2": "Saya akan membuat omelet dan salad.",
+  "3": "Ayah makan banyak nasi, jadi saya membuat lebih.",
+  "4": "Jam tujuh ayah dan ibu pulang."
+ }
+}

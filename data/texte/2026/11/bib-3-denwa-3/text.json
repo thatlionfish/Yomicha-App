@@ -1,0 +1,313 @@
+{
+  "id": "bib-3-denwa-3",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Auf Japanisch telefonieren",
+  "title": [
+    {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "かける", "g": "(電話をかける = anrufen)", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "慣れて", "r": "なれて", "ruby": [["慣", "な"], ["れて", ""]], "b": "慣れる", "g": "sich gewöhnen", "j": 4},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "どきどき", "g": "Herzklopfen haben", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Auch wenn ich mich ans Japanischsprechen gewöhnt habe, bekomme ich beim Telefonieren immer noch etwas Herzklopfen."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見えない", "r": "みえない", "ruby": [["見", "み"], ["えない", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn man sieht weder das Gesicht noch die Handbewegungen des Gegenübers und muss allein aus den Worten verstehen."
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "言いたい", "r": "いいたい", "ruby": [["言", "い"], ["いたい", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめて", "b": "まとめる", "g": "zusammenstellen", "j": 3, "gr": "g2"},
+        {"t": "から", "g": "aus", "gr": "g2"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけた", "b": "かける", "g": "(電話をかける = anrufen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich habe das, was ich sagen wollte, in einer kurzen Notiz zusammengefasst und dann angerufen."
+    },
+    {
+      "tokens": [
+        {"t": "聞き取れない", "r": "ききとれない", "ruby": [["聞", "き"], ["き", ""], ["取", "と"], ["れない", ""]], "b": "聞き取れる", "g": "(gehört) verstehen können"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "落ち着いて", "r": "おちついて", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["いて", ""]], "b": "落ち着く", "g": "ruhig"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn ich etwas nicht verstand, sagte ich ruhig: „Noch einmal, bitte.“"
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "くり返して", "r": "くりかえして", "ruby": [["くり", ""], ["返", "かえ"], ["して", ""]], "b": "くり返す", "g": "wiederholen"},
+        {"t": "くれて", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "、"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ぶじ", "g": "ohne Zwischenfall", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Person im Restaurant wiederholte es langsam, und die Reservierung war ohne Probleme erledigt."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "と", "g": "und"},
+        {"t": "正直", "r": "しょうじき", "g": "ehrlich", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich denke, ehrlich zu sagen, dass man etwas nicht versteht, gehört auch zu den wichtigen Gesprächsfähigkeiten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになる",
+      "j": 3,
+      "de": "„es ergibt sich, dass …“.",
+      "ex": "{来月|らいげつ}、{大阪|おおさか}へ{行|い}くことになった。",
+      "exDe": "Es hat sich ergeben, dass ich nächsten Monat nach Osaka fahre."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "„nachdem …“.",
+      "ex": "{手|て}を{洗|あら}ってから{食|た}べる。",
+      "exDe": "Ich esse, nachdem ich die Hände gewaschen habe."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が電話でどきどきするのはなぜか。",
+      "qDe": "Warum macht das Telefonieren nervös?",
+      "options": ["電話の料金が高くて、早く切りたいから。", "日本語をまだ一度も話したことがないから。", "店の人がいつも早口で、親切ではないから。", "相手の様子が見えず、言葉だけが頼りだから。"],
+      "answer": 3,
+      "explain": "Satz 2: Gesicht und Gesten fehlen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Kosten kommen nicht vor.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Person spricht schon Japanisch.",
+          "ja": "日本語に慣れてきています。",
+          "stellen": [[0, "慣れてきても"]]
+        },
+        {
+          "de": "Der Mensch im Laden war freundlich.",
+          "ja": "店の人はゆっくり言ってくれました。",
+          "stellen": [[5, "ゆっくりくり返してくれて"]]
+        },
+        {
+          "de": "„Nur über Worte verstehen“ ist umschrieben.",
+          "ja": "顔が見えず、言葉だけで理解するからです。",
+          "stellen": [[1, "顔や手の動きが見えない"], [1, "言葉だけで理解"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "電話をかける前に、{筆者|ひっしゃ}は何をしたか。",
+      "qDe": "Was tat die Person vor dem Anruf?",
+      "options": ["電話の言葉を全部、覚えるまで何日も{練習|れんしゅう}した。", "話す内容を、{短|みじか}く書いて{整理|せいり}した。", "店まで行って、場所を確かめた。", "友だちに代わりに電話してもらった。"],
+      "answer": 1,
+      "explain": "Satz 4: Eine kurze Notiz vorbereitet.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Von tagelangem Üben steht nichts da.",
+          "ja": "何日も{練習|れんしゅう}した話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„In einer Notiz zusammenfassen“ ist umschrieben.",
+          "ja": "メモにまとめました。",
+          "stellen": [[3, "短いメモにまとめて"]]
+        },
+        {
+          "de": "Ein Besuch kommt nicht vor.",
+          "ja": "店へ行く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Person rief selbst an.",
+          "ja": "{自分|じぶん}で電話をかけました。",
+          "stellen": [[3, "電話をかけた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "聞き取れないとき、{筆者|ひっしゃ}はどうしたか。",
+      "qDe": "Was tat die Person, wenn sie etwas nicht verstand?",
+      "options": ["あわてずに、くり返してほしいと頼んだ。", "{分|わ}かったふりをして、返事をした。", "すぐに電話を切って、メールを送った。", "英語で話してほしいと頼んだ。"],
+      "answer": 0,
+      "explain": "Satz 5: ruhig um Wiederholung gebeten.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "„Bitte noch einmal“ ist die Bitte um Wiederholung.",
+          "ja": "もう一度言ってほしいと頼みました。",
+          "stellen": [[4, "もう一度お願いします"], [4, "落ち着いて"]]
+        },
+        {
+          "de": "So tun als ob wird nicht erzählt.",
+          "ja": "{分|わ}かったふりはしていません。",
+          "stellen": [[4, "もう一度お願いします"]]
+        },
+        {
+          "de": "Das Gespräch ging gut zu Ende.",
+          "ja": "電話は切っていません。",
+          "stellen": [[5, "ぶじに終わった"]]
+        },
+        {
+          "de": "Englisch kommt nicht vor.",
+          "ja": "英語の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["メモを見ながら話すのは、相手に失礼だ。", "電話は難しいので、使わないほうがよい。", "理解できないときにそう言えるのも、話す力の一つだ。", "一度で聞き取れなければ、会話は失敗である。"],
+      "answer": 2,
+      "explain": "Satz 7: Offen zu sagen, dass man nicht versteht, gehört zum Können.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Notiz half.",
+          "ja": "メモは役に立ちました。",
+          "stellen": [[3, "メモにまとめて"]]
+        },
+        {
+          "de": "Vom Vermeiden ist keine Rede.",
+          "ja": "電話をやめる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den letzten Satz.",
+          "ja": "{分|わ}からないと言うことも大切な力です。",
+          "stellen": [[6, "分からないと正直に伝えること"]]
+        },
+        {
+          "de": "Beim zweiten Mal klappte es gut.",
+          "ja": "聞き直しても、うまくいきました。",
+          "stellen": [[5, "ぶじに終わった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

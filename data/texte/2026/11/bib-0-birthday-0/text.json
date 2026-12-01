@@ -1,0 +1,139 @@
+{
+  "id": "bib-0-birthday-0",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Kens Geburtstag",
+  "title": [
+    {"t": "ケン", "g": "Ken (Name)"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "バースデー", "g": "Geburtstag"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ケン", "g": "Ken (Name)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "バースデー", "g": "Geburtstag"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ともだち", "g": "Freunde", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくりました", "b": "つくる", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Seine Freunde haben einen Kuchen gebacken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ろうそく", "g": "Kerzen", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ななほん", "g": "sieben (lange Dinge)"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es sind sieben Kerzen."
+    },
+    {
+      "tokens": [
+        {"t": "ケン", "g": "Ken (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "びっくり", "g": "Überraschung"},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "zusammen"},
+        {"t": "うた", "g": "Lied", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うたいました", "b": "うたう", "g": "singen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Alle haben zusammen ein Lied gesungen."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ともだちはなにをつくりましたか。",
+      "qDe": "Was haben die Freunde gemacht?",
+      "options": ["うた", "ケーキ", "パン", "ろうそく"],
+      "answer": 1,
+      "explain": "Satz 2: ケーキをつくりました。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Lied haben sie gesungen, nicht gemacht.",
+          "ja": "うたはうたいました。",
+          "stellen": [[4, "うたをうたいました"]]
+        },
+        {
+          "de": "Satz 2: ケーキをつくりました.",
+          "ja": "「ケーキをつくりました」とあります。",
+          "stellen": [[1, "ケーキをつくりました"]]
+        },
+        {
+          "de": "Brot kommt nicht vor.",
+          "ja": "パンはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Kerzen werden nur gezählt.",
+          "ja": "ろうそくはかずだけです。",
+          "stellen": [[2, "ろうそくはななほん"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ろうそくはなんぼんですか。",
+      "qDe": "Wie viele Kerzen?",
+      "options": ["さんぼん", "ごほん", "じゅっぽん", "ななほん"],
+      "answer": 3,
+      "explain": "Satz 3: ななほんです。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Drei steht nicht da.",
+          "ja": "さんぼんではありません。",
+          "stellen": [[2, "ななほん"]]
+        },
+        {
+          "de": "Fünf steht nicht da.",
+          "ja": "ごほんではありません。",
+          "stellen": [[2, "ななほん"]]
+        },
+        {
+          "de": "Zehn steht nicht da.",
+          "ja": "じゅっぽんではありません。",
+          "stellen": [[2, "ななほん"]]
+        },
+        {
+          "de": "Satz 3: ななほん.",
+          "ja": "「ろうそくはななほんです」とあります。",
+          "stellen": [[2, "ななほんです"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

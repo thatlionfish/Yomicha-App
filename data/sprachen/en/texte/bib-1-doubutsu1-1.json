@@ -1,0 +1,104 @@
+{
+ "titel": "A day at the zoo",
+ "woerter": {
+  "Zoo": "zoo",
+  "(Zugehörigkeit)": "(of)",
+  "ein Tag": "one day",
+  "(金よう日 = Freitag)": "(金よう日 = Friday)",
+  "Tag": "day",
+  "Schule": "school",
+  "alle": "everyone",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "an": "to",
+  "gehen": "to go",
+  "am meisten": "most",
+  "beliebt": "popular",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "(Thema)": "(topic)",
+  "Panda": "panda",
+  "ist": "is",
+  "viele": "many",
+  "Mensch, Person": "person",
+  "aufgereiht sein": "to be lined up",
+  "ich": "I",
+  "groß": "big",
+  "Elefant": "elephant",
+  "gern haben": "to like",
+  "lang": "long",
+  "Nase, Rüssel": "nose, trunk",
+  "Wasser": "water",
+  "(Objekt)": "(object)",
+  "trinken": "to drink",
+  "Mittag": "midday",
+  "Baum": "tree",
+  "unten": "below",
+  "Lunchbox (mitgebrachtes Essen)": "lunchbox (food brought from home)",
+  "essen": "to eat",
+  "heimgehen": "to go home",
+  "vor; vorher": "before; in front",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Foto": "photo",
+  "(Foto) machen": "to take (a photo)",
+  "außerdem; wieder": "also; again",
+  "gehen, fahren": "to go",
+  "in großen Schlucken": "in big gulps"
+ },
+ "fragen": [
+  {
+   "frage": "Who did the writer go with?",
+   "erklaerung": "Sentence 1: with everyone from school.",
+   "gruende": [
+    "No company.",
+    "No family.",
+    "Correct: with everyone from school.",
+    "Not alone."
+   ]
+  },
+  {
+   "frage": "Which animal does the writer like?",
+   "erklaerung": "Sentence 4: the elephant.",
+   "gruende": [
+    "Correct: the elephant.",
+    "The panda is popular, not the writer's favourite.",
+    "No lion.",
+    "No monkeys."
+   ]
+  },
+  {
+   "frage": "Where was lunch eaten?",
+   "erklaerung": "Sentence 6: under a tree.",
+   "gruende": [
+    "No restaurant.",
+    "No bus.",
+    "They ate at the zoo.",
+    "Correct: under a tree."
+   ]
+  },
+  {
+   "frage": "How is 木 read?",
+   "erklaerung": "木 is read き.",
+   "gruende": [
+    "みず is written 水.",
+    "Correct: 木 is read き.",
+    "ひ is written 火.",
+    "つち is written 土."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + が好き: to like …",
+   "beispiel": "I like cats."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + 前に: before …ing",
+   "beispiel": "I read before going to bed."
+  }
+ },
+ "saetze": {
+  "0": "On Friday, everyone at school went to the zoo.",
+  "3": "I like the big elephants.",
+  "5": "At noon we ate our lunch boxes under a tree."
+ }
+}

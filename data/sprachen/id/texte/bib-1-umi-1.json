@@ -1,0 +1,102 @@
+{
+ "titel": "Ke laut naik bus",
+ "woerter": {
+  "Bus": "bus",
+  "Meer": "laut",
+  "letztes Jahr": "tahun lalu",
+  "Sommer": "musim panas",
+  "Familie": "keluarga",
+  "gehen, fahren": "pergi",
+  "Zuhause": "rumah (sendiri)",
+  "eine Stunde": "satu jam",
+  "halb": "setengah",
+  "dauern": "memakan waktu",
+  "Fenster": "jendela",
+  "zu sehen sein": "terlihat",
+  "jüngere Schwester": "adik perempuan",
+  "groß; laut": "besar; keras",
+  "Stimme": "suara",
+  "sagen": "berkata",
+  "Wasser": "air",
+  "ein wenig": "sedikit",
+  "kalt": "dingin",
+  "ich": "aku",
+  "(mein) Vater": "ayah(ku)",
+  "schwimmen": "berenang",
+  "(meine) Mutter": "ibu(ku)",
+  "Sand": "pasir",
+  "spielen": "bermain",
+  "Mittag": "siang",
+  "Laden, Lokal": "toko, rumah makan",
+  "Eis": "es krim",
+  "essen": "makan",
+  "Rückweg": "perjalanan pulang",
+  "alle": "semua",
+  "schlafen": "tidur",
+  "dieses Jahr": "tahun ini",
+  "wieder": "lagi"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa lama perjalanan dari rumah ke laut?",
+   "erklaerung": "Kalimat 2: 一時間半 – satu setengah jam sama dengan 90 menit.",
+   "gruende": [
+    "Tiga puluh menit terlalu singkat.",
+    "Setengah jamnya terlewat.",
+    "一時間半 sama dengan 90 menit.",
+    "Dua setengah jam kelebihan satu jam."
+   ]
+  },
+  {
+   "frage": "Siapa yang berenang di laut?",
+   "erklaerung": "Kalimat 5: わたしは父とおよいで – “aku” dan ayah.",
+   "gruende": [
+    "Mereka berdua bermain pasir.",
+    "Tidak semua: ibu dan adik bermain pasir.",
+    "わたしは父とおよいで – “aku” berenang bersama ayah.",
+    "Adik tidak ikut berenang – ia bermain pasir."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan keluarga di bus saat pulang?",
+   "erklaerung": "Kalimat 7: かえりのバスでは、みんなねていました – semuanya tidur.",
+   "gruende": [
+    "Es krim dimakan siang hari di toko, bukan di bus.",
+    "Suara keras itu adik saat berangkat.",
+    "Melihat laut dari jendela terjadi saat berangkat.",
+    "みんなねていました – semua tidur; ねむる juga berarti tidur."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 時間?",
+   "erklaerung": "時間 dibaca じかん (waktu, jam).",
+   "gruende": [
+    "Di sini 間 dibaca かん, bukan がん.",
+    "時 = じ, 間 = かん: じかん.",
+    "時 dibaca じ, bukan し.",
+    "じけん adalah kata lain (事件, peristiwa)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Waktu atau uang + かかる: memakan waktu atau biaya sebanyak itu.",
+   "beispiel": "Jalan kaki ke stasiun perlu sepuluh menit."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + と: “begitu …, lalu …”.",
+   "beispiel": "Begitu musim semi tiba, bunga-bunga mekar."
+  },
+  "g3": {
+   "bedeutung": "Bentuk て + いました: sesuatu sedang berlangsung.",
+   "beispiel": "Adik saya sedang menonton TV."
+  }
+ },
+ "saetze": {
+  "1": "Dari rumah ke laut butuh satu setengah jam dengan bus.",
+  "2": "Saat laut terlihat dari jendela, adik saya berseru keras, “Laut!”",
+  "4": "Saya berenang dengan ayah, sedangkan ibu dan adik bermain pasir.",
+  "5": "Siang hari kami makan es krim di sebuah toko.",
+  "6": "Di bus pulang, semuanya tertidur."
+ }
+}

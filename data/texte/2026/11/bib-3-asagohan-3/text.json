@@ -1,0 +1,320 @@
+{
+  "id": "bib-3-asagohan-3",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Zeit fürs Frühstück",
+  "title": [
+    {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一人", "r": "ひとり", "g": "allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とらない", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit ich allein lebe, habe ich oft nicht gefrühstückt."
+    },
+    {
+      "tokens": [
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "寝ていたかった", "r": "ねていたかった", "ruby": [["寝", "ね"], ["ていたかった", ""]], "b": "寝る", "g": "schlafen gehen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich wenigstens ein bisschen länger schlafen wollte."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ぼんやり", "g": "gedankenverloren", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ぐうぐう", "g": "knurrend (Magen)", "say": "グーグー"},
+        {"t": "鳴る", "r": "なる", "ruby": [["鳴", "な"], ["る", ""]], "g": "klingen, knurren", "j": 4},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Im Vormittagsunterricht war mein Kopf jedoch benebelt, und manchmal war mir mein knurrender Magen peinlich."
+    },
+    {
+      "tokens": [
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すすめられて", "b": "すすめる", "g": "empfehlen", "j": 3},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バナナ", "g": "Banane"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一本", "r": "いっぽん", "g": "ein Stück (Banane)", "j": 5},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auf Empfehlung eines Freundes fing ich damit an, erst einmal eine Banane zu essen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
+        {"t": "、"},
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "かからない", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das allein dauert keine fünf Minuten."
+    },
+    {
+      "tokens": [
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "たつ", "g": "(Zeit) vergehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3, "gr": "g1"},
+        {"t": "できるように", "b": "できる", "g": "können", "j": 5, "gr": "g1"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "晩", "r": "ばん", "g": "Abend, Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Inzwischen koche ich an manchen Tagen schon am Vorabend eine Suppe."
+    },
+    {
+      "tokens": [
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "目標", "r": "もくひょう", "g": "Ziel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立てる", "r": "たてる", "ruby": [["立", "た"], ["てる", ""]], "g": "(音を立てる = klingen)", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "、"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "続くようだ", "r": "つづくようだ", "ruby": [["続", "つづ"], ["くようだ", ""]], "b": "続く", "g": "andauern", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es scheint, dass man länger durchhält, wenn man klein anfängt, als wenn man sich hohe Ziele setzt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようになる",
+      "j": 3,
+      "de": "Veränderung: „nun können“.",
+      "ex": "{早|はや}く{起|お}きられるようになった。",
+      "exDe": "Ich kann jetzt früh aufstehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようだ",
+      "j": 3,
+      "de": "Vermutung: „anscheinend“.",
+      "ex": "{外|そと}は{寒|さむ}いようだ。",
+      "exDe": "Draußen ist es anscheinend kalt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前、{筆者|ひっしゃ}が朝食をとらなかったのはなぜか。",
+      "qDe": "Warum ließ die Person das Frühstück aus?",
+      "options": ["朝はおなかがまったくすかなかったから。", "食べ物を買うお金がなかったから。", "起きるのを、できるだけおそくしたかったから。", "{授業|じゅぎょう}が朝早すぎて、店が開いていなかったから。"],
+      "answer": 2,
+      "explain": "Satz 2: lieber länger schlafen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Der Magen knurrte sogar.",
+          "ja": "おなかはすいていました。",
+          "stellen": [[2, "おなかの音"]]
+        },
+        {
+          "de": "Geld kommt nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Länger schlafen wollen“ ist umschrieben.",
+          "ja": "長く寝ていたかったからです。",
+          "stellen": [[1, "少しでも長く寝ていたかった"]]
+        },
+        {
+          "de": "Läden werden nicht erwähnt.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "朝食をとらなかったころ、どんなことがあったか。",
+      "qDe": "Was passierte ohne Frühstück?",
+      "options": ["病気になって、学校を休むことが増えた。", "{授業中|じゅぎょうちゅう}に、何度も寝てしまって注意された。", "昼食の時間が、待てなくて帰った。", "午前の勉強中、頭がよく働かなかった。"],
+      "answer": 3,
+      "explain": "Satz 3: benebelt im Vormittagsunterricht.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Krankheit kommt nicht vor.",
+          "ja": "病気の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ermahnt wurde niemand.",
+          "ja": "注意された話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Heimgegangen ist die Person nicht.",
+          "ja": "帰った話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Benebelt“ heißt: der Kopf arbeitet schlecht.",
+          "ja": "頭がぼんやりしました。",
+          "stellen": [[2, "頭がぼんやりして"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}は、最初に何をしたか。",
+      "qDe": "Womit fing die Person an?",
+      "options": ["友人の家で朝食を食べさせてもらった。", "{短|みじか}い時間で食べられる果物を一本食べた。", "一時間早く起きて、料理を習った。", "毎朝、スープを作ることにした。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: zuerst eine Banane.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Der Freund gab nur den Rat.",
+          "ja": "友人はすすめただけです。",
+          "stellen": [[3, "友人にすすめられて"]]
+        },
+        {
+          "de": "Banane wird zu „schnell essbares Obst“.",
+          "ja": "バナナを一本食べました。",
+          "stellen": [[3, "バナナを一本食べることから"]]
+        },
+        {
+          "de": "Früher aufstehen wird nicht genannt.",
+          "ja": "早起きの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Suppe kam später.",
+          "ja": "スープは今の話です。",
+          "stellen": [[6, "今は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["{簡単|かんたん}なことから始めると、習慣は続きやすい。", "朝食は、毎日必ず{自分|じぶん}で料理するべきだ。", "{目標|もくひょう}は大きいほど、がんばることができる。", "寝る時間を{減|へ}らすのが、一番よい方法だ。"],
+      "answer": 0,
+      "explain": "Satz 8: klein anfangen hält länger.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "„Klein anfangen“ ist umschrieben.",
+          "ja": "小さく始めると、長く続きます。",
+          "stellen": [[7, "小さく始めるほうが長く続く"]]
+        },
+        {
+          "de": "Eine Banane genügte auch.",
+          "ja": "料理しなくてもいいです。",
+          "stellen": [[3, "バナナを一本"]]
+        },
+        {
+          "de": "Überzogene Ziele werden abgelehnt.",
+          "ja": "むりな{目標|もくひょう}はよくないと考えています。",
+          "stellen": [[7, "高い目標を立てるより"]]
+        },
+        {
+          "de": "Vom Schlafkürzen als Rat steht nichts da.",
+          "ja": "寝る時間の話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

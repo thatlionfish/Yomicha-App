@@ -1,0 +1,480 @@
+{
+  "id": "bib-7-karadakoe-7",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Körpergefühl und Messwerte",
+  "title": [
+    {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "腕", "r": "うで", "g": "Arm", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "着ける", "r": "つける", "ruby": [["着", "つ"], ["ける", ""]], "g": "anlegen", "j": 3},
+        {"t": "スマート", "g": "(スマートウォッチ = Smartwatch)", "j": 2},
+        {"t": "ウォッチ", "g": "Uhr"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "歩数", "r": "ほすう", "g": "Schrittzahl"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "心臓", "r": "しんぞう", "g": "Herz", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "、"},
+        {"t": "眠り", "r": "ねむり", "ruby": [["眠", "ねむ"], ["り", ""]], "g": "Schlaf"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "深さ", "r": "ふかさ", "ruby": [["深", "ふか"], ["さ", ""]], "g": "Tiefe"},
+        {"t": "まで", "g": "bis"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Immer mehr Menschen zeichnen mit Smartwatches am Handgelenk Schrittzahl, Herztätigkeit und sogar die Schlaftiefe auf."
+    },
+    {
+      "tokens": [
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "示されれば", "r": "しめされれば", "ruby": [["示", "しめ"], ["されれば", ""]], "b": "示す", "g": "zeigen", "j": 3},
+        {"t": "、"},
+        {"t": "運動", "r": "うんどう", "g": "Bewegung, Sport", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "不調", "r": "ふちょう", "g": "Unwohlsein", "j": 1},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "手がかり", "r": "てがかり", "ruby": [["手", "て"], ["がかり", ""]], "g": "Anhaltspunkt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Werden Veränderungen in Zahlen gezeigt, hilft das, beim Sport dranzubleiben, und liefert Hinweise, um Beschwerden früh zu bemerken."
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "客観的", "r": "きゃっかんてき", "g": "objektiv"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als Werkzeug, um das eigene Befinden objektiv zu erfassen, ist ihr Wert groß."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "気がかりな", "r": "きがかりな", "ruby": [["気", "き"], ["がかりな", ""]], "b": "気がかり", "g": "beunruhigend"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "知人", "r": "ちじん", "g": "Bekannte(r)", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "すっきり", "g": "erleichtert, klar", "j": 2},
+        {"t": "目覚めた", "r": "めざめた", "ruby": [["目覚", "めざ"], ["めた", ""]], "b": "目覚める", "g": "aufwachen", "j": 1},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "アプリ", "g": "App"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "低い", "r": "ひくい", "ruby": [["低", "ひく"], ["い", ""]], "g": "niedrig", "j": 5},
+        {"t": "点数", "r": "てんすう", "g": "Punktzahl", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "表示", "r": "ひょうじ", "g": "Angabe, Kennzeichnung", "j": 3},
+        {"t": "された", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "一日中", "r": "いちにちじゅう", "g": "den ganzen Tag"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "感じられた", "r": "かんじられた", "ruby": [["感", "かん"], ["じられた", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Eine Bekannte sei morgens frisch aufgewacht, habe in der App eine niedrige Punktzahl gesehen und sich den ganzen Tag schwer gefühlt."
+    },
+    {
+      "tokens": [
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "目標", "r": "もくひょう", "g": "Ziel", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "歩数", "r": "ほすう", "g": "Schrittzahl"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "届かない", "r": "とどかない", "ruby": [["届", "とど"], ["かない", ""]], "b": "届く", "g": "ankommen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "落ち着かず", "r": "おちつかず", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かず", ""]], "b": "落ち着く", "g": "zur Ruhe kommen"},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "痛い", "r": "いたい", "ruby": [["痛", "いた"], ["い", ""]], "g": "schmerzhaft", "j": 5},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "遅く", "r": "おそく", "ruby": [["遅", "おそ"], ["く", ""]], "g": "spät"},
+        {"t": "まで", "g": "bis"},
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "続けた", "r": "つづけた", "ruby": [["続", "つづ"], ["けた", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine andere Person fand keine Ruhe, wenn das Schrittziel fehlte, und lief trotz schmerzender Füße bis spät in die Nacht."
+    },
+    {
+      "tokens": [
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感覚", "r": "かんかく", "g": "Gespür", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "優先", "r": "ゆうせん", "g": "Vorrang", "j": 1},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "In beiden Fällen haben die Zahlen Vorrang vor dem eigenen Empfinden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "機器", "r": "きき", "g": "Gerät", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "測れる", "r": "はかれる", "ruby": [["測", "はか"], ["れる", ""]], "g": "messbar sein"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あり", "b": "ある", "g": "Ameise", "j": 5},
+        {"t": "、"},
+        {"t": "計算", "r": "けいさん", "g": "Berechnung", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "およそ", "g": "ungefähr", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "値", "r": "あたい", "g": "Wert", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出した", "r": "だした", "ruby": [["出", "だ"], ["した", ""]], "b": "出す", "g": "(〜出す = anfangen zu)", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Messen können die Geräte nur einen Teil der Körperfunktionen, und nicht wenige Werte sind bloße rechnerische Schätzungen."
+    },
+    {
+      "tokens": [
+        {"t": "疲れている", "r": "つかれている", "ruby": [["疲", "つか"], ["れている", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "、"},
+        {"t": "気分", "r": "きぶん", "g": "Gefühl, Stimmung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "乗らない", "r": "のらない", "ruby": [["乗", "の"], ["らない", ""]], "b": "乗る", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見分ける", "r": "みわける", "ruby": [["見分", "みわ"], ["ける", ""]], "g": "unterscheiden"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本人", "r": "ほんにん", "g": "die Person selbst", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感覚", "r": "かんかく", "g": "Gespür", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Um zu unterscheiden, ob man erschöpft ist oder nur keine Lust hat, ist das eigene Gefühl unentbehrlich."
+    },
+    {
+      "tokens": [
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あくまで", "g": "letztlich nur", "j": 2},
+        {"t": "参考", "r": "さんこう", "g": "Anhaltspunkt", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "持ち主", "r": "もちぬし", "ruby": [["持", "も"], ["ち", ""], ["主", "ぬし"]], "g": "Besitzer"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "代わって", "r": "かわって", "ruby": [["代", "か"], ["わって", ""]], "b": "代わる", "g": "an die Stelle treten"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Zahlen sind nur ein Anhaltspunkt und entscheiden nicht an Stelle dessen, dem der Körper gehört."
+    },
+    {
+      "tokens": [
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "機器", "r": "きき", "g": "Gerät", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "外し", "r": "はずし", "ruby": [["外", "はず"], ["し", ""]], "b": "外す", "g": "abnehmen", "j": 3},
+        {"t": "、"},
+        {"t": "呼吸", "r": "こきゅう", "g": "Atmung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "深さ", "r": "ふかさ", "ruby": [["深", "ふか"], ["さ", ""]], "g": "Tiefe"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おいしさ", "g": "Wohlgeschmack"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向けて", "r": "むけて", "ruby": [["向", "む"], ["けて", ""]], "b": "向ける", "g": "richten (auf)", "j": 3},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5, "gr": "g2"},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g2"},
+        {"t": "、"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "上手に", "r": "じょうずに", "ruby": [["上手", "じょうず"], ["に", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "付き合える", "r": "つきあえる", "ruby": [["付", "つ"], ["き", ""], ["合", "あ"], ["える", ""]], "g": "umgehen können"},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Erst wenn man sich solche Zeit nimmt, kann man doch gut mit den Geräten umgehen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜として",
+      "j": 3,
+      "de": "„als“.",
+      "ex": "{道具|どうぐ}として{使|つか}う。",
+      "exDe": "Man nutzt es als Werkzeug."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てこそ",
+      "j": 2,
+      "de": "„erst wenn“.",
+      "ex": "{自分|じぶん}でやってこそ{分|わ}かる。",
+      "exDe": "Erst wenn man es selbst tut, versteht man es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "体の{状態|じょうたい}を記録する{機器|きき}の利点として、述べられているのはどれか。",
+      "qDe": "Welchen Nutzen haben die Geräte?",
+      "options": ["運動が続き、{異常|いじょう}にも気づける。", "病院に行かなくても、病気が治る。", "眠る時間が、{自動的|じどうてき}に長くなる。", "歩かなくても、運動したことになる。"],
+      "answer": 0,
+      "explain": "Satz 2: Motivation und frühes Bemerken von Beschwerden.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das umschreibt Ansporn und frühes Erkennen.",
+          "ja": "続ける{励|はげ}みになり、不調にも気づけるからです。",
+          "stellen": [[1, "運動を続ける力になり"]]
+        },
+        {
+          "de": "Heilung wird nicht behauptet.",
+          "ja": "治るとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Geräte verlängern den Schlaf nicht.",
+          "ja": "眠りは記録するだけです。",
+          "stellen": [[0, "眠りの深さまで記録"]]
+        },
+        {
+          "de": "Bewegung ersetzt das Gerät nicht.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "二人の知人の例は、どんな問題を示しているか。",
+      "qDe": "Was zeigen die zwei Beispiele?",
+      "options": ["{機器|きき}がこわれやすく、記録が残らないこと。", "{目標|もくひょう}が低すぎて、運動の効果が出ないこと。", "{自分|じぶん}の感じ方よりも、表示された値に左右されること。", "夜の運動が、法律で禁じられていること。"],
+      "answer": 2,
+      "explain": "Satz 7: Zahlen gelten mehr als das eigene Empfinden.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Defekte kommen nicht vor.",
+          "ja": "こわれた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zu niedrige Ziele sind nicht das Problem.",
+          "ja": "{目標|もくひょう}が低い話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Die Zahl geht vor dem Gefühl.",
+          "ja": "感覚より数字が優先されています。",
+          "stellen": [[6, "自分の感覚より数字が優先"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本人の感覚が欠かせないのは、なぜか。",
+      "qDe": "Warum ist das eigene Empfinden unverzichtbar?",
+      "options": ["{機器|きき}の値段が高く、だれも買えないから。", "感覚の記録のほうが、数字で{保存|ほぞん}しやすいから。", "歩数は、{機器|きき}では全く測れないから。", "{機器|きき}で{分|わ}かる{範囲|はんい}には限りがあり、区別できないこともあるから。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: Geräte messen nur Teile und schätzen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Der Preis ist kein Thema.",
+          "ja": "値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Speichern ist nicht der Punkt.",
+          "ja": "{保存|ほぞん}の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schritte werden sehr wohl gemessen.",
+          "ja": "歩数は記録できます。",
+          "stellen": [[0, "歩数や心臓の動き"]]
+        },
+        {
+          "de": "Das umschreibt: Nur Teile messbar, Schätzwerte.",
+          "ja": "{機器|きき}は体の一部しか測れないからです。",
+          "stellen": [[7, "体の働きの一部"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["{健康|けんこう}のためには、{機器|きき}を使うことをやめるべきだ。", "数値は参考にとどめ、{自分|じぶん}の体の感じにも耳を傾けたい。", "数字が高ければ、疲れていても運動を続けるのがよい。", "体のことは、すべて{機器|きき}の判断に任せると安心だ。"],
+      "answer": 1,
+      "explain": "Sätze 10 bis 12: Zahlen als Hinweis, das Gefühl nicht vergessen.",
+      "evidence": [9, 11],
+      "why": [
+        {
+          "de": "Abschaffen will der Verfasser die Geräte nicht.",
+          "ja": "道具と上手に付き合うことが大切です。",
+          "stellen": [[11, "道具と上手に付き合える"]]
+        },
+        {
+          "de": "Das umschreibt: Hinweis nutzen und selbst spüren.",
+          "ja": "数字は参考で、感覚も大切です。",
+          "stellen": [[9, "あくまで参考"]]
+        },
+        {
+          "de": "Genau das zeigt das warnende Beispiel.",
+          "ja": "それは悪い例です。",
+          "stellen": [[5, "足が痛いのに"]]
+        },
+        {
+          "de": "Das Urteil soll beim Menschen bleiben.",
+          "ja": "{機器|きき}が代わりに判断するのではありません。",
+          "stellen": [[9, "代わって判断するものではない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

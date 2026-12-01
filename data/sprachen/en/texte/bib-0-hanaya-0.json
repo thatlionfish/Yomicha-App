@@ -1,0 +1,52 @@
+{
+ "titel": "At the flower shop",
+ "woerter": {
+  "Blume": "flower",
+  "(Zugehörigkeit)": "(of)",
+  "Laden": "shop",
+  "Bahnhof": "station",
+  "vor": "before",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "rot": "red",
+  "Rose": "rose",
+  "und": "and",
+  "weiß": "white",
+  "Lilie": "lily",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "(Objekt)": "(object)",
+  "kaufen": "to buy",
+  "Zimmer": "room",
+  "hell": "bright",
+  "werden": "to become"
+ },
+ "fragen": [
+  {
+   "frage": "Where is the flower shop?",
+   "erklaerung": "Sentence 1: in front of the station.",
+   "gruende": [
+    "No school appears.",
+    "No park appears.",
+    "Nothing says behind the house.",
+    "Correct: it is in front of the station."
+   ]
+  },
+  {
+   "frage": "What was bought?",
+   "erklaerung": "Sentence 3: roses.",
+   "gruende": [
+    "Correct: roses were bought.",
+    "Lilies are sold but not bought.",
+    "Cherry blossoms do not appear.",
+    "Sunflowers do not appear."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "There is a flower shop in front of the station.",
+  "1": "There are red roses and white lilies.",
+  "2": "I bought roses."
+ }
+}

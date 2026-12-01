@@ -1,0 +1,406 @@
+{
+  "id": "bib-6-haisuikan-6",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 6,
+  "titleDe": "Aushang: Reinigung der Abflussrohre",
+  "title": [
+    {"t": "排水", "r": "はいすい", "g": "Abwasser, Abfluss", "j": 1},
+    {"t": "管", "r": "かん", "g": "Rohr", "j": 3},
+    {"t": "清掃", "r": "せいそう", "g": "Reinigung", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "入居者", "r": "にゅうきょしゃ", "g": "Mieter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご協力", "r": "ごきょうりょく", "ruby": [["ご", ""], ["協力", "きょうりょく"]], "g": "Mithilfe (höflich)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "下記", "r": "かき", "g": "unten genannt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日程", "r": "にってい", "g": "Zeitplan", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "各部屋", "r": "かくへや", "g": "jede Wohnung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "排水", "r": "はいすい", "g": "Abwasser, Abfluss", "j": 1},
+        {"t": "管", "r": "かん", "g": "Rohr", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "清掃", "r": "せいそう", "g": "Reinigung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Zum folgenden Termin reinigen wir die Abflussrohre aller Wohnungen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "二十一日", "r": "にじゅういちにち", "g": "der einundzwanzigste"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "から", "g": "aus"},
+        {"t": "三階", "r": "さんがい", "g": "dritte Etage"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "初日", "r": "しょにち", "g": "erster Tag"},
+        {"t": "、"},
+        {"t": "四階", "r": "よんかい", "g": "4. Stock"},
+        {"t": "から", "g": "aus"},
+        {"t": "六階", "r": "ろっかい", "g": "6. Stock"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "翌日", "r": "よくじつ", "g": "am nächsten Tag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伺います", "r": "うかがいます", "ruby": [["伺", "うかが"], ["います", ""]], "b": "伺う", "g": "vorbeikommen (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Arbeitstage sind der 20. und 21. Februar; die Stockwerke eins bis drei besuchen wir am ersten, vier bis sechs am folgenden Tag."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "四時", "r": "よじ", "g": "vier Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "一部屋", "r": "ひとへや", "g": "eine Wohnung, ein Zimmer", "gr": "g1"},
+        {"t": "あたり", "g": "(〜あたり = pro)", "j": 3, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "三十分", "r": "さんじゅっぷん", "g": "dreißig Minuten"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Zeit ist von neun Uhr vormittags bis vier Uhr nachmittags, pro Wohnung rechnen wir mit etwa dreißig Minuten."
+    },
+    {
+      "tokens": [
+        {"t": "キッチン", "g": "Küche"},
+        {"t": "、"},
+        {"t": "洗面所", "r": "せんめんじょ", "g": "Waschraum"},
+        {"t": "、"},
+        {"t": "浴室", "r": "よくしつ", "g": "Bad", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "排水", "r": "はいすい", "g": "Abwasser, Abfluss", "j": 1},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "清掃", "r": "せいそう", "g": "Reinigung", "j": 2},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "前もって", "r": "まえもって", "ruby": [["前", "まえ"], ["もって", ""]], "g": "im Voraus", "j": 3},
+        {"t": "移して", "r": "うつして", "ruby": [["移", "うつ"], ["して", ""]], "b": "移す", "g": "verlegen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Da wir die Abflüsse in Küche, Waschraum und Bad reinigen, räumen Sie die Dinge ringsum bitte vorher weg."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "在宅", "r": "ざいたく", "g": "zu Hause sein"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "管理室", "r": "かんりしつ", "g": "Verwaltungsbüro"},
+        {"t": "へ", "g": "an"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご相談", "r": "ごそうだん", "ruby": [["ご", ""], ["相談", "そうだん"]], "g": "Rücksprache (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer am Tag selbst keinesfalls zu Hause sein kann, meldet sich bis zum 10. Februar telefonisch oder per E-Mail beim Verwaltungsbüro."
+    },
+    {
+      "tokens": [
+        {"t": "清掃", "r": "せいそう", "g": "Reinigung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行わない", "r": "おこなわない", "ruby": [["行", "おこな"], ["わない", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "放置", "r": "ほうち", "g": "liegen lassen", "j": 1},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "階", "r": "かい", "g": "Stockwerk", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "もれる", "g": "auslaufen", "j": 1},
+        {"t": "原因", "r": "げんいん", "g": "Ursache", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "おそれ", "g": "Gefahr", "j": 1, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bleibt die Reinigung aus, fließt das Wasser nicht nur schlechter ab, es kann auch ins darunterliegende Stockwerk auslaufen."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "管理費", "r": "かんりひ", "g": "Hausgeld"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "含まれて", "r": "ふくまれて", "ruby": [["含", "ふく"], ["まれて", ""]], "b": "含む", "g": "enthalten sein", "j": 3},
+        {"t": "おり", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "別途", "r": "べっと", "g": "gesondert"},
+        {"t": "お支払い", "r": "おしはらい", "ruby": [["お", ""], ["支払", "しはら"], ["い", ""]], "g": "Zahlung (höflich)"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ございません", "b": "ござる", "g": "sein (sehr höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Kosten sind übrigens in der Verwaltungsgebühr enthalten, eine gesonderte Zahlung ist nicht nötig."
+    },
+    {
+      "tokens": [
+        {"t": "作業員", "r": "さぎょういん", "g": "Arbeiter"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名札", "r": "なふだ", "g": "Namensschild", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "付けて", "r": "つけて", "ruby": [["付", "つ"], ["けて", ""]], "b": "付ける", "g": "anbringen", "j": 3},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご確認", "r": "ごかくにん", "ruby": [["ご", ""], ["確認", "かくにん"]], "g": "Prüfung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "入室", "r": "にゅうしつ", "g": "Betreten"},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただきますよう", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Die Arbeiter tragen Namensschilder der Firma; bitte prüfen Sie diese und lassen Sie sie dann in die Wohnung."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜あたり",
+      "j": 2,
+      "de": "„pro …“.",
+      "ex": "{一人|ひとり}あたり{五百円|ごひゃくえん}です。",
+      "exDe": "Pro Person 500 Yen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜おそれがある",
+      "j": 2,
+      "de": "„es besteht die Gefahr“.",
+      "ex": "{道|みち}が{凍|こお}るおそれがあります。",
+      "exDe": "Es besteht Glatteisgefahr."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "五階に住んでいる人の部屋に作業員が来るのは、いつか。",
+      "qDe": "Wann kommen sie in den 5. Stock?",
+      "options": ["二月二十一日の、午前から午後の間。", "二月二十日の、午前中に限られる。", "二月十日の、午後四時より後。", "二月二十日と二十一日の、両方の日。"],
+      "answer": 0,
+      "explain": "Satz 3: 4. bis 6. Stock am Folgetag, also am 21. Februar.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Der 5. Stock liegt im Bereich des zweiten Tages.",
+          "ja": "四階から六階は二日目です。",
+          "stellen": [[2, "四階から六階は翌日"]]
+        },
+        {
+          "de": "Der erste Tag gilt für die unteren Stockwerke.",
+          "ja": "初日は一階から三階です。",
+          "stellen": [[2, "一階から三階は初日"]]
+        },
+        {
+          "de": "Der 10. Februar ist nur die Meldefrist.",
+          "ja": "十日は相談の期限です。",
+          "stellen": [[5, "二月十日まで"]]
+        },
+        {
+          "de": "Jede Wohnung wird nur an einem Tag besucht.",
+          "ja": "一つの部屋は一日だけです。",
+          "stellen": [[2, "翌日に伺います"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "作業の前に、入居者がしておくことは何か。",
+      "qDe": "Was soll man vorher tun?",
+      "options": ["{排水|はいすい}口を、{自分|じぶん}できれいに洗っておく。", "管理費を、管理室へ現金で払っておく。", "水の出口の周辺にある物を、どけておく。", "部屋の窓を、すべて開けておく。"],
+      "answer": 2,
+      "explain": "Satz 5: Gegenstände um die Abflüsse wegräumen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Reinigen übernimmt die Firma.",
+          "ja": "清掃は作業員がします。",
+          "stellen": [[4, "清掃しますので"]]
+        },
+        {
+          "de": "Zahlen muss man nichts extra.",
+          "ja": "別に払う必要はありません。",
+          "stellen": [[7, "別途お支払いいただく必要はございません"]]
+        },
+        {
+          "de": "Das umschreibt Wegräumen rund um die Abflüsse.",
+          "ja": "周りの物を移してください。",
+          "stellen": [[4, "周りに置いてある物は前もって移して"]]
+        },
+        {
+          "de": "Fenster werden nicht erwähnt.",
+          "ja": "窓の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "清掃をしないままにすると、どうなる{可能性|かのうせい}があるか。",
+      "qDe": "Was kann ohne Reinigung passieren?",
+      "options": ["管理費が、急に二倍になる。", "上の階の部屋に、においが広がる。", "水道の使用が、一か月止められる。", "水がつまり、下の住まいに{漏|も}れることがある。"],
+      "answer": 3,
+      "explain": "Satz 7: schlechter Abfluss und Leck nach unten.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Höhere Gebühren werden nicht angedroht.",
+          "ja": "お金の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Gerüchen oben ist keine Rede.",
+          "ja": "においの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Sperre gibt es nicht.",
+          "ja": "水が止まる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Verstopfung und Wasserschaden darunter.",
+          "ja": "下の階に水が{漏|も}れるおそれがあります。",
+          "stellen": [[6, "下の階へ水がもれる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Aushang?",
+      "options": ["一部屋の作業には、一時間以上かかる見込みだ。", "入室させる前に、作業員の名札を確かめる。", "留守にする場合は、当日の朝に電話すればよい。", "清掃を希望する人だけが、申し込む仕組みだ。"],
+      "answer": 1,
+      "explain": "Satz 9: Die Arbeiter tragen Namensschilder.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Pro Wohnung sind etwa dreißig Minuten geplant.",
+          "ja": "{三十分|さんじゅうふん}くらいです。",
+          "stellen": [[3, "三十分ほど"]]
+        },
+        {
+          "de": "Das umschreibt die Prüfung des Namensschilds.",
+          "ja": "名札を確認してから入れます。",
+          "stellen": [[8, "ご確認のうえ"]]
+        },
+        {
+          "de": "Man soll sich bis zum 10. Februar melden.",
+          "ja": "前もって相談します。",
+          "stellen": [[5, "二月十日までに"]]
+        },
+        {
+          "de": "Gereinigt werden alle Wohnungen.",
+          "ja": "各部屋で行います。",
+          "stellen": [[1, "各部屋の排水管"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

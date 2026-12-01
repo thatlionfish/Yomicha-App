@@ -1,0 +1,270 @@
+{
+  "id": "bib-1-fuyu-1",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Freuden im Winter",
+  "title": [
+    {"t": "ふゆ", "g": "Winter", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "たのしみ", "g": "Vorfreude", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "さむい", "g": "kalt", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "すき", "g": "mögen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Der Winter ist kalt, aber ich mag ihn."
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "あつあつ", "g": "kochend heiß"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "なべ", "g": "Eintopf", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Abends essen wir dampfend heißen Eintopf."
+    },
+    {
+      "tokens": [
+        {"t": "かぞく", "g": "Familie", "j": 5},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "なべ", "g": "Eintopf", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かこみます", "b": "かこむ", "g": "sich um etwas setzen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die ganze Familie sitzt um einen Topf herum."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こたつ", "g": "Heiztisch (Kotatsu)", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読みます", "r": "よみます", "ruby": [["読", "よ"], ["みます", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "An freien Tagen lese ich am Kotatsu ein Buch."
+    },
+    {
+      "tokens": [
+        {"t": "こたつ", "g": "Heiztisch (Kotatsu)", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "みかん", "g": "Mandarinen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auf dem Kotatsu liegen immer Mandarinen."
+    },
+    {
+      "tokens": [
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふる", "g": "fallen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5, "gr": "g2"},
+        {"t": "みたいに", "b": "みたい", "g": "wie", "j": 2, "gr": "g2"},
+        {"t": "うれしく", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn es draußen schneit, freue ich mich wie ein Kind."
+    },
+    {
+      "tokens": [
+        {"t": "はやく", "b": "はやい", "g": "bald", "j": 5},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見たい", "r": "みたい", "ruby": [["見", "み"], ["たい", ""]], "b": "見る", "g": "sehen wollen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と（なる）",
+      "j": 4,
+      "de": "Wörterbuchform + と: immer wenn …, dann …",
+      "ex": "{春|はる}になると、{花|はな}がさきます。",
+      "exDe": "Wenn es Frühling wird, blühen die Blumen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜みたい",
+      "j": 4,
+      "de": "Nomen + みたいに: wie ein …",
+      "ex": "{子|こ}どもみたいによろこびます。",
+      "exDe": "Ich freue mich wie ein Kind."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "よる、かぞくは何をしますか。",
+      "qDe": "Was macht die Familie abends?",
+      "options": ["おなじなべをいっしょにいただきます", "外でゆきを見ます", "それぞれへやで本を読みます", "レストランに行きます"],
+      "answer": 0,
+      "explain": "Sätze 2 und 3: gemeinsam aus einem Topf essen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Fasst beide Sätze zusammen.",
+          "ja": "一つのなべをみんなで食べます。",
+          "stellen": [[2, "一つのなべをかこみます"]]
+        },
+        {
+          "de": "Das ist keine Abendgewohnheit im Text.",
+          "ja": "ゆきはさいごの話です。",
+          "stellen": [[5, "ゆき"]]
+        },
+        {
+          "de": "Gelesen wird am freien Tag.",
+          "ja": "本は休みの日です。",
+          "stellen": [[3, "休みの日は"]]
+        },
+        {
+          "de": "Ein Restaurant kommt nicht vor.",
+          "ja": "レストランはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "こたつの上にいつもあるものは何ですか。",
+      "qDe": "Was liegt immer auf dem Kotatsu?",
+      "options": ["りんご", "おかし", "みかん", "おちゃ"],
+      "answer": 2,
+      "explain": "Satz 5: Mandarinen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "„りんご“ steht nicht im Text.",
+          "ja": "「りんご」とは書いていません。",
+          "stellen": [[4, "いつもみかんがあります"]]
+        },
+        {
+          "de": "„おかし“ steht nicht im Text.",
+          "ja": "「おかし」とは書いていません。",
+          "stellen": [[4, "いつもみかんがあります"]]
+        },
+        {
+          "de": "Satz 5: Mandarinen.",
+          "ja": "みかんがあります。",
+          "stellen": [[4, "いつもみかんがあります"]]
+        },
+        {
+          "de": "„おちゃ“ steht nicht im Text.",
+          "ja": "「おちゃ」とは書いていません。",
+          "stellen": [[4, "いつもみかんがあります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆきがふると、「わたし」はどうなりますか。",
+      "qDe": "Wie fühlt sich „ich“ bei Schnee?",
+      "options": ["さむくていやになります", "ねむくなります", "外に出なくなります", "子どものころのようによろこびます"],
+      "answer": 3,
+      "explain": "Satz 6: froh wie ein Kind.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Person mag den Winter.",
+          "ja": "ふゆはすきです。",
+          "stellen": [[0, "すきです"]]
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "出ないとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 子どもみたいにうれしくなる.",
+          "ja": "子どもみたいにうれしいです。",
+          "stellen": [[5, "子どもみたいにうれしくなります"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「みんなで」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „みんなで“?",
+      "options": ["一人だけで", "{全|まった}いんがいっしょに", "毎日{一回|いちかい}", "あとで"],
+      "answer": 1,
+      "explain": "みんなで = alle zusammen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[2, "みんなで"]]
+        },
+        {
+          "de": "みんなで: alle gemeinsam.",
+          "ja": "いっしょに、という意味です。",
+          "stellen": [[2, "みんなで"]]
+        },
+        {
+          "de": "Das wäre eine Häufigkeit.",
+          "ja": "回数の話ではありません。",
+          "stellen": [[2, "みんなで"]]
+        },
+        {
+          "de": "Das wäre „später“.",
+          "ja": "時間の話ではありません。",
+          "stellen": [[2, "みんなで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,125 @@
+{
+ "titel": "A message from a stranger",
+ "woerter": {
+  "dieser": "this",
+  "(höflich) sein": "(polite) to be",
+  "kennen": "to know",
+  "Mensch, Person": "person",
+  "E-Mail, Nachricht": "e-mail, message",
+  "ein gewisser": "a certain",
+  "Nacht, Abend": "night",
+  "kommen": "to come",
+  "morgen": "tomorrow",
+  "zehn Uhr": "ten o'clock",
+  "Bahnhof": "station",
+  "Nordausgang": "north exit",
+  "warten": "to wait",
+  "Kuchen, Torte": "cake",
+  "ich": "I",
+  "tragen, mitbringen": "to bring",
+  "gehen": "to go",
+  "Name": "name",
+  "weil": "because",
+  "anders, falsch sein": "to be different, wrong",
+  "schicken": "to send",
+  "(leider) …": "to end up (unfortunately)",
+  "denken": "to think",
+  "aber": "but",
+  "wenn es so bleibt": "as things are",
+  "Zustand; so wie es ist": "as it is",
+  "ankommen (Post)": "to arrive, to reach",
+  "Freundin, Freund": "friend",
+  "in Schwierigkeiten sein": "to be in trouble",
+  "vielleicht": "might",
+  "(in かもしれない) vielleicht": "(in かもしれない) might",
+  "deshalb": "so, therefore",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Adresse (E-Mail)": "e-mail address",
+  "es scheint": "it seems",
+  "Antwort": "reply",
+  "schreiben": "to write",
+  "sofort": "right away",
+  "Bescheid sagen": "to tell",
+  "(höflich) für mich tun": "(polite) to do for me",
+  "vielen Dank": "thank you very much",
+  "danke": "thank you",
+  "geholfen sein": "to be saved, helped",
+  "mit den Worten": "saying",
+  "treffen": "to meet",
+  "Sache; 〜たことがない = noch nie": "thing; 〜たことがない = never",
+  "nicht": "not",
+  "der nächste Tag": "the next day",
+  "nächste": "next",
+  "Tag": "day",
+  "schön, macht Spaß": "fun, happy",
+  "ein Tag": "one day",
+  "werden": "to become",
+  "gut; 〜といい = hoffentlich": "good; 〜といい = I hope",
+  "kennen, wissen": "to know"
+ },
+ "fragen": [
+  {
+   "frage": "What did “I” think after the first message?",
+   "erklaerung": "Sentence 4: sent to the wrong person.",
+   "gruende": [
+    "The name is unknown; it is not a friend.",
+    "“I” does not think the message is meant for them.",
+    "It restates ちがう人に送ってしまった.",
+    "Nothing points to a shop notice."
+   ]
+  },
+  {
+   "frage": "Why did “I” reply?",
+   "erklaerung": "Sentence 5: otherwise the intended friend might be in trouble.",
+   "gruende": [
+    "The cake is not the reason.",
+    "It restates that the friend who did not get it might be in trouble.",
+    "“I” is not looking for a new friend.",
+    "“I” was never invited and cancels nothing."
+   ]
+  },
+  {
+   "frage": "What does the last sentence show?",
+   "erklaerung": "Sentence 8: “I hope it turns out a happy day”.",
+   "gruende": [
+    "“I” did not go there, only thought of it.",
+    "It restates 楽しい一日になるといいな.",
+    "No further messages are mentioned.",
+    "The text says nothing about “my” birthday."
+   ]
+  },
+  {
+   "frage": "What does こまるかもしれません mean?",
+   "erklaerung": "かもしれない = might, it is possible.",
+   "gruende": [
+    "That would mean “cannot possibly be in trouble”.",
+    "こまることもあるだろう: it is possible.",
+    "It is not a prohibition.",
+    "“I” saw nothing; it is a guess."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Plain form + かもしれない: “might …”.",
+   "beispiel": "It might snow tomorrow."
+  },
+  "g2": {
+   "bedeutung": "Plain form + ようだ: a guess from what one sees (“it seems”).",
+   "beispiel": "It seems nobody is there."
+  },
+  "g3": {
+   "bedeutung": "た-form + ことがない: never having done something.",
+   "beispiel": "I have never been to Hokkaido."
+  }
+ },
+ "saetze": {
+  "0": "One night, I got an email from a stranger.",
+  "1": "\"I'll be waiting at the north exit of the station at ten tomorrow.",
+  "2": "I'll bring the cake.\"",
+  "3": "I didn't know the name, so I thought it had been sent to the wrong person.",
+  "4": "But if I did nothing, the friend who didn't receive the email might be in trouble.",
+  "5": "So I replied, \"It looks like you have the wrong address.\"",
+  "7": "It was someone I had never met, but at ten the next day I hoped they were having a lovely day."
+ }
+}

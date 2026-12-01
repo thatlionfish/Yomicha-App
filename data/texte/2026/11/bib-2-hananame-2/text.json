@@ -1,0 +1,293 @@
+{
+  "id": "bib-2-hananame-2",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Die Namen der Blumen im Park",
+  "title": [
+    {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "名前", "r": "なまえ", "g": "Name", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ほとんど", "g": "fast gar nicht", "j": 4},
+        {"t": "知りません", "r": "しりません", "ruby": [["知", "し"], ["りません", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とっている", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "おじいさん", "g": "alter Herr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "会いました", "r": "あいました", "ruby": [["会", "あ"], ["いました", ""]], "b": "会う", "g": "treffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Eines Tages traf ich im Park einen alten Mann, der Blumen fotografierte."
+    },
+    {
+      "tokens": [
+        {"t": "おじいさん", "g": "alter Herr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein Stück", "j": 5, "gr": "g1"},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen", "gr": "g1"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "erklären", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der alte Mann nannte mir eine nach der anderen die Namen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それから", "g": "seitdem", "j": 5},
+        {"t": "、"},
+        {"t": "さんぽ", "g": "Spaziergang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "schön", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Seitdem macht es Spaß, beim Spazierengehen Blumen anzuschauen."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "wissen", "j": 5, "bg": "verstehen"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とって", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "しらべます", "b": "しらべる", "g": "nachschlagen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Blumen, die ich nicht kenne, fotografiere ich und schlage sie zu Hause nach."
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5, "gr": "g2"},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "kennen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "ちがって", "b": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "aussehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn man die Namen kennt, sieht selbst derselbe Weg jeden Tag anders aus."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわる", "g": "wechseln", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "分かります", "r": "わかります", "ruby": [["分", "わ"], ["かります", ""]], "b": "分かる", "g": "wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Jetzt bemerke ich den Wechsel der Jahreszeiten früher als vorher."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ずつ",
+      "j": 4,
+      "de": "Menge + ずつ: jeweils …",
+      "ex": "{一人|ひとり}ずつ{名前|なまえ}を{言|い}います。",
+      "exDe": "Jede Person sagt nacheinander ihren Namen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と（〜見える）",
+      "j": 4,
+      "de": "Wörterbuchform + と: sobald …, dann …",
+      "ex": "{春|はる}になると、{花|はな}がさきます。",
+      "exDe": "Wird es Frühling, blühen Blumen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おじいさんは何をしてくれましたか。",
+      "qDe": "Was tat der alte Herr?",
+      "options": ["花を何本かくれた", "花のよび方をじゅんに話してくれた", "写真をとってくれた", "{公園|こうえん}の道をあんないした"],
+      "answer": 1,
+      "explain": "Satz 3: Er erklärte die Namen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Blumen wurden nicht verschenkt.",
+          "ja": "花はもらっていません。",
+          "stellen": [[2, "教えてくれました"]]
+        },
+        {
+          "de": "Umschreibt 名前を教える.",
+          "ja": "名前を教えてくれました。",
+          "stellen": [[2, "一つずつ名前を教えてくれました"]]
+        },
+        {
+          "de": "Er fotografierte für sich.",
+          "ja": "{自分|じぶん}で写真をとっていました。",
+          "stellen": [[1, "写真をとっている"]]
+        },
+        {
+          "de": "Eine Führung kommt nicht vor.",
+          "ja": "{道案内|みちあんない}ではありません。",
+          "stellen": [[1, "公園で"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{分|わ}からない花があるとき、どうしますか。",
+      "qDe": "Was tun bei unbekannten Blumen?",
+      "options": ["おじいさんに電話する", "花を家に持って帰る", "写しておいて、あとで{確|たし}かめる", "名前を{自分|じぶん}で作る"],
+      "answer": 2,
+      "explain": "Satz 5: fotografieren und nachschlagen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Telefoniert wird nicht.",
+          "ja": "電話はしません。",
+          "stellen": [[2, "おじいさんは"]]
+        },
+        {
+          "de": "Nur das Foto kommt mit.",
+          "ja": "写真だけです。",
+          "stellen": [[4, "家でしらべます"]]
+        },
+        {
+          "de": "Umschreibt 写真をとってしらべる.",
+          "ja": "写真をとってしらべます。",
+          "stellen": [[4, "写真をとって、家でしらべます"]]
+        },
+        {
+          "de": "Namen erfindet man nicht.",
+          "ja": "しらべます。",
+          "stellen": [[4, "しらべます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "花の名前を知って、どんな{変化|へんか}がありましたか。",
+      "qDe": "Was änderte sich durch das Wissen?",
+      "options": ["さんぽの時間が{短|みじか}くなった", "花の店で{働|はたら}くようになった", "写真をとるのをやめた", "いつもの道できせつの動きを{感|かん}じるようになった"],
+      "answer": 3,
+      "explain": "Sätze 6 und 7: Der Weg wirkt jeden Tag anders.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "{短|みじか}くなったとは書いていません。",
+          "stellen": [[3, "さんぽのとちゅうで"]]
+        },
+        {
+          "de": "Arbeit kommt nicht vor.",
+          "ja": "仕事の話ではありません。",
+          "stellen": [[2, "名前を教えて"]]
+        },
+        {
+          "de": "Im Gegenteil.",
+          "ja": "写真をとっています。",
+          "stellen": [[4, "写真をとって"]]
+        },
+        {
+          "de": "Umschreibt きせつがわかる.",
+          "ja": "きせつが早く{分|わ}かります。",
+          "stellen": [[6, "きせつがかわるのが前より早く分かります"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「とちゅうで」の意味はどれですか。",
+      "qDe": "Was heißt „とちゅうで“?",
+      "options": ["している間に", "始まる前に", "終わった後で", "一日中"],
+      "answer": 0,
+      "explain": "とちゅう = unterwegs.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Während man dabei ist.",
+          "ja": "まだ終わらないうちに、という意味です。",
+          "stellen": [[3, "さんぽのとちゅうで"]]
+        },
+        {
+          "de": "Das wäre „vorher“.",
+          "ja": "前ではありません。",
+          "stellen": [[3, "とちゅう"]]
+        },
+        {
+          "de": "Das wäre „danach“.",
+          "ja": "後ではありません。",
+          "stellen": [[3, "とちゅう"]]
+        },
+        {
+          "de": "Das wäre „den ganzen Tag“.",
+          "ja": "一日中の意味ではありません。",
+          "stellen": [[3, "とちゅう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

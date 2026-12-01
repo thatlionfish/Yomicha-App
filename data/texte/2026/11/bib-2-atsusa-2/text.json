@@ -1,0 +1,306 @@
+{
+  "id": "bib-2-atsusa-2",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Durch den heißen Sommer",
+  "title": [
+    {"t": "暑い", "r": "あつい", "ruby": [["暑", "あつ"], ["い", ""]], "g": "heiß", "j": 5},
+    {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "すごし方", "r": "すごしかた", "ruby": [["すごし", ""], ["方", "かた"]], "g": "wie man die Zeit verbringt"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "思っていた", "r": "おもっていた", "ruby": [["思", "おも"], ["っていた", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g1"},
+        {"t": "より", "g": "von (Absender)", "gr": "g1"},
+        {"t": "暑くて", "r": "あつくて", "ruby": [["暑", "あつ"], ["くて", ""]], "b": "暑い", "g": "heiß", "j": 5},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つかれました", "b": "つかれる", "g": "müde werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Der Sommer in Japan war heißer als gedacht, und im ersten Jahr hat er meinen Körper erschöpft."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すごし方", "r": "すごしかた", "ruby": [["すごし", ""], ["方", "かた"]], "g": "wie man die Zeit verbringt"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一番", "r": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "のど", "g": "Kehle", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわく", "g": "durstig werden", "j": 4},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "だ"},
+        {"t": "そう", "g": "es sieht so aus", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am wichtigsten sei es, Wasser zu trinken, bevor man Durst bekommt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "、"},
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暑い", "r": "あつい", "ruby": [["暑", "あつ"], ["い", ""]], "g": "heiß", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩かない", "r": "あるかない", "ruby": [["歩", "ある"], ["かない", ""]], "b": "歩く", "g": "gehen", "j": 5, "gr": "g2"},
+        {"t": "ほう", "g": "ほうがいい = es ist besser", "j": 3, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言われました", "r": "いわれました", "ruby": [["言", "い"], ["われました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Außerdem wurde mir gesagt, ich solle in den heißen Mittagsstunden lieber nicht draußen herumlaufen."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hereinlassen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "そう", "g": "es sieht so aus", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es soll auch gut sein, früh morgens das Fenster zu öffnen und Wind hereinzulassen."
+    },
+    {
+      "tokens": [
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まく", "g": "sprengen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Abends sprengen manche Leute Wasser vor ihr Haus."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すごせました", "b": "すごせる", "g": "verbringen können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜より",
+      "j": 5,
+      "de": "〜より: als (erwartet).",
+      "ex": "{思|おも}ったより{安|やす}いです。",
+      "exDe": "Billiger als gedacht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないほうがいい",
+      "j": 4,
+      "de": "ない-Form + ほうがいい: besser nicht.",
+      "ex": "{夜|よる}おそく{食|た}べないほうがいい。",
+      "exDe": "Spät abends sollte man besser nicht essen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめの夏、「わたし」はどうでしたか。",
+      "qDe": "Wie war der erste Sommer?",
+      "options": ["すずしくてよかった", "すぐ国へ帰った", "{暑|あつ}さで元気がなくなった", "毎日{泳|およ}いでいた"],
+      "answer": 2,
+      "explain": "Satz 1: erschöpft.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Es war heiß.",
+          "ja": "{暑|あつ}かったです。",
+          "stellen": [[0, "暑くて"]]
+        },
+        {
+          "de": "Eine Rückkehr kommt nicht vor.",
+          "ja": "帰っていません。",
+          "stellen": [[0, "日本の夏"]]
+        },
+        {
+          "de": "Umschreibt 体がつかれた.",
+          "ja": "体がつかれました。",
+          "stellen": [[0, "はじめの年は体がつかれました"]]
+        },
+        {
+          "de": "Schwimmen kommt nicht vor.",
+          "ja": "{泳|およ}ぐ話はありません。",
+          "stellen": [[0, "夏"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{一番|いちばん}大切だと教えてもらったことは何ですか。",
+      "qDe": "Was ist das Wichtigste?",
+      "options": ["飲みたくなる前に{水分|すいぶん}をとること", "のどがかわいてから水をたくさん飲むこと", "昼に{散歩|さんぽ}すること", "まどを一日中{閉|し}めること"],
+      "answer": 0,
+      "explain": "Satz 3: trinken, bevor man Durst hat.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Umschreibt かわく前に飲む.",
+          "ja": "かわく前に飲みます。",
+          "stellen": [[2, "のどがかわく前に水を飲むこと"]]
+        },
+        {
+          "de": "Gerade vorher.",
+          "ja": "前に飲みます。",
+          "stellen": [[2, "のどがかわく前に"]]
+        },
+        {
+          "de": "Mittags soll man nicht gehen.",
+          "ja": "歩かないほうがいいです。",
+          "stellen": [[3, "外を歩かないほうがいい"]]
+        },
+        {
+          "de": "Morgens soll man öffnen.",
+          "ja": "開けます。",
+          "stellen": [[4, "まどを開けて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "朝早くするといいことは何ですか。",
+      "qDe": "Was tut man früh morgens?",
+      "options": ["家の前に水をまくこと", "エアコンをこわすこと", "長い時間ねること", "まどから外のすずしい空気をとること"],
+      "answer": 3,
+      "explain": "Satz 5: lüften.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das geschieht abends.",
+          "ja": "夕方の話です。",
+          "stellen": [[5, "夕方には"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "エアコンはでてきません。",
+          "stellen": [[4, "まど"]]
+        },
+        {
+          "de": "Schlafen kommt nicht vor.",
+          "ja": "ねる話ではありません。",
+          "stellen": [[4, "朝早く"]]
+        },
+        {
+          "de": "Umschreibt 風を入れる.",
+          "ja": "風を入れます。",
+          "stellen": [[4, "まどを開けて風を入れる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「水をまく」の「まく」に近い意味はどれですか。",
+      "qDe": "Was bedeutet „まく“?",
+      "options": ["飲みほす", "{地面|じめん}にふりかける", "買ってくる", "こおらせる"],
+      "answer": 1,
+      "explain": "水をまく: Wasser verspritzen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Austrinken heißt es nicht.",
+          "ja": "飲む意味ではありません。",
+          "stellen": [[5, "まく"]]
+        },
+        {
+          "de": "Wasser über den Boden verteilen.",
+          "ja": "広くかける、という意味です。",
+          "stellen": [[5, "水をまく"]]
+        },
+        {
+          "de": "Kaufen heißt es nicht.",
+          "ja": "買う意味ではありません。",
+          "stellen": [[5, "まく"]]
+        },
+        {
+          "de": "Gefrieren heißt es nicht.",
+          "ja": "こおる意味ではありません。",
+          "stellen": [[5, "まく"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

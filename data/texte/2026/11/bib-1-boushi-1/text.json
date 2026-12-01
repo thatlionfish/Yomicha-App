@@ -1,0 +1,280 @@
+{
+  "id": "bib-1-boushi-1",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Wo ist die Mütze?",
+  "title": [
+    {"t": "ぼうし", "g": "Mütze", "j": 5},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "どこ", "g": "wo", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "ぼうし", "g": "Mütze", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありません", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Morgen war mein roter Hut nicht da."
+    },
+    {
+      "tokens": [
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "、", "gr": "g1"},
+        {"t": "つくえ", "g": "Schreibtisch", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Nachfrage)", "gr": "g1"},
+        {"t": "下", "r": "した", "g": "unten; 山の下 = Fuß des Berges", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "ありません", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Er war weder in der Tasche noch unter dem Tisch."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "しりません", "b": "しる", "g": "wissen", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ふと", "g": "zufällig", "j": 3},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "ほう", "g": "Richtung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "モコ", "g": "Moko (Name)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いました", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich zufällig zur Tür schaute, war dort mein Hund Moko."
+    },
+    {
+      "tokens": [
+        {"t": "モコ", "g": "Moko (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ぼうし", "g": "Mütze", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ねていました", "b": "ねる", "g": "schlafen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Moko schlief auf dem Hut."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いた", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "わらいました", "b": "わらう", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "„Hier war er also“, sagte ich und lachte."
+    },
+    {
+      "tokens": [
+        {"t": "モコ", "g": "Moko (Name)"},
+        {"t": "の", "g": "(Nachfrage)"},
+        {"t": "あたま", "g": "Kopf", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ぼうし", "g": "Mütze", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のせました", "b": "のせる", "g": "aufsetzen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich habe Moko den Hut auch auf den Kopf gesetzt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にも〜にも",
+      "j": 5,
+      "de": "A にも B にも + Verneinung: weder in A noch in B.",
+      "ex": "{本|ほん}は{机|つくえ}にもいすにもありません。",
+      "exDe": "Das Buch ist weder auf dem Tisch noch auf dem Stuhl."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と（見ると）",
+      "j": 4,
+      "de": "Wörterbuchform + と: als ich … , (da sah ich).",
+      "ex": "まどを{開|あ}けると、{鳥|とり}がいました。",
+      "exDe": "Als ich das Fenster öffnete, war da ein Vogel."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あさ、何がありませんでしたか。",
+      "qDe": "Was fehlte am Morgen?",
+      "options": ["かばん", "つくえ", "かさ", "あかいぼうし"],
+      "answer": 3,
+      "explain": "Satz 1: die rote Mütze.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "„かばん“ steht nicht im Text.",
+          "ja": "「かばん」とは書いていません。",
+          "stellen": [[0, "あかいぼうし"]]
+        },
+        {
+          "de": "„つくえ“ steht nicht im Text.",
+          "ja": "「つくえ」とは書いていません。",
+          "stellen": [[0, "あかいぼうし"]]
+        },
+        {
+          "de": "„かさ“ steht nicht im Text.",
+          "ja": "「かさ」とは書いていません。",
+          "stellen": [[0, "あかいぼうし"]]
+        },
+        {
+          "de": "Satz 1: あかいぼうし.",
+          "ja": "あかいぼうしがありませんでした。",
+          "stellen": [[0, "あかいぼうし"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ぼうしはどこにありましたか。",
+      "qDe": "Wo war die Mütze?",
+      "options": ["かばんの中", "ねている{犬|いぬ}の下", "つくえの下", "母のへや"],
+      "answer": 1,
+      "explain": "Satz 5: unter dem schlafenden Hund.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Dort war sie nicht.",
+          "ja": "かばんにはありません。",
+          "stellen": [[1, "かばんの中にも"]]
+        },
+        {
+          "de": "Der Hund lag auf der Mütze.",
+          "ja": "モコがぼうしの上でねていました。",
+          "stellen": [[4, "ぼうしの上でねていました"]]
+        },
+        {
+          "de": "Dort war sie nicht.",
+          "ja": "つくえの下にもありません。",
+          "stellen": [[1, "つくえの下にも"]]
+        },
+        {
+          "de": "Das Zimmer der Mutter kommt nicht vor.",
+          "ja": "母のへやはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "さいごに「わたし」は何をしましたか。",
+      "qDe": "Was tat „ich“ zum Schluss?",
+      "options": ["{犬|いぬ}をしかりました", "あたらしいぼうしをかいました", "{犬|いぬ}にぼうしをかぶらせました", "母にぼうしをあげました"],
+      "answer": 2,
+      "explain": "Satz 7: dem Hund die Mütze aufgesetzt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Geschimpft wurde nicht.",
+          "ja": "しかっていません。",
+          "stellen": [[5, "わらいました"]]
+        },
+        {
+          "de": "Gekauft wurde nichts.",
+          "ja": "かっていません。",
+          "stellen": []
+        },
+        {
+          "de": "のせる heißt hier aufsetzen.",
+          "ja": "モコのあたまにのせました。",
+          "stellen": [[6, "モコのあたまにもぼうしをのせました"]]
+        },
+        {
+          "de": "Die Mutter bekommt sie nicht.",
+          "ja": "母にはあげていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ふと」の{意味|いみ}に{近|ちか}いのはどれですか。",
+      "qDe": "Was liegt „ふと“ am nächsten?",
+      "options": ["なんとなく、{急|きゅう}に", "{何回|なんかい}も", "ずっと", "ゆっくり"],
+      "answer": 0,
+      "explain": "ふと = ganz zufällig.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "ふと: ohne Absicht, plötzlich.",
+          "ja": "考えないで、という意味です。",
+          "stellen": [[3, "ふと"]]
+        },
+        {
+          "de": "Das wäre „oft“.",
+          "ja": "何回もの意味ではありません。",
+          "stellen": [[3, "ふと"]]
+        },
+        {
+          "de": "Das wäre „die ganze Zeit“.",
+          "ja": "ずっとの意味ではありません。",
+          "stellen": [[3, "ふと"]]
+        },
+        {
+          "de": "Das wäre „langsam“.",
+          "ja": "おそい意味ではありません。",
+          "stellen": [[3, "ふと"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,124 @@
+{
+ "titel": "Grandma's old photo",
+ "woerter": {
+  "Großmutter": "grandmother",
+  "(Zugehörigkeit)": "(of)",
+  "alt": "old",
+  "Foto": "photo",
+  "Neujahr": "New Year",
+  "Haus": "house",
+  "an": "to",
+  "hingegangen": "gone",
+  "wenn": "when",
+  "(Objekt)": "(object)",
+  "ein (Flaches)": "one (picture)",
+  "zeigen": "to show",
+  "bekommen": "to receive",
+  "dort": "there",
+  "(Thema)": "(topic)",
+  "jung": "young",
+  "weiblich, Frau": "female, woman",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "(Subjekt)": "(subject)",
+  "Fahrrad": "bicycle",
+  "fahren": "to ride",
+  "lachen": "to smile",
+  "dies": "this",
+  "wer": "who",
+  "fragen": "to ask",
+  "ich": "I",
+  "(Nachdruck)": "(emphasis)",
+  "sagen": "to say",
+  "früher": "long ago",
+  "Dorf": "village",
+  "als erste": "first",
+  "früh": "early",
+  "wie es heißt": "apparently",
+  "ist": "is",
+  "Umgebung": "people around",
+  "Sorge": "worry",
+  "machen": "to make",
+  "jeder, jede": "every",
+  "Morgen": "morning",
+  "deshalb": "because of that",
+  "Stadt": "town",
+  "Arbeit": "work",
+  "pendeln": "to commute",
+  "jetzt": "now",
+  "Beine": "legs",
+  "schlecht": "bad",
+  "fahren können": "can ride",
+  "erzählen, sprechen": "to tell, to talk",
+  "Gesicht": "face",
+  "sehr": "very",
+  "froh": "happy",
+  "kennen": "to know",
+  "Seite (eines Menschen)": "side (of a person)",
+  "entdecken": "to discover",
+  "Gefühl": "feeling",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "Who is the woman in the photo?",
+   "erklaerung": "Sentence 3: grandma herself.",
+   "gruende": [
+    "She said: that is me.",
+    "Not the great-grandmother.",
+    "The mother does not appear.",
+    "No teacher."
+   ]
+  },
+  {
+   "frage": "What is true about young grandma?",
+   "erklaerung": "Sentences 4 and 5: early cyclist, commuted by bike.",
+   "gruende": [
+    "Nobody built bikes.",
+    "People were worried.",
+    "No shop.",
+    "It restates commuting every morning."
+   ]
+  },
+  {
+   "frage": "How did “I” feel?",
+   "erklaerung": "Sentence 7: found an unknown side.",
+   "gruende": [
+    "She looked happy.",
+    "That was others' worry.",
+    "It restates discovering an unknown side.",
+    "Not stated."
+   ]
+  },
+  {
+   "frage": "What does まわり mean?",
+   "erklaerung": "まわり = those around.",
+   "gruende": [
+    "The opposite of nearby.",
+    "People nearby.",
+    "Others, not oneself.",
+    "Nothing to do with weeks."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + もらう: someone does something for me.",
+   "beispiel": "I was shown the photos."
+  },
+  "g2": {
+   "bedeutung": "Clause + そうです: I hear that …",
+   "beispiel": "I hear it will rain."
+  }
+ },
+ "saetze": {
+  "0": "When I visited my grandmother's house at New Year, she showed me an old photo.",
+  "1": "In it, a young woman was riding a bicycle and smiling.",
+  "2": "When I asked, \"Who is this?\" my grandmother said, \"That's me.\"",
+  "3": "Apparently my grandmother was the first woman in the village to ride a bicycle.",
+  "4": "People around her worried, but she rode it to her job in town every morning.",
+  "5": "Her legs are bad now and she can't ride, but she looked very happy telling the story.",
+  "6": "I felt I had discovered a side of my grandmother I hadn't known."
+ }
+}

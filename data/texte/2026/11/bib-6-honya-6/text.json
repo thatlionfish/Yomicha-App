@@ -1,0 +1,468 @@
+{
+  "id": "bib-6-honya-6",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Das Buch, das man im Laden entdeckt",
+  "title": [
+    {"t": "本屋", "r": "ほんや", "g": "Buchladen"},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "出会う", "r": "であう", "ruby": [["出会", "であ"], ["う", ""]], "g": "begegnen", "j": 3},
+    {"t": "一冊", "r": "いっさつ", "g": "ein Buch"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "欲しい", "r": "ほしい", "ruby": [["欲", "ほ"], ["しい", ""]], "g": "haben wollen", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "決まっているなら", "r": "きまっているなら", "ruby": [["決", "き"], ["まっているなら", ""]], "b": "決まる", "g": "feststehen", "j": 4},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一番", "r": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "早い", "r": "はやい", "ruby": [["早", "はや"], ["い", ""]], "g": "früh, schnell", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Weiß man schon, welches Buch man will, bestellt man es am schnellsten im Internet."
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "い", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "数日", "r": "すうじつ", "g": "ein paar Tage"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "わざわざ", "g": "eigens", "j": 1},
+        {"t": "書店", "r": "しょてん", "g": "Buchhandlung", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないように", "b": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Da man es ohne das Haus zu verlassen in wenigen Tagen bekommt, scheint es keinen Grund zu geben, eigens in eine Buchhandlung zu gehen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "本屋", "r": "ほんや", "g": "Buchladen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "通う", "r": "かよう", "ruby": [["通", "かよ"], ["う", ""]], "g": "regelmäßig hingehen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "探していなかった", "r": "さがしていなかった", "ruby": [["探", "さが"], ["していなかった", ""]], "b": "探す", "g": "suchen", "j": 4},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出会える", "r": "であえる", "ruby": [["出会", "であ"], ["える", ""]], "g": "begegnen können"},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn ich dennoch zu dem kleinen Buchladen in der Stadt gehe, dann weil ich dort Büchern begegne, die ich nicht gesucht habe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "通信販売", "r": "つうしんはんばい", "g": "Versandhandel"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "過去", "r": "かこ", "g": "Vergangenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "基づいて", "r": "もとづいて", "ruby": [["基", "もと"], ["づいて", ""]], "b": "基づく", "g": "(に基づいて = auf Grundlage)", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "好み", "r": "このみ", "ruby": [["好", "この"], ["み", ""]], "g": "Vorlieben", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合いそうな", "r": "あいそうな", "ruby": [["合", "あ"], ["いそうな", ""]], "b": "合う", "g": "passen", "j": 4},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つぎつぎ", "g": "eins nach dem anderen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "表示", "r": "ひょうじ", "g": "Angabe, Kennzeichnung", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auf den Seiten des Versandhandels erscheint aufgrund früherer Käufe eine Ware nach der anderen, die dem Geschmack entsprechen dürfte."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "現れる", "r": "あらわれる", "ruby": [["現", "あらわ"], ["れる", ""]], "g": "erscheinen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いわば", "g": "sozusagen", "j": 3, "gr": "g2"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "延長線上", "r": "えんちょうせんじょう", "g": "in der Verlängerung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das ist praktisch, doch was dort auftaucht, sind sozusagen lauter Bücher in Verlängerung des früheren Ichs."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "書店", "r": "しょてん", "g": "Buchhandlung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "棚", "r": "たな", "g": "Regal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立つ", "r": "たつ", "ruby": [["立", "た"], ["つ", ""]], "g": "stehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "目当て", "r": "めあて", "ruby": [["目当", "めあ"], ["て", ""]], "g": "gesucht"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "隣", "r": "となり", "g": "nebenan", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "関心", "r": "かんしん", "g": "Interesse", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持った", "r": "もった", "ruby": [["持", "も"], ["った", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "分野", "r": "ぶんや", "g": "Gebiet", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一冊", "r": "いっさつ", "g": "ein Buch"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふと", "g": "zufällig", "j": 3},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Steht man dagegen vor dem Regal einer Buchhandlung, fällt einem neben dem gesuchten Buch plötzlich eines aus einem Gebiet ins Auge, für das man sich nie interessiert hat."
+    },
+    {
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "取って", "r": "とって", "ruby": [["取", "と"], ["って", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "めくり", "b": "めくる", "g": "umblättern", "j": 3},
+        {"t": "、"},
+        {"t": "思わず", "r": "おもわず", "ruby": [["思", "おも"], ["わず", ""]], "b": "思う", "g": "unwillkürlich", "j": 4},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nicht selten nimmt man es zur Hand, blättert und kauft es unversehens."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "読んだ", "r": "よんだ", "ruby": [["読", "よ"], ["んだ", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "悩み", "r": "なやみ", "ruby": [["悩", "なや"], ["み", ""]], "g": "Kummer, Sorge", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "解く", "r": "とく", "ruby": [["解", "と"], ["く", ""]], "g": "lösen", "j": 3},
+        {"t": "手がかり", "r": "てがかり", "ruby": [["手", "て"], ["がかり", ""]], "g": "Anhaltspunkt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "効率", "r": "こうりつ", "g": "Effizienz", "j": 1},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "回り道", "r": "まわりみち", "ruby": [["回", "まわ"], ["り", ""], ["道", "みち"]], "g": "Umweg", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ムダ", "g": "Verschwendung"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Denkt man nur an Effizienz, wirkt ein solcher Umweg wie Verschwendung."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "引かれる", "r": "ひかれる", "ruby": [["引", "ひ"], ["かれる", ""]], "b": "引く", "g": "angezogen werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "前もって", "r": "まえもって", "ruby": [["前", "まえ"], ["もって", ""]], "g": "im Voraus", "j": 3},
+        {"t": "分かっている", "r": "わかっている", "ruby": [["分", "わ"], ["かっている", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "bg": "begrenzen"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Doch wovon man sich angezogen fühlt, weiß man selbst nicht unbedingt im Voraus."
+    },
+    {
+      "tokens": [
+        {"t": "思いがけない", "r": "おもいがけない", "ruby": [["思", "おも"], ["いがけない", ""]], "b": "思いがける", "g": "unerwartet", "j": 2},
+        {"t": "発見", "r": "はっけん", "g": "Entdeckung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もたらす", "g": "bringen", "j": 1},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本屋", "r": "ほんや", "g": "Buchladen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "役割", "r": "やくわり", "g": "Aufgabe, Rolle", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "残されている", "r": "のこされている", "ruby": [["残", "のこ"], ["されている", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Als Ort, der unerwartete Entdeckungen schenkt, hat die örtliche Buchhandlung meiner Meinung nach noch eine wichtige Aufgabe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に基づいて",
+      "j": 2,
+      "de": "„auf der Grundlage von“.",
+      "ex": "{調査|ちょうさ}に{基|もと}づいて、{計画|けいかく}を{立|た}てる。",
+      "exDe": "Den Plan auf Grundlage der Untersuchung erstellen."
+    },
+    {
+      "id": "g2",
+      "pattern": "いわば",
+      "j": 2,
+      "de": "„sozusagen“.",
+      "ex": "この{町|まち}は、いわば{私|わたし}の{第二|だいに}の{故郷|こきょう}だ。",
+      "exDe": "Diese Stadt ist sozusagen meine zweite Heimat."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようにも思える",
+      "j": 2,
+      "de": "„es sieht so aus, als ob …“ – vorsichtig, oft vor einem Gegenargument.",
+      "ex": "{一見|いっけん}、{簡単|かんたん}なようにも{思|おも}える。",
+      "exDe": "Auf den ersten Blick wirkt es einfach."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "筆者が町の本屋に通うのは、なぜか。",
+      "qDe": "Warum geht der Verfasser in die kleine Buchhandlung?",
+      "options": ["目当てでない作品との出会いが、期待できるから。", "注文した本が、通信販売より早く手に入るから。", "店の人が、好みに合う本を選んでくれるから。", "同じ本が、通信販売よりも安く買えるから。"],
+      "answer": 0,
+      "explain": "Satz 3: wegen unerwarteter Funde.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt „Bücher finden, die man nicht gesucht hat“.",
+          "ja": "考えていなかった本に出会えるからです。",
+          "stellen": [[2, "探していなかった本に出会える"]]
+        },
+        {
+          "de": "Satz 1 nennt die Online-Bestellung am schnellsten.",
+          "ja": "一番早いのはインターネットです。",
+          "stellen": [[0, "注文するのが一番早い"]]
+        },
+        {
+          "de": "Eine Beratung kommt nicht vor.",
+          "ja": "店の人の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Preise geht es nicht.",
+          "ja": "値段の話は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「以前の{自分|じぶん}の延長線上にある本」とは、どのような本か。",
+      "qDe": "Was sind Bücher „auf der Verlängerungslinie des früheren Ichs“?",
+      "options": ["昔読んだことがあり、もう一度読み返したい本。", "長い間にわたって売れ続けている、古い本。", "{自分|じぶん}とは関係がないと思っていた{分野|ぶんや}の本。", "これまでの好みから、大きく外れることのない本。"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: Vorschläge nach den bisherigen Käufen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Gemeint sind neue Angebote, nicht alte Lektüre.",
+          "ja": "読んだ本のことではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Alter der Bücher ist keine Rede.",
+          "ja": "古さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Solche Bücher findet man laut Satz 6 gerade im Laden.",
+          "ja": "それは本屋で出会う本です。",
+          "stellen": [[5, "関心を持ったこともない分野"]]
+        },
+        {
+          "de": "Aus Kaufdaten abgeleitete Titel bleiben nah an den alten Vorlieben.",
+          "ja": "前の好みに近い本ということです。",
+          "stellen": [[3, "過去に買った記録に基づいて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こうした回り道」とは、ここでは何を指すか。",
+      "qDe": "Was meint hier „solche Umwege“?",
+      "options": ["わざと遠い道を選んで、ゆっくり本屋まで歩くこと。", "注文で済むのに店へ行き、{目的|もくてき}以外の本まで見て回ること。", "画面に表示される商品を、一つずつ調べていくこと。", "仕事の悩みを忘れるために、同じ本を読み直すこと。"],
+      "answer": 1,
+      "explain": "Sätze 2, 6 und 7: in den Laden gehen und stöbern, obwohl man bestellen könnte.",
+      "evidence": [1, 5, 6, 8],
+      "why": [
+        {
+          "de": "„Umweg“ ist hier nicht wörtlich der Fußweg.",
+          "ja": "道の遠さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst den Gang in den Laden und das Stöbern zusammen.",
+          "ja": "本屋で、探していない本を読んだりすることです。",
+          "stellen": [[5, "ふと目に入る"], [6, "手に取って"]]
+        },
+        {
+          "de": "Das gehört zum Online-Handel.",
+          "ja": "それは通信販売の話です。",
+          "stellen": [[3, "通信販売の画面"]]
+        },
+        {
+          "de": "Nochmaliges Lesen kommt nicht vor.",
+          "ja": "読み直す話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["通信販売は問題が多いので、使わないほうがよい。", "人は{自分|じぶん}の好みを知っているから、{検索|けんさく}すれば{十分|じゅうぶん}だ。", "本屋は、本人も知らなかった関心に気づかせてくれる場だ。", "町の本屋は、すでにその役目を終えたと考えられる。"],
+      "answer": 2,
+      "explain": "Sätze 10 und 11: Der Laden zeigt einem Interessen, die man noch nicht kennt.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Der Verfasser nennt es auch praktisch.",
+          "ja": "便利だとも書いてあります。",
+          "stellen": [[4, "便利ではある"]]
+        },
+        {
+          "de": "Satz 10 bestreitet das.",
+          "ja": "{自分|じぶん}の好みは全部わかるわけではありません。",
+          "stellen": [[9, "分かっているとは限らない"]]
+        },
+        {
+          "de": "Das verbindet Satz 10 und 11.",
+          "ja": "本屋には新しい発見をくれる役割があります。",
+          "stellen": [[9, "分かっているとは限らない"], [10, "思いがけない発見"]]
+        },
+        {
+          "de": "Satz 11 sagt das Gegenteil.",
+          "ja": "まだ大切な役割があります。",
+          "stellen": [[10, "まだ大切な役割"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

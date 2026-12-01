@@ -1,0 +1,328 @@
+{
+  "id": "bib-3-eki-3",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "An einem kleinen Bahnhof aussteigen",
+  "title": [
+    {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+    {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "降りて", "r": "おりて", "ruby": [["降", "お"], ["りて", ""]], "b": "降りる", "g": "aussteigen", "j": 5},
+    {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "目的地", "r": "もくてきち", "g": "Ziel"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "降りて", "r": "おりて", "ruby": [["降", "お"], ["りて", ""]], "b": "降りる", "g": "aussteigen", "j": 5, "gr": "g1"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn ich mit dem Zug reise, steige ich manchmal an einem kleinen Bahnhof aus, der nicht mein Ziel ist."
+    },
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "四", "r": "よん", "j": 3},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten (四十分 = 40 Minuten)", "j": 4},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ぶらぶら", "g": "gemächlich umherschlendernd", "j": 1},
+        {"t": "歩いた", "r": "あるいた", "ruby": [["歩", "ある"], ["いた", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch letzten Monat hatte ich vierzig Minuten bis zum nächsten Zug und bin gemächlich durch den unbekannten Ort geschlendert."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "ゆうびん", "g": "Post", "j": 3},
+        {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "だけ", "g": "nur", "gr": "g2"},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "た", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor dem Bahnhof gab es nur eine alte Bäckerei und ein Postamt."
+    },
+    {
+      "tokens": [
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich ein Brötchen kaufte, erklärte mir die Person im Laden den Weg zum nahen Fluss."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "橋", "r": "はし", "g": "Brücke", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パンフレット", "g": "Broschüre"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "のっていない", "b": "のる", "g": "abgedruckt sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "きれいだった", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Blick von der Brücke auf die Berge steht in keinem Reiseprospekt, war aber wunderschön."
+    },
+    {
+      "tokens": [
+        {"t": "有名な", "r": "ゆうめいな", "ruby": [["有名", "ゆうめい"], ["な", ""]], "b": "有名", "g": "berühmt", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "回る", "r": "まわる", "ruby": [["回", "まわ"], ["る", ""]], "g": "besuchen, herumreisen", "j": 4},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, macht Spaß", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine Reise von Sehenswürdigkeit zu Sehenswürdigkeit macht auch Spaß."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "予定", "r": "よてい", "say": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "こんな", "g": "so ein", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Doch woran ich später immer wieder denke, sind solche ungeplanten Momente."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "„etwas ausprobieren“.",
+      "ex": "この{道|みち}を{歩|ある}いてみる。",
+      "exDe": "Ich probiere diesen Weg aus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜だけだ",
+      "j": 4,
+      "de": "„es ist nur …“.",
+      "ex": "{部屋|へや}には{机|つくえ}があるだけだ。",
+      "exDe": "Im Zimmer steht nur ein Tisch."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が先月、知らない町を歩いたのはなぜか。",
+      "qDe": "Warum ging die Person letzten Monat durch den Ort?",
+      "options": ["次に乗る電車が来るまで、時間があったから。", "まちがった電車に乗ってしまったから。", "パンの店がとても有名だったから。", "その町が、旅の{目的地|もくてきち}だったから。"],
+      "answer": 0,
+      "explain": "Satz 2: Bis zum nächsten Zug waren es vierzig Minuten.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das umschreibt die vierzig Minuten Wartezeit.",
+          "ja": "次の電車まで四{十分|じゅうぶん}ありました。",
+          "stellen": [[1, "次の電車まで四十分あった"]]
+        },
+        {
+          "de": "Von einem falschen Zug steht nichts da.",
+          "ja": "電車をまちがえた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Berühmt ist der Laden laut Text nicht.",
+          "ja": "有名だとは書いてありません。",
+          "stellen": [[2, "古いパンの店"]]
+        },
+        {
+          "de": "Der Ort war gerade nicht das Ziel.",
+          "ja": "{目的地|もくてきち}ではない駅で降ります。",
+          "stellen": [[0, "目的地ではない小さな駅"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "パンの店の人は、どんなことをしてくれたか。",
+      "qDe": "Was tat der Mensch im Bäckerladen?",
+      "options": ["ゆうびんきょくまで{案内|あんない}してくれた。", "川への行き方を知らせてくれた。", "駅まで車で送ってくれた。", "町のパンフレットをくれた。"],
+      "answer": 1,
+      "explain": "Satz 4: Er oder sie erklärte den Weg zum Fluss.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Post steht nur am Bahnhof.",
+          "ja": "ゆうびんきょくへ行った話はありません。",
+          "stellen": [[2, "ゆうびんきょくがあるだけ"]]
+        },
+        {
+          "de": "„Weg zum Fluss zeigen“ ist umschrieben.",
+          "ja": "川まで行く道を教えました。",
+          "stellen": [[3, "川まで行く道を教えてくれた"]]
+        },
+        {
+          "de": "Eine Autofahrt gibt es nicht.",
+          "ja": "車の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Broschüre wird nur erwähnt, nicht verschenkt.",
+          "ja": "パンフレットはもらっていません。",
+          "stellen": [[4, "パンフレットにはのっていない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{橋|はし}の上から見る山について、正しいものはどれか。",
+      "qDe": "Was stimmt über den Blick von der Brücke?",
+      "options": ["パンフレットの写真と同じ様子だった。", "有名な場所なので、見る人が多かった。", "旅の{案内|あんない}には書かれていないが、美しかった。", "天気が悪くて、よく見えなかった。"],
+      "answer": 2,
+      "explain": "Satz 5: nicht in der Broschüre, aber sehr schön.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "In der Broschüre kommt der Berg gar nicht vor.",
+          "ja": "パンフレットにはのっていません。",
+          "stellen": [[4, "のっていない"]]
+        },
+        {
+          "de": "Weder Ruhm noch Menschen werden erwähnt.",
+          "ja": "人が多いとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Broschüre wird zu „Reiseführer“.",
+          "ja": "パンフレットにはないが、きれいでした。",
+          "stellen": [[4, "のっていないが、とてもきれい"]]
+        },
+        {
+          "de": "Der Blick war schön und gut zu sehen.",
+          "ja": "天気の話はありません。",
+          "stellen": [[4, "とてもきれいだった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["小さな駅には何もないので、降りる必要はない。", "旅の予定は、{細|こま}かく決めるほど楽しくなる。", "旅では、有名な場所に行かないほうがよい。", "計画していなかった時間は、{記憶|きおく}に残りやすい。"],
+      "answer": 3,
+      "explain": "Satz 7: Ungeplante Zeit bleibt im Gedächtnis.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Person steigt dort gern aus.",
+          "ja": "小さな駅で降りることを楽しんでいます。",
+          "stellen": [[0, "降りてみる"]]
+        },
+        {
+          "de": "Genaue Pläne werden nicht gelobt.",
+          "ja": "予定になかった時間をほめています。",
+          "stellen": [[6, "予定になかった"]]
+        },
+        {
+          "de": "Berühmte Orte findet die Person auch schön.",
+          "ja": "有名な場所の旅も楽しいと言っています。",
+          "stellen": [[5, "楽しい"]]
+        },
+        {
+          "de": "„Oft daran denken“ wird zu „bleibt im Gedächtnis“.",
+          "ja": "予定になかった時間を、何度も思い出します。",
+          "stellen": [[6, "何度も思い出す"], [6, "予定になかった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

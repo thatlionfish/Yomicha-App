@@ -1,0 +1,364 @@
+{
+  "id": "bib-4-tsukimi-4",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Ein Abend zum Mondschauen",
+  "title": [
+    {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "美しい", "r": "うつくしい", "ruby": [["美", "うつく"], ["しい", ""]], "g": "schön", "j": 4},
+        {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しむ", "r": "たのしむ", "ruby": [["楽", "たの"], ["しむ", ""]], "g": "genießen", "j": 4},
+        {"t": "「"},
+        {"t": "月見", "r": "つきみ", "g": "Mondschau"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Japan gibt es den Brauch „Tsukimi“, bei dem man den schönen Herbstmond genießt."
+    },
+    {
+      "tokens": [
+        {"t": "まるい", "g": "rund", "j": 5},
+        {"t": "だんご", "g": "Reisklößchen"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かざり", "b": "かざる", "g": "aufstellen", "j": 4},
+        {"t": "、"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見上げる", "r": "みあげる", "ruby": [["見上", "みあ"], ["げる", ""]], "g": "hinaufschauen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Man stellt runde Klöße und Herbstgräser auf und blickt still zum Himmel."
+    },
+    {
+      "tokens": [
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "暦", "r": "こよみ", "g": "Kalender", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Für die Menschen früher war der Mond auch ein Ersatz für den Kalender."
+    },
+    {
+      "tokens": [
+        {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見れば", "r": "みれば", "ruby": [["見", "み"], ["れば", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "おおよそ", "g": "ungefähr", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日にち", "r": "ひにち", "ruby": [["日", "ひ"], ["にち", ""]], "g": "Datum", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Denn an seiner Form konnte man ungefähr das Datum ablesen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "米", "r": "こめ", "say": "こめ", "g": "Reis", "j": 4},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しゅうかく", "g": "Ernte", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "あり", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "月見", "r": "つきみ", "g": "Mondschau"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "感謝", "r": "かんしゃ", "g": "Dankbarkeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "こめられていた", "b": "こめる", "g": "hineinlegen", "j": 1, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Herbst ist zudem Erntezeit für Reis und anderes, und das Mondbetrachten soll auch Dankbarkeit ausgedrückt haben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "明るく", "r": "あかるく", "ruby": [["明", "あか"], ["るく", ""]], "b": "明るい", "g": "hell", "j": 5},
+        {"t": "、"},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5, "gr": "g3"},
+        {"t": "を", "g": "(Objekt)", "gr": "g3"},
+        {"t": "見なくて", "r": "みなくて", "ruby": [["見", "み"], ["なくて", ""]], "b": "見る", "g": "sehen", "j": 5, "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Heute sind die Städte auch nachts hell, und man kommt im Leben gut zurecht, ohne zum Himmel zu schauen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "年", "r": "ねん", "g": "Jahr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "くらい", "g": "ungefähr, wenigstens"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "消して", "r": "けして", "ruby": [["消", "け"], ["して", ""]], "b": "消す", "g": "ausschalten", "j": 5},
+        {"t": "、"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ながめて", "b": "ながめる", "g": "betrachten", "j": 3},
+        {"t": "みたい", "b": "みる", "g": "(〜てみたい) gern einmal", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Trotzdem möchte ich wenigstens einmal im Jahr Fernseher und Smartphone ausschalten und in Ruhe den Mond betrachten."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "みじかい", "g": "kurz", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "いそがしい", "g": "beschäftigt", "j": 5},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "落ち着かせて", "r": "おちつかせて", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かせて", ""]], "b": "落ち着く", "g": "zur Ruhe kommen"},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Eine kurze Zeit des Nichtstuns dürfte das gehetzte Gemüt beruhigen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "にとって: für (jemanden).",
+      "ex": "{私|わたし}にとって、{家族|かぞく}は{大切|たいせつ}だ。",
+      "exDe": "Mir ist die Familie wichtig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜という",
+      "j": 3,
+      "de": "という: wie man sagt.",
+      "ex": "この{木|き}は{三百年|さんびゃくねん}{生|い}きているという。",
+      "exDe": "Der Baum soll dreihundert Jahre alt sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なくても",
+      "j": 4,
+      "de": "なくても: auch ohne zu …",
+      "ex": "{辞書|じしょ}を{見|み}なくても{分|わ}かる。",
+      "exDe": "Ich verstehe es auch ohne Wörterbuch."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "昔の人にとって、月はどのような役目もあったか。",
+      "qDe": "Welche Aufgabe hatte der Mond früher auch?",
+      "options": ["明日の天気を知らせるもの", "道に迷った人を家へ帰すもの", "今が何日ごろかを教えてくれるもの", "米のねだんを決めるもの"],
+      "answer": 2,
+      "explain": "Satz 3 und 4: Er half, das Datum abzulesen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Vom Wetter ist nicht die Rede.",
+          "ja": "天気の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht im Text.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt おおよその日にちを知ることができた.",
+          "ja": "だいたいの日にちが{分|わ}かりました。",
+          "stellen": [[3, "おおよその日にちを知ることができた"]]
+        },
+        {
+          "de": "Preise kommen nicht vor.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "月見に{感謝|かんしゃ}の気持ちがこめられていたのは、なぜだと考えられるか。",
+      "qDe": "Warum war mit der Mondschau Dank verbunden?",
+      "options": ["ちょうど作物がとれる{季節|きせつ}に行われたから", "月が町を明るくしてくれたから", "だんごを人からもらう日だったから", "夏の{暑|あつ}さが終わったことを{祝|いわ}うから"],
+      "answer": 0,
+      "explain": "Satz 5: Der Herbst ist Erntezeit.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 米などのしゅうかくの時期.",
+          "ja": "秋は米がとれる時だからです。",
+          "stellen": [[4, "秋は米などのしゅうかくの時期でもあり"]]
+        },
+        {
+          "de": "Helligkeit wird nur für die heutige Stadt erwähnt.",
+          "ja": "明るいのは今の町の話です。",
+          "stellen": [[5, "町が明るく"]]
+        },
+        {
+          "de": "Ein Geschenk kommt nicht vor.",
+          "ja": "もらうとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Ende der Hitze ist nicht die Rede.",
+          "ja": "{暑|あつ}さの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "月見では、どんなことをするか。",
+      "qDe": "Was tut man beim Mondschauen?",
+      "options": ["みんなで外を走り回る", "{暦|こよみ}を新しく作りなおす", "夜おそくまでテレビで月を見る", "そなえ物を置き、落ち着いて空を{眺|なが}める"],
+      "answer": 3,
+      "explain": "Satz 2: Klößchen und Herbstgräser aufstellen und still hinaufschauen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Es geht ruhig zu.",
+          "ja": "静かに見ます。",
+          "stellen": [[1, "静かに"]]
+        },
+        {
+          "de": "Der Kalender wird nicht neu gemacht.",
+          "ja": "{暦|こよみ}は作りません。",
+          "stellen": [[2, "暦の代わり"]]
+        },
+        {
+          "de": "Die Person will den Fernseher gerade ausschalten.",
+          "ja": "テレビは消します。",
+          "stellen": [[6, "テレビやスマホを消して"]]
+        },
+        {
+          "de": "Umschreibt かざり、静かに空を見上げる.",
+          "ja": "だんごをかざって空を見ます。",
+          "stellen": [[1, "静かに空を見上げる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["月見は生活に必要がないので、やめてもよい", "たまには画面からはなれて月を見ると、心が休まる", "昔と同じように、月で日にちを調べるべきだ", "町の明かりは、すべて消さなければならない"],
+      "answer": 1,
+      "explain": "Satz 7 und 8: Eine ruhige Zeit unter dem Mond tut dem Gemüt gut.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Trotzdem möchte die Person den Mond sehen.",
+          "ja": "年に一度は見たいと言っています。",
+          "stellen": [[6, "月をながめてみたい"]]
+        },
+        {
+          "de": "Umschreibt みじかい時間が … 心を落ち着かせてくれる.",
+          "ja": "月を見る時間で心が休まります。",
+          "stellen": [[7, "いそがしい心を落ち着かせてくれる"]]
+        },
+        {
+          "de": "Das wird nicht gefordert.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ausgeschaltet werden nur Fernseher und Telefon.",
+          "ja": "町の明かりの話ではありません。",
+          "stellen": [[6, "テレビやスマホ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

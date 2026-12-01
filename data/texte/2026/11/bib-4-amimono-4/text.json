@@ -1,0 +1,379 @@
+{
+  "id": "bib-4-amimono-4",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Zeit, in der die Hände arbeiten",
+  "title": [
+    {"t": "手", "r": "て", "g": "Hand", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "あみ物", "r": "あみもの", "ruby": [["あみ", ""], ["物", "もの"]], "g": "Stricken", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "マフラー", "g": "Schal", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "はば", "g": "Breite", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "そろわず", "b": "そろう", "g": "ungleichmäßig sein", "j": 3},
+        {"t": "、"},
+        {"t": "でこぼこ", "g": "uneben, holprig", "j": 2},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見せられるような", "r": "みせられるような", "ruby": [["見", "み"], ["せられるような", ""]], "b": "見せる", "g": "zeigen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Mein erster Schal war ungleich breit und holprig, nichts, was man jemandem zeigen konnte."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "(それでも = trotzdem)", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "やめなかった", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かしている", "r": "うごかしている", "ruby": [["動", "うご"], ["かしている", ""]], "b": "動かす", "g": "bewegen", "j": 3},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "、"},
+        {"t": "よけいな", "b": "よけい", "g": "überflüssig", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えず", "r": "かんがえず", "ruby": [["考", "かんが"], ["えず", ""]], "b": "考える", "g": "überlegen", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "すんだ", "b": "すむ", "g": "(ずにすむ = nicht müssen)", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Dass ich trotzdem nicht aufhörte, lag daran, dass ich an nichts Unnötiges denken musste, solange meine Hände beschäftigt waren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Masche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まちがえないように", "b": "まちがえる", "g": "sich irren, Fehler machen", "j": 4, "gr": "g2"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "ま", "say": "ま", "g": "(いつの間にか = unmerklich)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "か"},
+        {"t": "忘れている", "r": "わすれている", "ruby": [["忘", "わす"], ["れている", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "完成", "r": "かんせい", "g": "Fertigstellung", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch dass es bis zur Fertigstellung dauert, erwies sich als gut."
+    },
+    {
+      "tokens": [
+        {"t": "毎晩", "r": "まいばん", "g": "jeden Abend", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "進んでいるような", "r": "すすんでいるような", "ruby": [["進", "すす"], ["んでいるような", ""]], "b": "進む", "g": "vorangehen", "j": 4, "gr": "g3"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4, "gr": "g3"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g3"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g3", "bg": "tun, machen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn ich sah, wie es jeden Abend ein Stück länger wurde, hatte ich das Gefühl, auch selbst voranzukommen."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行けば", "r": "いけば", "ruby": [["行", "い"], ["けば", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "安くて", "r": "やすくて", "ruby": [["安", "やす"], ["くて", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
+        {"t": "セーター", "g": "Pullover", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いくら", "g": "(いくら〜ても = so sehr auch)", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Heute bekommt man im Laden jede Menge billige, warme Pullover."
+    },
+    {
+      "tokens": [
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "得", "r": "とく", "g": "Gewinn; 得をする = profitieren", "j": 3},
+        {"t": "だ"},
+        {"t": "とは", "g": "(とは言えない = kann man nicht sagen)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "言えない", "r": "いえない", "ruby": [["言", "い"], ["えない", ""]], "b": "言える", "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dass Selbermachen günstiger wäre, kann man wirklich nicht behaupten."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "(それでも = trotzdem)", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけて", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "買えない", "r": "かえない", "ruby": [["買", "か"], ["えない", ""]], "b": "買える", "g": "nicht kaufen können", "bg": "kaufen können"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思っている", "r": "おもっている", "ruby": [["思", "おも"], ["っている", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem halte ich die Erfahrung, mit viel Zeit etwas Gestalt werden zu lassen, für etwas, das man nicht kaufen kann."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ずにすむ",
+      "j": 3,
+      "de": "„ohne … auskommen“.",
+      "ex": "{雨|あめ}がやんで、かさを{買|か}わずにすんだ。",
+      "exDe": "Der Regen hörte auf, ich musste keinen Schirm kaufen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないように",
+      "j": 3,
+      "de": "„damit nicht“.",
+      "ex": "{忘|わす}れないようにメモする。",
+      "exDe": "Ich notiere es, um es nicht zu vergessen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ような気がする",
+      "j": 3,
+      "de": "„mir ist, als ob“.",
+      "ex": "どこかで{会|あ}ったような{気|き}がする。",
+      "exDe": "Mir ist, als wären wir uns schon begegnet."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}があみ物をやめなかったのは、なぜか。",
+      "qDe": "Warum gab die erzählende Person nicht auf?",
+      "options": ["作業をしていると、{余分|よぶん}な心配から{離|はな}れられたから。", "最初の作品を、みんながほめてくれたから。", "店で買うより、ずっと安く作れたから。", "友だちといっしょに習っていたから。"],
+      "answer": 0,
+      "explain": "Satz 3: Beim Tun kommen keine unnötigen Gedanken.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt „an nichts Überflüssiges denken müssen“.",
+          "ja": "手を動かす間、いろいろ考えずにすんだからです。",
+          "stellen": [[2, "考えずにすんだ"]]
+        },
+        {
+          "de": "Das erste Stück war nicht vorzeigbar.",
+          "ja": "人に見せられない物でした。",
+          "stellen": [[1, "見せられるようなものではなかった"]]
+        },
+        {
+          "de": "Satz 8 bestreitet den Vorteil.",
+          "ja": "得だとは言えないと書いています。",
+          "stellen": [[7, "とても言えない"]]
+        },
+        {
+          "de": "Von Freunden ist keine Rede.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "時間がかかることについて、{筆者|ひっしゃ}はどう感じたか。",
+      "qDe": "Wie wurde die lange Dauer empfunden?",
+      "options": ["なかなか終わらないので、何度もいやになった。", "仕事の時間が{減|へ}るので、困ってしまった。", "早く作れる方法を、調べる必要があると思った。", "だんだん進む様子が見えて、むしろうれしかった。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: gerade gut, weil Fortschritt sichtbar wurde.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "時間がかかるのはよかったと言っています。",
+          "stellen": [[4, "よかった"]]
+        },
+        {
+          "de": "Gearbeitet wurde wie zuvor.",
+          "ja": "仕事への{影響|えいきょう}は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Beschleunigung ist kein Ziel.",
+          "ja": "早く作りたいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „gerade gut, man sieht den Fortschritt“.",
+          "ja": "長くなるのを見て、前に進む気がしたからです。",
+          "stellen": [[4, "かえってよかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「作ったほうが得だとは、とても言えない」のは、なぜか。",
+      "qDe": "Warum lohnt sich Selbermachen finanziell kaum?",
+      "options": ["作った物は、すぐにこわれてしまうから。", "安い値段の商品が、{簡単|かんたん}に買えるから。", "教室に通うお金が、毎月かかるから。", "冬が{短|みじか}くなって、使う機会がないから。"],
+      "answer": 1,
+      "explain": "Satz 7: Fertige Ware ist billig zu haben.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Haltbarkeit wird nicht bemängelt.",
+          "ja": "こわれる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "店で安くて{暖|あたた}かい物が買えます。",
+          "stellen": [[6, "安くて暖かいセーター"]]
+        },
+        {
+          "de": "Ein Kurs wird nicht erwähnt.",
+          "ja": "教室の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "{季節|きせつ}の長さは書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が一番言いたいことは何か。",
+      "qDe": "Was ist die Kernaussage?",
+      "options": ["{身|み}の{回|まわ}りの物は、できるだけ{自分|じぶん}で作るべきだ。", "仕事の{悩|なや}みは、{趣味|しゅみ}ではなく人に相談するのがよい。", "苦労して{自分|じぶん}で作り上げる体験には、特別な{価値|かち}がある。", "安い品物より、高い品物を長く使うほうがよい。"],
+      "answer": 2,
+      "explain": "Satz 9: Die Erfahrung selbst ist unbezahlbar.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Eine Forderung wird nicht erhoben.",
+          "ja": "作るべきだとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Beratung kommt nicht vor.",
+          "ja": "相談の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "時間をかけた経験は、お金で買えません。",
+          "stellen": [[8, "お金では買えない"]]
+        },
+        {
+          "de": "Preisvergleiche dieser Art gibt es nicht.",
+          "ja": "高い物をすすめてはいません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

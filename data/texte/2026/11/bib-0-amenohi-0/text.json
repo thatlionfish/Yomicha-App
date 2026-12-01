@@ -1,0 +1,137 @@
+{
+  "id": "bib-0-amenohi-0",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Ein Regentag",
+  "title": [
+    {"t": "あめ", "g": "Regen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あめ", "g": "Regen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Aber ich freue mich."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あたらしい", "g": "neu", "j": 5},
+        {"t": "レインコート", "g": "Regenmantel", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe einen neuen Regenmantel."
+    },
+    {
+      "tokens": [
+        {"t": "きいろい", "g": "gelb", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es ist ein gelber Mantel."
+    },
+    {
+      "tokens": [
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ピンク", "g": "rosa", "j": 2},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Regenschirm ist pink."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あたらしいコートはなにいろですか。",
+      "qDe": "Welche Farbe hat der neue Mantel?",
+      "options": ["きいろ", "ピンク", "しろ", "あお"],
+      "answer": 0,
+      "explain": "Satz 4: きいろいコートです。",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Satz 4: きいろいコート.",
+          "ja": "「きいろいコート」とあります。",
+          "stellen": [[3, "きいろいコート"]]
+        },
+        {
+          "de": "Rosa ist der Schirm.",
+          "ja": "ピンクはかさです。",
+          "stellen": [[4, "かさはピンクです"]]
+        },
+        {
+          "de": "Weiß kommt nicht vor.",
+          "ja": "しろはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Blau kommt nicht vor.",
+          "ja": "あおはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あめのひ、わたしはどうですか。",
+      "qDe": "Wie fühlt sich „ich“ am Regentag?",
+      "options": ["さびしいです", "ねむいです", "いたいです", "うれしいです"],
+      "answer": 3,
+      "explain": "Satz 2: わたしはうれしいです。",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Einsamkeit steht nicht da.",
+          "ja": "さびしいとはかいていません。",
+          "stellen": []
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Schmerzen kommen nicht vor.",
+          "ja": "いたいとはかいていません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2: うれしい.",
+          "ja": "「うれしいです」とあります。",
+          "stellen": [[1, "うれしいです"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

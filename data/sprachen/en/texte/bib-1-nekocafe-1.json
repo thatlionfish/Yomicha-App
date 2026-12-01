@@ -1,0 +1,95 @@
+{
+ "titel": "At the cat café",
+ "woerter": {
+  "Katze": "cat",
+  "Café": "café",
+  "gestern": "yesterday",
+  "Freund, Freundin": "friend",
+  "gehen": "to go",
+  "Zimmer": "room",
+  "(Thema)": "(topic)",
+  "(Subjekt)": "(subject)",
+  "zehn (Tiere)": "ten (animals)",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "alle": "all of them",
+  "sehr": "very",
+  "ruhig": "quiet",
+  "ist": "is",
+  "weiß": "white",
+  "ich": "I",
+  "(Zugehörigkeit)": "(of)",
+  "Schoß": "lap",
+  "oben, über": "above, over",
+  "sich setzen auf": "to get on",
+  "warm": "warm",
+  "sich bewegen können": "to be able to move",
+  "Kaffee": "coffee",
+  "(Objekt)": "(object)",
+  "trinken": "to drink",
+  "Foto": "photo",
+  "viele": "many",
+  "(Foto) machen": "to take (a photo)",
+  "wieder": "again",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)"
+ },
+ "fragen": [
+  {
+   "frage": "How many cats were in the room?",
+   "erklaerung": "Sentence 2: ten cats.",
+   "gruende": [
+    "Two is not stated.",
+    "Three is not stated.",
+    "Sentence 2 says ten.",
+    "Five is not stated."
+   ]
+  },
+  {
+   "frage": "What did the white cat do?",
+   "erklaerung": "Sentence 4: it climbed onto the lap.",
+   "gruende": [
+    "Sentence 4: it got onto the lap.",
+    "It is “I” who drinks coffee.",
+    "The cat stays.",
+    "The cats were quiet."
+   ]
+  },
+  {
+   "frage": "What did “I” do at the café?",
+   "erklaerung": "Sentence 6: took many photos.",
+   "gruende": [
+    "No nap is mentioned.",
+    "No reading is mentioned.",
+    "No cooking is mentioned.",
+    "Sentence 6: took photos."
+   ]
+  },
+  {
+   "frage": "What does うごけませんでした mean?",
+   "erklaerung": "うごける = can move, negated.",
+   "gruende": [
+    "That would be a wish.",
+    "Negative potential: could not move.",
+    "The opposite.",
+    "That would be permission."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Person + と: together with …",
+   "beispiel": "I go with friends."
+  },
+  "g2": {
+   "bedeutung": "て-form + clause: reason or sequence.",
+   "beispiel": "I was tired and went to bed."
+  }
+ },
+ "saetze": {
+  "1": "There were ten cats in the room.",
+  "2": "All the cats were very quiet.",
+  "3": "A white cat climbed onto my lap.",
+  "4": "It was very warm, and I couldn't move.",
+  "5": "I drank coffee and took lots of photos."
+ }
+}

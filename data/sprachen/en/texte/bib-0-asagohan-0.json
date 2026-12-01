@@ -1,0 +1,48 @@
+{
+ "titel": "Breakfast",
+ "woerter": {
+  "Frühstück": "breakfast",
+  "ich": "I",
+  "jeder, jede": "every",
+  "Morgen": "morning",
+  "essen": "to eat",
+  "heute": "today",
+  "Brot": "bread",
+  "und": "and",
+  "Ei": "egg",
+  "Kaffee": "coffee",
+  "auch": "also",
+  "ein bisschen": "a little",
+  "sehr": "very",
+  "lecker": "delicious",
+  "danach": "then",
+  "Schule": "school",
+  "gehen": "to go"
+ },
+ "fragen": [
+  {
+   "frage": "What is for breakfast today?",
+   "erklaerung": "Sentence 2: きょうはパンとたまごです – bread and egg.",
+   "gruende": [
+    "The text says exactly this: today it is bread and egg (パンとたまご).",
+    "Rice and fish do not appear in the text. Today it is bread and egg.",
+    "Only half right: bread is correct, but it comes with egg (たまご), not cheese.",
+    "Only half right: egg is correct, but there is bread (パン), not rice balls."
+   ]
+  },
+  {
+   "frage": "Where does “I” go after breakfast?",
+   "erklaerung": "Sentence 5: それから、がっこうにいきます – to school.",
+   "gruende": [
+    "The text says nothing about a company. The destination is school (がっこう).",
+    "After breakfast (それから) the next stop is school.",
+    "There is no station in the text.",
+    "No convenience store is mentioned – after breakfast it is off to school."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "Today it's bread and an egg.",
+  "4": "After that, I go to school."
+ }
+}

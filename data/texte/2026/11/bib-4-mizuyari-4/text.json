@@ -1,0 +1,372 @@
+{
+  "id": "bib-4-mizuyari-4",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Gießen am Morgen",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "水やり", "r": "みずやり", "ruby": [["水", "みず"], ["やり", ""]], "g": "Gießen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ベランダ", "g": "Balkon"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "育て", "r": "そだて", "ruby": [["育", "そだ"], ["て", ""]], "b": "育てる", "g": "heranbilden", "j": 4},
+        {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit ich angefangen habe, auf dem Balkon Tomaten zu ziehen, habe ich eine Morgengewohnheit mehr."
+    },
+    {
+      "tokens": [
+        {"t": "起きたら", "r": "おきたら", "ruby": [["起", "お"], ["きたら", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "、"},
+        {"t": "土", "r": "つち", "g": "Erde", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "指", "r": "ゆび", "g": "Finger", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Nach dem Aufstehen gehe ich als Erstes hinaus und prüfe mit dem Finger den Zustand der Erde."
+    },
+    {
+      "tokens": [
+        {"t": "表面", "r": "ひょうめん", "g": "Oberfläche", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわいて", "b": "かわく", "g": "trocknen", "j": 4},
+        {"t": "、"},
+        {"t": "さらさら", "g": "trocken und rieselig"},
+        {"t": "していれば", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "、"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite, Richtung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "と", "g": "und"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かける", "g": "(水をかける = gießen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あたえれば", "b": "あたえる", "g": "geben", "j": 3},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思っていた", "r": "おもっていた", "ruby": [["思", "おも"], ["っていた", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "間違い", "r": "まちがい", "ruby": [["間違", "まちが"], ["い", ""]], "g": "Irrtum, Fehler", "j": 3},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Anfangs dachte ich, es genüge, jeden Tag gleich viel Wasser zu geben, aber das war ein Irrtum."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "くもり", "g": "bewölktes Wetter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やり", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "すぎた", "b": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "せい", "g": "wegen (negativ)", "j": 5, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Einmal wurden die Blätter unansehnlich, weil ich an einem trüben Tag zu viel gegossen hatte."
+    },
+    {
+      "tokens": [
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "暑い", "r": "あつい", "ruby": [["暑", "あつ"], ["い", ""]], "g": "heiß", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "足りない", "r": "たりない", "ruby": [["足", "た"], ["りない", ""]], "b": "足りる", "g": "nicht reichen", "j": 4, "bg": "reichen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Umgekehrt reicht an heißen Tagen einmal morgens manchmal nicht."
+    },
+    {
+      "tokens": [
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ほしがっている", "b": "ほしがる", "g": "haben wollen"},
+        {"t": "か", "g": "oder"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5, "gr": "g2"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Was die Tomaten brauchen, ändert sich je nach Wetter und Hitze des Tages."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "カレンダー", "g": "Kalender", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "土", "r": "つち", "g": "Erde", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "決めるように", "r": "きめるように", "ruby": [["決", "き"], ["めるように", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Seitdem entscheide ich nicht nach dem Kalender, sondern indem ich auf die Blätter und die Erde vor mir schaue."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大切さ", "r": "たいせつさ", "ruby": [["大切", "たいせつ"], ["さ", ""]], "g": "wichtig"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Die kleinen Tomaten haben mir gezeigt, wie wichtig genaues Hinsehen ist."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜せいで",
+      "j": 3,
+      "de": "„weil … (leider)“ – Grund für ein schlechtes Ergebnis.",
+      "ex": "{雨|あめ}のせいで、{試合|しあい}が{中止|ちゅうし}になった。",
+      "exDe": "Wegen des Regens fiel das Spiel aus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "„je nach …“.",
+      "ex": "{国|くに}によって{習慣|しゅうかん}がちがう。",
+      "exDe": "Je nach Land sind die Gewohnheiten verschieden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}は朝、水をやる前に何をするか。",
+      "qDe": "Was tut der Verfasser vor dem Gießen?",
+      "options": ["カレンダーを見て、水をやる日かどうかを調べておく。", "葉の数を数えて、前の日より増えたかを書いておく。", "土がどのくらいしめっているかを、手でさわって調べる。", "天気予報を聞いて、午後の{暑|あつ}さを調べておく。"],
+      "answer": 2,
+      "explain": "Satz 2: die Erde mit dem Finger prüfen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Gerade nicht der Kalender entscheidet.",
+          "ja": "カレンダーでは決めません。",
+          "stellen": [[7, "カレンダーではなく"]]
+        },
+        {
+          "de": "Blätter zählen kommt nicht vor.",
+          "ja": "葉を数える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Prüfen der Erde mit dem Finger.",
+          "ja": "指で土の様子を見ます。",
+          "stellen": [[1, "土の様子を指で確かめる"]]
+        },
+        {
+          "de": "Ein Wetterbericht wird nicht erwähnt.",
+          "ja": "天気予報の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「それは間違いだった」の「それ」は、何を指すか。",
+      "qDe": "Worauf bezieht sich „das war ein Irrtum“?",
+      "options": ["毎日、決まった{分|ぶん}の水をやれば{十分|じゅうぶん}だという考え。", "トマトをベランダで育てることにしたこと。", "起きてすぐ外に出る習慣を作ったこと。", "土の表面を指でさわって確かめること。"],
+      "answer": 0,
+      "explain": "Satz 4: die Annahme, jeden Tag gleich viel reiche.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das ist genau die frühere Annahme im selben Satz.",
+          "ja": "毎日同じ{量|りょう}でいいという考えです。",
+          "stellen": [[3, "毎日同じだけ水をあたえればよい"]]
+        },
+        {
+          "de": "Der Anbau selbst gilt nicht als Fehler.",
+          "ja": "育てることは間違いではありません。",
+          "stellen": [[0, "育て始めてから"]]
+        },
+        {
+          "de": "Die Morgengewohnheit wird nicht bereut.",
+          "ja": "朝の習慣は続いています。",
+          "stellen": [[0, "朝の習慣"]]
+        },
+        {
+          "de": "Das Prüfen mit dem Finger ist die richtige Methode.",
+          "ja": "指で確かめるのは正しい方法です。",
+          "stellen": [[1, "指で確かめる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "葉の色が悪くなったのは、なぜか。",
+      "qDe": "Warum verfärbten sich die Blätter?",
+      "options": ["{暑|あつ}い日に、朝の一度しか水をやらなかったから。", "トマトを日の当たらない場所に置いていたから。", "土の表面に、毎朝かたい石ができていたから。", "日がささない日に、水を多くあたえすぎたから。"],
+      "answer": 3,
+      "explain": "Satz 5: an einem trüben Tag zu viel gegossen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Zuwenig an heißen Tagen ist ein anderer Fall.",
+          "ja": "{暑|あつ}い日の話は別の例です。",
+          "stellen": [[5, "朝の一回では足りない"]]
+        },
+        {
+          "de": "Vom Standort steht nichts da.",
+          "ja": "置き場所の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Steine kommen nicht vor.",
+          "ja": "石の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: an einem bewölkten Tag zu viel Wasser.",
+          "ja": "くもりの日に水をやりすぎたからです。",
+          "stellen": [[4, "水をやりすぎたせい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がトマトから学んだことは何か。",
+      "qDe": "Was hat der Verfasser gelernt?",
+      "options": ["{植物|しょくぶつ}は、決めた時間に世話をすれば必ずうまく育つ。", "相手の{状態|じょうたい}をよく観察して、やり方を変えることが大事だ。", "失敗をしないためには、本の通りにするのがよい。", "{野菜|やさい}を育てるには、広い庭がなければならない。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: genau hinsehen und danach entscheiden.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Der Text sagt, dass sich der Bedarf ändert.",
+          "ja": "必要なものは変わります。",
+          "stellen": [[6, "天気やその日の暑さによって変わる"]]
+        },
+        {
+          "de": "Das fasst „hinsehen und danach entscheiden“ zusammen.",
+          "ja": "葉や土を見て決めることが大切です。",
+          "stellen": [[8, "よく見ることの大切さ"]]
+        },
+        {
+          "de": "Bücher werden nicht erwähnt.",
+          "ja": "本の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Tomaten wachsen auf dem Balkon.",
+          "ja": "ベランダで育てています。",
+          "stellen": [[0, "ベランダ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,293 @@
+{
+  "id": "bib-2-kotoba-2",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Wie ich Japanisch lerne",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "、"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "も", "g": "auch"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "おぼえていました", "b": "おぼえる", "g": "sich merken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am Anfang habe ich Kanji viele Male ins Heft geschrieben, um sie mir zu merken."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "わすれて", "b": "わすれる", "g": "vergessen", "j": 5, "gr": "g1"},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4, "gr": "g1"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かえました", "b": "かえる", "g": "ändern", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aber weil ich sie schnell wieder vergaß, habe ich meine Methode geändert."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見ています", "r": "みています", "ruby": [["見", "み"], ["ています", ""]], "b": "見る", "g": "schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "ねる", "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アニメ", "g": "Anime"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "十分", "r": "じゅうふん", "g": "zehn Minuten", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "見ます", "r": "みます", "ruby": [["見", "み"], ["ます", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふえる", "g": "zunehmen", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ゆめ", "g": "Traum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Mein nächster Traum ist, mit Japanern am Telefon zu sprechen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "Verb (て-Form) + しまう: ganz fertig – oder leider passiert.",
+      "ex": "さいふをわすれてしまいました。",
+      "exDe": "Ich habe leider mein Portemonnaie vergessen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と（条件）",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + と: wenn / sobald …",
+      "ex": "このボタンをおすと、{水|みず}が{出|で}ます。",
+      "exDe": "Wenn man diesen Knopf drückt, kommt Wasser."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "前はどうやって漢字をおぼえていましたか。",
+      "qDe": "Wie wurden Kanji früher gelernt?",
+      "options": ["アニメを見ていた", "カードに入れていた", "日本の人に聞いていた", "くり{返|かえ}し書いていた"],
+      "answer": 3,
+      "explain": "Satz 2: durch häufiges Abschreiben.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Anime kam erst später dazu.",
+          "ja": "アニメは今の勉強です。",
+          "stellen": []
+        },
+        {
+          "de": "Karten sind die neue Methode.",
+          "ja": "カードは今のやり方です。",
+          "stellen": []
+        },
+        {
+          "de": "Gefragt wurde niemand.",
+          "ja": "聞いたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: durch häufiges Abschreiben.",
+          "ja": "{何回|なんかい}も書きました。",
+          "stellen": [[1, "何回も書いて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "やり方をかえたのはなぜですか。",
+      "qDe": "Warum änderte die Person die Methode?",
+      "options": ["おぼえても長くつづかなかったから", "ノートのねだんが高くなったから", "先生にやめるように言われたから", "電車にのることがなくなったから"],
+      "answer": 0,
+      "explain": "Satz 3: Das Gelernte war schnell wieder weg.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: Das Gelernte war schnell wieder weg.",
+          "ja": "すぐにわすれました。",
+          "stellen": [[2, "すぐにわすれてしまう"]]
+        },
+        {
+          "de": "Der Preis ist kein Thema.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Lehrer kommt nicht vor.",
+          "ja": "先生は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Bahn wird jetzt zum Lernen genutzt.",
+          "ja": "今も電車にのっています。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人がこれからしたいことは何ですか。",
+      "qDe": "Was ist der nächste Traum?",
+      "options": ["アニメの会社ではたらくこと", "漢字の本を{自分|じぶん}で書くこと", "日本人と通話すること", "日本の学校で教えること"],
+      "answer": 2,
+      "explain": "Satz 7: telefonisch mit Japanern sprechen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Beruflich ist nichts geplant.",
+          "ja": "会社の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Buch will niemand schreiben.",
+          "ja": "本を書くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: telefonisch mit Japanern sprechen.",
+          "ja": "電話で話すのがゆめです。",
+          "stellen": [[6, "電話で話すこと"]]
+        },
+        {
+          "de": "Unterrichten kommt nicht vor.",
+          "ja": "教えるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「漢字」の読み方はどれですか。",
+      "qDe": "Wie liest man 漢字?",
+      "options": ["かんがえ", "かんじ", "すうじ", "もじ"],
+      "answer": 1,
+      "explain": "漢字 liest man かんじ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "かんがえ schreibt man 考え.",
+          "ja": "かんがえは考えです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 漢字 liest man かんじ.",
+          "ja": "漢字（かんじ）です。",
+          "stellen": [[1, "漢字"]]
+        },
+        {
+          "de": "すうじ schreibt man 数字.",
+          "ja": "すうじは数字です。",
+          "stellen": []
+        },
+        {
+          "de": "もじ schreibt man 文字.",
+          "ja": "もじは文字です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

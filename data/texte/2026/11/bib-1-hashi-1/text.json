@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-hashi-1",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mit Stäbchen essen",
+  "title": [
+    {"t": "はし", "g": "Essstäbchen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "つかいかた", "g": "Gebrauch"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "はし", "g": "Essstäbchen", "j": 5, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "むずかしかった", "b": "むずかしい", "g": "schwierig", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "こつこつ", "g": "Schritt für Schritt, fleißig"},
+        {"t": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am Anfang war es schwierig, aber ich habe jeden Tag fleißig geübt."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "まめ", "g": "Bohnen", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "じょうずに", "b": "じょうず", "g": "geschickt", "j": 5},
+        {"t": "とれます", "b": "とれる", "g": "greifen können", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Jetzt kann ich sogar kleine Bohnen geschickt greifen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いけない", "g": "darf nicht", "j": 1},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Von einem Freund habe ich auch erfahren, was man nicht tun darf."
+    },
+    {
+      "tokens": [
+        {"t": "はし", "g": "Essstäbchen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "さして", "b": "さす", "g": "zeigen auf", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "いけません", "g": "てはいけない = nicht dürfen", "j": 1, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Man darf nicht mit den Stäbchen auf Menschen zeigen."
+    },
+    {
+      "tokens": [
+        {"t": "はし", "g": "Essstäbchen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たてて", "b": "たてる", "g": "aufstellen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "いけません", "g": "てはいけない = nicht dürfen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Man darf die Stäbchen auch nicht senkrecht in den Reis stecken."
+    },
+    {
+      "tokens": [
+        {"t": "マナー", "g": "Tischsitten"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "たいせつだ", "b": "たいせつ", "g": "wichtig", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "おもいました", "b": "おもう", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てはいけません",
+      "j": 5,
+      "de": "て-Form + はいけません: man darf nicht …",
+      "ex": "ここで{食|た}べてはいけません。",
+      "exDe": "Hier darf man nicht essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜でごはんを食べる",
+      "j": 5,
+      "de": "Werkzeug + で: mit …",
+      "ex": "ペンで{書|か}きます。",
+      "exDe": "Ich schreibe mit dem Stift."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」ははじめ、はしをどうおもいましたか。",
+      "qDe": "Wie war es anfangs?",
+      "options": ["とてもかんたんだとおもった", "{使|つか}うのが大へんだとおもった", "{使|つか}いたくないとおもった", "高いとおもった"],
+      "answer": 1,
+      "explain": "Satz 2: schwierig.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "かんたんではありません。",
+          "stellen": [[1, "むずかしかった"]]
+        },
+        {
+          "de": "Umschreibt むずかしかった.",
+          "ja": "むずかしかったです。",
+          "stellen": [[1, "はじめはむずかしかった"]]
+        },
+        {
+          "de": "Es wurde geübt.",
+          "ja": "れんしゅうしました。",
+          "stellen": [[1, "れんしゅうしました"]]
+        },
+        {
+          "de": "Der Preis spielt keine Rolle.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、「わたし」は何ができますか。",
+      "qDe": "Was kann „ich“ jetzt?",
+      "options": ["はしを{作|つく}ることができる", "{料理|りょうり}を{教|おし}えることができる", "日本語で電話できる", "小さい{食|た}べ{物|もの}もうまくつまめる"],
+      "answer": 3,
+      "explain": "Satz 3: kleine Bohnen greifen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Herstellen kommt nicht vor.",
+          "ja": "{作|つく}る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Unterrichten kommt nicht vor.",
+          "ja": "{教|おし}える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Telefonieren kommt nicht vor.",
+          "ja": "電話はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 小さいまめもじょうずにとれる.",
+          "ja": "まめがとれます。",
+          "stellen": [[2, "小さいまめもじょうずにとれます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "してはいけないことはどれですか。",
+      "qDe": "Was soll man nicht tun?",
+      "options": ["はしを人にむけてさすこと", "はしでまめを食べること", "毎日れんしゅうすること", "友だちに聞くこと"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: nicht zeigen, nicht in den Reis stecken.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Satz 5: 人をさしてはいけません.",
+          "ja": "人をさしてはいけません。",
+          "stellen": [[4, "人をさしてはいけません"]]
+        },
+        {
+          "de": "Das ist erlaubt.",
+          "ja": "食べてもいいです。",
+          "stellen": [[2, "まめも"]]
+        },
+        {
+          "de": "Üben ist gut.",
+          "ja": "れんしゅうはいいことです。",
+          "stellen": [[1, "れんしゅう"]]
+        },
+        {
+          "de": "Fragen ist erlaubt.",
+          "ja": "聞いてもいいです。",
+          "stellen": [[3, "聞きました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「じょうずに」の{反対|はんたい}はどれですか。",
+      "qDe": "Was ist das Gegenteil von „じょうずに“?",
+      "options": ["しずかに", "はやく", "へたに", "大きく"],
+      "answer": 2,
+      "explain": "じょうず (geschickt) ↔ 下手 (ungeschickt).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das heißt leise.",
+          "ja": "しずかは音の話です。",
+          "stellen": [[2, "じょうずに"]]
+        },
+        {
+          "de": "Das heißt schnell.",
+          "ja": "はやいは時間の話です。",
+          "stellen": [[2, "じょうずに"]]
+        },
+        {
+          "de": "へた heißt ungeschickt.",
+          "ja": "じょうずの反対は「へた」です。",
+          "stellen": [[2, "じょうずに"]]
+        },
+        {
+          "de": "Das heißt groß.",
+          "ja": "大きさの話ではありません。",
+          "stellen": [[2, "じょうずに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

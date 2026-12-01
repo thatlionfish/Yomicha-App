@@ -1,0 +1,133 @@
+{
+ "titel": "Getting off at a small station",
+ "woerter": {
+  "klein": "small",
+  "Bahnhof": "station",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "aussteigen": "to get off",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Zug": "train",
+  "Reise": "trip",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Zeit, wenn": "time, when",
+  "Ziel": "aim",
+  "(Thema)": "(topic)",
+  "nicht; es gibt nicht": "not; there is not",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "letzten Monat": "last month",
+  "auch": "also",
+  "nächste": "next",
+  "(Zugehörigkeit)": "(of)",
+  "bis": "until",
+  "zehn Minuten (四十分 = 40 Minuten)": "minutes (四十分 = forty minutes)",
+  "weil": "because",
+  "kennen": "to know",
+  "Stadt": "town",
+  "gehen, laufen": "to walk",
+  "vor; vorher": "before; in front",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "alt": "old",
+  "Brot": "bread",
+  "Laden": "shop",
+  "und": "and",
+  "Post": "mail",
+  "Amt; ゆうびんきょく = Postamt": "office; ゆうびんきょく = post office",
+  "nur": "only",
+  "ein": "one",
+  "kaufen": "to buy",
+  "Mensch, Person": "person",
+  "Nähe": "nearby",
+  "Fluss": "river",
+  "gehen, fahren": "to go",
+  "Weg": "road",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "Brücke": "bridge",
+  "oben; より上 = darüber": "above",
+  "aus": "from",
+  "sehen": "to see",
+  "Berg": "mountain",
+  "Broschüre": "brochure",
+  "abgedruckt sein": "to be listed",
+  "sehr": "very",
+  "sauber, schön": "clean",
+  "berühmt": "famous",
+  "Ort": "place",
+  "besuchen, herumreisen": "to go around",
+  "schön, macht Spaß": "fun, happy",
+  "jedoch": "however",
+  "danach": "after",
+  "wie oft auch": "many times",
+  "sich erinnern": "to remember",
+  "Plan, Vorhaben": "plan",
+  "so ein": "such, like this",
+  "Zeit": "time",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "kennen, wissen": "to know",
+  "gemächlich umherschlendernd": "strolling aimlessly"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer walk around an unfamiliar town last month?",
+   "erklaerung": "Sentence 2: there were forty minutes until the next train.",
+   "gruende": [
+    "It restates the forty-minute wait.",
+    "No wrong train is mentioned.",
+    "The shop is not said to be famous.",
+    "It was not the destination."
+   ]
+  },
+  {
+   "frage": "What did the person at the bread shop do?",
+   "erklaerung": "Sentence 4: explained the way to the river.",
+   "gruende": [
+    "Nobody guided the writer to the post office.",
+    "It restates giving directions to the river.",
+    "No car ride happens.",
+    "No brochure was given."
+   ]
+  },
+  {
+   "frage": "What is true about the view from the bridge?",
+   "erklaerung": "Sentence 5: not in the brochure, but very beautiful.",
+   "gruende": [
+    "It is not in the brochure at all.",
+    "No crowds are mentioned.",
+    "It restates the sentence about the brochure.",
+    "Bad weather is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 7: unplanned time is what one remembers.",
+   "gruende": [
+    "The writer enjoys getting off there.",
+    "Detailed planning is not praised.",
+    "Famous places are also enjoyable to the writer.",
+    "It restates remembering unplanned moments."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "てみる: try doing.",
+   "beispiel": "I'll try walking this road."
+  },
+  "g2": {
+   "bedeutung": "だけだ: there is only.",
+   "beispiel": "There is only a desk in the room."
+  }
+ },
+ "saetze": {
+  "0": "When traveling by train, I sometimes try getting off at a small station that isn't my destination.",
+  "1": "Last month too, with forty minutes until the next train, I strolled around an unfamiliar town.",
+  "2": "In front of the station there was nothing but an old bakery and a post office.",
+  "3": "When I bought a bread roll, the shopkeeper told me the way to a nearby river.",
+  "4": "The view of the mountains from the bridge isn't in any travel brochure, but it was beautiful.",
+  "5": "Trips that go around famous sights are fun too.",
+  "6": "But what I recall again and again afterwards are unplanned times like these."
+ }
+}

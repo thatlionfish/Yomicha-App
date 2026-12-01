@@ -1,0 +1,91 @@
+{
+ "titel": "Keluargaku",
+ "woerter": {
+  "ich": "aku",
+  "Familie": "keluarga",
+  "vier Personen": "empat orang",
+  "(mein) Vater": "ayah(ku)",
+  "(meine) Mutter": "ibu(ku)",
+  "jüngere Schwester": "adik perempuan",
+  "eine Person": "satu orang",
+  "da sein, haben": "ada, punya",
+  "Bank (Geldinstitut)": "bank",
+  "in, bei; zusammen (みんなで)": "di; (みんなで) bersama-sama",
+  "arbeiten": "bekerja",
+  "morgens": "pagi hari",
+  "Brot": "roti",
+  "backen": "memanggang",
+  "Grundschüler, Grundschülerin": "murid SD",
+  "freier Tag": "hari libur",
+  "Tag": "hari",
+  "alle": "semua",
+  "Fernseher": "televisi",
+  "sehen, schauen": "menonton",
+  "manchmal": "kadang-kadang",
+  "Restaurant": "restoran",
+  "gehen": "pergi",
+  "sehr": "sangat",
+  "sehr mögen, lieben": "sangat suka"
+ },
+ "fragen": [
+  {
+   "frage": "Ada berapa orang di keluargaku?",
+   "erklaerung": "Kalimat 1: かぞくは四人です – empat orang.",
+   "gruende": [
+    "Anggotanya empat: ayah, ibu, adik perempuan, dan “aku”.",
+    "かぞくは四人です – empat orang, termasuk si pencerita.",
+    "Yang disebut hanya ayah, ibu, dan satu adik – bersama “aku” jadi empat.",
+    "Angka enam tidak ada; teksnya mengatakan empat."
+   ]
+  },
+  {
+   "frage": "Di mana ayah bekerja?",
+   "erklaerung": "Kalimat 3: 父はぎんこうではたらいています – di bank.",
+   "gruende": [
+    "父はぎんこうではたらいています – ayah bekerja di bank.",
+    "Sekolah berhubungan dengan adik, murid SD – bukan dengan ayah.",
+    "Restoran adalah tempat keluarga sesekali pergi, bukan tempat kerja ayah.",
+    "Stasiun tidak ada dalam teks."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan keluarga pada hari libur?",
+   "erklaerung": "Kalimat 6: みんなでテレビを見ます. Ibu memanggang roti pada pagi hari (kalimat 4).",
+   "gruende": [
+    "休みの日には、みんなでテレビを見ます – pada hari libur semua menonton TV bersama.",
+    "Yang memanggang roti hanya ibu, pada pagi hari – bukan seluruh keluarga saat libur.",
+    "Tidak ada keterangan pergi ke sekolah pada hari libur.",
+    "Bank adalah tempat kerja ayah, bukan kegiatan keluarga saat libur."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 小学生?",
+   "erklaerung": "小学生 dibaca しょうがくせい (murid SD).",
+   "gruende": [
+    "小 = しょう, 学 = がく, 生 = せい: しょうがくせい.",
+    "Di sini tidak ada pemendekan: がく tetap sebelum せい (beda dengan 学校 がっこう).",
+    "Dalam kata ini 小 dibaca しょう, bukan こ.",
+    "Huruf terakhir 生 dibaca せい, bukan しょう."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + います: sesuatu sedang berlangsung atau merupakan keadaan, misalnya pekerjaan.",
+   "beispiel": "Kakak laki-lakiku tinggal di Tokyo."
+  },
+  "g2": {
+   "bedeutung": "Tempat + で: di mana sesuatu dilakukan.",
+   "beispiel": "Aku membaca buku di perpustakaan."
+  }
+ },
+ "saetze": {
+  "0": "Keluarga saya empat orang.",
+  "1": "Ada ayah, ibu, saya, dan satu adik perempuan.",
+  "2": "Ayah bekerja di bank.",
+  "3": "Ibu memanggang roti di pagi hari.",
+  "4": "Adik perempuan saya murid SD.",
+  "5": "Pada hari libur, kami semua menonton televisi.",
+  "6": "Kadang-kadang kami semua pergi ke restoran."
+ }
+}

@@ -1,0 +1,414 @@
+{
+  "id": "bib-6-shuurikenri-6",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Reparierbare Dinge wählen",
+  "title": [
+    {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+    {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+    {"t": "製品", "r": "せいひん", "g": "Produkt", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "製品", "r": "せいひん", "g": "Produkt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "故障", "r": "こしょう", "g": "Defekt", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "頼む", "r": "たのむ", "ruby": [["頼", "たの"], ["む", ""]], "g": "bitten", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "ネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "新品", "r": "しんぴん", "g": "Neuware"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "部品", "r": "ぶひん", "g": "Bauteil", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入らなかっ", "r": "はいらなかっ", "ruby": [["入", "はい"], ["らなかっ", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "分解", "r": "ぶんかい", "g": "Zerlegen", "j": 2},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "構造", "r": "こうぞう", "g": "Bauweise", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なってい", "b": "なる", "g": "werden", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil etwa Ersatzteile fehlen oder das Gerät so gebaut ist, dass man es nicht zerlegen kann."
+    },
+    {
+      "tokens": [
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大半", "r": "たいはん", "g": "der größte Teil", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "本体ごと", "r": "ほんたいごと", "ruby": [["本体", "ほんたい"], ["ごと", ""]], "g": "mitsamt dem Gerät"},
+        {"t": "処分", "r": "しょぶん", "g": "Entsorgung", "j": 1, "gr": "g1"},
+        {"t": "せざる", "b": "する", "g": "(せざるを得ない = gezwungen sein)", "j": 5, "gr": "g1"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "得ない", "r": "えない", "ruby": [["得", "え"], ["ない", ""]], "b": "得る", "g": "(ざるを得ない = müssen)", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch wenn der größte Teil noch brauchbar ist, bleibt nur, das ganze Gerät zu entsorgen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見直そう", "r": "みなおそう", "ruby": [["見直", "みなお"], ["そう", ""]], "b": "見直す", "g": "überdenken", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
+        {"t": "しやすい", "g": "tun, machen"},
+        {"t": "設計", "r": "せっけい", "g": "Konstruktion, Planung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "製造", "r": "せいぞう", "g": "Herstellung", "j": 3},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "求める", "r": "もとめる", "ruby": [["求", "もと"], ["める", ""]], "g": "verlangen, bitten um", "j": 3},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がっている", "r": "ひろがっている", "ruby": [["広", "ひろ"], ["がっている", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Um das zu ändern, wächst eine Bewegung, die von Herstellern reparaturfreundliche Konstruktionen verlangt."
+    },
+    {
+      "tokens": [
+        {"t": "電池", "r": "でんち", "g": "Batterie", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "部品", "r": "ぶひん", "g": "Bauteil", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長期間", "r": "ちょうきかん", "g": "lange Zeit"},
+        {"t": "保管", "r": "ほかん", "g": "Verwahrung", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "現れた", "r": "あらわれた", "ruby": [["現", "あらわ"], ["れた", ""]], "b": "現れる", "g": "erscheinen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es gibt inzwischen Smartphones, deren Akku man selbst wechseln kann, und Firmen, die zusagen, Teile lange zu lagern."
+    },
+    {
+      "tokens": [
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "やや", "g": "etwas", "j": 3},
+        {"t": "高めで", "r": "たかめで", "ruby": [["高", "たか"], ["めで", ""]], "b": "高め", "g": "eher hoch"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "使えれば", "r": "つかえれば", "ruby": [["使", "つか"], ["えれば", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "結局", "r": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "得", "r": "とく", "g": "Gewinn; 得をする = profitieren", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Dahinter steht der Gedanke, dass sich auch ein etwas höherer Preis am Ende lohnt, wenn man das Gerät lange nutzt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "消費者", "r": "しょうひしゃ", "g": "Verbraucher"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch die Verbraucher können etwas tun."
+    },
+    {
+      "tokens": [
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "、"},
+        {"t": "部品", "r": "ぶひん", "g": "Bauteil", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめれば", "r": "たしかめれば", "ruby": [["確", "たし"], ["かめれば", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man prüft vor dem Kauf, ob es eine Reparaturstelle gibt und wie lange Teile vorgehalten werden."
+    },
+    {
+      "tokens": [
+        {"t": "安さ", "r": "やすさ", "ruby": [["安", "やす"], ["さ", ""]], "g": "niedriger Preis"},
+        {"t": "と", "g": "und"},
+        {"t": "新しさ", "r": "あたらしさ", "ruby": [["新", "あたら"], ["しさ", ""]], "g": "Neuheit"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "基準", "r": "きじゅん", "g": "Maßstab", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "かぎり", "g": "solange", "j": 2, "gr": "g2"},
+        {"t": "、"},
+        {"t": "直しやすい", "r": "なおしやすい", "ruby": [["直", "なお"], ["しやすい", ""]], "g": "leicht zu reparieren"},
+        {"t": "製品", "r": "せいひん", "g": "Produkt", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "いかないだろう", "b": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Solange nur Billigkeit und Neuheit zählen, werden reparaturfreundliche Produkte wohl nicht mehr."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "一人一人", "r": "ひとりひとり", "g": "jede einzelne Person", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "作り手", "r": "つくりて", "ruby": [["作", "つく"], ["り", ""], ["手", "て"]], "g": "Hersteller"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Die Entscheidung jedes Einzelnen, was er wählt, wird zur Kraft, die die Hersteller bewegt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ざるを得ない",
+      "j": 2,
+      "de": "„nicht umhinkommen zu …“.",
+      "ex": "{雨|あめ}なので、{中止|ちゅうし}せざるを{得|え}ない。",
+      "exDe": "Wegen des Regens müssen wir absagen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜かぎり",
+      "j": 2,
+      "de": "„solange“.",
+      "ex": "{練習|れんしゅう}しないかぎり、{上手|じょうず}にならない。",
+      "exDe": "Solange man nicht übt, wird man nicht gut."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本体ごと{処分|しょぶん}することになるのは、なぜか。",
+      "qDe": "Warum muss das ganze Gerät weg?",
+      "options": ["{故障|こしょう}すると、全部の{部分|ぶぶん}が一度に{壊|こわ}れるから。", "交換する物がないか、中を開けられない作りだから。", "{修理|しゅうり}を頼むと、法律に違反することになるから。", "消費者が、古い物を使うのをきらうから。"],
+      "answer": 1,
+      "explain": "Satz 2: keine Ersatzteile oder nicht zerlegbar.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Meist ist das meiste noch brauchbar.",
+          "ja": "使える{部分|ぶぶん}は多く残っています。",
+          "stellen": [[2, "使える部分が大半"]]
+        },
+        {
+          "de": "Das umschreibt fehlende Teile und verschlossene Bauweise.",
+          "ja": "部品がないか、{分解|ぶんかい}できないからです。",
+          "stellen": [[1, "分解できない構造"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "法律の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Abneigung der Kunden ist nicht der Grund.",
+          "ja": "好みの問題ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "広がっている動きの内容はどれか。",
+      "qDe": "Was fordert die Bewegung?",
+      "options": ["作る側に、直しやすい形の{製品|せいひん}を要求すること。", "古い{製品|せいひん}を、{無料|むりょう}で新品と取り替えさせること。", "{製品|せいひん}の値段を、すべて今より下げさせること。", "電池を使わない機械だけを、販売させること。"],
+      "answer": 0,
+      "explain": "Satz 4: reparaturfreundliche Bauweise von den Herstellern.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt die Forderung nach reparierbarem Design.",
+          "ja": "{修理|しゅうり}しやすい設計を求めています。",
+          "stellen": [[3, "修理しやすい設計を製造会社に求める"]]
+        },
+        {
+          "de": "Ein kostenloser Tausch wird nicht verlangt.",
+          "ja": "{無料|むりょう}の交換の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Preise dürfen sogar höher sein.",
+          "ja": "少し高くてもよいという考えです。",
+          "stellen": [[5, "やや高めであっても"]]
+        },
+        {
+          "de": "Batterien sollen nur wechselbar sein.",
+          "ja": "電池を交換できる機種です。",
+          "stellen": [[4, "電池を自分で交換できる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "消費者にできることとして、筆者が{挙|あ}げているのはどれか。",
+      "qDe": "Was können Kundinnen und Kunden tun?",
+      "options": ["{壊|こわ}れた{製品|せいひん}を、{自分|じぶん}で必ず{分解|ぶんかい}して調べる。", "いちばん安い{新製品|しんせいひん}を、早めに買いかえる。", "{購入|こうにゅう}の前に、{修理|しゅうり}の体制や部品の期間を調べる。", "{製造|せいぞう}会社の{株|かぶ}を買って、経営に参加する。"],
+      "answer": 2,
+      "explain": "Satz 8: vorher Reparaturstelle und Teilevorrat prüfen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Selbst zerlegen wird nicht verlangt.",
+          "ja": "{自分|じぶん}で{分解|ぶんかい}する話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade das fördert laut Text Wegwerfware.",
+          "ja": "安さだけで選ぶのはよくありません。",
+          "stellen": [[8, "安さと新しさだけを基準にする"]]
+        },
+        {
+          "de": "Das umschreibt die Prüfung vor dem Kauf.",
+          "ja": "買う前に確かめることです。",
+          "stellen": [[7, "買う前に"]]
+        },
+        {
+          "de": "Aktien kommen nicht vor.",
+          "ja": "{株|かぶ}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["{製品|せいひん}の設計は、会社だけが考えればよい問題である。", "長く使うより、新しい物を使うほうが{環境|かんきょう}によい。", "{修理|しゅうり}しやすい{製品|せいひん}は、高いので広まる見込みがない。", "買う人の選び方しだいで、作る側も変わりうる。"],
+      "answer": 3,
+      "explain": "Satz 10: Kaufentscheidungen bewegen die Hersteller.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Die Käufer haben laut Text auch Einfluss.",
+          "ja": "消費者にもできることがあります。",
+          "stellen": [[6, "消費者の側にも"]]
+        },
+        {
+          "de": "Das wird nirgends behauptet.",
+          "ja": "新しい方がいいとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Text hält eine Verbreitung für möglich.",
+          "ja": "広がる動きがあります。",
+          "stellen": [[3, "動きが広がっている"]]
+        },
+        {
+          "de": "Das umschreibt: Die Wahl jedes Einzelnen wirkt auf die Hersteller.",
+          "ja": "選び方が作り手を動かします。",
+          "stellen": [[9, "作り手を動かす力"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,377 @@
+{
+  "id": "bib-5-techou-5",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "email",
+  "stufe": 5,
+  "titleDe": "E-Mail vom Hotel: liegen gebliebene Kamera",
+  "title": [
+    {"t": "お忘れ物", "r": "おわすれもの", "ruby": [["お", ""], ["忘", "わす"], ["れ", ""], ["物", "もの"]], "g": "liegen gelassener Gegenstand"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "山田様", "r": "やまださま", "g": "Yamada (Name)"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "Mal; このたび = diesmal", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "みなと", "g": "Minato (Name)", "j": 4},
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "まこと", "g": "wirklich, aufrichtig", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございました", "b": "ござる", "g": "(höflich) sein"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ご出発", "r": "ごしゅっぱつ", "ruby": [["ご", ""], ["出発", "しゅっぱつ"]], "g": "Abfahrt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "お部屋", "r": "おへや", "ruby": [["お", ""], ["部屋", "へや"]], "g": "Zimmer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "清掃", "r": "せいそう", "g": "Reinigung", "j": 2},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "おりました", "b": "おる", "g": "sein (bescheiden)", "j": 4, "gr": "g1"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "机", "r": "つくえ", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "引き出し", "r": "ひきだし", "ruby": [["引", "ひ"], ["き", ""], ["出", "だ"], ["し", ""]], "g": "Schublade", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一台", "r": "いちだい", "g": "ein (Gerät)"},
+        {"t": "残されて", "r": "のこされて", "ruby": [["残", "のこ"], ["されて", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "おりました", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Beim Reinigen des Zimmers nach Ihrer Abreise fanden wir eine Kamera, die in der Schreibtischschublade zurückgeblieben war."
+    },
+    {
+      "tokens": [
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "黒", "r": "くろ", "g": "Schwarz", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ケース", "g": "Behälter, Hülle", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "回数券", "r": "かいすうけん", "g": "Mehrfahrtenkarte", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie ist schwarz, und in der Hülle befinden sich Mehrfahrtenkarten für den Bus."
+    },
+    {
+      "tokens": [
+        {"t": "お客様", "r": "おきゃくさま", "ruby": [["お", ""], ["客様", "きゃくさま"]], "g": "Sie (als Gast)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "たら", "b": "た"},
+        {"t": "、"},
+        {"t": "お手数", "r": "おてすう", "ruby": [["お", ""], ["手数", "てすう"]], "g": "Ihre Mühe"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "今月", "r": "こんげつ", "g": "diesen Monat", "j": 5},
+        {"t": "十五日", "r": "じゅうごにち", "g": "der Fünfzehnte"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご返信", "r": "ごへんしん", "ruby": [["ご", ""], ["返信", "へんしん"]], "g": "Ihre Antwort"},
+        {"t": "くださいますよう", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4, "gr": "g3"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Sollte sie Ihnen gehören, bitten wir Sie, uns bis zum 15. dieses Monats zu antworten."
+    },
+    {
+      "tokens": [
+        {"t": "ご返信", "r": "ごへんしん", "ruby": [["ご", ""], ["返信", "へんしん"]], "g": "Ihre Antwort"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確認", "r": "かくにん", "g": "Prüfung", "j": 3},
+        {"t": "次第", "r": "しだい", "g": "sobald", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "ご指定", "r": "ごしてい", "ruby": [["ご", ""], ["指定", "してい"]], "g": "von Ihnen genannt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住所", "r": "じゅうしょ", "g": "Adresse", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "宅配便", "r": "たくはいびん", "g": "Paketdienst"},
+        {"t": "にて"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sobald wir Ihre Antwort haben, schicken wir sie per Paketdienst an die von Ihnen genannte Adresse."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "送料", "r": "そうりょう", "g": "Versandkosten", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "お客様", "r": "おきゃくさま", "ruby": [["お", ""], ["客様", "きゃくさま"]], "g": "Sie (als Gast)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご負担", "r": "ごふたん", "ruby": [["ご", ""], ["負担", "ふたん"]], "g": "von Ihnen zu tragen"},
+        {"t": "と", "g": "und"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご了承", "r": "ごりょうしょう", "ruby": [["ご", ""], ["了承", "りょうしょう"]], "g": "Ihr Einverständnis"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bitte beachten Sie, dass Sie die Versandkosten tragen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "直接", "r": "ちょくせつ", "g": "direkt, persönlich", "j": 3},
+        {"t": "お越し", "r": "おこし", "ruby": [["お", ""], ["越", "こ"], ["し", ""]], "g": "Kommen (höflich)"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ご本人", "r": "ごほんにん", "ruby": [["ご", ""], ["本人", "ほんにん"]], "g": "Sie selbst"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "フロント", "g": "Rezeption", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お見せ", "r": "おみせ", "ruby": [["お", ""], ["見", "み"], ["せ", ""]], "g": "zeigen (höflich)"},
+        {"t": "くださいませ", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn Sie persönlich kommen, zeigen Sie bitte an der Rezeption einen Identitätsnachweis vor."
+    },
+    {
+      "tokens": [
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "警察", "r": "けいさつ", "g": "Polizei", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "届ける", "r": "とどける", "ruby": [["届", "とど"], ["ける", ""]], "g": "abgeben, melden", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Melden Sie sich nicht innerhalb der Frist, werden wir sie bei der Polizei abgeben."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みなと", "g": "Minato (Name)", "j": 4},
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "　"},
+        {"t": "中村", "r": "なかむら", "g": "Nakamura (Name)"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておりましたところ",
+      "j": 2,
+      "de": "Höflich für „als ich gerade … tat, (stellte sich heraus)“.",
+      "ex": "{調|しら}べておりましたところ、{誤|あやま}りがございました。",
+      "exDe": "Beim Nachprüfen zeigte sich ein Fehler."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜次第",
+      "j": 2,
+      "de": "„sobald …“ – steht nach dem Verbstamm bzw. nach einem Handlungsnomen.",
+      "ex": "{届|とど}き{次第|しだい}、ご{連絡|れんらく}します。",
+      "exDe": "Sobald es eintrifft, melde ich mich."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜くださいますよう",
+      "j": 2,
+      "de": "Sehr höfliche Bitte: „ich bitte darum, dass Sie …“.",
+      "ex": "ご{確認|かくにん}くださいますようお{願|ねが}いいたします。",
+      "exDe": "Ich bitte Sie, es zu prüfen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールを送った一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der Hauptzweck dieser E-Mail?",
+      "options": ["残っていた物が客のものかを確かめ、返す方法を伝えること。", "宿泊の料金が足りなかったことを知らせること。", "次に泊まるときの予約を、早めにすすめること。", "部屋を清掃する時間が変わったことを伝えること。"],
+      "answer": 0,
+      "explain": "Sätze 3 bis 6: nachfragen, ob die Kamera dem Gast gehört, und die Rückgabe regeln.",
+      "evidence": [2, 4, 5],
+      "why": [
+        {
+          "de": "Das fasst Fund, Rückfrage und Versand zusammen.",
+          "ja": "忘れ物の確認と返し方の連絡です。",
+          "stellen": [[2, "カメラが一台残されておりました"], [4, "お客様のものでしたら"]]
+        },
+        {
+          "de": "Es geht nicht um den Zimmerpreis.",
+          "ja": "料金の不足の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine neue Buchung wird nicht erwähnt.",
+          "ja": "予約をすすめていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Putzen erklärt nur, wie das Buch gefunden wurde.",
+          "ja": "清掃は見つけた時の説明です。",
+          "stellen": [[2, "お部屋を清掃しておりましたところ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "カメラを郵送してもらいたい場合、山田さんはまず何をすればよいか。",
+      "qDe": "Was muss Yamada zuerst tun, um die Kamera zugeschickt zu bekommen?",
+      "options": ["宅配便の料金を、先にホテルへ支払う。", "決められた日のうちに、このメールに返事を書く。", "近くの警察に行って、届けを出す。", "フロントへ行って、本人だと{分|わ}かるものを見せる。"],
+      "answer": 1,
+      "explain": "Sätze 5 und 6: bis zum 15. antworten, dann wird verschickt.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Der Gast trägt das Porto, vorab zahlen soll er nicht.",
+          "ja": "先に払うとは書いてありません。",
+          "stellen": [[6, "送料はお客様のご負担"]]
+        },
+        {
+          "de": "Satz 5 bittet um Antwort bis zum 15.; danach wird verschickt.",
+          "ja": "期限までに返信します。",
+          "stellen": [[4, "十五日までにご返信"]]
+        },
+        {
+          "de": "Zur Polizei geht die Kamera nur, wenn sich niemand meldet.",
+          "ja": "警察は連絡がない場合の話です。",
+          "stellen": [[8, "警察に届ける"]]
+        },
+        {
+          "de": "Das gilt nur für die persönliche Abholung.",
+          "ja": "それは直接取りに行く場合です。",
+          "stellen": [[7, "直接お越しいただく場合"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ホテルまでカメラを取りに行く場合に、必要なものは何か。",
+      "qDe": "Was braucht man bei persönlicher Abholung?",
+      "options": ["カメラのケースにあった、バスの回数券。", "荷物を送るための、宅配便の料金。", "持ち主が{自分|じぶん}だと示すことができる品。", "泊まったときに受け取った領収書。"],
+      "answer": 2,
+      "explain": "Satz 8: etwas, das die eigene Person belegt.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Fahrkarten liegen in der Kameratasche beim Hotel.",
+          "ja": "回数券はケースの中にあります。",
+          "stellen": [[3, "中にはバスの回数券が入っております"]]
+        },
+        {
+          "de": "Wer selbst kommt, braucht keinen Versand.",
+          "ja": "取りに行くので送料はいりません。",
+          "stellen": [[6, "送料はお客様のご負担"]]
+        },
+        {
+          "de": "Das umschreibt „etwas, woran man erkennt, dass Sie es selbst sind“.",
+          "ja": "本人だとわかるものです。",
+          "stellen": [[7, "ご本人であることが分かるもの"]]
+        },
+        {
+          "de": "Eine Quittung wird nicht verlangt.",
+          "ja": "領収書の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容と合っているものはどれか。",
+      "qDe": "Was passt zur E-Mail?",
+      "options": ["カメラは、ホテルが送料を払って送ってくれる。", "カメラは、ホテルの{廊下|ろうか}に落ちていた。", "返事がなくても、ホテルがずっと預かってくれる。", "期日までに返事がなければ、カメラはホテルから別の所に移る。"],
+      "answer": 3,
+      "explain": "Satz 9: Ohne Rückmeldung geht die Kamera an die Polizei.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Das Porto trägt laut Satz 7 der Gast.",
+          "ja": "送料は客が払います。",
+          "stellen": [[6, "お客様のご負担"]]
+        },
+        {
+          "de": "Es lag in der Schreibtischschublade.",
+          "ja": "見つかったのは机の引き出しです。",
+          "stellen": [[2, "机の引き出し"]]
+        },
+        {
+          "de": "Die Aufbewahrung endet mit der Frist.",
+          "ja": "期限の後は警察に届けます。",
+          "stellen": [[8, "期限を過ぎても"]]
+        },
+        {
+          "de": "Satz 9: Nach Ablauf der Frist wird es der Polizei übergeben.",
+          "ja": "連絡がないと警察に届けます。",
+          "stellen": [[8, "警察に届ける"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

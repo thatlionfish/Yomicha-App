@@ -1,0 +1,149 @@
+{
+ "titel": "Volunteers wanted for the summer festival",
+ "woerter": {
+  "Sommerfest": "summer festival",
+  "(Zugehörigkeit)": "(of)",
+  "Hilfe": "help",
+  "Ausschreibung": "recruitment",
+  "dieses Jahr": "this year",
+  "auch": "also",
+  "August": "August",
+  "Anfang, zuerst": "beginning, first",
+  "Samstag": "Saturday",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Bahnhofsvorplatz": "area in front of the station",
+  "Park": "park",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Stadt": "town",
+  "(Objekt)": "(object)",
+  "veranstalten": "to hold",
+  "am selben Tag": "on the day",
+  "Veranstaltungsraum": "venue",
+  "Vorbereitung": "preparation",
+  "(Partikel: und)": "(particle: and)",
+  "Aufräumen": "cleaning up",
+  "helfen": "to help",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "Freiwillige": "volunteers",
+  "tun, machen": "to do",
+  "im Ort": "within the town",
+  "wohnen": "to live",
+  "oder": "or",
+  "regelmäßig hingehen": "to attend",
+  "Oberschüler": "high school student",
+  "mehr als": "more than",
+  "Person (höflich)": "person (polite)",
+  "(どなたでも …)": "if it is",
+  "wer (höflich)": "who (polite)",
+  "auch, selbst": "even",
+  "sich anmelden können": "can apply",
+  "Erfahrung": "experience",
+  "(Thema)": "(topic)",
+  "nötig": "necessary",
+  "es gibt, sein": "there is, to be",
+  "Tätigkeit": "activity",
+  "Zeit": "time",
+  "vormittags": "morning (a.m.)",
+  "Teil": "part",
+  "(Subjekt)": "(subject)",
+  "neun Uhr": "nine o'clock",
+  "aus": "from",
+  "Mittag": "midday",
+  "bis": "until",
+  "Nacht": "night",
+  "Nachmittag": "p.m.",
+  "acht Uhr": "eight o'clock",
+  "zehn Uhr": "ten o'clock",
+  "ist": "is",
+  "welches von beiden": "either",
+  "(どちらか一方 = eines von beiden)": "(どちらか一方 = either one)",
+  "nur": "only",
+  "Teilnahme": "participation",
+  "können": "can, to be able",
+  "(に限ります = beschränkt auf)": "(に限ります = limited to)",
+  "Getränk": "drink",
+  "und": "and",
+  "Fest": "festival",
+  "benutzbar sein": "can be used",
+  "Mahlzeit": "meal",
+  "Gutschein": "ticket",
+  "Ausgabe (bescheiden)": "handing over",
+  "Mensch": "person",
+  "Juli": "July",
+  "der zehnte": "the tenth",
+  "Gemeindehaus": "hall",
+  "Empfang, Theke": "front desk",
+  "Anmeldeformular": "application form",
+  "abgeben": "to hand in",
+  "bitte": "please",
+  "Regen": "rain",
+  "Absage": "cancellation",
+  "werden": "to become",
+  "Fall": "case",
+  "Morgen": "morning",
+  "sieben Uhr": "seven o'clock",
+  "Webseite": "website",
+  "Mitteilung": "notice"
+ },
+ "fragen": [
+  {
+   "frage": "Who can apply to volunteer?",
+   "erklaerung": "Sentence 3: high school age or older, living in or commuting to the town.",
+   "gruende": [
+    "Age and connection to the town match.",
+    "Children are too young.",
+    "Experience is not required.",
+    "There are conditions."
+   ]
+  },
+  {
+   "frage": "When can high school students help?",
+   "erklaerung": "Sentences 5 and 6: high school students only in the morning.",
+   "gruende": [
+    "They cannot do both.",
+    "The next day is not mentioned.",
+    "This is the morning shift.",
+    "They cannot take the evening shift."
+   ]
+  },
+  {
+   "frage": "What should an applicant do?",
+   "erklaerung": "Sentence 8: hand in the form at the hall by 10 July.",
+   "gruende": [
+    "Meal tickets are given.",
+    "Signing up on the day is too late.",
+    "That would be after the deadline.",
+    "Deadline, place and form match."
+   ]
+  },
+  {
+   "frage": "How will you learn of a cancellation?",
+   "erklaerung": "Sentence 9: on the website at 7 a.m. that day.",
+   "gruende": [
+    "No phone call is mentioned.",
+    "Time and channel match.",
+    "The news comes on the day.",
+    "No posted notice is mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "に限る: limited to.",
+   "beispiel": "Entry is limited to members."
+  },
+  "g2": {
+   "bedeutung": "場合は: in case.",
+   "beispiel": "Please contact us if you will be absent."
+  }
+ },
+ "saetze": {
+  "2": "Anyone of high school age or older who lives in or commutes to the neighborhood may apply.",
+  "3": "No experience is necessary.",
+  "4": "Shifts are 9 a.m. to noon in the morning and 8 to 10 p.m. in the evening.",
+  "5": "You may join just one shift, but high school students are limited to the morning.",
+  "6": "Participants receive drinks and meal tickets usable at the festival.",
+  "7": "Those wishing to take part should submit the form at the front desk of the town hall building by July 10th.",
+  "8": "If the festival is cancelled due to rain, we will announce it on the website at 7 a.m. that day."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "titel": "A snowy morning",
+ "woerter": {
+  "Schnee": "snow",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "Morgen": "morning",
+  "heute früh": "this morning",
+  "aufstehen": "to get up",
+  "und": "and",
+  "draußen": "outside",
+  "(Thema)": "(topic)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "schneeweiß": "pure white",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "ich": "I",
+  "Land": "country",
+  "(Subjekt)": "(subject)",
+  "fallen": "to fall",
+  "weil": "because",
+  "zum ersten Mal": "for the first time",
+  "sehen, schauen": "to see, to look",
+  "froh": "happy",
+  "Schlafanzug": "pyjamas",
+  "oben; より上 = darüber": "above",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Mantel": "coat",
+  "(Objekt)": "(object)",
+  "anziehen": "to wear",
+  "sofort, gleich": "right away",
+  "aus dem Haus gehen": "to leave (home)",
+  "Hand": "hand",
+  "anfassen": "to touch",
+  "denken": "to think",
+  "als (Vergleich)": "than",
+  "kalt": "cold",
+  "Überraschung": "surprise",
+  "machen": "to make",
+  "nebenan": "next door",
+  "die Kinder": "the children",
+  "klein": "small",
+  "Schneemann": "snowman",
+  "machen, kochen": "to make",
+  "(ところが = jedoch)": "(ところが = however)",
+  "Zug": "train",
+  "stoppen, abgestellt sein": "to stop, to be shut off",
+  "Arbeit": "work",
+  "eine Stunde": "one hour",
+  "auch": "also",
+  "sich verspäten": "to be delayed",
+  "Firma": "company",
+  "Mensch, Person": "person",
+  "früh": "early",
+  "Zuhause": "home",
+  "es ist nämlich so, dass …": "it is that …",
+  "(Nachdruck)": "(emphasis)",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)"
+ },
+ "fragen": [
+  {
+   "frage": "What did they do first?",
+   "erklaerung": "Sentence 3: put on a coat and went out.",
+   "gruende": [
+    "No call was made.",
+    "They went outside instead.",
+    "No photos.",
+    "Correct: put on a coat and went out."
+   ]
+  },
+  {
+   "frage": "Why was it the first time?",
+   "erklaerung": "Sentence 2: it does not snow at home.",
+   "gruende": [
+    "Not about waking late.",
+    "Correct: it does not snow at home.",
+    "They went straight out.",
+    "Mountains are not mentioned."
+   ]
+  },
+  {
+   "frage": "What advice did the colleague give?",
+   "erklaerung": "Sentence 7: leave home early.",
+   "gruende": [
+    "Correct: leave home early.",
+    "Not to stay home.",
+    "Not about snowmen.",
+    "Clothes are not the topic."
+   ]
+  },
+  {
+   "frage": "How is 真っ白 read?",
+   "erklaerung": "真っ白 is read まっしろ.",
+   "gruende": [
+    "まっくろ is written 真っ黒.",
+    "まっか is written 真っ赤.",
+    "Correct: 真っ白 is read まっしろ.",
+    "まっさお is written 真っ青."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + ので: because, since",
+   "beispiel": "Since it's raining, I'm staying home."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + と: when / whenever …",
+   "beispiel": "When you press this button, water comes out."
+  }
+ },
+ "saetze": {
+  "0": "When I got up this morning, it was pure white outside with snow.",
+  "1": "It doesn't snow in my country, so it was the first time I'd seen it.",
+  "2": "I was so happy that I put a coat over my pajamas and went straight outside.",
+  "6": "A coworker told me, \"On snowy days, you leave home early.\""
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "titel": "Di rumah teman",
+ "woerter": {
+  "Freund, Freundin": "teman",
+  "(Zugehörigkeit)": "(dari)",
+  "Zuhause": "rumah",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "gestern": "kemarin",
+  "Ken (Name)": "Ken (nama)",
+  "an": "untuk",
+  "gehen": "pergi",
+  "(Thema)": "(topik)",
+  "Fluss": "sungai",
+  "Nähe; 〜のちかく = in der Nähe von …": "dekat; 〜のちかく = di dekat …",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "es gibt, sein": "ada",
+  "Mutter": "ibu",
+  "(Subjekt)": "(subjek)",
+  "Curry": "kari",
+  "(Objekt)": "(objek)",
+  "machen, zubereiten": "membuat, menyiapkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "nicht scharf": "tidak pedas",
+  "sehr": "sangat",
+  "lecker": "enak",
+  "ist": "adalah",
+  "essen": "makan",
+  "danach": "setelah, nanti",
+  "alle": "semua",
+  "Spiel": "permainan",
+  "machen": "membuat",
+  "heimgehen": "pulang",
+  "(時には = manchmal)": "(waktu itu)",
+  "Apfel": "apel",
+  "außerdem; wieder": "lagi",
+  "gehen, fahren": "pergi",
+  "scharf": "pedas"
+ },
+ "fragen": [
+  {
+   "frage": "Di mana rumah Ken?",
+   "erklaerung": "Kalimat 2: dekat sungai.",
+   "gruende": [
+    "Bukan stasiun.",
+    "Benar: dekat sungai.",
+    "Bukan gunung.",
+    "Bukan sekolah."
+   ]
+  },
+  {
+   "frage": "Bagaimana karinya?",
+   "erklaerung": "Kalimat 4: tidak pedas dan enak.",
+   "gruende": [
+    "Tidak pedas.",
+    "Tidak dingin.",
+    "Benar: tidak pedas dan enak.",
+    "Tidak kurang."
+   ]
+  },
+  {
+   "frage": "Saat pulang diberi apa?",
+   "erklaerung": "Kalimat 6: apel, yaitu buah.",
+   "gruende": [
+    "Benar: apel, yaitu buah.",
+    "Hanya bermain.",
+    "Tidak diberi panci.",
+    "Tidak ada surat."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 川?",
+   "erklaerung": "川 dibaca かわ.",
+   "gruende": [
+    "やま ditulis 山.",
+    "うみ ditulis 海.",
+    "そら ditulis 空.",
+    "Benar: 川 dibaca かわ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + くれる: (orang) melakukan untuk saya",
+   "beispiel": "Kakak memotretkan saya."
+  },
+  "g2": {
+   "bedeutung": "Bentuk た + 後(で): setelah …",
+   "beispiel": "Setelah makan, saya berjalan."
+  }
+ },
+ "saetze": {
+  "1": "Rumah Ken dekat sungai.",
+  "3": "Karinya tidak pedas dan enak sekali.",
+  "5": "Waktu saya pulang, ibunya memberi saya apel."
+ }
+}

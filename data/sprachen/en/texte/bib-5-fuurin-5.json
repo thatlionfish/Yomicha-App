@@ -1,0 +1,161 @@
+{
+ "titel": "Coolness you can hear",
+ "woerter": {
+  "Ton": "sound",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "empfinden": "to feel",
+  "Kühle": "coolness",
+  "Japan": "Japan",
+  "(Zugehörigkeit)": "(of)",
+  "Sommer": "summer",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "Fenster": "window",
+  "Nähe": "nearby",
+  "Windglöckchen (Fūrin)": "wind chime",
+  "(Objekt)": "(object)",
+  "aufhängen": "to hang",
+  "genießen": "to enjoy",
+  "Gewohnheit": "habit",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "Wind": "breeze",
+  "wehen": "to blow",
+  "jedes Mal wenn": "every time",
+  "Glas": "glass",
+  "(Partikel: und)": "(particle: and)",
+  "Eisen": "iron",
+  "(でできた = aus … gemacht)": "(でできた = made of)",
+  "klein": "small",
+  "hoch": "high",
+  "schmal": "narrow",
+  "(音を立てる = klingen)": "(音を立てる = to make a sound)",
+  "jener, dieser": "that",
+  "Sache, Ding": "thing",
+  "Temperatur": "temperature",
+  "senken; 頭を下げる = nicken": "to lower; 頭を下げる = to bow",
+  "Kraft, Fähigkeit": "ability",
+  "nicht; es gibt nicht": "not; there is not",
+  "das": "that",
+  "fragen, hören": "to ask, hear",
+  "und": "and",
+  "irgendwie": "somehow",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "kühl, angenehm frisch": "cool, pleasant",
+  "werden": "to become",
+  "Mensch, Person": "person",
+  "viel, zahlreich": "many",
+  "dies": "this",
+  "angenehmes Gefühl": "pleasantness",
+  "lange Jahre": "many years",
+  "Erfahrung": "experience",
+  "Mitte, Inneres": "inside, middle",
+  "verbunden sein": "to be linked",
+  "für, zum Zweck": "for, in order to",
+  "überlegen": "to think",
+  "klingen": "to sound",
+  "verstehen; wissen": "to understand",
+  "Körper": "body",
+  "sich erinnern": "to remember",
+  "sagen": "to say",
+  "(というわけだ = das heißt also)": "(というわけだ = so that means)",
+  "interessant": "interesting",
+  "Sache; das, was …": "thing; the act of …",
+  "Vertrautheit": "familiarity",
+  "Gegend": "region",
+  "aufwachsen": "to grow up",
+  "gleich": "same",
+  "auch": "also",
+  "das heißt": "in other words",
+  "wir": "we",
+  "Ohr; 耳をすます = lauschen": "ear; 耳をすます = to listen closely",
+  "hineingehen, eintreten": "to enter",
+  "bis": "until",
+  "gelernt, behalten": "learned, remembered",
+  "(に照らして = im Licht von)": "(に照らして = in the light of)",
+  "entgegennehmen": "to receive",
+  "weil": "because",
+  "Klimaanlage": "air conditioning",
+  "wirken (Klimaanlage)": "to be running (air conditioning)",
+  "Zimmer": "room",
+  "vergleichen": "to compare",
+  "Wirkung": "effect",
+  "gering": "slight",
+  "(にすぎない = nur)": "(にすぎない = merely)",
+  "それでも = trotzdem": "それでも = even so",
+  "öffnen": "to open",
+  "neigen; 耳を傾ける = lauschen": "to lend (an ear)",
+  "Zeit": "time",
+  "Maschine": "machine",
+  "erhalten": "to keep",
+  "Reichtum": "richness",
+  "denken": "to think",
+  "zu viel sein": "to be too much"
+ },
+ "fragen": [
+  {
+   "frage": "Why is the sound of a wind chime thought to feel cool?",
+   "erklaerung": "Sentence 4: experience has linked the sound with a pleasant breeze.",
+   "gruende": [
+    "It restates the link built over long experience.",
+    "Sentence 3 explicitly denies this.",
+    "Colour is not discussed.",
+    "The sound itself has no cooling power."
+   ]
+  },
+  {
+   "frage": "What does the example of people unfamiliar with wind chimes show?",
+   "erklaerung": "Sentences 6 and 7: how we perceive the sound depends on past experience.",
+   "gruende": [
+    "It is not about hearing ability.",
+    "Hot regions are not mentioned.",
+    "Sentence 7 draws exactly this conclusion.",
+    "What is hard is feeling cool, not hearing."
+   ]
+  },
+  {
+   "frage": "How does the writer view the wind chime?",
+   "erklaerung": "Sentences 8 and 9: little cooling effect, but a richness machines cannot give.",
+   "gruende": [
+    "The writer still values it.",
+    "Sentence 8 says the opposite.",
+    "Noise is not raised.",
+    "It joins the small effect with the richness in sentence 9."
+   ]
+  },
+  {
+   "frage": "Which matches the text?",
+   "erklaerung": "Sentence 7: we interpret sounds through what we have learned before.",
+   "gruende": [
+    "Spreading worldwide is not mentioned.",
+    "It restates sentence 7.",
+    "It sounds when the wind blows.",
+    "The writer opens the window."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "わけだ: that is why, so it means.",
+   "beispiel": "The window is open. No wonder it is cold."
+  },
+  "g2": {
+   "bedeutung": "に照らして: in the light of.",
+   "beispiel": "To think in the light of experience."
+  },
+  "g3": {
+   "bedeutung": "にすぎない: is no more than.",
+   "beispiel": "This is merely one example."
+  }
+ },
+ "saetze": {
+  "1": "Each time the wind blows, the little chime of glass or iron gives off a high, thin note.",
+  "2": "Although the sound itself has no power to lower the temperature, many people feel somehow cooler when they hear it.",
+  "3": "This is thought to be because years of experience have linked the chime's sound with the pleasant feel of a breeze.",
+  "4": "Hearing it tells you the wind is blowing, and your body remembers the coolness.",
+  "5": "Interestingly, people raised in regions unfamiliar with wind chimes reportedly don't readily feel cool on hearing the same sound.",
+  "6": "In other words, we interpret what we hear in light of what we have learned before.",
+  "7": "Compared with an air-conditioned room, the effect of a wind chime is only slight.",
+  "8": "Still, I think time spent with the window open, listening, holds a richness no machine can provide."
+ }
+}

@@ -1,0 +1,307 @@
+{
+  "id": "bib-1-kasa-1",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "geschichte",
+  "stufe": 1,
+  "titleDe": "Ein freundlicher Mensch",
+  "title": [
+    {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
+    {"t": "人", "r": "ひと", "g": "Person", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "、"},
+        {"t": "きゅう", "g": "plötzlich", "j": 5},
+        {"t": "に", "b": "だ"},
+        {"t": "ざあざあ", "g": "in Strömen (Regen)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が"},
+        {"t": "ふりました", "b": "ふる", "g": "fallen (Regen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Gestern Nachmittag begann es plötzlich in Strömen zu regnen."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "が"},
+        {"t": "なくて", "b": "ない", "g": "nicht haben", "j": 5},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "で"},
+        {"t": "こまっていました", "b": "こまる", "g": "in Not sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich hatte keinen Schirm und stand ratlos vor dem Bahnhof."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "とき", "g": "Zeitpunkt", "j": 5},
+        {"t": "、"},
+        {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "が"},
+        {"t": "「"},
+        {"t": "どうぞ", "g": "bitte (beim Anbieten)", "j": 5},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g1"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Da sagte eine Frau: „Bitte, benutzen Sie diesen Schirm.“"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "で"},
+        {"t": "かえります", "b": "かえる", "g": "nach Hause fahren", "j": 5},
+        {"t": "から"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "は"},
+        {"t": "わらいました", "b": "わらう", "g": "lächeln, lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "„Ich fahre ja mit dem Auto nach Hause“, sagte sie und lachte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "けさ", "g": "heute Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "そば", "g": "Nähe, neben", "j": 5},
+        {"t": "の"},
+        {"t": "コンビニ", "g": "Konbini (kleiner Laden)"},
+        {"t": "へ"},
+        {"t": "、"},
+        {"t": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "かえし", "g": "zurückgeben", "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Heute Morgen bin ich zum Konbini beim Bahnhof gegangen, um den Schirm zurückzugeben."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "が"},
+        {"t": "そこ", "g": "dort", "j": 5},
+        {"t": "で"},
+        {"t": "はたらいている", "b": "はたらく", "g": "arbeiten", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "聞いた", "r": "きいた", "ruby": [["聞", "き"], ["いた", ""]], "b": "聞く", "g": "hören", "j": 5},
+        {"t": "から", "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Denn gestern hatte ich gehört, dass sie dort arbeitet."
+    },
+    {
+      "tokens": [
+        {"t": "おれい", "g": "Dank, Dankeschön", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "チョコレート", "g": "Schokolade"},
+        {"t": "も"},
+        {"t": "わたしました", "b": "わたす", "g": "überreichen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als Dank habe ich ihr auch eine kleine Schokolade gegeben."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てください",
+      "j": 5,
+      "de": "て-Form + ください: höfliche Bitte oder Angebot.",
+      "ex": "どうぞ{入|はい}ってください。",
+      "exDe": "Bitte kommen Sie herein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に{行|い}く",
+      "j": 5,
+      "de": "Verbstamm + に行く: gehen, um etwas zu tun.",
+      "ex": "パンを{買|か}いに{行|い}きます。",
+      "exDe": "Ich gehe Brot kaufen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜からです",
+      "j": 5,
+      "de": "Nennt nach einer Aussage den Grund („denn …“).",
+      "ex": "きょうは{休|やす}みます。ねつがあるからです。",
+      "exDe": "Heute fehle ich, denn ich habe Fieber."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は、どうしてえきの前でこまっていましたか。",
+      "qDe": "Warum war „ich“ vor dem Bahnhof in Not?",
+      "options": ["電車が来なかったから", "雨なのに、かさがなかったから", "おかねがなかったから", "みちがわからなかったから"],
+      "answer": 1,
+      "explain": "Satz 1 und 2: Es regnete plötzlich, und „ich“ hatte keinen Schirm.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Von Zügen steht nichts da.",
+          "ja": "電車のことは書いてありません。",
+          "stellen": [[1, "かさがなくて"]]
+        },
+        {
+          "de": "Es regnete, und der Schirm fehlte.",
+          "ja": "雨がふりましたが、かさがありませんでした。",
+          "stellen": [[0, "雨がふりました"], [1, "かさがなくて"]]
+        },
+        {
+          "de": "Geld ist kein Thema in dieser Geschichte.",
+          "ja": "おかねのことは書いてありません。",
+          "stellen": [[1, "かさがなくて"]]
+        },
+        {
+          "de": "Verlaufen hat sich niemand.",
+          "ja": "みちのことは書いてありません。",
+          "stellen": [[1, "かさがなくて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "女の人は、どうしてかさがなくてもよかったのですか。",
+      "qDe": "Warum brauchte die Frau den Schirm nicht?",
+      "options": ["雨がもうやんだから", "かさを二本もっていたから", "車でうちへかえるから", "えきで友だちをまつから"],
+      "answer": 2,
+      "explain": "Satz 4: わたしは車でかえりますから – sie fährt mit dem Auto.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Dass der Regen aufgehört hat, steht nicht da.",
+          "ja": "雨がやんだとは書いてありません。",
+          "stellen": [[3, "車でかえりますから"]]
+        },
+        {
+          "de": "Von zwei Schirmen ist nicht die Rede.",
+          "ja": "かさが二本あるとは書いてありません。",
+          "stellen": [[2, "このかさを"]]
+        },
+        {
+          "de": "車でかえります – im Auto wird sie nicht nass.",
+          "ja": "女の人は車でかえります。",
+          "stellen": [[3, "車でかえりますから"]]
+        },
+        {
+          "de": "Auf jemanden wartet sie nicht; sie fährt heim.",
+          "ja": "友だちは出てきません。",
+          "stellen": [[3, "かえりますから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "けさ、「わたし」がコンビニへ行ったいちばんのりゆうは何ですか。",
+      "qDe": "Was war heute Morgen der Hauptgrund für den Weg zum Konbini?",
+      "options": ["チョコレートをかうため", "あたらしいかさをかうため", "しごとをさがすため", "かりたものをかえすため"],
+      "answer": 3,
+      "explain": "Satz 5: かさをかえしに行きました – um den geliehenen Schirm zurückzugeben.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Schokolade ist nur ein Dankeschön dazu.",
+          "ja": "チョコレートはおれいです。",
+          "stellen": [[6, "おれいに"]]
+        },
+        {
+          "de": "Ein neuer Schirm wird nicht gekauft.",
+          "ja": "かさをかいに行ったのではありません。",
+          "stellen": [[4, "かさをかえしに"]]
+        },
+        {
+          "de": "Eine Arbeit sucht „ich“ nicht – die Frau arbeitet dort.",
+          "ja": "そこではたらいているのは女の人です。",
+          "stellen": [[5, "その人がそこではたらいている"]]
+        },
+        {
+          "de": "„Das Geliehene zurückgeben“ umschreibt かさをかえしに行きました.",
+          "ja": "かりたかさをかえしに行きました。",
+          "stellen": [[4, "かさをかえしに行きました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「女の人」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 女の人?",
+      "options": ["おんなのひと", "おとこのひと", "じょのひと", "おんなのじん"],
+      "answer": 0,
+      "explain": "女の人 liest man おんなのひと (Frau).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "女 = おんな, 人 = ひと: おんなのひと.",
+          "ja": "「女の人」は「おんなのひと」と読みます。",
+          "stellen": [[2, "女の人"]]
+        },
+        {
+          "de": "おとこのひと ist ein Mann (男の人).",
+          "ja": "「おとこのひと」は「男の人」です。",
+          "stellen": [[2, "女の人"]]
+        },
+        {
+          "de": "じょ liest man 女 in zusammengesetzten Wörtern wie 女性.",
+          "ja": "「じょ」は「女性（じょせい）」の読み方です。",
+          "stellen": [[2, "女の人"]]
+        },
+        {
+          "de": "人 liest man nach の hier ひと.",
+          "ja": "ここの「人」は「ひと」です。",
+          "stellen": [[2, "女の人"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

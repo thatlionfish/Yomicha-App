@@ -1,0 +1,112 @@
+{
+ "titel": "A surprise party",
+ "woerter": {
+  "Geheimnis, heimlich": "secret",
+  "(Zugehörigkeit)": "(of)",
+  "Party, Feier": "party",
+  "nächste Woche": "next week",
+  "Freitag": "Friday",
+  "(Thema)": "(topic)",
+  "Freund, Freundin": "friend",
+  "Maria (Name)": "Maria (name)",
+  "Geburt; たんじょうび = Geburtstag": "birth; たんじょうび = birthday",
+  "Tag": "day",
+  "ist": "is",
+  "Klasse": "class",
+  "alle": "everyone",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Sache; das, was …": "thing; the act of …",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "machen": "to make",
+  "ich": "I",
+  "Arbeit": "work",
+  "Kuchen": "cake",
+  "Bestellung": "order",
+  "Erdbeere": "strawberry",
+  "(Subjekt)": "(subject)",
+  "nicht mögen": "to dislike",
+  "weil": "because",
+  "Schokolade": "chocolate",
+  "Tanaka (Familienname)": "Tanaka (family name)",
+  "Klassenzimmer": "classroom",
+  "schmücken": "to adorn",
+  "Papier": "paper",
+  "(Partikel: und)": "(particle: and)",
+  "Luftballon": "balloon",
+  "(持ってくる = mitbringen)": "(持ってくる = to bring)",
+  "kommen": "to come",
+  "Geschenk": "present",
+  "Geld": "money",
+  "(お金を出す = Geld beisteuern)": "(お金を出す = to chip in)",
+  "blau": "blue",
+  "Tasche": "bag",
+  "kaufen": "to buy",
+  "die Person selbst": "the person concerned",
+  "erfahren, mitbekommen": "to find out",
+  "(気をつける = aufpassen)": "(気をつける = to be careful)",
+  "werden": "to become"
+ },
+ "fragen": [
+  {
+   "frage": "What is the writer in charge of?",
+   "erklaerung": "Sentence 3: ordering the cake.",
+   "gruende": [
+    "Correct: ordering the cake.",
+    "That is Tanaka's job.",
+    "That is not their task.",
+    "Fetching her is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why a chocolate cake?",
+   "erklaerung": "Sentence 4: Maria dislikes strawberries.",
+   "gruende": [
+    "Price is not mentioned.",
+    "Not for Tanaka.",
+    "Correct: Maria dislikes strawberries.",
+    "Not about stock."
+   ]
+  },
+  {
+   "frage": "What is true about the party?",
+   "erklaerung": "Sentence 7: Maria must not find out.",
+   "gruende": [
+    "The class planned it.",
+    "Correct: Maria must not find out.",
+    "Everyone chipped in.",
+    "It is next week."
+   ]
+  },
+  {
+   "frage": "How is 仕事 read?",
+   "erklaerung": "仕事 is read しごと.",
+   "gruende": [
+    "しあい is written 試合.",
+    "ようじ is written 用事.",
+    "かじ is written 家事.",
+    "Correct: 仕事 is read しごと."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + ことにする: to decide to …",
+   "beispiel": "I decided to walk every day."
+  },
+  "g2": {
+   "bedeutung": "Verb + ように: so that (not) …",
+   "beispiel": "I write it down so I don't forget."
+  },
+  "g3": {
+   "bedeutung": "なければならない: must …",
+   "beispiel": "I have to take medicine."
+  }
+ },
+ "saetze": {
+  "2": "My job is to order the cake.",
+  "3": "Maria dislikes strawberries, so we'll make it a chocolate cake.",
+  "6": "We have to be careful that she doesn't find out."
+ }
+}

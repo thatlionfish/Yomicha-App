@@ -1,0 +1,95 @@
+{
+ "titel": "Di kafe kucing",
+ "woerter": {
+  "Katze": "kucing",
+  "Café": "kafe",
+  "gestern": "kemarin",
+  "Freund, Freundin": "teman",
+  "gehen": "pergi",
+  "Zimmer": "ruangan",
+  "(Thema)": "(topik)",
+  "(Subjekt)": "(subjek)",
+  "zehn (Tiere)": "sepuluh ekor",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "alle": "semua",
+  "sehr": "sangat",
+  "ruhig": "tenang",
+  "ist": "adalah",
+  "weiß": "putih",
+  "ich": "aku",
+  "(Zugehörigkeit)": "(dari)",
+  "Schoß": "pangkuan",
+  "oben, über": "atas",
+  "sich setzen auf": "naik",
+  "warm": "hangat",
+  "sich bewegen können": "bisa bergerak",
+  "Kaffee": "kopi",
+  "(Objekt)": "(objek)",
+  "trinken": "minum",
+  "Foto": "foto",
+  "viele": "banyak",
+  "(Foto) machen": "memotret",
+  "wieder": "lagi",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)"
+ },
+ "fragen": [
+  {
+   "frage": "Ada berapa kucing di ruangan itu?",
+   "erklaerung": "Kalimat 2: sepuluh ekor.",
+   "gruende": [
+    "Bukan dua.",
+    "Bukan tiga.",
+    "Kalimat 2: sepuluh ekor.",
+    "Bukan lima."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan kucing putih itu?",
+   "erklaerung": "Kalimat 4: naik ke pangkuan.",
+   "gruende": [
+    "Kalimat 4: naik ke pangkuan.",
+    "Yang minum kopi adalah “aku”.",
+    "Kucingnya tidak keluar.",
+    "Kucing-kucingnya tenang."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan “aku” di kafe?",
+   "erklaerung": "Kalimat 6: banyak memotret.",
+   "gruende": [
+    "Tidur tidak disebut.",
+    "Membaca tidak disebut.",
+    "Memasak tidak disebut.",
+    "Kalimat 6: memotret."
+   ]
+  },
+  {
+   "frage": "Apa arti うごけませんでした?",
+   "erklaerung": "うごける = bisa bergerak, bentuk negatif.",
+   "gruende": [
+    "Itu berarti ingin bergerak.",
+    "Bentuk potensial negatif: tidak bisa.",
+    "Kebalikannya.",
+    "Itu berarti boleh bergerak."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Orang + と: bersama …",
+   "beispiel": "Saya pergi bersama teman."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + kalimat: alasan atau urutan.",
+   "beispiel": "Saya capek lalu tidur."
+  }
+ },
+ "saetze": {
+  "1": "Di dalam ruangan ada sepuluh ekor kucing.",
+  "2": "Semua kucingnya sangat tenang.",
+  "3": "Seekor kucing putih naik ke pangkuan saya.",
+  "4": "Dia hangat sekali, dan saya tidak bisa bergerak.",
+  "5": "Saya minum kopi dan mengambil banyak foto."
+ }
+}

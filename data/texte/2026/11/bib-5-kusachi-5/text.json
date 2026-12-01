@@ -1,0 +1,378 @@
+{
+  "id": "bib-5-kusachi-5",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Eine Ecke, in der das Gras stehen bleibt",
+  "title": [
+    {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+    {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "刈らない", "r": "からない", "ruby": [["刈", "か"], ["らない", ""]], "b": "刈る", "g": "mähen", "j": 3},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "書かれた", "r": "かかれた", "ruby": [["書", "か"], ["かれた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "看板", "r": "かんばん", "g": "Schild", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "立った", "r": "たった", "ruby": [["立", "た"], ["った", ""]], "b": "立つ", "g": "stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "手入れ", "r": "ていれ", "ruby": [["手入", "てい"], ["れ", ""]], "g": "Pflege", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "行き届いていないように", "r": "いきとどいていないように", "ruby": [["行", "い"], ["き", ""], ["届", "とど"], ["いていないように", ""]], "b": "行き届く", "g": "(手入れが行き届く = gut gepflegt sein)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "当初", "r": "とうしょ", "g": "anfangs", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "苦情", "r": "くじょう", "g": "Beschwerde", "j": 2},
+        {"t": "も", "g": "auch"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil es ungepflegt wirkte, gab es anfangs angeblich auch Beschwerden."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "近づく", "r": "ちかづく", "ruby": [["近", "ちか"], ["づく", ""]], "g": "sich nähern"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バッタ", "g": "Heuschrecke"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "チョウ", "g": "Schmetterling"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "集まり", "r": "あつまり", "ruby": [["集", "あつ"], ["まり", ""]], "b": "集まる", "g": "Ansammlung", "j": 4},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "観察", "r": "かんさつ", "g": "Beobachtung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "訪れるように", "r": "おとずれるように", "ruby": [["訪", "おとず"], ["れるように", ""]], "b": "訪れる", "g": "besuchen", "j": 1},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch als der Sommer nahte, sammelten sich dort Heuschrecken und Schmetterlinge, und Kinder kamen zum Beobachten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "刈った", "r": "かった", "ruby": [["刈", "か"], ["った", ""]], "b": "刈る", "g": "mähen", "j": 3},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "広場", "r": "ひろば", "g": "freier Platz", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "歩きやすい", "r": "あるきやすい", "ruby": [["歩", "ある"], ["きやすい", ""]], "g": "gut begehbar"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "身", "r": "み", "g": "(身に付く = sich aneignen)", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "隠す", "r": "かくす", "ruby": [["隠", "かく"], ["す", ""]], "g": "verstecken", "j": 3},
+        {"t": "すき間", "r": "すきま", "ruby": [["すき", ""], ["間", "ま"]], "g": "Lücke", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine kurz gemähte Wiese ist zwar gut begehbar, bietet kleinen Lebewesen aber kaum Verstecke."
+    },
+    {
+      "tokens": [
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残した", "r": "のこした", "ruby": [["残", "のこ"], ["した", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "一角", "r": "いっかく", "g": "eine Ecke"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あり", "b": "ある", "g": "(であり = ist … und)", "j": 5},
+        {"t": "、"},
+        {"t": "卵", "r": "たまご", "g": "Ei", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "産む", "r": "うむ", "ruby": [["産", "う"], ["む", ""]], "g": "(Eier) legen, gebären", "j": 3},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まったく", "g": "ganz und gar", "j": 3},
+        {"t": "やめた", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Gänzlich aufgegeben wurde die Pflege allerdings nicht."
+    },
+    {
+      "tokens": [
+        {"t": "通り道", "r": "とおりみち", "ruby": [["通", "とお"], ["り", ""], ["道", "みち"]], "g": "Weg, Route"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "はみ出した", "r": "はみだした", "ruby": [["はみ", ""], ["出", "だ"], ["した", ""]], "b": "はみ出す", "g": "hinausragen"},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "切り", "r": "きり", "ruby": [["切", "き"], ["り", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "、"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "刈っている", "r": "かっている", "ruby": [["刈", "か"], ["っている", ""]], "b": "刈る", "g": "mähen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Was auf den Weg ragt, wird geschnitten, und im Herbst wird einmal die ganze Fläche gemäht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分ける", "r": "わける", "ruby": [["分", "わ"], ["ける", ""]], "g": "aufteilen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "両方", "r": "りょうほう", "g": "beides", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "果たせる", "r": "はたせる", "ruby": [["果", "は"], ["たせる", ""]], "g": "erfüllen können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Indem man Flächen für Menschen und für Lebewesen trennt, lassen sich beide Ziele erreichen."
+    },
+    {
+      "tokens": [
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "整える", "r": "ととのえる", "ruby": [["整", "ととの"], ["える", ""]], "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt", "gr": "g2"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "gr": "g2", "bg": "begrenzen"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Alles ordentlich herzurichten ist nicht unbedingt der einzige Weg, die Natur zu achten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ものの",
+      "j": 2,
+      "de": "„zwar …, aber“.",
+      "ex": "{買|か}ってみたものの、まだ{使|つか}っていない。",
+      "exDe": "Ich habe es zwar gekauft, aber noch nicht benutzt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜とは限らない",
+      "j": 3,
+      "de": "„nicht unbedingt …“.",
+      "ex": "{高|たか}い{物|もの}がよい{物|もの}とは{限|かぎ}らない。",
+      "exDe": "Teures ist nicht unbedingt gut."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{看板|かんばん}が立ったばかりのころ、どんなことがあったか。",
+      "qDe": "Was geschah anfangs?",
+      "options": ["虫を見たいという子どもが、すぐに大勢集まった。", "公園の手入れが、全部の場所で中止になった。", "草を植えるためのお金が、住民から集まった。", "世話をしていない印象をあたえ、不満の声が出た。"],
+      "answer": 3,
+      "explain": "Satz 2: Es gab Beschwerden, weil es ungepflegt aussah.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Die Kinder kamen erst, als es Sommer wurde.",
+          "ja": "子どもが来たのは夏です。",
+          "stellen": [[2, "夏が近づくと"]]
+        },
+        {
+          "de": "Nur eine Ecke bleibt stehen.",
+          "ja": "管理は続いています。",
+          "stellen": [[5, "まったくやめたわけではない"]]
+        },
+        {
+          "de": "Von Spenden ist keine Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Beschwerden wegen ungepflegten Aussehens.",
+          "ja": "手入れ不足に見えて、苦情がありました。",
+          "stellen": [[1, "苦情もあった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "短く{刈|か}った広場の弱点として、述べられているのはどれか。",
+      "qDe": "Welche Schwäche hat die kurz gemähte Fläche?",
+      "options": ["地面がかたくて、人が歩くのに時間がかかること。", "虫などがかくれられる空間が、わずかしかないこと。", "雨がふった後に、水がたまりやすくなること。", "手入れの費用が、ほかの場所より高いこと。"],
+      "answer": 1,
+      "explain": "Satz 4: Kaum Verstecke für kleine Tiere.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das Gehen fällt dort gerade leicht.",
+          "ja": "そこは歩きやすいです。",
+          "stellen": [[3, "歩きやすい"]]
+        },
+        {
+          "de": "Das umschreibt fehlende Zwischenräume zum Verstecken.",
+          "ja": "{身|み}を{隠|かく}すすき間がほとんどありません。",
+          "stellen": [[3, "身を隠すすき間はほとんどない"]]
+        },
+        {
+          "de": "Pfützen kommen nicht vor.",
+          "ja": "水の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kosten werden nicht genannt.",
+          "ja": "費用の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この公園の草の管理について、正しいものはどれか。",
+      "qDe": "Was stimmt zur Pflege?",
+      "options": ["草を残した場所には、一年を通して手を加えない。", "夏の間は虫を集めて、草を植え直すことにしている。", "道に出てきた草は取り除き、年に一回はまとめて{刈|か}る。", "子どもが観察に来る日は、草をすべて短くしている。"],
+      "answer": 2,
+      "explain": "Satz 7: Überstand schneiden, im Herbst einmal alles mähen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Pflege wurde nicht eingestellt.",
+          "ja": "管理はやめていません。",
+          "stellen": [[5, "やめたわけではない"]]
+        },
+        {
+          "de": "Neupflanzen kommt nicht vor.",
+          "ja": "植え直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Schneiden am Weg und einmaliges Mähen im Herbst.",
+          "ja": "はみ出した草を切り、秋に{刈|か}ります。",
+          "stellen": [[6, "秋には一度、全体を刈っている"]]
+        },
+        {
+          "de": "So etwas wird nicht beschrieben.",
+          "ja": "観察の日に{刈|か}るとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["{整|ととの}えすぎないことも、{環境|かんきょう}を守る一つの形である。", "公園の草は、どこも{刈|か}らずに残すのが望ましい。", "虫を増やすためには、人は公園に入るべきではない。", "苦情が出るような取り組みは、早くやめたほうがよい。"],
+      "answer": 0,
+      "explain": "Satz 9: Ordentlichkeit ist nicht der einzige Weg des Naturschutzes.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt, dass Aufräumen nicht der einzige Weg ist.",
+          "ja": "{整|ととの}えることだけが方法ではありません。",
+          "stellen": [[8, "方法とは限らない"]]
+        },
+        {
+          "de": "Der Text will Flächen aufteilen.",
+          "ja": "場所を{分|わ}けることが大切です。",
+          "stellen": [[7, "分けること"]]
+        },
+        {
+          "de": "Menschen sollen den Park weiter nutzen.",
+          "ja": "人が使う場所も必要です。",
+          "stellen": [[7, "人が使う場所"]]
+        },
+        {
+          "de": "Trotz anfänglicher Kritik wird der Versuch gelobt.",
+          "ja": "取り組みはうまくいっています。",
+          "stellen": [[7, "両方の目的を果たせる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

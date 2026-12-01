@@ -1,0 +1,364 @@
+{
+  "id": "bib-4-arimichi-4",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Ameisenstraße",
+  "title": [
+    {"t": "あり", "g": "Ameise"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "行列", "r": "ぎょうれつ", "g": "Reihe, Kolonne", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "さとう", "g": "Zucker", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "こぼす", "g": "verschütten", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "あり", "g": "Ameise"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一列", "r": "いちれつ", "g": "eine Reihe"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ならんで", "b": "ならぶ", "g": "sich aufreihen", "j": 5},
+        {"t": "、"},
+        {"t": "ぞろぞろ", "g": "in langer Reihe, einer nach dem anderen"},
+        {"t": "やって", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Verschüttet man im Garten etwas Zucker, kommen nach einer Weile die Ameisen in einer langen Reihe angelaufen."
+    },
+    {
+      "tokens": [
+        {"t": "先頭", "r": "せんとう", "g": "Spitze", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立って", "r": "たって", "ruby": [["立", "た"], ["って", ""]], "b": "立つ", "g": "aufstehen", "j": 5},
+        {"t": "さしず", "g": "Anweisung", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "リーダー", "g": "Anführer"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dabei gibt es keinen Anführer, der vorneweg Befehle erteilt."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "なぜ", "g": "warum", "j": 5},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あり", "g": "Ameise"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通れる", "r": "とおれる", "ruby": [["通", "とお"], ["れる", ""]], "g": "entlanggehen können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "えさ", "g": "Futter", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "あり", "g": "Ameise"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "巣", "r": "す", "g": "Nest", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残して", "r": "のこして", "ruby": [["残", "のこ"], ["して", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine Ameise, die Futter gefunden hat, hinterlässt auf dem Rückweg zum Nest eine Duftspur am Boden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あり", "g": "Ameise"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たどって", "b": "たどる", "g": "folgen", "j": 1},
+        {"t": "進み", "r": "すすみ", "ruby": [["進", "すす"], ["み", ""]], "b": "進む", "g": "vorangehen", "j": 4},
+        {"t": "、"},
+        {"t": "えさ", "g": "Futter", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "tragen", "j": 5, "gr": "g1"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "b": "帰る", "g": "Heimkehr", "j": 5, "gr": "g1"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "加える", "r": "くわえる", "ruby": [["加", "くわ"], ["える", ""]], "g": "hinzufügen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die anderen folgen diesem Duft und fügen, während sie Futter heimtragen, genauso ihren eigenen hinzu."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "使われる", "r": "つかわれる", "ruby": [["使", "つか"], ["われる", ""]], "b": "使う", "g": "benutzen", "j": 5, "gr": "g2"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5, "gr": "g2"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g2"},
+        {"t": "、"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "強く", "r": "つよく", "ruby": [["強", "つよ"], ["く", ""]], "b": "強い", "g": "stark", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "さらに", "g": "außerdem", "j": 3},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仲間", "r": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "集まる", "r": "あつまる", "ruby": [["集", "あつ"], ["まる", ""]], "g": "sich versammeln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "So wird der Duft auf viel benutzten Wegen stärker, und noch mehr Artgenossinnen sammeln sich dort."
+    },
+    {
+      "tokens": [
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "えさ", "g": "Futter", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくなれば", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "、"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いなく", "b": "いる", "g": "いなくなる = verschwinden", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "消える", "r": "きえる", "ruby": [["消", "き"], ["える", ""]], "g": "verschwinden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ist das Futter dagegen weg, hinterlässt keine mehr eine Spur, und der Weg verschwindet von selbst."
+    },
+    {
+      "tokens": [
+        {"t": "それぞれ", "g": "jeweils, einzeln", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あり", "g": "Ameise"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かんたんな", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大変", "r": "たいへん", "g": "sehr", "j": 5},
+        {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "しくみ", "g": "System, Aufbau", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Jede einzelne Ameise tut nur etwas Einfaches, doch als Gruppe ergibt sich ein sehr gut funktionierendes System."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "„während“ (gleichzeitig).",
+      "ex": "{歩|ある}きながら{話|はな}す。",
+      "exDe": "Ich rede beim Gehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ほど",
+      "j": 3,
+      "de": "„je …, desto …“.",
+      "ex": "{練習|れんしゅう}する{人|ひと}ほど{上手|じょうず}になる。",
+      "exDe": "Je mehr jemand übt, desto besser wird er."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ありが同じ道を通れるのは、何があるからか。",
+      "qDe": "Was ermöglicht den gemeinsamen Weg?",
+      "options": ["{仲間|なかま}が地面につけた、においの{目印|めじるし}。", "人がこぼしたさとうで作った{線|せん}。", "毎日同じ時間に出かけるという習慣。", "先頭で指示を出す、大きなありの声。"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: Sie folgen der Duftspur.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "„Geruch am Boden“ wird zur Markierung.",
+          "ja": "地面のにおいをたどります。",
+          "stellen": [[3, "地面ににおいを残していく"], [4, "においをたどって"]]
+        },
+        {
+          "de": "Der Zucker ist nur das Futter.",
+          "ja": "さとうは{線|せん}ではありません。",
+          "stellen": [[0, "さとうを少しこぼす"]]
+        },
+        {
+          "de": "Von festen Zeiten steht nichts da.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Einen Anführer gibt es laut Text nicht.",
+          "ja": "さしずするリーダーはいません。",
+          "stellen": [[1, "リーダーがいるわけではない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "多くの{仲間|なかま}が集まるのは、どんな道か。",
+      "qDe": "Auf welchem Weg sammeln sich viele?",
+      "options": ["まだだれも通っていない新しい道。", "{巣|す}から一番遠くまで続いている道。", "何度も利用されて、においがはっきりした道。", "人があまり歩かない、暗い道。"],
+      "answer": 2,
+      "explain": "Satz 6: je öfter benutzt, desto stärker der Geruch.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ein unbenutzter Weg hat keinen Geruch.",
+          "ja": "新しい道には、においがありません。",
+          "stellen": [[5, "よく使われる道"]]
+        },
+        {
+          "de": "Die Länge spielt keine Rolle.",
+          "ja": "道の長さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Oft benutzt, starker Geruch“ ist umschrieben.",
+          "ja": "よく使う道は、においが強いです。",
+          "stellen": [[5, "よく使われる道ほど、においが強くなり"]]
+        },
+        {
+          "de": "Menschen und Dunkelheit kommen nicht vor.",
+          "ja": "人や明るさの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "えさがなくなると、道はどうなるか。",
+      "qDe": "Was geschieht, wenn das Futter weg ist?",
+      "options": ["{仲間|なかま}がさらに集まって、道が太くなる。", "においを足すありがいなくなり、やがて{分|わ}からなくなる。", "リーダーが、ほかの道に変えるようにさしずする。", "雨が降るまで、ずっと同じ強さで残る。"],
+      "answer": 1,
+      "explain": "Satz 7: Niemand erneuert die Spur, sie verschwindet.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das passiert bei viel Futter, nicht ohne.",
+          "ja": "えさがなければ、集まりません。",
+          "stellen": [[6, "えさがなくなれば"]]
+        },
+        {
+          "de": "„Weg verschwindet von selbst“ ist umschrieben.",
+          "ja": "においを残すありがいなくて、道は消えます。",
+          "stellen": [[6, "道は自然に消える"]]
+        },
+        {
+          "de": "Es gibt keinen Anführer.",
+          "ja": "さしずするありはいません。",
+          "stellen": [[1, "リーダーがいるわけではない"]]
+        },
+        {
+          "de": "Der Weg bleibt nicht gleich stark.",
+          "ja": "道は消えます。",
+          "stellen": [[6, "消える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がありの行列で注目しているのはどんな点か。",
+      "qDe": "Worauf kommt es dem Text an?",
+      "options": ["{一匹|いちひき}のありが、すべてを考えて決めている点。", "ありは、道を一度覚えると決して忘れない点。", "ありが人の言葉を理解して動いている点。", "かんたんな行動が集まって、優れた全体の動きが生まれる点。"],
+      "answer": 3,
+      "explain": "Satz 8: Einfaches Tun ergibt ein gut funktionierendes System.",
+      "evidence": [1, 7],
+      "why": [
+        {
+          "de": "Keine Ameise entscheidet alles.",
+          "ja": "リーダーはいません。",
+          "stellen": [[1, "リーダーがいるわけではない"]]
+        },
+        {
+          "de": "Die Wege verschwinden ja wieder.",
+          "ja": "道は消えることもあります。",
+          "stellen": [[6, "道は自然に消える"]]
+        },
+        {
+          "de": "Menschensprache kommt nicht vor.",
+          "ja": "言葉の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den letzten Satz.",
+          "ja": "一ぴきはかんたんでも、全体はうまく働きます。",
+          "stellen": [[7, "全体では大変うまく働く"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

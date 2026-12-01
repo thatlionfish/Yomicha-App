@@ -1,0 +1,129 @@
+{
+ "titel": "Notice: water supply work",
+ "woerter": {
+  "Wasserleitung": "water supply, water pipes",
+  "Bauarbeiten": "construction work",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Sakura (Name des Hauses)": "Sakura (name of the building)",
+  "Wohnhaus (Eigentumswohnungen)": "apartment building",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "wohnend (höflich)": "living (polite)",
+  "Sie alle (höflich)": "everyone (polite)",
+  "an": "to",
+  "alt": "old",
+  "Rohr": "pipe",
+  "(Objekt)": "(object)",
+  "austauschen": "to replace",
+  "durchführen": "to carry out",
+  "Datum und Uhrzeit": "date and time",
+  "(Thema)": "(topic)",
+  "Dezember": "December",
+  "der achte": "the eighth",
+  "vormittags": "morning (a.m.)",
+  "zehn Uhr": "ten o'clock",
+  "aus": "from",
+  "Nachmittag": "p.m.",
+  "drei Uhr": "three o’clock",
+  "bis": "until",
+  "ist": "is",
+  "dieser": "this",
+  "Zeit": "time",
+  "Küche": "kitchen",
+  "Bad": "bath",
+  "Toilette": "toilet",
+  "und so weiter": "and so on",
+  "alles": "all of it",
+  "Wasser": "water",
+  "(Subjekt)": "(subject)",
+  "benutzbar sein": "can be used",
+  "werden": "to become",
+  "nötig": "necessary",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "der Tag davor": "the day before",
+  "Bereitstellung": "preparation",
+  "tun, machen": "to do",
+  "(ておく) vorab tun": "(ておく) in advance",
+  "bitte": "please",
+  "enden, fertig sein": "to finish",
+  "direkt danach": "right after",
+  "Farbe": "colour",
+  "trüb werden": "to become cloudy",
+  "Sache; das, was …": "thing; the act of …",
+  "es gibt, sein": "there is, to be",
+  "jener, dieser": "that",
+  "Fall": "case",
+  "eine Weile": "for a while",
+  "laufen lassen": "to let run",
+  "sauber, schön": "clean",
+  "benutzen": "to use",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)",
+  "Frage (höflich)": "question (polite)",
+  "Erdgeschoss": "ground floor",
+  "Büro der Hausverwaltung": "caretaker's office"
+ },
+ "fragen": [
+  {
+   "frage": "What is this notice about?",
+   "erklaerung": "Sentences 2 and 4: pipe replacement with no water.",
+   "gruende": [
+    "Water can be used again afterwards.",
+    "Fees are not mentioned.",
+    "Pipes are replaced, not toilets or baths.",
+    "It restates the temporary water stop."
+   ]
+  },
+  {
+   "frage": "What should residents do by the day before?",
+   "erklaerung": "Sentence 5: prepare the water you will need.",
+   "gruende": [
+    "It restates preparing water.",
+    "No sign-up is requested.",
+    "Cleaning is not mentioned.",
+    "Residents are not asked to remove pipes."
+   ]
+  },
+  {
+   "frage": "What should you do if the water is cloudy?",
+   "erklaerung": "Sentence 7: let it run until clear.",
+   "gruende": [
+    "No visit to the company is asked.",
+    "Boiling is not mentioned.",
+    "It restates running the water.",
+    "It can be used once clear."
+   ]
+  },
+  {
+   "frage": "What should you do if you have questions?",
+   "erklaerung": "Sentence 9: ask at the caretaker's office.",
+   "gruende": [
+    "No letter is requested.",
+    "It restates the caretaker's office.",
+    "Workers are not named.",
+    "No phone call is mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ておく: do in advance.",
+   "beispiel": "I'll book the hotel in advance."
+  },
+  "g2": {
+   "bedeutung": "ご〜をおかけする: we cause you.",
+   "beispiel": "We apologise for the trouble."
+  }
+ },
+ "saetze": {
+  "1": "We will be carrying out work to replace old water pipes.",
+  "3": "During this time, no water will be available anywhere, including the kitchen, bath and toilet.",
+  "4": "Please prepare the water you need by the day before.",
+  "5": "Immediately after the work, the water may be cloudy.",
+  "6": "In that case, run the water for a while and use it once it is clear.",
+  "8": "Please direct any questions to the manager's office on the first floor."
+ }
+}

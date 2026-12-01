@@ -1,0 +1,104 @@
+{
+ "titel": "I started jogging",
+ "woerter": {
+  "Joggen": "jogging",
+  "(Objekt)": "(object)",
+  "anfangen": "to start",
+  "letzten Monat": "last month",
+  "jeden Morgen": "every morning",
+  "machen": "to make",
+  "Anfang, zuerst": "beginning, first",
+  "(Thema)": "(topic)",
+  "fünf Minuten": "five minutes",
+  "sehr": "very",
+  "müde werden": "to get tired",
+  "aber": "however",
+  "jetzt": "now",
+  "dreißig Minuten": "thirty minutes",
+  "auch": "also",
+  "können": "can",
+  "Park": "park",
+  "(Zugehörigkeit)": "(of)",
+  "Baum": "tree",
+  "Blüte, Blume": "flower",
+  "sehen": "to see",
+  "(Subjekt)": "(subject)",
+  "Freude": "pleasure",
+  "ist": "is",
+  "heimkommen": "to get home",
+  "Dusche": "shower",
+  "sich duschen": "to take (a shower)",
+  "danach": "after, later",
+  "Frühstück": "breakfast",
+  "viele": "many",
+  "essen": "to eat",
+  "Körper": "body",
+  "leicht": "light",
+  "werden": "to become",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "und (unter anderem)": "and (among others)",
+  "ausgehungert": "starving",
+  "Bauch": "stomach"
+ },
+ "fragen": [
+  {
+   "frage": "What was it like at first?",
+   "erklaerung": "Sentence 2: tired after five minutes.",
+   "gruende": [
+    "That is only now.",
+    "An hour is not mentioned.",
+    "It restates being tired after five minutes.",
+    "Not mentioned."
+   ]
+  },
+  {
+   "frage": "What is fun while jogging?",
+   "erklaerung": "Sentence 4: looking at trees and flowers.",
+   "gruende": [
+    "Sentence 4 names trees and flowers.",
+    "No friends appear.",
+    "No music is mentioned.",
+    "No dog appears."
+   ]
+  },
+  {
+   "frage": "What happens first at home?",
+   "erklaerung": "Sentences 5 and 6: shower, then breakfast.",
+   "gruende": [
+    "No sleeping.",
+    "No second run.",
+    "No TV.",
+    "The right order."
+   ]
+  },
+  {
+   "frage": "What is the opposite of かるい?",
+   "erklaerung": "かるい (light) ↔ おもい (heavy).",
+   "gruende": [
+    "ながい means long.",
+    "おもい means heavy.",
+    "さむい means cold.",
+    "あまい means sweet."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + います: a habit.",
+   "beispiel": "I study every day."
+  },
+  "g2": {
+   "bedeutung": "た-form + ら: when / after …",
+   "beispiel": "When I get home, I'll call."
+  }
+ },
+ "saetze": {
+  "1": "At first, I got very tired after five minutes.",
+  "2": "But now I can jog for as long as thirty minutes.",
+  "3": "I enjoy looking at the trees and flowers in the park.",
+  "4": "When I get home, I take a shower.",
+  "5": "Then, absolutely starving, I eat a big breakfast.",
+  "6": "My body feels lighter."
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Reservasi restoran",
+ "woerter": {
+  "Restaurant": "restoran",
+  "(Zugehörigkeit)": "(dari)",
+  "Reservierung": "reservasi",
+  "Green (Name des Cafés)": "Green (nama kafe)",
+  "Café": "kafe",
+  "Sie alle": "Bapak/Ibu",
+  "an": "untuk",
+  "nächsten Monat": "bulan depan",
+  "der zehnte": "tanggal sepuluh",
+  "Samstag": "hari Sabtu",
+  "Nacht": "malam",
+  "sechs Uhr": "pukul enam",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "vier Personen": "empat orang",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Objekt)": "(objek)",
+  "tun, machen": "melakukan",
+  "ist": "adalah",
+  "jener, dieser": "itu",
+  "Tag": "hari",
+  "(Thema)": "(topik)",
+  "Vater": "ayah",
+  "Geburt; たんじょうび = Geburtstag": "kelahiran; たんじょうび = ulang tahun",
+  "weil": "karena",
+  "Familie": "keluarga",
+  "Feier, Glückwunsch": "perayaan",
+  "wenn möglich": "kalau bisa",
+  "Garten": "halaman, taman",
+  "(Subjekt)": "(subjek)",
+  "zu sehen sein": "terlihat",
+  "Sitzplatz": "kursi",
+  "Bitte": "permohonan",
+  "(meine) Mutter": "ibu(ku)",
+  "Fleisch": "daging",
+  "essen": "makan",
+  "es ist nämlich so, dass …": "soalnya …",
+  "Gemüse": "sayur",
+  "nur": "hanya",
+  "Menü (mehrere Gänge)": "paket menu",
+  "es gibt, sein": "ada",
+  "oder": "atau",
+  "Mahlzeit": "makan",
+  "nach": "sesudah",
+  "klein": "kecil",
+  "Kuchen": "kue",
+  "servieren": "menyajikan",
+  "erhalten dürfen (höflich)": "bisa menerima",
+  "und": "dan",
+  "froh": "senang",
+  "Antwort": "balasan",
+  "warten": "menunggu",
+  "Sara (Name)": "Sara (nama)",
+  "von (Absender)": "dari"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa orang dan kapan?",
+   "erklaerung": "Kalimat 2: empat orang Sabtu malam.",
+   "gruende": [
+    "Enam adalah jamnya.",
+    "Benar: empat orang Sabtu malam.",
+    "Bukan Minggu.",
+    "Bukan Jumat pagi."
+   ]
+  },
+  {
+   "frage": "Apa yang ditanyakan untuk ibu?",
+   "erklaerung": "Kalimat 5: menu khusus sayur.",
+   "gruende": [
+    "Tempat duduk permintaan lain.",
+    "Tidak ditanya.",
+    "Benar: menu khusus sayur.",
+    "Parkir tidak disebut."
+   ]
+  },
+  {
+   "frage": "Kapan kue disajikan?",
+   "erklaerung": "Kalimat 6: setelah makan.",
+   "gruende": [
+    "Benar: setelah makan.",
+    "Bukan saat datang.",
+    "Bukan sebelum makan.",
+    "Bukan saat pulang."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 家族?",
+   "erklaerung": "家族 dibaca かぞく.",
+   "gruende": [
+    "かてい ditulis 家庭.",
+    "かない ditulis 家内.",
+    "みんぞく ditulis 民族.",
+    "Benar: 家族 dibaca かぞく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk potensial negatif: tidak bisa …",
+   "beispiel": "Saya tidak bisa makan ikan."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + いただけると: akan senang jika Anda …",
+   "beispiel": "Saya senang jika Anda bersedia memberi tahu."
+  }
+ },
+ "saetze": {
+  "1": "Saya ingin memesan tempat untuk empat orang pada Sabtu malam pukul enam, tanggal 10 bulan depan.",
+  "2": "Hari itu ulang tahun ayah, jadi keluarga kami akan merayakannya.",
+  "4": "Ibu saya tidak bisa makan daging, apakah ada menu paket yang hanya sayuran?",
+  "5": "Kami akan senang jika setelah makan bisa disajikan kue kecil."
+ }
+}

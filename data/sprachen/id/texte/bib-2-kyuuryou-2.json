@@ -1,0 +1,117 @@
+{
+ "titel": "Gaji pertamaku",
+ "woerter": {
+  "zum ersten Mal": "pertama",
+  "(Zugehörigkeit)": "(dari)",
+  "Gehalt": "gaji",
+  "letzten Monat": "bulan lalu",
+  "Nebenjob": "kerja paruh waktu",
+  "(Objekt)": "(objek)",
+  "gestern": "kemarin",
+  "bekommen": "menerima",
+  "viel": "banyak",
+  "(Thema)": "(topik)",
+  "da sein, haben": "ada",
+  "(Subjekt)": "(subjek)",
+  "selbst": "sendiri",
+  "arbeiten": "bekerja",
+  "Geld": "uang",
+  "weil": "karena",
+  "besonders": "istimewa",
+  "Gefühl": "perasaan",
+  "ist": "adalah",
+  "was": "apa",
+  "ausgeben": "memakai",
+  "eine Nacht": "semalam",
+  "überlegen": "memikirkan",
+  "neu": "baru",
+  "Schuhe": "sepatu",
+  "auch": "juga",
+  "haben wollen": "ingin",
+  "Reise": "perjalanan",
+  "gehen": "berjalan",
+  "aber": "tetapi",
+  "zuerst": "pertama",
+  "Heimatland": "negara asal",
+  "Vater": "ayah",
+  "Mutter": "ibu",
+  "etwas": "sesuatu",
+  "schicken": "mengirim",
+  "(macht aus Verb ein Nomen)": "(mengubah kata kerja menjadi kata benda)",
+  "machen": "membuat",
+  "Kaufhaus": "toserba",
+  "warm": "hangat",
+  "Socken": "kaus kaki",
+  "zwei Paar": "dua pasang",
+  "auswählen": "memilih",
+  "Telefon": "telepon",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "sehr": "sangat",
+  "sich freuen": "senang",
+  "(für mich) tun": "melakukan (untukku)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang terjadi kemarin?",
+   "erklaerung": "Kalimat 1: gaji pertama.",
+   "gruende": [
+    "Itu bulan lalu.",
+    "Tidak pulang.",
+    "Menerima gaji.",
+    "Hanya ingin."
+   ]
+  },
+  {
+   "frage": "Mengapa uang itu terasa istimewa?",
+   "erklaerung": "Kalimat 2: hasil kerja sendiri.",
+   "gruende": [
+    "Karena hasil kerja sendiri.",
+    "Tidak banyak.",
+    "Orang tua yang menerima.",
+    "Tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan lebih dulu?",
+   "erklaerung": "Kalimat 5 dan 6: kaus kaki untuk orang tua.",
+   "gruende": [
+    "Hanya ingin.",
+    "Dikirim hadiah.",
+    "Biaya telepon tidak disebut.",
+    "Membeli kaus kaki untuk orang tua."
+   ]
+  },
+  {
+   "frage": "Apa arti ひとばん考えました?",
+   "erklaerung": "ひとばん = semalam.",
+   "gruende": [
+    "Bukan hitungan.",
+    "Memikirkan semalaman.",
+    "Bukan seminggu.",
+    "Justru berpikir."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kalimat + し: menyebut alasan.",
+   "beispiel": "Murah dan juga enak."
+  },
+  "g2": {
+   "bedeutung": "けれども: namun.",
+   "beispiel": "Saya ingin pergi. Namun tidak ada waktu."
+  }
+ },
+ "saetze": {
+  "0": "Bulan lalu saya mulai kerja paruh waktu, dan kemarin saya menerima gaji pertama.",
+  "1": "Tidak banyak, tetapi karena hasil kerja sendiri, rasanya istimewa.",
+  "2": "Semalaman saya memikirkan akan dipakai untuk apa.",
+  "3": "Saya ingin sepatu baru, dan juga ingin bepergian.",
+  "4": "Namun, saya memutuskan mengirim sesuatu dulu kepada ayah dan ibu di negara saya.",
+  "5": "Di toserba saya memilih dua pasang kaus kaki hangat.",
+  "6": "Saat saya bicara di telepon, ibu senang sekali."
+ }
+}

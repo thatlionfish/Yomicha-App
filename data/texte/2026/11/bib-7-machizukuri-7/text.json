@@ -1,0 +1,448 @@
+{
+  "id": "bib-7-machizukuri-7",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die Entscheidung, eine Stadt zu verkleinern",
+  "title": [
+    {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+    {"t": "する", "g": "tun, machen", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "決断", "r": "けつだん", "g": "Entschluss", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "人口", "r": "じんこう", "g": "Bevölkerung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "減少", "r": "げんしょう", "g": "Rückgang", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "続く", "r": "つづく", "ruby": [["続", "つづ"], ["く", ""]], "g": "anhalten", "j": 4},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "空き家", "r": "あきや", "ruby": [["空", "あ"], ["き", ""], ["家", "や"]], "g": "leer stehendes Haus"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "使われなく", "r": "つかわれなく", "ruby": [["使", "つか"], ["われなく", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つくように", "b": "つく", "g": "(目につく = auffallen)", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Regionen mit anhaltendem Bevölkerungsrückgang fallen leere Häuser und ungenutzte Gebäude auf."
+    },
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町づくり", "r": "まちづくり", "ruby": [["町", "まち"], ["づくり", ""]], "g": "Stadtplanung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "say": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増える", "r": "ふえる", "ruby": [["増", "ふ"], ["える", ""]], "g": "zunehmen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "見込んで", "r": "みこんで", "ruby": [["見込", "みこ"], ["んで", ""]], "b": "見込む", "g": "erwarten"},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "延ばし", "r": "のばし", "ruby": [["延", "の"], ["ばし", ""]], "b": "延ばす", "g": "verlängern", "j": 3},
+        {"t": "、"},
+        {"t": "住宅地", "r": "じゅうたくち", "g": "Wohngebiet"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "広げる", "r": "ひろげる", "ruby": [["広", "ひろ"], ["げる", ""]], "g": "ausbreiten", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Stadtplanung bestand früher darin, in Erwartung von Zuwachs Straßen zu verlängern und Wohngebiete nach außen auszudehnen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "減る", "r": "へる", "ruby": [["減", "へ"], ["る", ""]], "g": "abnehmen", "j": 3},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "広さ", "r": "ひろさ", "ruby": [["広", "ひろ"], ["さ", ""]], "g": "Größe", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "保とう", "r": "たもとう", "ruby": [["保", "たも"], ["とう", ""]], "b": "保つ", "g": "erhalten wollen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一人当たり", "r": "ひとりあたり", "ruby": [["一人当", "ひとりあ"], ["たり", ""]], "g": "pro Kopf"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Will man diese Fläche aber trotz schrumpfender Einwohnerzahl halten, werden die Kosten für Leistungen wie Wasser und Straßen pro Kopf immer schwerer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "中心", "r": "ちゅうしん", "g": "(中心部 = Zentrum)", "j": 3},
+        {"t": "部", "r": "ぶ", "g": "Teil", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集め", "r": "あつめ", "ruby": [["集", "あつ"], ["め", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住まい", "r": "すまい", "ruby": [["住", "す"], ["まい", ""]], "g": "Wohnung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "移して", "r": "うつして", "ruby": [["移", "うつ"], ["して", ""]], "b": "移す", "g": "verlegen"},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "コンパクト", "g": "kompakt"},
+        {"t": "な", "b": "だ"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "目指す", "r": "めざす", "ruby": [["目指", "めざ"], ["す", ""]], "g": "anstreben", "j": 2},
+        {"t": "取り組み", "r": "とりくみ", "ruby": [["取", "と"], ["り", ""], ["組", "く"], ["み", ""]], "g": "Initiative"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "各地", "r": "かくち", "g": "vielerorts", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "進められている", "r": "すすめられている", "ruby": [["進", "すす"], ["められている", ""]], "b": "進める", "g": "vorangetrieben werden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb gibt es vielerorts Bemühungen um eine kompakte Stadt, bei der Läden und Kliniken im Zentrum gebündelt werden und die Menschen in deren Umfeld ziehen."
+    },
+    {
+      "tokens": [
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "上", "r": "うえ", "g": "(考え方の上では = rein gedanklich)", "j": 5, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "効率的", "r": "こうりつてき", "g": "effizient"},
+        {"t": "だ"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "長年", "r": "ながねん", "g": "lange Jahre"},
+        {"t": "暮らした", "r": "くらした", "ruby": [["暮", "く"], ["らした", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "離れたくない", "r": "はなれたくない", "ruby": [["離", "はな"], ["れたくない", ""]], "b": "離れる", "g": "nicht weg wollen", "j": 3, "bg": "sich entfernen, weggehen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当然で", "r": "とうぜんで", "ruby": [["当然", "とうぜん"], ["で", ""]], "b": "当然", "g": "selbstverständlich", "j": 3},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Theoretisch ist das effizient, doch natürlich gibt es Menschen, die ihr lange bewohntes Haus nicht verlassen wollen."
+    },
+    {
+      "tokens": [
+        {"t": "移る", "r": "うつる", "ruby": [["移", "うつ"], ["る", ""]], "g": "umziehen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "強いれば", "r": "しいれば", "ruby": [["強", "し"], ["いれば", ""]], "b": "強いる", "g": "zwingen", "j": 1},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "つながり", "g": "Verbindung", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "断ち切る", "r": "たちきる", "ruby": [["断", "た"], ["ち", ""], ["切", "き"], ["る", ""]], "g": "durchtrennen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zwingt man sie zum Umzug, kappt man wohl auch die Verbindungen zu den Nachbarn."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "決断", "r": "けつだん", "g": "Entschluss", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "単なる", "r": "たんなる", "ruby": [["単", "たん"], ["なる", ""]], "g": "bloß", "j": 3},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残し", "r": "のこし", "ruby": [["残", "のこ"], ["し", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あきらめる", "g": "verzichten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "納得", "r": "なっとく", "g": "Einverständnis", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "話し合う", "r": "はなしあう", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["う", ""]], "g": "sich beraten", "j": 3},
+        {"t": "過程", "r": "かてい", "g": "Prozess", "j": 3, "gr": "g2"},
+        {"t": "こそ", "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "問われている", "r": "とわれている", "ruby": [["問", "と"], ["われている", ""]], "b": "問う", "g": "gefragt sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Gefragt ist gerade der Prozess, in dem die Bewohner so lange beraten, bis sie einverstanden sind, was wo erhalten und was aufgegeben wird."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "せよ", "b": "する", "g": "(にせよ = selbst wenn)", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "行政", "r": "ぎょうせい", "g": "Verwaltung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "図面", "r": "ずめん", "g": "Plan, Zeichnung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "とおり", "g": "so wie", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "進める", "r": "すすめる", "ruby": [["進", "すす"], ["める", ""]], "g": "voranbringen", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "住み", "r": "すみ", "ruby": [["住", "す"], ["み", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "続けたい", "r": "つづけたい", "ruby": [["続", "つづ"], ["けたい", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "生まれない", "r": "うまれない", "ruby": [["生", "う"], ["まれない", ""]], "b": "生まれる", "g": "entstehen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch wenn es Zeit kostet: Aus bloßem Vollzug der von der Verwaltung vorgelegten Pläne entsteht doch keine Stadt, in der man weiter wohnen möchte."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜の上では",
+      "j": 2,
+      "de": "„rein … betrachtet“, „was … angeht“.",
+      "ex": "{計算|けいさん}の{上|うえ}では、{可能|かのう}だ。",
+      "exDe": "Rechnerisch ist es möglich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜こそが",
+      "j": 2,
+      "de": "„gerade … ist es, was“.",
+      "ex": "{続|つづ}けることこそが{大切|たいせつ}だ。",
+      "exDe": "Gerade das Dranbleiben ist wichtig."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にせよ",
+      "j": 2,
+      "de": "„auch wenn …“.",
+      "ex": "{短|みじか}い{期間|きかん}にせよ、よい{経験|けいけん}になった。",
+      "exDe": "Auch wenn es kurz war, war es eine gute Erfahrung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "かつての町づくりは、どのようなものだったか。",
+      "qDe": "Wie plante man Städte früher?",
+      "options": ["中心部に{施設|しせつ}を集めて、移動の{距離|きょり}を短くするもの。", "空き家をうまく使って、よそから人を呼ぶもの。", "人口が伸びると考えて、住む{範囲|はんい}を{拡大|かくだい}していくもの。", "住民の話し合いによって、残す場所を決めるもの。"],
+      "answer": 2,
+      "explain": "Satz 2: Wachstum voraussetzen und nach außen erweitern.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das ist der heutige Ansatz.",
+          "ja": "それは今の取り組みです。",
+          "stellen": [[3, "中心部に集め"]]
+        },
+        {
+          "de": "Leerstand wird nur als Problem genannt.",
+          "ja": "空き家を使う話はありません。",
+          "stellen": [[0, "空き家"]]
+        },
+        {
+          "de": "Das umschreibt Satz 2.",
+          "ja": "人が増えると考えて、町を広げるやり方です。",
+          "stellen": [[1, "外へ広げる"]]
+        },
+        {
+          "de": "Das fordert der Text für die Zukunft.",
+          "ja": "それは筆者がこれから必要だと考えることです。",
+          "stellen": [[7, "話し合う過程"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "住む人が減る中で町の広さを{保|たも}とうとすると、どうなると述べられているか。",
+      "qDe": "Was folgt, wenn man bei schrumpfender Bevölkerung die Fläche hält?",
+      "options": ["よその地域から引っ越してくる人が、少しずつ増える。", "暮らしを支える費用の、一人ずつの負担が大きくなる。", "町の中心部にある店が、まっさきになくなっていく。", "使われていない空き家の数が、急に減っていく。"],
+      "answer": 1,
+      "explain": "Satz 3: höhere Kosten pro Kopf.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von Zuzug ist keine Rede.",
+          "ja": "人が増えるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „pro Kopf schwerer“.",
+          "ja": "一人が払うお金が増えるということです。",
+          "stellen": [[2, "一人当たりで重くなって"]]
+        },
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "中心部の店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Leerstand nimmt eher zu.",
+          "ja": "空き家は目立つようになっています。",
+          "stellen": [[0, "目につくようになった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "中心部に住まいを集める取り組みについて、筆者はどう見ているか。",
+      "qDe": "Wie sieht der Text die Bündelung im Zentrum?",
+      "options": ["{効率|こうりつ}が悪いことがはっきりしたので、すぐにやめるべきだ。", "費用が下がるため、ほとんどの住民が喜んで受け入れている。", "引っ越すことで、近所の人との関係がいっそう深くなる。", "理にかなう面はあるが、住み慣れた場所を{離|はな}れる負担も大きい。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: sinnvoll gedacht, aber mit Verlusten für Menschen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Der Text nennt es gedanklich effizient.",
+          "ja": "考え方の上では{効率的|こうりつてき}です。",
+          "stellen": [[4, "効率的"]]
+        },
+        {
+          "de": "Manche wollen gerade nicht weg.",
+          "ja": "{離|はな}れたくない人がいます。",
+          "stellen": [[4, "離れたくない人がいる"]]
+        },
+        {
+          "de": "Satz 6: Bindungen könnten reißen.",
+          "ja": "つながりが切れるおそれがあります。",
+          "stellen": [[5, "断ち切ることになる"]]
+        },
+        {
+          "de": "Das verbindet Effizienz mit den Nachteilen.",
+          "ja": "{効率|こうりつ}はよいが、引っ越す人には大変だということです。",
+          "stellen": [[4, "効率的だが"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Text vor allem sagen?",
+      "options": ["町の将来は、住民が理解し合える話し合いを重ねて決めるべきだ。", "行政の作った計画に{従|したが}って、一日も早く町を小さくすべきだ。", "人口を増やすために、住宅地をさらに外へ広げるべきだ。", "住み慣れた家から人を移すことは、決して認めてはならない。"],
+      "answer": 0,
+      "explain": "Sätze 8 und 9: Die Verständigung der Bewohner ist entscheidend.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 8 und 9.",
+          "ja": "住む人が{納得|なっとく}するまで話すことが大切です。",
+          "stellen": [[7, "納得できるまで話し合う"]]
+        },
+        {
+          "de": "Satz 9: Pläne befolgen allein genügt nicht.",
+          "ja": "図面のとおりにするだけではいけないと言っています。",
+          "stellen": [[8, "図面のとおりに進めるだけでは"]]
+        },
+        {
+          "de": "Das ist das alte Modell.",
+          "ja": "それは昔のやり方です。",
+          "stellen": [[1, "かつての町づくり"]]
+        },
+        {
+          "de": "Ein Verbot wird nicht verlangt.",
+          "ja": "禁止すべきだとは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,392 @@
+{
+  "id": "bib-5-bousai-5",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 5,
+  "titleDe": "Aushang: Katastrophenübung im Haus",
+  "title": [
+    {"t": "防災", "r": "ぼうさい", "g": "Katastrophenschutz"},
+    {"t": "訓練", "r": "くんれん", "g": "Übung", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "マンション", "g": "Wohnhaus (Eigentumswohnungen)", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "地震", "r": "じしん", "g": "Erdbeben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "発生", "r": "はっせい", "g": "Eintreten", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "備えて", "r": "そなえて", "ruby": [["備", "そな"], ["えて", ""]], "b": "備える", "g": "sich vorbereiten", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "下記", "r": "かき", "g": "unten genannt", "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "とおり", "g": "so wie", "j": 4, "gr": "g2"},
+        {"t": "防災", "r": "ぼうさい", "g": "Katastrophenschutz"},
+        {"t": "訓練", "r": "くんれん", "g": "Übung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "九日", "r": "ここのか", "g": "der 9.", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "九時半", "r": "くじはん", "g": "halb zehn"},
+        {"t": "から", "g": "aus"},
+        {"t": "十一時", "r": "じゅういちじ", "g": "elf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "集合", "r": "しゅうごう", "g": "Versammlung", "j": 2},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Termin ist der 9. März von halb zehn bis elf Uhr, Treffpunkt der Parkplatz im Erdgeschoss."
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "合図", "r": "あいず", "g": "Zeichen, Signal", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ベル", "g": "Klingel", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "鳴りましたら", "r": "なりましたら", "ruby": [["鳴", "な"], ["りましたら", ""]], "b": "鳴る", "g": "läuten", "j": 4},
+        {"t": "、"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使わず", "r": "つかわず", "ruby": [["使", "つか"], ["わず", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "階段", "r": "かいだん", "g": "Treppe", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "下りて", "r": "おりて", "ruby": [["下", "お"], ["りて", ""]], "b": "下りる", "g": "hinuntergehen", "j": 4},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn am Tag der Übung das Klingelsignal ertönt, benutzen Sie bitte nicht den Aufzug, sondern kommen Sie über die Treppe herunter."
+    },
+    {
+      "tokens": [
+        {"t": "集合後", "r": "しゅうごうご", "g": "nach dem Sammeln"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "消火器", "r": "しょうかき", "g": "Feuerlöscher"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "けが", "g": "Verletzung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手当て", "r": "てあて", "ruby": [["手当", "てあ"], ["て", ""]], "g": "Erste Hilfe", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "、"},
+        {"t": "専門", "r": "せんもん", "g": "Fach-", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Nach dem Sammeln erklären Fachleute den Gebrauch von Feuerlöschern und die Erstversorgung Verletzter."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "各家庭", "r": "かくかてい", "g": "Haushalt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "無事", "r": "ぶじ", "g": "wohlbehalten", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Diesmal üben wir auch, zu prüfen, ob alle Haushalte wohlauf sind."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "ご家庭", "r": "ごかてい", "ruby": [["ご", ""], ["家庭", "かてい"]], "g": "Haushalt"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "同封", "r": "どうふう", "g": "beigelegt", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "緑色", "r": "みどりいろ", "g": "grün"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カード", "g": "Karte, Ausweis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お出し", "r": "おだし", "ruby": [["お", ""], ["出", "だ"], ["し", ""]], "g": "hinausstellen, herausgeben"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Haushalte, die nicht teilnehmen können, hängen bitte am Morgen die beigelegte grüne Karte außen an die Tür."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "中止", "r": "ちゅうし", "g": "Absage", "j": 3, "gr": "g3"},
+        {"t": "と", "g": "und", "gr": "g3"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "張って", "r": "はって", "ruby": [["張", "は"], ["って", ""]], "b": "張る", "g": "anbringen"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei Regen fällt die Übung aus; wir informieren bis acht Uhr morgens durch einen Aushang am Eingang im Erdgeschoss."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "お子様", "r": "おこさま", "ruby": [["お", ""], ["子様", "こさま"]], "g": "Ihr Kind"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ご高齢", "r": "ごこうれい", "ruby": [["ご", ""], ["高齢", "こうれい"]], "g": "hochbetagt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いらっしゃる", "g": "sein (höflich)", "j": 4},
+        {"t": "ご家庭", "r": "ごかてい", "ruby": [["ご", ""], ["家庭", "かてい"]], "g": "Haushalt"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "事前", "r": "じぜん", "g": "vorher", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "管理室", "r": "かんりしつ", "g": "Verwalterbüro"},
+        {"t": "まで", "g": "bis"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる"},
+        {"t": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "助かります", "r": "たすかります", "ruby": [["助", "たす"], ["かります", ""]], "b": "助かる", "g": "hilfreich sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Haushalte mit kleinen Kindern oder älteren Menschen bitten wir, vorab das Verwaltungsbüro zu informieren."
+    },
+    {
+      "tokens": [
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご参加", "r": "ごさんか", "ruby": [["ご", ""], ["参加", "さんか"]], "g": "Teilnahme"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に備えて",
+      "j": 2,
+      "de": "„als Vorbereitung auf, für den Fall“.",
+      "ex": "{台風|たいふう}に{備|そな}えて、{水|みず}を{買|か}っておく。",
+      "exDe": "Für den Taifun vorsorglich Wasser kaufen."
+    },
+    {
+      "id": "g2",
+      "pattern": "下記のとおり",
+      "j": 2,
+      "de": "„wie unten angegeben“ – in Mitteilungen.",
+      "ex": "{下記|かき}のとおり、{会議|かいぎ}を{行|おこな}います。",
+      "exDe": "Die Sitzung findet wie unten angegeben statt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜とし",
+      "j": 2,
+      "de": "„wird als … behandelt“ – förmlich für eine Festlegung.",
+      "ex": "{参加費|さんかひ}は{無料|むりょう}とし、{予約|よやく}は{不要|ふよう}です。",
+      "exDe": "Die Teilnahme ist kostenlos, eine Anmeldung nicht nötig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "合図のベルが鳴ったら、住民はどうすればよいか。",
+      "qDe": "Was sollen die Bewohner tun, wenn die Alarmglocke läutet?",
+      "options": ["エレベーターに乗って、急いで一階に下りる。", "階段を通って、地上の車を置く場所に集まる。", "{自分|じぶん}の部屋にいて、次の放送があるのを待つ。", "すぐに管理室へ行って、{消火器|しょうかき}を受け取る。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: über die Treppe hinunter zum Parkplatz.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Der Aufzug soll nicht benutzt werden.",
+          "ja": "エレベーターは使いません。",
+          "stellen": [[2, "エレベーターを使わず"]]
+        },
+        {
+          "de": "„Ort, wo Autos stehen“ ist der Parkplatz im Erdgeschoss.",
+          "ja": "階段で下りて、駐車場に集まります。",
+          "stellen": [[1, "集合場所は一階の駐車場"], [2, "階段で下りてきてください"]]
+        },
+        {
+          "de": "Man soll hinunterkommen.",
+          "ja": "部屋で待つのではありません。",
+          "stellen": [[2, "下りてきてください"]]
+        },
+        {
+          "de": "Der Feuerlöscher wird erst nach dem Sammeln erklärt.",
+          "ja": "{消火器|しょうかき}は集合の後で説明されます。",
+          "stellen": [[3, "集合後は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "訓練に参加できない家庭は、何をする必要があるか。",
+      "qDe": "Was muss ein Haushalt tun, der nicht teilnehmen kann?",
+      "options": ["配られた緑色のカードを、朝、家の外に出しておく。", "緑色のカードを、前の日までに管理室へ返す。", "一階の入口に、名前を書いた紙を{張|は}っておく。", "九時半に駐車場へ行き、参加できない理由を伝える。"],
+      "answer": 0,
+      "explain": "Satz 6: die grüne Karte vor die Tür legen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "„Vor die Tür“ wird zu „nach draußen“.",
+          "ja": "緑のカードをドアの外に出します。",
+          "stellen": [[5, "緑色のカードを"]]
+        },
+        {
+          "de": "Die Karte soll nicht zurückgegeben, sondern am Morgen hinausgelegt werden.",
+          "ja": "カードは返さないで、当日の朝に外に出します。",
+          "stellen": [[5, "当日の朝"]]
+        },
+        {
+          "de": "Das Papier am Eingang hängt die Verwaltung bei Regen auf.",
+          "ja": "入口の紙は中止のお知らせです。",
+          "stellen": [[6, "入口に紙を張って"]]
+        },
+        {
+          "de": "Wer nicht kann, braucht nicht zum Parkplatz.",
+          "ja": "集合場所へ行く必要はありません。",
+          "stellen": [[5, "参加できないご家庭は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の場合、中止になることはどのように知らされるか。",
+      "qDe": "Wie erfährt man bei Regen von der Absage?",
+      "options": ["各家庭に、管理室から電話がかかってくる。", "九時半に鳴る非常ベルの音で知らされる。", "朝のうちに、一階の出入り口の{掲示|けいじ}でわかる。", "前の日の夜に、住民あてのメールが届く。"],
+      "answer": 2,
+      "explain": "Satz 7: bis 8 Uhr ein Zettel am Eingang.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Telefonisch wird nicht informiert.",
+          "ja": "電話で知らせるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Glocke gibt das Signal zur Übung.",
+          "ja": "ベルは訓練の合図です。",
+          "stellen": [[2, "ベルが鳴りましたら"]]
+        },
+        {
+          "de": "Das umschreibt den Zettel am Eingang bis acht Uhr.",
+          "ja": "入口に{張|は}られた紙でわかります。",
+          "stellen": [[6, "一階の入口に紙を張って"]]
+        },
+        {
+          "de": "Von E-Mails steht nichts da.",
+          "ja": "メールの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容と合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt der Mitteilung?",
+      "options": ["小さい子どもは、訓練に参加することができない。", "訓練は、雨が降っても予定どおりに行われる。", "{消火器|しょうかき}の使い方は、住民どうしで教え合う。", "手助けが要りそうな家族がいる場合は、先に伝えてほしい。"],
+      "answer": 3,
+      "explain": "Satz 8: Haushalte mit kleinen Kindern oder Älteren sollen vorher Bescheid geben.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Ein Ausschluss wird nicht genannt.",
+          "ja": "参加できないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bei Regen fällt sie aus.",
+          "ja": "雨なら中止です。",
+          "stellen": [[6, "雨の場合は中止"]]
+        },
+        {
+          "de": "Fachleute erklären es.",
+          "ja": "専門の人が説明します。",
+          "stellen": [[3, "専門の方に説明していただきます"]]
+        },
+        {
+          "de": "Kleine Kinder und alte Menschen sind die, die Hilfe brauchen könnten.",
+          "ja": "子どもやお年寄りがいる家は、前に知らせます。",
+          "stellen": [[7, "事前に管理室までお知らせ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

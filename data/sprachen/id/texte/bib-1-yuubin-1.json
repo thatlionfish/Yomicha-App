@@ -1,0 +1,100 @@
+{
+ "titel": "Di kantor pos",
+ "woerter": {
+  "Post": "pos",
+  "Amt; ゆうびんきょく = Postamt": "kantor",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "heute": "hari ini",
+  "(Zugehörigkeit)": "(dari)",
+  "Nachmittag": "sore",
+  "an": "untuk",
+  "gehen": "pergi",
+  "Land": "negara",
+  "Freund, Freundin": "teman",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "klein": "kecil",
+  "Geschenk": "hadiah",
+  "(Objekt)": "(objek)",
+  "schicken": "mengirim",
+  "für, zum Zweck": "untuk",
+  "ist": "adalah",
+  "Mitte, Inneres": "dalam",
+  "(Thema)": "(topik)",
+  "Schokolade": "cokelat",
+  "und": "dan",
+  "Brief": "surat",
+  "hineintun": "memasukkan",
+  "Mensch, Person": "orang",
+  "(Subjekt)": "(subjek)",
+  "(hin)gehen": "pergi",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = satu minggu)",
+  "ungefähr": "sekitar",
+  "kosten": "memerlukan biaya",
+  "sagen": "berkata",
+  "Geld": "uang",
+  "2000 Yen": "2000 yen",
+  "(Vergangenheit)": "(lampau)",
+  "sich freuen": "senang",
+  "gut": "enak, harum",
+  "Antwort": "balasan",
+  "Vorfreude": "menantikan",
+  "tun, machen": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Untuk apa penulis pergi?",
+   "erklaerung": "Kalimat 2: mengirim hadiah.",
+   "gruende": [
+    "Tidak meminjam uang.",
+    "Benar: mengirim hadiah.",
+    "Teman ada di negaranya.",
+    "Cokelat hanya dimasukkan."
+   ]
+  },
+  {
+   "frage": "Apa yang dimasukkan?",
+   "erklaerung": "Kalimat 3: cokelat dan surat.",
+   "gruende": [
+    "Tidak ada buku.",
+    "Tidak ada uang.",
+    "Tidak ada kemeja.",
+    "Benar: cokelat dan surat."
+   ]
+  },
+  {
+   "frage": "Berapa lama sampainya?",
+   "erklaerung": "Kalimat 4: sekitar seminggu.",
+   "gruende": [
+    "Benar: sekitar seminggu.",
+    "Bukan dua hari.",
+    "Bukan sebulan.",
+    "Bukan hari ini."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 友?",
+   "erklaerung": "友 dibaca とも.",
+   "gruende": [
+    "ちち ditulis 父.",
+    "はは ditulis 母.",
+    "Benar: 友 dibaca とも.",
+    "ひと ditulis 人."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk kamus + ため: untuk …",
+   "beispiel": "Saya datang untuk meminjam buku."
+  },
+  "g2": {
+   "bedeutung": "Klausa + といい: semoga …",
+   "beispiel": "Semoga besok cerah."
+  }
+ },
+ "saetze": {
+  "1": "Untuk mengirim hadiah kecil kepada teman di negara saya.",
+  "2": "Di dalamnya saya masukkan cokelat dan surat.",
+  "3": "Petugas berkata, “Perlu waktu sekitar seminggu.”"
+ }
+}

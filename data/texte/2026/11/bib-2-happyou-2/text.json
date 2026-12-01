@@ -1,0 +1,332 @@
+{
+  "id": "bib-2-happyou-2",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "tagebuch",
+  "stufe": 2,
+  "titleDe": "Mein erstes Referat",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の"},
+    {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "eigen, selbst", "j": 5},
+        {"t": "の"},
+        {"t": "国", "r": "くに", "g": "Land, Heimatland", "j": 5},
+        {"t": "の"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Küche", "j": 5},
+        {"t": "に"},
+        {"t": "ついて", "b": "つく", "g": "(in について) über", "j": 5},
+        {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Letzte Woche habe ich an der Japanischschule einen Vortrag über die Küche meines Landes gehalten."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "にがて", "g": "nicht gut können, nicht liegen", "j": 3, "gr": "g1"},
+        {"t": "です", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "かがみ", "g": "Spiegel", "j": 4},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で"},
+        {"t": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb habe ich seit einer Woche vorher jeden Tag vor dem Spiegel geübt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Bein", "j": 5},
+        {"t": "が"},
+        {"t": "ふるえる", "g": "zittern", "j": 3},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "きんちょう", "g": "Anspannung, Lampenfieber", "j": 3},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Küche", "j": 5},
+        {"t": "の"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を"},
+        {"t": "スクリーン", "g": "Leinwand", "j": 4},
+        {"t": "に"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "zeigen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "の"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "が"},
+        {"t": "「"},
+        {"t": "おいしそう", "b": "おいしい", "g": "sieht lecker aus", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Doch als ich ein Foto des Gerichts groß auf die Leinwand brachte, sagte die ganze Klasse, dass es lecker aussieht."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "hören", "j": 5},
+        {"t": "、"},
+        {"t": "だんだん", "g": "allmählich", "j": 5},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "話せるように", "r": "はなせるように", "ruby": [["話", "はな"], ["せるように", ""]], "b": "話せる", "g": "sprechen können"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich das hörte, wurde ich allmählich ruhiger und konnte sicher sprechen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "fertig sein"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "「"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が"},
+        {"t": "大きくて", "r": "おおきくて", "ruby": [["大", "おお"], ["きくて", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "、"},
+        {"t": "分かりやすかった", "r": "わかりやすかった", "ruby": [["分", "わ"], ["かりやすかった", ""]], "b": "分かりやすい", "g": "leicht verständlich", "gr": "g3"},
+        {"t": "です"},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "ほめられました", "b": "ほめる", "g": "loben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Danach hat mich die Lehrerin gelobt: „Deine Stimme war laut und gut verständlich.“"
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier, Zettel", "j": 5},
+        {"t": "を"},
+        {"t": "見ないで", "r": "みないで", "ruby": [["見", "み"], ["ないで", ""]], "b": "見る", "g": "schauen", "j": 5},
+        {"t": "話して", "r": "はなして", "ruby": [["話", "はな"], ["して", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "みたい", "b": "みる", "g": "(in 〜てみる) ausprobieren", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Nächstes Mal möchte ich sprechen, ohne auf den Zettel zu schauen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のがにがて",
+      "j": 4,
+      "de": "Wörterbuchform + のがにがて: etwas nicht gut können, nicht gern tun.",
+      "ex": "{朝|あさ}{早|はや}く{起|お}きるのがにがてです。",
+      "exDe": "Frühes Aufstehen liegt mir nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "受身（〜られる）",
+      "j": 4,
+      "de": "Passiv: Die Person mit に tut etwas, das Subjekt erfährt es.",
+      "ex": "{母|はは}にしかられました。",
+      "exDe": "Ich wurde von meiner Mutter geschimpft."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜やすい",
+      "j": 4,
+      "de": "Verbstamm + やすい: leicht zu tun.",
+      "ex": "このペンは{書|か}きやすいです。",
+      "exDe": "Mit diesem Stift schreibt es sich leicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{発表|はっぴょう}の前に、「わたし」は何をしましたか。",
+      "qDe": "Was hat „ich“ vor dem Referat getan?",
+      "options": ["かがみを見ながら、何度も話してみた", "クラスの友だちに料理を作った", "先生の前で毎日話を聞いてもらった", "国へ帰って写真をとった"],
+      "answer": 0,
+      "explain": "Satz 3: eine Woche lang vor dem Spiegel geübt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "かがみを見ながら何度も話す umschreibt das Üben vor dem Spiegel.",
+          "ja": "かがみの前でれんしゅうしました。",
+          "stellen": [[2, "毎日かがみの前でれんしゅうしました"]]
+        },
+        {
+          "de": "Gekocht hat „ich“ laut Text nicht.",
+          "ja": "料理は作っていません。",
+          "stellen": [[0, "料理について発表しました"]]
+        },
+        {
+          "de": "Die Lehrkraft kommt erst nach dem Referat vor.",
+          "ja": "先生の前ではありません。",
+          "stellen": [[6, "終わった後で、先生に"]]
+        },
+        {
+          "de": "Von einer Reise in die Heimat steht nichts da.",
+          "ja": "国へは帰っていません。",
+          "stellen": [[0, "自分の国の料理"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が安心して話せるようになったのは、どうしてですか。",
+      "qDe": "Warum wurde „ich“ beim Sprechen ruhiger?",
+      "options": ["先生が大きなこえで{手伝|てつだ}ってくれたから", "紙を見ないで話すことにしたから", "写真を見た人たちがいいことばをかけてくれたから", "クラスの人がだれも見ていなかったから"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Die Klasse reagierte freundlich auf die Fotos.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Lehrkraft lobt erst am Ende.",
+          "ja": "先生は後でほめました。",
+          "stellen": [[6, "終わった後で、先生に"]]
+        },
+        {
+          "de": "Ohne Zettel zu sprechen ist erst das nächste Ziel.",
+          "ja": "それは今度の目ひょうです。",
+          "stellen": [[7, "今度は、紙を見ないで"]]
+        },
+        {
+          "de": "いいことばをかける umschreibt 「おいしそう」と言ってくれました.",
+          "ja": "みんなが「おいしそう」と言ってくれたからです。",
+          "stellen": [[4, "クラスのみんなが「おいしそう」と言ってくれました"]]
+        },
+        {
+          "de": "Die Klasse hat sehr wohl hingesehen.",
+          "ja": "みんなは写真を見ていました。",
+          "stellen": [[4, "クラスのみんな"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が今度したいことは何ですか。",
+      "qDe": "Was möchte „ich“ beim nächsten Mal?",
+      "options": ["もっと大きい写真を使うこと", "メモにたよらずに話すこと", "ちがう国の料理をしらべること", "じゅんびを一週間前に終わらせること"],
+      "answer": 1,
+      "explain": "Satz 8: ohne aufs Papier zu schauen sprechen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Über die Fotos sagt „ich“ zum nächsten Mal nichts.",
+          "ja": "写真の話ではありません。",
+          "stellen": [[4, "写真をスクリーンに大きく出す"]]
+        },
+        {
+          "de": "メモにたよらずに umschreibt 紙を見ないで.",
+          "ja": "紙を見ないで話したいです。",
+          "stellen": [[7, "紙を見ないで話してみたい"]]
+        },
+        {
+          "de": "Ein neues Thema wird nicht genannt.",
+          "ja": "ちがう料理のことは書いてありません。",
+          "stellen": [[0, "自分の国の料理"]]
+        },
+        {
+          "de": "„Eine Woche vorher“ war der Beginn des Übens.",
+          "ja": "一週間前はれんしゅうを始めた時です。",
+          "stellen": [[2, "一週間前から"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{分|わ}かりやすい」の意味はどれですか。",
+      "qDe": "Was bedeutet „分かりやすい“?",
+      "options": ["{分|わ}かるのが安い", "かんたんに{分|わ}かる", "{分|わ}かりたいと思う", "{分|わ}かるのがむずかしい"],
+      "answer": 1,
+      "explain": "Verbstamm + やすい = leicht zu …",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "やすい heißt hier nicht „billig“.",
+          "ja": "ねだんの話ではありません。",
+          "stellen": [[6, "分かりやすかった"]]
+        },
+        {
+          "de": "かんたんに分かる: leicht zu verstehen.",
+          "ja": "聞いてすぐ分かる、という意味です。",
+          "stellen": [[6, "分かりやすかった"]]
+        },
+        {
+          "de": "Ein Wunsch wäre 分かりたい.",
+          "ja": "「たい」の意味はありません。",
+          "stellen": [[6, "分かり"]]
+        },
+        {
+          "de": "Das wäre 分かりにくい.",
+          "ja": "これは「分かりにくい」です。",
+          "stellen": [[6, "分かりやすかった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

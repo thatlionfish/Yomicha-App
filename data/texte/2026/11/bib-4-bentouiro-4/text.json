@@ -1,0 +1,377 @@
+{
+  "id": "bib-4-bentouiro-4",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Farben der Lunchbox",
+  "title": [
+    {"t": "弁当", "r": "べんとう", "g": "Lunchbox", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "色", "r": "いろ", "g": "Farbe", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "得意", "r": "とくい", "g": "gut (darin)", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "弁当", "r": "べんとう", "g": "Lunchbox", "j": 3},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "g": "Zubereitung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Für mich, die ich nicht gut kochen kann, war das morgendliche Bento eine große Aufgabe."
+    },
+    {
+      "tokens": [
+        {"t": "えいよう", "g": "Nährstoffe", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えよう", "r": "かんがえよう", "ruby": [["考", "かんが"], ["えよう", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "入れれば", "r": "いれれば", "ruby": [["入", "い"], ["れれば", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "分からなかった", "r": "わからなかった", "ruby": [["分", "わ"], ["からなかった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch wenn ich an die Nährstoffe denken wollte, wusste ich nicht, was ich in welcher Menge hineintun sollte."
+    },
+    {
+      "tokens": [
+        {"t": "そんな", "g": "so ein, solch", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "「"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見", "r": "み", "b": "見る", "g": "ansehen", "j": 5},
+        {"t": "なさい", "b": "なさる", "g": "(Aufforderung)", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Da sagte meine Mutter: „Achte auf die Farben.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "赤", "r": "あか", "g": "Rot", "j": 5},
+        {"t": "、"},
+        {"t": "きいろ", "g": "Gelb", "j": 5},
+        {"t": "、"},
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "ブロッコリー", "g": "Brokkoli"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こい", "g": "kräftig (Farbe)", "j": 3},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Man gibt Rot, Gelb und dunkelfarbiges Gemüse wie Brokkoli hinein."
+    },
+    {
+      "tokens": [
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "ご飯", "r": "ごはん", "ruby": [["ご", ""], ["飯", "はん"]], "g": "Reis", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "茶色い", "r": "ちゃいろい", "ruby": [["茶色", "ちゃいろ"], ["い", ""]], "g": "braun", "j": 2},
+        {"t": "肉", "r": "にく", "g": "Fleisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "足す", "r": "たす", "ruby": [["足", "た"], ["す", ""]], "g": "hinzufügen", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es reiche, zum weißen Reis und braunen Fleisch diese drei hinzuzufügen."
+    },
+    {
+      "tokens": [
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "やって", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "と", "g": "und"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich es tatsächlich versuchte, hielt ich Tomaten, Eier und grünes Gemüse bereit, und die Vielfalt meines Essens nahm ganz von selbst zu."
+    },
+    {
+      "tokens": [
+        {"t": "こまかい", "g": "genau, fein", "j": 4},
+        {"t": "けいさん", "g": "Berechnung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しなくて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "ふた", "g": "Deckel", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けた", "r": "あけた", "ruby": [["開", "あ"], ["けた", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "時", "r": "とき", "g": "(時には = manchmal)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見た目", "r": "みため", "ruby": [["見", "み"], ["た", ""], ["目", "め"]], "g": "Aussehen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "足りない", "r": "たりない", "ruby": [["足", "た"], ["りない", ""]], "b": "足りる", "g": "genügen", "j": 4, "bg": "reichen"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づける", "r": "きづける", "ruby": [["気", "き"], ["づける", ""]], "g": "bemerken können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch ohne genaues Rechnen bemerkt man beim Öffnen des Deckels am Anblick, was fehlt."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "えいよう", "g": "Nährstoffe", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Natürlich verraten die Farben nicht alles über die Nährstoffe."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "かんたんな", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "目安", "r": "めやす", "g": "Richtwert", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ちょうど", "g": "genau", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "感じている", "r": "かんじている", "ruby": [["感", "かん"], ["じている", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Aber um es jeden Tag durchzuhalten, finde ich einen so einfachen Anhaltspunkt genau richtig."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "„für (jemanden)“.",
+      "ex": "{私|わたし}にとって、{大切|たいせつ}な{本|ほん}だ。",
+      "exDe": "Für mich ist es ein wichtiges Buch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜わけではない",
+      "j": 3,
+      "de": "„nicht, dass …“.",
+      "ex": "{毎日|まいにち}{行|い}くわけではない。",
+      "exDe": "Ich gehe nicht gerade täglich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前、{筆者|ひっしゃ}は{弁当|べんとう}作りの何に困っていたか。",
+      "qDe": "Was war früher schwierig?",
+      "options": ["{弁当箱|べんとうばこ}がすぐにこわれてしまうこと。", "母が作った物を食べてもらえないこと。", "朝、起きる時間が毎日違うこと。", "体によい食べ物と{量|りょう}を、どう決めるかということ。"],
+      "answer": 3,
+      "explain": "Satz 2: Was und wie viel?",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Eine kaputte Box kommt nicht vor.",
+          "ja": "{弁当箱|べんとうばこ}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Mutter gibt nur den Rat.",
+          "ja": "母は助言をしました。",
+          "stellen": [[2, "母から"]]
+        },
+        {
+          "de": "Aufstehzeiten kommen nicht vor.",
+          "ja": "起きる時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Was und wie viel“ mit Blick auf Nährstoffe ist umschrieben.",
+          "ja": "何をどのぐらい入れるか、{分|わ}かりませんでした。",
+          "stellen": [[1, "何をどのぐらい入れればよいのか分からなかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母がすすめた方法はどれか。",
+      "qDe": "Wozu riet die Mutter?",
+      "options": ["決まった色の食べ物を加えて、いろいろな色をそろえる。", "白いご飯の{量|りょう}を{半分|はんぶん}にする。", "店で売っている{弁当|べんとう}と同じ物を作る。", "毎日、同じおかずを入れる。"],
+      "answer": 0,
+      "explain": "Sätze 3 bis 5: auf Farben achten und drei ergänzen.",
+      "evidence": [2, 3, 4],
+      "why": [
+        {
+          "de": "„Drei Farben dazugeben“ ist umschrieben.",
+          "ja": "赤、{黄色|きいろ}、こい色を足します。",
+          "stellen": [[3, "赤、きいろ"], [4, "この三つを足す"]]
+        },
+        {
+          "de": "Weniger Reis wird nicht verlangt.",
+          "ja": "ご飯を{減|へ}らす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gekaufte Boxen kommen nicht vor.",
+          "ja": "店の{弁当|べんとう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Vielfalt nahm zu.",
+          "ja": "種類は増えました。",
+          "stellen": [[5, "種類が自然に増えた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この方法のよい点として{挙|あ}げられているのはどれか。",
+      "qDe": "Welcher Vorteil wird genannt?",
+      "options": ["料理の時間が、{半分|はんぶん}より{短|みじか}くなる。", "難しく{計算|けいさん}しなくても、不足している物が目で{分|わ}かる。", "えいようについて、何もかも正確に知ることができる。", "食べ物にかかるお金が必ず少なくなる。"],
+      "answer": 1,
+      "explain": "Satz 7: Beim Öffnen sieht man, was fehlt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Zeit wird nicht genannt.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Ohne Rechnen, per Anblick“ ist umschrieben.",
+          "ja": "見た目で、足りない物が{分|わ}かります。",
+          "stellen": [[6, "見た目で足りないものに気づける"]]
+        },
+        {
+          "de": "Genau das verneint Satz 8.",
+          "ja": "色だけで全部は{分|わ}かりません。",
+          "stellen": [[7, "すべてが分かるわけではない"]]
+        },
+        {
+          "de": "Geld kommt nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["{弁当|べんとう}は、料理が得意な人に任せるのがよい。", "色で考える方法は、不完全なのでやめるべきだ。", "完全ではなくても、続けやすい{基準|きじゅん}が役に立つ。", "えいようは、毎朝{細|こま}かく{計算|けいさん}しなければならない。"],
+      "answer": 2,
+      "explain": "Satz 9: Für den Alltag passt ein einfacher Maßstab.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Die Person kocht selbst.",
+          "ja": "{自分|じぶん}で{弁当|べんとう}を作っています。",
+          "stellen": [[5, "用意するようになり"]]
+        },
+        {
+          "de": "Trotz Grenzen bleibt die Person dabei.",
+          "ja": "この方法をよいと考えています。",
+          "stellen": [[8, "ちょうどよい"]]
+        },
+        {
+          "de": "„Einfacher Richtwert zum Durchhalten“ ist umschrieben.",
+          "ja": "続けるには、{簡単|かんたん}な目安がいいです。",
+          "stellen": [[8, "かんたんな目安がちょうどよい"]]
+        },
+        {
+          "de": "Rechnen ist gerade nicht nötig.",
+          "ja": "{細|こま}かい{計算|けいさん}は必要ありません。",
+          "stellen": [[6, "けいさんをしなくても"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

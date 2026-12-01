@@ -1,0 +1,159 @@
+{
+ "titel": "Recipes and taste",
+ "woerter": {
+  "Rezept": "recipe",
+  "und": "and",
+  "Zunge": "tongue",
+  "Essen, Gericht": "cooking, dish",
+  "(Objekt)": "(object)",
+  "sich merken": "to remember",
+  "anfangen": "to start",
+  "Zeit (damals)": "time (back then)",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "(Zugehörigkeit)": "(of)",
+  "Menge": "quantity",
+  "Gramm": "gram",
+  "Einheit": "unit",
+  "bis": "until",
+  "ordentlich": "properly",
+  "schützen": "to protect",
+  "tun, machen": "to do",
+  "Salz": "salt",
+  "Teelöffel": "teaspoon",
+  "Hälfte": "half",
+  "kochen, schmoren": "to simmer",
+  "Zeit": "time",
+  "15 Minuten": "15 minutes",
+  "Zahl": "figure",
+  "Straße": "street",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "vorgehen": "to proceed",
+  "Fehlgriff": "mistake",
+  "Sache; das, was …": "thing; the act of …",
+  "zuerst": "first",
+  "nicht; es gibt nicht": "not; there is not",
+  "Moment, Lage": "moment, situation",
+  "(Subjekt)": "(subject)",
+  "gleich": "same",
+  "Ablauf": "procedure",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "machen, kochen": "to make",
+  "auch": "also",
+  "Tag": "day",
+  "(によると = laut)": "(によると = according to)",
+  "Geschmack": "taste",
+  "ein wenig": "a little",
+  "verschieden sein": "to differ",
+  "bemerken": "to notice",
+  "Gemüse": "vegetables",
+  "Wasser(gehalt)": "water content",
+  "Jahreszeit": "season",
+  "sich unterscheiden": "to differ",
+  "Eintopf": "hot pot",
+  "Dicke": "thickness",
+  "Feuer": "fire",
+  "Art des Durchdringens": "way it passes",
+  "sich verändern": "to change",
+  "Großmutter": "grandmother",
+  "immer": "always",
+  "sehen": "to see",
+  "während (gleichzeitig)": "while",
+  "Würzmittel": "seasoning",
+  "hinzufügen": "to add",
+  "wie man hört": "they say",
+  "tat, machte": "did",
+  "klein": "small",
+  "Unterschied": "difference",
+  "anpassen": "to adjust to",
+  "für, zum Zweck": "for, in order to",
+  "(Vergangenheit)": "(past)",
+  "erstmals": "for the first time",
+  "an": "to",
+  "Führung, Hinweis": "guidance",
+  "(für mich) tun": "to do (for me)",
+  "Karte": "map",
+  "ähnlich wie": "like",
+  "Sache, Ding": "thing",
+  "es gibt, sein": "there is, to be",
+  "jedoch": "however",
+  "nur": "only",
+  "betrachten": "to gaze at",
+  "Augen": "eyes",
+  "vor; vorher": "before; in front",
+  "Weg": "road",
+  "wirklich": "truly",
+  "Zustand": "condition",
+  "bemerken können": "to be able to notice",
+  "von nun an": "from now on",
+  "Anhaltspunkt": "clue",
+  "während zugleich": "while",
+  "man selbst, eigen": "oneself, own",
+  "nachprüfen": "to check",
+  "Gewohnheit": "habit",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "How did the writer cook at first?",
+   "erklaerung": "Sentences 1 and 2: strictly by amounts and times.",
+   "gruende": [
+    "That is how the grandmother cooked.",
+    "It restates following the numbers precisely.",
+    "Nothing was changed freely at first.",
+    "On the contrary, numbers ruled."
+   ]
+  },
+  {
+   "frage": "Why can the taste differ despite the same steps?",
+   "erklaerung": "Sentence 4: ingredients and pots vary.",
+   "gruende": [
+    "No errors in recipes are mentioned.",
+    "Mood is not given as a reason.",
+    "Seasonings losing flavour is not mentioned.",
+    "It restates varying water content and pot thickness."
+   ]
+  },
+  {
+   "frage": "What does 'like a map' mean?",
+   "erklaerung": "Sentences 6 and 7: a guide, but not everything.",
+   "gruende": [
+    "It guides but cannot show conditions on the ground.",
+    "Restaurants are not meant.",
+    "The text keeps using it as a clue.",
+    "It is not about where tools go."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 8: use the numbers and taste for oneself.",
+   "gruende": [
+    "Recipes are not rejected.",
+    "The text says that is not so.",
+    "It restates the final sentence.",
+    "Age is not a condition."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "つつ: while doing.",
+   "beispiel": "We walk while enjoying the scenery."
+  },
+  "g2": {
+   "bedeutung": "ていては: if one keeps …ing.",
+   "beispiel": "If you keep resting, you will never finish."
+  }
+ },
+ "saetze": {
+  "0": "When I first learned to cook, I followed recipe quantities strictly, down to the gram.",
+  "1": "Half a teaspoon of salt, fifteen minutes of simmering: following the numbers, I rarely failed.",
+  "2": "But I noticed that even with the same steps, the taste differed slightly from day to day.",
+  "3": "The moisture in vegetables varies by season, and heat penetrates differently depending on the pot's thickness.",
+  "4": "So the reason my grandmother always tasted as she added seasoning was to adjust to those small differences.",
+  "5": "A recipe is like a map guiding you to a dish you've never made.",
+  "6": "But if you only study the map, you won't notice what the road before you is really like.",
+  "7": "From now on, while using the numbers as a guide, I also want to make a habit of checking with my own tongue."
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "titel": "Email to a hotel: a forgotten watch",
+ "woerter": {
+  "liegen gelassener Gegenstand": "lost item",
+  "über, wegen": "about",
+  "Anfrage": "enquiry",
+  "blauer Himmel (hier: Name)": "blue sky (here: a name)",
+  "Hotel": "hotel",
+  "Sie alle (höflich)": "everyone (polite)",
+  "November": "November",
+  "der zwanzigste": "the twentieth",
+  "bei Ihnen": "your place",
+  "übernachten": "to stay overnight",
+  "Yamashita (Name)": "Yamashita (name)",
+  "heißen (bescheiden)": "to be called (humble)",
+  "Zuhause": "home",
+  "heimkehren": "to return home",
+  "Zimmer": "room",
+  "Uhr": "watch",
+  "vergessen": "to forget",
+  "Sache; das, was …": "thing; the act of …",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "気がつく = bemerken": "気がつく = to notice",
+  "wahrscheinlich": "probably",
+  "Kopfkissen": "pillow",
+  "neben, Nähe": "beside",
+  "klein": "small",
+  "Tisch": "table",
+  "legen, stellen": "to put",
+  "so, wie es ist": "as it is",
+  "denken": "to think",
+  "schwarz": "black",
+  "Armband, Gurt": "strap",
+  "Rückseite": "back",
+  "lateinische Buchstaben": "Latin letters",
+  "ich": "I",
+  "Name": "name",
+  "hineingehen, eintreten": "to enter",
+  "Universität": "university",
+  "Zeit, wenn": "time, when",
+  "Vater": "father",
+  "bekommen": "to receive",
+  "wichtig, kostbar": "precious",
+  "Sache, Ding": "thing",
+  "weil": "because",
+  "sehr": "very",
+  "Sorge": "worry",
+  "tun, machen": "to do",
+  "falls": "if",
+  "gefunden werden": "to be found",
+  "Nachnahme (Empfänger zahlt)": "cash on delivery",
+  "schicken": "to send",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "Ihre Mühe": "your trouble",
+  "es gibt, sein": "there is, to be",
+  "wie": "how",
+  "auch, selbst": "even",
+  "Antwort (höflich)": "reply (polite)",
+  "dankbar, froh": "grateful",
+  "bitte": "please",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose of this email?",
+   "erklaerung": "Sentences 3 and 7: to have the watch found and sent.",
+   "gruende": [
+    "Nothing is booked; the stay is over.",
+    "No thanks are given for service.",
+    "The watch is not broken; it was left behind.",
+    "It restates the forgotten watch and the request."
+   ]
+  },
+  {
+   "frage": "Where does Yamashita think the watch is?",
+   "erklaerung": "Sentence 4: on the small table next to the pillow.",
+   "gruende": [
+    "The reception desk is not mentioned.",
+    "まくらのそばのテーブル means near the bed.",
+    "The bathroom does not appear.",
+    "Then it would not have been left in the room."
+   ]
+  },
+  {
+   "frage": "Why is the watch important to Yamashita?",
+   "erklaerung": "Sentence 6: a present from the father on starting university.",
+   "gruende": [
+    "Yamashita did not buy it.",
+    "The text does not say who put the name on it.",
+    "It restates receiving it from the father.",
+    "Work is not mentioned."
+   ]
+  },
+  {
+   "frage": "What does Yamashita want if the watch is found?",
+   "erklaerung": "Sentence 7: 着払い means paying on delivery.",
+   "gruende": [
+    "It restates sending it cash on delivery.",
+    "Yamashita asks for it to be sent, not kept.",
+    "With 着払い the sender does not pay.",
+    "No phone call is requested."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + まま: something is left in that state.",
+   "beispiel": "I fell asleep with the light left on."
+  },
+  "g2": {
+   "bedeutung": "て-form + いただけないでしょうか: a very polite request.",
+   "beispiel": "Could you possibly explain it once more?"
+  },
+  "g3": {
+   "bedeutung": "… いただけると幸いです: I would be grateful if … (formal).",
+   "beispiel": "I would be grateful for an early reply."
+  }
+ },
+ "saetze": {
+  "0": "To the staff of Aozora Hotel.",
+  "1": "My name is Yamashita, and I stayed with you on November 20th.",
+  "2": "After getting home, I realized I had left my watch in the room.",
+  "3": "I believe it's probably still on the small table by the pillow.",
+  "4": "It's a watch with a black strap, with my name in Roman letters on the back.",
+  "5": "It's precious to me, a gift from my father when I entered university, so I'm very worried.",
+  "6": "If you find it, could you possibly send it to me, shipping payable on delivery?",
+  "7": "I'm sorry for the trouble, but I'd appreciate a reply even just to say whether it's there."
+ }
+}

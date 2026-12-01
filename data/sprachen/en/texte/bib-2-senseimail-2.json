@@ -1,0 +1,105 @@
+{
+ "titel": "Email to the teacher",
+ "woerter": {
+  "Bericht": "report",
+  "(Zugehörigkeit)": "(of)",
+  "Abgabe": "how to submit",
+  "über, zu": "about",
+  "Nakamura (Name)": "Nakamura (name)",
+  "Lehrkraft": "teacher",
+  "Japanisch": "Japanese",
+  "Klasse": "class",
+  "Ali (Name)": "Ali (name)",
+  "ist": "is",
+  "nächste Woche": "next week",
+  "Montag": "Monday",
+  "(Subjekt)": "(subject)",
+  "Frist": "deadline",
+  "Frage": "question",
+  "da sein, haben": "to have",
+  "Erkältung": "cold",
+  "(Objekt)": "(object)",
+  "かぜをひく = sich erkälten": "かぜをひく = to catch a cold",
+  "drei Tage lang": "for three days",
+  "Schule": "school",
+  "fehlen": "to be absent",
+  "(leider) tun": "to end up",
+  "(Thema)": "(topic)",
+  "die Hälfte": "half",
+  "bis": "until",
+  "schreiben": "to write",
+  "noch nicht": "not yet",
+  "fertig sein": "to finish",
+  "Mittwoch": "Wednesday",
+  "warten": "to wait",
+  "bekommen (höflich)": "to receive (humble)",
+  "(Nominalisierung)": "(nominaliser)",
+  "möglich sein": "to be possible",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Zeitpunkt": "time",
+  "Entschuldigung": "excuse me",
+  "(Grußformel)": "(set phrase)",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did Ali write?",
+   "erklaerung": "Sentence 6: asking for more time.",
+   "gruende": [
+    "The content is not asked about.",
+    "To ask for an extension.",
+    "Ali is not quitting.",
+    "Class time is not asked."
+   ]
+  },
+  {
+   "frage": "Why is the report unfinished?",
+   "erklaerung": "Sentences 4 and 5: was ill.",
+   "gruende": [
+    "Not stated.",
+    "No trip home.",
+    "“Busy” refers to the teacher.",
+    "It restates being absent with a cold."
+   ]
+  },
+  {
+   "frage": "How far along is the report?",
+   "erklaerung": "Sentence 5: half.",
+   "gruende": [
+    "Sentence 5.",
+    "Not finished.",
+    "Ali has started.",
+    "Three days refers to absence."
+   ]
+  },
+  {
+   "frage": "What does しめきり mean?",
+   "erklaerung": "しめきり = deadline.",
+   "gruende": [
+    "Not the start.",
+    "Not a day off.",
+    "The last day to submit.",
+    "Not a meeting."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + について: about …",
+   "beispiel": "I'll talk about Japanese culture."
+  },
+  "g2": {
+   "bedeutung": "A very polite request.",
+   "beispiel": "Could you possibly explain it again?"
+  }
+ },
+ "saetze": {
+  "2": "I have a question about the report due next Monday.",
+  "3": "I caught a cold and missed three days of school.",
+  "4": "I've written half the report, but it isn't finished yet.",
+  "5": "Would it be possible for you to wait until Wednesday?",
+  "6": "I'm sorry to trouble you when you're busy, and thank you for your consideration."
+ }
+}

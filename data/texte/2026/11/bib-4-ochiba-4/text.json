@@ -1,0 +1,385 @@
+{
+  "id": "bib-4-ochiba-4",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Auf dem Weg voller Herbstlaub",
+  "title": [
+    {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+    {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見えない", "r": "みえない", "ruby": [["見", "み"], ["えない", ""]], "b": "見える", "g": "zu sehen sein", "j": 4, "gr": "g1"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そうじ", "g": "Putzen, Kehren", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "年配", "r": "ねんぱい", "g": "älter (Mensch)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "男性", "r": "だんせい", "g": "Mann", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Jeden Morgen fegt dort ein älterer Mann aus der Nachbarschaft."
+    },
+    {
+      "tokens": [
+        {"t": "役所", "r": "やくしょ", "g": "Amt", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たのまれた", "b": "たのむ", "g": "bitten", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es sei keine Aufgabe, um die ihn die Stadt gebeten habe; er habe von sich aus damit angefangen."
+    },
+    {
+      "tokens": [
+        {"t": "そうじ", "g": "Putzen, Kehren", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つもる", "g": "sich anhäufen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いるだろう", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Da sich am nächsten Morgen wieder Laub häuft, sagen manche vielleicht, es sei sinnlos."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "思い切って", "r": "おもいきって", "ruby": [["思", "おも"], ["い", ""], ["切", "き"], ["って", ""]], "b": "思い切る", "g": "mit einem Ruck"},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たずねて", "b": "たずねる", "g": "fragen", "j": 4},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Eines Tages fasste ich mir ein Herz und fragte nach dem Grund."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "男性", "r": "だんせい", "g": "Mann", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "すべる", "g": "ausrutschen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ないように", "r": "でないように", "ruby": [["出", "で"], ["ないように", ""]], "b": "出る", "g": "vorkommen", "j": 5},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "macht Freude", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Da erzählte mir der Mann, er wolle nicht, dass jemand auf dem Laub ausrutscht, und Bewegung mache ihm Freude."
+    },
+    {
+      "tokens": [
+        {"t": "集めた", "r": "あつめた", "ruby": [["集", "あつ"], ["めた", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "はたけ", "g": "Feld", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "肥料", "r": "ひりょう", "g": "Dünger"},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "使われる", "r": "つかわれる", "ruby": [["使", "つか"], ["われる", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Die gesammelten Blätter sollen auf einem Feld in der Nähe als Dünger dienen."
+    },
+    {
+      "tokens": [
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "残らない", "r": "のこらない", "ruby": [["残", "のこ"], ["らない", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支えている", "r": "ささえている", "ruby": [["支", "ささ"], ["えている", ""]], "b": "支える", "g": "stützen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Auch eine Arbeit ohne sofort sichtbares Ergebnis kann jemandes Alltag stützen."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "以来", "r": "いらい", "g": "seitdem", "j": 3},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通る", "r": "とおる", "ruby": [["通", "とお"], ["る", ""]], "g": "entlanggehen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "足元", "r": "あしもと", "g": "vor den Füßen", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4, "gr": "g3"},
+        {"t": "を", "g": "(Objekt)", "gr": "g3"},
+        {"t": "つける", "g": "気をつける = achtgeben", "j": 5, "gr": "g3"},
+        {"t": "だけ", "g": "nur", "gr": "g3"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g3"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "感謝", "r": "かんしゃ", "g": "Dankbarkeit", "j": 3},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Seitdem achte ich auf diesem Weg nicht nur auf meine Schritte, sondern bin auch dankbar."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ほど",
+      "j": 3,
+      "de": "ほど: so sehr, dass …",
+      "ex": "{泣|な}きたいほどうれしい。",
+      "exDe": "So froh, dass ich weinen möchte."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ても",
+      "j": 4,
+      "de": "ても: selbst wenn …",
+      "ex": "{何度|なんど}{読|よ}んでも{分|わ}からない。",
+      "exDe": "Sooft ich es lese, ich verstehe es nicht."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜だけでなく",
+      "j": 3,
+      "de": "だけでなく: nicht nur …",
+      "ex": "{彼|かれ}は{歌|うた}だけでなく、ピアノも{上手|じょうず}だ。",
+      "exDe": "Er singt nicht nur gut, er spielt auch gut Klavier."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "男性が公園をそうじしているのは、どういう仕事としてか。",
+      "qDe": "In welcher Eigenschaft fegt der Mann?",
+      "options": ["役所から給料をもらってする仕事", "近所の人が{順番|じゅんばん}でする当番", "だれにも命じられず、進んでしていること", "はたけを持つ人にたのまれた手伝い"],
+      "answer": 2,
+      "explain": "Satz 3: aus eigenem Antrieb.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das Amt hat ihn nicht beauftragt.",
+          "ja": "役所の仕事ではありません。",
+          "stellen": [[2, "役所にたのまれた仕事ではなく"]]
+        },
+        {
+          "de": "Von einem Dienstplan ist nicht die Rede.",
+          "ja": "{順番|じゅんばん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt たのまれた仕事ではなく、自分から始めた.",
+          "ja": "{自分|じぶん}から始めました。",
+          "stellen": [[2, "自分から始めた"]]
+        },
+        {
+          "de": "Das Feld bekommt nur die Blätter.",
+          "ja": "たのまれたとは書いてありません。",
+          "stellen": [[6, "はたけで肥料"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "意味がないと言う人もいるだろうとあるが、なぜそう思うのか。",
+      "qDe": "Warum könnte man es für sinnlos halten?",
+      "options": ["落ち葉は{肥料|ひりょう}にできないから", "公園を通る人がほとんどいないから", "男性が仕事をいやがっているから", "きれいにしても、一晩たつと元どおりになるから"],
+      "answer": 3,
+      "explain": "Satz 4: Am nächsten Morgen liegt wieder Laub da.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das Laub wird gerade als Dünger genutzt.",
+          "ja": "{肥料|ひりょう}になります。",
+          "stellen": [[6, "肥料として使われる"]]
+        },
+        {
+          "de": "Über die Zahl der Leute steht nichts da.",
+          "ja": "人が少ないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Er hat Freude daran.",
+          "ja": "楽しいと言っています。",
+          "stellen": [[5, "体を動かすのが楽しい"]]
+        },
+        {
+          "de": "Umschreibt 次の朝にはまた葉がつもる.",
+          "ja": "次の朝にまた葉がたまるからです。",
+          "stellen": [[3, "次の朝にはまた葉がつもる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "男性がそうじをする理由として、合っているのはどれか。",
+      "qDe": "Welcher Grund wird genannt?",
+      "options": ["転ぶ人を{防|ふせ}ぎたく、運動も楽しめるから", "葉を売って、お金をもらいたいから", "役所の人にほめてもらいたいから", "{自分|じぶん}の家の庭に葉が飛んでくるから"],
+      "answer": 0,
+      "explain": "Satz 6: Stürze verhindern und Freude an der Bewegung.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Umschreibt すべる人が出ないように und 体を動かすのが楽しい.",
+          "ja": "すべる人をなくしたいし、楽しいからです。",
+          "stellen": [[5, "落ち葉ですべる人が出ないようにしたいことと、体を動かすのが楽しい"]]
+        },
+        {
+          "de": "Von Verkauf ist nicht die Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lob wird nicht erwähnt.",
+          "ja": "ほめられたいとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Sein Garten kommt nicht vor.",
+          "ja": "庭の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が言いたいことは何か。",
+      "qDe": "Was will die Person sagen?",
+      "options": ["すぐに{結果|けっか}が出ない仕事は、やめたほうがよい", "成果が目に見えにくい働きも、人の暮らしを助けている場合がある", "公園のそうじは、役所だけがするべきだ", "秋の公園は、すべるので歩かないほうがよい"],
+      "answer": 1,
+      "explain": "Satz 8: Auch Arbeit ohne bleibende Spur stützt den Alltag anderer.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Der Text sagt das Gegenteil.",
+          "ja": "大切な仕事だと考えています。",
+          "stellen": [[8, "感謝するようになった"]]
+        },
+        {
+          "de": "Umschreibt 形が残らない仕事でも … 支えていることがある.",
+          "ja": "形がなくても、役に立つことがあります。",
+          "stellen": [[7, "形が残らない仕事でも、だれかの毎日を支えていることがある"]]
+        },
+        {
+          "de": "Eine solche Forderung fehlt.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Person geht den Weg weiter.",
+          "ja": "今もその道を通っています。",
+          "stellen": [[8, "その道を通るとき"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

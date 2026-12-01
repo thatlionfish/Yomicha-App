@@ -1,0 +1,275 @@
+{
+  "id": "bib-1-kutsu-1",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Neue Schuhe",
+  "title": [
+    {"t": "あたらしい", "g": "neu", "j": 5},
+    {"t": "くつ", "g": "Schuhe", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "と"},
+        {"t": "デパート", "g": "Kaufhaus", "j": 5},
+        {"t": "へ"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "が"},
+        {"t": "ふるく", "b": "ふるい", "g": "alt (Dinge)", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "から", "gr": "g1"},
+        {"t": "です", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil meine Schuhe alt geworden sind."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "を"},
+        {"t": "はいて", "b": "はく", "g": "(Schuhe) anziehen", "j": 5, "gr": "g2"},
+        {"t": "みました", "b": "みる", "g": "ausprobieren (〜てみる)", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かわいかった", "b": "かわいい", "g": "niedlich, hübsch", "j": 5},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "小さかった", "r": "ちいさかった", "ruby": [["小", "ちい"], ["さかった", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie waren hübsch, aber ein bisschen zu klein."
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "スニーカー", "g": "Turnschuhe"},
+        {"t": "を"},
+        {"t": "はきました", "b": "はく", "g": "(Schuhe) anziehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als Nächstes habe ich weiße Sneaker anprobiert."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "が"},
+        {"t": "ちょうど", "g": "genau", "j": 5},
+        {"t": "よくて", "b": "よい", "g": "gut", "j": 5},
+        {"t": "、"},
+        {"t": "ねだん", "g": "Preis", "j": 4},
+        {"t": "も"},
+        {"t": "やすかった", "b": "やすい", "g": "billig, günstig", "j": 5, "gr": "g3"},
+        {"t": "ので", "g": "weil", "gr": "g3"},
+        {"t": "、"},
+        {"t": "それ", "g": "das, diese", "j": 5},
+        {"t": "を"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Größe passte genau und der Preis war günstig, deshalb habe ich sie gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "あたらしい", "g": "neu", "j": 5},
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "で"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "へ"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ab morgen gehe ich mit den neuen Schuhen zur Schule."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜からです",
+      "j": 5,
+      "de": "Nennt nach einer Aussage den Grund („denn …“).",
+      "ex": "{早|はや}くねます。あしたテストがあるからです。",
+      "exDe": "Ich gehe früh ins Bett, denn morgen ist ein Test."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "て-Form + みる: etwas ausprobieren.",
+      "ex": "この{料理|りょうり}を{食|た}べてみます。",
+      "exDe": "Ich probiere dieses Gericht."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Grund + ので: „weil …, daher …“ (sachlich, höflich).",
+      "ex": "{雨|あめ}なので、うちにいます。",
+      "exDe": "Weil es regnet, bleibe ich zu Hause."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "どうしてデパートへ行きましたか。",
+      "qDe": "Warum sind die beiden ins Kaufhaus gegangen?",
+      "options": ["母のたんじょうびだから", "学校でつかうかばんがいるから", "今のくつがあたらしくないから", "白いふくがほしいから"],
+      "answer": 2,
+      "explain": "Satz 2: わたしのくつがふるくなったからです – die alten Schuhe sind nicht mehr neu.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von einem Geburtstag steht nichts da.",
+          "ja": "たんじょうびのことは書いてありません。",
+          "stellen": [[1, "くつがふるくなったから"]]
+        },
+        {
+          "de": "Eine Tasche kommt nicht vor; es geht um Schuhe.",
+          "ja": "かばんではなくて、くつです。",
+          "stellen": [[1, "くつがふるくなったから"]]
+        },
+        {
+          "de": "„Die jetzigen Schuhe sind nicht neu“ sagt dasselbe wie くつがふるくなった.",
+          "ja": "くつがふるくなったからです。",
+          "stellen": [[1, "くつがふるくなったからです"]]
+        },
+        {
+          "de": "Weiß ist die Farbe der neuen Turnschuhe, nicht ein Kleidungsstück.",
+          "ja": "白いのはくつです。ふくではありません。",
+          "stellen": [[4, "白いスニーカー"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あかいくつは、どうしてかいませんでしたか。",
+      "qDe": "Warum wurden die roten Schuhe nicht gekauft?",
+      "options": ["ねだんが高かったから", "サイズがあわなかったから", "いろがすきではなかったから", "母がだめだといったから"],
+      "answer": 1,
+      "explain": "Satz 4: すこし小さかったです – die Größe passte nicht.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Über den Preis der roten Schuhe sagt der Text nichts.",
+          "ja": "あかいくつのねだんは書いてありません。",
+          "stellen": [[3, "すこし小さかった"]]
+        },
+        {
+          "de": "すこし小さかった heißt, die Größe passte nicht.",
+          "ja": "あかいくつはすこし小さかったです。",
+          "stellen": [[3, "すこし小さかったです"]]
+        },
+        {
+          "de": "Die roten Schuhe fand „ich“ hübsch (かわいかった).",
+          "ja": "あかいくつはかわいかったです。",
+          "stellen": [[3, "かわいかったですが"]]
+        },
+        {
+          "de": "Dass die Mutter etwas verboten hat, steht nirgends.",
+          "ja": "母は何もいっていません。",
+          "stellen": [[3, "小さかったです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かったのは、どんなくつですか。",
+      "qDe": "Welche Schuhe wurden gekauft?",
+      "options": ["あかくて、かわいいくつ", "白くて、とても高いくつ", "くろくて、大きいくつ", "白くて、高くないくつ"],
+      "answer": 3,
+      "explain": "Satz 5 und 6: die weißen Turnschuhe, die günstig waren.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die roten Schuhe waren zwar niedlich, aber zu klein.",
+          "ja": "あかいくつは小さかったので、かいませんでした。",
+          "stellen": [[3, "すこし小さかった"]]
+        },
+        {
+          "de": "Nur halb richtig: weiß stimmt, aber sie waren günstig, nicht teuer.",
+          "ja": "白いくつはやすかったです。",
+          "stellen": [[5, "ねだんもやすかった"]]
+        },
+        {
+          "de": "Schwarze Schuhe kommen nicht vor.",
+          "ja": "くろいくつは出てきません。",
+          "stellen": [[4, "白いスニーカー"]]
+        },
+        {
+          "de": "Weiß (白いスニーカー) und günstig (やすかった) – „nicht teuer“ sagt dasselbe.",
+          "ja": "白くて、やすいくつをかいました。",
+          "stellen": [[4, "白いスニーカー"], [5, "ねだんもやすかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「学校」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 学校?",
+      "options": ["がくこう", "がっこう", "がっこ", "かっこう"],
+      "answer": 1,
+      "explain": "学校 liest man がっこう (Schule).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Aus がく und こう wird がっこう mit kleinem っ.",
+          "ja": "小さい「っ」をつかいます。",
+          "stellen": [[6, "学校"]]
+        },
+        {
+          "de": "学校 liest man がっこう.",
+          "ja": "「学校」は「がっこう」と読みます。",
+          "stellen": [[6, "学校"]]
+        },
+        {
+          "de": "Am Ende fehlt das lange う.",
+          "ja": "さいごに「う」があります。",
+          "stellen": [[6, "学校"]]
+        },
+        {
+          "de": "Der Anfang ist stimmhaft: が, nicht か.",
+          "ja": "はじめは「か」ではなくて「が」です。",
+          "stellen": [[6, "学校"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

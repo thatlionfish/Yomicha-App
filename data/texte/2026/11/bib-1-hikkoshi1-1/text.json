@@ -1,0 +1,258 @@
+{
+  "id": "bib-1-hikkoshi1-1",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Das neue Zimmer",
+  "title": [
+    {"t": "あたらしい", "g": "neu", "j": 5},
+    {"t": "へや", "g": "Zimmer", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "あたらしい", "g": "neu", "j": 5},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "うつりました", "b": "うつる", "g": "umziehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5, "gr": "g1"},
+        {"t": "です", "g": "ist", "gr": "g1"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きくて", "r": "おおきくて", "ruby": [["大", "おお"], ["きくて", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "あかるい", "g": "hell", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Zimmer ist klein, aber die Fenster sind groß und es ist hell."
+    },
+    {
+      "tokens": [
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vom Fenster aus sieht man die Bäume im Park."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "つくえ", "g": "Schreibtisch", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "本だな", "r": "ほんだな", "ruby": [["本", "ほん"], ["だな", ""]], "g": "Bücherregal", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おきました", "b": "おく", "g": "stellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich habe ein Bett, einen Schreibtisch und ein Bücherregal aufgestellt."
+    },
+    {
+      "tokens": [
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しんせつ", "g": "freundlich", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Person nebenan ist sehr freundlich."
+    },
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4, "gr": "g2"},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Gestern habe ich einen Kuchen bekommen."
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もって", "b": "もつ", "g": "mitbringen", "j": 5},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nächstes Mal bringe ich auch Tee mit."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜が〜",
+      "j": 5,
+      "de": "Satz + が、…: zwar …, aber …",
+      "ex": "{高|たか}いですが、いいです。",
+      "exDe": "Teuer, aber gut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜をもらう",
+      "j": 5,
+      "de": "Nomen + を + もらう: etwas bekommen.",
+      "ex": "{友|とも}だちに{本|ほん}をもらいました。",
+      "exDe": "Ich bekam ein Buch von einer Freundin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あたらしいへやはどんなへやですか。",
+      "qDe": "Wie ist das neue Zimmer?",
+      "options": ["大きくて、くらいへや", "小さくて、くらいへや", "せまいが、{光|ひかり}がよく入るへや", "まどがないへや"],
+      "answer": 2,
+      "explain": "Satz 2: klein, aber hell.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Beides falsch.",
+          "ja": "小さくてあかるいです。",
+          "stellen": [[1, "あかるい"]]
+        },
+        {
+          "de": "Hell ist es.",
+          "ja": "くらくありません。",
+          "stellen": [[1, "あかるい"]]
+        },
+        {
+          "de": "Umschreibt 小さいがあかるい.",
+          "ja": "小さくてあかるいです。",
+          "stellen": [[1, "小さいですが、まどが大きくてあかるい"]]
+        },
+        {
+          "de": "Das Fenster ist groß.",
+          "ja": "まどは大きいです。",
+          "stellen": [[1, "まどが大きくて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "まどから何が見えますか。",
+      "qDe": "Was sieht man aus dem Fenster?",
+      "options": ["こうえんにある木", "うみ", "大きいビル", "えき"],
+      "answer": 0,
+      "explain": "Satz 3: Bäume im Park.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: Bäume im Park.",
+          "ja": "こうえんの木が見えます。",
+          "stellen": [[2, "こうえんの木が見えます"]]
+        },
+        {
+          "de": "„うみ“ steht nicht im Text.",
+          "ja": "「うみ」とは書いていません。",
+          "stellen": [[2, "こうえんの木が見えます"]]
+        },
+        {
+          "de": "„大きいビル“ steht nicht im Text.",
+          "ja": "「大きいビル」とは書いていません。",
+          "stellen": [[2, "こうえんの木が見えます"]]
+        },
+        {
+          "de": "„えき“ steht nicht im Text.",
+          "ja": "「えき」とは書いていません。",
+          "stellen": [[2, "こうえんの木が見えます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はこんど何をしますか。",
+      "qDe": "Was will „ich“ nächstes Mal tun?",
+      "options": ["となりの人にケーキをもらいます", "あたらしいベッドをかいます", "こうえんでねます", "となりの人におちゃをとどけます"],
+      "answer": 3,
+      "explain": "Satz 7: Tee mitbringen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Den Kuchen gab es gestern.",
+          "ja": "ケーキはきのうです。",
+          "stellen": [[5, "ケーキをもらいました"]]
+        },
+        {
+          "de": "Gekauft wird nichts.",
+          "ja": "かう話はありません。",
+          "stellen": [[3, "ベッド"]]
+        },
+        {
+          "de": "Geschlafen wird im Park nicht.",
+          "ja": "ねる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt おちゃをもって行く.",
+          "ja": "おちゃをもって行きます。",
+          "stellen": [[6, "おちゃをもって行きます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「しんせつ」の{意味|いみ}に{近|ちか}いのはどれですか。",
+      "qDe": "Was liegt „しんせつ“ nahe?",
+      "options": ["うるさい", "やさしい", "いそがしい", "つまらない"],
+      "answer": 1,
+      "explain": "しんせつ = freundlich.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das heißt laut.",
+          "ja": "うるさいは音の話です。",
+          "stellen": [[4, "しんせつ"]]
+        },
+        {
+          "de": "しんせつ heißt freundlich, hilfsbereit.",
+          "ja": "人にやさしい、という意味です。",
+          "stellen": [[4, "しんせつ"]]
+        },
+        {
+          "de": "Das heißt beschäftigt.",
+          "ja": "いそがしいは時間の話です。",
+          "stellen": [[4, "しんせつ"]]
+        },
+        {
+          "de": "Das heißt langweilig.",
+          "ja": "おもしろくない意味です。",
+          "stellen": [[4, "しんせつ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

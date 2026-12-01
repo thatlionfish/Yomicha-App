@@ -1,0 +1,259 @@
+{
+  "id": "bib-1-yuubin-1",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Auf dem Postamt",
+  "title": [
+    {"t": "ゆうびん", "g": "Post", "j": 3},
+    {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
+    {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "、"},
+        {"t": "ゆうびん", "g": "Post", "j": 3},
+        {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "プレゼント", "g": "Geschenk", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おくる", "g": "schicken", "j": 4, "gr": "g1"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4, "gr": "g1"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Um einem Freund in meiner Heimat ein kleines Geschenk zu schicken."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "チョコレート", "g": "Schokolade"},
+        {"t": "と", "g": "und"},
+        {"t": "てがみ", "g": "Brief", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れました", "r": "いれました", "ruby": [["入", "い"], ["れました", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Hineingelegt habe ich Schokolade und einen Brief."
+    },
+    {
+      "tokens": [
+        {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "「"},
+        {"t": "いっ", "g": "(hin)gehen"},
+        {"t": "しゅうかん", "g": "(いっしゅうかん = eine Woche)", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "かかります", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Person am Schalter sagte: „Es dauert etwa eine Woche.“"
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二千円", "r": "にせんえん", "g": "2000 Yen"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よろこぶ", "g": "sich freuen", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たのしみ", "b": "たのしむ", "g": "Vorfreude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ため",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + ため: um zu …",
+      "ex": "{本|ほん}をかりるために{来|き}ました。",
+      "exDe": "Ich bin gekommen, um Bücher auszuleihen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜といい",
+      "j": 4,
+      "de": "Satz + といい: hoffentlich …",
+      "ex": "あした{晴|は}れるといいですね。",
+      "exDe": "Hoffentlich ist es morgen sonnig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "何をしに行きましたか。",
+      "qDe": "Wozu ging die Person hin?",
+      "options": ["お金をかりること", "友だちに{物|もの}をおくること", "友だちに{会|あ}うこと", "チョコレートを{買|か}うこと"],
+      "answer": 1,
+      "explain": "Satz 2: Ein Geschenk soll verschickt werden.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Geld leihen kommt nicht vor.",
+          "ja": "お金はかりません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ein Geschenk soll verschickt werden.",
+          "ja": "プレゼントをおくります。",
+          "stellen": [[1, "プレゼントをおくる"]]
+        },
+        {
+          "de": "Die Person trifft niemanden.",
+          "ja": "友だちは国にいます。",
+          "stellen": []
+        },
+        {
+          "de": "Die Schokolade wird nur beigelegt.",
+          "ja": "チョコレートは中に入れました。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "中に何を入れましたか。",
+      "qDe": "Was liegt im Paket?",
+      "options": ["本としゃしん", "お金とカード", "シャツとてがみ", "おかしとてがみ"],
+      "answer": 3,
+      "explain": "Satz 3: Schokolade und ein Brief.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Buch und Fotos kommen nicht vor.",
+          "ja": "本は入れていません。",
+          "stellen": []
+        },
+        {
+          "de": "Geld liegt nicht drin.",
+          "ja": "お金は入れていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Hemd kommt nicht vor.",
+          "ja": "シャツはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Schokolade und ein Brief.",
+          "ja": "チョコレートとてがみです。",
+          "stellen": [[2, "チョコレートとてがみ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "プレゼントはどのくらいで{着|つ}きますか。",
+      "qDe": "Wie lange dauert es?",
+      "options": ["七日ほど", "二日ほど", "一か月ほど", "今日の{夜|よる}"],
+      "answer": 0,
+      "explain": "Satz 4: etwa eine Woche.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: etwa eine Woche.",
+          "ja": "いっしゅうかんぐらいです。",
+          "stellen": [[3, "いっしゅうかんぐらい"]]
+        },
+        {
+          "de": "Zwei Tage stehen nicht da.",
+          "ja": "二日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Monat steht nicht da.",
+          "ja": "一か月ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Heute Abend ist zu früh.",
+          "ja": "今日は{着|つ}きません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「友」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 友?",
+      "options": ["ちち", "はは", "とも", "ひと"],
+      "answer": 2,
+      "explain": "友 liest man とも.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "ちち schreibt man 父.",
+          "ja": "ちちは父です。",
+          "stellen": []
+        },
+        {
+          "de": "はは schreibt man 母.",
+          "ja": "ははは母です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 友 liest man とも.",
+          "ja": "友（とも）です。",
+          "stellen": [[1, "友"]]
+        },
+        {
+          "de": "ひと schreibt man 人.",
+          "ja": "ひとは人です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

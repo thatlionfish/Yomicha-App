@@ -1,0 +1,422 @@
+{
+  "id": "bib-6-suwarisugi-6",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Zu viel Sitzen",
+  "title": [
+    {"t": "座り", "r": "すわり", "ruby": [["座", "すわ"], ["り", ""]], "b": "座る", "g": "sitzen", "j": 5},
+    {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+    {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "椅子", "r": "いす", "g": "Stuhl", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "座った", "r": "すわった", "ruby": [["座", "すわ"], ["った", ""]], "b": "座る", "g": "sitzen", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "過ごす", "r": "すごす", "ruby": [["過", "す"], ["ごす", ""]], "g": "verbringen", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "向かって", "r": "むかって", "ruby": [["向", "む"], ["かって", ""]], "b": "向かう", "g": "sitzen vor", "j": 4},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "帰宅後", "r": "きたくご", "g": "nach der Heimkehr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "動画", "r": "どうが", "g": "Video"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しむ", "r": "たのしむ", "ruby": [["楽", "たの"], ["しむ", ""]], "g": "genießen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "立ち上がる", "r": "たちあがる", "ruby": [["立", "た"], ["ち", ""], ["上", "あ"], ["がる", ""]], "g": "aufstehen", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "長時間", "r": "ちょうじかん", "g": "lange Zeit"},
+        {"t": "座り", "r": "すわり", "ruby": [["座", "すわ"], ["り", ""]], "b": "座る", "g": "sitzen", "j": 5},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "血", "r": "ち", "g": "Blut", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "さまざまな", "b": "さまざま", "g": "vielfältig", "j": 3},
+        {"t": "不調", "r": "ふちょう", "g": "Unwohlsein", "j": 1},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Langes ununterbrochenes Sitzen soll die Durchblutung verschlechtern und zu verschiedenen Beschwerden führen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "週末", "r": "しゅうまつ", "g": "Wochenende"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめて", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "運動", "r": "うんどう", "g": "Bewegung, Sport", "j": 4},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "帳消し", "r": "ちょうけし", "ruby": [["帳消", "ちょうけ"], ["し", ""]], "g": "ausgleichen, aufheben", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zu beachten ist, dass sich das nicht durch geballten Sport am Wochenende aufwiegen lässt."
+    },
+    {
+      "tokens": [
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "座る", "r": "すわる", "ruby": [["座", "すわ"], ["る", ""]], "g": "sitzen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "こまめに", "b": "こまめ", "g": "häufig, oft zwischendurch"},
+        {"t": "区切る", "r": "くぎる", "ruby": [["区切", "くぎ"], ["る", ""]], "g": "abgrenzen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "重要な", "r": "じゅうような", "ruby": [["重要", "じゅうよう"], ["な", ""]], "b": "重要", "g": "wichtig", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wichtig ist, die tägliche Sitzzeit selbst häufig zu unterbrechen."
+    },
+    {
+      "tokens": [
+        {"t": "たとえば", "g": "zum Beispiel", "j": 4},
+        {"t": "、"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "立って", "r": "たって", "ruby": [["立", "た"], ["って", ""]], "b": "立つ", "g": "aufstehen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "受ける", "r": "うける", "ruby": [["受", "う"], ["ける", ""]], "g": "bekommen", "j": 4},
+        {"t": "、"},
+        {"t": "と", "g": "und"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "高さ", "r": "たかさ", "ruby": [["高", "たか"], ["さ", ""]], "g": "Höhe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変えられる", "r": "かえられる", "ruby": [["変", "か"], ["えられる", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "デスク", "g": "Schreibtisch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "導入", "r": "どうにゅう", "g": "Einführung", "j": 1},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "立った", "r": "たった", "ruby": [["立", "た"], ["った", ""]], "b": "立つ", "g": "stehen", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "設けた", "r": "もうけた", "ruby": [["設", "もう"], ["けた", ""]], "b": "設ける", "g": "einrichten", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Firma führte höhenverstellbare Schreibtische ein und richtete einen Platz für Besprechungen im Stehen ein."
+    },
+    {
+      "tokens": [
+        {"t": "当初", "r": "とうしょ", "g": "anfangs", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "落ち着かない", "r": "おちつかない", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かない", ""]], "b": "落ち着く", "g": "unruhig sein"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "思わぬ", "r": "おもわぬ", "ruby": [["思", "おも"], ["わぬ", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "効果", "r": "こうか", "g": "Wirkung", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Anfangs hieß es, man finde keine Ruhe, doch es soll sich auch der unerwartete Effekt ergeben haben, dass Besprechungen kürzer wurden."
+    },
+    {
+      "tokens": [
+        {"t": "健康", "r": "けんこう", "g": "Gesundheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "特別な", "r": "とくべつな", "ruby": [["特別", "とくべつ"], ["な", ""]], "b": "特別", "g": "besonders", "j": 4},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "決意", "r": "けつい", "g": "Entschluss", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくて", "b": "ない", "g": "nicht haben", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "始められる", "r": "はじめられる", "ruby": [["始", "はじ"], ["められる", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Maßnahmen für die Gesundheit kann man ohne besondere Geräte oder feste Vorsätze beginnen."
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何時間", "r": "なんじかん", "g": "stundenlang"},
+        {"t": "座っている", "r": "すわっている", "ruby": [["座", "すわ"], ["っている", ""]], "b": "座る", "g": "sitzen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "取りかかりたい", "r": "とりかかりたい", "ruby": [["取", "と"], ["りかかりたい", ""]], "b": "取りかかる", "g": "anfangen"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Zuerst möchte ich damit anfangen herauszufinden, wie viele Stunden am Tag ich sitze."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけではない",
+      "j": 2,
+      "de": "„es heißt nicht, dass …“.",
+      "ex": "{嫌|きら}いなわけではない。",
+      "exDe": "Es ist nicht so, dass ich es nicht mag."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ものの",
+      "j": 2,
+      "de": "„zwar …, aber“.",
+      "ex": "{予約|よやく}したものの、{行|い}けなかった。",
+      "exDe": "Ich hatte zwar reserviert, konnte aber nicht hin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "長く座り続けることの問題として述べられているのはどれか。",
+      "qDe": "Welches Problem wird genannt?",
+      "options": ["血のめぐりが悪くなり、体の具合をくずしやすい。", "画面を見る力が弱まり、文字が読めなくなる。", "仕事の量が増えて、帰宅の時間がおそくなる。", "{椅子|いす}がこわれやすくなり、費用がかかる。"],
+      "answer": 0,
+      "explain": "Satz 3: schlechtere Durchblutung und Beschwerden.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt Durchblutung und Unwohlsein.",
+          "ja": "血の流れが悪くなるからです。",
+          "stellen": [[2, "血の流れを悪くし"]]
+        },
+        {
+          "de": "Augenprobleme werden nicht erwähnt.",
+          "ja": "目の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Arbeitsmenge ist nicht das Thema.",
+          "ja": "仕事の量の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um die Stühle geht es nicht.",
+          "ja": "{椅子|いす}がこわれる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "週末の運動について、筆者はどう述べているか。",
+      "qDe": "Was gilt für Sport am Wochenende?",
+      "options": ["週末だけ運動すれば、平日の{分|ぶん}は気にしなくてよい。", "週末の運動は、体に悪いのでやめたほうがよい。", "休みの日に多く動いても、毎日の座りすぎは打ち消せない。", "週末は、座って体を休ませることが最も大切だ。"],
+      "answer": 2,
+      "explain": "Satz 4: Er hebt das Sitzen nicht auf.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Genau das wird verneint.",
+          "ja": "それでは{帳消|ちょうけ}しになりません。",
+          "stellen": [[3, "帳消しになるわけではない"]]
+        },
+        {
+          "de": "Schädlich wird Sport nicht genannt.",
+          "ja": "運動が悪いとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Das tägliche Sitzen bleibt ein Problem.",
+          "ja": "毎日こまめに立つ必要があります。",
+          "stellen": [[4, "こまめに区切る"]]
+        },
+        {
+          "de": "Ruhen im Sitzen wird nicht empfohlen.",
+          "ja": "座る休みはすすめていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "会社の取り組みについて、「思わぬ効果」とは何か。",
+      "qDe": "Welcher unerwartete Effekt trat ein?",
+      "options": ["社員が、机を家に持ち帰るようになったこと。", "仕事に集中できないという苦情が、増えたこと。", "電話の回数が、以前より少なくなったこと。", "話し合いに使う時間が、{短縮|たんしゅく}されたこと。"],
+      "answer": 3,
+      "explain": "Satz 8: Die Besprechungen wurden kürzer.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Mitnehmen der Tische kommt nicht vor.",
+          "ja": "机を持ち帰る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Anfangs gab es Unbehagen, aber das ist nicht der Effekt.",
+          "ja": "苦情は効果ではありません。",
+          "stellen": [[7, "落ち着かないという声"]]
+        },
+        {
+          "de": "Telefonate werden dabei nicht erwähnt.",
+          "ja": "電話の回数の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt kürzere Besprechungen.",
+          "ja": "会議が短くなりました。",
+          "stellen": [[7, "会議が短くなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["{高価|こうか}な机を買わなければ、{健康|けんこう}は守れない。", "{身構|みがま}えずに、まず{自分|じぶん}の座る時間を{把握|はあく}するとよい。", "強い{意志|いし}のある人だけが、生活を変えられる。", "仕事中は、一度も座らないことを{目標|もくひょう}にするべきだ。"],
+      "answer": 1,
+      "explain": "Sätze 9 und 10: ohne großen Aufwand beginnen, zuerst die eigene Sitzzeit kennen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Besondere Geräte sind laut Text unnötig.",
+          "ja": "特別な道具はいりません。",
+          "stellen": [[8, "特別な道具や強い決意がなくても"]]
+        },
+        {
+          "de": "Das umschreibt den lockeren Einstieg über die eigene Sitzzeit.",
+          "ja": "{自分|じぶん}の座る時間を知ることから始めます。",
+          "stellen": [[9, "何時間座っているのかを知る"]]
+        },
+        {
+          "de": "Starker Wille ist gerade nicht nötig.",
+          "ja": "強い決意がなくても始められます。",
+          "stellen": [[8, "強い決意がなくても"]]
+        },
+        {
+          "de": "Gar nicht zu sitzen wird nicht verlangt.",
+          "ja": "座るなとは言っていません。",
+          "stellen": [[4, "区切る"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

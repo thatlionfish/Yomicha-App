@@ -1,0 +1,365 @@
+{
+  "id": "bib-4-fleamarket-4",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 4,
+  "titleDe": "Aushang: Stände für den Flohmarkt",
+  "title": [
+    {"t": "フリーマーケット", "g": "Flohmarkt"},
+    {"t": "出店者", "r": "しゅってんしゃ", "g": "Standbetreiber"},
+    {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "フリーマーケット", "g": "Flohmarkt"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使わなく", "r": "つかわなく", "ruby": [["使", "つか"], ["わなく", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ゆずって", "b": "ゆずる", "g": "weitergeben, überlassen", "j": 3, "gr": "g1"},
+        {"t": "みません", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wollen Sie Dinge, die Sie zu Hause nicht mehr benutzen, an Menschen weitergeben, die sie brauchen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "日にち", "r": "ひにち", "ruby": [["日", "ひ"], ["にち", ""]], "g": "Datum", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "十四日", "r": "じゅうよっか", "g": "der 14."},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "出店", "r": "しゅってん", "g": "Stand eröffnen"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お住まい", "r": "おすまい", "ruby": [["お", ""], ["住", "す"], ["まい", ""]], "g": "Wohnsitz; お住まいの方 = wer dort wohnt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五百円", "r": "ごひゃくえん", "g": "500 Yen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Einen Stand eröffnen dürfen Einwohner dieser Stadt; die Gebühr beträgt 500 Yen."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "売る", "r": "うる", "ruby": [["売", "う"], ["る", ""]], "g": "verkaufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Lebensmittel und Tiere dürfen nicht verkauft werden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "お名前", "r": "おなまえ", "ruby": [["お", ""], ["名前", "なまえ"]], "g": "Name (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "電話番号", "r": "でんわばんごう", "g": "Telefonnummer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "、"},
+        {"t": "係", "r": "かかり", "g": "zuständige Stelle", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer teilnehmen möchte, schickt bis zum 20. Februar eine E-Mail mit Name und Telefonnummer an die zuständige Stelle."
+    },
+    {
+      "tokens": [
+        {"t": "希望者", "r": "きぼうしゃ", "g": "Interessenten"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "くじ", "g": "Los", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決めます", "r": "きめます", "ruby": [["決", "き"], ["めます", ""]], "b": "決める", "g": "bestimmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei vielen Anmeldungen entscheidet das Los."
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "降った", "r": "ふった", "ruby": [["降", "ふ"], ["った", ""]], "b": "降る", "g": "fallen (Regen)", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bei Regen am Veranstaltungstag findet der Markt am folgenden Sonntag statt."
+    },
+    {
+      "tokens": [
+        {"t": "おつり", "g": "Wechselgeld", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しく", "g": "ausbreiten, unterlegen", "j": 2},
+        {"t": "シート", "g": "Unterlage", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ご自分", "r": "ごじぶん", "ruby": [["ご", ""], ["自分", "じぶん"]], "g": "selbst (höflich)"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wechselgeld und eine Unterlage bringen Sie bitte selbst mit."
+    },
+    {
+      "tokens": [
+        {"t": "みなさま", "g": "Sie alle"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみませんか",
+      "j": 4,
+      "de": "freundliche Einladung: „Wollen Sie nicht einmal …?“",
+      "ex": "いっしょに{料理|りょうり}を{作|つく}ってみませんか。",
+      "exDe": "Wollen wir nicht einmal zusammen kochen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "„im Fall, dass …“ – typisch für Mitteilungen.",
+      "ex": "{遅|おく}れる{場合|ばあい}は、{電話|でんわ}してください。",
+      "exDe": "Wenn Sie sich verspäten, rufen Sie bitte an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この集まりで店を出せるのは、どんな人か。",
+      "qDe": "Wer darf einen Stand betreiben?",
+      "options": ["駅の前で、ふだんから店を開いている人。", "毎週日曜日に、公園をよく利用する人。", "この市で暮らしていて、料金をはらう人。", "手作りの食べ物を、たくさん売りたい人。"],
+      "answer": 2,
+      "explain": "Satz 4: wer in der Stadt wohnt und die Gebühr zahlt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Eigene Läden werden nicht verlangt.",
+          "ja": "駅前の店の人とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Parkbesuche sind keine Bedingung.",
+          "ja": "公園をよく使うことは{条件|じょうけん}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „Einwohner der Stadt, Teilnahmegebühr 500 Yen“.",
+          "ja": "この市に住んでいて、お金をはらう人です。",
+          "stellen": [[3, "この市にお住まいの方"]]
+        },
+        {
+          "de": "Essen darf gerade nicht verkauft werden.",
+          "ja": "食べ物は売れません。",
+          "stellen": [[4, "食べ物と生き物は売ることができません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "参加したい人は、どうすればよいか。",
+      "qDe": "Was muss man zur Teilnahme tun?",
+      "options": ["二月二十日までに、{連絡先|れんらくさき}などをメールで知らせる。", "当日の朝、公園にいる係に参加料を{直接|ちょくせつ}わたす。", "三月十四日までに、売る物の写真を持って行く。", "二月二十日までに、電話をかけてくじを申し込む。"],
+      "answer": 0,
+      "explain": "Satz 6: bis 20. Februar Name und Telefonnummer per Mail.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das entspricht Name und Telefonnummer per Mail bis zur Frist.",
+          "ja": "期限までにメールを送ります。",
+          "stellen": [[5, "二月二十日までに"]]
+        },
+        {
+          "de": "Eine Anmeldung am selben Tag ist nicht vorgesehen.",
+          "ja": "当日に申し込むとは書いてありません。",
+          "stellen": [[5, "メールを送ってください"]]
+        },
+        {
+          "de": "Fotos werden nicht verlangt.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Angemeldet wird per Mail, nicht am Telefon; gelost wird nur bei großem Andrang.",
+          "ja": "申し込みはメールです。",
+          "stellen": [[6, "くじで決めます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この市場で売ってもよい物は、どれか。",
+      "qDe": "Was darf verkauft werden?",
+      "options": ["出店する日の朝に{自分|じぶん}で{焼|や}いたお{菓子|かし}", "水そうで大切に育てた小さな金魚", "家の台所でにぎったばかりのおにぎり", "小さくなって着られなくなった子どもの服"],
+      "answer": 3,
+      "explain": "Satz 5: keine Lebensmittel, keine Tiere.",
+      "evidence": [1, 4],
+      "why": [
+        {
+          "de": "Gebäck ist ein Lebensmittel.",
+          "ja": "お{菓子|かし}は食べ物です。",
+          "stellen": [[4, "食べ物"]]
+        },
+        {
+          "de": "Goldfische sind Lebewesen.",
+          "ja": "金魚は生き物です。",
+          "stellen": [[4, "生き物"]]
+        },
+        {
+          "de": "Reisbällchen sind Lebensmittel.",
+          "ja": "おにぎりは食べ物です。",
+          "stellen": [[4, "食べ物"]]
+        },
+        {
+          "de": "Nicht mehr benutzte Kleidung ist weder Essen noch ein Lebewesen.",
+          "ja": "使わなくなった服は売れます。",
+          "stellen": [[1, "使わなくなった物"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "お知らせの内容と合っているものはどれか。",
+      "qDe": "Was stimmt laut Aushang?",
+      "options": ["{希望者|きぼうしゃ}が多いと、早い人から{順|じゅん}に決まる。", "天気が悪ければ、一週間後に変更される。", "下にしく物は、会場で借りることができる。", "雨の場合は、駅の中に場所を{移|うつ}して行う。"],
+      "answer": 1,
+      "explain": "Satz 8: bei Regen eine Woche später.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es wird gelost, nicht nach Reihenfolge entschieden.",
+          "ja": "多いときはくじです。",
+          "stellen": [[6, "くじで決めます"]]
+        },
+        {
+          "de": "Das umschreibt „bei Regen am Sonntag der folgenden Woche“.",
+          "ja": "雨なら次の週になります。",
+          "stellen": [[7, "次の週の日曜日"]]
+        },
+        {
+          "de": "Die Plane muss man selbst mitbringen.",
+          "ja": "シートは{自分|じぶん}で用意します。",
+          "stellen": [[8, "ご自分で用意"]]
+        },
+        {
+          "de": "Verschoben wird der Tag, nicht der Ort.",
+          "ja": "場所ではなく日が変わります。",
+          "stellen": [[7, "次の週の日曜日"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

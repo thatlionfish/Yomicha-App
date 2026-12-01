@@ -1,0 +1,103 @@
+{
+ "titel": "Bersepeda ke sekolah",
+ "woerter": {
+  "Fahrrad": "sepeda",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Schule": "sekolah",
+  "an": "untuk",
+  "diesen Monat": "bulan ini",
+  "aus": "dari",
+  "gehen": "pergi",
+  "vor; vorher": "di depan; sebelum",
+  "(Thema)": "(topik)",
+  "Bus": "bus",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "einsteigen": "naik",
+  "und": "dan",
+  "15 Minuten": "15 menit",
+  "ungefähr": "sekitar",
+  "ist": "adalah",
+  "Fluss": "sungai",
+  "(Zugehörigkeit)": "(dari)",
+  "Weg": "jalan",
+  "(Objekt)": "(objek)",
+  "rennen": "berlari",
+  "sehr": "sangat",
+  "Gefühl": "perasaan",
+  "(Subjekt)": "(subjek)",
+  "gut": "enak, harum",
+  "Regen": "hujan",
+  "Tag": "hari",
+  "gefährlich": "berbahaya",
+  "weil": "karena",
+  "tun, machen": "melakukan",
+  "Helm": "helm",
+  "auch": "juga",
+  "vergessen": "lupa",
+  "Rückweg": "perjalanan pulang",
+  "ein wenig": "sedikit",
+  "anstrengend": "berat",
+  "Bewegung, Sport": "olahraga",
+  "werden": "menjadi",
+  "von nun an": "mulai sekarang",
+  "weitermachen": "melanjutkan"
+ },
+ "fragen": [
+  {
+   "frage": "Dulu naik apa?",
+   "erklaerung": "Kalimat 2: naik bus.",
+   "gruende": [
+    "Bukan kereta.",
+    "Bukan mobil.",
+    "Benar: naik bus.",
+    "Sepeda baru bulan ini."
+   ]
+  },
+  {
+   "frage": "Berapa menit dengan sepeda?",
+   "erklaerung": "Kalimat 3: sekitar 15 menit.",
+   "gruende": [
+    "Bukan lima menit.",
+    "Benar: sekitar 15 menit.",
+    "Bukan 30 menit.",
+    "Bukan satu jam."
+   ]
+  },
+  {
+   "frage": "Saat hujan bagaimana?",
+   "erklaerung": "Kalimat 5: tidak bersepeda, naik bus.",
+   "gruende": [
+    "Saat hujan naik bus.",
+    "Tidak bolos.",
+    "Berjalan tidak disebut.",
+    "Benar: tidak bersepeda, naik bus."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 川?",
+   "erklaerung": "川 dibaca かわ.",
+   "gruende": [
+    "Benar: 川 dibaca かわ.",
+    "やま ditulis 山.",
+    "そら ditulis 空.",
+    "いけ ditulis 池."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + だと: kalau …",
+   "beispiel": "Dengan kereta sepuluh menit."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + の: menjadikan klausa kata benda",
+   "beispiel": "Bernyanyi itu menyenangkan."
+  }
+ },
+ "saetze": {
+  "1": "Dulu saya naik bus.",
+  "2": "Dengan sepeda kira-kira lima belas menit.",
+  "3": "Bersepeda di jalan tepi sungai rasanya sangat menyenangkan.",
+  "4": "Hari hujan berbahaya, jadi saya naik bus."
+ }
+}

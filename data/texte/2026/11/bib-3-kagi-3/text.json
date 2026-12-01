@@ -1,0 +1,365 @@
+{
+  "id": "bib-3-kagi-3",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Der gefundene Schlüssel",
+  "title": [
+    {"t": "落とし物", "r": "おとしもの", "ruby": [["落", "お"], ["とし", ""], ["物", "もの"]], "g": "Fundsache", "j": 2},
+    {"t": "の"},
+    {"t": "かぎ", "g": "Schlüssel", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "帰り道", "r": "かえりみち", "ruby": [["帰", "かえ"], ["り", ""], ["道", "みち"]], "g": "Heimweg"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "かぎ", "g": "Schlüssel", "j": 5},
+        {"t": "を"},
+        {"t": "ひろった", "b": "ひろう", "g": "aufheben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "糸", "r": "いと", "g": "Faden, Garn", "j": 4},
+        {"t": "の"},
+        {"t": "かざり", "g": "Anhänger", "j": 3},
+        {"t": "が"},
+        {"t": "付いていて", "r": "ついていて", "ruby": [["付", "つ"], ["いていて", ""]], "b": "付く", "g": "dranhängen", "j": 3},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "が"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "basteln", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "らしい", "g": "anscheinend"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Er hatte einen Anhänger aus rotem Faden, den offenbar jemand von Hand gemacht hatte."
+    },
+    {
+      "tokens": [
+        {"t": "交番", "r": "こうばん", "g": "Polizeiwache", "j": 5},
+        {"t": "は"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Polizeiwache liegt auf der anderen Seite des Bahnhofs."
+    },
+    {
+      "tokens": [
+        {"t": "つかれていた", "b": "つく", "g": "気がつく = bemerken", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "見なかった", "r": "みなかった", "ruby": [["見", "み"], ["なかった", ""]], "b": "見る", "g": "sehen", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "しよう", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "と"},
+        {"t": "も"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "かぎ", "g": "Schlüssel", "j": 5},
+        {"t": "を"},
+        {"t": "失くした", "r": "なくした", "ruby": [["失", "な"], ["くした", ""]], "b": "失くす", "g": "verlieren"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "が"},
+        {"t": "浮かんだ", "r": "うかんだ", "ruby": [["浮", "う"], ["かんだ", ""]], "b": "浮かぶ", "g": "in den Sinn kommen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Weil ich müde war, überlegte ich, so zu tun, als hätte ich nichts gesehen, doch dann stellte ich mir das Gesicht der Person vor, die ihn verloren hatte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "交番", "r": "こうばん", "g": "Polizeiwache", "j": 5},
+        {"t": "で"},
+        {"t": "書類", "r": "しょるい", "g": "Formular", "j": 3},
+        {"t": "に"},
+        {"t": "記入", "r": "きにゅう", "g": "Ausfüllen", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "七十歳", "r": "ななじゅっさい", "say": "ななじゅっさい", "g": "70 Jahre"},
+        {"t": "くらい", "g": "etwa"},
+        {"t": "の"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "が"},
+        {"t": "はあはあ", "g": "keuchend", "say": "ハアハア"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "息", "r": "いき", "g": "息を切らす = außer Atem sein", "j": 3},
+        {"t": "を"},
+        {"t": "切らせて", "r": "きらせて", "ruby": [["切", "き"], ["らせて", ""]], "b": "切る", "g": "息を切らす = außer Atem sein", "j": 5},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineinkommen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich auf der Wache das Formular ausfüllte, kam eine etwa siebzigjährige Frau keuchend und außer Atem herein."
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "の"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "の"},
+        {"t": "かざり", "g": "Anhänger", "j": 3},
+        {"t": "を"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5, "gr": "g2"},
+        {"t": "なり", "g": "kaum …, schon", "gr": "g2"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "です"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "声", "r": "こえ", "g": "声を上げる = ausrufen", "j": 5},
+        {"t": "を"},
+        {"t": "上げた", "r": "あげた", "ruby": [["上", "あ"], ["げた", ""]], "b": "上げる", "g": "erheben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まご", "g": "Enkelkind", "j": 3},
+        {"t": "が"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "basteln", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "かざり", "g": "Anhänger", "j": 3},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "かぎ", "g": "Schlüssel", "j": 5},
+        {"t": "より"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wertvoll", "j": 5},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Anhänger sei von ihrem Enkelkind gemacht und ihr wichtiger als der Schlüssel, sagte sie."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も"},
+        {"t": "礼", "r": "れい", "g": "Dank", "j": 3},
+        {"t": "を"},
+        {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "遠回り", "r": "とおまわり", "ruby": [["遠回", "とおまわ"], ["り", ""]], "g": "Umweg", "j": 1},
+        {"t": "を"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "分", "r": "ぶん", "say": "ぶん", "g": "Ausmaß", "j": 3},
+        {"t": "の"},
+        {"t": "疲れ", "r": "つかれ", "ruby": [["疲", "つか"], ["れ", ""]], "g": "Müdigkeit", "j": 3},
+        {"t": "は"},
+        {"t": "どこか", "g": "irgendwohin", "j": 3},
+        {"t": "へ"},
+        {"t": "消えていた", "r": "きえていた", "ruby": [["消", "き"], ["えていた", ""]], "b": "消える", "g": "verschwinden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Sie bedankte sich immer wieder, und die Müdigkeit vom Umweg war wie weggeblasen."
+    },
+    {
+      "tokens": [
+        {"t": "面倒", "r": "めんどう", "g": "lästig", "j": 3},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "empfinden", "j": 2, "gr": "g3"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5, "gr": "g3"},
+        {"t": "ほど", "gr": "g3"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が"},
+        {"t": "残る", "r": "のこる", "ruby": [["残", "のこ"], ["る", ""]], "g": "bleiben", "j": 4},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "も"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Vielleicht bleibt gerade dann etwas Warmes zurück, wenn einem etwas lästig vorkam."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにする",
+      "j": 3,
+      "de": "見なかったことにする: so tun, als hätte man nichts gesehen.",
+      "ex": "{聞|き}かなかったことにする。",
+      "exDe": "Ich tue, als hätte ich nichts gehört."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なり",
+      "j": 3,
+      "de": "Wörterbuchform + なり: kaum …, da …",
+      "ex": "{顔|かお}を{見|み}るなり、{泣|な}き{出|だ}した。",
+      "exDe": "Kaum sah sie das Gesicht, weinte sie."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ほど",
+      "j": 3,
+      "de": "とき + ほど: gerade dann …",
+      "ex": "{忙|いそが}しいときほど{落|お}ち{着|つ}こう。",
+      "exDe": "Gerade in der Hektik: ruhig bleiben."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "かぎをひろったとき、「私」が迷ったのは、なぜか。",
+      "qDe": "Warum zögerte „ich“?",
+      "options": ["かぎがこわれていたから", "持ち主をもう知っていたから", "{届|とど}ける場所が遠回りで、体もくたびれていたから", "交番がしまっている時間だったから"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: müde, und die Wache liegt auf der anderen Seite.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Kaputt ist nichts.",
+          "ja": "こわれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Besitzerin war unbekannt.",
+          "ja": "だれの物か知りませんでした。",
+          "stellen": [[1, "だれかが"]]
+        },
+        {
+          "de": "Umschreibt 反対側にある und つかれていた.",
+          "ja": "交番が遠く、疲れていたからです。",
+          "stellen": [[2, "駅の反対側"], [3, "つかれていたので"]]
+        },
+        {
+          "de": "Die Wache war offen.",
+          "ja": "交番は開いていました。",
+          "stellen": [[4, "交番で書類に記入している"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「私」が交番へ行くことにしたのは、何を考えたからか。",
+      "qDe": "Was gab den Ausschlag?",
+      "options": ["こまっている持ち主のこと", "お礼のお金のこと", "警官にしかられること", "{毛糸|けいと}のかざりがほしいこと"],
+      "answer": 0,
+      "explain": "Satz 4: das Gesicht der Person, die ihn verloren hat.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt かぎを失くした人の顔が浮かんだ.",
+          "ja": "失くした人のことを考えました。",
+          "stellen": [[3, "かぎを失くした人の顔が浮かんだ"]]
+        },
+        {
+          "de": "Ein Finderlohn kommt nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Polizei tadelt nicht.",
+          "ja": "しかられる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Behalten wollte niemand.",
+          "ja": "ほしいとは思っていません。",
+          "stellen": [[1, "糸のかざり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "女性にとって、特に大切だったものは何か。",
+      "qDe": "Was war der Frau besonders wichtig?",
+      "options": ["家のかぎそのもの", "交番の書類", "{机|つくえ}の上にあった{自分|じぶん}のかばん", "家族が手作りしてくれた小さなかざり"],
+      "answer": 3,
+      "explain": "Satz 7: der Anhänger vom Enkelkind.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Der Anhänger zählt mehr.",
+          "ja": "かざりのほうが大切です。",
+          "stellen": [[6, "かぎより大切"]]
+        },
+        {
+          "de": "Das Formular ist nur Formsache.",
+          "ja": "書類は手続きです。",
+          "stellen": [[4, "書類"]]
+        },
+        {
+          "de": "Eine Tasche kommt nicht vor.",
+          "ja": "かばんは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt まごが作ってくれたかざり.",
+          "ja": "{孫|まご}が作ったかざりです。",
+          "stellen": [[6, "まごが作ってくれたかざり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["面倒なことは、なるべくしないほうがよい", "手間だと思うことが、後でうれしい気持ちにつながることがある", "落とし物は{自分|じぶん}で持ち主をさがすべきだ", "親切にしても、疲れが残るだけだ"],
+      "answer": 1,
+      "explain": "Satz 9: Gerade Lästiges hinterlässt Warmes.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Es lohnte sich.",
+          "ja": "よいことが残りました。",
+          "stellen": [[8, "あたたかいものが残る"]]
+        },
+        {
+          "de": "Umschreibt 面倒なときほどあたたかいものが残る.",
+          "ja": "面倒でも、後で{温|あたた}かい気持ちになることがあります。",
+          "stellen": [[8, "面倒だと感じたときほど、後であたたかいものが残る"]]
+        },
+        {
+          "de": "Der Weg führte zur Polizei.",
+          "ja": "交番へ{届|とど}けました。",
+          "stellen": [[4, "交番で"]]
+        },
+        {
+          "de": "Die Müdigkeit verschwand.",
+          "ja": "疲れは消えました。",
+          "stellen": [[7, "疲れはどこかへ消えていた"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

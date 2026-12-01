@@ -1,0 +1,51 @@
+{
+  "id": "bib-0-menu-0",
+  "date": "2026-11-24",
+  "topic": "essen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Die Speisekarte im Café",
+  "title": [{"t": "メニュー", "g": "Speisekarte", "j": 2}],
+  "sentences": [
+    {
+      "tokens": [{"t": "コーヒー", "g": "Kaffee", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "カフェラテ", "g": "Caffè Latte"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "ココア", "g": "Kakao"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "アイスティー", "g": "Eistee"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ケーキ", "g": "Kuchen", "j": 4}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "チーズケーキ", "g": "Käsekuchen"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "サンドイッチ", "g": "Sandwich", "j": 4}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "カレーライス", "g": "Curry mit Reis"}],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "アイスクリーム", "g": "Eiscreme", "j": 3}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

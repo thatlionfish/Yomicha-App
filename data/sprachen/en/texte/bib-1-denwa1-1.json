@@ -1,0 +1,100 @@
+{
+ "titel": "A voice message",
+ "woerter": {
+  "(るすばん電話 = Anrufbeantworter)": "(るすばん電話 = answering machine)",
+  "Anruf": "phone call",
+  "hallo (am Telefon)": "hello (on the phone)",
+  "Tanaka (Name)": "Tanaka (name)",
+  "ist": "is",
+  "morgen": "tomorrow",
+  "(Zugehörigkeit)": "(of)",
+  "Party, Feier": "party",
+  "Sache; das, was …": "thing; the act of …",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "machen": "to make",
+  "Zeit": "time",
+  "(Subjekt)": "(subject)",
+  "sechs Uhr": "six o'clock",
+  "aus": "from",
+  "sieben Uhr": "seven o'clock",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich ändern": "to change",
+  "Platz, Ort": "place",
+  "(Thema)": "(topic)",
+  "gleich": "same",
+  "Restaurant": "restaurant",
+  "Getränk": "drink",
+  "hier bei uns": "here",
+  "kaufen": "to buy",
+  "nötig sein": "to be needed",
+  "später": "later",
+  "E-Mail": "email",
+  "auch": "also",
+  "schicken": "to send",
+  "treffen": "to meet",
+  "kommen": "to come",
+  "Mensch, Person": "person",
+  "heute": "today",
+  "Abend, Nacht": "evening, night",
+  "bis": "until",
+  "erklären": "to teach",
+  "bitte": "please"
+ },
+ "fragen": [
+  {
+   "frage": "What has changed?",
+   "erklaerung": "Sentence 3: the time.",
+   "gruende": [
+    "The place is the same.",
+    "It is still tomorrow.",
+    "Food is not mentioned.",
+    "Correct: the time."
+   ]
+  },
+  {
+   "frage": "What time does the party start now?",
+   "erklaerung": "Sentence 3: from seven.",
+   "gruende": [
+    "Correct: from seven.",
+    "Six was the old time.",
+    "Not five.",
+    "Not eight."
+   ]
+  },
+  {
+   "frage": "What about drinks?",
+   "erklaerung": "Sentence 5: no need to bring any.",
+   "gruende": [
+    "Nothing needs bringing.",
+    "Correct: no need to bring any.",
+    "No call is asked.",
+    "They will be bought."
+   ]
+  },
+  {
+   "frage": "How is 田中 read?",
+   "erklaerung": "田中 is read たなか.",
+   "gruende": [
+    "やまなか is written 山中.",
+    "なかた is written 中田.",
+    "Correct: 田中 is read たなか.",
+    "たうえ is written 田上."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + から: because",
+   "beispiel": "I have no time, so I'll hurry."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + ください: please …",
+   "beispiel": "Please write your name here."
+  }
+ },
+ "saetze": {
+  "0": "Hello, this is Tanaka.",
+  "2": "The time has changed from six to seven o'clock.",
+  "4": "We'll buy the drinks, so you don't need to bring any."
+ }
+}

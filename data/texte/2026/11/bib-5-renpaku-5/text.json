@@ -1,0 +1,402 @@
+{
+  "id": "bib-5-renpaku-5",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Tägliche Zimmerreinigung nötig?",
+  "title": [
+    {"t": "連泊", "r": "れんぱく", "g": "mehrere Nächte"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "掃除", "r": "そうじ", "g": "Fegen, Reinigung", "j": 5},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+    {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何泊", "r": "なんぱく", "g": "einige Nächte"},
+        {"t": "か", "g": "oder"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "掃除", "r": "そうじ", "g": "Fegen, Reinigung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "断る", "r": "ことわる", "ruby": [["断", "ことわ"], ["る", ""]], "g": "ablehnen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "特典", "r": "とくてん", "g": "Vergünstigung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "もらえる", "g": "bekommen können"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "シーツ", "g": "Bettlaken", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "取り替えない", "r": "とりかえない", "ruby": [["取", "と"], ["り", ""], ["替", "か"], ["えない", ""]], "b": "取り替える", "g": "wechseln", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "洗剤", "r": "せんざい", "g": "Waschmittel", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使用量", "r": "しようりょう", "g": "Verbrauchsmenge"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らせる", "r": "へらせる", "ruby": [["減", "へ"], ["らせる", ""]], "g": "verringern können"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn wenn Handtücher und Laken nicht täglich gewechselt werden, spart man Wasser und Waschmittel."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "人手不足", "r": "ひとでふそく", "g": "Personalmangel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "補える", "r": "おぎなえる", "ruby": [["補", "おぎな"], ["える", ""]], "g": "ausgleichen können"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "事情", "r": "じじょう", "g": "Umstände", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Für die Unterkünfte wiederum spielt auch mit, dass sich so Personalmangel ausgleichen lässt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知った", "r": "しった", "ruby": [["知", "し"], ["った", ""]], "b": "知る", "g": "erfahren", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "損", "r": "そん", "g": "Nachteil", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "するような", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich zum ersten Mal von dieser Regelung erfuhr, hatte ich das Gefühl, etwas zu kurz zu kommen."
+    },
+    {
+      "tokens": [
+        {"t": "せっかく", "g": "wo man schon mal …", "j": 2, "gr": "g1"},
+        {"t": "代金", "r": "だいきん", "g": "Betrag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "払う", "r": "はらう", "ruby": [["払", "はら"], ["う", ""]], "g": "bezahlen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "整った", "r": "ととのった", "ruby": [["整", "ととの"], ["った", ""]], "b": "整う", "g": "gegeben sein", "j": 2},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰りたい", "r": "かえりたい", "ruby": [["帰", "かえ"], ["りたい", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn ich schon bezahle, dachte ich, möchte ich in ein hergerichtetes Zimmer zurückkehren."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "みれば", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "シーツ", "g": "Bettlaken", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "洗っ", "r": "あらっ", "ruby": [["洗", "あら"], ["っ", ""]], "b": "洗う", "g": "waschen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "試して", "r": "ためして", "ruby": [["試", "ため"], ["して", ""]], "b": "試す", "g": "ausprobieren", "j": 3},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "二泊", "r": "にはく", "g": "zwei Nächte"},
+        {"t": "三日", "r": "みっか", "g": "der 3.", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "、"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als ich es tatsächlich ausprobierte, hatte ich in den zwei Nächten keinerlei Probleme."
+    },
+    {
+      "tokens": [
+        {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かされる", "r": "うごかされる", "ruby": [["動", "うご"], ["かされる", ""]], "b": "動かす", "g": "bewegen", "j": 3},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "分", "r": "ぶん", "g": "(〜分 = um so viel)", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "落ち着いて", "r": "おちついて", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["いて", ""]], "b": "落ち着く", "g": "ruhig"},
+        {"t": "過ごせた", "r": "すごせた", "ruby": [["過", "す"], ["ごせた", ""]], "b": "過ごせる", "g": "verbringen können"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Weil ich nicht fürchten musste, dass mein Gepäck bewegt wird, war ich sogar entspannter."
+    },
+    {
+      "tokens": [
+        {"t": "受けられる", "r": "うけられる", "ruby": [["受", "う"], ["けられる", ""]], "b": "受ける", "g": "bekommen", "j": 4},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "使わなくて", "r": "つかわなくて", "ruby": [["使", "つか"], ["わなくて", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "満足", "r": "まんぞく", "g": "Zufriedenheit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "得られる", "r": "えられる", "ruby": [["得", "え"], ["られる", ""]], "b": "得る", "g": "erhalten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Man kann auch zufrieden sein, ohne jede angebotene Leistung zu nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "分", "r": "ぶん", "g": "Anteil, Menge", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選べる", "r": "えらべる", "ruby": [["選", "えら"], ["べる", ""]], "g": "wählen können"},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "双方", "r": "そうほう", "g": "beide Seiten"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "望ましい", "r": "のぞましい", "ruby": [["望", "のぞ"], ["ましい", ""]], "g": "wünschenswert", "j": 1},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist nicht ein System, in dem man nur das Nötige wählt, für Gäste wie Unterkünfte wünschenswert?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "せっかく〜のだから",
+      "j": 2,
+      "de": "„wo man doch schon extra …“.",
+      "ex": "せっかく{来|き}たのだから、ゆっくりしてください。",
+      "exDe": "Wo Sie schon extra gekommen sind, bleiben Sie doch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜分",
+      "j": 2,
+      "de": "„um so viel, entsprechend“.",
+      "ex": "{早|はや}く{起|お}きた{分|ぶん}、{時間|じかん}に{余裕|よゆう}がある。",
+      "exDe": "Weil ich früh auf bin, habe ich mehr Zeit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "掃除を断る客に{特典|とくてん}を出す宿が増えている理由として、述べられているのはどれか。",
+      "qDe": "Warum belohnen Hotels den Verzicht?",
+      "options": ["部屋を掃除しないほうが、客が長く泊まるようになるから。", "{資源|しげん}の{節約|せつやく}になるうえ、働き手の不足にも{対応|たいおう}できるから。", "新しいタオルを買う場所が、町から消えてしまったから。", "掃除を頼む客から、苦情が多く出るようになったから。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: weniger Wasser und Waschmittel, Personalmangel.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Längere Aufenthalte werden nicht genannt.",
+          "ja": "長く泊まる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Einsparungen und fehlendes Personal.",
+          "ja": "水などを{節約|せつやく}でき、人手不足も助かるからです。",
+          "stellen": [[2, "人手不足を補える"]]
+        },
+        {
+          "de": "Einkaufsprobleme kommen nicht vor.",
+          "ja": "買う場所の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beschwerden werden nicht erwähnt.",
+          "ja": "苦情の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最初に「損をするような気がした」のは、なぜか。",
+      "qDe": "Warum fühlte sich der Verfasser benachteiligt?",
+      "options": ["{特典|とくてん}の内容が、思ったよりも少なかったから。", "掃除を断ると、追加のお金を取られたから。", "家で洗濯をする回数が、増えると考えたから。", "料金を支払う以上、きれいな部屋を期待したから。"],
+      "answer": 3,
+      "explain": "Satz 5: Man zahlt ja und will ein gemachtes Zimmer.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Der Umfang des Bonus ist kein Thema.",
+          "ja": "{特典|とくてん}の量は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zusatzkosten gibt es nicht.",
+          "ja": "お金を取られた話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die eigene Wäsche ist nicht der Grund.",
+          "ja": "家の洗濯は理由ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Wer bezahlt, möchte ein ordentliches Zimmer.",
+          "ja": "お金を払うので、{整|ととの}った部屋を望んだからです。",
+          "stellen": [[4, "整った部屋に帰りたい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "実際に試して、筆者はどう感じたか。",
+      "qDe": "Wie war der Versuch?",
+      "options": ["不便はなく、むしろ気楽な{滞在|たいざい}になったと感じた。", "二日目から部屋が気になり、掃除を頼み直した。", "荷物が動かせなくなり、不自由だと感じた。", "料金が高くなったように思い、{後悔|こうかい}した。"],
+      "answer": 0,
+      "explain": "Sätze 7 und 8: kein Problem, sogar entspannter.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt: nichts fehlte, man war sogar gelassener.",
+          "ja": "困らず、落ち着いて過ごせました。",
+          "stellen": [[7, "かえって落ち着いて過ごせた"]]
+        },
+        {
+          "de": "Eine Nachbestellung kommt nicht vor.",
+          "ja": "掃除を頼んだとは書いてありません。",
+          "stellen": [[6, "困ることは何もなかった"]]
+        },
+        {
+          "de": "Es entfiel nur die Sorge, dass jemand das Gepäck verschiebt.",
+          "ja": "荷物の心配がありませんでした。",
+          "stellen": [[7, "荷物を動かされる心配がない"]]
+        },
+        {
+          "de": "Von Reue ist keine Rede.",
+          "ja": "{後悔|こうかい}していません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["代金を払った以上、サービスは残らず受けるべきだ。", "すべての宿は、毎日の掃除をやめるべきである。", "利用者が要る{分|ぶん}を選べる方法は、双方に利点がある。", "{環境|かんきょう}のためには、旅行そのものを減らすのがよい。"],
+      "answer": 2,
+      "explain": "Satz 10: Wählen nach Bedarf nützt beiden.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Der Verfasser vertritt das Gegenteil.",
+          "ja": "全部使わなくても満足できます。",
+          "stellen": [[8, "すべて使わなくても"]]
+        },
+        {
+          "de": "Eine Pflicht für alle wird nicht verlangt.",
+          "ja": "選べることが大切です。",
+          "stellen": [[9, "選べる仕組み"]]
+        },
+        {
+          "de": "Das umschreibt den Schlussgedanken.",
+          "ja": "客にも宿にもよい仕組みです。",
+          "stellen": [[9, "客と宿の双方にとって望ましい"]]
+        },
+        {
+          "de": "Weniger Reisen wird nicht gefordert.",
+          "ja": "旅行を減らせとは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

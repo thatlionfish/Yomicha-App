@@ -1,0 +1,397 @@
+{
+  "id": "bib-4-michi-4",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Ohne Karte gehen",
+  "title": [
+    {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+    {"t": "を"},
+    {"t": "見ないで", "r": "みないで", "ruby": [["見", "み"], ["ないで", ""]], "b": "見る", "g": "sehen", "j": 5},
+    {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "unbekannt", "j": 5, "bg": "kennen, wissen"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を"},
+        {"t": "訪ねる", "r": "たずねる", "ruby": [["訪", "たず"], ["ねる", ""]], "g": "besuchen", "j": 4},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "に"},
+        {"t": "頼って", "r": "たよって", "ruby": [["頼", "たよ"], ["って", ""]], "b": "頼る", "g": "sich verlassen auf", "j": 3},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "示された", "r": "しめされた", "ruby": [["示", "しめ"], ["された", ""]], "b": "示す", "g": "anzeigen", "j": 3},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を"},
+        {"t": "進めば", "r": "すすめば", "ruby": [["進", "すす"], ["めば", ""]], "b": "進む", "g": "vorangehen", "j": 4},
+        {"t": "、"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "確実に", "r": "かくじつに", "ruby": [["確実", "かくじつ"], ["に", ""]], "b": "確実", "g": "sicher", "j": 3},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Folgt man dem angezeigten Weg, kommt man sicher ans gewünschte Ziel."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "たところ = als ich …", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "nachdem", "j": 5},
+        {"t": "で"},
+        {"t": "ふり返って", "r": "ふりかえって", "ruby": [["ふり", ""], ["返", "かえ"], ["って", ""]], "b": "ふり返る", "g": "zurückblicken"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "に"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か"},
+        {"t": "ほとんど", "g": "fast (nichts)", "j": 4},
+        {"t": "覚えていない", "r": "おぼえていない", "ruby": [["覚", "おぼ"], ["えていない", ""]], "b": "覚える", "g": "sich erinnern", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Blickt man jedoch später zurück, erinnert man sich kaum, was unterwegs war."
+    },
+    {
+      "tokens": [
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "見ていた", "r": "みていた", "ruby": [["見", "み"], ["ていた", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "の"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "当然", "r": "とうぜん", "g": "selbstverständlich", "j": 3},
+        {"t": "か"},
+        {"t": "も"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich hatte ja nur auf den Bildschirm geschaut, also ist das vielleicht kein Wunder."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "の"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "に"},
+        {"t": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "を"},
+        {"t": "置いた", "r": "おいた", "ruby": [["置", "お"], ["いた", ""]], "b": "置く", "g": "abstellen", "j": 5},
+        {"t": "後", "r": "あと", "g": "nachdem", "j": 5},
+        {"t": "、"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5, "gr": "g2"},
+        {"t": "を", "gr": "g2"},
+        {"t": "開かず", "r": "ひらかず", "ruby": [["開", "ひら"], ["かず", ""]], "b": "開く", "g": "öffnen", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "くねくね", "g": "gewunden, in Schlangenlinien"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "した", "b": "する", "g": "tun; sein", "bg": "tun; sein", "j": 5},
+        {"t": "ほそい", "g": "schmal", "j": 5},
+        {"t": "さか道", "r": "さかみち", "ruby": [["さか", ""], ["道", "みち"]], "g": "ansteigender Weg"},
+        {"t": "を"},
+        {"t": "上る", "r": "のぼる", "ruby": [["上", "のぼ"], ["る", ""]], "g": "hinaufgehen", "j": 3},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が"},
+        {"t": "あり", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "先", "r": "さき", "g": "weiter vorn", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "が"},
+        {"t": "見えた", "r": "みえた", "ruby": [["見", "み"], ["えた", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich einen gewundenen schmalen Hang hinaufstieg, kam eine alte Bäckerei, und dahinter sah man das Meer."
+    },
+    {
+      "tokens": [
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に"},
+        {"t": "迷って", "r": "まよって", "ruby": [["迷", "まよ"], ["って", ""]], "b": "迷う", "g": "道に迷う = sich verlaufen", "j": 3},
+        {"t": "魚屋", "r": "さかなや", "g": "Fischladen"},
+        {"t": "の"},
+        {"t": "おじさん", "g": "älterer Herr", "j": 5},
+        {"t": "に"},
+        {"t": "たずねた", "b": "たずねる", "g": "fragen", "j": 4, "gr": "g1"},
+        {"t": "ところ", "g": "たところ = als ich …", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g3"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3, "gr": "g3"},
+        {"t": "の", "gr": "g3"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5, "gr": "g3"},
+        {"t": "しか", "gr": "g3"},
+        {"t": "行かない", "r": "いかない", "ruby": [["行", "い"], ["かない", ""]], "b": "行く", "g": "gehen, fahren", "j": 5, "gr": "g3"},
+        {"t": "神社", "r": "じんじゃ", "g": "Schrein", "j": 4},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, verraten", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als ich mich verlief und den Mann vom Fischladen fragte, verriet er mir einen Schrein, den nur Einheimische besuchen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "予定", "r": "よてい", "g": "Plan", "j": 4},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "の"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "か"},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "行けなかった", "r": "いけなかった", "ruby": [["行", "い"], ["けなかった", ""]], "b": "行ける", "g": "hingehen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Zu einigen der geplanten Orte schaffte ich es nicht."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "の"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで"},
+        {"t": "の"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+        {"t": "より"},
+        {"t": "はっきり", "g": "deutlich", "j": 4},
+        {"t": "と"},
+        {"t": "思い出せる", "r": "おもいだせる", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["せる", ""]], "g": "sich erinnern können"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem erinnere ich mich an diese Stadt deutlicher als an jedes frühere Reiseziel."
+    },
+    {
+      "tokens": [
+        {"t": "急がない", "r": "いそがない", "ruby": [["急", "いそ"], ["がない", ""]], "b": "急ぐ", "g": "es eilig haben", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "回り道", "r": "まわりみち", "ruby": [["回", "まわ"], ["り", ""], ["道", "みち"]], "g": "Umweg", "j": 2},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "を"},
+        {"t": "残して", "r": "のこして", "ruby": [["残", "のこ"], ["して", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "おきたい", "b": "おく", "g": "(vorsorglich) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "An Tagen ohne Eile möchte ich mir die Freiheit zu kleinen Umwegen bewahren."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たところ",
+      "j": 3,
+      "de": "た-Form + ところ: als ich …, (stellte sich heraus).",
+      "ex": "{店|みせ}に{電話|でんわ}したところ、{休|やす}みだった。",
+      "exDe": "Als ich im Laden anrief, hatte er Ruhetag."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずに",
+      "j": 3,
+      "de": "ない-Stamm + ずに: ohne zu …",
+      "ex": "{傘|かさ}を{持|も}たずに{出|で}た。",
+      "exDe": "Ich ging ohne Schirm hinaus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜しか〜ない",
+      "j": 4,
+      "de": "Nomen + しか + Verneinung: nur …",
+      "ex": "この{店|みせ}は{現金|げんきん}しか{使|つか}えない。",
+      "exDe": "Hier geht nur Bargeld."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「当然かもしれない」とあるが、何が当然なのか。",
+      "qDe": "Was ist „vielleicht selbstverständlich“?",
+      "options": ["地図があれば{目的地|もくてきち}に必ず着けること", "知らない町で道に迷ってしまうこと", "通った所の様子が{記憶|きおく}に残っていないこと", "旅行中にスマホの{電池|でんち}がなくなること"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: Man erinnert sich nicht an den Weg.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das ist nicht gemeint.",
+          "ja": "それは当然の内容ではありません。",
+          "stellen": [[1, "確実に着く"]]
+        },
+        {
+          "de": "Mit Karte verlief man sich nicht.",
+          "ja": "迷う話は後です。",
+          "stellen": [[6, "道に迷って"]]
+        },
+        {
+          "de": "Umschreibt 途中に何があったか覚えていない.",
+          "ja": "途中のことを覚えていないことです。",
+          "stellen": [[2, "途中に何があったかほとんど覚えていない"]]
+        },
+        {
+          "de": "Der Akku kommt nicht vor.",
+          "ja": "{電池|でんち}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "地図を開かずに歩いた日、{筆者|ひっしゃ}に何があったか。",
+      "qDe": "Was passierte ohne Karte?",
+      "options": ["店の人との会話から、あまり知られていない場所を知った", "パンの店の主人に宿まで送ってもらった", "{坂|さか}の上で、予定していた建物をすべて見た", "魚屋で魚を買って、宿で料理した"],
+      "answer": 0,
+      "explain": "Satz 7: Ein Mann im Fischladen verriet einen wenig bekannten Schrein.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Umschreibt 魚屋のおじさんがその土地の人しか行かない神社を教えた.",
+          "ja": "魚屋の人が神社を教えてくれました。",
+          "stellen": [[6, "その土地の人しか行かない神社を教えてくれた"]]
+        },
+        {
+          "de": "Niemand brachte die Person zurück.",
+          "ja": "送ってもらう話はありません。",
+          "stellen": [[5, "古いパンの店"]]
+        },
+        {
+          "de": "Nicht alle Ziele wurden erreicht.",
+          "ja": "行けない所もありました。",
+          "stellen": [[7, "行けなかった"]]
+        },
+        {
+          "de": "Gekauft oder gekocht wird nicht.",
+          "ja": "料理の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今回の旅について、{筆者|ひっしゃ}はどう感じているか。",
+      "qDe": "Wie wird die Reise bewertet?",
+      "options": ["行きたい所に行けなかったので、失敗だった", "前の旅と同じように、すぐ忘れそうだ", "道が{分|わ}からなくて、こわい思いをした", "すべての予定はこなせなかったが、心に強く残った"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: Nicht alles gesehen, aber stärker in Erinnerung.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das „trotzdem“ in Satz 9 widerspricht.",
+          "ja": "それでもよく覚えています。",
+          "stellen": [[8, "それでも"]]
+        },
+        {
+          "de": "Diesmal erinnert man sich deutlicher.",
+          "ja": "今回はよく覚えています。",
+          "stellen": [[8, "はっきりと思い出せる"]]
+        },
+        {
+          "de": "Angst kommt nicht vor.",
+          "ja": "こわい話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 行けなかった und はっきりと思い出せる.",
+          "ja": "全部は行けませんでしたが、よく覚えています。",
+          "stellen": [[7, "いくつかには行けなかった"], [8, "はっきりと思い出せる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["旅行に地図は持っていくべきではない", "時間があるときは、決まった道から外れる{余裕|よゆう}を持ちたい", "旅の予定は、{細|こま}かく決めるほど楽しくなる", "知らない町では、いつも人にたずねたほうがよい"],
+      "answer": 1,
+      "explain": "Satz 10: sich Raum für Umwege lassen.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "So weit geht der Text nicht.",
+          "ja": "急がない日の話です。",
+          "stellen": [[9, "急がない日には"]]
+        },
+        {
+          "de": "Umschreibt 急がない日には回り道をする自由を残す.",
+          "ja": "急がない日は回り道したいと言っています。",
+          "stellen": [[9, "少し回り道をする自由を残しておきたい"]]
+        },
+        {
+          "de": "Eher das Gegenteil.",
+          "ja": "予定にない道が楽しかったです。",
+          "stellen": [[7, "予定していた場所"]]
+        },
+        {
+          "de": "Fragen war nur ein Erlebnis.",
+          "ja": "たずねることがまとめではありません。",
+          "stellen": [[6, "たずねたところ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

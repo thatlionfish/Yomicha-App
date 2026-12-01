@@ -1,0 +1,324 @@
+{
+  "id": "bib-3-fuyuasa-3",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Vorfreude an Wintermorgen",
+  "title": [
+    {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "寒くて", "r": "さむくて", "ruby": [["寒", "さむ"], ["くて", ""]], "b": "寒い", "g": "kalt", "j": 5},
+        {"t": "、"},
+        {"t": "なかなか", "g": "(mit Verneinung) einfach nicht", "j": 4, "gr": "g1"},
+        {"t": "ふとん", "g": "Futon, Bettdecke", "j": 4, "gr": "g1"},
+        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "出られない", "r": "でられない", "ruby": [["出", "で"], ["られない", ""]], "b": "出る", "g": "herauskommen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An Wintermorgen ist das Zimmer kalt, und ich komme kaum aus dem Futon."
+    },
+    {
+      "tokens": [
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "止めて", "r": "とめて", "ruby": [["止", "と"], ["めて", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "寝て", "r": "ねて", "ruby": [["寝", "ね"], ["て", ""]], "b": "寝る", "g": "schlafen", "j": 5},
+        {"t": "しまい", "b": "しまう", "g": "(〜てしまう) leider tun", "j": 4},
+        {"t": "、"},
+        {"t": "急いで", "r": "いそいで", "ruby": [["急", "いそ"], ["いで", ""]], "b": "急ぐ", "g": "sich beeilen", "j": 4},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "続いていた", "r": "つづいていた", "ruby": [["続", "つづ"], ["いていた", ""]], "b": "続く", "g": "anhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich stellte den Wecker aus und schlief wieder ein, und so ging ich tagelang in Eile aus dem Haus."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "寝る", "r": "ねる", "ruby": [["寝", "ね"], ["る", ""]], "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "決まった", "r": "きまった", "ruby": [["決", "き"], ["まった", ""]], "b": "決まる", "g": "festgelegt", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つくように", "b": "つく", "g": "angehen (Gerät)", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "おく", "g": "(vorher) tun", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das eine ist, die Klimaanlage so einzustellen, dass sie morgens zu einer festen Zeit angeht."
+    },
+    {
+      "tokens": [
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das andere ist, mir etwas vorzubereiten, worauf ich mich am nächsten Morgen freue."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "gern haben", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bei mir sind das ein teurerer Kaffee als sonst und mein Lieblingsbrot."
+    },
+    {
+      "tokens": [
+        {"t": "起きれば", "r": "おきれば", "ruby": [["起", "お"], ["きれば", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "味わえる", "r": "あじわえる", "ruby": [["味", "あじ"], ["わえる", ""]], "g": "erleben können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn ich aufstehe, kann ich beides im warmen Zimmer genießen."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "起きられるように", "r": "おきられるように", "ruby": [["起", "お"], ["きられるように", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Mit diesem Gedanken konnte ich leichter aufstehen als früher."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "なかなか〜ない",
+      "j": 3,
+      "de": "„einfach nicht …“.",
+      "ex": "バスがなかなか{来|こ}ない。",
+      "exDe": "Der Bus kommt und kommt nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "etwas im Voraus erledigen.",
+      "ex": "{前|まえ}の{日|ひ}に{切符|きっぷ}を{買|か}っておく。",
+      "exDe": "Ich kaufe die Karte schon am Vortag."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}はどんなことに困っていたか。",
+      "qDe": "Was war das Problem?",
+      "options": ["寒くて起きられず、あわてて出かける日が多かった。", "エアコンがこわれて、部屋があたたまらなかった。", "目覚ましの音が聞こえない日が続いた。", "夜、寒くてなかなかねむれなかった。"],
+      "answer": 0,
+      "explain": "Sätze 1 und 2: Aufstehen fiel schwer, dann hastiges Losgehen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das verbindet Kälte, Liegenbleiben und Eile.",
+          "ja": "ふとんから出られず、急いで家を出ていました。",
+          "stellen": [[0, "出られない"], [1, "急いで家を出る"]]
+        },
+        {
+          "de": "Das Gerät ist nicht kaputt.",
+          "ja": "エアコンはこわれていません。",
+          "stellen": [[3, "エアコンがつくように"]]
+        },
+        {
+          "de": "Der Ton wurde gehört und abgestellt.",
+          "ja": "音は聞こえて、止めていました。",
+          "stellen": [[1, "音を止めて"]]
+        },
+        {
+          "de": "Es geht um den Morgen, nicht um den Schlaf in der Nacht.",
+          "ja": "夜の話ではありません。",
+          "stellen": [[0, "冬の朝"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がした二つの{準備|じゅんび}はどれか。",
+      "qDe": "Welche zwei Vorbereitungen trifft die Person?",
+      "options": ["早く寝ることと、時計を二つ置くこと。", "あつい服を着て寝ることと、朝に走ること。", "ふとんを新しくすることと、駅まで急ぐこと。", "部屋があたたまるようにすることと、朝の楽しみを用意すること。"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: Heizung einstellen und etwas Schönes bereitlegen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Früher schlafen und zweite Uhr stehen nicht da.",
+          "ja": "時計を増やす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kleidung und Laufen kommen nicht vor.",
+          "ja": "走る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Neue Decken werden nicht gekauft.",
+          "ja": "ふとんを買う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beide Vorbereitungen sind genannt.",
+          "ja": "エアコンの{準備|じゅんび}と、楽しみの{準備|じゅんび}です。",
+          "stellen": [[3, "エアコンがつくように"], [4, "楽しみを用意する"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「それ」は、何を指しているか。",
+      "qDe": "Worauf bezieht sich „das“?",
+      "options": ["朝の冷たい空気。", "前の夜に用意した、コーヒーとパン。", "新しく買ったふとん。", "時計の鳴る音。"],
+      "answer": 1,
+      "explain": "Satz 6 nennt Kaffee und Brot, Satz 7 greift sie auf.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Kalte Luft genießt die Person nicht.",
+          "ja": "部屋はあたたかいです。",
+          "stellen": [[6, "あたたかい部屋"]]
+        },
+        {
+          "de": "Gemeint ist das, was man schmecken kann.",
+          "ja": "味わう物は、コーヒーとパンです。",
+          "stellen": [[5, "コーヒーと、好きなパン"]]
+        },
+        {
+          "de": "Eine neue Decke kommt nicht vor.",
+          "ja": "ふとんの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Den Klang kann man nicht „schmecken“.",
+          "ja": "音は味わう物ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt?",
+      "options": ["コーヒーは、寝る前に飲むことにした。", "エアコンを使うのをやめて、元気になった。", "起きた後の楽しみがあると、起きるのがつらくなくなった。", "{準備|じゅんび}をしても、朝の様子は変わらなかった。"],
+      "answer": 2,
+      "explain": "Satz 8: Mit der Vorfreude fällt das Aufstehen leichter.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Der Kaffee ist für den Morgen.",
+          "ja": "コーヒーは朝の楽しみです。",
+          "stellen": [[4, "次の朝の楽しみ"]]
+        },
+        {
+          "de": "Das Gerät wird gerade benutzt.",
+          "ja": "エアコンを使っています。",
+          "stellen": [[3, "エアコンがつくように"]]
+        },
+        {
+          "de": "„Leichter aufstehen“ ist umschrieben.",
+          "ja": "前より楽に起きられるようになりました。",
+          "stellen": [[7, "楽に起きられるようになった"]]
+        },
+        {
+          "de": "Es hat sich etwas verändert.",
+          "ja": "朝は前より楽になりました。",
+          "stellen": [[7, "前より楽に"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

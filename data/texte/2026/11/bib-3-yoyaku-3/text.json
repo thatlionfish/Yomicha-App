@@ -1,0 +1,338 @@
+{
+  "id": "bib-3-yoyaku-3",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "E-Mail: Kursbuchung verschieben",
+  "title": [
+    {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "変えたい", "r": "かえたい", "ruby": [["変", "か"], ["えたい", ""]], "b": "変える", "g": "ändern", "j": 4},
+    {"t": "のです", "g": "es ist nämlich so, dass …"},
+    {"t": "が", "g": "(Subjekt)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ひまわり", "g": "Himawari (Name)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "教室", "r": "きょうしつ", "g": "Klassenzimmer", "j": 5},
+        {"t": "　"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みなさま", "g": "Sie alle"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "「"},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "g": "bilden, gründen", "j": 1},
+        {"t": "」"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "ナディア", "g": "Nadia (Name)"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "申します", "r": "もうします", "ruby": [["申", "もう"], ["します", ""]], "b": "申す", "g": "heißen (bescheiden)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Mein Name ist Nadia, ich habe für „Brotbacken zu Hause“ am 5. Dezember reserviert."
+    },
+    {
+      "tokens": [
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入り", "r": "はいり", "ruby": [["入", "はい"], ["り", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "できなく", "b": "できる", "g": "können", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しまいました", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mir ist plötzlich Arbeit dazwischengekommen, sodass ich an dem Tag nicht teilnehmen kann."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "変えて", "r": "かえて", "ruby": [["変", "か"], ["えて", ""]], "b": "変える", "g": "ändern", "j": 4, "gr": "g1"},
+        {"t": "いただけない", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g1"},
+        {"t": "でしょう", "b": "です", "g": "ist", "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wäre es möglich, auf einen anderen Termin mit demselben Inhalt zu wechseln?"
+    },
+    {
+      "tokens": [
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "か"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "たら", "b": "た"},
+        {"t": "、"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "都合", "r": "つごう", "g": "Umstände, Zeitplan", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つきます", "b": "つく", "g": "(都合がつく = es passt)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Samstag- oder Sonntagnachmittag passt es mir jederzeit."
+    },
+    {
+      "tokens": [
+        {"t": "もし", "g": "falls", "j": 4},
+        {"t": "空いている", "r": "あいている", "ruby": [["空", "あ"], ["いている", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "取り消し", "r": "とりけし", "ruby": [["取", "と"], ["り", ""], ["消", "け"], ["し", ""]], "g": "Stornierung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Falls kein Termin frei ist, bitte ich für dieses Mal um Stornierung."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3, "gr": "g3"},
+        {"t": "、"},
+        {"t": "先", "r": "さき", "g": "(先に = vorab)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "払った", "r": "はらった", "ruby": [["払", "はら"], ["った", ""]], "b": "払う", "g": "bezahlen", "j": 4},
+        {"t": "参加費", "r": "さんかひ", "g": "Teilnahmegebühr"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "助かります", "r": "たすかります", "ruby": [["助", "たす"], ["かります", ""]], "b": "助かる", "g": "hilfreich sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Hilfreich wäre dann auch die Information, was mit der bereits bezahlten Teilnahmegebühr geschieht."
+    },
+    {
+      "tokens": [
+        {"t": "ご迷惑", "r": "ごめいわく", "ruby": [["ご", ""], ["迷惑", "めいわく"]], "g": "Unannehmlichkeit (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ich freue mich auf Ihre Antwort."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ていただけないでしょうか",
+      "j": 3,
+      "de": "Höflich: „könnten Sie bitte …?“",
+      "ex": "もう{一度|いちど}{説明|せつめい}していただけないでしょうか。",
+      "exDe": "Könnten Sie es bitte noch einmal erklären?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と申します",
+      "j": 3,
+      "de": "Bescheiden: „ich heiße …“.",
+      "ex": "{田中|たなか}と{申|もう}します。",
+      "exDe": "Mein Name ist Tanaka."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜際",
+      "j": 2,
+      "de": "„in dem Fall, dabei“.",
+      "ex": "お{帰|かえ}りの{際|さい}は、ご{注意|ちゅうい}ください。",
+      "exDe": "Bitte seien Sie beim Heimgehen vorsichtig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ナディアさんがこのメールを書いた理由は何か。",
+      "qDe": "Warum schreibt Nadia?",
+      "options": ["仕事のために、予約した日に行けなくなったから。", "教室の料理の内容を、くわしく知りたいから。", "参加費を払う方法を、確かめたいから。", "友だちもいっしょに参加させたいから。"],
+      "answer": 0,
+      "explain": "Satz 3: ein dringender Arbeitstermin.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 3.",
+          "ja": "急な仕事が入ったからです。",
+          "stellen": [[2, "急な仕事が入り"]]
+        },
+        {
+          "de": "Nach dem Inhalt wird nicht gefragt.",
+          "ja": "内容を聞くメールではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bezahlt ist schon.",
+          "ja": "お金はもう払っています。",
+          "stellen": [[6, "先に払った"]]
+        },
+        {
+          "de": "Von Freunden ist keine Rede.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ナディアさんが一番{希望|きぼう}していることは何か。",
+      "qDe": "Was wünscht Nadia vor allem?",
+      "options": ["今回の予約を、すぐに取り消すこと。", "違う種類の料理の教室に変えること。", "平日の夜に、教室を開いてもらうこと。", "同じ料理を習える、ほかの日に{移|うつ}ること。"],
+      "answer": 3,
+      "explain": "Satz 4: Verschieben auf einen anderen Termin.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Stornieren ist nur der Notfall.",
+          "ja": "取り消しは日がない場合です。",
+          "stellen": [[5, "ない場合は"]]
+        },
+        {
+          "de": "Der Inhalt soll gleich bleiben.",
+          "ja": "同じ内容を{希望|きぼう}しています。",
+          "stellen": [[3, "同じ内容"]]
+        },
+        {
+          "de": "Sie nennt Wochenendnachmittage.",
+          "ja": "土日の午後がいいと書いています。",
+          "stellen": [[4, "土曜日か日曜日"]]
+        },
+        {
+          "de": "Das umschreibt Satz 4.",
+          "ja": "別の日に変えたいのです。",
+          "stellen": [[3, "別の日に変えて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "都合のよい日がなかった場合、どうしてほしいと書いているか。",
+      "qDe": "Was soll geschehen, wenn kein Termin passt?",
+      "options": ["次の年の同じ日に、予約を回してほしい。", "代わりに、料理の本を送ってほしい。", "予約をやめて、はらったお金の{扱|あつか}いを知らせてほしい。", "電話で、もう一度相談させてほしい。"],
+      "answer": 2,
+      "explain": "Sätze 6 und 7: stornieren und über die Gebühr informieren.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "来年の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Ersatz wird nicht verlangt.",
+          "ja": "本の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das verbindet Storno und Frage zur Gebühr.",
+          "ja": "取り消して、参加費について教えてほしいのです。",
+          "stellen": [[5, "取り消し"], [6, "参加費がどうなるのか"]]
+        },
+        {
+          "de": "Sie wartet auf eine Antwort, ein Anruf wird nicht erwähnt.",
+          "ja": "電話するとは書いていません。",
+          "stellen": [[8, "お返事"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容と合っているものはどれか。",
+      "qDe": "Was passt zur E-Mail?",
+      "options": ["ナディアさんは、十二月五日に参加する予定だ。", "ナディアさんは、料金をもう支払っている。", "ナディアさんは、午前中なら都合がよい。", "ナディアさんは、返事はいらないと考えている。"],
+      "answer": 1,
+      "explain": "Satz 7: Die Gebühr ist bereits bezahlt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Sie kann gerade nicht teilnehmen.",
+          "ja": "その日は行けません。",
+          "stellen": [[2, "参加できなくなって"]]
+        },
+        {
+          "de": "Satz 7: „die vorab bezahlte Gebühr“.",
+          "ja": "参加費は先に払ってあります。",
+          "stellen": [[6, "先に払った参加費"]]
+        },
+        {
+          "de": "Sie nennt den Nachmittag.",
+          "ja": "午後と書いています。",
+          "stellen": [[4, "午後でしたら"]]
+        },
+        {
+          "de": "Sie bittet um Antwort.",
+          "ja": "返事を待っています。",
+          "stellen": [[8, "お返事をお待ちして"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

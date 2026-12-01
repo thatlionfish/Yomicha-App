@@ -1,0 +1,467 @@
+{
+  "id": "bib-6-kankouchi-6",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Wenn der eigene Ort zum Reiseziel wird",
+  "title": [
+    {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+    {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "観光地", "r": "かんこうち", "g": "Touristenort"},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "なる", "g": "werden", "j": 5},
+    {"t": "とき", "g": "Zeit, wenn", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "静かだった", "r": "しずかだった", "ruby": [["静", "しず"], ["かだった", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "紹介", "r": "しょうかい", "g": "Vorstellung", "j": 4},
+        {"t": "され", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "一夜", "r": "いちや", "g": "eine Nacht"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "観光客", "r": "かんこうきゃく", "g": "Touristen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "集まる", "r": "あつまる", "ruby": [["集", "あつ"], ["まる", ""]], "g": "sich versammeln", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Es kommt vor, dass ein stiller Ort in Fernsehen oder Internet vorgestellt und über Nacht zum Touristenziel wird."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "にぎわい", "b": "にぎわう", "g": "belebt sein", "j": 1},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増える", "r": "ふえる", "ruby": [["増", "ふ"], ["える", ""]], "g": "zunehmen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "喜ばしい", "r": "よろこばしい", "ruby": [["喜", "よろこ"], ["ばしい", ""]], "g": "erfreulich"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "ちがい", "g": "(にちがいない = sicher)", "j": 3, "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dass die Läden florieren und es mehr Arbeit gibt, ist für die Region sicher eine erfreuliche Veränderung."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "混んで", "r": "こんで", "ruby": [["混", "こ"], ["んで", ""]], "b": "混む", "g": "voll sein"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "通学", "r": "つうがく", "g": "Schulweg", "j": 3},
+        {"t": "しにくく", "b": "する", "g": "tun, machen"},
+        {"t": "なっ", "b": "なる", "g": "werden", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とられ", "b": "とる", "g": "fotografiert werden", "j": 5},
+        {"t": "たり"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "困りごと", "r": "こまりごと", "ruby": [["困", "こま"], ["りごと", ""]], "g": "Ärgernis"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ている", "r": "でている", "ruby": [["出", "で"], ["ている", ""]], "b": "出る", "g": "nach vorn kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "訴える", "r": "うったえる", "ruby": [["訴", "うった"], ["える", ""]], "g": "klagen", "j": 3},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zugleich klagen Anwohner über Probleme im Alltag: Kinder kommen auf vollen Straßen schwer zur Schule, oder man wird bis ins Haus hinein fotografiert."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "起こる", "r": "おこる", "ruby": [["起", "お"], ["こる", ""]], "g": "auftreten", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "制限", "r": "せいげん", "g": "Begrenzung", "j": 3},
+        {"t": "すべきだ", "g": "(すべきだ = man sollte)", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "制限", "r": "せいげん", "g": "Begrenzung", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "経済", "r": "けいざい", "g": "Wirtschaft", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "成り立たない", "r": "なりたたない", "ruby": [["成", "な"], ["り", ""], ["立", "た"], ["たない", ""]], "b": "成り立つ", "g": "nicht bestehen können", "j": 1, "bg": "zustande kommen, bestehen"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "対立", "r": "たいりつ", "g": "Gegensatz", "j": 2},
+        {"t": "しやすい", "g": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "だ"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "考えるべきな", "r": "かんがえるべきな", "ruby": [["考", "かんが"], ["えるべきな", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "数", "r": "かず", "say": "かず", "g": "Anzahl", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多さ", "r": "おおさ", "ruby": [["多", "おお"], ["さ", ""]], "g": "Menge"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Aber ist die Anzahl wirklich das Einzige, was man bedenken sollte?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "時間帯", "r": "じかんたい", "g": "Zeitfenster"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "話し合って", "r": "はなしあって", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["って", ""]], "b": "話し合う", "g": "sich beraten", "j": 3},
+        {"t": "決め", "r": "きめ", "ruby": [["決", "き"], ["め", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "、"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "配る", "r": "くばる", "ruby": [["配", "くば"], ["る", ""]], "g": "verteilen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In einem Ort legten die Anwohner gemeinsam fest, welche Straßen zu welchen Zeiten begangen werden dürfen, und verteilten das als Karte am Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "減らない", "r": "へらない", "ruby": [["減", "へ"], ["らない", ""]], "b": "減る", "g": "abnehmen", "j": 3, "gr": "g2"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "苦情", "r": "くじょう", "g": "Beschwerde", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見えて", "r": "みえて", "ruby": [["見", "み"], ["えて", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "weniger", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Daraufhin sollen die Beschwerden sichtbar weniger geworden sein, ohne dass weniger Besucher kamen."
+    },
+    {
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "旅行者", "r": "りょこうしゃ", "g": "Reisende"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "迷惑", "r": "めいわく", "g": "Unannehmlichkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけたかった", "b": "かける", "g": "(迷惑をかける = belästigen)", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "迷惑", "r": "めいわく", "g": "Unannehmlichkeit", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らなかった", "r": "しらなかった", "ruby": [["知", "し"], ["らなかった", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die meisten Reisenden wollten nicht stören, sie wussten nur nicht, was stört."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "観光", "r": "かんこう", "g": "Tourismus", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "迎える", "r": "むかえる", "ruby": [["迎", "むか"], ["える", ""]], "g": "empfangen", "j": 4},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分かりやすく", "r": "わかりやすく", "ruby": [["分", "わ"], ["かりやすく", ""]], "b": "分かりやすい", "g": "verständlich"},
+        {"t": "伝え", "r": "つたえ", "ruby": [["伝", "つた"], ["え", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "、"},
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大事に", "r": "だいじに", "ruby": [["大事", "だいじ"], ["に", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
+        {"t": "が", "g": "(Subjekt)", "gr": "g3"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Damit Tourismus lange währt, braucht es ein Verhältnis, in dem die Gastgeber ihre Wünsche verständlich äußern und die Besucher sie achten."
+    },
+    {
+      "tokens": [
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "不満", "r": "ふまん", "g": "Unzufriedenheit, Klage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "抱えた", "r": "かかえた", "ruby": [["抱", "かか"], ["えた", ""]], "b": "抱える", "g": "mit sich tragen", "j": 3},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "来たい", "r": "きたい", "ruby": [["来", "き"], ["たい", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思わせる", "r": "おもわせる", "ruby": [["思", "おも"], ["わせる", ""]], "b": "思う", "g": "denken lassen", "j": 4},
+        {"t": "温かさ", "r": "あたたかさ", "ruby": [["温", "あたた"], ["かさ", ""]], "g": "Wärme"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "育たないだろう", "r": "そだたないだろう", "ruby": [["育", "そだ"], ["たないだろう", ""]], "b": "育つ", "g": "wachsen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "In einem Ort, dessen Bewohner unzufrieden bleiben, wird wohl keine Wärme wachsen, die zum Wiederkommen einlädt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にちがいない",
+      "j": 2,
+      "de": "„ganz sicher, zweifellos“.",
+      "ex": "あの{明|あか}かりは{駅|えき}にちがいない。",
+      "exDe": "Das Licht dort ist sicher der Bahnhof."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないまま",
+      "j": 2,
+      "de": "„ohne dass … (der Zustand bleibt)“.",
+      "ex": "{理由|りゆう}を{聞|き}かないまま、{帰|かえ}ってしまった。",
+      "exDe": "Ich bin gegangen, ohne nach dem Grund gefragt zu haben."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜が欠かせない",
+      "j": 2,
+      "de": "„… ist unverzichtbar“.",
+      "ex": "この{料理|りょうり}には、しょうゆが{欠|か}かせない。",
+      "exDe": "Bei diesem Gericht ist Sojasoße unverzichtbar."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "観光客が増えたことについて、住民が{訴|うった}えているのはどのような問題か。",
+      "qDe": "Worüber klagen Anwohner?",
+      "options": ["店で働く人が足りず、給料が下がっていること。", "ふだんの生活が、訪れる人によって乱されていること。", "テレビで、町の悪い点ばかりが紹介されていること。", "駅で配る地図の数が、足りなくなっていること。"],
+      "answer": 1,
+      "explain": "Satz 3: Der Alltag leidet unter den Besuchern.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Mehr Arbeit wird als Vorteil genannt; von Löhnen ist keine Rede.",
+          "ja": "給料の話はありません。",
+          "stellen": [[1, "仕事が増える"]]
+        },
+        {
+          "de": "Das fasst die Beispiele Schulweg und Fotos zusammen.",
+          "ja": "毎日の暮らしに困ることが出ています。",
+          "stellen": [[2, "暮らしに困りごとが出ている"]]
+        },
+        {
+          "de": "Der Inhalt der Berichte wird nicht kritisiert.",
+          "ja": "紹介の内容は問題にされていません。",
+          "stellen": [[0, "紹介され"]]
+        },
+        {
+          "de": "Die Karten sind eine Lösung, kein Mangel.",
+          "ja": "地図は解決の方法です。",
+          "stellen": [[5, "地図にして駅で配る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある町が行ったことはどれか。",
+      "qDe": "Was hat ein Ort unternommen?",
+      "options": ["歩ける{範囲|はんい}と時刻を住民の相談で定め、旅行者に知らせた。", "町に入ることができる人の数に、上限を設けた。", "町の中で写真をとることを、すべて禁止した。", "観光客から入場料を集め、住民に{分|わ}けた。"],
+      "answer": 0,
+      "explain": "Satz 6: Wege und Zeiten gemeinsam festlegen und als Karte verteilen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 6.",
+          "ja": "通りと時間を決めて、地図で伝えました。",
+          "stellen": [[5, "住民が話し合って決め"]]
+        },
+        {
+          "de": "Die Besucherzahl wurde nicht begrenzt.",
+          "ja": "人の数は制限していません。",
+          "stellen": [[6, "訪れる人は減らないまま"]]
+        },
+        {
+          "de": "Ein Fotoverbot wird nicht genannt.",
+          "ja": "写真の禁止は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Gebühren kommen nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "苦情が少なくなった理由として、筆者はどのように考えているか。",
+      "qDe": "Warum gingen die Beschwerden laut Verfasser zurück?",
+      "options": ["町を訪れる人の数が、大きく減ったから。", "住民が、観光客の行動にすっかり慣れたから。", "守ってほしいことが、旅行者に伝わるようになったから。", "{迷惑|めいわく}をかける客を、町から帰らせたから。"],
+      "answer": 2,
+      "explain": "Satz 8: Die Reisenden wussten vorher nicht, was stört.",
+      "evidence": [5, 6, 7],
+      "why": [
+        {
+          "de": "Die Zahl blieb gleich.",
+          "ja": "人は減っていません。",
+          "stellen": [[6, "減らないまま"]]
+        },
+        {
+          "de": "Gewöhnung wird nicht erwähnt.",
+          "ja": "慣れたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wer weiß, was stört, kann sich daran halten.",
+          "ja": "何をすると困るのかが伝わったからです。",
+          "stellen": [[7, "知らなかったのである"]]
+        },
+        {
+          "de": "Niemand wurde fortgeschickt.",
+          "ja": "帰らせた話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["観光客の数は、できる限りきびしく制限するべきだ。", "経済のためには、住民は多少の不便をがまんすべきだ。", "観光地になる前の静かな町に、戻すのが一番よい。", "観光には、住む人と来る人が互いに{配慮|はいりょ}できるつながりが必要だ。"],
+      "answer": 3,
+      "explain": "Satz 9: gegenseitiges Verständnis ist die Grundlage.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 5 stellt gerade die reine Zahlenfrage in Zweifel.",
+          "ja": "数だけの問題ではありません。",
+          "stellen": [[4, "数の多さだけだろうか"]]
+        },
+        {
+          "de": "Satz 10: Mit unzufriedenen Anwohnern gelingt es nicht.",
+          "ja": "住民の不満を残してはいけないという考えです。",
+          "stellen": [[9, "不満を抱えたまま"]]
+        },
+        {
+          "de": "Eine Rückkehr wird nicht gefordert.",
+          "ja": "戻すべきだとは言っていません。",
+          "stellen": [[8, "観光を長く続けるには"]]
+        },
+        {
+          "de": "Das umschreibt Satz 9: mitteilen und respektieren.",
+          "ja": "両方が相手を考える関係が大切だということです。",
+          "stellen": [[8, "関係が欠かせない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

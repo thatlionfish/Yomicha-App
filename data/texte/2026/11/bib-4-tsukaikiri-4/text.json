@@ -1,0 +1,361 @@
+{
+  "id": "bib-4-tsukaikiri-4",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Dinge ganz aufbrauchen",
+  "title": [
+    {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+    {"t": "まで", "g": "bis"},
+    {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, macht Spaß", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あまり", "g": "nicht besonders", "j": 5},
+        {"t": "多くない", "r": "おおくない", "ruby": [["多", "おお"], ["くない", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "引き出し", "r": "ひきだし", "ruby": [["引", "ひ"], ["き", ""], ["出", "だ"], ["し", ""]], "g": "Schublade", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べて", "r": "しらべて", "ruby": [["調", "しら"], ["べて", ""]], "b": "調べる", "g": "nachschlagen", "j": 4},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "やめた", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "übrig bleiben", "j": 4},
+        {"t": "ペン", "g": "Stift", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als ich die Schubladen durchsah, kamen mehrere abgebrochene Hefte und Stifte mit Resten zum Vorschein."
+    },
+    {
+      "tokens": [
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1, "gr": "g1"},
+        {"t": "のに", "g": "um zu; obwohl", "gr": "g1"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "向いて", "r": "むいて", "ruby": [["向", "む"], ["いて", ""]], "b": "向く", "g": "sich richten auf", "j": 3},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Alle waren noch brauchbar, doch mein Interesse hatte sich Neuem zugewandt."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "g": "Regel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "aufstellen, festlegen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb habe ich mir dieses Jahr eine Regel gegeben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "enden, fertig sein", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "買わない", "r": "かわない", "ruby": [["買", "か"], ["わない", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bis das Vorhandene aufgebraucht ist, kaufe ich nichts Gleichartiges."
+    },
+    {
+      "tokens": [
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "不便", "r": "ふべん", "g": "unpraktisch", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "思えた", "r": "おもえた", "ruby": [["思", "おも"], ["えた", ""]], "b": "思える", "g": "scheinen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Anfangs kam mir das etwas unpraktisch vor."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "残り", "r": "のこり", "ruby": [["残", "のこ"], ["り", ""]], "g": "Rest", "j": 3},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "ペン", "g": "Stift", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大事に", "r": "だいじに", "ruby": [["大事", "だいじ"], ["に", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "使っている", "r": "つかっている", "ruby": [["使", "つか"], ["っている", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "字", "r": "じ", "g": "Schrift", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Doch als ich den fast leeren Stift sorgsam benutzte, wurde auch meine Schrift ordentlicher."
+    },
+    {
+      "tokens": [
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "使い切った", "r": "つかいきった", "ruby": [["使", "つか"], ["い", ""], ["切", "き"], ["った", ""]], "b": "使い切る", "g": "aufbrauchen"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やりとげたような", "b": "やりとげる", "g": "vollenden", "j": 1, "gr": "g2"},
+        {"t": "満足", "r": "まんぞく", "g": "Zufriedenheit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "An dem Tag, an dem etwas ganz aufgebraucht ist, bin ich zufrieden, als hätte ich eine kleine Aufgabe vollbracht."
+    },
+    {
+      "tokens": [
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "持っている", "r": "もっている", "ruby": [["持", "も"], ["っている", ""]], "b": "持つ", "g": "besitzen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "つながっている", "b": "つながる", "g": "führen zu, verbinden", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ich spüre, dass es nicht nur die Dinge verringert, sondern auch hilft, den eigenen Besitz gut zu kennen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のに",
+      "j": 4,
+      "de": "„obwohl“.",
+      "ex": "{約束|やくそく}したのに、{来|こ}なかった。",
+      "exDe": "Obwohl versprochen, kam er nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ような",
+      "j": 3,
+      "de": "„wie ein …“ (Vergleich).",
+      "ex": "{夢|ゆめ}のような{一日|いちにち}だった。",
+      "exDe": "Es war ein Tag wie ein Traum."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "引き出しにノートやペンが残っていたのは、なぜか。",
+      "qDe": "Warum lagen angefangene Dinge in der Schublade?",
+      "options": ["仕事で使う物を、まとめて買う決まりだったから。", "こわれて使えなくなった物を、すてられなかったから。", "家族からもらった物を、大切にしまっておいたから。", "使える物があっても、新しい物のほうに気が向いたから。"],
+      "answer": 3,
+      "explain": "Satz 3: noch brauchbar, aber die Lust galt Neuem.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Von einer Vorschrift steht nichts da.",
+          "ja": "仕事の決まりの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Sachen sind noch brauchbar.",
+          "ja": "どれもまだ使えます。",
+          "stellen": [[2, "まだ使える"]]
+        },
+        {
+          "de": "Geschenke kommen nicht vor.",
+          "ja": "家族の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Gefühl ging zum Neuen über“ ist umschrieben.",
+          "ja": "新しい物に気持ちが{移|うつ}ったからです。",
+          "stellen": [[2, "新しい物に気持ちが向いてしまった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が今年作った決まりはどれか。",
+      "qDe": "Welche Regel hat sich die Person gesetzt?",
+      "options": ["手元の物がなくなるまで、似た物を新しく買わない。", "安い物を見つけたら、多めに買っておく。", "毎月一つ、使わない物をすてる。", "ノートやペンは、これから一切買わない。"],
+      "answer": 0,
+      "explain": "Satz 5: erst aufbrauchen, dann Gleichartiges kaufen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Die Bedingung „bis aufgebraucht“ stimmt.",
+          "ja": "使い終わるまで、同じ種類は買いません。",
+          "stellen": [[4, "使い終わるまで"]]
+        },
+        {
+          "de": "Das wäre das Gegenteil.",
+          "ja": "多く買う話ではありません。",
+          "stellen": [[4, "買わない"]]
+        },
+        {
+          "de": "Ums Wegwerfen geht es in der Regel nicht.",
+          "ja": "すてる決まりではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Kaufverbot gilt nur, bis alles aufgebraucht ist.",
+          "ja": "使い終われば、買えます。",
+          "stellen": [[4, "使い終わるまで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ペンを大事に使うようになって、どんな変化があったか。",
+      "qDe": "Welche Veränderung brachte der sorgsame Gebrauch?",
+      "options": ["字を書くこと自体が、少なくなった。", "文字を、前より気をつけて書くようになった。", "書くのが速くなり、勉強時間が{減|へ}った。", "ペンがすぐにこわれるようになった。"],
+      "answer": 1,
+      "explain": "Satz 7: Auch die Schrift wurde sorgfältig.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Person schreibt weiter.",
+          "ja": "書くことは続いています。",
+          "stellen": [[6, "大事に使っていると"]]
+        },
+        {
+          "de": "„Schrift wurde sorgfältig“ ist umschrieben.",
+          "ja": "字がていねいになりました。",
+          "stellen": [[6, "字もていねいになった"]]
+        },
+        {
+          "de": "Vom Tempo steht nichts da.",
+          "ja": "速さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kaputte Stifte kommen nicht vor.",
+          "ja": "こわれた話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}はこの取り組みを、どう考えているか。",
+      "qDe": "Wie sieht die Person den Versuch?",
+      "options": ["不便なだけで、得るものはあまりなかった。", "まねするには難しすぎて、一年も続けられない。", "持ち物を少なくする以上に、{自分|じぶん}の物を理解する機会になる。", "お金をためるためだけに、役に立つ方法だ。"],
+      "answer": 2,
+      "explain": "Sätze 8 und 9: Zufriedenheit und besseres Kennen der eigenen Dinge.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Unbequem wirkte es nur anfangs.",
+          "ja": "不便なのは、初めだけでした。",
+          "stellen": [[5, "初めは少し不便"]]
+        },
+        {
+          "de": "Die Person empfindet Zufriedenheit.",
+          "ja": "満足を感じています。",
+          "stellen": [[7, "満足がある"]]
+        },
+        {
+          "de": "Das umschreibt den letzten Satz.",
+          "ja": "持っている物をよく知ることにつながります。",
+          "stellen": [[8, "持っている物をよく知る"]]
+        },
+        {
+          "de": "Ums Sparen geht es nicht.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

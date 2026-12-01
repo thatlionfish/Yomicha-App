@@ -1,0 +1,279 @@
+{
+  "id": "bib-2-toshorule-2",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Aushang: Regeln der Bibliothek",
+  "title": [
+    {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "つかい方", "r": "つかいかた", "ruby": [["つかい", ""], ["方", "かた"]], "g": "Gebrauch"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person", "j": 5},
+        {"t": "十さつ", "r": "じゅっさつ", "ruby": [["十", "じゅっ"], ["さつ", ""]], "g": "zehn (Bücher)", "say": "じゅっさつ"},
+        {"t": "まで", "g": "bis"},
+        {"t": "借りる", "r": "かりる", "ruby": [["借", "か"], ["りる", ""]], "g": "ausleihen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Jede Person kann bis zu zehn Bücher ausleihen."
+    },
+    {
+      "tokens": [
+        {"t": "借りられる", "r": "かりられる", "ruby": [["借", "か"], ["りられる", ""]], "b": "借りる", "g": "ausleihen können", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Leihfrist beträgt zwei Wochen."
+    },
+    {
+      "tokens": [
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "予約", "r": "よやく", "g": "Vormerkung", "j": 4},
+        {"t": "していない", "b": "する", "g": "machen", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "もう", "g": "noch", "j": 5},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "借りられます", "r": "かりられます", "ruby": [["借", "か"], ["りられます", ""]], "b": "借りる", "g": "ausleihen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bücher, die niemand sonst vorbestellt hat, kann man nur noch ein Mal verlängern."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "しずかに", "b": "しずか", "g": "leise", "j": 5},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte seien Sie in der Bibliothek leise."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Essen", "j": 5},
+        {"t": "や", "g": "Laden"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränke", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "休けい室", "r": "きゅうけいしつ", "ruby": [["休", "きゅう"], ["けい", ""], ["室", "しつ"]], "say": "きゅうけいしつ", "g": "Pausenraum"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Essen und Trinken bitte nur im Pausenraum unten."
+    },
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よごし", "b": "よごす", "g": "beschmutzen", "j": 3, "gr": "g1"},
+        {"t": "たり", "gr": "g1"},
+        {"t": "、", "gr": "g1"},
+        {"t": "なくし", "b": "なくす", "g": "verlieren", "j": 5, "gr": "g1"},
+        {"t": "たり", "gr": "g1"},
+        {"t": "した", "b": "する", "g": "machen", "j": 5, "bg": "tun, machen"},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "うけつけ", "b": "うけつける", "g": "Empfang", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "休館", "r": "きゅうかん", "g": "geschlossen"},
+        {"t": "日", "r": "び", "g": "Tag", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Montags ist die Bibliothek geschlossen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たり〜たり",
+      "j": 4,
+      "de": "た-Form + り … + り: zum Beispiel … oder …",
+      "ex": "{読|よ}んだり{書|か}いたりします。",
+      "exDe": "Ich lese und schreibe so."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことができる",
+      "j": 4,
+      "de": "Wörterbuchform + ことができる: können.",
+      "ex": "ここで{泳|およ}ぐことができます。",
+      "exDe": "Hier kann man schwimmen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本は何週間借りられますか。",
+      "qDe": "Wie lange darf man leihen?",
+      "options": ["一週間", "二週間", "三週間", "十日"],
+      "answer": 1,
+      "explain": "Satz 2: zwei Wochen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Eine Woche stimmt nicht.",
+          "ja": "一週間ではありません。",
+          "stellen": [[1, "二週間"]]
+        },
+        {
+          "de": "Satz 2.",
+          "ja": "二週間です。",
+          "stellen": [[1, "二週間です"]]
+        },
+        {
+          "de": "Drei Wochen stimmen nicht.",
+          "ja": "三週間ではありません。",
+          "stellen": [[1, "二週間"]]
+        },
+        {
+          "de": "Zehn ist die Anzahl der Bücher.",
+          "ja": "十は本の{数|かず}です。",
+          "stellen": [[0, "十さつ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "長く借りることができるのは、どんな本ですか。",
+      "qDe": "Welche Bücher darf man länger behalten?",
+      "options": ["十さつより多い本", "新しい本", "月曜日に借りた本", "{次|つぎ}に読みたい人が待っていないもの"],
+      "answer": 3,
+      "explain": "Satz 3: wenn niemand vorgemerkt hat.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Mehr als zehn gehen nie.",
+          "ja": "十さつまでです。",
+          "stellen": [[0, "十さつまで"]]
+        },
+        {
+          "de": "Neuheit spielt keine Rolle.",
+          "ja": "新しいかどうかは{関係|かんけい}ありません。",
+          "stellen": [[2, "本は"]]
+        },
+        {
+          "de": "Montags ist zu.",
+          "ja": "月曜日は休みです。",
+          "stellen": [[6, "月曜日は休館日"]]
+        },
+        {
+          "de": "Umschreibt 予約していない.",
+          "ja": "待っている人がいないときです。",
+          "stellen": [[2, "ほかの人が予約していない本"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "図書館でしてもいいことはどれですか。",
+      "qDe": "Was ist erlaubt?",
+      "options": ["休けいの{部屋|へや}で飲み物を飲むこと", "本のたなの前で食事すること", "大きい{声|こえ}で電話すること", "月曜日に本を借りること"],
+      "answer": 0,
+      "explain": "Satz 5: Essen im Pausenraum.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Dort ist es erwünscht.",
+          "ja": "休けい室ならいいです。",
+          "stellen": [[4, "下の休けい室でおねがいします"]]
+        },
+        {
+          "de": "Nur im Pausenraum.",
+          "ja": "ほかの{場所|ばしょ}ではだめです。",
+          "stellen": [[4, "休けい室で"]]
+        },
+        {
+          "de": "Es soll leise sein.",
+          "ja": "{静|しず}かにします。",
+          "stellen": [[3, "しずかにしてください"]]
+        },
+        {
+          "de": "Montags ist geschlossen.",
+          "ja": "月曜日は休みです。",
+          "stellen": [[6, "月曜日は休館日です"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「休館日」の意味はどれですか。",
+      "qDe": "Was ist ein „休館日“?",
+      "options": ["本を安く売る日", "{静|しず}かに本を読む日", "図書館が開かない日", "図書館の人が{増|ふ}える日"],
+      "answer": 2,
+      "explain": "休 = Pause, 館 = Gebäude: Schließtag.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Verkauf ist nicht gemeint.",
+          "ja": "売る日ではありません。",
+          "stellen": [[6, "休館日"]]
+        },
+        {
+          "de": "Es ist niemand da.",
+          "ja": "中に入れません。",
+          "stellen": [[6, "休館日"]]
+        },
+        {
+          "de": "Das Haus bleibt zu.",
+          "ja": "しまっている日です。",
+          "stellen": [[6, "休館日"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "人の数の話ではありません。",
+          "stellen": [[6, "休館日"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,99 @@
+{
+ "titel": "Sunday curry",
+ "woerter": {
+  "Sonntag": "Sunday",
+  "Curry": "curry",
+  "Zuhause": "home",
+  "(mein) Vater": "(my) father",
+  "Essen, Mahlzeit": "meal, food",
+  "machen, kochen": "to make, to cook",
+  "Tag": "day",
+  "letzte Woche": "last week",
+  "ich": "I",
+  "helfen": "to help",
+  "Gemüse": "vegetables",
+  "klein": "small",
+  "schneiden": "to cut",
+  "Fleisch": "meat",
+  "braten": "to fry, to grill",
+  "danach": "then",
+  "Wasser": "water",
+  "hineingeben": "to put in, to add",
+  "fertig werden": "to be ready",
+  "ein wenig": "a little",
+  "scharf": "spicy, hot",
+  "Geschmack": "taste",
+  "aber": "but",
+  "(meine) Mutter": "(my) mother",
+  "lecker": "delicious",
+  "sagen": "to say",
+  "zwei Teller (voll)": "two helpings",
+  "essen": "to eat",
+  "nächste Woche": "next week",
+  "Salat": "salad"
+ },
+ "fragen": [
+  {
+   "frage": "What did “I” do while the curry was being made?",
+   "erklaerung": "Sentence 3: わたしがやさいを小さくきって – “I” cut the vegetables.",
+   "gruende": [
+    "Wrong person: it was the father who fried the meat.",
+    "Nothing in the text is about washing dishes.",
+    "わたしがやさいを小さくきって – cutting the vegetables was “my” job.",
+    "There was no salad yet – “I” want to make one next week."
+   ]
+  },
+  {
+   "frage": "What did the mother think of the curry?",
+   "erklaerung": "Sentence 6: she said おいしい and even had two helpings – she really liked it.",
+   "gruende": [
+    "She said it was tasty and even had two helpings.",
+    "The curry was a little hot, but the mother had two helpings.",
+    "It was not sweet but a little hot – and she liked it.",
+    "Nothing says the food had gone cold."
+   ]
+  },
+  {
+   "frage": "Who does the cooking on Sundays in this home?",
+   "erklaerung": "Sentence 1: 日曜日は父がごはんをつくる日です – the father cooks on Sundays.",
+   "gruende": [
+    "The mother is not the cook here – she eats and praises the curry.",
+    "“I” only helped out last week.",
+    "日曜日は父がごはんをつくる日です – Sunday is the father’s cooking day.",
+    "The mother is not mentioned as cooking at all."
+   ]
+  },
+  {
+   "frage": "How do you read 父?",
+   "erklaerung": "父 is read ちち (one’s own father).",
+   "gruende": [
+    "はは is mother (母).",
+    "父 is read ちち when talking about your own father.",
+    "あに is an older brother.",
+    "あね is an older sister."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form: links two actions (“… and …”).",
+   "beispiel": "In the morning I get up and wash my face."
+  },
+  "g2": {
+   "bedeutung": "Number + も: stresses that it is a lot (“as many as two”).",
+   "beispiel": "I drank as many as three cups of coffee."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + たい: “I want to …”.",
+   "beispiel": "I want to go to Japan."
+  }
+ },
+ "saetze": {
+  "0": "In our family, Sunday is the day my father cooks.",
+  "1": "Last week I helped too.",
+  "2": "I chopped the vegetables small, and my father fried the meat.",
+  "4": "The finished curry was a little spicy.",
+  "5": "But my mother said it was delicious and had two helpings.",
+  "6": "Next week I want to make a salad too."
+ }
+}

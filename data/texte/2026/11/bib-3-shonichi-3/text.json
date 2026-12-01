@@ -1,0 +1,326 @@
+{
+  "id": "bib-3-shonichi-3",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Der erste Tag im Nebenjob",
+  "title": [
+    {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "初日", "r": "しょにち", "g": "erster Tag"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "カフェ", "g": "Café"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "初日", "r": "しょにち", "g": "erster Tag"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "覚える", "r": "おぼえる", "ruby": [["覚", "おぼ"], ["える", ""]], "g": "sich merken", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多さ", "r": "おおさ", "ruby": [["多", "おお"], ["さ", ""]], "g": "Menge", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "びっくり", "g": "sich wundern"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am ersten Tag meines Jobs im Café erschrak ich, wie viel man sich merken muss."
+    },
+    {
+      "tokens": [
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "取り方", "r": "とりかた", "ruby": [["取", "と"], ["り", ""], ["方", "かた"]], "g": "Art zu nehmen"},
+        {"t": "、"},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "、"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "された", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn mir wurde alles auf einmal erklärt: wie man Bestellungen aufnimmt, die Tischnummern, die Bedienung der Kasse und so weiter."
+    },
+    {
+      "tokens": [
+        {"t": "分かった", "r": "わかった", "ruby": [["分", "わ"], ["かった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "gr": "g1"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "思い出せなかった", "r": "おもいだせなかった", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["せなかった", ""]], "b": "思い出せる", "g": "sich erinnern können"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich antwortete, als hätte ich verstanden, doch vor den Gästen fiel mir nichts mehr ein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "困っている", "r": "こまっている", "ruby": [["困", "こま"], ["っている", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "林さん", "r": "はやしさん", "ruby": [["林", "はやし"], ["さん", ""]], "g": "Herr/Frau Hayashi"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich nicht weiterwusste, sagte meine Kollegin Hayashi zu mir:"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "覚えられる", "r": "おぼえられる", "ruby": [["覚", "おぼ"], ["えられる", ""]], "b": "覚える", "g": "sich merken können", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いない", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"},
+        {"t": "」"}
+      ],
+      "audio": "s05.mp3",
+      "de": "„Niemand kann sich alles beim ersten Mal merken. Wichtig ist, sofort zu fragen, wenn du etwas nicht weißt.“"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "教わった", "r": "おそわった", "ruby": [["教", "おそ"], ["わった", ""]], "b": "教わる", "g": "beigebracht bekommen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書き", "r": "かき", "ruby": [["書", "か"], ["き", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "、"},
+        {"t": "休み時間", "r": "やすみじかん", "ruby": [["休", "やす"], ["み", ""], ["時間", "じかん"]], "g": "Pause"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "読み返した", "r": "よみかえした", "ruby": [["読", "よ"], ["み", ""], ["返", "かえ"], ["した", ""]], "b": "読み返す", "g": "noch einmal lesen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Danach schrieb ich das Gelernte in ein kleines Heft und las es in den Pausen nach."
+    },
+    {
+      "tokens": [
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche", "gr": "g2", "j": 5},
+        {"t": "たつ", "g": "(Zeit) vergehen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "あわてる", "g": "hektisch werden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "笑顔", "r": "えがお", "g": "Lächeln", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話せるように", "r": "はなせるように", "ruby": [["話", "はな"], ["せるように", ""]], "b": "話せる", "g": "sprechen können"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nach einer Woche geriet ich seltener in Hektik und konnte lächelnd mit den Gästen sprechen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つもりで",
+      "j": 3,
+      "de": "„im Glauben, … zu sein“.",
+      "ex": "{知|し}っているつもりで{話|はな}した。",
+      "exDe": "Ich sprach im Glauben, es zu wissen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たつと",
+      "j": 4,
+      "de": "„wenn … vergangen ist“.",
+      "ex": "{一年|いちねん}たつと、{慣|な}れた。",
+      "exDe": "Nach einem Jahr hatte ich mich gewöhnt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が初日に{驚|おどろ}いたのは、どんなことか。",
+      "qDe": "Was überraschte am ersten Tag?",
+      "options": ["店が思ったよりせまかったこと。", "客がまったく来なくて、ひまなこと。", "{先輩|せんぱい}がとてもきびしい人だったこと。", "{身|み}につけなければならないことが、たくさんあること。"],
+      "answer": 3,
+      "explain": "Sätze 1 und 2: sehr viel auf einmal zu merken.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Die Größe kommt nicht vor.",
+          "ja": "広さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es gab Gäste.",
+          "ja": "客がいました。",
+          "stellen": [[2, "客を前にすると"]]
+        },
+        {
+          "de": "Hayashi war hilfreich.",
+          "ja": "{先輩|せんぱい}は助けてくれました。",
+          "stellen": [[3, "働く林さん"]]
+        },
+        {
+          "de": "„Viel zu merken“ ist umschrieben.",
+          "ja": "覚えることが多かったからです。",
+          "stellen": [[0, "覚えることの多さ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "客の前で、{筆者|ひっしゃ}はどうなったか。",
+      "qDe": "Was passierte vor den Gästen?",
+      "options": ["理解したと思っていたことが、頭から出てこなかった。", "レジがこわれて、使えなくなった。", "注文をまちがえて、店を出された。", "大きな声で、上手に説明できた。"],
+      "answer": 0,
+      "explain": "Satz 3: nichts mehr erinnert.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "„Glaubte zu verstehen, nichts fiel ein“ ist umschrieben.",
+          "ja": "何も思い出せませんでした。",
+          "stellen": [[2, "分かったつもりで"], [2, "何も思い出せなかった"]]
+        },
+        {
+          "de": "Die Kasse war nicht kaputt.",
+          "ja": "レジはこわれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Hinausgeworfen wurde niemand.",
+          "ja": "店を出た話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es lief gerade nicht gut.",
+          "ja": "上手にできませんでした。",
+          "stellen": [[3, "困っている"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{林|はやし}さんが一番伝えたかったことは何か。",
+      "qDe": "Was wollte Hayashi vor allem sagen?",
+      "options": ["仕事は、一回聞いたら忘れてはいけない。", "{分|わ}からないときは、{自分|じぶん}で考えて決めればよい。", "知らないことは、そのままにせず質問すればよい。", "客の前では、できるだけ話さないほうがよい。"],
+      "answer": 2,
+      "explain": "Satz 5: Wichtig ist, sofort zu fragen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Gegenteil: niemand merkt alles sofort.",
+          "ja": "一回で覚える人はいません。",
+          "stellen": [[4, "一回で覚えられる人はいない"]]
+        },
+        {
+          "de": "Allein entscheiden soll man nicht.",
+          "ja": "聞くことが大切です。",
+          "stellen": [[4, "すぐ聞くこと"]]
+        },
+        {
+          "de": "„Sofort fragen“ ist umschrieben.",
+          "ja": "{分|わ}からないときは、聞けばいいです。",
+          "stellen": [[4, "分からないときにすぐ聞くこと"]]
+        },
+        {
+          "de": "Schweigen wird nicht empfohlen.",
+          "ja": "話さないようにとは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一週間後の{筆者|ひっしゃ}の様子はどうか。",
+      "qDe": "Wie ging es nach einer Woche?",
+      "options": ["{先輩|せんぱい}に仕事を教える立場になった。", "落ち着いて、明るく{接客|せっきゃく}できることが増えた。", "ノートを見ないと、何もできないままだった。", "仕事が合わないと思い、やめることにした。"],
+      "answer": 1,
+      "explain": "Satz 7: weniger Hektik, Lächeln im Gespräch.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "So weit ist es noch nicht.",
+          "ja": "教える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Weniger hektisch, lächeln“ ist umschrieben.",
+          "ja": "あわてず、笑顔で話せるようになりました。",
+          "stellen": [[6, "あわてることが少なくなり"], [6, "笑顔で話せる"]]
+        },
+        {
+          "de": "Es hat sich gebessert.",
+          "ja": "前よりできるようになりました。",
+          "stellen": [[6, "話せるようになった"]]
+        },
+        {
+          "de": "Vom Aufhören steht nichts da.",
+          "ja": "やめる話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

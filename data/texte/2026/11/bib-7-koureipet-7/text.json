@@ -1,0 +1,442 @@
+{
+  "id": "bib-7-koureipet-7",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Zwei Meinungen: Haustiere im Alter",
+  "title": [
+    {"t": "お年寄り", "r": "おとしより", "ruby": [["お", ""], ["年寄", "としよ"], ["り", ""]], "g": "ältere Menschen"},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "ペット", "g": "Haustier", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "飼う", "r": "かう", "ruby": [["飼", "か"], ["う", ""]], "g": "(Tiere) halten", "j": 3},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "どう", "g": "wie", "j": 5},
+    {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねて", "r": "かさねて", "ruby": [["重", "かさ"], ["ねて", ""]], "b": "重ねる", "g": "(工夫を重ねる = immer weiter tüfteln)", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "ペット", "g": "Haustier", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飼う", "r": "かう", "ruby": [["飼", "か"], ["う", ""]], "g": "(Tiere) halten", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "張り合い", "r": "はりあい", "ruby": [["張", "は"], ["り", ""], ["合", "あ"], ["い", ""]], "g": "Ansporn, Sinn"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もたらす", "g": "bringen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Alter ein Haustier zu halten, gibt dem Leben meiner Ansicht nach Schwung."
+    },
+    {
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "えさ", "g": "Futter", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やり", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "、"},
+        {"t": "散歩", "r": "さんぽ", "g": "Spaziergang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "連れて", "r": "つれて", "ruby": [["連", "つ"], ["れて", ""]], "b": "連れる", "g": "mitnehmen", "j": 4},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "nach vorn kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "リズム", "g": "Rhythmus", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "整う", "r": "ととのう", "ruby": [["整", "ととの"], ["う", ""]], "g": "gegeben sein", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mit der Gewohnheit, jeden Morgen zu füttern und Gassi zu gehen, ordnet sich der Lebensrhythmus von selbst."
+    },
+    {
+      "tokens": [
+        {"t": "話しかける", "r": "はなしかける", "ruby": [["話", "はな"], ["しかける", ""]], "g": "ansprechen", "j": 2},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一人暮らし", "r": "ひとりぐらし", "ruby": [["一人暮", "ひとりぐ"], ["らし", ""]], "g": "alleine wohnen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "さびしさ", "g": "Einsamkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "和らげて", "r": "やわらげて", "ruby": [["和", "やわ"], ["らげて", ""]], "b": "和らげる", "g": "lindern", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "くれるだろう", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Jemanden zum Ansprechen zu haben, dürfte auch die Einsamkeit des Alleinlebens lindern."
+    },
+    {
+      "tokens": [
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "年齢", "r": "ねんれい", "g": "Alter", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あきらめさせるべきで", "b": "あきらめる", "g": "verzichten", "j": 3, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "専門", "r": "せんもん", "g": "Fach-", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "業者", "r": "ぎょうしゃ", "g": "Dienstleister", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "世話", "r": "せわ", "g": "Pflege", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手伝う", "r": "てつだう", "ruby": [["手伝", "てつだ"], ["う", ""]], "g": "helfen", "j": 4},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整えれば", "r": "ととのえれば", "ruby": [["整", "ととの"], ["えれば", ""]], "b": "整える", "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "、"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "解消", "r": "かいしょう", "g": "Auflösen"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Schafft man Strukturen, bei denen Nachbarn oder Fachbetriebe bei der Pflege helfen, sollten sich viele Sorgen lösen lassen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "暮らす", "r": "くらす", "ruby": [["暮", "く"], ["らす", ""]], "g": "leben", "j": 3},
+        {"t": "喜び", "r": "よろこび", "ruby": [["喜", "よろこ"], ["び", ""]], "g": "Freude", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "、"},
+        {"t": "飼い", "r": "かい", "ruby": [["飼", "か"], ["い", ""]], "b": "飼う", "g": "(Tiere) halten", "j": 3},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "おかなければ", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十年", "r": "じゅうねん", "g": "zehn Jahre"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "生きる", "r": "いきる", "ruby": [["生", "い"], ["きる", ""]], "g": "leben", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "珍しくなく", "r": "めずらしくなく", "ruby": [["珍", "めずら"], ["しくなく", ""]], "b": "珍しい", "g": "selten", "j": 4},
+        {"t": "、"},
+        {"t": "飼い主", "r": "かいぬし", "ruby": [["飼", "か"], ["い", ""], ["主", "ぬし"]], "g": "Halter"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "先", "r": "さき", "g": "weiter vorn; 三つ先 = drei (Halte) weiter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入院", "r": "にゅういん", "g": "Krankenhausaufenthalt", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "十分に", "r": "じゅうぶんに", "ruby": [["十分", "じゅうぶん"], ["に", ""]], "b": "十分", "g": "genügend", "j": 4},
+        {"t": "起こり", "r": "おこり", "ruby": [["起", "お"], ["こり", ""]], "b": "起こる", "g": "passieren", "j": 3, "gr": "g1"},
+        {"t": "うる", "g": "verkaufen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Hunde und Katzen leben nicht selten über zehn Jahre, und es kann durchaus passieren, dass der Halter zuerst ins Krankenhaus muss."
+    },
+    {
+      "tokens": [
+        {"t": "引き取り", "r": "ひきとり", "ruby": [["引", "ひ"], ["き", ""], ["取", "と"], ["り", ""]], "b": "引き取る", "g": "abholen"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見つからなければ", "r": "みつからなければ", "ruby": [["見", "み"], ["つからなければ", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "、"},
+        {"t": "残された", "r": "のこされた", "ruby": [["残", "のこ"], ["された", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "行き場", "r": "ゆきば", "ruby": [["行", "ゆ"], ["き", ""], ["場", "ば"]], "g": "Ort, wohin man kann"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "失って", "r": "うしなって", "ruby": [["失", "うしな"], ["って", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Findet sich niemand, der das zurückgelassene Tier aufnimmt, hat es keinen Platz mehr."
+    },
+    {
+      "tokens": [
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "世話", "r": "せわ", "g": "Pflege", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できなく", "b": "できる", "g": "können", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "預け先", "r": "あずけさき", "ruby": [["預", "あず"], ["け", ""], ["先", "さき"]], "g": "Pflegestelle"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "話し合って", "r": "はなしあって", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["って", ""]], "b": "話し合う", "g": "sich beraten", "j": 3},
+        {"t": "おくべきだ", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Man sollte nicht allein nach Gefühl entscheiden, sondern mit der Familie besprechen, wer das Tier aufnimmt, wenn man es nicht mehr versorgen kann."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "整わない", "r": "ととのわない", "ruby": [["整", "ととの"], ["わない", ""]], "b": "整う", "g": "gegeben sein", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "保護", "r": "ほご", "g": "Schutz", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手伝う", "r": "てつだう", "ruby": [["手伝", "てつだ"], ["う", ""]], "g": "helfen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "関わり方", "r": "かかわりかた", "ruby": [["関", "かか"], ["わり", ""], ["方", "かた"]], "g": "Art der Beteiligung"},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Lässt sich diese Vorsorge nicht treffen, kann man sich auch einbringen, indem man in örtlichen Tierheimen mithilft."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜うる",
+      "j": 2,
+      "de": "„können, möglich sein“.",
+      "ex": "だれにでも{起|お}こりうる{問題|もんだい}だ。",
+      "exDe": "Das Problem kann jeden treffen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜べきではない",
+      "j": 2,
+      "de": "„sollte nicht“.",
+      "ex": "{人|ひと}の{手紙|てがみ}を{読|よ}むべきではない。",
+      "exDe": "Man sollte fremde Briefe nicht lesen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが{挙|あ}げているペットを{飼|か}う利点はどれか。",
+      "qDe": "Welchen Vorteil nennt A?",
+      "options": ["動物の世話で、収入を得ることができる。", "家族と連絡する回数が、自然に減っていく。", "毎日の生活が規則正しくなり、{孤独|こどく}も軽くなる。", "病院に行く必要が、まったくなくなる。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: Tagesrhythmus und weniger Einsamkeit.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Von Einkommen ist keine Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Familienkontakte spielen hier keine Rolle.",
+          "ja": "家族との連絡の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt geregelten Alltag und weniger Einsamkeit.",
+          "ja": "生活が{整|ととの}い、{寂|さび}しさがやわらぐからです。",
+          "stellen": [[2, "生活のリズムが自然に整う"]]
+        },
+        {
+          "de": "Das wird nirgends behauptet.",
+          "ja": "病院がいらないとは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが心配しているのは、どのような{事態|じたい}か。",
+      "qDe": "Welche Sorge hat B?",
+      "options": ["{飼|か}い{主|ぬし}が倒れて、動物の行き先がなくなること。", "ペットが増えすぎて、町の散歩道がこみ合うこと。", "動物の{寿命|じゅみょう}が短くて、悲しい思いをすること。", "専門の業者に頼む人が、いなくなってしまうこと。"],
+      "answer": 0,
+      "explain": "Sätze 9 und 10: Halter fallen aus, das Tier bleibt ohne Platz.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Das umschreibt Klinikaufenthalt und Tiere ohne Zuhause.",
+          "ja": "{飼|か}い{主|ぬし}が入院すると、動物が困るからです。",
+          "stellen": [[9, "行き場を失ってしまう"]]
+        },
+        {
+          "de": "Überfüllte Wege kommen nicht vor.",
+          "ja": "道の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "B betont gerade die lange Lebensdauer.",
+          "ja": "動物は長く生きます。",
+          "stellen": [[8, "十年以上生きる"]]
+        },
+        {
+          "de": "Um Dienstleister geht es B nicht.",
+          "ja": "業者の話はAの意見です。",
+          "stellen": [[5, "専門の業者"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの両方の意見に共通する考えはどれか。",
+      "qDe": "Was haben beide gemeinsam?",
+      "options": ["年を取った人は、動物を{飼|か}うべきではない。", "世話は、本人が一人ですべて行うべきだ。", "{飼|か}う前に、費用の計算だけすれば{十分|じゅうぶん}だ。", "{飼|か}い{主|ぬし}を支える体制を考えることが大切だ。"],
+      "answer": 3,
+      "explain": "Sätze 6 und 11: Beide halten Vorkehrungen für wichtig.",
+      "evidence": [5, 10],
+      "why": [
+        {
+          "de": "A ist ausdrücklich dafür.",
+          "ja": "Aは反対していません。",
+          "stellen": [[1, "張り合いをもたらす"]]
+        },
+        {
+          "de": "Beide denken an Hilfe von außen.",
+          "ja": "二人とも助けを考えています。",
+          "stellen": [[5, "世話を手伝う仕組み"]]
+        },
+        {
+          "de": "Kosten sind kein Thema.",
+          "ja": "費用の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Hilfsstrukturen bzw. Pflegestellen vorsehen.",
+          "ja": "支える仕組みや預け先が必要だと言っています。",
+          "stellen": [[10, "預け先を家族と話し合って"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bは、準備ができない場合、どうすることを{提案|ていあん}しているか。",
+      "qDe": "Was schlägt B ohne Vorkehrungen vor?",
+      "options": ["{寿命|じゅみょう}の短い小さな動物を、選んで{飼|か}う。", "{自分|じぶん}では{飼|か}わず、{保護|ほご}活動を通して動物と関わる。", "近所の人に、ペットを買ってもらう。", "入院しないように、{健康|けんこう}に注意して{飼|か}う。"],
+      "answer": 1,
+      "explain": "Satz 12: bei einem Tierschutzheim mithelfen.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Das schlägt B nicht vor.",
+          "ja": "小さい動物の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Mithilfe statt eigener Haltung.",
+          "ja": "{施設|しせつ}の活動を手伝う方法です。",
+          "stellen": [[11, "保護の場所で活動を手伝う"]]
+        },
+        {
+          "de": "Nachbarn sollen nichts kaufen.",
+          "ja": "買ってもらう話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gesundheitsvorsorge ist nicht Bs Vorschlag.",
+          "ja": "{健康|けんこう}の話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

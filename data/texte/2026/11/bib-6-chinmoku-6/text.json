@@ -1,0 +1,445 @@
+{
+  "id": "bib-6-chinmoku-6",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Keine Angst vor Gesprächspausen",
+  "title": [
+    {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "「"},
+    {"t": "間", "r": "ま", "g": "Pause (im Gespräch)", "j": 3},
+    {"t": "」"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "恐れない", "r": "おそれない", "ruby": [["恐", "おそ"], ["れない", ""]], "b": "恐れる", "g": "fürchten", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "話している", "r": "はなしている", "ruby": [["話", "はな"], ["している", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "途切れる", "r": "とぎれる", "ruby": [["途切", "とぎ"], ["れる", ""]], "g": "abreißen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "落ち着かない", "r": "おちつかない", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かない", ""]], "b": "落ち着く", "g": "unruhig sein"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele werden wohl unruhig, wenn mitten im Gespräch die Worte ausgehen."
+    },
+    {
+      "tokens": [
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "言わなければ", "r": "いわなければ", "ruby": [["言", "い"], ["わなければ", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "あわてて", "b": "あわてる", "g": "in Hast", "j": 3},
+        {"t": "、"},
+        {"t": "思って", "r": "おもって", "ruby": [["思", "おも"], ["って", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "いない", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "口", "r": "くち", "g": "口にする = zu sich nehmen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "しまった", "b": "しまう", "g": "(しまったと思う = es bereuen)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch ich habe schon erlebt, wie ich hastig meinte, etwas sagen zu müssen, Unbedachtes äußerte und es später bereute."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "オンライン", "g": "online", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わずかな", "b": "わずか", "g": "gering", "j": 3},
+        {"t": "沈黙", "r": "ちんもく", "g": "Schweigen", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "せい", "g": "(せいか = vielleicht weil)", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "傾向", "r": "けいこう", "g": "Tendenz", "j": 3, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Besonders in Online-Besprechungen fängt – vielleicht weil selbst kurze Stille lang wirkt – meist sofort jemand an zu reden."
+    },
+    {
+      "tokens": [
+        {"t": "それに", "g": "(それによって = dadurch)", "j": 4},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "、"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "テンポ", "g": "Tempo", "j": 2},
+        {"t": "よく", "b": "よい", "g": "oft; gut", "j": 5},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目立つ", "r": "めだつ", "ruby": [["目立", "めだ"], ["つ", ""]], "g": "auffallen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりかねない", "b": "なる", "g": "werden könnte", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Dadurch fallen womöglich nur die Meinungen derer auf, die laut oder flott sprechen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4, "gr": "g3"},
+        {"t": "みれば", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "沈黙", "r": "ちんもく", "g": "Schweigen", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "しも"},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "言えない", "r": "いえない", "ruby": [["言", "い"], ["えない", ""]], "b": "言える", "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Recht bedacht ist Schweigen nicht unbedingt ein Scheitern des Gesprächs."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け止め", "r": "うけとめ", "ruby": [["受", "う"], ["け", ""], ["止", "と"], ["め", ""]], "b": "受け止める", "g": "aufnehmen", "j": 1},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まとめている", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "司会者", "r": "しかいしゃ", "g": "Moderator"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "十", "r": "じゅう", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "数えて", "r": "かぞえて", "ruby": [["数", "かぞ"], ["えて", ""]], "b": "数える", "g": "zählen", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出すように", "r": "だすように", "ruby": [["出", "だ"], ["すように", ""]], "b": "出す", "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Moderatorin oder ein Moderator zählt angeblich nach einer Frage innerlich langsam bis zehn, bevor das nächste Wort kommt."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "話さなかった", "r": "はなさなかった", "ruby": [["話", "はな"], ["さなかった", ""]], "b": "話す", "g": "nicht sprechen", "j": 5, "bg": "sprechen, erzählen"},
+        {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "Gedanke", "j": 4},
+        {"t": "抜いた", "r": "ぬいた", "ruby": [["抜", "ぬ"], ["いた", ""]], "b": "抜く", "g": "(考え抜く = gründlich durchdenken)", "j": 3},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dann beginnen oft Teilnehmende, die bis dahin geschwiegen haben, eine gründlich durchdachte Meinung vorzutragen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上手な", "r": "じょうずな", "ruby": [["上手", "じょうず"], ["な", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "、"},
+        {"t": "絶え間", "r": "たえま", "ruby": [["絶", "た"], ["え", ""], ["間", "ま"]], "g": "Unterbrechung"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "話せる", "r": "はなせる", "ruby": [["話", "はな"], ["せる", ""]], "g": "sprechen können"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あるまい", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Gut im Gespräch ist wohl nicht, wer ununterbrochen reden kann."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "待てる", "r": "まてる", "ruby": [["待", "ま"], ["てる", ""]], "g": "warten können"},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "表れる", "r": "あらわれる", "ruby": [["表", "あらわ"], ["れる", ""]], "g": "sich zeigen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ich glaube, gerade darin, ob man warten kann, während das Gegenüber denkt, zeigt sich die Fähigkeit zuzuhören."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜せいか",
+      "j": 2,
+      "de": "„vielleicht weil …“.",
+      "ex": "{疲|つか}れているせいか、{食欲|しょくよく}がない。",
+      "exDe": "Vielleicht weil ich müde bin, habe ich keinen Appetit."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜傾向がある",
+      "j": 2,
+      "de": "„neigen dazu“.",
+      "ex": "{冬|ふゆ}は{電気|でんき}の{使用量|しようりょう}が{増|ふ}える{傾向|けいこう}がある。",
+      "exDe": "Im Winter steigt der Stromverbrauch tendenziell."
+    },
+    {
+      "id": "g3",
+      "pattern": "考えてみれば",
+      "j": 2,
+      "de": "„wenn man es recht bedenkt“.",
+      "ex": "{考|かんが}えてみれば、{当然|とうぜん}のことだ。",
+      "exDe": "Recht bedacht ist das selbstverständlich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "筆者が後でしまったと思ったのは、どのようなことか。",
+      "qDe": "Was hat die schreibende Person hinterher bereut?",
+      "options": ["静かになるのを{避|さ}けようとして、本心でないことを言ったこと。", "会議で意見を聞かれたのに、何も答えられなかったこと。", "相手の話が終わる前に、席を立ってしまったこと。", "大きな声で話して、相手を{驚|おどろ}かせたこと。"],
+      "answer": 0,
+      "explain": "Satz 2: aus Hast Unüberlegtes gesagt zu haben.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 2.",
+          "ja": "あわてて思っていないことを話したことです。",
+          "stellen": [[1, "思ってもいないことを口にし"]]
+        },
+        {
+          "de": "Das Problem war das voreilige Reden.",
+          "ja": "{黙|だま}ったことではなく、話しすぎたことです。",
+          "stellen": [[1, "口にし"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "席を立つ話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lautstärke ist hier nicht das Thema.",
+          "ja": "声の大きさの話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "オンラインの会議について、筆者が心配していることは何か。",
+      "qDe": "Was bereitet bei Online-Sitzungen Sorge?",
+      "options": ["{沈黙|ちんもく}が長すぎて、会議が時間内に終わらないこと。", "{反射的|はんしゃてき}に発言できる人の考えに、{偏|かたよ}ってしまうおそれがあること。", "機械の調子が悪くて、声がよく聞こえないこと。", "参加する人が少なく、意見がほとんど出ないこと。"],
+      "answer": 1,
+      "explain": "Satz 4: Nur Laute und Schnelle fallen auf.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Stille wird gerade sofort gefüllt.",
+          "ja": "すぐにだれかが話し始めます。",
+          "stellen": [[2, "すぐに話し始める"]]
+        },
+        {
+          "de": "Das umschreibt Satz 4.",
+          "ja": "{反応|はんのう}の速い人の意見ばかりになることです。",
+          "stellen": [[3, "テンポよく話す人の意見ばかり"]]
+        },
+        {
+          "de": "Technik kommt nicht vor.",
+          "ja": "機械の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "人数の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある{司会者|しかいしゃ}が質問の後に少し待つと、どうなることが多いか。",
+      "qDe": "Was passiert oft, wenn die Moderation kurz wartet?",
+      "options": ["参加者が落ち着かなくなり、会議をやめたがる。", "{司会者|しかいしゃ}が{自分|じぶん}で答えを言い、次の話題に移る。", "発言していなかった人が、よく考えた内容を述べる。", "声の大きい人が、先に{自分|じぶん}の意見をまとめる。"],
+      "answer": 2,
+      "explain": "Satz 8: Bisher Stille äußern durchdachte Meinungen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Die Wirkung ist positiv.",
+          "ja": "よい意見が出ると書いてあります。",
+          "stellen": [[7, "考え抜いた意見"]]
+        },
+        {
+          "de": "Die Moderation wartet gerade.",
+          "ja": "{司会者|しかいしゃ}は待っています。",
+          "stellen": [[6, "次の言葉を出すように"]]
+        },
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "{黙|だま}っていた人が意見を言います。",
+          "stellen": [[7, "話さなかった参加者"]]
+        },
+        {
+          "de": "Das ist die Lage ohne Warten.",
+          "ja": "それは待たない場合の問題です。",
+          "stellen": [[3, "声の大きい人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will die schreibende Person vor allem sagen?",
+      "options": ["話の上手な人になるには、途切れずに話す練習が必要だ。", "{沈黙|ちんもく}は会話の失敗なので、すぐに話題を変えるべきだ。", "会議では、一人ずつ順番に話す決まりを作るべきだ。", "相手が言葉を探す間、急がせずにいられるのが、よい聞き手だ。"],
+      "answer": 3,
+      "explain": "Satz 10: Gutes Zuhören zeigt sich im Warten.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 9 widerspricht dem.",
+          "ja": "ずっと話せる人が上手なのではありません。",
+          "stellen": [[8, "絶え間なく話せる人のことではあるまい"]]
+        },
+        {
+          "de": "Satz 5: Stille ist nicht zwingend ein Scheitern.",
+          "ja": "{沈黙|ちんもく}は失敗とは限りません。",
+          "stellen": [[4, "必ずしも会話の失敗であるとは言えない"]]
+        },
+        {
+          "de": "Eine Reihenfolge wird nicht vorgeschlagen.",
+          "ja": "順番の決まりは書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 10.",
+          "ja": "待てる人は聞くのが上手だということです。",
+          "stellen": [[9, "考える時間を待てる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

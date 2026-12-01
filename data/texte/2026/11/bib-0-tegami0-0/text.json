@@ -1,0 +1,134 @@
+{
+  "id": "bib-0-tegami0-0",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 0,
+  "titleDe": "Brief an eine Freundin",
+  "title": [
+    {"t": "ともだち", "g": "Freund, Freundin", "j": 5},
+    {"t": "へ", "g": "an"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "てがみ", "g": "Brief", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "リサさん", "g": "Lisa (mit höflichem さん)"},
+        {"t": "、"},
+        {"t": "おげんき", "g": "(おげんきですか = wie geht es?)"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "げんき", "g": "gesund, munter", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "パンケーキ", "g": "Pfannkuchen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たべません", "b": "たべる", "g": "essen", "j": 5},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wollen wir demnächst zusammen Pfannkuchen essen?"
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やすみ", "g": "freier Tag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wie wäre es an deinem nächsten freien Tag?"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "なにをたべますか。",
+      "qDe": "Was wollen sie essen?",
+      "options": ["カレー", "パンケーキ", "ラーメン", "ピザ"],
+      "answer": 1,
+      "explain": "Satz 3: Pfannkuchen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Curry kommt nicht vor.",
+          "ja": "カレーはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Im Brief steht „zusammen Pfannkuchen essen“.",
+          "ja": "パンケーキをたべます。",
+          "stellen": [[2, "パンケーキ"]]
+        },
+        {
+          "de": "Ramen kommt nicht vor.",
+          "ja": "ラーメンはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Pizza kommt nicht vor.",
+          "ja": "ピザはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "いつがいいですか。",
+      "qDe": "Wann soll es sein?",
+      "options": ["きょうのよる", "あしたのあさ", "こんどのやすみ", "らいねん"],
+      "answer": 2,
+      "explain": "Satz 4: am nächsten freien Tag.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Heute Abend steht nicht im Brief.",
+          "ja": "きょうではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Morgen früh steht nicht im Brief.",
+          "ja": "あしたではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Gefragt wird nach dem nächsten freien Tag.",
+          "ja": "こんどのやすみです。",
+          "stellen": [[3, "やすみ"]]
+        },
+        {
+          "de": "Nächstes Jahr steht nicht im Brief.",
+          "ja": "らいねんではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

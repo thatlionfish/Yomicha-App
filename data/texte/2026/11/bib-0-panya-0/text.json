@@ -1,0 +1,50 @@
+{
+  "id": "bib-0-panya-0",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "In der Bäckerei",
+  "title": [
+    {"t": "パン", "g": "Brot", "j": 5},
+    {"t": "や", "g": "Laden"}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "クロワッサン", "g": "Croissant"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "メロンパン", "g": "Melonen-Brötchen (süß)"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "カレーパン", "g": "Curry-Krapfen"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "ピザパン", "g": "Pizza-Brötchen"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "チョコパン", "g": "Schokobrötchen"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "ミルクパン", "g": "Milchbrötchen"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "ホットドッグ", "g": "Hotdog"}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "バゲット", "g": "Baguette"}],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

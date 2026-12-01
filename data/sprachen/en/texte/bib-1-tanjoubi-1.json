@@ -1,0 +1,102 @@
+{
+ "titel": "A note about the party",
+ "woerter": {
+  "Party, Feier": "party",
+  "Notiz, Zettel": "note, memo",
+  "Ann (Name)": "Ann (name)",
+  "nächste(r)": "next",
+  "Samstag": "Saturday",
+  "Ken (Name)": "Ken (name)",
+  "Geburtstag": "birthday",
+  "nachmittags": "afternoon",
+  "sechs Uhr": "six o’clock",
+  "ich": "I",
+  "Zimmer": "room",
+  "klein": "small",
+  "machen, veranstalten": "to do, to hold",
+  "noch (nicht)": "(not) yet",
+  "sagen": "to say",
+  "bitte (…)": "please (…)",
+  "Pizza": "pizza",
+  "Salat": "salad",
+  "machen, zubereiten": "to make, to prepare",
+  "Saft": "juice",
+  "mitnehmen": "to take along",
+  "kommen": "to come",
+  "(für mich) tun": "(do for me)",
+  "Wohnung, Haus": "home, house",
+  "Bahnhof": "station",
+  "Norden": "north",
+  "zu Fuß gehen": "to walk",
+  "Minuten": "minutes",
+  "weiß": "white",
+  "Tür": "door",
+  "Rina (Name)": "Rina (name)",
+  "Geburt (たんじょうび = Geburtstag)": "birth (たんじょうび = birthday)",
+  "Tag (in たんじょうび)": "day (in たんじょうび)"
+ },
+ "fragen": [
+  {
+   "frage": "What does the note mainly want to say?",
+   "erklaerung": "Sentences 3 and 6: there is a birthday party and Ann is asked to bring drinks – so please come.",
+   "gruende": [
+    "The invitation is the point – Ann should come and bring drinks.",
+    "No cake is mentioned; Rina makes pizza and salad herself.",
+    "No moving house is mentioned.",
+    "Rina does not ask to be picked up – she explains the way."
+   ]
+  },
+  {
+   "frage": "What is Ann to bring?",
+   "erklaerung": "Sentence 6: ジュースをもって来てくれませんか – juice is a drink.",
+   "gruende": [
+    "Rina is making the pizza herself.",
+    "Rina makes the salad too.",
+    "ジュース is a drink – exactly what Rina asks for.",
+    "No present is mentioned."
+   ]
+  },
+  {
+   "frage": "Which statement about Ken is true?",
+   "erklaerung": "Sentence 4: まだいわないでください – he is not to be told yet.",
+   "gruende": [
+    "Rina is preparing it; Ken is not supposed to hear about it.",
+    "If he must not be told yet, he does not know about it.",
+    "Nothing is said about Ken’s work.",
+    "Rina makes the pizza, not Ken."
+   ]
+  },
+  {
+   "frage": "How do you read 北?",
+   "erklaerung": "北 is read きた (north).",
+   "gruende": [
+    "みなみ is south (南).",
+    "ひがし is east (東).",
+    "にし is west (西).",
+    "北 is read きた: north."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ない-form + でください: “please don’t …”.",
+   "beispiel": "Please don’t smoke here."
+  },
+  "g2": {
+   "bedeutung": "て-form + くれませんか: a request to a friend (“could you …?”).",
+   "beispiel": "Could you help me?"
+  },
+  "g3": {
+   "bedeutung": "At the end of a letter: “from …”.",
+   "beispiel": "From Mum"
+  }
+ },
+ "saetze": {
+  "1": "This Saturday is Ken's birthday.",
+  "2": "From 6 p.m., I'm having a small party in my room.",
+  "3": "Please don't tell Ken yet.",
+  "4": "I'll make pizza and salad.",
+  "5": "Anne, could you bring some juice?",
+  "6": "My house is a five-minute walk north of the station."
+ }
+}

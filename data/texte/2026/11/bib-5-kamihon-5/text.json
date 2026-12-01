@@ -1,0 +1,383 @@
+{
+  "id": "bib-5-kamihon-5",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Papier und Bildschirm",
+  "title": [
+    {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+    {"t": "、"},
+    {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "読書", "r": "どくしょ", "g": "Lesen", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "電子", "r": "でんし", "g": "Elektronik, elektronisch", "j": 3},
+        {"t": "書籍", "r": "しょせき", "g": "Bücher", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広まる", "r": "ひろまる", "ruby": [["広", "ひろ"], ["まる", ""]], "g": "sich verbreiten", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "つれ", "b": "つれる", "g": "(につれ = je mehr …, desto)", "j": 4, "gr": "g1"},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いずれ", "g": "beide", "j": 3},
+        {"t": "姿", "r": "すがた", "g": "Gestalt, Aufzug", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "消す", "r": "けす", "ruby": [["消", "け"], ["す", ""]], "g": "ausschalten", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "と", "g": "und"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mit der Verbreitung von E-Books sagen manche, Bücher aus Papier würden irgendwann verschwinden."
+    },
+    {
+      "tokens": [
+        {"t": "確かに", "r": "たしかに", "ruby": [["確", "たし"], ["かに", ""]], "b": "確か", "g": "freilich", "j": 4},
+        {"t": "、"},
+        {"t": "何百冊", "r": "なんびゃくさつ", "say": "なんびゃくさつ", "g": "Hunderte von Bänden"},
+        {"t": "も", "g": "auch"},
+        {"t": "持ち運べる", "r": "もちはこべる", "ruby": [["持", "も"], ["ち", ""], ["運", "はこ"], ["べる", ""]], "g": "mitnehmen können"},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "文字", "r": "もじ", "g": "Schrift", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "まで", "g": "bis"},
+        {"t": "変えられる", "r": "かえられる", "ruby": [["変", "か"], ["えられる", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "便利さ", "r": "べんりさ", "ruby": [["便利", "べんり"], ["さ", ""]], "g": "Bequemlichkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まね", "g": "Nachahmung; まねができない = kann nicht mithalten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "し", "g": "tun, machen"},
+        {"t": "、"},
+        {"t": "移動", "r": "いどう", "g": "Umstellen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とりわけ", "g": "ganz besonders", "j": 1},
+        {"t": "助かる", "r": "たすかる", "ruby": [["助", "たす"], ["かる", ""]], "g": "hilfreich sein", "j": 3},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Gewiss, hunderte Bände mitnehmen und sogar die Schriftgröße ändern zu können, ist eine Bequemlichkeit, die Papier nicht nachahmen kann, und besonders Vielreisenden dürfte sie helfen."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "自身", "r": "じしん", "g": "selbst", "j": 3},
+        {"t": "、"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "タブレット", "g": "Tablet"},
+        {"t": "一台", "r": "いちだい", "g": "ein (Fahrzeug)"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "済ませる", "r": "すませる", "ruby": [["済", "す"], ["ませる", ""]], "b": "済む", "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich selbst komme auf Reisen oft mit einem einzigen Tablet aus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "読み返したい", "r": "よみかえしたい", "ruby": [["読", "よ"], ["み", ""], ["返", "かえ"], ["したい", ""]], "b": "読み返す", "g": "noch einmal lesen"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "やはり", "g": "doch, eben", "j": 4},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "手元", "r": "てもと", "g": "griffbereit, bei sich", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置きたく", "r": "おきたく", "ruby": [["置", "お"], ["きたく", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "厚み", "r": "あつみ", "ruby": [["厚", "あつ"], ["み", ""]], "g": "Dicke"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "読んだ", "r": "よんだ", "ruby": [["読", "よ"], ["んだ", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かり", "r": "わかり", "ruby": [["分", "わ"], ["かり", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "、"},
+        {"t": "書き込み", "r": "かきこみ", "ruby": [["書", "か"], ["き", ""], ["込", "こ"], ["み", ""]], "g": "Randnotiz"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "折り目", "r": "おりめ", "ruby": [["折", "お"], ["り", ""], ["目", "め"]], "g": "Knick"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当時", "r": "とうじ", "g": "damals", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "残っている", "r": "のこっている", "ruby": [["残", "のこ"], ["っている", ""]], "b": "残る", "g": "bleiben, übrig sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "An der Dicke der Seiten erkennt man, wie weit man gelesen hat, und in Randnotizen und Eselsohren bleibt das damalige Ich erhalten."
+    },
+    {
+      "tokens": [
+        {"t": "数年ぶり", "r": "すうねんぶり", "ruby": [["数年", "すうねん"], ["ぶり", ""]], "g": "nach Jahren wieder"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "開いた", "r": "ひらいた", "ruby": [["開", "ひら"], ["いた", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "忘れていた", "r": "わすれていた", "ruby": [["忘", "わす"], ["れていた", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "再会", "r": "さいかい", "g": "Wiedersehen", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "珍しくない", "r": "めずらしくない", "ruby": [["珍", "めずら"], ["しくない", ""]], "b": "珍しい", "g": "selten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nicht selten begegnet man in einem Buch, das man nach Jahren wieder aufschlägt, einem vergessenen Gedanken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "つまり", "g": "das heißt", "j": 3},
+        {"t": "、"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "中身", "r": "なかみ", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "運んでいて", "r": "はこんでいて", "ruby": [["運", "はこ"], ["んでいて", ""]], "b": "運ぶ", "g": "tragen, transportieren", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あたえる", "g": "geben", "j": 3},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch wenn beide denselben Inhalt transportieren, bieten sie dem Lesenden also unterschiedliche Erfahrungen."
+    },
+    {
+      "tokens": [
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "優れている", "r": "すぐれている", "ruby": [["優", "すぐ"], ["れている", ""]], "b": "優れる", "g": "überlegen sein", "j": 3},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "争う", "r": "あらそう", "ruby": [["争", "あらそ"], ["う", ""]], "g": "streiten", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "、"},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "応じて", "r": "おうじて", "ruby": [["応", "おう"], ["じて", ""]], "b": "応ずる", "g": "(に応じて = je nach)", "j": 2, "gr": "g2"},
+        {"t": "選べば", "r": "えらべば", "ruby": [["選", "えら"], ["べば", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Statt zu streiten, was besser ist, kann man doch je nach Zweck wählen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜につれ(て)",
+      "j": 2,
+      "de": "„je mehr …, desto …“ – etwas ändert sich mit.",
+      "ex": "{町|まち}が{大|おお}きくなるにつれ、{車|くるま}も{増|ふ}えた。",
+      "exDe": "Mit dem Wachsen der Stadt nahm auch der Verkehr zu."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に応じて",
+      "j": 2,
+      "de": "„je nach, entsprechend“.",
+      "ex": "{人数|にんずう}に{応|おう}じて{部屋|へや}を{選|えら}ぶ。",
+      "exDe": "Man wählt den Raum je nach Personenzahl."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "電子の本の長所として、述べられているのはどれか。",
+      "qDe": "Welcher Vorzug elektronischer Bücher wird genannt?",
+      "options": ["読んだ{分量|ぶんりょう}が、手でふれるだけで感じ取れる点。", "多くの作品を持ち歩けて、文字を{拡大|かくだい}することもできる点。", "{自分|じぶん}で書き込んだあとが、いつまでも残る点。", "何年たっても、内容が自動で新しくなる点。"],
+      "answer": 1,
+      "explain": "Satz 2: viele tragbar, Schriftgröße änderbar.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das gilt für Papier, nicht für das Gerät.",
+          "ja": "それは紙の本のよさです。",
+          "stellen": [[4, "ページの厚み"]]
+        },
+        {
+          "de": "Das umschreibt „Hunderte mitnehmen und die Schrift verstellen“.",
+          "ja": "たくさん運べて、字も大きくできます。",
+          "stellen": [[1, "何百冊も持ち運べる"]]
+        },
+        {
+          "de": "Notizen und Knicke werden beim Papierbuch genannt.",
+          "ja": "書き込みは紙の本の話です。",
+          "stellen": [[4, "書き込みや折り目"]]
+        },
+        {
+          "de": "Automatische Aktualisierung kommt nicht vor.",
+          "ja": "内容が新しくなる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は旅行のとき、どうすることが多いか。",
+      "qDe": "Wie liest der Verfasser auf Reisen?",
+      "options": ["何度も読んだ紙の本を、数冊かばんに入れていく。", "旅先の書店に寄って、紙の本を新しく買い求める。", "読書はせずに、景色をながめて時間を過ごす。", "{機器|きき}を一つだけ持って行き、それで読書をまかなう。"],
+      "answer": 3,
+      "explain": "Satz 3: ein Tablet genügt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Auf Reisen nimmt der Verfasser meist das Gerät.",
+          "ja": "旅行ではタブレットを使います。",
+          "stellen": [[2, "タブレット一台"]]
+        },
+        {
+          "de": "Ein Buchkauf unterwegs kommt nicht vor.",
+          "ja": "旅先で買う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gelesen wird durchaus.",
+          "ja": "旅行中も読んでいます。",
+          "stellen": [[2, "済ませる"]]
+        },
+        {
+          "de": "Ein Gerät genügt – das ist dasselbe wie „mit einem Tablet auskommen“.",
+          "ja": "タブレット一台で済ませます。",
+          "stellen": [[2, "タブレット一台で済ませる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「当時の{自分|じぶん}が残っている」とは、どういうことか。",
+      "qDe": "Was heißt, „das damalige Ich bleibt erhalten“?",
+      "options": ["本に残したあとから、読んだころの考えがよみがえる。", "本の表紙の裏に、持ち主の写真がはさんである。", "昔の{自分|じぶん}が書いた文章が、本になって売られている。", "紙の本は、年月がたっても少しも{傷|いた}まないでいる。"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Spuren zeigen, was man damals dachte.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Notizen und Knicke erinnern an die Gedanken von damals.",
+          "ja": "書き込みを見て、昔の考えを思い出します。",
+          "stellen": [[5, "忘れていた考えに再会する"]]
+        },
+        {
+          "de": "Fotos werden nicht erwähnt.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eigene Veröffentlichungen sind nicht gemeint.",
+          "ja": "{自分|じぶん}の本を出す話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über die Haltbarkeit sagt der Satz nichts.",
+          "ja": "{傷|いた}まないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["紙の本は、近いうちになくなると考えておくべきである。", "画面で読むほうが、紙よりも深い経験をあたえてくれる。", "二つの形は、何のために読むかによって{使|つか}い{分|わ}ければよい。", "本が好きな人は、紙の本だけを集めるのが望ましい。"],
+      "answer": 2,
+      "explain": "Satz 8: nach dem Zweck wählen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Diese Befürchtung wird nur als Meinung anderer erwähnt.",
+          "ja": "それはほかの人の意見です。",
+          "stellen": [[0, "と言う人がいる"]]
+        },
+        {
+          "de": "Eine Rangfolge lehnt der Text ab.",
+          "ja": "どちらが上かは争わないと言っています。",
+          "stellen": [[7, "どちらが優れているかを争うより"]]
+        },
+        {
+          "de": "Das umschreibt „je nach Zweck auswählen“.",
+          "ja": "{目的|もくてき}に合わせて選べばいいのです。",
+          "stellen": [[7, "目的に応じて選べば"]]
+        },
+        {
+          "de": "Der Verfasser nutzt selbst beides.",
+          "ja": "筆者は両方使っています。",
+          "stellen": [[2, "タブレット"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

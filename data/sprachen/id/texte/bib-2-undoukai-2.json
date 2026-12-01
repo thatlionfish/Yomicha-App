@@ -1,0 +1,116 @@
+{
+ "titel": "Pesta olahraga kampung",
+ "woerter": {
+  "Viertel": "kampung",
+  "(Zugehörigkeit)": "(dari)",
+  "Sportfest": "pesta olahraga",
+  "Oktober": "Oktober",
+  "Sonntag": "hari Minggu",
+  "(Subjekt)": "(subjek)",
+  "da sein, haben": "ada",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "letztes Jahr": "tahun lalu",
+  "dieser, diese": "ini",
+  "kommen": "datang",
+  "weil": "karena",
+  "zum ersten Mal": "pertama kali",
+  "Teilnahme": "ikut serta",
+  "ist": "adalah",
+  "laufen": "berlari",
+  "nicht gut darin": "tidak pandai",
+  "neben": "sebelah",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "einladen": "mengajak",
+  "mitmachen": "ikut",
+  "(macht aus Verb ein Nomen)": "(mengubah kata kerja menjadi kata benda)",
+  "machen": "membuat",
+  "Staffellauf": "estafet",
+  "Beine": "kaki",
+  "langsam": "lambat",
+  "zwei Personen": "dua orang",
+  "überholen": "mendahului",
+  "deshalb": "karena itu",
+  "auch": "juga",
+  "alle": "semua",
+  "groß": "besar",
+  "Stimme": "suara",
+  "Anfeuern": "dukungan",
+  "(für mich) tun": "melakukan (untukku)",
+  "zu Ende sein": "selesai",
+  "danach": "setelah, nanti",
+  "zusammen": "bersama",
+  "Reisbällchen": "onigiri",
+  "(Objekt)": "(objek)",
+  "essen": "makan",
+  "während": "sambil",
+  "viele": "banyak",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "kennen": "kenal",
+  "mehr werden": "bertambah",
+  "froh": "senang",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa “aku” ikut?",
+   "erklaerung": "Kalimat 3: diajak tetangga.",
+   "gruende": [
+    "Karena diajak tetangga.",
+    "Justru tidak pandai.",
+    "Bukan alasannya.",
+    "Acara kampung."
+   ]
+  },
+  {
+   "frage": "Bagaimana estafetnya?",
+   "erklaerung": "Kalimat 4: didahului dua orang.",
+   "gruende": [
+    "Justru didahului.",
+    "Tidak cedera.",
+    "Lambat tapi disemangati.",
+    "Semua menyemangati."
+   ]
+  },
+  {
+   "frage": "Apa yang membuat senang?",
+   "erklaerung": "Kalimat 7: lebih banyak kenalan.",
+   "gruende": [
+    "Hadiah tidak disebut.",
+    "Tidak disebut.",
+    "Pindah tidak disebut.",
+    "Kenalan bertambah."
+   ]
+  },
+  {
+   "frage": "Apa lawan kata にがて?",
+   "erklaerung": "にがて ↔ とくい.",
+   "gruende": [
+    "Hampir sama.",
+    "とくい = pandai.",
+    "大変 = berat.",
+    "必要 = perlu."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Pasif: orang dengan に melakukannya padaku.",
+   "beispiel": "Saya dipuji guru."
+  },
+  "g2": {
+   "bedeutung": "Akar kata kerja + ながら: sambil …",
+   "beispiel": "Saya berjalan sambil mendengar musik."
+  }
+ },
+ "saetze": {
+  "0": "Pada suatu hari Minggu di bulan Oktober, ada pekan olahraga kota.",
+  "1": "Saya baru datang ke kota ini tahun lalu, jadi ini pertama kalinya saya ikut.",
+  "2": "Saya tidak pandai berlari, tetapi diajak tetangga, jadi saya memutuskan ikut.",
+  "3": "Dalam lari estafet, saya lambat dan disalip dua orang.",
+  "4": "Meski begitu, semua orang menyemangati saya dengan suara lantang.",
+  "5": "Setelah selesai, kami makan onigiri bersama sambil banyak mengobrol.",
+  "6": "Saya senang karena kenalan saya di kota bertambah."
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "titel": "Birdsong in the morning",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "Vogel": "bird",
+  "Stimme": "voice",
+  "jeden Morgen": "every morning",
+  "gleich": "same",
+  "Park": "park",
+  "(Objekt)": "(object)",
+  "zu Fuß gehen": "to walk",
+  "und": "and",
+  "(Subjekt)": "(subject)",
+  "Jahreszeit": "season",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(によると = laut)": "(によると = according to)",
+  "sich verändern": "to change",
+  "Sache; das, was …": "thing; the act of …",
+  "bemerken": "to notice",
+  "Frühling": "spring",
+  "(Thema)": "(topic)",
+  "hoch": "high",
+  "Baum": "tree",
+  "oben; より上 = darüber": "above",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "lang": "long",
+  "zirpen, rufen": "to chirp",
+  "oft; gut": "often; well",
+  "klingen": "to sound",
+  "dies": "this",
+  "andere": "other",
+  "man selbst, eigen": "oneself, own",
+  "Ort": "place",
+  "mitteilen": "to let know",
+  "sagen": "to say",
+  "Sommer": "summer",
+  "Ende": "end",
+  "werden": "to become",
+  "plötzlich": "sudden",
+  "wenig": "few",
+  "jedoch": "however",
+  "いなくなる = verschwinden": "いなくなる = to go missing",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "nicht; es gibt nicht": "not; there is not",
+  "alt": "old",
+  "Feder": "feather",
+  "neu": "new",
+  "Zeit, Saison": "season",
+  "weil": "because",
+  "ruhig": "calm",
+  "tun, machen": "to do",
+  "wie man hört": "they say",
+  "Name": "name",
+  "wissen, kennen": "to know",
+  "auch": "also",
+  "Ohr; 耳をすます = lauschen": "ear; 耳をすます = to listen closely",
+  "(耳をすます = lauschen)": "(耳をすます = to listen closely)",
+  "klein": "small",
+  "Unterschied": "difference",
+  "verstehen; wissen": "to understand",
+  "kommen": "to come",
+  "Kopfhörer": "earphones",
+  "abnehmen": "to take off",
+  "gehen, laufen": "to walk",
+  "immer": "always",
+  "Strecke": "route",
+  "ein wenig": "a little",
+  "weit": "spacious",
+  "empfinden": "to feel"
+ },
+ "fragen": [
+  {
+   "frage": "What is the long spring song said to be for?",
+   "erklaerung": "Sentence 3: it tells other birds where the singer is.",
+   "gruende": [
+    "Food is not mentioned.",
+    "Rain is not mentioned.",
+    "The message is for birds, not people.",
+    "It restates announcing its place."
+   ]
+  },
+  {
+   "frage": "Why are there fewer calls at the end of summer?",
+   "erklaerung": "Sentences 5 and 6: the birds are renewing their feathers.",
+   "gruende": [
+    "The birds have not left.",
+    "People are not the cause.",
+    "It restates moulting.",
+    "Trees are not mentioned as a cause."
+   ]
+  },
+  {
+   "frage": "What does the underlined sentence mean?",
+   "erklaerung": "Sentences 4–6: quieter, but the birds are still there.",
+   "gruende": [
+    "Being quiet does not mean being gone.",
+    "The sentence says the opposite.",
+    "Birds are heard in spring too.",
+    "No increase is mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentences 7 and 8: listening makes the usual course feel larger.",
+   "gruende": [
+    "The earphones are taken out.",
+    "It restates discovering differences.",
+    "Names are not necessary.",
+    "It is the same park."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "によって: depending on.",
+   "beispiel": "Customs differ from town to town."
+  },
+  "g2": {
+   "bedeutung": "わけではない: it is not that.",
+   "beispiel": "It's not that I dislike it."
+  }
+ },
+ "saetze": {
+  "0": "If you walk the same park every morning, you notice that birdsong changes with the seasons.",
+  "1": "In spring, you often hear long calls from high in the trees.",
+  "2": "This is said to tell other birds where they are.",
+  "3": "Toward the end of summer, the voices suddenly become few.",
+  "4": "But that doesn't mean the birds are gone.",
+  "5": "It's the season when old feathers are replaced, so they apparently keep quiet.",
+  "6": "Even without knowing the birds' names, if you listen closely you begin to hear small differences.",
+  "7": "On mornings when I walk without earphones, my usual route feels a little more spacious."
+ }
+}

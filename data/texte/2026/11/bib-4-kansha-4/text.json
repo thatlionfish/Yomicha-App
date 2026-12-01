@@ -1,0 +1,373 @@
+{
+  "id": "bib-4-kansha-4",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Versteht man das auch ohne Worte?",
+  "title": [
+    {"t": "言わなくて", "r": "いわなくて", "ruby": [["言", "い"], ["わなくて", ""]], "b": "言う", "g": "sagen", "j": 5},
+    {"t": "も", "g": "auch"},
+    {"t": "分かるだろう", "r": "わかるだろう", "ruby": [["分", "わ"], ["かるだろう", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "暮らしている", "r": "くらしている", "ruby": [["暮", "く"], ["らしている", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "合わせる", "r": "あわせる", "ruby": [["合", "あ"], ["わせる", ""]], "g": "einstellen", "j": 3},
+        {"t": "同僚", "r": "どうりょう", "g": "Kollegin, Kollege", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "言わなく", "r": "いわなく", "ruby": [["言", "い"], ["わなく", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "なりがちだ", "b": "なる", "g": "werden", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Der Familie, mit der man lange zusammenlebt, oder Kollegen, die man täglich sieht, dankt man oft nicht mehr."
+    },
+    {
+      "tokens": [
+        {"t": "わざわざ", "g": "eigens", "j": 1},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しなくて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "伝わっている", "r": "つたわっている", "ruby": [["伝", "つた"], ["わっている", ""]], "b": "伝わる", "g": "sich übertragen", "j": 3},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4, "gr": "g2"},
+        {"t": "だ", "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil man denkt, die Gefühle kämen auch ohne Worte an."
+    },
+    {
+      "tokens": [
+        {"t": "けれども", "g": "jedoch", "j": 4},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "受け取っている", "r": "うけとっている", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["っている", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "みなければ", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ob das Gegenüber es wirklich so empfindet, weiß man jedoch erst, wenn man fragt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ゴミ", "g": "Müll"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "(ゴミを出す = Müll hinausbringen)", "j": 5},
+        {"t": "、"},
+        {"t": "机", "r": "つくえ", "g": "Tisch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ふく", "g": "abwischen", "j": 5},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "できていて", "b": "できる", "g": "erledigt sein", "j": 5},
+        {"t": "当たり前だ", "r": "あたりまえだ", "ruby": [["当", "あ"], ["たり", ""], ["前", "まえ"], ["だ", ""]], "b": "当たり前", "g": "selbstverständlich", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思われやすい", "r": "おもわれやすい", "ruby": [["思", "おも"], ["われやすい", ""]], "b": "思う", "g": "denken"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Solche kleinen Aufgaben gelten leicht als selbstverständlich."
+    },
+    {
+      "tokens": [
+        {"t": "やっている", "b": "やる", "g": "machen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer; だれか = jemand", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "見ていない", "r": "みていない", "ruby": [["見", "み"], ["ていない", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "あるだろう", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer sie erledigt, hat vielleicht manchmal das Gefühl, dass es niemand sieht."
+    },
+    {
+      "tokens": [
+        {"t": "そんな", "g": "so ein, solch", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "「"},
+        {"t": "助かった", "r": "たすかった", "ruby": [["助", "たす"], ["かった", ""]], "b": "助かる", "g": "hilfreich sein", "j": 3},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "一言", "r": "ひとこと", "g": "ein Wort", "j": 3},
+        {"t": "かけられれば", "b": "かける", "g": "(一言かける = etwas sagen)", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "認められた", "r": "みとめられた", "ruby": [["認", "みと"], ["められた", ""]], "b": "認める", "g": "anerkannt werden", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bekommt man dann ein einziges „Das hat mir sehr geholfen“ zu hören, fühlt man seine Arbeit anerkannt."
+    },
+    {
+      "tokens": [
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dank ist nicht nur für große Taten da."
+    },
+    {
+      "tokens": [
+        {"t": "むしろ", "g": "vielmehr", "j": 3, "gr": "g3"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "行い", "r": "おこない", "ruby": [["行", "おこな"], ["い", ""]], "g": "Tun", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づいている", "r": "きづいている", "ruby": [["気", "き"], ["づいている", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "と", "g": "und"},
+        {"t": "知らせる", "r": "しらせる", "ruby": [["知", "し"], ["らせる", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Liegt seine große Bedeutung nicht vielmehr darin zu zeigen, dass man das Alltägliche bemerkt?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜がちだ",
+      "j": 3,
+      "de": "„neigt dazu“.",
+      "ex": "{冬|ふゆ}は{運動|うんどう}が{不足|ふそく}しがちだ。",
+      "exDe": "Im Winter bewegt man sich leicht zu wenig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜はずだ",
+      "j": 3,
+      "de": "„müsste eigentlich“.",
+      "ex": "{彼|かれ}はもう{着|つ}いたはずだ。",
+      "exDe": "Er müsste schon angekommen sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "むしろ",
+      "j": 2,
+      "de": "„vielmehr“.",
+      "ex": "{雨|あめ}より、むしろ{風|かぜ}が{心配|しんぱい}だ。",
+      "exDe": "Mehr als der Regen sorgt mich der Wind."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{身近|みじか}な人にお礼を言わなくなるのは、なぜだと{述|の}べられているか。",
+      "qDe": "Warum dankt man Nahestehenden seltener?",
+      "options": ["相手がしてくれたことを、まったく覚えていないから。", "お礼を言うと、相手がいやがるから。", "口に出さなくても、{感謝|かんしゃ}は{届|とど}いていると思うから。", "忙しくて、顔を合わせる時間がないから。"],
+      "answer": 2,
+      "explain": "Satz 2: Man meint, das Gefühl komme ohnehin an.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Vergessen ist nicht der Grund.",
+          "ja": "忘れる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "いやがるとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 2.",
+          "ja": "言わなくても伝わると考えるからです。",
+          "stellen": [[1, "伝わっているはず"]]
+        },
+        {
+          "de": "Man sieht sich sogar täglich.",
+          "ja": "毎日会っています。",
+          "stellen": [[0, "毎日顔を合わせる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こうした小さな仕事」について、{述|の}べられていることはどれか。",
+      "qDe": "Was wird über diese kleinen Arbeiten gesagt?",
+      "options": ["してあるのが{普通|ふつう}だと見られ、注目されにくい。", "特別な{技術|ぎじゅつ}がないと、できないものである。", "やる人が決まっていないので、だれもやらない。", "時間がかかりすぎるので、{減|へ}らすべきだ。"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Sie gelten als selbstverständlich.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das umschreibt „gelten als selbstverständlich“.",
+          "ja": "当たり前と思われやすいのです。",
+          "stellen": [[4, "当たり前だと思われやすい"]]
+        },
+        {
+          "de": "Es sind alltägliche Handgriffe.",
+          "ja": "難しい仕事ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie werden durchaus erledigt.",
+          "ja": "やっている人がいます。",
+          "stellen": [[5, "やっている側"]]
+        },
+        {
+          "de": "Das wird nicht verlangt.",
+          "ja": "{減|へ}らす話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「助かった」と言われると、どう思えるか。",
+      "qDe": "Was bewirkt ein „Das hat mir geholfen“?",
+      "options": ["次はもっと大きな仕事をしなければと不安になる。", "相手に何かお返しをする必要があると考える。", "これからは、その仕事をしなくてよいと思う。", "{自分|じぶん}のしたことを、きちんと見てもらえたと感じる。"],
+      "answer": 3,
+      "explain": "Satz 7: Die eigene Arbeit wird anerkannt.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Wirkung ist positiv.",
+          "ja": "不安になるとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Gegengaben ist nicht die Rede.",
+          "ja": "お返しの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ergibt sich nicht.",
+          "ja": "やめるという意味ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „die eigene Leistung wird anerkannt“.",
+          "ja": "働きが認められたと思えます。",
+          "stellen": [[6, "認められたと思える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が一番言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["お礼は、特別な場合だけに言うほうが{効果|こうか}がある。", "ふだんの行動への{感謝|かんしゃ}を言葉にすることには、{価値|かち}がある。", "家族の間では、言葉がなくても{十分|じゅうぶん}に{分|わ}かり{合|あ}える。", "小さな仕事は、当番を決めて公平に{分|わ}けるべきだ。"],
+      "answer": 1,
+      "explain": "Satz 9: Dank zeigt, dass man das Alltägliche bemerkt.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Satz 8 widerspricht.",
+          "ja": "大きなことのときだけではありません。",
+          "stellen": [[7, "だけのものではない"]]
+        },
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "いつもの行いに気づいていると伝えることが大切です。",
+          "stellen": [[8, "大きな意味がある"]]
+        },
+        {
+          "de": "Satz 3 zweifelt genau daran.",
+          "ja": "聞かなければ{分|わ}からないと言っています。",
+          "stellen": [[2, "聞いてみなければ分からない"]]
+        },
+        {
+          "de": "Verteilung ist nicht das Thema.",
+          "ja": "{分担|ぶんたん}の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

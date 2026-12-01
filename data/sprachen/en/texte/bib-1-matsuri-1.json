@@ -1,0 +1,103 @@
+{
+ "titel": "The summer festival",
+ "woerter": {
+  "Sommer": "summer",
+  "Fest": "festival",
+  "August": "August",
+  "Anfang": "beginning",
+  "Zuhause": "home",
+  "Nähe": "near",
+  "stattfinden, geben": "to take place, there is",
+  "ich": "I",
+  "Mitbewohnerin": "roommate, housemate",
+  "Risa (Name)": "Risa (name)",
+  "gehen": "to go",
+  "Yukata (leichter Sommerkimono)": "yukata (light summer kimono)",
+  "anziehen, tragen": "to wear, to put on",
+  "zum ersten Mal": "for the first time",
+  "Essen, Speisen": "food",
+  "Stand, Laden": "stall, shop",
+  "viele": "many",
+  "zu zweit": "the two of them",
+  "gebratene Nudeln": "fried noodles",
+  "essen": "to eat",
+  "Saft": "juice",
+  "trinken": "to drink",
+  "acht Uhr": "eight o’clock",
+  "werden": "to become",
+  "Fluss": "river",
+  "oben, über": "above, over",
+  "groß": "big",
+  "Feuerwerk": "fireworks",
+  "aufsteigen": "to go up",
+  "nächstes Jahr": "next year",
+  "zusammen": "together",
+  "kommen": "to come",
+  "Versprechen": "promise",
+  "machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "At about what time did the fireworks go up?",
+   "erklaerung": "Sentence 6: 八時になると – when it was eight o’clock.",
+   "gruende": [
+    "Six o’clock does not appear in the text.",
+    "八時になると、はなびが上がりました – they started at eight.",
+    "Nine o’clock is not mentioned.",
+    "Ten o’clock is wrong; the text says eight."
+   ]
+  },
+  {
+   "frage": "Which statement about Risa is true?",
+   "erklaerung": "Sentence 3: ゆかたをきるのがはじめてでした – it was her first time wearing a yukata.",
+   "gruende": [
+    "She ate fried noodles; she did not sell them.",
+    "はじめて and さいしょ both mean the first time.",
+    "She is the roommate (ルームメイト), not a sister.",
+    "Nothing says she left early – at the end they make plans for next year."
+   ]
+  },
+  {
+   "frage": "What do the two plan to do next year?",
+   "erklaerung": "Sentence 7: 来年もいっしょに来ましょう – they want to come together again.",
+   "gruende": [
+    "The opposite: they want to come together.",
+    "Nothing is said about working at a stall.",
+    "いっしょに来ましょう and やくそく: they promise to meet at the festival again.",
+    "The river is where the fireworks were; there is no swimming."
+   ]
+  },
+  {
+   "frage": "How do you read 八月?",
+   "erklaerung": "八月 is read はちがつ (August).",
+   "gruende": [
+    "Month names end in がつ: はちがつ.",
+    "月 is read げつ in words like 月曜日, not in month names.",
+    "や and つき are other readings of the two characters.",
+    "はち is not shortened before がつ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + の: turns a verb into a noun (“the wearing”).",
+   "beispiel": "I like reading books."
+  },
+  "g2": {
+   "bedeutung": "Time + になると: “when it gets to …”.",
+   "beispiel": "When it turns five, the shop closes."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + ましょう: a friendly suggestion (“let’s …”).",
+   "beispiel": "Let’s go home together."
+  }
+ },
+ "saetze": {
+  "0": "In early August there was a festival near my home.",
+  "1": "I went with my roommate Lisa.",
+  "2": "It was Lisa's first time wearing a yukata.",
+  "4": "The two of us ate fried noodles and drank juice.",
+  "5": "At eight o'clock, big fireworks went up over the river.",
+  "6": "\"Let's come together again next year,\" we promised each other."
+ }
+}

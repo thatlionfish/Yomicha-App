@@ -1,0 +1,124 @@
+{
+ "titel": "A trip to Hokkaido",
+ "woerter": {
+  "Hokkaidō": "Hokkaido",
+  "Reise": "trip",
+  "Sommerferien": "summer holidays",
+  "Familie": "family",
+  "mit; als (家族で = als Familie)": "with; as (家族で = as a family)",
+  "nach": "to",
+  "fahren, gehen": "to go",
+  "Tokio": "Tokyo",
+  "von": "from",
+  "Flugzeug": "aeroplane",
+  "eine Stunde": "one hour",
+  "halb": "half",
+  "ungefähr": "about",
+  "als (Vergleich)": "than (comparison)",
+  "viel (mehr)": "much (more)",
+  "kühl, angenehm frisch": "cool, pleasant",
+  "erster Tag": "first day",
+  "Kuh, Rind": "cow",
+  "viele": "many",
+  "da sein": "to be there",
+  "Ort": "place",
+  "Kalb": "calf",
+  "Milch": "milk",
+  "geben": "to give",
+  "zweiter Tag": "second day",
+  "Meer": "sea",
+  "Nähe": "near",
+  "Laden, Restaurant": "shop, restaurant",
+  "frisch, neu": "fresh",
+  "Fisch": "fish",
+  "essen": "to eat",
+  "danach, außerdem": "and then",
+  "Eiscreme": "ice cream",
+  "auch": "also",
+  "Stadt": "town",
+  "Mensch": "person",
+  "alle": "everyone",
+  "freundlich, hilfsbereit": "kind, helpful",
+  "Weg": "way",
+  "wissen": "to know",
+  "wenn, als": "when",
+  "Karte, Stadtplan": "map",
+  "zeichnen": "to draw",
+  "(für mich) tun": "(do for us)",
+  "zurückkehren": "to return",
+  "jenes": "that",
+  "Geschmack": "taste",
+  "vergessen": "to forget",
+  "nächstes Mal": "next time",
+  "Winter": "winter",
+  "(versuchen)": "(try)",
+  "verstehen": "to understand"
+ },
+ "fragen": [
+  {
+   "frage": "What was the weather like in Hokkaido?",
+   "erklaerung": "Sentence 3: much cooler than Tokyo – so not as hot as Tokyo.",
+   "gruende": [
+    "The opposite: Hokkaido was much cooler than Tokyo.",
+    "“Not as hot as Tokyo” says the same as 東京より、ずっとすずしかった.",
+    "The text says nothing about rain.",
+    "ずっと marks a big difference – so it was not the same as Tokyo."
+   ]
+  },
+  {
+   "frage": "What did they do on the first day?",
+   "erklaerung": "Sentence 4: 子牛にミルクをあげました – they fed a calf. The fish was on the second day.",
+   "gruende": [
+    "子牛にミルクをあげました means they gave milk to a calf.",
+    "No swimming is mentioned; only the second day’s restaurant was near the sea.",
+    "Wrong day: the fish came on the second day.",
+    "No map was bought – local people drew one."
+   ]
+  },
+  {
+   "frage": "According to the text, what is true about the people in the town?",
+   "erklaerung": "Sentence 7: when they didn’t know the way, people drew them a map.",
+   "gruende": [
+    "道が分からないとき、地図をかいてくれました – they showed the way by drawing a map.",
+    "かいて here means drew, not sold.",
+    "The text does not call them busy; they were kind and helped.",
+    "How much they talked is not stated; the point is how helpful they were."
+   ]
+  },
+  {
+   "frage": "How do you read 旅行?",
+   "erklaerung": "旅行 is read りょこう (trip).",
+   "gruende": [
+    "旅 = りょ, 行 = こう: りょこう (trip).",
+    "The first part is short: りょ, not りょう.",
+    "旅 is read たび on its own; in 旅行 it is りょ.",
+    "Here 行 is read こう, not ぎょう."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Comparison: “A is …-er than B”.",
+   "beispiel": "The train is faster than the bus."
+  },
+  "g2": {
+   "bedeutung": "Number + 目: ordinal, “the …th”.",
+   "beispiel": "It went well the second time."
+  },
+  "g3": {
+   "bedeutung": "Negative potential: “cannot …” (わすれる → わすれられない).",
+   "beispiel": "It’s too spicy, I can’t eat it."
+  },
+  "g4": {
+   "bedeutung": "て-form + みたい: “want to (try) …”.",
+   "beispiel": "I want to climb Mount Fuji one day."
+  }
+ },
+ "saetze": {
+  "0": "During summer vacation, I went on a trip to Hokkaido with my family.",
+  "2": "Hokkaido was much cooler than Tokyo.",
+  "3": "On the first day, at a place with lots of cows, I gave milk to a calf.",
+  "4": "On the second day, I ate fresh fish at a shop near the sea.",
+  "6": "Everyone in the town was kind, and when I didn't know the way, they drew me a map."
+ }
+}

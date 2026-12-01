@@ -1,0 +1,288 @@
+{
+  "id": "bib-2-wasuremono-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ein Tag ohne Handy",
+  "title": [
+    {"t": "電話", "r": "でんわ", "g": "Telefon, Handy", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "わすれた", "b": "わすれる", "g": "vergessen", "j": 5},
+    {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今朝", "r": "けさ", "g": "heute früh", "j": 5},
+        {"t": "、"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "わすれて", "b": "わすれる", "g": "vergessen", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute Morgen habe ich mein Smartphone zu Hause vergessen und bin so zur Arbeit gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しんぱい", "g": "Sorge"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Handy", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見ていた", "r": "みていた", "ruby": [["見", "み"], ["ていた", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Denn Karte und Uhrzeit hatte ich immer auf dem Telefon nachgesehen."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "昼休み", "r": "ひるやすみ", "ruby": [["昼休", "ひるやす"], ["み", ""]], "g": "Mittagspause", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ゲーム", "g": "Spiel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しないで", "b": "する", "g": "machen", "j": 5, "gr": "g1"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, macht Spaß", "j": 5},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "たまに", "g": "ab und zu", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Handy", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5},
+        {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "losgehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich finde, es ist auch gut, ab und zu ohne Telefon aus dem Haus zu gehen."
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "ためして", "b": "ためす", "g": "ausprobieren", "j": 3, "gr": "g2"},
+        {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないで",
+      "j": 5,
+      "de": "Verb (ない-Form) + で: ohne zu …",
+      "ex": "{朝|あさ}ごはんを{食|た}べないで{出|で}ました。",
+      "exDe": "Ich bin ohne Frühstück losgegangen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "Verb (て-Form) + みる: etwas ausprobieren.",
+      "ex": "この{服|ふく}を{着|き}てみます。",
+      "exDe": "Ich probiere dieses Kleidungsstück an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "朝、何がありましたか。",
+      "qDe": "Was passierte am Morgen?",
+      "options": ["会社に行くのをわすれました。", "電話を持たずに出かけました。", "新しい電話を買いました。", "駅で電話をなくしました。"],
+      "answer": 1,
+      "explain": "Satz 1: Das Handy blieb zu Hause.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Zur Arbeit ging die Person.",
+          "ja": "会社へは行きました。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Das Handy blieb zu Hause.",
+          "ja": "家にわすれました。",
+          "stellen": [[0, "家にわすれて"]]
+        },
+        {
+          "de": "Gekauft wurde nichts.",
+          "ja": "買っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Verloren ging es nicht, es liegt daheim.",
+          "ja": "家にあります。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめにしんぱいだったのはなぜですか。",
+      "qDe": "Warum war die Person besorgt?",
+      "options": ["会社の人と話すのがこわかったから", "駅の時計がこわれていたから", "道や{時刻|じこく}を{調|しら}べる物がなかったから", "昼ごはんがなかったから"],
+      "answer": 2,
+      "explain": "Satz 3: Karte und Uhrzeit kamen sonst vom Handy.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Angst vor Kollegen kommt nicht vor.",
+          "ja": "こわいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Bahnhofsuhr half gerade.",
+          "ja": "時計は見られました。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Karte und Uhrzeit kamen sonst vom Handy.",
+          "ja": "いつも電話で見ていたからです。",
+          "stellen": [[2, "地図も時間も"]]
+        },
+        {
+          "de": "Vom Essen ist keine Rede.",
+          "ja": "昼ごはんの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人はどう思いましたか。",
+      "qDe": "Welches Fazit zieht die Person?",
+      "options": ["電話は二つ持つほうがいい。", "電話を使うのはもうやめる。", "昼休みは一人でいるべきだ。", "ときどきは電話なしの外出もよい。"],
+      "answer": 3,
+      "explain": "Satz 7: Ab und zu ohne Handy ist auch gut.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Zwei Geräte werden nicht empfohlen.",
+          "ja": "二つとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ganz aufgeben will die Person nicht.",
+          "ja": "「たまには」と書いてあります。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil war schön.",
+          "ja": "会社の人と話して楽しかったです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ab und zu ohne Handy ist auch gut.",
+          "ja": "おいて出かけるのもいいと思っています。",
+          "stellen": [[6, "たまには電話をおいて出かけるのもいい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「地図」の読み方はどれですか。",
+      "qDe": "Wie liest man 地図?",
+      "options": ["ちず", "ちかく", "じかん", "とけい"],
+      "answer": 0,
+      "explain": "地図 liest man ちず.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: 地図 liest man ちず.",
+          "ja": "地図（ちず）です。",
+          "stellen": [[2, "地図"]]
+        },
+        {
+          "de": "ちかく schreibt man 近く.",
+          "ja": "ちかくは近くです。",
+          "stellen": []
+        },
+        {
+          "de": "じかん schreibt man 時間.",
+          "ja": "じかんは時間です。",
+          "stellen": []
+        },
+        {
+          "de": "とけい schreibt man 時計.",
+          "ja": "とけいは時計です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

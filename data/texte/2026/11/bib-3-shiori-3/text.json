@@ -1,0 +1,313 @@
+{
+  "id": "bib-3-shiori-3",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Ein selbst gemachtes Lesezeichen",
+  "title": [
+    {"t": "手作り", "r": "てづくり", "ruby": [["手作", "てづく"], ["り", ""]], "g": "selbst gemacht"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "しおり", "g": "Lesezeichen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "ざっし", "g": "Zeitschrift", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "はさんで", "b": "はさむ", "g": "dazwischenlegen", "j": 2},
+        {"t": "おいた", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Ein rotes Blatt, das ich im Herbst im Park gefunden hatte, habe ich zwischen die Seiten einer alten Zeitschrift gelegt."
+    },
+    {
+      "tokens": [
+        {"t": "二週間後", "r": "にしゅうかんご", "g": "zwei Wochen später", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "うすく", "b": "うすい", "g": "dünn", "j": 5},
+        {"t": "平らに", "r": "たいらに", "ruby": [["平", "たい"], ["らに", ""]], "b": "平ら", "g": "flach", "j": 3},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "残っていた", "r": "のこっていた", "ruby": [["残", "のこ"], ["っていた", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als ich sie zwei Wochen später aufschlug, war das Blatt dünn und flach wie Papier, und die rote Farbe war erhalten geblieben."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "はって", "b": "はう", "g": "aufkleben", "j": 2},
+        {"t": "、"},
+        {"t": "とうめいな", "b": "とうめい", "g": "durchsichtig", "j": 2},
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のせる", "g": "darauflegen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "しおり", "g": "Lesezeichen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "作り方", "r": "つくりかた", "ruby": [["作", "つく"], ["り", ""], ["方", "かた"]], "g": "Zubereitung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "かんたんで", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "かからない", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Herstellung ist ganz einfach und kostet fast nichts."
+    },
+    {
+      "tokens": [
+        {"t": "読みかけ", "r": "よみかけ", "ruby": [["読", "よ"], ["みかけ", ""]], "g": "angelesen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4, "gr": "g1"},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ひろった", "b": "ひろう", "g": "aufheben", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Jedes Mal, wenn ich mein angefangenes Buch aufschlage, denke ich an den blauen Himmel des Tages, an dem ich das Blatt aufgehoben habe."
+    },
+    {
+      "tokens": [
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)", "j": 5},
+        {"t": "プレゼント", "g": "Geschenk", "j": 4, "gr": "g2"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g2", "bg": "tun, machen"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "喜んで", "r": "よろこんで", "ruby": [["喜", "よろこ"], ["んで", ""]], "b": "喜ぶ", "g": "sich freuen", "j": 4},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich auch einem Freund eines schenkte, freute er sich sehr."
+    },
+    {
+      "tokens": [
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なくて", "b": "ない", "g": "(ではなくても = auch wenn nicht)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけた", "b": "かける", "g": "(電話をかける = anrufen)", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "伝わるようだ", "r": "つたわるようだ", "ruby": [["伝", "つた"], ["わるようだ", ""]], "b": "伝わる", "g": "sich übertragen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Selbst wenn etwas nicht teuer ist: Dinge, in die man Mühe gesteckt hat, übermitteln anscheinend Gefühle."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たびに",
+      "j": 3,
+      "de": "„jedes Mal, wenn …“.",
+      "ex": "この{曲|きょく}を{聞|き}くたびに、{旅|たび}を{思|おも}い{出|だ}す。",
+      "exDe": "Bei jedem Hören denke ich an die Reise."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たところ",
+      "j": 3,
+      "de": "„als ich …, (ergab sich)“.",
+      "ex": "{先生|せんせい}に{聞|き}いたところ、すぐ{分|わ}かった。",
+      "exDe": "Als ich fragte, wurde es sofort klar."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "葉を{雑誌|ざっし}にはさんでおくと、どうなったか。",
+      "qDe": "Was geschah mit dem Blatt in der Zeitschrift?",
+      "options": ["二週間ほどで、うすくて平たい形になった。", "すぐに色がなくなり、白くなった。", "大きくなって、本からはみ出した。", "{雑誌|ざっし}の紙が、赤くそまった。"],
+      "answer": 0,
+      "explain": "Satz 2: dünn und flach wie Papier.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Form und Dauer stimmen.",
+          "ja": "うすく、平らになりました。",
+          "stellen": [[1, "紙のようにうすく平らに"]]
+        },
+        {
+          "de": "Von Farbverlust steht nichts da.",
+          "ja": "色が消えた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es wurde nicht größer.",
+          "ja": "大きくなっていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Zeitschrift verfärbte sich nicht.",
+          "ja": "{雑誌|ざっし}の色の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このしおりの作り方について、正しいものはどれか。",
+      "qDe": "Was stimmt zur Herstellung?",
+      "options": ["一年以上待たなければできない。", "{材料|ざいりょう}が高くて、たくさんは作れない。", "手間は少なく、費用もあまり必要ない。", "特別な{機械|きかい}がなければ作れない。"],
+      "answer": 2,
+      "explain": "Satz 4: sehr einfach und fast kostenlos.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Zwei Wochen genügten.",
+          "ja": "二週間でできました。",
+          "stellen": [[1, "二週間後"]]
+        },
+        {
+          "de": "Teuer ist nichts.",
+          "ja": "お金はほとんどかかりません。",
+          "stellen": [[3, "お金もほとんどかからない"]]
+        },
+        {
+          "de": "„Einfach, kaum Geld“ ist umschrieben.",
+          "ja": "{簡単|かんたん}で、お金もほとんどいりません。",
+          "stellen": [[3, "とてもかんたんで、お金もほとんどかからない"]]
+        },
+        {
+          "de": "Eine Maschine kommt nicht vor.",
+          "ja": "{機械|きかい}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本を開くたびに、{筆者|ひっしゃ}は何を思うか。",
+      "qDe": "Woran denkt die Person beim Aufschlagen?",
+      "options": ["友人に会えなかった日のこと。", "読み終わった本の最後の場面。", "{雑誌|ざっし}を買った店の人の顔。", "葉を取った日の、晴れた空の様子。"],
+      "answer": 3,
+      "explain": "Satz 5: an den blauen Himmel jenes Tages.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Ein verpasstes Treffen kommt nicht vor.",
+          "ja": "友人に会えない話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Buchende wird nicht erwähnt.",
+          "ja": "本の終わりの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Laden kommt nicht vor.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Blauer Himmel“ wird zu „klarer Himmel“.",
+          "ja": "葉をひろった日の空を思い出します。",
+          "stellen": [[4, "葉をひろった日の青い空"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["{贈|おく}り{物|もの}は、高いほど喜ばれる。", "値段が安くても、{自分|じぶん}で作った物は心が{届|とど}く。", "しおりは、店で買うほうがきれいだ。", "手作りの物は、人にあげないほうがよい。"],
+      "answer": 1,
+      "explain": "Satz 7: Selbstgemachtes vermittelt Gefühle.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Der Preis ist nicht entscheidend.",
+          "ja": "高くなくてもいいと言っています。",
+          "stellen": [[6, "高い物ではなくても"]]
+        },
+        {
+          "de": "Das umschreibt den letzten Satz.",
+          "ja": "手をかけた物は気持ちが伝わります。",
+          "stellen": [[6, "手をかけた物には気持ちが伝わる"]]
+        },
+        {
+          "de": "Gekaufte werden nicht verglichen.",
+          "ja": "店の物との{比|くら}べはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Freund freute sich.",
+          "ja": "友人は喜びました。",
+          "stellen": [[5, "喜んでくれた"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

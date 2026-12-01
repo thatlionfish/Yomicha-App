@@ -1,0 +1,110 @@
+{
+ "titel": "Wisata bus singkat",
+ "woerter": {
+  "Bus": "bus",
+  "(Zugehörigkeit)": "(dari)",
+  "klein": "kecil",
+  "Reise": "perjalanan",
+  "(土よう日 = Samstag)": "(土よう日 = hari Sabtu)",
+  "Tag": "hari",
+  "Freund, Freundin": "teman",
+  "und": "dan",
+  "Busausflug": "wisata bus",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "gehen": "pergi",
+  "Morgen": "pagi",
+  "acht Uhr": "jam delapan",
+  "Bahnhof": "stasiun",
+  "vor; vorher": "di depan; sebelum",
+  "(Objekt)": "(objek)",
+  "hinausgehen": "keluar",
+  "Mitte, Inneres": "dalam",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Süßigkeiten": "camilan manis",
+  "essen": "makan",
+  "während (gleichzeitig)": "sambil",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "Anfang": "awal",
+  "groß": "besar",
+  "Fluss": "sungai",
+  "sehen": "melihat",
+  "danach": "setelah, nanti",
+  "alt (Dinge)": "usang, lama",
+  "Tempel": "kuil",
+  "an": "untuk",
+  "Mittag": "siang",
+  "Reis, Essen": "nasi, makanan",
+  "(Thema)": "(topik)",
+  "lecker": "enak",
+  "Udon-Nudeln": "udon",
+  "ist": "adalah",
+  "(Vergangenheit)": "(lampau)",
+  "Rückweg": "perjalanan pulang",
+  "zwei Personen; 二人とも = alle beide": "berdua; 二人とも = keduanya",
+  "oft; gut": "sering",
+  "schlafen": "tidur",
+  "außerdem; wieder": "lagi",
+  "zwei Personen": "dua orang",
+  "gehen, fahren": "pergi",
+  "völlig erschöpft": "capek sekali"
+ },
+ "fragen": [
+  {
+   "frage": "Jam berapa bus berangkat?",
+   "erklaerung": "Kalimat 2: jam delapan.",
+   "gruende": [
+    "Benar: jam delapan pagi.",
+    "Bukan jam tujuh.",
+    "Bukan jam sembilan.",
+    "Itu pagi hari."
+   ]
+  },
+  {
+   "frage": "Apa yang dilihat sebelum kuil?",
+   "erklaerung": "Kalimat 4: pertama sungai besar.",
+   "gruende": [
+    "Tidak ada gunung.",
+    "Tidak ada laut.",
+    "Benar: sungai lebih dulu.",
+    "Yang tua adalah kuil."
+   ]
+  },
+  {
+   "frage": "Saat pulang mereka bagaimana?",
+   "erklaerung": "Kalimat 6: keduanya tertidur.",
+   "gruende": [
+    "Udon untuk makan siang.",
+    "Benar: keduanya tidur.",
+    "Mereka mengobrol saat berangkat.",
+    "Foto tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bentuk 'sambil makan' yang benar?",
+   "erklaerung": "ながら menempel pada bentuk masu: 食べながら.",
+   "gruende": [
+    "Bentuk kamus tidak bisa.",
+    "Bentuk te tidak bisa.",
+    "Bentuk ta tidak bisa.",
+    "Benar: batang masu + ながら."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Akar kata + ながら: sambil …",
+   "beispiel": "Saya berjalan sambil mendengar musik."
+  },
+  "g2": {
+   "bedeutung": "Akar kata + たい: ingin …",
+   "beispiel": "Saya ingin pergi ke Jepang."
+  }
+ },
+ "saetze": {
+  "1": "Pukul delapan pagi kami berangkat dari depan stasiun.",
+  "2": "Di dalam bus kami mengobrol sambil makan camilan.",
+  "3": "Pertama kami melihat sungai besar, lalu pergi ke kuil tua.",
+  "4": "Makan siangnya udon yang enak.",
+  "5": "Di bus pulang, kami berdua capek sekali dan tidur nyenyak."
+ }
+}

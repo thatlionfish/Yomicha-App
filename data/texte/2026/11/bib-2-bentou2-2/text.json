@@ -1,0 +1,287 @@
+{
+  "id": "bib-2-bentou2-2",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Mein Lunchbox-Alltag",
+  "title": [
+    {"t": "べんとう", "g": "Lunchbox", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+    {"t": "毎日", "r": "まいにち", "g": "jeder Tag", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "、"},
+        {"t": "昼ごはん", "r": "ひるごはん", "ruby": [["昼", "ひる"], ["ごはん", ""]], "g": "Mittagessen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "selbst", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "べんとう", "g": "Lunchbox", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang, zuerst", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たいへん", "g": "mühsam", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am Anfang war es mühsam, früh aufzustehen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht, Abend", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "切って", "r": "きって", "ruby": [["切", "き"], ["って", ""]], "b": "切る", "g": "schneiden", "j": 5, "gr": "g1"},
+        {"t": "おく", "g": "im Voraus tun", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb habe ich beschlossen, das Gemüse schon am Vorabend zu schneiden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そう", "g": "scheinbar", "j": 5},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "作れるように", "r": "つくれるように", "ruby": [["作", "つく"], ["れるように", ""]], "b": "作れる", "g": "machen können", "gr": "g2"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Dadurch konnte ich es morgens in fünfzehn Minuten zubereiten."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "かからなく", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es kostet auch weniger Geld als früher."
+    },
+    {
+      "tokens": [
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "おいしそう", "b": "おいしい", "g": "sieht lecker aus", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言われる", "r": "いわれる", "ruby": [["言", "い"], ["われる", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "うれしく", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn Kollegen in der Firma sagen, dass es lecker aussieht, freue ich mich."
+    },
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "みる", "g": "ausprobieren", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nächste Woche will ich zum ersten Mal Fisch hineintun."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "て-Form + おく: vorsorglich tun.",
+      "ex": "ビールを{冷|ひ}やしておきます。",
+      "exDe": "Ich stelle das Bier vorher kalt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "j": 4,
+      "de": "Potentialform + ようになる: nun können.",
+      "ex": "{泳|およ}げるようになりました。",
+      "exDe": "Ich kann jetzt schwimmen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめにたいへんだったことは何ですか。",
+      "qDe": "Was war anfangs mühsam?",
+      "options": ["やさいを切ること", "魚を料理すること", "会社の人と話すこと", "朝、早く目を{覚|さ}ますこと"],
+      "answer": 3,
+      "explain": "Satz 2: früh aufstehen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das ist die Lösung.",
+          "ja": "切るのはくふうです。",
+          "stellen": [[2, "やさいを切っておく"]]
+        },
+        {
+          "de": "Fisch ist erst geplant.",
+          "ja": "魚は来週です。",
+          "stellen": [[6, "魚を入れてみる"]]
+        },
+        {
+          "de": "Das ist nicht mühsam.",
+          "ja": "うれしいことです。",
+          "stellen": [[5, "会社の人に"]]
+        },
+        {
+          "de": "Umschreibt 早く起きる.",
+          "ja": "早く起きることです。",
+          "stellen": [[1, "朝早く起きるのがたいへんでした"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "朝、{十五分|じゅうごふん}で作れるようになったのは、なぜですか。",
+      "qDe": "Warum geht es morgens jetzt so schnell?",
+      "options": ["前の日のうちに{材料|ざいりょう}を{準備|じゅんび}するから", "昼ごはんを少なくしたから", "会社の人が{手伝|てつだ}うから", "早く起きるのをやめたから"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: abends vorgeschnitten.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Umschreibt 前の夜に切っておく.",
+          "ja": "夜にやさいを切るからです。",
+          "stellen": [[2, "前の夜にやさいを切っておく"]]
+        },
+        {
+          "de": "Die Menge ist kein Thema.",
+          "ja": "{量|りょう}の話はありません。",
+          "stellen": [[4, "お金も"]]
+        },
+        {
+          "de": "Sie loben nur.",
+          "ja": "ほめるだけです。",
+          "stellen": [[5, "会社の人に"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "やめたとは書いていません。",
+          "stellen": [[1, "早く起きる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "べんとうにしてから、どんなよいことがありましたか。",
+      "qDe": "Was ist seitdem besser?",
+      "options": ["昼休みが長くなった", "使うお金がへった", "魚が{好|す}きになった", "朝、ゆっくりねられるようになった"],
+      "answer": 1,
+      "explain": "Satz 5: weniger Ausgaben.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Pause ist kein Thema.",
+          "ja": "休みの話はありません。",
+          "stellen": [[5, "会社"]]
+        },
+        {
+          "de": "Umschreibt お金がかからなくなった.",
+          "ja": "お金が少なくなりました。",
+          "stellen": [[4, "お金も、前よりかからなくなりました"]]
+        },
+        {
+          "de": "Fisch kommt erst noch.",
+          "ja": "まだ入れていません。",
+          "stellen": [[6, "はじめて魚を"]]
+        },
+        {
+          "de": "Vom Ausschlafen steht nichts da.",
+          "ja": "ねる時間は書いていません。",
+          "stellen": [[3, "朝は十五分で"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「入れてみる」の「みる」の意味はどれですか。",
+      "qDe": "Was bedeutet „みる“ in „入れてみる“?",
+      "options": ["目で見る", "人に見せる", "ためしにする", "もうやめる"],
+      "answer": 2,
+      "explain": "てみる = ausprobieren.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Mit Sehen hat es hier nichts zu tun.",
+          "ja": "見る意味ではありません。",
+          "stellen": [[6, "みる"]]
+        },
+        {
+          "de": "Zeigen heißt es nicht.",
+          "ja": "見せる意味ではありません。",
+          "stellen": [[6, "入れてみる"]]
+        },
+        {
+          "de": "てみる: probeweise tun.",
+          "ja": "一度やってみる、という意味です。",
+          "stellen": [[6, "入れてみるつもり"]]
+        },
+        {
+          "de": "Aufhören heißt es nicht.",
+          "ja": "はんたいです。",
+          "stellen": [[6, "みる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

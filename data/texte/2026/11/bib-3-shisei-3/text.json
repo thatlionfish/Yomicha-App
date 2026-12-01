@@ -1,0 +1,363 @@
+{
+  "id": "bib-3-shisei-3",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Richtig sitzen",
+  "title": [
+    {"t": "座り方", "r": "すわりかた", "ruby": [["座", "すわ"], ["り", ""], ["方", "かた"]], "g": "Sitzweise"},
+    {"t": "を"},
+    {"t": "見直す", "r": "みなおす", "ruby": [["見直", "みなお"], ["す", ""]], "g": "überdenken", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "に"},
+        {"t": "向かう", "r": "むかう", "ruby": [["向", "む"], ["かう", ""]], "g": "sitzen vor", "j": 4},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に"},
+        {"t": "首", "r": "くび", "g": "Hals", "j": 4},
+        {"t": "が"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "へ"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "nach vorn kommen", "j": 5},
+        {"t": "、"},
+        {"t": "せなか", "g": "Rücken", "j": 4},
+        {"t": "も"},
+        {"t": "まるく", "b": "まるい", "g": "rund", "j": 5, "gr": "g1"},
+        {"t": "なりがちだ", "b": "なる", "g": "werden", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wer am Computer arbeitet, schiebt leicht unbemerkt den Kopf vor und macht den Rücken rund."
+    },
+    {
+      "tokens": [
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "かた", "g": "Schultern", "j": 5},
+        {"t": "が"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g2"},
+        {"t": "せい", "g": "wegen (negativ)", "j": 5, "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "も", "gr": "g2"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dass die Schultern am Abend schwer werden, liegt vielleicht daran."
+    },
+    {
+      "tokens": [
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "しせい", "g": "Haltung", "j": 2},
+        {"t": "と"},
+        {"t": "いって", "b": "いう", "g": "からといって = bloß weil", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "背中", "r": "せなか", "g": "Rücken", "j": 4},
+        {"t": "を"},
+        {"t": "ぴん", "g": "ぴんと = kerzengerade", "j": 3},
+        {"t": "と"},
+        {"t": "のばした", "b": "のばす", "g": "strecken", "j": 3},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "何時間", "r": "なんじかん", "g": "stundenlang"},
+        {"t": "も"},
+        {"t": "座る", "r": "すわる", "ruby": [["座", "すわ"], ["る", ""]], "g": "sitzen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eine gute Haltung bedeutet allerdings nicht, stundenlang kerzengerade sitzen zu müssen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "どんなに", "b": "どんな", "g": "was für ein", "j": 5},
+        {"t": "正しい", "r": "ただしい", "ruby": [["正", "ただ"], ["しい", ""]], "g": "richtig", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "でいれ", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "ば"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "は"},
+        {"t": "つかれる", "b": "つく", "g": "müde werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "So richtig die Haltung auch sein mag: Bleibt man lange gleich, ermüdet der Körper."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の"},
+        {"t": "高さ", "r": "たかさ", "ruby": [["高", "たか"], ["さ", ""]], "g": "Höhe"},
+        {"t": "に"},
+        {"t": "上げ", "r": "あげ", "ruby": [["上", "あ"], ["げ", ""]], "b": "上げる", "g": "höher stellen", "j": 5},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "が"},
+        {"t": "しっかり", "g": "fest, ganz", "j": 4},
+        {"t": "ゆか", "g": "Boden", "j": 3},
+        {"t": "に"},
+        {"t": "つくように", "b": "つく", "g": "berühren", "j": 5},
+        {"t": "いす", "g": "Stuhl", "j": 5},
+        {"t": "を"},
+        {"t": "合わせた", "r": "あわせた", "ruby": [["合", "あ"], ["わせた", ""]], "b": "合わせる", "g": "einstellen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Zuerst habe ich den Bildschirm auf Augenhöhe gebracht und den Stuhl so eingestellt, dass die Füße fest auf dem Boden stehen."
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "三十分ごと", "r": "さんじゅっぷんごと", "ruby": [["三十分", "さんじゅっぷん"], ["ごと", ""]], "g": "alle 30 Minuten", "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "タイマー", "g": "Wecker", "j": 1},
+        {"t": "を"},
+        {"t": "鳴らし", "r": "ならし", "ruby": [["鳴", "な"], ["らし", ""]], "b": "鳴らす", "g": "klingeln lassen", "j": 3},
+        {"t": "、"},
+        {"t": "立って", "r": "たって", "ruby": [["立", "た"], ["って", ""]], "b": "立つ", "g": "aufstehen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を"},
+        {"t": "くみ", "b": "くむ", "g": "holen (Wasser)", "j": 3},
+        {"t": "に"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Und ich lasse alle dreißig Minuten den Timer klingeln, stehe auf und hole Wasser."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "だけ"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の"},
+        {"t": "かた", "g": "Schultern", "j": 5},
+        {"t": "の"},
+        {"t": "重さ", "r": "おもさ", "ruby": [["重", "おも"], ["さ", ""]], "g": "Schwere"},
+        {"t": "が"},
+        {"t": "ずいぶん", "g": "deutlich", "j": 4},
+        {"t": "かるく", "b": "かるい", "g": "leicht", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Allein dadurch sind meine Schultern beim Nachhausegehen deutlich leichter geworden."
+    },
+    {
+      "tokens": [
+        {"t": "完全な", "r": "かんぜんな", "ruby": [["完全", "かんぜん"], ["な", ""]], "b": "完全", "g": "perfekt", "j": 3},
+        {"t": "座り方", "r": "すわりかた", "ruby": [["座", "すわ"], ["り", ""], ["方", "かた"]], "g": "Sitzweise"},
+        {"t": "を"},
+        {"t": "さがす", "g": "suchen", "j": 4},
+        {"t": "より"},
+        {"t": "、"},
+        {"t": "こまめに", "b": "こまめ", "g": "häufig, oft zwischendurch"},
+        {"t": "動く", "r": "うごく", "ruby": [["動", "うご"], ["く", ""]], "g": "sich bewegen", "j": 4},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich glaube, wichtiger als die perfekte Sitzhaltung zu suchen ist es, Anlässe für häufige Bewegung zu schaffen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜がち",
+      "j": 3,
+      "de": "Verbstamm + がち: neigt dazu …",
+      "ex": "{冬|ふゆ}は{運動|うんどう}が{少|すく}なくなりがちだ。",
+      "exDe": "Im Winter bewegt man sich leicht zu wenig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜せい",
+      "j": 3,
+      "de": "そのせい: daran (liegt es, negativ).",
+      "ex": "{雨|あめ}のせいで、{遅|おく}れた。",
+      "exDe": "Wegen des Regens kam ich zu spät."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ごとに",
+      "j": 3,
+      "de": "Zeitraum + ごとに: alle …",
+      "ex": "{二時間|にじかん}ごとに{休|やす}む。",
+      "exDe": "Ich pausiere alle zwei Stunden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "夕方に{肩|かた}が重くなる原因として、{筆者|ひっしゃ}が考えているのは何か。",
+      "qDe": "Woran liegt die schwere Schulter vermutlich?",
+      "options": ["タイマーの音がうるさいこと", "水を飲みすぎること", "いすが高すぎて足がつかないこと", "知らないうちに体を曲げて仕事をしていること"],
+      "answer": 3,
+      "explain": "Sätze 1 und 2: vorgeschobener Hals, runder Rücken.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Der Wecker ist Teil der Abhilfe.",
+          "ja": "タイマーは工夫です。",
+          "stellen": [[5, "タイマーを鳴らし"]]
+        },
+        {
+          "de": "Wasser holen ist die Pause.",
+          "ja": "水は休むためです。",
+          "stellen": [[5, "水をくみに行く"]]
+        },
+        {
+          "de": "Das wurde eingestellt, ist aber nicht die genannte Ursache.",
+          "ja": "原因として書いていません。",
+          "stellen": [[4, "足がしっかりゆかにつく"]]
+        },
+        {
+          "de": "Umschreibt 首が前へ出て、せなかもまるくなる.",
+          "ja": "首が前に出て、背中が{丸|まる}くなるからです。",
+          "stellen": [[0, "知らないうちに首が前へ出て、せなかもまるくなり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "よい{姿勢|しせい}について、{筆者|ひっしゃ}はどう{述|の}べているか。",
+      "qDe": "Was sagt der Text zur guten Haltung?",
+      "options": ["背中をのばして何時間も動かないのがよい", "形が正しくても、ずっと続ければ疲れる", "正しい形をすれば、つかれることはない", "{姿勢|しせい}は仕事の{結果|けっか}とは関係がない"],
+      "answer": 1,
+      "explain": "Sätze 3 und 4: auch Richtiges ermüdet, wenn man verharrt.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Genau das sei unnötig.",
+          "ja": "必要はないと書いています。",
+          "stellen": [[2, "必要はない"]]
+        },
+        {
+          "de": "Umschreibt 長く同じままでいれば体はつかれる.",
+          "ja": "同じ形が長いと疲れます。",
+          "stellen": [[3, "長く同じままでいれば体はつかれる"]]
+        },
+        {
+          "de": "Das Gegenteil steht da.",
+          "ja": "つかれると書いています。",
+          "stellen": [[3, "体はつかれる"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が実際にしていることは、どれか。",
+      "qDe": "Was tut die Person tatsächlich?",
+      "options": ["{机|つくえ}の{環境|かんきょう}を{整|ととの}え、決まった間をおいて席を立っている", "毎晩、ジムで{肩|かた}の運動をしている", "画面を下に置いて、首を曲げている", "昼休みに一時間寝ている"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Platz eingestellt, regelmäßig aufstehen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Umschreibt 画面といすの調整と三十分ごとに立つ.",
+          "ja": "合わせて、{三十分|さんじゅうふん}ごとに立っています。",
+          "stellen": [[4, "いすを合わせた"], [5, "三十分ごとに"]]
+        },
+        {
+          "de": "Ein Studio kommt nicht vor.",
+          "ja": "ジムの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Bildschirm wurde höher gestellt.",
+          "ja": "画面は上げました。",
+          "stellen": [[4, "画面を目の高さに上げ"]]
+        },
+        {
+          "de": "Ein Schläfchen kommt nicht vor.",
+          "ja": "寝る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["仕事の時間を{短|みじか}くしなければならない", "高いいすを買えば、問題はなくなる", "理想の形にこだわるより、よく体を動かすしくみを持つことが大切だ", "立って仕事をするのが一番よい座り方だ"],
+      "answer": 2,
+      "explain": "Satz 8: oft bewegen statt perfekt sitzen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Von Arbeitszeit ist nicht die Rede.",
+          "ja": "時間をへらす話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein teurer Stuhl wird nicht empfohlen.",
+          "ja": "買うとは書いていません。",
+          "stellen": [[4, "いすを合わせた"]]
+        },
+        {
+          "de": "Umschreibt こまめに動くきっかけを作るほうが大事.",
+          "ja": "よく動くきっかけを作るのが大事です。",
+          "stellen": [[7, "こまめに動くきっかけを作るほうが大事"]]
+        },
+        {
+          "de": "Das behauptet der Text nicht.",
+          "ja": "そうは言っていません。",
+          "stellen": [[5, "立って水をくみに行く"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

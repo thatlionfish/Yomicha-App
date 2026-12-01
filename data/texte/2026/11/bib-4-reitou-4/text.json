@@ -1,0 +1,366 @@
+{
+  "id": "bib-4-reitou-4",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Das Gefrierfach als Verbündeter",
+  "title": [
+    {"t": "冷凍庫", "r": "れいとうこ", "g": "Gefrierfach"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "味方", "r": "みかた", "g": "Verbündeter", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "する", "g": "tun, machen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一人暮らし", "r": "ひとりぐらし", "ruby": [["一人暮", "ひとりぐ"], ["らし", ""]], "g": "allein leben"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft", "j": 5},
+        {"t": "くさらせていた", "b": "くさる", "g": "verderben", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich anfing, allein zu leben, ließ ich oft Essen verderben."
+    },
+    {
+      "tokens": [
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "と", "g": "und"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "ふくろ", "g": "Tüte", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なかなか", "g": "(mit Verneinung) einfach nicht", "j": 4},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "きれない", "b": "きれる", "g": "nicht ganz schaffen", "j": 3, "gr": "g1", "bg": "ganz schaffen"},
+        {"t": "ので", "g": "のである = es ist nämlich so"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch wenn ich einen großen Beutel Gemüse kaufte, weil er billig war, schaffte ich ihn allein kaum."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "冷凍庫", "r": "れいとうこ", "g": "Gefrierfach"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb begann ich, das Gefrierfach zu nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "肉", "r": "にく", "g": "Fleisch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一回分", "r": "いっかいぶん", "say": "いっかいぶん", "g": "eine Portion"},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "つつみ", "b": "つつむ", "g": "einpacken", "j": 4},
+        {"t": "、"},
+        {"t": "きのこ", "g": "Pilze"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "切って", "r": "きって", "ruby": [["切", "き"], ["って", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "こおらせる", "b": "こおる", "g": "einfrieren", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am Einkaufstag verpacke ich Fleisch portionsweise und friere Pilze und Gemüse geschnitten ein."
+    },
+    {
+      "tokens": [
+        {"t": "きのこ", "g": "Pilze"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こおらせる", "b": "こおる", "g": "einfrieren", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "うまみ", "g": "Würze, Wohlgeschmack"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出やすく", "r": "でやすく", "ruby": [["出", "で"], ["やすく", ""]], "b": "出やすい", "g": "leicht hervortreten"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "そう", "g": "wie man hört", "j": 5, "gr": "g2"},
+        {"t": "だ", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Manche Pilze sollen durch das Einfrieren sogar leichter ihr Aroma entfalten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "何", "r": "なん", "g": "was", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "冷凍", "r": "れいとう", "g": "Einfrieren", "j": 2},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "わけ", "g": "わけだ = so kommt es, dass", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Natürlich lässt sich nicht alles einfrieren."
+    },
+    {
+      "tokens": [
+        {"t": "生", "r": "なま", "g": "roh", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "サラダ", "g": "Salat", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "とける", "g": "auftauen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "水っぽく", "r": "みずっぽく", "ruby": [["水", "みず"], ["っぽく", ""]], "b": "水っぽい", "g": "wässrig"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Gemüse für rohen Salat wird nach dem Auftauen wässrig."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "忘れないように", "r": "わすれないように", "ruby": [["忘", "わす"], ["れないように", ""]], "b": "忘れる", "g": "damit man nicht vergisst", "j": 5, "gr": "g3", "bg": "vergessen"},
+        {"t": "、"},
+        {"t": "日付", "r": "ひづけ", "g": "Datum", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "大事だ", "r": "だいじだ", "ruby": [["大事", "だいじ"], ["だ", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wichtig ist auch, das Datum zu notieren, damit man nichts darin vergisst."
+    },
+    {
+      "tokens": [
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "へり", "b": "へる", "g": "abnehmen", "j": 3},
+        {"t": "、"},
+        {"t": "いそがしい", "g": "beschäftigt, hektisch", "j": 5},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "楽", "r": "らく", "g": "leicht, bequem", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Mit nur wenig Aufwand wurde der Müll weniger und das Kochen an hektischen Abenden leichter."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜きれない",
+      "j": 3,
+      "de": "きれない: nicht ganz schaffen.",
+      "ex": "{量|りょう}が{多|おお}くて{食|た}べきれない。",
+      "exDe": "Es ist so viel, dass ich es nicht aufesse."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ",
+      "j": 4,
+      "de": "そうだ: wie man hört.",
+      "ex": "あの{店|みせ}は{安|やす}いそうだ。",
+      "exDe": "Der Laden soll billig sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ないように",
+      "j": 4,
+      "de": "ないように: damit nicht …",
+      "ex": "{忘|わす}れないようにメモする。",
+      "exDe": "Ich notiere es, um es nicht zu vergessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{冷凍庫|れいとうこ}を利用するようになったのは、なぜか。",
+      "qDe": "Warum begann die Person, das Gefrierfach zu nutzen?",
+      "options": ["料理の先生に強くすすめられたから", "{自分|じぶん}だけでは使いきれず、買った品をむだにしていたから", "生のやさいがきらいになったから", "近くの店が閉まってしまったから"],
+      "answer": 1,
+      "explain": "Satz 1 und 2: Lebensmittel verdarben, weil allein nicht alles aufgegessen wurde.",
+      "evidence": [0, 1, 2],
+      "why": [
+        {
+          "de": "Ein Lehrer kommt nicht vor.",
+          "ja": "先生の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 食べきれない und くさらせていた.",
+          "ja": "食べきれなくて、むだにしていたからです。",
+          "stellen": [[1, "一人ではなかなか食べきれない"]]
+        },
+        {
+          "de": "Eine Abneigung steht nicht da.",
+          "ja": "きらいだとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "店が閉まる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "肉を買った日に、{筆者|ひっしゃ}はどうするか。",
+      "qDe": "Was macht die Person am Einkaufstag mit dem Fleisch?",
+      "options": ["全部まとめて料理してしまう", "大きなふくろのまま、こおらせる", "切ってから、サラダに入れる", "一度に使う{量|りょう}に{分|わ}けて、つつんでおく"],
+      "answer": 3,
+      "explain": "Satz 4: portionsweise einpacken und einfrieren.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Es wird portioniert, nicht alles gekocht.",
+          "ja": "料理するとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade nicht am Stück.",
+          "ja": "{分|わ}けてつつみます。",
+          "stellen": [[3, "一回分ずつ"]]
+        },
+        {
+          "de": "Salat betrifft rohes Gemüse.",
+          "ja": "サラダの話ではありません。",
+          "stellen": [[6, "サラダにするやさい"]]
+        },
+        {
+          "de": "Umschreibt 一回分ずつつつみ.",
+          "ja": "{一回分|いちかいぶん}ずつつつみます。",
+          "stellen": [[3, "一回分ずつつつみ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "何でも{冷凍|れいとう}できるわけではないとあるが、例として何が{挙|あ}げられているか。",
+      "qDe": "Welches Beispiel nennt der Text für Ungeeignetes?",
+      "options": ["火を通さずに食べる、サラダ向きのやさい", "小さく切ったきのこ", "{一回分|いちかいぶん}ずつつつんだ肉", "日付を書いて入れた料理"],
+      "answer": 0,
+      "explain": "Satz 7: Salatgemüse wird wässrig.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Umschreibt 生で食べるサラダにするやさい.",
+          "ja": "生で食べるやさいです。",
+          "stellen": [[6, "生で食べるサラダにするやさい"]]
+        },
+        {
+          "de": "Pilze eignen sich gut.",
+          "ja": "きのこは{冷凍|れいとう}できます。",
+          "stellen": [[4, "こおらせることで"]]
+        },
+        {
+          "de": "Fleisch wird genau so eingefroren.",
+          "ja": "肉は{冷凍|れいとう}しています。",
+          "stellen": [[3, "肉は一回分ずつつつみ"]]
+        },
+        {
+          "de": "Das Datum ist ein Tipp, kein Ausschluss.",
+          "ja": "日付は忘れないためです。",
+          "stellen": [[7, "日付を書いておく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこの{文章|ぶんしょう}で言いたいことは何か。",
+      "qDe": "Was will die Person sagen?",
+      "options": ["{食材|しょくざい}は、{冷凍|れいとう}すればいつまでも食べられる", "一人暮らしでは、やさいを買わないほうがよい", "ちょっとした工夫で、むだを少なくして料理を楽にできる", "料理に時間をかけるほど、味はよくなる"],
+      "answer": 2,
+      "explain": "Satz 9: Wenig Aufwand, weniger Abfall, leichteres Kochen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Man soll gerade auf das Datum achten.",
+          "ja": "忘れないことが大事です。",
+          "stellen": [[7, "忘れないように"]]
+        },
+        {
+          "de": "Ein Verzicht wird nicht geraten.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 少しの手間 … ごみがへり … 楽になった.",
+          "ja": "少しの手間で、ごみがへります。",
+          "stellen": [[8, "ごみがへり、いそがしい夜の料理も楽になった"]]
+        },
+        {
+          "de": "Über Kochdauer und Geschmack steht das nicht da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

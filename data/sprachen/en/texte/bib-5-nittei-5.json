@@ -1,0 +1,149 @@
+{
+ "titel": "Email: asking to move a meeting",
+ "woerter": {
+  "Besprechung": "meeting",
+  "(Zugehörigkeit)": "(of)",
+  "Terminänderung": "change of date",
+  "Bitte": "request",
+  "Herr/Frau Nakamura (höflich)": "Mr/Ms Nakamura (polite)",
+  "immer": "always",
+  "sehr": "very",
+  "Unterstützung": "support",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "sein (bescheiden)": "to be (humble)",
+  "Midori (Firmenname)": "Midori (company name)",
+  "Design": "design",
+  "Sato (Name)": "Sato (name)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "nächste Woche": "next week",
+  "Dienstag": "Tuesday",
+  "Plan, Vorhaben": "plan",
+  "tun, machen": "to do",
+  "Angelegenheit": "matter",
+  "Nachricht (höflich)": "message (polite)",
+  "tun (bescheiden)": "to do (humble)",
+  "wirklich, aufrichtig": "truly, sincerely",
+  "eigennützig": "selfish",
+  "während (gleichzeitig)": "while",
+  "zuständige Person": "person in charge",
+  "Dienstreise": "business trip",
+  "(Subjekt)": "(subject)",
+  "plötzlich": "sudden",
+  "feststehen": "to be decided",
+  "am selben Tag": "on the day",
+  "Besuch (bescheiden)": "visit (humble)",
+  "Sache; das, was …": "thing; the act of …",
+  "schwierig": "difficult",
+  "hier bei uns": "here",
+  "Umstände, Zeitplan": "circumstances",
+  "Unannehmlichkeit (höflich)": "trouble (polite)",
+  "(Objekt)": "(object)",
+  "bereiten (höflich)": "to cause (humble)",
+  "tief": "deep",
+  "Entschuldigung": "apology",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "(つきましては = deshalb)": "(つきましては = therefore)",
+  "Donnerstag": "Thursday",
+  "Freitag": "Friday",
+  "Nachmittag": "p.m.",
+  "Zeitplan": "schedule",
+  "Änderung": "change",
+  "bekommen (höflich)": "to receive (humble)",
+  "(Thema)": "(topic)",
+  "möglich": "possible",
+  "ist": "is",
+  "Ihr Zeitplan": "your schedule",
+  "passen": "to go with",
+  "Fall": "case",
+  "Ort der Dienstreise": "business trip destination",
+  "aus": "from",
+  "online": "online",
+  "Teilnahme": "participation",
+  "Methode": "method",
+  "auch": "also",
+  "jener, dieser": "that",
+  "benutzen": "to use",
+  "Unterlagen": "materials",
+  "Vortag": "the day before",
+  "bis": "until",
+  "E-Mail": "email",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Moment, Lage": "moment, situation",
+  "恐れ入ります = entschuldigen Sie": "恐れ入ります = excuse me",
+  "noch diese Woche": "within this week",
+  "Antwort (höflich)": "reply (polite)",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "und": "and",
+  "dankbar, froh": "grateful",
+  "bitte": "please",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main point of this email?",
+   "erklaerung": "Sentences 4–7: Tuesday is impossible, so another day is requested.",
+   "gruende": [
+    "Only the person in charge is going on the trip.",
+    "The sender's side sends the material.",
+    "It restates asking to change the date.",
+    "Changing the person in charge is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why can they not come that day?",
+   "erklaerung": "Sentence 5: the person's business trip was decided suddenly.",
+   "gruende": [
+    "The reason lies with the sender.",
+    "It restates that the business trip was suddenly decided.",
+    "The material is not the problem.",
+    "Illness is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is suggested if neither Thursday nor Friday works?",
+   "erklaerung": "Sentence 8: the person in charge can join online from the trip.",
+   "gruende": [
+    "It restates joining online from the trip.",
+    "Going alone is not offered.",
+    "Only the material is sent by email.",
+    "Next month is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is the recipient asked to do?",
+   "erklaerung": "Sentence 10: a reply within this week.",
+   "gruende": [
+    "The sender provides the material.",
+    "The trip is on the sender's side.",
+    "No phone call is requested.",
+    "It restates asking for a reply this week."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ながら: although; 誠に勝手ながら = we are sorry to impose, but.",
+   "beispiel": "Unfortunately, I cannot take part this time."
+  },
+  "g2": {
+   "bedeutung": "つきましては: therefore, in this connection (formal).",
+   "beispiel": "Please therefore let us know what suits you."
+  },
+  "g3": {
+   "bedeutung": "ところ: at a time when …",
+   "beispiel": "Sorry to disturb you on your day off."
+  }
+ },
+ "saetze": {
+  "3": "I am writing regarding the meeting scheduled for next Tuesday.",
+  "4": "I am very sorry, but the person in charge has been sent on a sudden business trip, making it difficult for us to visit that day.",
+  "5": "We deeply apologize for the inconvenience caused by our circumstances.",
+  "6": "Would it therefore be possible to reschedule to Thursday or Friday afternoon?",
+  "7": "If those do not suit you, our representative could also join online from the trip.",
+  "8": "In that case, we will email the meeting materials by the previous day.",
+  "9": "We are sorry to trouble you when you are busy, and would appreciate a reply within this week."
+ }
+}

@@ -1,0 +1,352 @@
+{
+  "id": "bib-3-herb-3",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Kräuter am Fenster",
+  "title": [
+    {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ハーブ", "g": "Kräuter"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "ハーブ", "g": "Kräuter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "、"},
+        {"t": "キッチン", "g": "Küche"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いた", "r": "おいた", "ruby": [["置", "お"], ["いた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Frühling habe ich eine kleine Kräuterpflanze gekauft und in die Nähe des Küchenfensters gestellt."
+    },
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使えれば", "r": "つかえれば", "ruby": [["使", "つか"], ["えれば", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich dachte, es wäre praktisch, sie beim Kochen verwenden zu können."
+    },
+    {
+      "tokens": [
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うち", "g": "(うちは = solange, anfangs)", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やっていた", "b": "やる", "g": "(Wasser) geben, gießen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "だんだん", "g": "allmählich", "j": 5},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Anfangs goss ich sie jeden Tag reichlich, aber nach etwa zwei Wochen wurden die Blätter allmählich unansehnlich."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "花屋", "r": "はなや", "g": "Blumenladen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やりすぎで", "b": "やる", "g": "(Wasser) geben, gießen"},
+        {"t": "根", "r": "ね", "g": "Wurzel", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "弱っている", "r": "よわっている", "ruby": [["弱", "よわ"], ["っている", ""]], "b": "弱る", "g": "schwach werden", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich im Blumenladen um Rat fragte, hieß es, die Wurzeln seien wohl durch zu viel Wasser geschwächt."
+    },
+    {
+      "tokens": [
+        {"t": "土", "r": "つち", "g": "Erde", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわいて", "b": "かわく", "g": "trocken werden", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やるように", "b": "やる", "g": "(Wasser) geben, gießen", "j": 5, "gr": "g2"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g2", "bg": "tun, machen"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seit ich erst gieße, wenn die Erde trocken ist, kommen nach und nach neue Blätter."
+    },
+    {
+      "tokens": [
+        {"t": "世話", "r": "せわ", "g": "Pflege", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5, "gr": "g3"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g3"},
+        {"t": "、"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないらしい", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Pflege ist anscheinend nicht umso besser, je mehr man davon betreibt."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "分", "r": "ぶん", "g": "(必要な分 = so viel wie nötig)", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "手", "r": "て", "g": "(手を貸す = helfen)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "貸す", "r": "かす", "ruby": [["貸", "か"], ["す", ""]], "g": "(手を貸す = helfen)", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wichtig ist, das Gegenüber genau zu beobachten und nur so viel zu helfen wie nötig."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "ハーブ", "g": "Kräuter"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そんな", "g": "so ein, solch", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜うちは",
+      "j": 3,
+      "de": "„solange noch …, in der Anfangszeit“.",
+      "ex": "{若|わか}いうちは、いろいろ{試|ため}したい。",
+      "exDe": "Solange man jung ist, will man vieles ausprobieren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようにする",
+      "j": 3,
+      "de": "„darauf achten, dass“.",
+      "ex": "{早|はや}く{寝|ね}るようにしている。",
+      "exDe": "Ich achte darauf, früh schlafen zu gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ば〜ほど",
+      "j": 3,
+      "de": "„je …, desto …“.",
+      "ex": "{読|よ}めば{読|よ}むほど、おもしろい。",
+      "exDe": "Je mehr man liest, desto spannender."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がハーブを買った{目的|もくてき}は何か。",
+      "qDe": "Wozu wurden die Kräuter gekauft?",
+      "options": ["部屋の中をきれいにかざるため。", "食事を作るときに役立てるため。", "花屋の人にすすめられたため。", "友だちにあげるため。"],
+      "answer": 1,
+      "explain": "Satz 2: zum Kochen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Als Schmuck waren sie nicht gedacht.",
+          "ja": "かざるためではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „beim Kochen nutzen können“.",
+          "ja": "料理に使いたかったからです。",
+          "stellen": [[1, "料理に使えれば"]]
+        },
+        {
+          "de": "Die Fachperson kommt erst später ins Spiel.",
+          "ja": "花屋には後で相談しました。",
+          "stellen": [[3, "花屋の人に相談"]]
+        },
+        {
+          "de": "Von einem Geschenk ist keine Rede.",
+          "ja": "あげる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "葉の色が悪くなった理由は何だと考えられるか。",
+      "qDe": "Warum verfärbten sich die Blätter wohl?",
+      "options": ["水をあたえすぎて、{根|ね}がいたんだこと。", "窓の近くで、日の光が強すぎたこと。", "水をやるのを何日も忘れたこと。", "入れ物の大きさが合わなかったこと。"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: zu viel Wasser.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das umschreibt „durch zu viel Gießen geschwächte Wurzeln“.",
+          "ja": "水が多すぎて{根|ね}が{弱|よわ}ったからです。",
+          "stellen": [[3, "水のやりすぎ"]]
+        },
+        {
+          "de": "Licht wird nicht als Ursache genannt.",
+          "ja": "光が原因とは言われていません。",
+          "stellen": []
+        },
+        {
+          "de": "Gegossen wurde sogar täglich viel.",
+          "ja": "毎日たくさん水をやっていました。",
+          "stellen": [[2, "毎日たくさん水"]]
+        },
+        {
+          "de": "Der Topf wird nicht beanstandet.",
+          "ja": "入れ物の話は原因ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "新しい葉が出てきたのは、どうしてか。",
+      "qDe": "Warum wuchsen neue Blätter?",
+      "options": ["毎日の水の{量|りょう}を、前より多くしたから。", "花屋の人にハーブを{預|あず}けて世話してもらったから。", "土の様子を確かめて、水の回数を{調整|ちょうせい}したから。", "料理に使うのをやめて、葉を切らなかったから。"],
+      "answer": 2,
+      "explain": "Satz 5: Erst gießen, wenn die Erde trocken ist.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "水は{減|へ}らしました。",
+          "stellen": [[4, "かわいてから"]]
+        },
+        {
+          "de": "Gepflegt wurde zu Hause.",
+          "ja": "{預|あず}けたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gießen erst bei trockener Erde bedeutet seltener und nach Bedarf.",
+          "ja": "土がかわいてから水をやったからです。",
+          "stellen": [[4, "土がかわいてから"]]
+        },
+        {
+          "de": "Vom Schneiden steht nichts da.",
+          "ja": "葉を切る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がハーブから学んだことは何か。",
+      "qDe": "Was lehrten die Kräuter?",
+      "options": ["どんな時も、できるだけ多く世話をすること。", "むずかしいことは、{専門|せんもん}の人に任せること。", "{植物|しょくぶつ}は、何もしなくても育つということ。", "相手に合わせて、ちょうどよい手助けをすること。"],
+      "answer": 3,
+      "explain": "Satz 7: genau hinsehen und nur so viel helfen wie nötig.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Satz 6 widerspricht.",
+          "ja": "世話は多いほどよいわけではありません。",
+          "stellen": [[5, "よいというわけではない"]]
+        },
+        {
+          "de": "Ratschlag holen ja, abgeben nein.",
+          "ja": "任せるという話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Pflege bleibt nötig.",
+          "ja": "水は必要です。",
+          "stellen": [[4, "水をやる"]]
+        },
+        {
+          "de": "Das umschreibt „nur so viel wie nötig“.",
+          "ja": "必要なだけ助けることが大切です。",
+          "stellen": [[6, "必要な分だけ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

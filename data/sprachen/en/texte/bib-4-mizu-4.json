@@ -1,0 +1,151 @@
+{
+ "titel": "Before you get thirsty",
+ "woerter": {
+  "Kehle": "throat",
+  "(Subjekt)": "(subject)",
+  "trocken werden, Durst bekommen": "to get dry, thirsty",
+  "vorn": "forward",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Mensch, Person": "person",
+  "(Zugehörigkeit)": "(of)",
+  "Körper": "body",
+  "Hälfte": "half",
+  "mehr als": "more than",
+  "(Thema)": "(topic)",
+  "Wasser": "water",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "bestehen aus": "to be made of",
+  "Schweiß": "sweat",
+  "(Partikel: und)": "(particle: and)",
+  "Atem": "breath",
+  "und": "and",
+  "tun, machen": "to do",
+  "ein wenig": "a little",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "draußen": "outside",
+  "an": "to",
+  "hinausgehen": "to go out",
+  "(hin)gehen": "to go",
+  "weil": "because",
+  "jeden Tag": "every day",
+  "ersetzen, nachfüllen": "to replace",
+  "なければならない = muss": "なければならない = must",
+  "empfinden": "to feel",
+  "Zeit, wenn": "time, when",
+  "bereits": "already",
+  "genügen": "to be enough",
+  "werden": "to become",
+  "anfangen": "to start",
+  "sagen": "to say",
+  "besonders": "especially",
+  "Jahr": "year",
+  "(Objekt)": "(object)",
+  "年を取る = alt werden": "年を取る = to grow old",
+  "Spiel": "play",
+  "völlig vertieft": "absorbed",
+  "Kind": "child",
+  "man selbst, eigen": "oneself, own",
+  "schwer zu bemerken": "hard to notice",
+  "wichtig": "important",
+  "einmal": "once",
+  "viel": "much",
+  "trinken": "to drink",
+  "Sache; das, was …": "thing; the act of …",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "mehrmals": "several times",
+  "auch": "also",
+  "aufteilen": "to divide",
+  "aufstehen": "to get up",
+  "danach": "after",
+  "Mahlzeit": "meal",
+  "Bad": "bath",
+  "davor und danach": "before and after",
+  "und so weiter": "and so on",
+  "Zeit": "time",
+  "festlegen": "to decide",
+  "(vorher) tun": "to do in advance",
+  "vergessen": "to forget",
+  "außerdem; wieder": "also; again",
+  "Winter": "winter",
+  "あせをかく = schwitzen": "あせをかく = to sweat",
+  "leicht denken": "tend to think",
+  "Zimmer": "room",
+  "verlieren": "to lose",
+  "Schreibtisch": "desk",
+  "oben; より上 = darüber": "above",
+  "Flasche": "bottle",
+  "legen, stellen": "to put",
+  "nur": "only",
+  "auch, selbst": "even",
+  "Anzahl": "number of times",
+  "von selbst": "naturally",
+  "zunehmen": "to increase",
+  "denken, meinen": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "Why must water be replaced every day?",
+   "erklaerung": "Sentence 2: it keeps leaving the body.",
+   "gruende": [
+    "Nothing so drastic is stated.",
+    "It restates water leaving as sweat and breath.",
+    "This is not mentioned.",
+    "Water in food is not mentioned."
+   ]
+  },
+  {
+   "frage": "According to the text, which way of drinking is good?",
+   "erklaerung": "Sentence 5: split into several occasions.",
+   "gruende": [
+    "That is exactly what is rejected.",
+    "By then water is already lacking.",
+    "Water is lost in winter too.",
+    "It restates drinking in several portions."
+   ]
+  },
+  {
+   "frage": "What does the text say about winter?",
+   "erklaerung": "Sentence 7: dry rooms make you lose water easily.",
+   "gruende": [
+    "It restates losing water easily in a dry room.",
+    "That is the mistaken idea.",
+    "No such comparison is made.",
+    "Drinking around bath time is advised."
+   ]
+  },
+  {
+   "frage": "What trick does the writer recommend?",
+   "erklaerung": "Sentences 6 and 8: set times and a bottle within sight.",
+   "gruende": [
+    "No notes are mentioned.",
+    "They in fact need attention.",
+    "It sums up fixed times and a bottle on the desk.",
+    "This is not stated."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "なければならない: must.",
+   "beispiel": "I must be there by nine."
+  },
+  "g2": {
+   "bedeutung": "にくい: hard to …",
+   "beispiel": "This writing is hard to read."
+  },
+  "g3": {
+   "bedeutung": "がちだ: tend to.",
+   "beispiel": "In winter we tend to exercise less."
+  }
+ },
+ "saetze": {
+  "0": "More than half of the human body is made of water.",
+  "1": "Water gradually leaves as sweat and breath, so we must replace it every day.",
+  "2": "By the time you feel thirsty, your body is said to be already running short.",
+  "3": "Older people and children absorbed in play, in particular, may not notice it themselves.",
+  "4": "The key is not to drink a lot at once but to spread it over many occasions.",
+  "5": "Setting times, such as after waking, at meals, and before and after bathing, helps you remember.",
+  "6": "Also, we tend to think we don't sweat in winter, but in dry rooms water is easily lost.",
+  "7": "Just keeping a bottle on your desk will likely make you drink more often without trying."
+ }
+}

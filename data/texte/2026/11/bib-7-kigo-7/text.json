@@ -1,0 +1,467 @@
+{
+  "id": "bib-7-kigo-7",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Was Jahreszeitenwörter lehren",
+  "title": [
+    {"t": "季語", "r": "きご", "g": "Jahreszeitenwort"},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "教える", "r": "おしえる", "ruby": [["教", "おし"], ["える", ""]], "g": "erklären, lehren", "j": 5},
+    {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "俳句", "r": "はいく", "g": "Haiku", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "季語", "r": "きご", "g": "Jahreszeitenwort"},
+        {"t": "と", "g": "und"},
+        {"t": "呼ばれ", "r": "よばれ", "ruby": [["呼", "よ"], ["ばれ", ""]], "b": "呼ぶ", "g": "rufen", "j": 5},
+        {"t": "、"},
+        {"t": "一", "r": "いち", "g": "eins", "j": 5},
+        {"t": "語", "r": "ご", "g": "Wort", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "情景", "r": "じょうけい", "g": "Szene"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "含んでいる", "r": "ふくんでいる", "ruby": [["含", "ふく"], ["んでいる", ""]], "b": "含む", "g": "enthalten sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "例えば", "r": "たとえば", "ruby": [["例", "たと"], ["えば", ""]], "g": "zum Beispiel", "j": 4},
+        {"t": "「"},
+        {"t": "麦", "r": "むぎ", "g": "Weizen, Gerste"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "」"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "麦", "r": "むぎ", "g": "Weizen, Gerste"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "実って", "r": "みのって", "ruby": [["実", "みの"], ["って", ""]], "b": "実る", "g": "Früchte tragen lassen", "j": 2},
+        {"t": "黄色く", "r": "きいろく", "ruby": [["黄色", "きいろ"], ["く", ""]], "b": "黄色い", "g": "gelb", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "初夏", "r": "しょか", "g": "Frühsommer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "指す", "r": "さす", "ruby": [["指", "さ"], ["す", ""]], "g": "bezeichnen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "So bezeichnet etwa „Weizenherbst“ nicht den Herbst, sondern den Frühsommer, wenn der Weizen reif und gelb wird."
+    },
+    {
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おどろく", "g": "staunen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "畑", "r": "はたけ", "g": "Feld", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い浮かべれば", "r": "おもいうかべれば", "ruby": [["思", "おも"], ["い", ""], ["浮", "う"], ["かべれば", ""]], "b": "思い浮かべる", "g": "sich vorstellen"},
+        {"t": "、"},
+        {"t": "なるほど", "g": "ach so, tatsächlich", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wer es zum ersten Mal hört, staunt, doch stellt man sich die Farbe der Felder vor, leuchtet es ein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "季語", "r": "きご", "g": "Jahreszeitenwort"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "農作業", "r": "のうさぎょう", "g": "Feldarbeit"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "年中", "r": "ねんじゅう", "g": "(年中行事 = Jahresfeste)", "j": 3},
+        {"t": "行事", "r": "ぎょうじ", "g": "Veranstaltung", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "結びついて", "r": "むすびついて", "ruby": [["結", "むす"], ["びついて", ""]], "b": "結びつく", "g": "sich verknüpfen"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "都市", "r": "とし", "g": "Stadt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "実物", "r": "じつぶつ", "g": "das echte Ding", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "自動販売機", "r": "じどうはんばいき", "g": "Automat"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "加えられて", "r": "くわえられて", "ruby": [["加", "くわ"], ["えられて", ""]], "b": "加える", "g": "hinzufügen", "j": 3},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Andererseits wurden auch Wörter aufgenommen, die die Jahreszeit aus dem neuen Leben spüren lassen, etwa Klimaanlage oder Getränke aus dem Automaten."
+    },
+    {
+      "tokens": [
+        {"t": "季語", "r": "きご", "g": "Jahreszeitenwort"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "リスト", "g": "Liste"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "固定", "r": "こてい", "g": "fest", "j": 1},
+        {"t": "された", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "映して", "r": "うつして", "ruby": [["映", "うつ"], ["して", ""]], "b": "映す", "g": "spiegeln", "j": 3},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "変わり", "r": "かわり", "ruby": [["変", "か"], ["わり", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "続けている", "r": "つづけている", "ruby": [["続", "つづ"], ["けている", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Liste der Jahreszeitenwörter ist also nicht festgeschrieben, sondern wandelt sich ständig ein wenig und spiegelt das Leben der Zeit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "おもしろい", "g": "interessant", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "季語", "r": "きご", "g": "Jahreszeitenwort"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見え方", "r": "みえかた", "ruby": [["見", "み"], ["え", ""], ["方", "かた"]], "g": "Art, wie es aussieht"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Reizvoll ist, dass sich mit der Kenntnis dieser Wörter der Blick auf die Umgebung ändert."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "光る", "r": "ひかる", "ruby": [["光", "ひか"], ["る", ""]], "g": "leuchten", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出会った", "r": "であった", "ruby": [["出会", "であ"], ["った", ""]], "b": "出会う", "g": "begegnen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日差し", "r": "ひざし", "ruby": [["日差", "ひざ"], ["し", ""]], "g": "Sonnenstrahlen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "感じるように", "r": "かんじるように", "ruby": [["感", "かん"], ["じるように", ""]], "b": "感じる", "g": "empfinden", "j": 3},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wer dem Ausdruck „Der Wind leuchtet“ begegnet ist, spürt den Wind im Frühlingslicht aufmerksamer als zuvor."
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らなければ", "r": "しらなければ", "ruby": [["知", "し"], ["らなければ", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "通り過ぎていた", "r": "とおりすぎていた", "ruby": [["通", "とお"], ["り", ""], ["過", "す"], ["ぎていた", ""]], "b": "通り過ぎる", "g": "vorbeigehen", "j": 3},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "留まる", "r": "とまる", "ruby": [["留", "と"], ["まる", ""]], "g": "(目が留まる = ins Auge fallen)", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Der Blick bleibt an Veränderungen hängen, an denen man ohne den Namen vorbeigegangen wäre."
+    },
+    {
+      "tokens": [
+        {"t": "俳句", "r": "はいく", "g": "Haiku", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "かかわらず", "b": "かかわる", "g": "(にもかかわらず = obwohl)", "j": 2, "gr": "g1"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "覚える", "r": "おぼえる", "ruby": [["覚", "おぼ"], ["える", ""]], "g": "sich merken", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "日常", "r": "にちじょう", "g": "Alltag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "味わう", "r": "あじわう", "ruby": [["味", "あじ"], ["わう", ""]], "g": "genießen", "j": 2},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Ob man Haiku dichtet oder nicht: Ein Jahreszeitenwort zu lernen, dürfte ein Zugang sein, den Alltag achtsam zu genießen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にかかわらず",
+      "j": 2,
+      "de": "„unabhängig davon, ob“.",
+      "ex": "{経験|けいけん}の{有無|うむ}にかかわらず、{参加|さんか}できます。",
+      "exDe": "Teilnahme unabhängig von Erfahrung."
+    },
+    {
+      "id": "g2",
+      "pattern": "なるほど",
+      "j": 3,
+      "de": "„tatsächlich, ach so“.",
+      "ex": "なるほど、そういう{意味|いみ}か。",
+      "exDe": "Ach so, das ist damit gemeint."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「麦の秋」という言葉が指すのは、どれか。",
+      "qDe": "Was bezeichnet „Herbst des Weizens“?",
+      "options": ["麦の種をまく、秋の終わりのこと。", "麦の{収穫|しゅうかく}を祝う、冬の行事のこと。", "麦が実り、{畑|はたけ}が色づく夏の初めのこと。", "麦で作った料理を食べる、秋の習慣のこと。"],
+      "answer": 2,
+      "explain": "Satz 3: den Frühsommer, wenn der Weizen gelb reift.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Es meint gerade nicht den Herbst.",
+          "ja": "秋ではありません。",
+          "stellen": [[2, "秋ではなく"]]
+        },
+        {
+          "de": "Ein Winterfest ist nicht gemeint.",
+          "ja": "冬の行事ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Reife im Frühsommer.",
+          "ja": "麦が黄色くなる初夏です。",
+          "stellen": [[2, "初夏を指す"]]
+        },
+        {
+          "de": "Um Speisen geht es nicht.",
+          "ja": "料理の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "季語の集まりについて、筆者はどう述べているか。",
+      "qDe": "Was sagt der Text über die Liste der Jahreszeitenwörter?",
+      "options": ["生活の変化に合わせて、{中身|なかみ}が移り変わっている。", "昔に決められてから、一語も増えていない。", "都市の言葉は、すべて取り除かれた。", "農作業の言葉だけが、認められている。"],
+      "answer": 0,
+      "explain": "Sätze 7 und 8: Sie ändert sich mit dem Leben der Zeit.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt den Wandel mit dem Alltag.",
+          "ja": "時代に合わせて変わっています。",
+          "stellen": [[7, "時代の暮らしを映して"]]
+        },
+        {
+          "de": "Neue Wörter kamen hinzu.",
+          "ja": "新しい言葉も加わりました。",
+          "stellen": [[6, "新しい生活から"]]
+        },
+        {
+          "de": "Gestrichen wurde das nicht.",
+          "ja": "取り除くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Auch Klimaanlage zählt.",
+          "ja": "エアコンなども入っています。",
+          "stellen": [[6, "エアコンや自動販売機"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "季語を知ることで起こる変化は何か。",
+      "qDe": "Was ändert sich durch das Wissen?",
+      "options": ["天気の予報が、正確にできるようになる。", "{俳句|はいく}を作らないと、落ち着かなくなる。", "{季節|きせつ}の違いが、あまり気にならなくなる。", "これまで見過ごしていた変化に、気づきやすくなる。"],
+      "answer": 3,
+      "explain": "Sätze 9 bis 11: Man bemerkt, woran man vorbeiging.",
+      "evidence": [8, 9, 10],
+      "why": [
+        {
+          "de": "Vorhersagen sind nicht gemeint.",
+          "ja": "天気予報の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Zwang wird nicht beschrieben.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil: Man achtet mehr darauf.",
+          "ja": "前より注意深くなります。",
+          "stellen": [[9, "注意深く感じるように"]]
+        },
+        {
+          "de": "Das umschreibt das Bemerken des sonst Übersehenen.",
+          "ja": "通り過ぎていた変化に気づきます。",
+          "stellen": [[10, "通り過ぎていた変化に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["{俳句|はいく}を作らない人は、季語を学ぶ必要がない。", "{季節|きせつ}の言葉は、毎日の暮らしを深く味わうきっかけになる。", "季語は古くなったので、新しい物にすべて替えるべきだ。", "都市に住む人は、{季節|きせつ}を感じることができない。"],
+      "answer": 1,
+      "explain": "Satz 12: Ein Wort öffnet den Zugang zum bewussten Alltag.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Der Text sagt das Gegenteil.",
+          "ja": "作らなくても意味があります。",
+          "stellen": [[11, "かどうかにかかわらず"]]
+        },
+        {
+          "de": "Das umschreibt den Eingang zum bewussten Genießen.",
+          "ja": "{季節|きせつ}の言葉は日常を味わう入り口です。",
+          "stellen": [[11, "日常をていねいに味わう入り口"]]
+        },
+        {
+          "de": "Ersetzen will niemand alles.",
+          "ja": "全部替えるとは言っていません。",
+          "stellen": [[7, "少しずつ"]]
+        },
+        {
+          "de": "Auch das moderne Leben liefert Wörter.",
+          "ja": "新しい言葉も生まれています。",
+          "stellen": [[6, "新しい生活から季節を感じる言葉"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

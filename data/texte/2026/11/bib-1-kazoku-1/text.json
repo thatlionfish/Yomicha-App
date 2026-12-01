@@ -1,0 +1,272 @@
+{
+  "id": "bib-1-kazoku-1",
+  "date": "2026-11-24",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Meine Familie",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の"},
+    {"t": "かぞく", "g": "Familie", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "かぞく", "g": "Familie", "j": 5},
+        {"t": "は"},
+        {"t": "四人", "r": "よにん", "g": "vier Personen"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Meine Familie besteht aus vier Personen."
+    },
+    {
+      "tokens": [
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "と"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "が"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person", "j": 5},
+        {"t": "います", "b": "いる", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Mein Vater, meine Mutter, ich und eine kleine Schwester."
+    },
+    {
+      "tokens": [
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "は"},
+        {"t": "ぎんこう", "g": "Bank (Geldinstitut)", "j": 5, "gr": "g2"},
+        {"t": "で", "g": "in, bei; zusammen (みんなで)", "gr": "g2"},
+        {"t": "はたらいています", "b": "はたらく", "g": "arbeiten", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mein Vater arbeitet in einer Bank."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は"},
+        {"t": "あさ", "g": "morgens", "j": 5},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を"},
+        {"t": "やきます", "b": "やく", "g": "backen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Meine Mutter backt morgens Brot."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "は"},
+        {"t": "小学生", "r": "しょうがくせい", "g": "Grundschüler, Grundschülerin", "j": 2},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Meine kleine Schwester ist Grundschülerin."
+    },
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "in, bei; zusammen (みんなで)"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "を"},
+        {"t": "見ます", "r": "みます", "ruby": [["見", "み"], ["ます", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "An freien Tagen sehen wir alle zusammen fern."
+    },
+    {
+      "tokens": [
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "in, bei; zusammen (みんなで)"},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "に"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Manchmal gehen wir alle zusammen ins Restaurant."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "かぞく", "g": "Familie", "j": 5},
+        {"t": "が"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "大すき", "r": "だいすき", "ruby": [["大", "だい"], ["すき", ""]], "g": "sehr mögen, lieben", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "j": 5,
+      "de": "て-Form + います: etwas dauert an oder ist ein Zustand, z. B. Beruf.",
+      "ex": "{兄|あに}は{東京|とうきょう}にすんでいます。",
+      "exDe": "Mein älterer Bruder wohnt in Tokio."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜で（場所）",
+      "j": 5,
+      "de": "Ort + で: wo etwas getan wird.",
+      "ex": "{図書館|としょかん}で{本|ほん}を{読|よ}みます。",
+      "exDe": "Ich lese in der Bibliothek ein Buch."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」のかぞくは何人ですか。",
+      "qDe": "Wie viele Personen hat die Familie von „ich“?",
+      "options": ["三人", "四人", "五人", "六人"],
+      "answer": 1,
+      "explain": "Satz 1: かぞくは四人です – vier Personen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Es sind vier: Vater, Mutter, die kleine Schwester und „ich“.",
+          "ja": "父、母、いもうと、わたしで四人です。",
+          "stellen": [[0, "四人"]]
+        },
+        {
+          "de": "かぞくは四人です – vier Personen, die Erzählerin oder der Erzähler mitgezählt.",
+          "ja": "「かぞくは四人です」と書いてあります。",
+          "stellen": [[0, "四人"]]
+        },
+        {
+          "de": "Es werden nur Vater, Mutter und eine Schwester genannt – mit „mir“ sind das vier.",
+          "ja": "五人ではありません。四人です。",
+          "stellen": [[1, "父と母と、いもうとが一人"]]
+        },
+        {
+          "de": "Sechs steht nirgends; der Text sagt vier.",
+          "ja": "六人ではありません。四人です。",
+          "stellen": [[0, "四人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "父はどこではたらいていますか。",
+      "qDe": "Wo arbeitet der Vater?",
+      "options": ["ぎんこう", "がっこう", "レストラン", "えき"],
+      "answer": 0,
+      "explain": "Satz 3: 父はぎんこうではたらいています – bei einer Bank.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "父はぎんこうではたらいています – der Vater arbeitet bei einer Bank.",
+          "ja": "父はぎんこうではたらいています。",
+          "stellen": [[2, "ぎんこうではたらいています"]]
+        },
+        {
+          "de": "Die Schule passt eher zur Schwester, sie ist Grundschülerin – nicht zum Vater.",
+          "ja": "父は学校ではたらいていません。",
+          "stellen": [[2, "ぎんこうではたらいています"]]
+        },
+        {
+          "de": "Ins Restaurant geht die ganze Familie manchmal, dort arbeitet niemand.",
+          "ja": "レストランはみんなで行くところです。",
+          "stellen": [[6, "レストランに行きます"]]
+        },
+        {
+          "de": "Ein Bahnhof kommt im Text nicht vor.",
+          "ja": "えきは出てきません。",
+          "stellen": [[2, "ぎんこう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "休みの日、かぞくは何をしますか。",
+      "qDe": "Was macht die Familie an freien Tagen?",
+      "options": ["テレビを見る", "パンをやく", "がっこうに行く", "ぎんこうに行く"],
+      "answer": 0,
+      "explain": "Satz 6: みんなでテレビを見ます. Brot backt die Mutter morgens (Satz 4).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "休みの日には、みんなでテレビを見ます – an freien Tagen sehen alle zusammen fern.",
+          "ja": "休みの日は、みんなでテレビを見ます。",
+          "stellen": [[5, "みんなでテレビを見ます"]]
+        },
+        {
+          "de": "Brot backt nur die Mutter, und zwar morgens – nicht die ganze Familie an freien Tagen.",
+          "ja": "パンをやくのは母です。あさのことです。",
+          "stellen": [[3, "母はあさ、パンをやきます"]]
+        },
+        {
+          "de": "Von der Schule an freien Tagen steht nichts da.",
+          "ja": "休みの日に学校へ行くとは書いてありません。",
+          "stellen": [[5, "テレビを見ます"]]
+        },
+        {
+          "de": "Zur Bank gehört die Arbeit des Vaters, nicht der freie Tag der Familie.",
+          "ja": "ぎんこうは父がはたらくところです。",
+          "stellen": [[2, "ぎんこうではたらいています"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「小学生」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 小学生?",
+      "options": ["しょうがくせい", "しょうがっせい", "こがくせい", "しょうがくしょう"],
+      "answer": 0,
+      "explain": "小学生 liest man しょうがくせい (Grundschüler).",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "小 = しょう, 学 = がく, 生 = せい: しょうがくせい.",
+          "ja": "「小学生」は「しょうがくせい」と読みます。",
+          "stellen": [[4, "小学生"]]
+        },
+        {
+          "de": "Hier wird nichts zusammengezogen: がく bleibt vor せい erhalten (anders als bei 学校 がっこう).",
+          "ja": "「がっ」ではありません。「がく」です。",
+          "stellen": [[4, "小学生"]]
+        },
+        {
+          "de": "小 liest man in diesem Wort しょう, nicht こ.",
+          "ja": "ここの「小」は「しょう」です。",
+          "stellen": [[4, "小学生"]]
+        },
+        {
+          "de": "Das letzte Zeichen 生 liest man せい, nicht しょう.",
+          "ja": "さいごの「生」は「せい」です。",
+          "stellen": [[4, "小学生"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

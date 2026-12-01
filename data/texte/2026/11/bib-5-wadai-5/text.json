@@ -1,0 +1,384 @@
+{
+  "id": "bib-5-wadai-5",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Gespräch beim ersten Treffen",
+  "title": [
+    {"t": "初対面", "r": "しょたいめん", "g": "erste Begegnung"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "会う", "r": "あう", "ruby": [["会", "あ"], ["う", ""]], "g": "treffen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話せば", "r": "はなせば", "ruby": [["話", "はな"], ["せば", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "分からず", "r": "わからず", "ruby": [["分", "わ"], ["からず", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "、"},
+        {"t": "緊張", "r": "きんちょう", "g": "Anspannung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つまらない", "b": "つまる", "g": "つまらない = langweilig", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "言われがちだ", "r": "いわれがちだ", "ruby": [["言", "い"], ["われがちだ", ""]], "b": "言う", "g": "oft gesagt werden", "gr": "g1", "bg": "sagen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "実", "r": "じつ", "g": "実は = in Wahrheit", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Wetter gilt oft als langweiliges Thema, ist aber in Wahrheit ein gut gemachter Einstieg."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "立ち入らず", "r": "たちいらず", "ruby": [["立", "た"], ["ち", ""], ["入", "い"], ["らず", ""]], "b": "立ち入る", "g": "eindringen"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "答えられる", "r": "こたえられる", "ruby": [["答", "こた"], ["えられる", ""]], "b": "答える", "g": "antworten", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Denn jeder kann antworten, ohne dass man tief in die Gedanken oder das Leben des anderen eindringt."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かければ", "b": "かける", "g": "(声をかける = ansprechen)", "j": 5},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "反応", "r": "はんのう", "g": "Reaktion", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続けたい", "r": "つづけたい", "ruby": [["続", "つづ"], ["けたい", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "伝わって", "r": "つたわって", "ruby": [["伝", "つた"], ["わって", ""]], "b": "伝わる", "g": "sich übertragen", "j": 3},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sagt man „Ganz schön windig heute“, verrät die Reaktion auch, ob das Gegenüber weiterreden möchte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "通勤", "r": "つうきん", "g": "Arbeitsweg", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "gern haben", "j": 5},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "テーマ", "g": "Thema", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "広げれば", "r": "ひろげれば", "ruby": [["広", "ひろ"], ["げれば", ""]], "b": "広げる", "g": "ausbreiten", "j": 3},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Von dort kann man das Thema allmählich erweitern, etwa auf den Arbeitsweg oder den Lieblingskaffee."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねない", "r": "かさねない", "ruby": [["重", "かさ"], ["ねない", ""]], "b": "重ねる", "g": "wiederholen; 回を重ねる = Mal um Mal", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Achten sollte man allerdings darauf, nicht Frage an Frage zu reihen."
+    },
+    {
+      "tokens": [
+        {"t": "聞かれる", "r": "きかれる", "ruby": [["聞", "き"], ["かれる", ""]], "b": "聞く", "g": "gefragt werden", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "調べられているような", "r": "しらべられているような", "ruby": [["調", "しら"], ["べられているような", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "気分", "r": "きぶん", "g": "Gefühl, Stimmung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりかねない", "b": "なる", "g": "werden könnte", "gr": "g2", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer nur gefragt wird, fühlt sich womöglich ausgehorcht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "(話し出す = zu sprechen beginnen)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man erzählt auch ein wenig von sich und wartet, bis das Gegenüber zu reden beginnt."
+    },
+    {
+      "tokens": [
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "、"},
+        {"t": "上手な", "r": "じょうずな", "ruby": [["上手", "じょうず"], ["な", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞かせる", "r": "きかせる", "ruby": [["聞", "き"], ["かせる", ""]], "b": "聞く", "g": "erzählen", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "おたがい", "g": "gegenseitig", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探る", "r": "さぐる", "ruby": [["探", "さぐ"], ["る", ""]], "g": "ertasten, suchen", "j": 2},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ein Gespräch ist wohl keine Bühne für gekonntes Erzählen, sondern die Suche nach einer Beziehung, in der sich beide wohlfühlen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜がちだ",
+      "j": 2,
+      "de": "„leicht dazu neigen, …“.",
+      "ex": "{冬|ふゆ}は{運動|うんどう}が{不足|ふそく}しがちだ。",
+      "exDe": "Im Winter bewegt man sich leicht zu wenig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜かねない",
+      "j": 2,
+      "de": "„könnte durchaus (zu Schlechtem) führen“.",
+      "ex": "{言|い}い{方|かた}によっては、{誤解|ごかい}されかねない。",
+      "exDe": "Je nach Formulierung kann man missverstanden werden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "天気の話が会話の始まりに向いているのは、なぜか。",
+      "qDe": "Warum eignet sich das Wetter als Einstieg?",
+      "options": ["天気にくわしい人は、相手に尊敬されやすいから。", "相手がどんな仕事をしているかが、すぐに{分|わ}かるから。", "長い時間話し続けても、話がなくならないから。", "{個人的|こじんてき}な事情にふれずに、気軽に返事ができるから。"],
+      "answer": 3,
+      "explain": "Satz 3: nichts Privates, jeder kann antworten.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Um Fachwissen geht es nicht.",
+          "ja": "くわしさの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Beruf wird dadurch gerade nicht erfragt.",
+          "ja": "仕事のことは{分|わ}かりません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Text will vom Wetter weitergehen.",
+          "ja": "少しずつ話を広げます。",
+          "stellen": [[4, "テーマを広げれば"]]
+        },
+        {
+          "de": "Das umschreibt: nicht ins Private eindringen, leicht zu beantworten.",
+          "ja": "だれでも答えやすいからです。",
+          "stellen": [[2, "深く立ち入らず"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "相手に声をかけることで{分|わ}かるのは、何か。",
+      "qDe": "Was erfährt man durch die Reaktion?",
+      "options": ["相手が、今どの町に住んでいるのか。", "相手に、話を進める気持ちがあるかどうか。", "その日の天気が、これから変わるかどうか。", "相手が、質問されるのをいやがる理由。"],
+      "answer": 1,
+      "explain": "Satz 4: ob das Gegenüber weiterreden will.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Der Wohnort kommt nicht vor.",
+          "ja": "住んでいる所は{分|わ}かりません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den Wunsch weiterzusprechen.",
+          "ja": "話を続けたいかどうかが{分|わ}かります。",
+          "stellen": [[3, "話を続けたいかどうか"]]
+        },
+        {
+          "de": "Eine Vorhersage ist nicht gemeint.",
+          "ja": "天気予報の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gründe erfährt man dadurch nicht.",
+          "ja": "理由は{分|わ}かりません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "質問ばかりを重ねると、どうなるおそれがあるか。",
+      "qDe": "Was droht bei lauter Fragen?",
+      "options": ["相手が、取り調べを受けているように感じてしまう。", "相手のほうが、話しすぎて止まらなくなってしまう。", "{自分|じぶん}が話すつもりだったことを、忘れてしまう。", "天気の話に、二度と戻れなくなってしまう。"],
+      "answer": 0,
+      "explain": "Satz 7: Das Gegenüber fühlt sich verhört.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt das Gefühl, ausgeforscht zu werden.",
+          "ja": "調べられている{気分|きぶん}になるからです。",
+          "stellen": [[6, "調べられているような気分"]]
+        },
+        {
+          "de": "Zu viel Reden wird nicht befürchtet.",
+          "ja": "話しすぎる心配ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vergessen kommt nicht vor.",
+          "ja": "忘れる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Wetterthema ist hier nicht gemeint.",
+          "ja": "天気に戻る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["初対面では、めずらしい話で相手を{驚|おどろ}かせるのがよい。", "話すのが苦手なら、何も言わずにいるのが一番だ。", "会話は、{無理|むり}のない関係をいっしょに見つけるためのものだ。", "相手を知るためには、できるだけ多く質問するべきだ。"],
+      "answer": 2,
+      "explain": "Satz 9: gemeinsam ein angenehmes Verhältnis finden.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Beeindrucken soll man gerade nicht.",
+          "ja": "上手な話を聞かせる場ではありません。",
+          "stellen": [[8, "上手な話を聞かせる場ではなく"]]
+        },
+        {
+          "de": "Schweigen wird nicht empfohlen.",
+          "ja": "{黙|だま}っていることはすすめていません。",
+          "stellen": [[7, "自分のことも少し話し"]]
+        },
+        {
+          "de": "Das umschreibt die Suche nach einem Verhältnis, bei dem sich beide wohlfühlen.",
+          "ja": "二人が安心できる形を探すことです。",
+          "stellen": [[8, "安心できる関係を探る"]]
+        },
+        {
+          "de": "Vor vielen Fragen wird gewarnt.",
+          "ja": "質問ばかりはよくありません。",
+          "stellen": [[5, "質問ばかりを重ねないこと"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

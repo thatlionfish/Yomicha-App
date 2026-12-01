@@ -1,0 +1,302 @@
+{
+  "id": "bib-2-yuzuru-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Einen Sitzplatz abgegeben",
+  "title": [
+    {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "せき", "g": "Sitzplatz", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "ゆずった", "b": "ゆずる", "g": "weitergeben, überlassen", "j": 3},
+    {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "b": "帰る", "g": "Heimkehr", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "せき", "g": "Sitzplatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すわって", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読んでいました", "r": "よんでいました", "ruby": [["読", "よ"], ["んでいました", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Gestern auf dem Heimweg saß ich in der Bahn und las ein Buch."
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "にもつ", "g": "Paket", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持った", "r": "もった", "ruby": [["持", "も"], ["った", ""]], "b": "持つ", "g": "tragen, dabeihaben", "j": 5},
+        {"t": "おばあさん", "g": "ältere Dame", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "のって", "b": "のる", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言う", "r": "ゆう", "ruby": [["言", "ゆ"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "ことわられました", "b": "ことわる", "g": "ablehnen", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als ich „Bitte, setzen Sie sich“ sagte, lehnte sie zuerst ab: „Es geht schon.“"
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おります", "b": "おる", "g": "aussteigen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言う", "r": "ゆう", "ruby": [["言", "ゆ"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "うれしそうに", "b": "うれしい", "g": "froh", "j": 4, "gr": "g2"},
+        {"t": "すわって", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ほんとう", "g": "Wahrheit; ほんとうは = eigentlich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "三十分", "r": "さんじゅっぷん", "g": "dreißig Minuten"},
+        {"t": "も", "g": "auch"},
+        {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In Wahrheit waren es bis zu meiner Station noch ganze dreißig Minuten."
+    },
+    {
+      "tokens": [
+        {"t": "ラッシュ", "g": "Stoßzeit"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "立っている", "r": "たっている", "ruby": [["立", "た"], ["っている", ""]], "b": "立つ", "g": "stehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "たいへん", "g": "mühsam", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "飲んだ", "r": "のんだ", "ruby": [["飲", "の"], ["んだ", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "ココア", "g": "Kakao"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Kakao, den ich zu Hause trank, schmeckte besser als sonst."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "受け身（〜れる・られる）",
+      "j": 4,
+      "de": "Passiv: etwas wird mit einem getan.",
+      "ex": "{先生|せんせい}にほめられました。",
+      "exDe": "Ich wurde von der Lehrerin gelobt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうに",
+      "j": 4,
+      "de": "Adjektiv-Stamm + そうに: sieht … aus (beim Tun).",
+      "ex": "{子|こ}どもがたのしそうにあそんでいます。",
+      "exDe": "Die Kinder spielen sichtlich vergnügt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おばあさんはすぐにすわりましたか。",
+      "qDe": "Setzte sie sich sofort?",
+      "options": ["はい、何も言わずにすわりました。", "いいえ、おりるまで立っていました。", "いいえ、一度ことわりました。", "はい、よろこんですぐすわりました。"],
+      "answer": 2,
+      "explain": "Satz 3: Zuerst lehnte sie ab.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Sie antwortete zuerst.",
+          "ja": "「だいじょうぶ」と言いました。",
+          "stellen": []
+        },
+        {
+          "de": "Am Ende saß sie.",
+          "ja": "後ですわりました。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Zuerst lehnte sie ab.",
+          "ja": "はじめはことわりました。",
+          "stellen": [[2, "ことわられました"]]
+        },
+        {
+          "de": "Nicht sofort.",
+          "ja": "はじめはことわっています。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「つぎでおります」はほんとうでしたか。",
+      "qDe": "Stimmte „Ich steige als Nächstes aus“?",
+      "options": ["はい、つぎの駅でおりました。", "いいえ、まだ先まで行きました。", "はい、そこが{自分|じぶん}の駅でした。", "いいえ、電車をかえただけです。"],
+      "answer": 1,
+      "explain": "Satz 5: Es waren noch dreißig Minuten.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das eigene Ziel lag viel weiter.",
+          "ja": "駅まで{遠|とお}かったです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es waren noch dreißig Minuten.",
+          "ja": "まだ三{十分|じゅうぶん}ありました。",
+          "stellen": [[4, "まだ三十分"]]
+        },
+        {
+          "de": "Es war nicht die eigene Station.",
+          "ja": "{自分|じぶん}の駅ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umgestiegen wurde nicht.",
+          "ja": "のりかえの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "家に帰ってから、どうでしたか。",
+      "qDe": "Wie war es zu Hause?",
+      "options": ["つかれてすぐにねてしまった", "本をなくしたことに気がついた", "おばあさんに電話をかけた", "飲み物がいつもよりうまかった"],
+      "answer": 3,
+      "explain": "Satz 7: Der Kakao schmeckte besonders gut.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Vom Schlafen steht nichts da.",
+          "ja": "ねたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nichts ging verloren.",
+          "ja": "本はなくしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Man kennt sich nicht.",
+          "ja": "電話はしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Der Kakao schmeckte besonders gut.",
+          "ja": "ココアがおいしかったです。",
+          "stellen": [[6, "いつもよりおいしかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「電車」の読み方はどれですか。",
+      "qDe": "Wie liest man 電車?",
+      "options": ["でんしゃ", "でんき", "でんわ", "じてんしゃ"],
+      "answer": 0,
+      "explain": "電車 liest man でんしゃ.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Richtig: 電車 liest man でんしゃ.",
+          "ja": "電車（でんしゃ）です。",
+          "stellen": [[0, "電車"]]
+        },
+        {
+          "de": "でんき schreibt man 電気.",
+          "ja": "でんきは電気です。",
+          "stellen": []
+        },
+        {
+          "de": "でんわ schreibt man 電話.",
+          "ja": "でんわは電話です。",
+          "stellen": []
+        },
+        {
+          "de": "じてんしゃ schreibt man 自転車.",
+          "ja": "じてんしゃは自転車です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,404 @@
+{
+  "id": "bib-5-kigen-5",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Umgang mit dem Haltbarkeitsdatum",
+  "title": [
+    {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "表示", "r": "ひょうじ", "g": "Angabe, Kennzeichnung", "j": 3},
+    {"t": "と", "g": "und"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "付き合い方", "r": "つきあいかた", "ruby": [["付", "つ"], ["き", ""], ["合", "あ"], ["い", ""], ["方", "かた"]], "g": "umgehen mit"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "食品", "r": "しょくひん", "g": "Lebensmittel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "賞味期限", "r": "しょうみきげん", "say": "しょうみきげん", "g": "Mindesthaltbarkeitsdatum"},
+        {"t": "」"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "「"},
+        {"t": "消費期限", "r": "しょうひきげん", "g": "Verbrauchsdatum"},
+        {"t": "」"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "表示", "r": "ひょうじ", "g": "Angabe, Kennzeichnung", "j": 3},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "似ているようで", "r": "にているようで", "ruby": [["似", "に"], ["ているようで", ""]], "b": "似る", "g": "ähneln", "j": 4},
+        {"t": "、"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die beiden scheinen ähnlich, bedeuten aber etwas ganz Verschiedenes."
+    },
+    {
+      "tokens": [
+        {"t": "賞味期限", "r": "しょうみきげん", "say": "しょうみきげん", "g": "Mindesthaltbarkeitsdatum"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おいしく", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "食べられる", "r": "たべられる", "ruby": [["食", "た"], ["べられる", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "対し", "r": "たいし", "ruby": [["対", "たい"], ["し", ""]], "b": "対する", "g": "(のに対し = während dagegen)", "j": 3},
+        {"t": "、"},
+        {"t": "消費期限", "r": "しょうひきげん", "g": "Verbrauchsdatum"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "食べられる", "r": "たべられる", "ruby": [["食", "た"], ["べられる", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "表す", "r": "あらわす", "ruby": [["表", "あらわ"], ["す", ""]], "g": "ausdrücken, anzeigen", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Das Mindesthaltbarkeitsdatum gibt an, bis wann etwas gut schmeckt, das Verbrauchsdatum, bis wann man es sicher essen kann."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "したがって", "b": "したがう", "g": "folglich", "j": 3},
+        {"t": "、"},
+        {"t": "賞味期限", "r": "しょうみきげん", "say": "しょうみきげん", "g": "Mindesthaltbarkeitsdatum"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "過ぎた", "r": "すぎた", "ruby": [["過", "す"], ["ぎた", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いって", "b": "いう", "g": "からといって = bloß weil", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "捨てる", "r": "すてる", "ruby": [["捨", "す"], ["てる", ""]], "g": "wegwerfen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Man muss etwas also nicht sofort wegwerfen, nur weil das Mindesthaltbarkeitsdatum einen Tag überschritten ist."
+    },
+    {
+      "tokens": [
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめた", "r": "たしかめた", "ruby": [["確", "たし"], ["かめた", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3, "gr": "g2"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "か"},
+        {"t": "どう", "g": "(かどうか = ob)", "j": 5},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Man prüft Farbe und Geruch und entscheidet dann, ob man es isst."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "でも", "g": "(少しでも = wenn auch nur)", "j": 5},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求めて", "r": "もとめて", "ruby": [["求", "もと"], ["めて", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "、"},
+        {"t": "棚", "r": "たな", "g": "Regal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "奥", "r": "おく", "g": "hinterer Teil", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "取る", "r": "とる", "ruby": [["取", "と"], ["る", ""]], "g": "holen, nehmen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "nicht wenige", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Im Supermarkt greifen jedoch nicht wenige hinten ins Regal, um möglichst neue Ware zu bekommen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "、"},
+        {"t": "手前", "r": "てまえ", "g": "vorn, vorderer Teil", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "売れ残り", "r": "うれのこり", "ruby": [["売", "う"], ["れ", ""], ["残", "のこ"], ["り", ""]], "b": "売れ残る", "g": "unverkauft bleiben"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "食べられる", "r": "たべられる", "ruby": [["食", "た"], ["べられる", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "かかわらず", "b": "かかわる", "g": "(にもかかわらず = obwohl)", "j": 2, "gr": "g3"},
+        {"t": "処分", "r": "しょぶん", "g": "Entsorgung", "j": 1},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Dadurch bleiben die vorderen Artikel liegen und werden entsorgt, obwohl man sie noch essen könnte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "新しさ", "r": "あたらしさ", "ruby": [["新", "あたら"], ["しさ", ""]], "g": "Neuheit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "気", "r": "き", "g": "(気にする = darauf achten)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自然な", "r": "しぜんな", "ruby": [["自然", "しぜん"], ["な", ""]], "b": "自然", "g": "natürlich", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "今夜", "r": "こんや", "g": "heute Abend", "j": 4},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "手前", "r": "てまえ", "g": "vorn, vorderer Teil", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ヨーグルト", "g": "Joghurt"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選んで", "r": "えらんで", "ruby": [["選", "えら"], ["んで", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn man es aber noch heute Abend isst, dürfte es nichts ausmachen, den Joghurt von vorn zu nehmen."
+    },
+    {
+      "tokens": [
+        {"t": "一人一人", "r": "ひとりひとり", "g": "jede einzelne Person", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "選び方", "r": "えらびかた", "ruby": [["選", "えら"], ["び", ""], ["方", "かた"]], "g": "Art zu wählen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "捨てられる", "r": "すてられる", "ruby": [["捨", "す"], ["てられる", ""]], "b": "捨てる", "g": "weggeworfen werden", "j": 4},
+        {"t": "食品", "r": "しょくひん", "g": "Lebensmittel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Führt nicht die kleine Entscheidung jedes Einzelnen dazu, dass weniger Lebensmittel weggeworfen werden?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜からといって",
+      "j": 2,
+      "de": "„nur weil …, (heißt das noch nicht)“ – mit einer Verneinung danach.",
+      "ex": "{高|たか}いからといって、{良|よ}いとは{限|かぎ}らない。",
+      "exDe": "Nur weil etwas teuer ist, ist es nicht unbedingt gut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜た上で",
+      "j": 2,
+      "de": "„nachdem man … hat (und auf dieser Grundlage)“.",
+      "ex": "{説明|せつめい}を{読|よ}んだ{上|うえ}で、{申|もう}し{込|こ}んでください。",
+      "exDe": "Bitte melden Sie sich an, nachdem Sie die Erklärung gelesen haben."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にもかかわらず",
+      "j": 2,
+      "de": "„obwohl, trotz“.",
+      "ex": "{雨|あめ}にもかかわらず、{大勢|おおぜい}の{人|ひと}が{来|き}た。",
+      "exDe": "Trotz des Regens kamen viele Menschen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "賞味期限の説明として、正しいものはどれか。",
+      "qDe": "Welche Erklärung des „shōmi kigen“ stimmt?",
+      "options": ["味が落ちないうちに口にできる時期の目安である。", "この日を過ぎると、体に危険がある。", "店が商品を並べておける最後の日である。", "消費期限と同じ意味で使われている。"],
+      "answer": 0,
+      "explain": "Satz 3: Es bezeichnet die Zeit, in der etwas gut schmeckt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das sagt Satz 3 mit anderen Worten: bis dahin schmeckt es gut.",
+          "ja": "おいしく食べられる期限だからです。",
+          "stellen": [[2, "おいしく食べられる期限"]]
+        },
+        {
+          "de": "Um die Sicherheit geht es beim anderen Datum, dem Verbrauchsdatum.",
+          "ja": "安全についての期限は消費期限です。",
+          "stellen": [[2, "安全に食べられる期限"]]
+        },
+        {
+          "de": "Vom Aufstellen im Laden steht dort nichts.",
+          "ja": "店に並べる日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2 sagt, dass beide sich deutlich unterscheiden.",
+          "ja": "二つの意味は大きく違います。",
+          "stellen": [[1, "大きく異なる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "手前の商品が{処分|しょぶん}されることになるのはなぜか。",
+      "qDe": "Warum werden die vorderen Waren weggeworfen?",
+      "options": ["手前に置いた商品は、早く味が落ちるから。", "多くの客が、より新しい物を後ろから持っていくから。", "店が古い商品を奥に並べているから。", "客が期限を確かめないで買っていくから。"],
+      "answer": 1,
+      "explain": "Sätze 6 und 7: Viele greifen nach hinten, das Vordere bleibt liegen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Dass der Platz den Geschmack verändert, steht nicht im Text.",
+          "ja": "置く場所で味が変わるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das entspricht Satz 6: Viele nehmen die neuere Ware von hinten.",
+          "ja": "新しい物を奥から取る人が多いからです。",
+          "stellen": [[5, "棚の奥から取る人"]]
+        },
+        {
+          "de": "Nach hinten greifen die Kunden, weil dort die neueren Waren liegen.",
+          "ja": "奥にあるのは新しい商品です。",
+          "stellen": [[5, "少しでも新しい商品"]]
+        },
+        {
+          "de": "Die Kunden achten im Gegenteil sehr auf die Frische.",
+          "ja": "客は新しさを気にしています。",
+          "stellen": [[5, "少しでも新しい商品を求めて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "賞味期限が少し過ぎた食品について、筆者はどうすればよいと述べているか。",
+      "qDe": "Was soll man laut Verfasser tun, wenn das Datum knapp überschritten ist?",
+      "options": ["安全のために、すぐに{処分|しょぶん}する。", "必ず火を通してから食べるようにする。", "{自分|じぶん}の目や鼻で{状態|じょうたい}を調べてから決める。", "食べる前に、買った店に相談する。"],
+      "answer": 2,
+      "explain": "Satz 5: erst Farbe und Geruch prüfen, dann entscheiden.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Satz 4 sagt gerade, dass man es nicht sofort wegwerfen muss.",
+          "ja": "すぐ捨てる必要はありません。",
+          "stellen": [[3, "すぐに捨てる必要はない"]]
+        },
+        {
+          "de": "Vom Erhitzen ist nicht die Rede.",
+          "ja": "火を通す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Augen und Nase“ umschreibt das Prüfen von Farbe und Geruch.",
+          "ja": "色やにおいを見てから決めます。",
+          "stellen": [[4, "色やにおいを確かめた上で"]]
+        },
+        {
+          "de": "Der Laden wird dafür nicht erwähnt.",
+          "ja": "店に相談するとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["店は、もっと新しい商品を手前に並べるべきだ。", "客は、値段の安い商品を優先して選ぶべきだ。", "期限の表示は、一つにまとめたほうがよい。", "すぐ使う物は新しさにこだわらずに買えば、食品のむだが減る。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 10: Wer bald verbraucht, kann vorne zugreifen – das verringert Abfall.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Der Verfasser spricht über die Wahl der Kunden, nicht über die Läden.",
+          "ja": "店への注文は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Um billige Ware geht es nicht.",
+          "ja": "安さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Verfasser erklärt die zwei Angaben, fordert aber keine Änderung.",
+          "ja": "表示を変えるべきだとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst Satz 9 und 10 zusammen: vorne zugreifen verringert das Wegwerfen.",
+          "ja": "手前の物を選ぶと、捨てる食品が減ります。",
+          "stellen": [[9, "捨てられる食品を減らす"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

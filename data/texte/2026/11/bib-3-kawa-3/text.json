@@ -1,0 +1,371 @@
+{
+  "id": "bib-3-kawa-3",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Aushang: Helft beim Flussputz",
+  "title": [
+    {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+    {"t": "の"},
+    {"t": "そうじ", "g": "Putzen", "j": 5},
+    {"t": "に"},
+    {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+    {"t": "しません", "b": "する", "g": "tun, machen", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり町", "r": "みどりちょう", "ruby": [["みどり", ""], ["町", "ちょう"]], "g": "Midori-chō (erfundener Ort)"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "と"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "を"},
+        {"t": "そうじ", "g": "Putzen", "j": 5},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Midori-machi säubern wir jedes Jahr im Frühling und Herbst das Flussufer."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の"},
+        {"t": "そうじ", "g": "Putzen", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "とおり", "g": "wie folgt", "j": 4, "gr": "g1"},
+        {"t": "です", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die diesjährige Herbstaktion läuft wie folgt ab."
+    },
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "八日", "r": "ようか", "g": "der achte", "j": 5},
+        {"t": "の"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "から"},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "まで"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Sie findet am Sonntag, dem 8. November, von acht bis zehn Uhr vormittags statt."
+    },
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Midori (Name); Grün", "j": 5},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "の"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "に"},
+        {"t": "集まって", "r": "あつまって", "ruby": [["集", "あつ"], ["まって", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte versammeln Sie sich am Eingang des Midori-Parks."
+    },
+    {
+      "tokens": [
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "ぶくろ", "g": "Sack, Beutel"},
+        {"t": "と"},
+        {"t": "てぶくろ", "g": "Handschuhe", "j": 4},
+        {"t": "は"},
+        {"t": "町", "r": "まち", "g": "Gemeinde", "j": 5},
+        {"t": "で"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "手ぶら", "r": "てぶら", "ruby": [["手", "て"], ["ぶら", ""]], "g": "mit leeren Händen"},
+        {"t": "で", "b": "だ"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "いただいて", "b": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "かまいません", "b": "かまう", "g": "かまいません = macht nichts", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Müllsäcke und Handschuhe stellt die Stadt, Sie können also mit leeren Händen kommen."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2, "gr": "g3"},
+        {"t": "、"},
+        {"t": "よごれて", "b": "よごれる", "g": "schmutzig werden", "j": 4},
+        {"t": "も"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "と"},
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "で"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Tragen Sie jedoch bitte Kleidung und Schuhe, die schmutzig werden dürfen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "小学生", "r": "しょうがくせい", "g": "Grundschulkind", "j": 2},
+        {"t": "が"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "と"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Grundschulkinder, die teilnehmen, müssen unbedingt von einem Erwachsenen begleitet werden."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "の"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に"},
+        {"t": "変えます", "r": "かえます", "ruby": [["変", "か"], ["えます", ""]], "b": "変える", "g": "ändern, verlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bei Regen wird die Aktion auf den Sonntag der folgenden Woche verlegt."
+    },
+    {
+      "tokens": [
+        {"t": "中止", "r": "ちゅうし", "g": "Absage", "j": 3},
+        {"t": "に"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "の"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "町", "r": "まち", "g": "Gemeinde", "j": 5},
+        {"t": "の"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "で"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Eine Absage geben wir am selben Tag bis sieben Uhr morgens auf der Website der Stadt bekannt."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を"},
+        {"t": "プレゼント", "g": "Geschenk", "j": 4},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wer teilnimmt, erhält Gemüse aus der Region als Geschenk."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とおり",
+      "j": 3,
+      "de": "次のとおり: wie folgt.",
+      "ex": "{予定|よてい}は{次|つぎ}のとおりです。",
+      "exDe": "Der Plan lautet wie folgt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てもかまわない",
+      "j": 4,
+      "de": "て-Form + かまいません: man darf ruhig …",
+      "ex": "ここに{座|すわ}ってもかまいません。",
+      "exDe": "Sie dürfen sich ruhig hier hinsetzen."
+    },
+    {
+      "id": "g3",
+      "pattern": "ただし",
+      "j": 3,
+      "de": "ただし: allerdings (Einschränkung in Mitteilungen).",
+      "ex": "{入場|にゅうじょう}は{無料|むりょう}です。ただし、{予約|よやく}が{必要|ひつよう}です。",
+      "exDe": "Der Eintritt ist frei. Allerdings muss man reservieren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせで一番伝えたいことは何か。",
+      "qDe": "Was will der Aushang vor allem?",
+      "options": ["公園の入口で工事が行われること", "地元の{野菜|やさい}を売る会を開くこと", "川をきれいにする活動の{仲間|なかま}を集めること", "町のごみの出し方が新しくなること"],
+      "answer": 2,
+      "explain": "Titel und Satz 2: Mithilfe beim Flussputz.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Gebaut wird nicht; dort trifft man sich.",
+          "ja": "入口は集まる場所です。",
+          "stellen": [[3, "入口に集まってください"]]
+        },
+        {
+          "de": "Das Gemüse ist ein Geschenk, kein Verkauf.",
+          "ja": "{野菜|やさい}はもらえます。",
+          "stellen": [[9, "野菜をプレゼントします"]]
+        },
+        {
+          "de": "Umschreibt 川のそうじに参加しませんか.",
+          "ja": "そうじをする人を集めています。",
+          "stellen": [[0, "川の近くをそうじしています"]]
+        },
+        {
+          "de": "Müllregeln kommen nicht vor.",
+          "ja": "ごみの出し方の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "参加する人が、{自分|じぶん}で{準備|じゅんび}するものは何か。",
+      "qDe": "Was müssen die Teilnehmenden selbst mitbringen?",
+      "options": ["よごれを気にしなくていい着る物と、はく物", "ごみを入れるふくろ", "手にはめるてぶくろ", "地元でとれた{野菜|やさい}"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: nur passende Kleidung und Schuhe.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Umschreibt よごれてもいい服とくつ.",
+          "ja": "よごれてもいい服とくつです。",
+          "stellen": [[5, "よごれてもいい服とくつ"]]
+        },
+        {
+          "de": "Die stellt die Gemeinde.",
+          "ja": "町が用意します。",
+          "stellen": [[4, "ごみぶくろとてぶくろは町で用意します"]]
+        },
+        {
+          "de": "Die stellt die Gemeinde.",
+          "ja": "町が用意します。",
+          "stellen": [[4, "てぶくろは町で用意します"]]
+        },
+        {
+          "de": "Das Gemüse bekommt man.",
+          "ja": "{野菜|やさい}はもらえます。",
+          "stellen": [[9, "野菜をプレゼントします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "子どもが参加するとき、どうしなければならないか。",
+      "qDe": "Was gilt, wenn Kinder mitmachen?",
+      "options": ["前の日までに申しこむ", "午前十時に公園へ行く", "学校で決められた服を着る", "大人に付いてきてもらう"],
+      "answer": 3,
+      "explain": "Satz 7: nur mit einem Erwachsenen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Eine Anmeldung wird nicht verlangt.",
+          "ja": "申しこみの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beginn ist um acht Uhr.",
+          "ja": "始まりは八時です。",
+          "stellen": [[2, "午前八時から十時まで"]]
+        },
+        {
+          "de": "Schulkleidung wird nicht verlangt.",
+          "ja": "学校の服の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 大人といっしょに来る.",
+          "ja": "大人といっしょに来ます。",
+          "stellen": [[6, "必ず大人といっしょに来てください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の内容と合っているものはどれか。",
+      "qDe": "Was stimmt mit dem Text überein?",
+      "options": ["中止の場合は、電話で知らせてくれる", "雨がふったら、一週間おくれて行うことになっている", "この川のそうじは、一年に一回だけある", "参加するためには、お金が必要だ"],
+      "answer": 1,
+      "explain": "Satz 8: bei Regen eine Woche später.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Nachricht kommt auf die Webseite.",
+          "ja": "ホームページで知らせます。",
+          "stellen": [[8, "町のホームページでお知らせします"]]
+        },
+        {
+          "de": "Umschreibt 次の週の日曜日に変える.",
+          "ja": "雨なら次の週です。",
+          "stellen": [[7, "次の週の日曜日に変えます"]]
+        },
+        {
+          "de": "Sie findet im Frühling und im Herbst statt.",
+          "ja": "春と秋にあります。",
+          "stellen": [[0, "毎年春と秋に"]]
+        },
+        {
+          "de": "Geld wird nirgends verlangt.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

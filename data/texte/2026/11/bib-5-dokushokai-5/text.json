@@ -1,0 +1,367 @@
+{
+  "id": "bib-5-dokushokai-5",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "infoblatt",
+  "stufe": 5,
+  "titleDe": "Infoblatt: Lesekreis sucht Teilnehmende",
+  "title": [
+    {"t": "読書", "r": "どくしょ", "g": "Lesen", "j": 3},
+    {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+    {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "中央", "r": "ちゅうおう", "g": "Zentrum, Haupt-", "j": 3},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "月", "r": "つき", "g": "Monat", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5, "gr": "g1"},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "語り合う", "r": "かたりあう", "ruby": [["語", "かた"], ["り", ""], ["合", "あ"], ["う", ""]], "g": "sich unterhalten"},
+        {"t": "読書", "r": "どくしょ", "g": "Lesen", "j": 3},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "anbieten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Die Zentralbibliothek veranstaltet einmal im Monat einen Lesekreis, in dem frei über Bücher gesprochen wird."
+    },
+    {
+      "tokens": [
+        {"t": "毎回", "r": "まいかい", "g": "jedes Mal"},
+        {"t": "、"},
+        {"t": "前もって", "r": "まえもって", "ruby": [["前", "まえ"], ["もって", ""]], "g": "im Voraus", "j": 3},
+        {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
+        {"t": "一冊", "r": "いっさつ", "g": "ein Buch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "集まり", "r": "あつまり", "ruby": [["集", "あつ"], ["まり", ""]], "b": "集まる", "g": "Ansammlung", "j": 4},
+        {"t": "、"},
+        {"t": "感想", "r": "かんそう", "g": "Eindruck", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "疑問", "r": "ぎもん", "g": "Zweifel, Frage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話し合います", "r": "はなしあいます", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["います", ""]], "b": "話し合う", "g": "sich beraten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Jedes Mal liest man vorher ein festgelegtes Buch und tauscht sich dann über Eindrücke und Fragen aus."
+    },
+    {
+      "tokens": [
+        {"t": "上手に", "r": "じょうずに", "ruby": [["上手", "じょうず"], ["に", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "じっくり", "g": "in Ruhe, gründlich", "j": 1},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向ける", "r": "むける", "ruby": [["向", "む"], ["ける", ""]], "g": "richten auf", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "歓迎", "r": "かんげい", "g": "begrüßen", "j": 3},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Man muss nicht gut reden können; auch wer nur aufmerksam den Meinungen anderer zuhört, ist herzlich willkommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "次回", "r": "じかい", "g": "nächstes Mal"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "十七日", "r": "じゅうしちにち", "g": "der 17."},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会議室", "r": "かいぎしつ", "g": "Besprechungsraum", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "取り上げる", "r": "とりあげる", "ruby": [["取", "と"], ["り", ""], ["上", "あ"], ["げる", ""]], "g": "behandeln", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "島", "r": "しま", "g": "Insel", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "えがいた", "b": "えがく", "g": "schildern", "j": 3},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "小説", "r": "しょうせつ", "g": "Roman", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "集めた", "r": "あつめた", "ruby": [["集", "あつ"], ["めた", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Besprochen wird ein Band mit kurzen Erzählungen über das Leben auf einer Insel."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "五冊", "r": "ごさつ", "g": "fünf Bände"},
+        {"t": "まで", "g": "bis"},
+        {"t": "貸し出しています", "r": "かしだしています", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["しています", ""]], "b": "貸し出す", "g": "verleihen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "g": "Grenze", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "お早め", "r": "おはやめ", "ruby": [["お", ""], ["早", "はや"], ["め", ""]], "g": "frühzeitig"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Bibliothek verleiht dieses Buch in bis zu fünf Exemplaren; da die Zahl begrenzt ist, nutzen Interessierte das Angebot bitte früh."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "定員", "r": "ていいん", "g": "Teilnehmerzahl", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十二名", "r": "じゅうにめい", "g": "zwölf Personen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "申し込み", "r": "もうしこみ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "まで", "g": "bis", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "カウンター", "g": "Theke"},
+        {"t": "か", "g": "oder"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es gibt zwölf Plätze; melden Sie sich bitte bis zum 10. Januar an der Theke oder auf der Website an."
+    },
+    {
+      "tokens": [
+        {"t": "参加費", "r": "さんかひ", "g": "Teilnahmegebühr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Teilnahme ist kostenlos, wer zum ersten Mal kommt, bringt aber bitte den Bibliotheksausweis mit."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜について",
+      "j": 3,
+      "de": "„über, zum Thema“.",
+      "ex": "{町|まち}の{歴史|れきし}について{調|しら}べる。",
+      "exDe": "Ich forsche über die Geschichte der Stadt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜までに",
+      "j": 4,
+      "de": "„bis spätestens“.",
+      "ex": "{金曜日|きんようび}までに{返|かえ}してください。",
+      "exDe": "Bitte bis spätestens Freitag zurückgeben."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この読書会では、どのようなことをするか。",
+      "qDe": "Was macht man im Lesekreis?",
+      "options": ["図書館の職員が、本の内容を順に読み上げていく。", "参加する人が、{自分|じぶん}で書いた小説を発表する。", "同じ作品に目を通した人たちが、考えを交わし合う。", "その場で本を選び、静かに読んでから帰る。"],
+      "answer": 2,
+      "explain": "Satz 2: Vorher lesen, dann Eindrücke austauschen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Vorgelesen wird nicht.",
+          "ja": "読み上げる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eigene Romane werden nicht vorgestellt.",
+          "ja": "{自分|じぶん}の小説を出す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: gemeinsames Buch, dann Gespräch.",
+          "ja": "本を読んで、感想を話します。",
+          "stellen": [[1, "感想や疑問を話し合います"]]
+        },
+        {
+          "de": "Das Buch wird vorher festgelegt.",
+          "ja": "本は前もって決まっています。",
+          "stellen": [[1, "前もって決めた一冊"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "人前で話すのが苦手な人は、どうすればよいか。",
+      "qDe": "Was ist, wenn man ungern spricht?",
+      "options": ["聞き役にまわって、そのまま参加してもかまわない。", "前もって感想を書いて、図書館に送らなければならない。", "話し方の教室に通ってから、改めて申し込む。", "上手に話せるようになるまで、参加を待つ。"],
+      "answer": 0,
+      "explain": "Satz 3: Auch nur zuhören ist willkommen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt: nur zuzuhören ist in Ordnung.",
+          "ja": "聞くだけでも参加できます。",
+          "stellen": [[2, "耳を向けるだけの参加"]]
+        },
+        {
+          "de": "Schriftliche Eindrücke werden nicht verlangt.",
+          "ja": "感想を送る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Sprechkurs ist keine Bedingung.",
+          "ja": "教室の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gutes Reden ist ausdrücklich nicht nötig.",
+          "ja": "上手に話す必要はありません。",
+          "stellen": [[2, "上手に話す必要はなく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "参加したい人がしなければならないことは、何か。",
+      "qDe": "Was muss man zur Anmeldung tun?",
+      "options": ["当日の午後二時に、直接会議室へ行くだけでよい。", "{締|し}め{切|き}りより前に、窓口かインターネットで知らせる。", "取り上げる本を一冊買って、図書館におくる。", "一月十七日に、受付で参加費をはらって登録する。"],
+      "answer": 1,
+      "explain": "Satz 7: bis 10. Januar am Schalter oder online anmelden.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Ohne Anmeldung geht es nicht.",
+          "ja": "申し込みが必要です。",
+          "stellen": [[6, "申し込みは"]]
+        },
+        {
+          "de": "Das umschreibt Anmeldung am Schalter oder über die Website bis zur Frist.",
+          "ja": "十日までに申し込みます。",
+          "stellen": [[6, "一月十日までに"]]
+        },
+        {
+          "de": "Man muss kein Buch kaufen oder spenden.",
+          "ja": "本は借りることもできます。",
+          "stellen": [[5, "貸し出しています"]]
+        },
+        {
+          "de": "Die Teilnahme ist kostenlos.",
+          "ja": "参加費はかかりません。",
+          "stellen": [[7, "参加費は無料"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Infoblatt?",
+      "options": ["初めて参加する人は、利用カードがなくてもかまわない。", "参加できる人の数には、特に制限が設けられていない。", "次回に取り上げる本は、当日になるまで知らされない。", "読む本は借りられるが、希望者全員の{分|ぶん}があるとは限らない。"],
+      "answer": 3,
+      "explain": "Satz 6: Leihexemplare sind begrenzt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Neue bringen die Bibliothekskarte mit.",
+          "ja": "初めての人はカードが必要です。",
+          "stellen": [[7, "利用カードをお持ちください"]]
+        },
+        {
+          "de": "Es gibt zwölf Plätze.",
+          "ja": "定員は十二人です。",
+          "stellen": [[6, "定員は十二名"]]
+        },
+        {
+          "de": "Das Buch steht im Aushang.",
+          "ja": "本はもう決まっています。",
+          "stellen": [[4, "取り上げるのは"]]
+        },
+        {
+          "de": "Fünf Exemplare bei zwölf Plätzen: Nicht jeder bekommt eines.",
+          "ja": "本は五冊しかありません。",
+          "stellen": [[5, "数に限りがあります"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

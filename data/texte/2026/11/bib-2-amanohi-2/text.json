@@ -1,0 +1,287 @@
+{
+  "id": "bib-2-amanohi-2",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ein Regentag im Kino",
+  "title": [
+    {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "映画館", "r": "えいがかん", "g": "Kino", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "ざあざあ", "g": "in Strömen (Regen)", "say": "ザーザー"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふっていた", "b": "ふる", "g": "fallen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "よてい", "g": "Plan", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やめました", "b": "やめる", "g": "aufgeben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Weil es seit dem Morgen heftig in Strömen regnete, habe ich meinen Ausflug in die Berge abgesagt."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5, "gr": "g1"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "stattdessen", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "駅前", "r": "えきまえ", "g": "vor dem Bahnhof"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "映画館", "r": "えいがかん", "g": "Kino", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Stattdessen bin ich mit einem Freund in ein altes Kino vor dem Bahnhof gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "おきゃくさん", "g": "Gäste"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五人", "r": "ごにん", "g": "fünf Personen", "gr": "g2"},
+        {"t": "しか", "g": "nur (mit Verneinung)", "gr": "g2"},
+        {"t": "いません", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5, "gr": "g2"},
+        {"t": "でし", "b": "です", "g": "ist", "gr": "g2"},
+        {"t": "た", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es waren nur fünf Gäste da."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "や", "g": "Laden"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Geschichte", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Film handelte von einem Bäcker in einer kleinen Stadt."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しずかな", "b": "しずか", "g": "ruhig", "j": 5},
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "さいご", "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ないて", "b": "ない", "g": "weinen", "j": 5},
+        {"t": "しまいました", "b": "しまう", "g": "(ungewollt) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es war ein sehr ruhiger Film, aber am Ende habe ich doch ein wenig geweint."
+    },
+    {
+      "tokens": [
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "やんでいました", "b": "やむ", "g": "aufhören", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als wir hinausgingen, hatte der Regen schon aufgehört."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "悪くない", "r": "わるくない", "ruby": [["悪", "わる"], ["くない", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich fand, dass Regentage auch nicht schlecht sind."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜代わりに",
+      "j": 4,
+      "de": "その代わりに: stattdessen.",
+      "ex": "{行|い}けません。その{代|か}わりに{電話|でんわ}します。",
+      "exDe": "Ich kann nicht kommen. Stattdessen rufe ich an."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜しか〜ない",
+      "j": 4,
+      "de": "Nomen + しか + Verneinung: nur …",
+      "ex": "{百円|ひゃくえん}しかありません。",
+      "exDe": "Ich habe nur 100 Yen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどうして映画館へ行きましたか。",
+      "qDe": "Warum ging „ich“ ins Kino?",
+      "options": ["雨で、ほかのよていができなくなったから", "パンやの映画をずっと待っていたから", "映画館でアルバイトをしているから", "山の近くに映画館があるから"],
+      "answer": 0,
+      "explain": "Sätze 1 und 2: Regen statt Bergtour.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Der Ausflug fiel aus.",
+          "ja": "山へ行けなくなったからです。",
+          "stellen": [[0, "山へ行くよていをやめました"]]
+        },
+        {
+          "de": "Den Film kannte man vorher nicht.",
+          "ja": "映画を待っていたとは書いていません。",
+          "stellen": [[3, "パンやの話"]]
+        },
+        {
+          "de": "Ein Job kommt nicht vor.",
+          "ja": "アルバイトではありません。",
+          "stellen": [[1, "映画館へ行きました"]]
+        },
+        {
+          "de": "Die Lage spielt keine Rolle.",
+          "ja": "映画館は駅前です。",
+          "stellen": [[0, "山へ行くよてい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "映画館はどんな{様子|ようす}でしたか。",
+      "qDe": "Wie war es im Kino?",
+      "options": ["人でいっぱいだった", "子どもばかりだった", "人が少なかった", "新しい建物だった"],
+      "answer": 2,
+      "explain": "Satz 3: nur fünf Gäste.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "少なかったです。",
+          "stellen": [[2, "五人しか"]]
+        },
+        {
+          "de": "Kinder kommen nicht vor.",
+          "ja": "子どもは書いていません。",
+          "stellen": [[2, "おきゃくさん"]]
+        },
+        {
+          "de": "Nur fünf Personen.",
+          "ja": "五人だけでした。",
+          "stellen": [[2, "おきゃくさんは五人しかいませんでした"]]
+        },
+        {
+          "de": "Es war alt.",
+          "ja": "古い映画館です。",
+          "stellen": [[1, "古い映画館"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "映画の後で、「わたし」はどう思いましたか。",
+      "qDe": "Was dachte „ich“ danach?",
+      "options": ["やはり山へ行けばよかった", "しずかな映画はつまらない", "もう雨の日には出かけない", "雨の日にもいいところがある"],
+      "answer": 3,
+      "explain": "Satz 7: Regentage sind auch gut.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Reue kommt nicht vor.",
+          "ja": "そうは思っていません。",
+          "stellen": [[6, "悪くない"]]
+        },
+        {
+          "de": "Der Film hat berührt.",
+          "ja": "{感動|かんどう}しました。",
+          "stellen": [[4, "少しないてしまいました"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[6, "雨の日も"]]
+        },
+        {
+          "de": "Umschreibt 悪くない.",
+          "ja": "雨の日もいいと思いました。",
+          "stellen": [[6, "雨の日も悪くないと思いました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「やんでいました」の意味はどれですか。",
+      "qDe": "Was heißt „やんでいました“?",
+      "options": ["強くなっていました", "ふっていませんでした", "始まったばかりでした", "{雪|ゆき}になっていました"],
+      "answer": 1,
+      "explain": "やむ = aufhören (Regen).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[5, "やんで"]]
+        },
+        {
+          "de": "Der Regen hatte aufgehört.",
+          "ja": "雨が止まりました。",
+          "stellen": [[5, "雨はもうやんでいました"]]
+        },
+        {
+          "de": "Er begann nicht.",
+          "ja": "始まる意味ではありません。",
+          "stellen": [[5, "もう"]]
+        },
+        {
+          "de": "Schnee kommt nicht vor.",
+          "ja": "雪はでてきません。",
+          "stellen": [[5, "雨は"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

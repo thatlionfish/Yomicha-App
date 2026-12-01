@@ -1,0 +1,148 @@
+{
+ "titel": "Notice: stall holders wanted for flea market",
+ "woerter": {
+  "Flohmarkt": "flea market",
+  "Standbetreiber": "stall holder",
+  "Ausschreibung": "recruitment",
+  "Bahnhofsvorplatz": "area in front of the station",
+  "(Zugehörigkeit)": "(of)",
+  "Park": "park",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Frühling": "spring",
+  "(Objekt)": "(object)",
+  "veranstalten": "to hold",
+  "Zuhause": "home",
+  "benutzen": "to use",
+  "werden": "to become",
+  "Sache, Ding": "thing",
+  "nötig": "necessary",
+  "Mensch, Person": "person",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "weitergeben, überlassen": "to pass on",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "oder": "or",
+  "Datum": "date",
+  "(Thema)": "(topic)",
+  "März": "March",
+  "der 14.": "the 14th",
+  "Sonntag": "Sunday",
+  "Zeit": "time",
+  "Vormittag": "a.m.",
+  "zehn Uhr": "ten o'clock",
+  "aus": "from",
+  "Nachmittag": "p.m.",
+  "drei Uhr": "three o’clock",
+  "bis": "until",
+  "ist": "is",
+  "Stand eröffnen": "to open a stall",
+  "können": "can, to be able",
+  "dieser": "this",
+  "Stadt": "town",
+  "Wohnsitz; お住まいの方 = wer dort wohnt": "residence; お住まいの方 = resident",
+  "Person (höflich)": "person (polite)",
+  "Gebühr": "fee",
+  "500 Yen": "500 yen",
+  "Lebensmittel": "food",
+  "und": "and",
+  "Lebewesen": "living thing",
+  "verkaufen": "to sell",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "Teilnahme": "participation",
+  "Wunsch": "wish",
+  "tun, machen": "to do",
+  "Februar": "February",
+  "der zwanzigste": "the twentieth",
+  "Name (höflich)": "name (polite)",
+  "Telefonnummer": "phone number",
+  "schreiben": "to write",
+  "zuständige Stelle": "person in charge",
+  "E-Mail": "email",
+  "schicken": "to send",
+  "bitte": "please",
+  "Interessenten": "applicants",
+  "viel, zahlreich": "many",
+  "Fall": "case",
+  "Los": "lottery",
+  "bestimmen": "to decide",
+  "am selben Tag": "on the day",
+  "Regen": "rain",
+  "fallen (Regen)": "to fall",
+  "Zeit, wenn": "time, when",
+  "nächste": "next",
+  "Woche": "week",
+  "durchführen": "to carry out",
+  "Wechselgeld": "change",
+  "unten": "below",
+  "ausbreiten, unterlegen": "to spread out",
+  "Unterlage": "sheet",
+  "selbst (höflich)": "yourself (polite)",
+  "Bereitstellung": "preparation",
+  "Sie alle": "everyone",
+  "Herz, Gemüt": "mind, heart",
+  "als (Vergleich)": "than",
+  "Warten (höflich)": "waiting (humble)",
+  "sein (bescheiden)": "to be (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "Who may run a stall?",
+   "erklaerung": "Sentence 4: residents who pay the fee.",
+   "gruende": [
+    "Owning a shop is not required.",
+    "Visiting the park is not a condition.",
+    "It restates residents who pay the fee.",
+    "Food may not be sold."
+   ]
+  },
+  {
+   "frage": "What should someone who wants to join do?",
+   "erklaerung": "Sentence 6: email name and phone number by 20 February.",
+   "gruende": [
+    "It matches emailing the details by the deadline.",
+    "Registering on the day is not described.",
+    "No photos are required.",
+    "Registration is by email, and the lottery only applies if many apply."
+   ]
+  },
+  {
+   "frage": "Which item may be sold?",
+   "erklaerung": "Sentence 5: no food, no living things.",
+   "gruende": [
+    "Sweets are food.",
+    "Goldfish are living things.",
+    "Rice balls are food.",
+    "Unused clothing is neither food nor alive."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 8: if it rains, a week later.",
+   "gruende": [
+    "A lottery decides, not order of arrival.",
+    "It restates moving to the next Sunday in case of rain.",
+    "You must bring your own sheet.",
+    "The date changes, not the place."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "てみませんか: why not try …?",
+   "beispiel": "Why don't we try cooking together?"
+  },
+  "g2": {
+   "bedeutung": "場合は: in case …",
+   "beispiel": "In case you are late, please call."
+  }
+ },
+ "saetze": {
+  "1": "Why not pass on things you no longer use at home to people who need them?",
+  "3": "Stalls are open to residents of this city, and the fee is 500 yen.",
+  "4": "Food and living creatures may not be sold.",
+  "5": "If you wish to take part, email the organizer your name and phone number by February 20th.",
+  "6": "If there are many applicants, we will draw lots.",
+  "7": "If it rains on the day, it will be held the following Sunday.",
+  "8": "Please bring your own change and ground sheet."
+ }
+}

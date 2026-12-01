@@ -1,0 +1,375 @@
+{
+  "id": "bib-4-kokage-4",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Kühle unter Bäumen",
+  "title": [
+    {"t": "木", "r": "き", "g": "Baum", "j": 5},
+    {"t": "の"},
+    {"t": "下", "r": "した", "g": "unten", "j": 5},
+    {"t": "の"},
+    {"t": "すずしさ", "g": "Kühle"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の"},
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "、"},
+        {"t": "じりじり", "g": "sengend (Sonne, Hitze)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "熱い", "r": "あつい", "ruby": [["熱", "あつ"], ["い", ""]], "g": "heiß", "j": 5},
+        {"t": "アスファルト", "g": "Asphalt"},
+        {"t": "の"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を"},
+        {"t": "歩いていて", "r": "あるいていて", "ruby": [["歩", "ある"], ["いていて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "、"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "に"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "と"},
+        {"t": "ほっと", "g": "ほっとする = aufatmen", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "、"},
+        {"t": "やわらかい", "g": "sanft", "j": 4},
+        {"t": "すずしさで", "b": "すずしさ", "g": "Kühle"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es ist eine sanfte Kühle, anders als die der Klimaanlage."
+    },
+    {
+      "tokens": [
+        {"t": "すずしい", "g": "kühl", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "を"},
+        {"t": "止める", "r": "とめる", "ruby": [["止", "と"], ["める", ""]], "g": "abhalten", "j": 4, "gr": "g1"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4, "gr": "g1"},
+        {"t": "だけ", "gr": "g1"},
+        {"t": "で", "gr": "g1"},
+        {"t": "は", "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Kühl ist es nicht nur, weil die Blätter das Sonnenlicht abhalten."
+    },
+    {
+      "tokens": [
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "から"},
+        {"t": "は"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に"},
+        {"t": "出ていて", "r": "でていて", "ruby": [["出", "で"], ["ていて", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "の"},
+        {"t": "熱", "r": "ねつ", "g": "Wärme", "j": 4},
+        {"t": "を"},
+        {"t": "うばう", "g": "entziehen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Aus den Blättern tritt nach und nach Wasser in die Luft, und dabei entzieht es der Umgebung Wärme."
+    },
+    {
+      "tokens": [
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "が"},
+        {"t": "熱く", "r": "あつく", "ruby": [["熱", "あつ"], ["く", ""]], "b": "熱い", "g": "heiß", "j": 5},
+        {"t": "なりにくい", "g": "werden"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "足もと", "r": "あしもと", "ruby": [["足", "あし"], ["もと", ""]], "g": "zu den Füßen", "j": 2},
+        {"t": "から"},
+        {"t": "伝わる", "r": "つたわる", "ruby": [["伝", "つた"], ["わる", ""]], "g": "sich übertragen", "j": 3},
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "も"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil sich der Boden kaum aufheizt, kommt auch weniger Hitze von unten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3, "gr": "g2"},
+        {"t": "で", "gr": "g2"},
+        {"t": "、"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Laub", "j": 1},
+        {"t": "の"},
+        {"t": "そうじ", "g": "Kehren", "j": 5},
+        {"t": "が"},
+        {"t": "大変だ", "r": "たいへんだ", "ruby": [["大変", "たいへん"], ["だ", ""]], "b": "大変", "g": "mühsam", "j": 5},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme, Meinung", "j": 5},
+        {"t": "や"},
+        {"t": "、"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "が"},
+        {"t": "きらい", "g": "nicht mögen", "j": 5},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme, Meinung", "j": 5},
+        {"t": "も"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Andererseits klagen manche, das Laubfegen sei mühsam, und andere mögen die Insekten nicht."
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "erhalten", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "世話", "r": "せわ", "g": "Pflege", "j": 4},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "手間", "r": "てま", "g": "Mühe", "j": 3},
+        {"t": "を"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の"},
+        {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Mensch, Person"},
+        {"t": "が"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "分け合う", "r": "わけあう", "ruby": [["分", "わ"], ["け", ""], ["合", "あ"], ["う", ""]], "g": "unter sich teilen"},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Um die Bäume der Stadt zu erhalten, muss man überlegen, wie die Bewohner die Pflegearbeit unter sich aufteilen."
+    },
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の"},
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "が"},
+        {"t": "ひどく", "b": "ひどい", "g": "schlimm", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "、"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "は"},
+        {"t": "静かだ", "r": "しずかだ", "ruby": [["静", "しず"], ["かだ", ""]], "b": "静か", "g": "still", "j": 5},
+        {"t": "が"},
+        {"t": "たより", "g": "Verlass", "j": 3},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "味方", "r": "みかた", "g": "Verbündeter", "j": 3},
+        {"t": "だ"},
+        {"t": "と", "gr": "g3"},
+        {"t": "いえるだろう", "b": "いえる", "g": "sich sagen lassen", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Während die Sommerhitze immer schlimmer wird, sind Bäume wohl stille, aber verlässliche Verbündete."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ためだけではない",
+      "j": 3,
+      "de": "… ためだけではない: nicht nur deshalb.",
+      "ex": "{人気|にんき}があるのは、{安|やす}いためだけではない。",
+      "exDe": "Beliebt ist es nicht nur, weil es billig ist."
+    },
+    {
+      "id": "g2",
+      "pattern": "一方で",
+      "j": 3,
+      "de": "一方で: andererseits.",
+      "ex": "{便利|べんり}になった。{一方|いっぽう}で、{問題|もんだい}もある。",
+      "exDe": "Es ist bequemer geworden. Andererseits gibt es Probleme."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜といえるだろう",
+      "j": 3,
+      "de": "Satz + といえるだろう: man kann wohl sagen, dass …",
+      "ex": "{成功|せいこう}だったといえるだろう。",
+      "exDe": "Man kann wohl sagen, es war ein Erfolg."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "木の下がすずしいのは、なぜか。",
+      "qDe": "Warum ist es unter Bäumen kühl?",
+      "options": ["葉が動いて、強い風を起こしているから", "地面の下に、冷たい水が流れているから", "日差しをふせぐうえに、葉から出る{水分|すいぶん}が熱を取るから", "木が夜の冷たさをためているから"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: Schatten und Verdunstung.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Wind kommt nicht vor.",
+          "ja": "風の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "地下の水の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fasst beide Gründe zusammen.",
+          "ja": "光を止めて、水が熱を取ります。",
+          "stellen": [[2, "葉が日の光を止める"], [3, "周りの熱をうばう"]]
+        },
+        {
+          "de": "Nächtliche Kühle kommt nicht vor.",
+          "ja": "夜の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "木の下の地面について、合うのはどれか。",
+      "qDe": "Was gilt für den Boden unter dem Baum?",
+      "options": ["雨水がたまりやすく、歩きにくい", "{温度|おんど}が上がりにくく、下からの{暑|あつ}さが{弱|よわ}まる", "地面の熱は、感じる{暑|あつ}さと関係がない", "葉よりも先に、冷たくなる"],
+      "answer": 1,
+      "explain": "Satz 5: Er wird nicht so heiß.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Regen kommt nicht vor.",
+          "ja": "雨の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 熱くなりにくい und 暑さも少なくなる.",
+          "ja": "地面が熱くなりにくいです。",
+          "stellen": [[4, "地面が熱くなりにくい"]]
+        },
+        {
+          "de": "Satz 5 sagt das Gegenteil.",
+          "ja": "足もとの{暑|あつ}さに関係があります。",
+          "stellen": [[4, "足もとから伝わる暑さ"]]
+        },
+        {
+          "de": "Ein solcher Vergleich fehlt.",
+          "ja": "くらべていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "町の木をいやがる声があるのは、なぜか。",
+      "qDe": "Warum stören sich manche an Stadtbäumen?",
+      "options": ["木が道を全部ふさいでしまうから", "木が町の水を使いすぎるから", "夏の間に葉が全部落ちるから", "{掃除|そうじ}の手間がかかり、{虫|むし}も苦手な人がいるから"],
+      "answer": 3,
+      "explain": "Satz 6: Laubkehren und Insekten.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Verstopfte Wege kommen nicht vor.",
+          "ja": "道の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Wasserverbrauch ist kein Thema.",
+          "ja": "水の使いすぎは書いてありません。",
+          "stellen": [[3, "水が少しずつ"]]
+        },
+        {
+          "de": "Von Laubfall im Sommer steht nichts da.",
+          "ja": "夏に落ちるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt そうじが大変 und 虫がきらい.",
+          "ja": "そうじと{虫|むし}がいやだからです。",
+          "stellen": [[5, "落ち葉のそうじが大変"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["世話の{負担|ふたん}をだれが受け持つかを話し合いながら、木を生かしていくべきだ", "世話が大変な木は、すぐに切るのがよい", "木がたくさんあれば、エアコンはいらなくなる", "{虫|むし}をなくせば、問題はすべてなくなる"],
+      "answer": 0,
+      "explain": "Sätze 7 und 8: Pflege teilen und Bäume bewahren.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Umschreibt 手間をどう分け合うか考える必要.",
+          "ja": "世話をどう{分|わ}けるかを考えます。",
+          "stellen": [[6, "手間を町の人たちがどう分け合うか"]]
+        },
+        {
+          "de": "Der Text will Bäume erhalten.",
+          "ja": "木はたよりになると言っています。",
+          "stellen": [[7, "たよりになる味方"]]
+        },
+        {
+          "de": "So weit geht der Text nicht.",
+          "ja": "エアコンがいらないとは書いていません。",
+          "stellen": [[1, "エアコンとはちがう"]]
+        },
+        {
+          "de": "Auch das Kehren bleibt.",
+          "ja": "{虫|むし}だけが問題ではありません。",
+          "stellen": [[5, "そうじが大変だという声"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,329 @@
+{
+  "id": "bib-3-sentou-3",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Das Badehaus im Viertel",
+  "title": [
+    {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+    {"t": "の"},
+    {"t": "せんとう", "g": "öffentliches Badehaus", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "引っ越した", "r": "ひっこした", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["した", ""]], "b": "引っ越す", "g": "umziehen", "j": 4},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "せんとう", "g": "öffentliches Badehaus", "j": 2},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In dem Ort, in den ich gezogen bin, gibt es ein altes öffentliches Bad."
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に"},
+        {"t": "風呂", "r": "ふろ", "g": "Badewanne, Bad"},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と"},
+        {"t": "思っていた", "r": "おもっていた", "ruby": [["思", "おも"], ["っていた", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich zu Hause ein Bad habe, dachte ich anfangs, ich müsse nicht hingehen."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen", "j": 5, "gr": "g1"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "、"},
+        {"t": "広い", "r": "ひろい", "ruby": [["広", "ひろ"], ["い", ""]], "g": "weit", "j": 5},
+        {"t": "湯", "r": "ゆ", "g": "heißes Badewasser", "j": 4},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で"},
+        {"t": "足", "r": "あし", "g": "Beine", "j": 5},
+        {"t": "を"},
+        {"t": "のばせる", "g": "ausstrecken können"},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "常連", "r": "じょうれん", "g": "Stammgast"},
+        {"t": "の"},
+        {"t": "おじいさん", "g": "alter Herr", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を"},
+        {"t": "洗って", "r": "あらって", "ruby": [["洗", "あら"], ["って", ""]], "b": "洗う", "g": "waschen", "j": 5, "gr": "g2"},
+        {"t": "から", "gr": "g2"},
+        {"t": "湯", "r": "ゆ", "g": "heißes Badewasser", "j": 4},
+        {"t": "に"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "や"},
+        {"t": "、"},
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "を"},
+        {"t": "湯", "r": "ゆ", "g": "heißes Badewasser", "j": 4},
+        {"t": "に"},
+        {"t": "入れない", "r": "いれない", "ruby": [["入", "い"], ["れない", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "erklären", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ein alter Stammgast erklärte mir, dass man sich wäscht, bevor man ins Wasser steigt, und das Handtuch nicht ins Becken tut."
+    },
+    {
+      "tokens": [
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "人どうし", "r": "ひとどうし", "ruby": [["人", "ひと"], ["どうし", ""]], "g": "Mensch, Person"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "湯", "r": "ゆ", "g": "heißes Badewasser", "j": 4},
+        {"t": "に"},
+        {"t": "入っている", "r": "はいっている", "ruby": [["入", "はい"], ["っている", ""]], "b": "入る", "g": "hineingehen", "j": 5},
+        {"t": "と"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "が"},
+        {"t": "生まれる", "r": "うまれる", "ruby": [["生", "う"], ["まれる", ""]], "g": "entstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Selbst unter Fremden entsteht ganz natürlich ein Gespräch, wenn man im selben Wasser sitzt."
+    },
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Solche Betriebe sollen in letzter Zeit weniger werden."
+    },
+    {
+      "tokens": [
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "を"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "weglegen", "j": 5},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4, "gr": "g3"},
+        {"t": "と", "gr": "g3"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "残って", "r": "のこって", "ruby": [["残", "のこ"], ["って", ""]], "b": "残る", "g": "bestehen bleiben", "j": 4},
+        {"t": "ほしい", "g": "てほしい = ich wünsche", "j": 5},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich wünsche mir, dass es bleibt, als ein Ort, an dem man einmal pro Woche das Smartphone weglegt und entspannt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみると",
+      "j": 3,
+      "de": "て-Form + みると: als ich es versuchte, …",
+      "ex": "{着|き}てみると、{大|おお}きすぎた。",
+      "exDe": "Als ich es anzog, war es zu groß."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "て-Form + から: erst …, dann …",
+      "ex": "{手|て}を{洗|あら}ってから{食|た}べる。",
+      "exDe": "Erst Hände waschen, dann essen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜として",
+      "j": 3,
+      "de": "Nomen + として: als …",
+      "ex": "{先生|せんせい}として{働|はたら}く。",
+      "exDe": "Ich arbeite als Lehrkraft."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめ「わたし」がせんとうに行かなかったのは、なぜか。",
+      "qDe": "Warum ging „ich“ anfangs nicht hin?",
+      "options": ["せんとうが遠くにあったから", "{自分|じぶん}の家で体を{温|あたた}めることができたから", "入り方がむずかしそうだったから", "古い店はきたないと思ったから"],
+      "answer": 1,
+      "explain": "Satz 2: Zu Hause gibt es ein Bad.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das Bad liegt im eigenen Viertel.",
+          "ja": "町の中にあります。",
+          "stellen": [[0, "町には、古いせんとうがある"]]
+        },
+        {
+          "de": "Umschreibt 家に風呂があるので.",
+          "ja": "家に{風呂|ふろ}があるからです。",
+          "stellen": [[1, "家に風呂があるので"]]
+        },
+        {
+          "de": "Die Regeln lernte man erst später.",
+          "ja": "入り方は後で教わりました。",
+          "stellen": [[3, "教えてくれた"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "きたないとは書いていません。",
+          "stellen": [[0, "古いせんとう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "常連のおじいさんが教えてくれたことは、何か。",
+      "qDe": "Was erklärte der Stammgast?",
+      "options": ["せんとうの古い{歴史|れきし}", "安く入る方法", "よいタオルの選び方", "{風呂|ふろ}を使うときに守るべききまり"],
+      "answer": 3,
+      "explain": "Satz 4: die Baderegeln.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Geschichte kommt nicht vor.",
+          "ja": "{歴史|れきし}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Preise spielen keine Rolle.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es ging darum, wo das Tuch nicht hingehört.",
+          "ja": "えらび方ではありません。",
+          "stellen": [[3, "タオルを湯に入れない"]]
+        },
+        {
+          "de": "Waschen vorher, kein Handtuch ins Wasser.",
+          "ja": "せんとうのルールです。",
+          "stellen": [[3, "体を洗ってから湯に入ることや、タオルを湯に入れないこと"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "せんとうで会話が生まれるのは、どんなときか。",
+      "qDe": "Wann entstehen Gespräche?",
+      "options": ["初めて会う人と一つの{湯|ゆ}につかっているとき", "店の人にお金を払うとき", "体を洗い終わって帰るとき", "スマホでれんらくするとき"],
+      "answer": 0,
+      "explain": "Satz 5: beim gemeinsamen Baden.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 知らない人どうしで同じ湯.",
+          "ja": "いっしょに{湯|ゆ}に入っているときです。",
+          "stellen": [[4, "知らない人どうしでも、同じ湯に入っていると"]]
+        },
+        {
+          "de": "Vom Bezahlen ist nicht die Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gemeint ist die Zeit im Wasser.",
+          "ja": "{湯|ゆ}の中の話です。",
+          "stellen": [[4, "同じ湯に入っている"]]
+        },
+        {
+          "de": "Das Handy soll gerade weg.",
+          "ja": "スマホは置きます。",
+          "stellen": [[6, "スマホを置いて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の気持ちとして合うのはどれか。",
+      "qDe": "Was wünscht sich die schreibende Person?",
+      "options": ["家の{風呂|ふろ}をもっと広くしたい", "せんとうは毎日行くべきだ", "数がへっているが、これからもあってほしい", "新しい店に変わるのが楽しみだ"],
+      "answer": 2,
+      "explain": "Sätze 6 und 7: Solche Häuser sollen bleiben.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Vom Umbau zu Hause steht nichts da.",
+          "ja": "家の話ではありません。",
+          "stellen": [[1, "家に風呂がある"]]
+        },
+        {
+          "de": "Erwähnt wird einmal pro Woche.",
+          "ja": "週に一度です。",
+          "stellen": [[6, "週に一度"]]
+        },
+        {
+          "de": "Fasst Rückgang und Wunsch zusammen.",
+          "ja": "残ってほしいと思っています。",
+          "stellen": [[5, "少なくなっている"], [6, "残ってほしい"]]
+        },
+        {
+          "de": "Gerade das Bestehende soll bleiben.",
+          "ja": "残ってほしいのです。",
+          "stellen": [[6, "残ってほしい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

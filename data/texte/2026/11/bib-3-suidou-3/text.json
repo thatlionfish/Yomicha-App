@@ -1,0 +1,325 @@
+{
+  "id": "bib-3-suidou-3",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Arbeiten an der Wasserleitung",
+  "title": [
+    {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+    {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "さくら", "g": "Sakura (Name des Hauses)", "j": 3},
+        {"t": "マンション", "g": "Wohnhaus (Eigentumswohnungen)", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お住まい", "r": "おすまい", "ruby": [["お", ""], ["住", "す"], ["まい", ""]], "g": "wohnend (höflich)", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)", "j": 4},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "管", "r": "かん", "g": "Rohr", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取りかえる", "r": "とりかえる", "ruby": [["取", "と"], ["りかえる", ""]], "g": "austauschen", "j": 4},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wir tauschen alte Wasserrohre aus."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "八日", "r": "ようか", "g": "der achte", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "、"},
+        {"t": "ふろ", "g": "Bad"},
+        {"t": "、"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "使えなく", "r": "つかえなく", "ruby": [["使", "つか"], ["えなく", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In dieser Zeit kann nirgends Wasser benutzt werden, weder in Küche noch in Bad oder Toilette."
+    },
+    {
+      "tokens": [
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4, "gr": "g1"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "おいて", "b": "おく", "g": "(ておく) vorab tun", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bitte legen Sie sich bis zum Vortag das benötigte Wasser bereit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "直後", "r": "ちょくご", "g": "direkt danach", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "にごる", "g": "trüb werden", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Unmittelbar nach den Arbeiten kann das Wasser trüb sein."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "流して", "r": "ながして", "ruby": [["流", "なが"], ["して", ""]], "b": "流す", "g": "laufen lassen", "j": 3},
+        {"t": "、"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "お使い", "r": "おつかい", "ruby": [["お", ""], ["使", "つか"], ["い", ""]], "g": "benutzen", "j": 1},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Lassen Sie es in diesem Fall eine Weile laufen und benutzen Sie es erst, wenn es klar ist."
+    },
+    {
+      "tokens": [
+        {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit", "gr": "g2", "j": 4},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "おかけ", "g": "bereiten (höflich)", "gr": "g2"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ご質問", "r": "ごしつもん", "ruby": [["ご", ""], ["質問", "しつもん"]], "g": "Frage (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "管理人室", "r": "かんりにんしつ", "g": "Büro der Hausverwaltung"},
+        {"t": "まで", "g": "bis"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Fragen richten Sie bitte an das Verwalterbüro im Erdgeschoss."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "etwas vorsorglich tun.",
+      "ex": "ホテルを{予約|よやく}しておく。",
+      "exDe": "Ich buche das Hotel im Voraus."
+    },
+    {
+      "id": "g2",
+      "pattern": "ご〜をおかけする",
+      "j": 3,
+      "de": "höflich: „wir bereiten Ihnen …“.",
+      "ex": "ご{迷惑|めいわく}をおかけします。",
+      "exDe": "Wir bitten um Verzeihung für die Umstände."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせは、何を知らせるためのものか。",
+      "qDe": "Worüber informiert der Aushang?",
+      "options": ["水道の水が飲めなくなったこと。", "マンションの水の料金が上がること。", "古いトイレとふろを新しくすること。", "工事のために、{一時的|いちじてき}に水が止まること。"],
+      "answer": 3,
+      "explain": "Sätze 2 und 4: Rohrtausch, währenddessen kein Wasser.",
+      "evidence": [1, 3],
+      "why": [
+        {
+          "de": "Dauerhaft untrinkbar ist das Wasser nicht.",
+          "ja": "水は工事の後で使えます。",
+          "stellen": [[6, "きれいになってからお使いください"]]
+        },
+        {
+          "de": "Von Gebühren steht nichts da.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Getauscht werden Rohre, nicht Bad und Toilette.",
+          "ja": "取りかえるのは{管|くだ}です。",
+          "stellen": [[1, "古い管を取りかえる"]]
+        },
+        {
+          "de": "Anlass und Folge stimmen.",
+          "ja": "工事の間、水が使えません。",
+          "stellen": [[1, "工事を行います"], [3, "水が使えなくなります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "住んでいる人が、前の日までにすることは何か。",
+      "qDe": "Was ist bis zum Vortag zu tun?",
+      "options": ["工事中に使う{分|ぶん}の水をためておく。", "{管理人室|かんりにんしつ}に行って、名前を書く。", "ふろとトイレのそうじをする。", "台所の古い{管|くだ}を{自分|じぶん}で外す。"],
+      "answer": 0,
+      "explain": "Satz 5: nötiges Wasser vorbereiten.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "„Nötiges Wasser bereitstellen“ ist umschrieben.",
+          "ja": "必要な水を用意します。",
+          "stellen": [[4, "必要な水は、前の日までに用意しておいて"]]
+        },
+        {
+          "de": "Anmelden muss man sich nicht.",
+          "ja": "名前を書く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Putzen wird nicht verlangt.",
+          "ja": "そうじの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Rohre tauschen Fachleute.",
+          "ja": "{管|かん}を外すお願いはありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "工事の後、水の色がおかしい場合は、どうすればよいか。",
+      "qDe": "Was tun bei trübem Wasser?",
+      "options": ["すぐに工事の会社へ行く。", "色がにごった水を、一度わかして飲む。", "少しの間、水を出し続けてから使う。", "次の日の午後三時まで使わない。"],
+      "answer": 2,
+      "explain": "Satz 7: Wasser laufen lassen, bis es klar ist.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Zur Firma soll niemand.",
+          "ja": "会社へ行く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Abkochen wird nicht erwähnt.",
+          "ja": "わかす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Eine Weile laufen lassen“ ist umschrieben.",
+          "ja": "しばらく流してから使います。",
+          "stellen": [[6, "しばらく水を流して"]]
+        },
+        {
+          "de": "So lange muss man nicht warten.",
+          "ja": "きれいになれば使えます。",
+          "stellen": [[6, "きれいになってから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "工事について聞きたいことがある人は、どうするか。",
+      "qDe": "Wohin mit Fragen?",
+      "options": ["三時を過ぎてから、水道の会社に手紙を出す。", "{一階|いちかい}の{管理人|かんりにん}の部屋でたずねる。", "工事の日に、外で働く人に聞く。", "部屋で待って、電話が来るのを待つ。"],
+      "answer": 1,
+      "explain": "Satz 9: an das Hausmeisterbüro wenden.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Ein Brief wird nicht verlangt.",
+          "ja": "手紙の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Büro und Stockwerk stimmen.",
+          "ja": "{一階|いちかい}の{管理人室|かんりにんしつ}に聞きます。",
+          "stellen": [[8, "一階の管理人室まで"]]
+        },
+        {
+          "de": "Die Arbeiter werden nicht genannt.",
+          "ja": "働く人の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Angerufen wird nicht.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

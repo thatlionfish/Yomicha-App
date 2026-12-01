@@ -1,0 +1,103 @@
+{
+ "titel": "My first miso soup",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "(Zugehörigkeit)": "(of)",
+  "Misosuppe": "miso soup",
+  "Japan": "Japan",
+  "Freund, Freundin": "friend",
+  "(Objekt)": "(object)",
+  "beibringen": "to teach",
+  "bekommen": "to receive",
+  "Wasser": "water",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "Brühe": "broth",
+  "hineintun": "to put in",
+  "Feuer": "fire",
+  "(auf den Herd) setzen": "to put on",
+  "danach": "after, later",
+  "Gemüse": "vegetables",
+  "Tofu": "tofu",
+  "zuletzt": "last",
+  "Miso-Paste": "miso paste",
+  "diese, jene": "that",
+  "nach": "after",
+  "(nicht) sehr": "(not) very",
+  "heiß": "hot",
+  "machen": "to do",
+  "bitte": "please",
+  "Mutter": "mother",
+  "Land": "country",
+  "Suppe": "soup",
+  "anders sein": "to differ",
+  "Geschmack": "taste",
+  "lecker": "tasty",
+  "ist": "is",
+  "wieder": "again",
+  "kochen": "to make",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "als, von (Vergleich)": "from (comparing)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "Who taught “I” to make it?",
+   "erklaerung": "Sentence 1: a Japanese friend.",
+   "gruende": [
+    "Sentence 1: a Japanese friend.",
+    "The mother is only mentioned for comparison.",
+    "The friend is Japanese.",
+    "No restaurant."
+   ]
+  },
+  {
+   "frage": "What goes in last?",
+   "erklaerung": "Sentence 4: the miso paste.",
+   "gruende": [
+    "The broth goes in first.",
+    "Vegetables come before.",
+    "Sentence 4: miso last.",
+    "Water comes first."
+   ]
+  },
+  {
+   "frage": "What should you watch out for afterwards?",
+   "erklaerung": "Sentence 5: don't make it too hot.",
+   "gruende": [
+    "Water is only at the start.",
+    "Sentence 5: don't heat it too much.",
+    "Not stated.",
+    "Only once."
+   ]
+  },
+  {
+   "frage": "What does ちがうあじ mean?",
+   "erklaerung": "ちがう = different, あじ = taste.",
+   "gruende": [
+    "The opposite.",
+    "It does not mean bad.",
+    "Nothing about sweetness.",
+    "ちがう: not the same."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + もらう: someone does something for me.",
+   "beispiel": "A friend helped me."
+  },
+  "g2": {
+   "bedeutung": "それから: after that.",
+   "beispiel": "I eat and after that I sleep."
+  }
+ },
+ "saetze": {
+  "0": "A Japanese friend taught me how to make miso soup.",
+  "1": "You put dashi in water and heat it.",
+  "2": "Then you add vegetables and tofu.",
+  "3": "Finally, you add the miso.",
+  "4": "After that, don't let it get too hot.",
+  "5": "It tasted different from the soups of my mother's country, and it was delicious."
+ }
+}

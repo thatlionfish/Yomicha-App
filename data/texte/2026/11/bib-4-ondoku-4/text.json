@@ -1,0 +1,406 @@
+{
+  "id": "bib-4-ondoku-4",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Laut lesen",
+  "title": [
+    {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "(声に出す = laut sagen)", "j": 5},
+    {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "新聞", "r": "しんぶん", "g": "Zeitung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "(声に出す = laut sagen)", "j": 5},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出さず", "r": "ださず", "ruby": [["出", "だ"], ["さず", ""]], "b": "出す", "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "速い", "r": "はやい", "ruby": [["速", "はや"], ["い", ""]], "g": "schnell", "j": 5},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いれば", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "音読", "r": "おんどく", "g": "lautes Lesen"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "いかない", "b": "いく", "g": "(わけにもいかない = geht auch nicht)", "j": 2, "gr": "g1", "bg": "gehen"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn leise zu lesen ist schneller, und wenn jemand in der Nähe ist, kann man nicht laut lesen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "外国語", "r": "がいこくご", "g": "Fremdsprache"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学び", "r": "まなび", "ruby": [["学", "まな"], ["び", ""]], "b": "学ぶ", "g": "Lernen", "j": 3},
+        {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "音読", "r": "おんどく", "g": "lautes Lesen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大切さ", "r": "たいせつさ", "ruby": [["大切", "たいせつ"], ["さ", ""]], "g": "wichtig"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あらためて", "g": "von Neuem", "j": 2},
+        {"t": "感じるように", "r": "かんじるように", "ruby": [["感", "かん"], ["じるように", ""]], "b": "感じる", "g": "empfinden", "j": 3, "gr": "g2"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "読んでいる", "r": "よんでいる", "ruby": [["読", "よ"], ["んでいる", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "何", "r": "なん", "g": "(何となく = irgendwie)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "飛ばして", "r": "とばして", "ruby": [["飛", "と"], ["ばして", ""]], "b": "飛ばす", "g": "überspringen", "j": 3},
+        {"t": "先", "r": "さき", "g": "weiter", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "進んで", "r": "すすんで", "ruby": [["進", "すす"], ["んで", ""]], "b": "進む", "g": "vorangehen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Liest man nur mit den Augen, überspringt man unbekannte Wörter irgendwie und liest weiter."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出そう", "r": "だそう", "ruby": [["出", "だ"], ["そう", ""]], "b": "出す", "g": "(声に出す = laut sagen)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "読み方", "r": "よみかた", "ruby": [["読", "よ"], ["み", ""], ["方", "かた"]], "g": "Lesung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "止まる", "r": "とまる", "ruby": [["止", "と"], ["まる", ""]], "g": "stoppen, abgestellt sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Will man es jedoch laut lesen, stockt man unweigerlich dort, wo man die Lesung nicht kennt."
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "unbekannt", "j": 5, "bg": "kennen, wissen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "はっきり", "g": "deutlich", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "見えて", "r": "みえて", "ruby": [["見", "み"], ["えて", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "So wird deutlich sichtbar, was man nicht weiß."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "くり返す", "r": "くりかえす", "ruby": [["くり", ""], ["返", "かえ"], ["す", ""]], "g": "wiederholen", "j": 3, "gr": "g3"},
+        {"t": "うち", "g": "während", "j": 5, "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "文", "r": "ぶん", "g": "Satz", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "切れ目", "r": "きれめ", "ruby": [["切", "き"], ["れ", ""], ["目", "め"]], "g": "Einschnitt", "j": 1},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残って", "r": "のこって", "ruby": [["残", "のこ"], ["って", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Außerdem bleiben bei häufigem Wiederholen Satzpausen und Rhythmus im Körper."
+    },
+    {
+      "tokens": [
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man muss nicht jeden Tag viel Zeit aufwenden."
+    },
+    {
+      "tokens": [
+        {"t": "気に入った", "r": "きにいった", "ruby": [["気", "き"], ["に", ""], ["入", "い"], ["った", ""]], "b": "気に入る", "g": "gefallen", "j": 3},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "ニュース", "g": "Nachricht", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "文", "r": "ぶん", "g": "Satz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "選んで", "r": "えらんで", "ruby": [["選", "えら"], ["んで", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "、"},
+        {"t": "寝る", "r": "ねる", "ruby": [["寝", "ね"], ["る", ""]], "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Man wählt eine kurze Nachricht oder einen Text, der einem gefällt, und liest vor dem Schlafen etwa fünf Minuten."
+    },
+    {
+      "tokens": [
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "録音", "r": "ろくおん", "g": "Aufnahme", "j": 2},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "一週間後", "r": "いっしゅうかんご", "g": "eine Woche später"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "できるだろう", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Nimmt man seine Stimme mit dem Smartphone auf, kann man auch die Veränderung nach einer Woche prüfen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけにもいかない",
+      "j": 3,
+      "de": "„man kann auch nicht einfach …“.",
+      "ex": "{明日|あした}テストなので、{休|やす}むわけにもいかない。",
+      "exDe": "Morgen ist Test, ich kann nicht einfach fehlen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "j": 3,
+      "de": "„dazu kommen, dass“.",
+      "ex": "{朝|あさ}{早|はや}く{起|お}きるようになった。",
+      "exDe": "Ich stehe inzwischen früh auf."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜うちに",
+      "j": 3,
+      "de": "„während man … (entsteht etwas)“.",
+      "ex": "{何度|なんど}も{聞|き}くうちに、{覚|おぼ}えた。",
+      "exDe": "Beim wiederholten Hören habe ich es mir gemerkt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "大人が声に出して読まなくなる理由として{挙|あ}げられているのはどれか。",
+      "qDe": "Warum lesen Erwachsene selten laut?",
+      "options": ["子どもの時に、{十分|じゅうぶん}に{練習|れんしゅう}してしまったから。", "そのほうが時間がかからず、人の前ではしにくいから。", "声を出すと、内容がかえって{分|わ}からなくなるから。", "大人向けの{文章|ぶんしょう}には、難しい言葉が少ないから。"],
+      "answer": 1,
+      "explain": "Satz 2: Leises Lesen ist schneller, und vor Leuten geht es nicht.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Frühes Üben wird nicht erwähnt.",
+          "ja": "{練習|れんしゅう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das verbindet „schneller“ und „nicht vor anderen“.",
+          "ja": "声を出さないほうが速く、人がいると読みにくいからです。",
+          "stellen": [[1, "声を出さずに読むほうが速い"]]
+        },
+        {
+          "de": "Später zeigt der Text das Gegenteil.",
+          "ja": "音読すると{分|わ}からない点が見えます。",
+          "stellen": [[5, "はっきりと見えてくる"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "言葉の難しさは理由ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "声に出そうとすると、どんなことが起きるか。",
+      "qDe": "Was passiert beim Versuch, laut zu lesen?",
+      "options": ["読めない{部分|ぶぶん}でつまり、{自分|じぶん}の{弱|よわ}い点に気づく。", "{分|わ}からない言葉を飛ばして、先に進めるようになる。", "読むのが速くなり、疲れにくくなる。", "意味を考えなくても、内容が{分|わ}かるようになる。"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Wissenslücken werden sichtbar.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das umschreibt „anhalten und sehen, was man nicht weiß“.",
+          "ja": "読めないところで止まり、知らないことがわかります。",
+          "stellen": [[4, "必ず止まる"], [5, "何を知らないのか"]]
+        },
+        {
+          "de": "Das geschieht beim stillen Lesen.",
+          "ja": "それは目で読む場合です。",
+          "stellen": [[3, "飛ばして先へ"]]
+        },
+        {
+          "de": "Tempo wird hier nicht versprochen.",
+          "ja": "速くなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon ist keine Rede.",
+          "ja": "そのようなことは書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "何度もくり返して読むことの{効果|こうか}は何か。",
+      "qDe": "Was bewirkt das Wiederholen?",
+      "options": ["声が大きくなり、遠くまで{届|とど}くようになる。", "知らない言葉の意味が、すぐに{分|わ}かる。", "本を{一冊|いちさつ}、{短|みじか}い時間で読み終えられる。", "文の{区切|くぎ}り{方|かた}やリズムが、自然に{身|み}に付く。"],
+      "answer": 3,
+      "explain": "Satz 7: Rhythmus und Gliederung prägen sich ein.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Um Lautstärke geht es nicht.",
+          "ja": "声の大きさの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bedeutungen erscheinen nicht von selbst.",
+          "ja": "意味がすぐ{分|わ}かるとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ganze Bücher kommen nicht vor.",
+          "ja": "{一冊|いちさつ}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „Schnittstellen und Ton bleiben im Körper“.",
+          "ja": "文の切れ目や調子が体に残ります。",
+          "stellen": [[6, "体に残っていく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめている{練習|れんしゅう}はどれか。",
+      "qDe": "Welche Übung wird empfohlen?",
+      "options": ["毎日一時間以上、長い小説を声に出して読む。", "友だちの前で読んで、まちがいを直してもらう。", "好きな{短|みじか}い文を、少しの時間読み、声を{記録|きろく}してみる。", "朝起きてすぐ、新しい{文章|ぶんしょう}をたくさん読む。"],
+      "answer": 2,
+      "explain": "Sätze 8 bis 10: kurz, täglich, mit Aufnahme.",
+      "evidence": [7, 8, 9],
+      "why": [
+        {
+          "de": "Lange Zeit ist laut Satz 8 nicht nötig.",
+          "ja": "長い時間は必要ありません。",
+          "stellen": [[7, "必要はない"]]
+        },
+        {
+          "de": "Zuhörer werden nicht verlangt.",
+          "ja": "人に聞いてもらう話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst Auswahl, fünf Minuten und Aufnahme zusammen.",
+          "ja": "{短|みじか}い文を{五分|ごふん}読んで、{録音|ろくおん}します。",
+          "stellen": [[8, "気に入った短いニュースや文"], [9, "録音すれば"]]
+        },
+        {
+          "de": "Empfohlen wird vor dem Schlafen ein Text.",
+          "ja": "寝る前に一つ読みます。",
+          "stellen": [[8, "寝る前に"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

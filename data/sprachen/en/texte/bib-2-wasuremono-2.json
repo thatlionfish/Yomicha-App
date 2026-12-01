@@ -1,0 +1,112 @@
+{
+ "titel": "A day without my phone",
+ "woerter": {
+  "Telefon, Handy": "phone",
+  "(Objekt)": "(object)",
+  "vergessen": "to forget",
+  "ein Tag": "one day",
+  "heute früh": "this morning",
+  "Smartphone": "smartphone",
+  "Zuhause": "home",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Firma": "company",
+  "an": "to",
+  "gehen": "to go",
+  "Anfang": "beginning",
+  "(Thema)": "(topic)",
+  "sehr": "very",
+  "Sorge": "worry",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "Karte": "map",
+  "auch": "also",
+  "Zeit": "time",
+  "immer": "always",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "sehen": "to see",
+  "aus": "from",
+  "auch, selbst": "even",
+  "Bahnhof": "station",
+  "(Zugehörigkeit)": "(of)",
+  "Uhr": "o'clock",
+  "Weg": "road",
+  "Laden": "shop",
+  "Mensch, Person": "person",
+  "fragen": "to ask",
+  "Mittagspause": "lunch break",
+  "Spiel": "game",
+  "machen": "to make",
+  "und": "and",
+  "erzählen, sprechen": "to tell, to talk",
+  "denken": "to think",
+  "als (Vergleich)": "than",
+  "schön, macht Spaß": "fun, happy",
+  "werden": "to become",
+  "ab und zu": "once in a while",
+  "hinlegen, stellen": "to put (down)",
+  "losgehen": "to go out",
+  "gut": "good",
+  "alle (Anrede)": "everyone (greeting)",
+  "einmal": "once",
+  "ausprobieren": "to try",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "bitte": "please"
+ },
+ "fragen": [
+  {
+   "frage": "What happened in the morning?",
+   "erklaerung": "Sentence 1: the phone was left at home.",
+   "gruende": [
+    "They did go to work.",
+    "Correct: the phone was left at home.",
+    "Nothing was bought.",
+    "It is at home, not lost."
+   ]
+  },
+  {
+   "frage": "Why was the writer worried?",
+   "erklaerung": "Sentence 3: maps and time came from the phone.",
+   "gruende": [
+    "No fear of colleagues.",
+    "The station clock worked.",
+    "Correct: maps and time came from the phone.",
+    "Lunch is not the issue."
+   ]
+  },
+  {
+   "frage": "What does the writer conclude?",
+   "erklaerung": "Sentence 7: going out without it now and then is nice.",
+   "gruende": [
+    "Two phones are not suggested.",
+    "Only occasionally, not forever.",
+    "Talking with others was fun.",
+    "Correct: going out without it now and then is nice."
+   ]
+  },
+  {
+   "frage": "How is 地図 read?",
+   "erklaerung": "地図 is read ちず.",
+   "gruende": [
+    "Correct: 地図 is read ちず.",
+    "ちかく is written 近く.",
+    "じかん is written 時間.",
+    "とけい is written 時計."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (ない-form) + で: without …ing",
+   "beispiel": "I left without eating breakfast."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + みる: to try …ing",
+   "beispiel": "I'll try these clothes on."
+  }
+ },
+ "saetze": {
+  "0": "This morning I went to work having left my smartphone at home.",
+  "2": "That's because I always checked maps and the time on my phone.",
+  "6": "I think it's nice to leave your phone behind once in a while."
+ }
+}

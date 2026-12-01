@@ -1,0 +1,268 @@
+{
+  "id": "bib-1-bangohan-1",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Das Abendessen heute",
+  "title": [
+    {"t": "こんや", "g": "heute Abend", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ゆうはん", "g": "Abendessen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ゆうはん", "g": "Abendessen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくります", "b": "つくる", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute koche ich das Abendessen."
+    },
+    {
+      "tokens": [
+        {"t": "れいぞうこ", "g": "Kühlschrank", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "オムレツ", "g": "Omelett"},
+        {"t": "と", "g": "und"},
+        {"t": "サラダ", "g": "Salat", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es gibt Omelett und Salat."
+    },
+    {
+      "tokens": [
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "おおめ", "g": "etwas mehr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つくります", "b": "つくる", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Mein Vater isst viel Reis, deshalb mache ich etwas mehr."
+    },
+    {
+      "tokens": [
+        {"t": "七時", "r": "ななじ", "g": "sieben Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Um sieben Uhr kommen mein Vater und meine Mutter nach Hause."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いって", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "デザート", "g": "Nachtisch", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出します", "r": "だします", "ruby": [["出", "だ"], ["します", ""]], "b": "出す", "g": "ausgeben, servieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "kochen, zubereiten", "j": 5},
+        {"t": "はじめます", "b": "はじめる", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にします",
+      "j": 5,
+      "de": "Nomen + にする: sich für etwas entscheiden.",
+      "ex": "わたしはコーヒーにします。",
+      "exDe": "Ich nehme Kaffee."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Satz + ので: weil, da (sachliche Begründung).",
+      "ex": "{雨|あめ}なので、うちにいます。",
+      "exDe": "Weil es regnet, bleibe ich zu Hause."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "今日、ゆうはんをつくるのはだれですか。",
+      "qDe": "Wer kocht heute?",
+      "options": ["この人の父", "この{文|ぶん}の人", "この人の母", "この人の友だち"],
+      "answer": 1,
+      "explain": "Satz 1: die erzählende Person selbst.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Der Vater isst nur viel.",
+          "ja": "父は食べる人です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: die erzählende Person selbst.",
+          "ja": "わたしがつくります。",
+          "stellen": [[0, "わたしがゆうはんをつくります"]]
+        },
+        {
+          "de": "Die Mutter kommt erst heim.",
+          "ja": "母は後でかえります。",
+          "stellen": []
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちはいません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "何をつくりますか。",
+      "qDe": "Was wird gekocht?",
+      "options": ["カレーとパン", "{魚|さかな}とみそしる", "オムレツとサラダ", "ラーメン"],
+      "answer": 2,
+      "explain": "Satz 3: Omelett und Salat.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Curry kommt nicht vor.",
+          "ja": "カレーではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fisch kommt nicht vor.",
+          "ja": "{魚|さかな}はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Omelett und Salat.",
+          "ja": "オムレツとサラダです。",
+          "stellen": [[2, "オムレツとサラダ"]]
+        },
+        {
+          "de": "Ramen kommt nicht vor.",
+          "ja": "ラーメンではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "どうして{多|おお}めにつくりますか。",
+      "qDe": "Warum wird reichlich gekocht?",
+      "options": ["父がよく食べるから", "友だちが来るから", "{明日|あす}も食べるから", "たまごが{古|ふる}いから"],
+      "answer": 0,
+      "explain": "Satz 4: Der Vater isst viel.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: Der Vater isst viel.",
+          "ja": "父はたくさん食べます。",
+          "stellen": [[3, "たくさん食べるので"]]
+        },
+        {
+          "de": "Besuch kommt nicht vor.",
+          "ja": "友だちは来ません。",
+          "stellen": []
+        },
+        {
+          "de": "Von morgen ist keine Rede.",
+          "ja": "{明日|あす}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Alte Eier werden nicht erwähnt.",
+          "ja": "{古|ふる}いとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「七時」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 七時?",
+      "options": ["いちじ", "はちじ", "くじ", "しちじ"],
+      "answer": 3,
+      "explain": "七時 liest man しちじ.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "いちじ schreibt man 一時.",
+          "ja": "いちじは一時です。",
+          "stellen": []
+        },
+        {
+          "de": "はちじ schreibt man 八時.",
+          "ja": "はちじは八時です。",
+          "stellen": []
+        },
+        {
+          "de": "くじ schreibt man 九時.",
+          "ja": "くじは九時です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 七時 liest man しちじ.",
+          "ja": "七時（しちじ）です。",
+          "stellen": [[4, "七時"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

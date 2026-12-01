@@ -1,0 +1,100 @@
+{
+ "titel": "Membaca saat hujan",
+ "woerter": {
+  "Regen": "hujan",
+  "(Zugehörigkeit)": "(dari)",
+  "Tag": "hari",
+  "und": "dan",
+  "Buch": "buku",
+  "(Thema)": "(topik)",
+  "draußen": "luar",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "hinausgehen": "keluar",
+  "(Objekt)": "(objek)",
+  "lesen": "membaca",
+  "warm": "hangat",
+  "Tee": "teh",
+  "Lieblings-": "kesukaan",
+  "Keks": "biskuit",
+  "Vorbereitung": "persiapan",
+  "tun, machen": "melakukan",
+  "ich": "aku",
+  "Platz, Ort": "tempat",
+  "Sofa": "sofa",
+  "ist": "adalah",
+  "letzte Woche": "minggu lalu",
+  "Japan": "Jepang",
+  "klein": "kecil",
+  "Dorf": "desa",
+  "Gespräch": "cerita",
+  "einfach": "mudah",
+  "Japanisch": "bahasa Jepang",
+  "(Subjekt)": "(subjek)",
+  "zwei Stunden": "dua jam",
+  "(Zeit) brauchen": "memakan (waktu)",
+  "danach": "setelah, nanti",
+  "jener, dieser": "itu",
+  "an": "untuk",
+  "gehen": "pergi",
+  "werden": "menjadi",
+  "leise (Regen)": "rintik-rintik",
+  "fallen (Regen)": "turun (hujan)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dilakukan saat hujan?",
+   "erklaerung": "Kalimat 1: membaca di rumah.",
+   "gruende": [
+    "Hanya ingin ke desa.",
+    "Tidak membuat kue.",
+    "Benar: membaca di rumah.",
+    "Tidak mengajar."
+   ]
+  },
+  {
+   "frage": "Buku minggu lalu tentang apa?",
+   "erklaerung": "Kalimat 4: tentang desa di Jepang.",
+   "gruende": [
+    "Benar: tentang desa di Jepang.",
+    "Bukan buku teh.",
+    "Bukan buku masak.",
+    "Bukan peta."
+   ]
+  },
+  {
+   "frage": "Setelah membaca ingin apa?",
+   "erklaerung": "Kalimat 6: ingin berkunjung.",
+   "gruende": [
+    "Tidak ingin berhenti.",
+    "Bukan soal hujan.",
+    "Tidak disebut.",
+    "Benar: ingin berkunjung."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 日本?",
+   "erklaerung": "日本 dibaca にほん.",
+   "gruende": [
+    "ほんじつ ditulis 本日.",
+    "Benar: 日本 dibaca にほん.",
+    "にちよう ditulis 日曜.",
+    "ほんや ditulis 本屋."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk ない) + で: tanpa …",
+   "beispiel": "Saya berangkat tanpa sarapan."
+  },
+  "g2": {
+   "bedeutung": "Akar kata + たくなる: jadi ingin …",
+   "beispiel": "Melihat foto itu, saya jadi ingin pergi."
+  }
+ },
+ "saetze": {
+  "0": "Pada hari hujan rintik-rintik, saya tidak keluar dan membaca buku.",
+  "3": "Minggu lalu saya membaca cerita tentang sebuah desa kecil di Jepang.",
+  "5": "Setelah membacanya, saya jadi ingin pergi ke desa itu."
+ }
+}

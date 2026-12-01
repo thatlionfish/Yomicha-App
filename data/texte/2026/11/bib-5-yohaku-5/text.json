@@ -1,0 +1,425 @@
+{
+  "id": "bib-5-yohaku-5",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Reisen mit Lücken im Plan",
+  "title": [
+    {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "入れ", "r": "いれ", "ruby": [["入", "い"], ["れ", ""]], "b": "入れる", "g": "einbauen", "j": 5},
+    {"t": "すぎない", "b": "すぎる", "g": "nicht zu viel", "j": 4, "bg": "zu viel sein"},
+    {"t": "旅", "r": "たび", "g": "Reise", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "計画", "r": "けいかく", "g": "Plan", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立てる", "r": "たてる", "ruby": [["立", "た"], ["てる", ""]], "g": "aufstellen (Plan)", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "私たち", "r": "わたしたち", "ruby": [["私", "わたし"], ["たち", ""]], "g": "wir"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "、"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "できるだけ", "g": "so viel wie möglich", "j": 4},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "並べて", "r": "ならべて", "ruby": [["並", "なら"], ["べて", ""]], "b": "並べる", "g": "aneinanderreihen", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Beim Planen einer Reise reihen wir leicht so viele Wunschziele wie möglich aneinander."
+    },
+    {
+      "tokens": [
+        {"t": "せっかく", "g": "wo man schon mal …", "j": 2},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "見ないで", "r": "みないで", "ruby": [["見", "み"], ["ないで", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もったい", "g": "(もったいない = schade drum)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wohl weil wir denken, wenn man schon so weit fährt, wäre es schade, ohne Besichtigung heimzukehren."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "時刻表", "r": "じこくひょう", "g": "Fahrplan", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "走り回った", "r": "はしりまわった", "ruby": [["走", "はし"], ["り", ""], ["回", "まわ"], ["った", ""]], "b": "走り回る", "g": "herumhetzen"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3, "gr": "g1"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g1"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "思い出そう", "r": "おもいだそう", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["そう", ""]], "b": "思い出す", "g": "sich erinnern", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "印象", "r": "いんしょう", "g": "Eindruck", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "薄い", "r": "うすい", "ruby": [["薄", "うす"], ["い", ""]], "g": "blass, schwach", "j": 5, "gr": "g1"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "だ", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch gerade Reisen, auf denen man mit Blick auf den Fahrplan herumgerannt ist, hinterlassen in der Erinnerung wenig Eindruck."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先日", "r": "せんじつ", "g": "neulich", "j": 3},
+        {"t": "、"},
+        {"t": "地方", "r": "ちほう", "g": "Region", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "訪れた", "r": "おとずれた", "ruby": [["訪", "おとず"], ["れた", ""]], "b": "訪れる", "g": "besuchen", "j": 1},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "乗る", "r": "のる", "ruby": [["乗", "の"], ["る", ""]], "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "逃して", "r": "のがして", "ruby": [["逃", "のが"], ["して", ""]], "b": "逃す", "g": "verpassen", "j": 1},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich neulich eine kleine Stadt auf dem Land besuchte, verpasste ich den Bus, den ich nehmen wollte."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "便", "r": "びん", "g": "Verbindung (Bus)", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "仕方なく", "r": "しかたなく", "ruby": [["仕方", "しかた"], ["なく", ""]], "b": "仕方ない", "g": "notgedrungen"},
+        {"t": "川沿い", "r": "かわぞい", "ruby": [["川沿", "かわぞ"], ["い", ""]], "g": "am Fluss entlang"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Da es bis zum nächsten zwei Stunden waren, ging ich notgedrungen am Fluss entlang."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入り", "r": "はいり", "ruby": [["入", "はい"], ["り", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "主人", "r": "しゅじん", "g": "Inhaber", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Dabei fiel mir eine alte Bäckerei ins Auge, und ich konnte vom Inhaber etwas über das Fest der Stadt hören."
+    },
+    {
+      "tokens": [
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "寺", "r": "てら", "g": "Tempel", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "行けなかった", "r": "いけなかった", "ruby": [["行", "い"], ["けなかった", ""]], "b": "行ける", "g": "hingehen können"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "回り道", "r": "まわりみち", "ruby": [["回", "まわ"], ["り", ""], ["道", "みち"]], "g": "Umweg", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "最も", "r": "もっとも", "ruby": [["最", "もっと"], ["も", ""]], "g": "am meisten", "j": 4},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残る", "r": "のこる", "ruby": [["残", "のこ"], ["る", ""]], "g": "bleiben", "j": 4},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Zu dem geplanten Tempel kam ich zwar nicht, doch dieser Umweg wurde das eindrücklichste Erlebnis der Reise."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "計画", "r": "けいかく", "g": "Plan", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "こそ"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "出かけられる", "r": "でかけられる", "ruby": [["出", "で"], ["かけられる", ""]], "b": "出かける", "g": "losgehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "確かで", "r": "たしかで", "ruby": [["確", "たし"], ["かで", ""]], "b": "確か", "g": "sicher", "j": 4},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es stimmt, dass man gerade dank eines Plans beruhigt aufbrechen kann."
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "(とはいえ = allerdings)"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "決めていない", "r": "きめていない", "ruby": [["決", "き"], ["めていない", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なければ", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "、"},
+        {"t": "思いがけない", "r": "おもいがけない", "ruby": [["思", "おも"], ["いがけない", ""]], "b": "思いがける", "g": "unerwartet", "j": 2},
+        {"t": "出会い", "r": "であい", "ruby": [["出会", "であ"], ["い", ""]], "g": "Begegnung", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "生まれにくい", "r": "うまれにくい", "ruby": [["生", "う"], ["まれにくい", ""]], "g": "entstehen"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Doch ohne Zeit, für die nichts festgelegt ist, entstehen auch kaum unerwartete Begegnungen."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "半日", "r": "はんにち", "g": "halber Tag"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "白紙", "r": "はくし", "g": "leeres Blatt; unverplant"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "おこう", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Auf der nächsten Reise will ich etwa einen halben Tag frei lassen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ほど〜ものだ",
+      "j": 2,
+      "de": "„gerade je mehr …, desto … (ist es eben)“.",
+      "ex": "{急|いそ}いでいる{日|ひ}ほど、{忘|わす}れ{物|もの}をするものだ。",
+      "exDe": "Gerade an eiligen Tagen vergisst man eben etwas."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜際",
+      "j": 2,
+      "de": "„bei Gelegenheit, als“ – förmlicher als とき.",
+      "ex": "お{帰|かえ}りの{際|さい}は、{足元|あしもと}にご{注意|ちゅうい}ください。",
+      "exDe": "Achten Sie beim Heimgehen auf Ihre Schritte."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ままにする",
+      "j": 2,
+      "de": "„etwas so lassen, wie es ist“.",
+      "ex": "{窓|まど}を{開|あ}けたままにする。",
+      "exDe": "Das Fenster offen lassen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "行きたい場所をできるだけ多く並べてしまうのは、なぜだと考えられているか。",
+      "qDe": "Warum packt man laut Verfasser so viele Orte in den Plan?",
+      "options": ["交通が不便で、一度しか移動できないから。", "わざわざ出かけるのに、見逃しては損だと思うから。", "知り合いに、多くの写真を見せたいから。", "時刻表を調べること自体が、楽しいから。"],
+      "answer": 1,
+      "explain": "Satz 2: Man fände es schade, etwas ungesehen zu lassen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Der Verkehr wird hier nicht als Grund genannt.",
+          "ja": "交通の話は理由ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „wo man schon so weit fährt, wäre es schade“.",
+          "ja": "見ないで帰るのは{惜|お}しいと考えるからです。",
+          "stellen": [[1, "見ないで帰るのはもったいない"]]
+        },
+        {
+          "de": "Fotos kommen nicht vor.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Fahrplan treibt einen eher zur Eile.",
+          "ja": "時刻表は急ぐ原因として出ています。",
+          "stellen": [[2, "時刻表を気にして走り回った"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が{川沿|かわぞ}いの道を歩いたのは、なぜか。",
+      "qDe": "Warum ging der Verfasser den Weg am Fluss entlang?",
+      "options": ["乗り物に乗り遅れて、時間が余ってしまったから。", "{評判|ひょうばん}のパン屋を、前から探していたから。", "寺まで歩いて行くのが、もとの予定だったから。", "町の祭りを見るように、人に{勧|すす}められたから。"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: Bus verpasst, der nächste erst in zwei Stunden.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Bus verpasst und zwei Stunden Wartezeit.",
+          "ja": "バスを逃して、次まで長く待つことになったからです。",
+          "stellen": [[3, "バスを逃してしまった"]]
+        },
+        {
+          "de": "Die Bäckerei entdeckt er zufällig.",
+          "ja": "パン屋は偶然見つけました。",
+          "stellen": [[5, "目に入り"]]
+        },
+        {
+          "de": "Den Tempel hat er gar nicht erreicht, und der Weg war ungeplant.",
+          "ja": "歩くことは予定外でした。",
+          "stellen": [[4, "仕方なく"]]
+        },
+        {
+          "de": "Vom Fest hört er erst später im Laden.",
+          "ja": "祭りの話は店で後から聞きました。",
+          "stellen": [[5, "町の祭りの話を聞く"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「この回り道」とは、どのようなことを指しているか。",
+      "qDe": "Was meint „dieser Umweg“?",
+      "options": ["前から予定していた寺を、ゆっくり訪ねたこと。", "遠くの町まで、わざわざバスで出かけたこと。", "予定になかった散歩をして、店の人と話したこと。", "二時間後の便に乗って、そのまま帰ったこと。"],
+      "answer": 2,
+      "explain": "Sätze 5 bis 7: der ungeplante Spaziergang mit dem Gespräch im Laden.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Der Tempelbesuch fiel aus.",
+          "ja": "寺には行けませんでした。",
+          "stellen": [[6, "寺には行けなかった"]]
+        },
+        {
+          "de": "Die Anreise ist nicht der Umweg.",
+          "ja": "町へ行ったことではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst Spaziergang und Gespräch zusammen.",
+          "ja": "{川沿|かわぞ}いを歩いて、主人の話を聞いたことです。",
+          "stellen": [[4, "川沿いの道を歩く"], [5, "その主人から"]]
+        },
+        {
+          "de": "Von der Heimfahrt wird nichts erzählt.",
+          "ja": "帰りの話は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["旅の計画は、まったく立てないほうが安心できる。", "予定どおりに多くの場所を回る旅が、最も{記憶|きおく}に残る。", "地方の町では、バスを使わずに歩いて回るべきだ。", "旅には、自由に過ごせる{余裕|よゆう}を残しておくとよい。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 10: Lücken lassen, damit Überraschendes geschehen kann.",
+      "evidence": [7, 8, 9],
+      "why": [
+        {
+          "de": "Satz 8: Der Plan gibt gerade Sicherheit.",
+          "ja": "計画があると安心できると書いてあります。",
+          "stellen": [[7, "計画があるからこそ安心して"]]
+        },
+        {
+          "de": "Satz 3 sagt das Gegenteil.",
+          "ja": "急いで回った旅は印象が薄いです。",
+          "stellen": [[2, "印象が薄い"]]
+        },
+        {
+          "de": "Vom Verzicht auf Busse ist keine Rede.",
+          "ja": "バスをやめるべきだとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „einen halben Tag leer lassen“.",
+          "ja": "何も決めない時間を作るといいということです。",
+          "stellen": [[9, "白紙のままにしておこう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

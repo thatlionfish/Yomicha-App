@@ -1,0 +1,268 @@
+{
+  "id": "bib-1-tennis-1",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ich spiele jetzt Tennis",
+  "title": [
+    {"t": "テニス", "g": "Tennis", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "テニス", "g": "Tennis", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit April dieses Jahres spiele ich Tennis."
+    },
+    {
+      "tokens": [
+        {"t": "まい", "g": "jeder, jede", "j": 5},
+        {"t": "しゅう", "g": "Woche", "j": 3},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コート", "g": "Platz (Tennis)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Jeden Samstagmorgen trainiere ich auf dem Platz im Park."
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "先ぱい", "r": "せんぱい", "ruby": [["先", "せん"], ["ぱい", ""]], "g": "ältere Kollegin, älterer Kollege", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "山本さん", "r": "やまもとさん", "ruby": [["山本", "やまもと"], ["さん", ""]], "g": "Herr/Frau Yamamoto"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mein Trainer ist Herr Yamamoto, ein älterer Kollege aus der Firma."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ぜんぜん", "g": "überhaupt (nicht)", "j": 4},
+        {"t": "あたりません", "b": "あたる", "g": "treffen", "j": 3},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "ラリー", "g": "Ballwechsel", "gr": "g1"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g1"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Jetzt schaffe ich manchmal einen Ballwechsel."
+    },
+    {
+      "tokens": [
+        {"t": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うごかした", "b": "うごかす", "g": "bewegen", "j": 3},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "シャワー", "g": "Dusche", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "気もち", "r": "きもち", "ruby": [["気", "き"], ["もち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "しあい", "g": "Wettkampf", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "teilnehmen", "j": 5, "gr": "g2"},
+        {"t": "みたい", "b": "みる", "g": "(てみたい = möchte gern)", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ができる",
+      "j": 5,
+      "de": "Nomen + ができる: etwas können, etwas ist möglich.",
+      "ex": "{母|はは}は{料理|りょうり}ができます。",
+      "exDe": "Meine Mutter kann kochen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "Verb (て-Form) + みる: etwas ausprobieren.",
+      "ex": "この{服|ふく}を{着|き}てみます。",
+      "exDe": "Ich probiere dieses Kleidungsstück an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "いつテニスをしますか。",
+      "qDe": "Wann wird gespielt?",
+      "options": ["日よう日の{夜|よる}", "毎日の{昼休|ひるやす}み", "{土曜日|どようび}の午前", "金よう日の午後"],
+      "answer": 2,
+      "explain": "Satz 2: samstagmorgens.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Sonntagabend steht nicht da.",
+          "ja": "日よう日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Täglich steht nicht da.",
+          "ja": "毎日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: samstagmorgens.",
+          "ja": "まいしゅう{土曜日|どようび}のあさです。",
+          "stellen": [[1, "土曜日のあさ"]]
+        },
+        {
+          "de": "Freitag steht nicht da.",
+          "ja": "金よう日ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山本さんはどんな人ですか。",
+      "qDe": "Wer ist Yamamoto?",
+      "options": ["大学がおなじの友だち", "かいしゃの人で、テニスの先生", "こうえんではたらいている人", "テニスのみせではたらく人"],
+      "answer": 1,
+      "explain": "Satz 3: eine Person aus der Firma, die Tennis lehrt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von der Uni ist keine Rede.",
+          "ja": "大学の人ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: eine Person aus der Firma, die Tennis lehrt.",
+          "ja": "かいしゃの先ぱいで、先生です。",
+          "stellen": [[2, "かいしゃの先ぱい"]]
+        },
+        {
+          "de": "Der Park ist nur der Ort.",
+          "ja": "こうえんの人ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Laden kommt nicht vor.",
+          "ja": "{店|みせ}の人ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、テニスはどうですか。",
+      "qDe": "Wie läuft es jetzt?",
+      "options": ["まだボールに{一度|いちど}もあたりません。", "もうやめてしまいました。", "先生より{上手|じょうず}になりました。", "ときどき{打|う}ち{合|あ}いができます。"],
+      "answer": 3,
+      "explain": "Satz 5: Manchmal gelingt ein Ballwechsel.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "So war es nur am Anfang.",
+          "ja": "それは、はじめのことです。",
+          "stellen": []
+        },
+        {
+          "de": "Aufgehört wird nicht erwähnt.",
+          "ja": "やめていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Manchmal gelingt ein Ballwechsel.",
+          "ja": "ラリーができます。",
+          "stellen": [[4, "ラリーができます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「今年」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 今年?",
+      "options": ["ことし", "きょう", "こんげつ", "らいねん"],
+      "answer": 0,
+      "explain": "今年 liest man ことし.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Richtig: 今年 liest man ことし.",
+          "ja": "今年（ことし）です。",
+          "stellen": [[0, "今年"]]
+        },
+        {
+          "de": "きょう schreibt man 今日.",
+          "ja": "きょうは今日です。",
+          "stellen": []
+        },
+        {
+          "de": "こんげつ schreibt man 今月.",
+          "ja": "こんげつは今月です。",
+          "stellen": []
+        },
+        {
+          "de": "らいねん schreibt man 来年.",
+          "ja": "らいねんは来年です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,99 @@
+{
+ "titel": "Perjalanan dengan shinkansen",
+ "woerter": {
+  "Shinkansen (Schnellzug)": "shinkansen",
+  "(Zugehörigkeit)": "(dari)",
+  "Reise": "perjalanan",
+  "nächsten Monat": "bulan depan",
+  "Osaka": "Osaka",
+  "gehen": "pergi",
+  "Tokio": "Tokyo",
+  "zwei Stunden": "dua jam",
+  "halb": "setengah",
+  "ist": "adalah",
+  "Fahrkarte": "tiket",
+  "(Thema)": "(topik)",
+  "Internet": "internet",
+  "kaufen": "membeli",
+  "Fenster": "jendela",
+  "Nähe": "dekat",
+  "Sitzplatz": "kursi",
+  "(Subjekt)": "(subjek)",
+  "gut": "bagus",
+  "Wetter": "cuaca",
+  "Fuji (Name)": "Fuji (nama)",
+  "Berg": "gunung",
+  "zu sehen sein": "terlihat",
+  "Zug": "kereta",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "Lunchbox": "bekal",
+  "(Objekt)": "(objek)",
+  "essen": "makan",
+  "Hotel": "hotel",
+  "Bahnhof": "stasiun",
+  "vor": "sebelum",
+  "sehr": "sangat",
+  "Vorfreude": "menantikan",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa lama perjalanannya?",
+   "erklaerung": "Kalimat 2: dua setengah jam.",
+   "gruende": [
+    "Setengah jamnya hilang.",
+    "Bukan 12,5 jam.",
+    "Kalimat 2: dua setengah jam.",
+    "Bukan 30 menit."
+   ]
+  },
+  {
+   "frage": "Bagaimana tiketnya dibeli?",
+   "erklaerung": "Kalimat 3: lewat internet.",
+   "gruende": [
+    "Kalimat 3: lewat internet.",
+    "Bukan di stasiun.",
+    "Bukan di hotel.",
+    "Bukan hadiah."
+   ]
+  },
+  {
+   "frage": "Apa yang terlihat kalau cuaca bagus?",
+   "erklaerung": "Kalimat 5: Gunung Fuji.",
+   "gruende": [
+    "Laut tidak disebut.",
+    "Hotelnya di depan stasiun.",
+    "Istana tidak disebut.",
+    "Kalimat 5: Gunung Fuji."
+   ]
+  },
+  {
+   "frage": "Apa arti 見えます?",
+   "erklaerung": "見える = terlihat.",
+   "gruende": [
+    "Itu berarti pergi melihat.",
+    "Terlihat.",
+    "Itu berarti memperlihatkan.",
+    "Itu berarti ingin melihat."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Tempat + から: dari …",
+   "beispiel": "Saya datang dari Tokyo."
+  },
+  "g2": {
+   "bedeutung": "Akar kata kerja + たい: ingin …",
+   "beispiel": "Saya ingin minum air."
+  }
+ },
+ "saetze": {
+  "1": "Dari Tokyo dua setengah jam dengan Shinkansen.",
+  "2": "Tiketnya saya beli lewat internet.",
+  "4": "Kalau cuacanya bagus, Gunung Fuji terlihat.",
+  "6": "Hotelnya di depan stasiun."
+ }
+}

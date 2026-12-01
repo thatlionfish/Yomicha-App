@@ -1,0 +1,440 @@
+{
+  "id": "bib-6-sakidori-6",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Den Jahreszeiten nicht vorauseilen",
+  "title": [
+    {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "先", "r": "さき", "g": "(先を急ぐ = vorauseilen)", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "急がない", "r": "いそがない", "ruby": [["急", "いそ"], ["がない", ""]], "b": "急ぐ", "g": "es eilig haben", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気候", "r": "きこう", "g": "Klima, Wetter", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "schnell", "j": 5},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やって", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In den Läden kommt die nächste Jahreszeit viel früher als im wirklichen Klima."
+    },
+    {
+      "tokens": [
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "残る", "r": "のこる", "ruby": [["残", "のこ"], ["る", ""]], "g": "bleiben", "j": 4},
+        {"t": "九月", "r": "くがつ", "g": "September"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "並び", "r": "ならび", "ruby": [["並", "なら"], ["び", ""]], "b": "並ぶ", "g": "in einer Reihe stehen", "j": 5},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "シャツ", "g": "Hemd", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "nach vorn kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im noch warmen September hängen Mäntel aus, und im kalten Februar liegen schon frühlingsfarbene Hemden im Laden."
+    },
+    {
+      "tokens": [
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "schnell", "j": 5},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5, "gr": "g3"},
+        {"t": "以上", "r": "いじょう", "g": "(いる以上 = da es nun gibt)", "j": 4, "gr": "g3"},
+        {"t": "、"},
+        {"t": "売る", "r": "うる", "ruby": [["売", "う"], ["る", ""]], "g": "verkaufen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "先", "r": "さき", "g": "(先を急ぐ = vorauseilen)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "急ぐ", "r": "いそぐ", "ruby": [["急", "いそ"], ["ぐ", ""]], "g": "es eilig haben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当然", "r": "とうぜん", "g": "selbstverständlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Solange es Kunden gibt, die früh vorsorgen wollen, eilen die Verkäufer natürlich voraus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "考えている", "r": "かんがえている", "ruby": [["考", "かんが"], ["えている", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "味わう", "r": "あじわう", "ruby": [["味", "あじ"], ["わう", ""]], "g": "auskosten", "j": 2},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくなって", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Denkt man aber stets nur an das Nächste, fehlt die Zeit, die gegenwärtige Jahreszeit auszukosten."
+    },
+    {
+      "tokens": [
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "年末", "r": "ねんまつ", "g": "Jahresende"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "追われている", "r": "おわれている", "ruby": [["追", "お"], ["われている", ""]], "b": "追う", "g": "gehetzt sein", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりかねない", "b": "なる", "g": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Womöglich wird man von den Jahresendplänen gejagt, bevor man den hohen Herbsthimmel bemerkt hat."
+    },
+    {
+      "tokens": [
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "咲いた", "r": "さいた", "ruby": [["咲", "さ"], ["いた", ""]], "b": "咲く", "g": "aufblühen", "j": 5},
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "鳴き", "r": "なき", "ruby": [["鳴", "な"], ["き", ""]], "b": "鳴く", "g": "zirpen, rufen", "j": 5},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によって = anhand)", "j": 5},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "移り変わり", "r": "うつりかわり", "ruby": [["移", "うつ"], ["り", ""], ["変", "か"], ["わり", ""]], "g": "Wechsel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知った", "r": "しった", "ruby": [["知", "し"], ["った", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Menschen früher erkannten den Wechsel der Jahreszeiten an Blüten und an den ersten Insektenstimmen."
+    },
+    {
+      "tokens": [
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "と", "g": "und"},
+        {"t": "しか", "g": "(しか〜ない = nur)"},
+        {"t": "現れない", "r": "あらわれない", "ruby": [["現", "あらわ"], ["れない", ""]], "b": "現れる", "g": "erscheinen", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "見ていなければ", "r": "みていなければ", "ruby": [["見", "み"], ["ていなければ", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "気づけなかった", "r": "きづけなかった", "ruby": [["気", "き"], ["づけなかった", ""]], "b": "気づける", "g": "bemerken können"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Da sich der Wandel nur langsam zeigt, hätte man ihn ohne genaues Hinsehen nicht bemerken können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私たち", "r": "わたしたち", "ruby": [["私", "わたし"], ["たち", ""]], "g": "wir"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "慣れる", "r": "なれる", "ruby": [["慣", "な"], ["れる", ""]], "g": "sich gewöhnen", "j": 4, "gr": "g1"},
+        {"t": "あまり", "g": "(慣れるあまり = vor lauter Gewöhnung)", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見つける", "r": "みつける", "ruby": [["見", "み"], ["つける", ""]], "g": "finden", "j": 4},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手放し", "r": "てばなし", "ruby": [["手放", "てばな"], ["し", ""]], "b": "手放す", "g": "aufgeben", "gr": "g2"},
+        {"t": "つつ", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Sind wir heute nicht so daran gewöhnt, die Jahreszeit mitgeteilt zu bekommen, dass wir die Freude am Selbstentdecken preisgeben?"
+    },
+    {
+      "tokens": [
+        {"t": "時", "r": "とき", "g": "(時には = manchmal)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "離れて", "r": "はなれて", "ruby": [["離", "はな"], ["れて", ""]], "b": "離れる", "g": "sich entfernen", "j": 3},
+        {"t": "、"},
+        {"t": "道ばた", "r": "みちばた", "ruby": [["道", "みち"], ["ばた", ""]], "g": "Wegrand"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "止めて", "r": "とめて", "ruby": [["止", "と"], ["めて", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "みたい", "b": "みる", "g": "(てみたい = möchte gern)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Manchmal möchte ich mich vom Strom der Läden lösen und bei den Gräsern am Wegrand stehen bleiben."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "わずかな", "b": "わずか", "g": "gering", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "より", "g": "als (Vergleich)", "j": 3},
+        {"t": "豊かな", "r": "ゆたかな", "ruby": [["豊", "ゆた"], ["かな", ""]], "b": "豊か", "g": "reich", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれるように", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ich glaube, diese kurze Zeit macht das Jahr reicher."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜あまり",
+      "j": 2,
+      "de": "„vor lauter …“ – das Übermaß führt zu einem Ergebnis.",
+      "ex": "{急|いそ}ぐあまり、{忘|わす}れ{物|もの}をした。",
+      "exDe": "Vor lauter Eile habe ich etwas vergessen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜つつある",
+      "j": 2,
+      "de": "„ist dabei zu …“.",
+      "ex": "{町|まち}の{様子|ようす}は{変|か}わりつつある。",
+      "exDe": "Das Stadtbild ist im Wandel."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜以上",
+      "j": 2,
+      "de": "„solange/da …, ist es folgerichtig“.",
+      "ex": "{引|ひ}き{受|う}けた{以上|いじょう}、{最後|さいご}までやる。",
+      "exDe": "Da ich zugesagt habe, mache ich es zu Ende."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "店に次の{季節|きせつ}が早くやってくる、とはどういうことか。",
+      "qDe": "Was heißt es, dass die nächste Jahreszeit früh in die Läden kommt?",
+      "options": ["店の中の温度が、外よりも早く変わること。", "{季節|きせつ}の花が、店の中では早く咲くこと。", "実際の時期より前に、先の{季節向|きせつむ}けの品が売り出されること。", "客が前の{季節|きせつ}の服を、長く買い続けること。"],
+      "answer": 2,
+      "explain": "Satz 2: Waren für die kommende Jahreszeit stehen viel früher da.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Um die Temperatur im Laden geht es nicht.",
+          "ja": "温度の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Blumen im Laden ist keine Rede.",
+          "ja": "店の花の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Mäntel im September und Frühlingshemden im Februar.",
+          "ja": "まだ早いのに、次の{季節|きせつ}の商品が並ぶことです。",
+          "stellen": [[1, "九月にコートが並び"]]
+        },
+        {
+          "de": "Die Kunden wollen sich früh vorbereiten.",
+          "ja": "客は早く準備したいと考えています。",
+          "stellen": [[2, "早く準備したい客"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "昔の人は、どのようにして{季節|きせつ}の移り変わりを知ったか。",
+      "qDe": "Woran erkannten die Menschen früher den Wechsel?",
+      "options": ["周りの植物や虫の小さな変化から、感じ取っていた。", "店に並ぶ品物の種類を見て、知っていた。", "決められた日付を毎朝確かめて、知っていた。", "遠くから来た旅人の話を聞いて、知っていた。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: an Blüten und Insektenstimmen, bei genauem Hinsehen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt Blüten und Zirpen als Zeichen.",
+          "ja": "花や虫の声をよく見聞きして知りました。",
+          "stellen": [[5, "咲いた花や鳴き始めた虫の声"]]
+        },
+        {
+          "de": "Das beschreibt eher die Gegenwart.",
+          "ja": "それは今の店の話です。",
+          "stellen": [[1, "コートが並び"]]
+        },
+        {
+          "de": "Von Daten ist nicht die Rede.",
+          "ja": "日付を見たとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Reisende kommen nicht vor.",
+          "ja": "旅人の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "手放しつつある楽しみとは、どのようなものか。",
+      "qDe": "Welche Freude geht gerade verloren?",
+      "options": ["新しい服を、だれよりも早く手に入れる喜び。", "年末の予定を、細かく立てていく喜び。", "天気の情報を、たくさん集めて比べる喜び。", "移り変わりのしるしを、{自分|じぶん}の目で探し当てる喜び。"],
+      "answer": 3,
+      "explain": "Satz 8: die Jahreszeit selbst zu entdecken.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Frühes Kaufen wird nicht als Freude genannt.",
+          "ja": "服を買う楽しみではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Jahresendplanung hetzt einen eher.",
+          "ja": "予定は追われるものとして書かれています。",
+          "stellen": [[4, "予定に追われている"]]
+        },
+        {
+          "de": "Wetterdaten kommen nicht vor.",
+          "ja": "情報を集める話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „selbst finden“.",
+          "ja": "{自分|じぶん}で{季節|きせつ}を見つける楽しみです。",
+          "stellen": [[7, "自分で見つける楽しみ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Text vor allem sagen?",
+      "options": ["店は、その時期に合った商品だけを並べるべきだ。", "先を急がずに、今の{季節|きせつ}に目を向ける時間を持ちたい。", "昔のように、花や虫だけを頼りに生活すべきだ。", "準備は早ければ早いほど、毎日が豊かになる。"],
+      "answer": 1,
+      "explain": "Sätze 9 und 10: innehalten und die jetzige Jahreszeit beachten.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "An die Läden stellt der Text keine Forderung.",
+          "ja": "店への注文はありません。",
+          "stellen": [[2, "当然のことである"]]
+        },
+        {
+          "de": "Das verbindet Satz 9 und 10.",
+          "ja": "足を止めて今の{季節|きせつ}を感じたいということです。",
+          "stellen": [[8, "足を止めてみたい"]]
+        },
+        {
+          "de": "Eine Rückkehr zum alten Leben wird nicht verlangt.",
+          "ja": "昔の生活に戻れとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 4 warnt vor dem ständigen Vorausdenken.",
+          "ja": "先ばかり考えると{季節|きせつ}を楽しめません。",
+          "stellen": [[3, "味わう時間がなくなって"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bib-0-cinema-0",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "aushang",
+  "stufe": 0,
+  "titleDe": "Kino",
+  "title": [{"t": "シネマ", "g": "Kino"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "チケット", "g": "Ticket"},
+        {"t": "、"},
+        {"t": "ポップコーン", "g": "Popcorn"},
+        {"t": "、"},
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "スクリーン", "g": "Leinwand", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ワン", "g": "eins (Saal 1)"},
+        {"t": "と", "g": "und"},
+        {"t": "ツー", "g": "zwei (Saal 2)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "アニメ", "g": "Anime"},
+        {"t": "、"},
+        {"t": "コメディー", "g": "Komödie"},
+        {"t": "、"},
+        {"t": "ミステリー", "g": "Krimi"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "オフ", "g": "aus(geschaltet)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

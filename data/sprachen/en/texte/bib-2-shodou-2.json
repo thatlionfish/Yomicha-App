@@ -1,0 +1,120 @@
+{
+ "titel": "A calligraphy class",
+ "woerter": {
+  "Schönschreiben": "calligraphy",
+  "(Zugehörigkeit)": "(of)",
+  "Kurs": "class",
+  "letzten Monat": "last month",
+  "Stadt, Ort": "town",
+  "regelmäßig besuchen": "to attend",
+  "Lehrerin, Lehrer": "teacher",
+  "(Thema)": "(topic)",
+  "70 Jahre alt": "70 years old",
+  "weiblich, Frau": "female, woman",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "sehr": "very",
+  "sorgfältig": "careful",
+  "lehren": "to teach",
+  "(für uns) tun": "to do (for us)",
+  "Anfang, zuerst": "beginning, first",
+  "Tag": "day",
+  "eins": "one",
+  "sagen": "to say",
+  "Zeichen": "character",
+  "nur": "only",
+  "(Objekt)": "(object)",
+  "wie oft; なんども = viele Male": "how often; なんども = many times",
+  "auch": "also",
+  "schreiben": "to write",
+  "einfach": "easy",
+  "scheinbar": "looking",
+  "aussehen": "to look",
+  "(Subjekt)": "(subject)",
+  "gleich": "same",
+  "Strichstärke": "thickness",
+  "schwierig": "difficult",
+  "ist": "is",
+  "Pinsel": "brush",
+  "halten": "to hold",
+  "Gemüt": "mind",
+  "ruhig": "calm",
+  "werden": "to become",
+  "Haus": "house",
+  "aber": "however",
+  "Übung": "practice",
+  "machen": "to make",
+  "ein wenig": "a little",
+  "geschickt": "skilful",
+  "loben": "to praise",
+  "nächstes Jahr": "next year",
+  "mögen": "to like",
+  "Wort": "word",
+  "groß": "big",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "てみたい = ausprobieren wollen": "てみたい = want to try"
+ },
+ "fragen": [
+  {
+   "frage": "What did “I” do on the first day?",
+   "erklaerung": "Sentence 3: wrote 一 over and over.",
+   "gruende": [
+    "It restates writing one character repeatedly.",
+    "That is only planned.",
+    "Praise came later.",
+    "Making one is not mentioned."
+   ]
+  },
+  {
+   "frage": "What was difficult?",
+   "erklaerung": "Sentence 4: keeping the same thickness.",
+   "gruende": [
+    "The teacher explains well.",
+    "Only one character.",
+    "It restates keeping an even thickness.",
+    "The commute is not mentioned."
+   ]
+  },
+  {
+   "frage": "What happened after practising?",
+   "erklaerung": "Sentence 6: praised for improving.",
+   "gruende": [
+    "Quite the opposite.",
+    "The writer is still learning.",
+    "Still attending.",
+    "It restates being praised."
+   ]
+  },
+  {
+   "frage": "What does かんたんそうに見えました mean?",
+   "erklaerung": "It looked easy.",
+   "gruende": [
+    "It turned out hard.",
+    "The first impression was easy.",
+    "The writer did look.",
+    "It was the writer's own impression."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Adj. stem + そうに見える: looks …",
+   "beispiel": "This cake looks tasty."
+  },
+  "g2": {
+   "bedeutung": "て-form + みたい: want to try.",
+   "beispiel": "I'd like to try living there."
+  }
+ },
+ "saetze": {
+  "0": "Since last month I've been attending a calligraphy class in town.",
+  "1": "The teacher is a seventy-year-old woman who teaches very carefully.",
+  "2": "On the first day, I wrote only the character 一 (one) over and over.",
+  "3": "It looked easy, but writing it with an even thickness was hard.",
+  "4": "When I hold the brush, my mind grows calm.",
+  "5": "After practicing at home too, I was praised for getting a little better.",
+  "6": "Early next year, I'd like to write a favorite word in large characters."
+ }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "bib-1-nihongo-1",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mein Japanischkurs",
+  "title": [
+    {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+    {"t": "の"},
+    {"t": "クラス", "g": "Klasse, Kurs", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "に"},
+        {"t": "行っています", "r": "いっています", "ruby": [["行", "い"], ["っています", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "クラス", "g": "Klasse, Kurs", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "いろいろな", "b": "いろいろ", "g": "verschiedene", "j": 5},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "十人", "r": "じゅうにん", "g": "zehn Personen"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は"},
+        {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
+        {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Unsere Lehrerin ist eine freundliche Frau."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "は"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "、"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "に"},
+        {"t": "あります", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Unterricht ist jeden Tag am Vormittag."
+    },
+    {
+      "tokens": [
+        {"t": "月曜日", "r": "げつようび", "say": "げつようび", "g": "Montag", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "も"},
+        {"t": "あります", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Montags gibt es außerdem einen kleinen Test."
+    },
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の"},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ぜんぶ", "g": "alles", "j": 5},
+        {"t": "できました", "b": "できる", "g": "können, schaffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Beim gestrigen Test habe ich alles geschafft."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "の"},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "ベトナム", "g": "Vietnam"},
+        {"t": "から"},
+        {"t": "来た", "r": "きた", "ruby": [["来", "き"], ["た", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と"},
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "ごはん", "g": "Essen, Mahlzeit", "j": 5},
+        {"t": "を"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nach dem Unterricht esse ich mit einem Freund aus Vietnam zu Mittag."
+    },
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "で"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5, "gr": "g2"},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "れんしゅう", "g": "Übung", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Weil wir Japanisch sprechen, ist es eine gute Übung."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "j": 5,
+      "de": "て-Form + います: etwas, das zurzeit regelmäßig geschieht.",
+      "ex": "{兄|あに}は{銀行|ぎんこう}ではたらいています。",
+      "exDe": "Mein älterer Bruder arbeitet bei einer Bank."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Grund + ので: „weil …, daher …“.",
+      "ex": "{近|ちか}いので、あるいて{行|い}きます。",
+      "exDe": "Weil es nah ist, gehe ich zu Fuß."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜になる",
+      "j": 5,
+      "de": "Nomen + になる: zu etwas werden.",
+      "ex": "{弟|おとうと}は{大学生|だいがくせい}になりました。",
+      "exDe": "Mein jüngerer Bruder ist Student geworden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "じゅぎょうはいつありますか。",
+      "qDe": "Wann ist der Unterricht?",
+      "options": ["まいばん", "まい日、ひるより前", "{月曜日|げつようび}だけ", "まい日、ゆうがた"],
+      "answer": 1,
+      "explain": "Satz 4: 毎日、午前中に – jeden Tag am Vormittag, also vor dem Mittag.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Abends ist kein Unterricht – er liegt am Vormittag.",
+          "ja": "じゅぎょうは{夜|よる}ではありません。午前中です。",
+          "stellen": [[3, "午前中に"]]
+        },
+        {
+          "de": "„Täglich vor dem Mittag“ umschreibt 毎日、午前中に.",
+          "ja": "「毎日、午前中」と{同|おな}じ{意味|いみ}です。",
+          "stellen": [[3, "毎日、午前中に"]]
+        },
+        {
+          "de": "Am Montag gibt es zusätzlich einen Test; Unterricht ist täglich.",
+          "ja": "{月曜日|げつようび}はテストがある日です。じゅぎょうは毎日です。",
+          "stellen": [[3, "毎日"], [4, "月曜日には"]]
+        },
+        {
+          "de": "Die Tageszeit stimmt nicht: Es ist der Vormittag, nicht der frühe Abend.",
+          "ja": "ゆうがたではありません。午前中です。",
+          "stellen": [[3, "午前中に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "テストについて、{正|ただ}しいものはどれですか。",
+      "qDe": "Was stimmt über die Tests?",
+      "options": ["テストはまい日ある", "テストはとても長い", "きのうはまちがいがなかった", "きのうはテストがなかった"],
+      "answer": 2,
+      "explain": "Satz 6: きのうのテストは、ぜんぶできました – gestern war alles richtig.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Täglich ist der Unterricht; der Test ist montags.",
+          "ja": "テストは{月曜日|げつようび}です。",
+          "stellen": [[4, "月曜日には"]]
+        },
+        {
+          "de": "Der Test wird klein genannt (小さい), nicht lang.",
+          "ja": "「小さいテスト」と書いてあります。",
+          "stellen": [[4, "小さいテスト"]]
+        },
+        {
+          "de": "ぜんぶできました heißt: Alles geschafft, also ohne Fehler.",
+          "ja": "ぜんぶできたので、まちがいはありません。",
+          "stellen": [[5, "ぜんぶできました"]]
+        },
+        {
+          "de": "Gestern gab es sehr wohl einen Test.",
+          "ja": "きのうはテストがありました。",
+          "stellen": [[5, "きのうのテスト"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "友だちとひるごはんを食べると、どうしていいれんしゅうになりますか。",
+      "qDe": "Warum ist das Mittagessen mit Freunden eine gute Übung?",
+      "options": ["友だちが先生だから", "日本語をつかって話すから", "ベトナムのことばをならうから", "テストのこたえを聞けるから"],
+      "answer": 1,
+      "explain": "Satz 8: 日本語で話すので – weil sie dabei Japanisch sprechen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Mit am Tisch sitzt eine befreundete Person aus Vietnam, keine Lehrkraft.",
+          "ja": "友だちは先生ではありません。",
+          "stellen": [[6, "ベトナムから来た友だち"]]
+        },
+        {
+          "de": "日本語で話す – beim Essen wird Japanisch benutzt.",
+          "ja": "二人は日本語で話します。",
+          "stellen": [[7, "日本語で話すので"]]
+        },
+        {
+          "de": "Gelernt wird Japanisch, nicht Vietnamesisch.",
+          "ja": "ならっているのは日本語です。",
+          "stellen": [[7, "日本語で話す"]]
+        },
+        {
+          "de": "Über Testlösungen wird nichts gesagt.",
+          "ja": "テストのこたえは出てきません。",
+          "stellen": [[7, "れんしゅうになります"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「先生」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 先生?",
+      "options": ["せんせ", "せいせん", "せんせい", "さきせい"],
+      "answer": 2,
+      "explain": "先生 liest man せんせい (Lehrerin, Lehrer).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Am Ende fehlt das い.",
+          "ja": "さいごに「い」があります。",
+          "stellen": [[2, "先生"]]
+        },
+        {
+          "de": "Hier sind die Teile vertauscht: erst せん, dann せい.",
+          "ja": "「せん」が先、「せい」があとです。",
+          "stellen": [[2, "先生"]]
+        },
+        {
+          "de": "先 = せん, 生 = せい: せんせい.",
+          "ja": "「先生」は「せんせい」と読みます。",
+          "stellen": [[2, "先生"]]
+        },
+        {
+          "de": "さき ist die Lesung von 先, wenn es allein steht.",
+          "ja": "「さき」は「先」だけのときの読み方です。",
+          "stellen": [[2, "先生"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,378 @@
+{
+  "id": "bib-4-hougen-4",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Sprache meiner Großmutter",
+  "title": [
+    {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ことば", "g": "Sprache, Worte", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方言", "r": "ほうげん", "g": "Dialekt", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "夏休み", "r": "なつやすみ", "ruby": [["夏休", "なつやす"], ["み", ""]], "g": "Sommerferien", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "会う", "r": "あう", "ruby": [["会", "あ"], ["う", ""]], "g": "treffen", "j": 5},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "聞き取れない", "r": "ききとれない", "ruby": [["聞", "き"], ["き", ""], ["取", "と"], ["れない", ""]], "b": "聞き取れる", "g": "(gehört) verstehen können"},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多くて", "r": "おおくて", "ruby": [["多", "おお"], ["くて", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5, "gr": "g1"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "だ", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als Kind hatte ich jedes Mal, wenn ich sie in den Sommerferien sah, Mühe, weil ich viele Wörter nicht verstand."
+    },
+    {
+      "tokens": [
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "話し方", "r": "はなしかた", "ruby": [["話", "はな"], ["し", ""], ["方", "かた"]], "g": "Sprechweise"},
+        {"t": "と", "g": "und"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "はずかしい", "g": "peinlich", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "さえ", "g": "sogar", "gr": "g2"},
+        {"t": "思っていた", "r": "おもっていた", "ruby": [["思", "おも"], ["っていた", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Weil es anders klang als die Sprache im Fernsehen, fand ich es sogar ein wenig peinlich."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "verlassen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なくなった", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "unbekannt", "j": 5, "bg": "kennen, wissen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "方言", "r": "ほうげん", "g": "Dialekt", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "耳", "r": "みみ", "g": "Ohr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Eines Tages hörte ich in der Bahn, wie eine fremde Person in genau diesem Dialekt telefonierte."
+    },
+    {
+      "tokens": [
+        {"t": "とたん", "g": "in dem Moment", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "うかんで", "b": "うかぶ", "g": "(vor dem Auge) auftauchen", "j": 2},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sofort standen mir die Küche meiner Großmutter und der Duft ihres Gartens vor Augen."
+    },
+    {
+      "tokens": [
+        {"t": "方言", "r": "ほうげん", "g": "Dialekt", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein Dialekt dient nicht nur dazu, Bedeutungen zu übermitteln."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "温かさ", "r": "あたたかさ", "ruby": [["温", "あたた"], ["かさ", ""]], "g": "Wärme"},
+        {"t": "も", "g": "auch"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "運んでいる", "r": "はこんでいる", "ruby": [["運", "はこ"], ["んでいる", ""]], "b": "運ぶ", "g": "tragen, transportieren", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich glaube, er trägt auch das Leben der Gegend und die Wärme zwischen den Menschen mit sich."
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "demnächst", "j": 4},
+        {"t": "帰ったら", "r": "かえったら", "ruby": [["帰", "かえ"], ["ったら", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5, "gr": "g3"},
+        {"t": "もらう", "g": "bekommen", "j": 4, "gr": "g3"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g3"},
+        {"t": "だ", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn ich das nächste Mal hinfahre, will ich mir ein wenig von ihrer Sprache beibringen lassen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ものだ",
+      "j": 3,
+      "de": "ものだ: so war es damals oft.",
+      "ex": "{子|こ}どものころは、よくこの{川|かわ}で{遊|あそ}んだものだ。",
+      "exDe": "Als Kind habe ich oft an diesem Fluss gespielt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜さえ",
+      "j": 3,
+      "de": "さえ: sogar.",
+      "ex": "{名前|なまえ}さえ{忘|わす}れてしまった。",
+      "exDe": "Ich habe sogar den Namen vergessen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜つもりだ",
+      "j": 4,
+      "de": "つもりだ: vorhaben.",
+      "ex": "{来年|らいねん}は{留学|りゅうがく}するつもりだ。",
+      "exDe": "Nächstes Jahr will ich im Ausland studieren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "子どものころの{筆者|ひっしゃ}は、祖母の方言をどう感じていたか。",
+      "qDe": "Wie empfand die Person als Kind den Dialekt?",
+      "options": ["{分|わ}かりにくく、少し恥ずかしいものだと思っていた", "美しいので、まねして話したいと思っていた", "テレビの話し方と同じだと思っていた", "何を言われてもすぐに{分|わ}かると思っていた"],
+      "answer": 0,
+      "explain": "Satz 2 und 3: schwer verständlich und etwas peinlich.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Umschreibt 聞き取れない und はずかしい.",
+          "ja": "{分|わ}からなくて、少しはずかしかったです。",
+          "stellen": [[2, "少しはずかしいとさえ思っていた"]]
+        },
+        {
+          "de": "Damals gab es diese Bewunderung nicht.",
+          "ja": "そのころは好きではありません。",
+          "stellen": [[2, "はずかしい"]]
+        },
+        {
+          "de": "Der Text sagt, er war anders.",
+          "ja": "テレビとはちがいました。",
+          "stellen": [[2, "テレビで聞く話し方とちがう"]]
+        },
+        {
+          "de": "Viele Wörter waren unverständlich.",
+          "ja": "{分|わ}からないことばが多かったです。",
+          "stellen": [[1, "聞き取れないことばが多くて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "とたんにとあるが、何をきっかけに思い出がうかんだのか。",
+      "qDe": "Was löste die Erinnerung aus?",
+      "options": ["祖母から急に電話がかかってきたこと", "車内で、祖母と同じ土地のことばを聞いたこと", "夏休みに祖母の家の庭に立ったこと", "大学の{授業|じゅぎょう}で方言を勉強したこと"],
+      "answer": 1,
+      "explain": "Satz 5: Jemand telefonierte im Zug in diesem Dialekt.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Am Telefon war ein Fremder.",
+          "ja": "電話をしていたのは知らない人です。",
+          "stellen": [[4, "知らない人"]]
+        },
+        {
+          "de": "Umschreibt 電車の中で … あの方言で電話をしている.",
+          "ja": "電車で方言を聞いたことです。",
+          "stellen": [[4, "あの方言で電話をしている"]]
+        },
+        {
+          "de": "Die Person war im Zug.",
+          "ja": "電車の中の話です。",
+          "stellen": [[4, "電車の中で"]]
+        },
+        {
+          "de": "Ein Kurs kommt nicht vor.",
+          "ja": "{授業|じゅぎょう}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}は、方言をどのようなものだと考えているか。",
+      "qDe": "Wofür hält die Person Dialekte?",
+      "options": ["意味を正しく伝えるためだけのもの", "町で働く人には必要のないもの", "意味のほかに、土地の生活や人のぬくもりもふくむもの", "テレビによって広まっていくもの"],
+      "answer": 2,
+      "explain": "Satz 7 und 8: Er trägt Leben und Wärme mit.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Gerade das wird verneint.",
+          "ja": "意味だけではありません。",
+          "stellen": [[6, "意味を伝えるだけのものではない"]]
+        },
+        {
+          "de": "Ein solches Urteil fehlt.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 暮らしや … 温かさもいっしょに運んでいる.",
+          "ja": "暮らしや{温|あたた}かさも運びます。",
+          "stellen": [[7, "暮らしや、人と人との温かさもいっしょに運んでいる"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "テレビで広まるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこれからしようと思っていることは何か。",
+      "qDe": "Was hat die Person vor?",
+      "options": ["祖母に、テレビの話し方を教えること", "大学の友だちに方言をやめさせること", "祖母をつれて、町で暮らし始めること", "次の{帰省|きせい}で、祖母から方言を習うこと"],
+      "answer": 3,
+      "explain": "Satz 9: sich beim nächsten Besuch Wörter beibringen lassen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Die Richtung ist umgekehrt.",
+          "ja": "教えるのは祖母です。",
+          "stellen": [[8, "教えてもらう"]]
+        },
+        {
+          "de": "Das kommt nicht vor.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Zusammenziehen ist nicht erwähnt.",
+          "ja": "いっしょに暮らす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 今度帰ったら … 教えてもらう.",
+          "ja": "祖母に教えてもらいます。",
+          "stellen": [[8, "祖母のことばを少し教えてもらう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

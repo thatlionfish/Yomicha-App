@@ -1,0 +1,350 @@
+{
+  "id": "bib-3-kamu-3",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Gut kauen",
+  "title": [
+    {"t": "よく", "g": "oft; gut", "j": 5},
+    {"t": "かん", "g": "kauen", "j": 3},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "beschäftigt", "j": 5},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ランチ", "g": "Mittagessen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "急いで", "r": "いそいで", "ruby": [["急", "いそ"], ["いで", ""]], "b": "急ぐ", "g": "es eilig haben", "j": 4},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "済ませて", "r": "すませて", "ruby": [["済", "す"], ["ませて", ""]], "b": "済む", "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An hektischen Morgen oder in der Mittagspause bringt man das Essen leicht in Eile hinter sich."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "かん", "g": "kauen", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利点", "r": "りてん", "g": "Vorteil", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いわれる", "b": "いう", "g": "man sagt", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "細かく", "r": "こまかく", "ruby": [["細", "こま"], ["かく", ""]], "b": "細かい", "g": "genau, klein", "j": 4},
+        {"t": "なれば", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "消化", "r": "しょうか", "g": "Verdauung", "j": 2},
+        {"t": "しやすく", "b": "する", "g": "tun, machen"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn die Nahrung fein zerkleinert ist, lässt sie sich im Bauch leichter verdauen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけて", "b": "かける", "g": "(時間をかける = sich Zeit nehmen)", "j": 5},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "満足", "r": "まんぞく", "g": "Zufriedenheit", "j": 3},
+        {"t": "しやすい", "g": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Außerdem wird man, wenn man sich Zeit zum Essen nimmt, schon mit kleineren Mengen satt."
+    },
+    {
+      "tokens": [
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "「"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "十分だ", "r": "じゅうぶんだ", "ruby": [["十分", "じゅうぶん"], ["だ", ""]], "b": "十分", "g": "genug", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Denn es dauert eine Weile, bis der Körper spürt, dass es genug ist."
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "(とはいえ = allerdings)"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "一口ごと", "r": "ひとくちごと", "ruby": [["一口", "ひとくち"], ["ごと", ""]], "g": "bei jedem Bissen", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "回数", "r": "かいすう", "g": "Anzahl", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "数え", "r": "かぞえ", "ruby": [["数", "かぞ"], ["え", ""]], "b": "数える", "g": "zählen", "j": 3},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "楽しくない", "r": "たのしくない", "ruby": [["楽", "たの"], ["しくない", ""]], "b": "楽しい", "g": "macht Freude", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Allerdings macht es keinen Spaß, bei jedem Bissen die Kauvorgänge mitzuzählen."
+    },
+    {
+      "tokens": [
+        {"t": "スプーン", "g": "Löffel", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "はし", "g": "Essstäbchen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "速さ", "r": "はやさ", "ruby": [["速", "はや"], ["さ", ""]], "g": "Schnelligkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "ゆるく", "b": "ゆるい", "g": "langsam, locker", "j": 2},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Schon wenn man Löffel oder Stäbchen einmal ablegt, bevor man den nächsten Bissen nimmt, wird man ganz von selbst langsamer."
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "、"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "味わう", "r": "あじわう", "ruby": [["味", "あじ"], ["わう", ""]], "g": "genießen", "j": 2},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g3"},
+        {"t": "だろう", "b": "だ", "g": "wohl", "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wie wäre es, zunächst einmal am Tag eine Mahlzeit in Ruhe zu genießen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜といわれる",
+      "j": 3,
+      "de": "„es heißt, dass“.",
+      "ex": "この{水|みず}は{体|からだ}によいといわれる。",
+      "exDe": "Dieses Wasser soll gesund sein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ごとに",
+      "j": 3,
+      "de": "„bei jedem …“.",
+      "ex": "{一年|いちねん}ごとに{値段|ねだん}が{上|あ}がる。",
+      "exDe": "Der Preis steigt Jahr für Jahr."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てはどうだろうか",
+      "j": 3,
+      "de": "Vorschlag: „wie wäre es, wenn“.",
+      "ex": "{少|すこ}し{休|やす}んではどうだろうか。",
+      "exDe": "Wie wäre es mit einer kleinen Pause?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "よくかむと消化しやすくなるのは、なぜか。",
+      "qDe": "Warum erleichtert gutes Kauen die Verdauung?",
+      "options": ["食べ物の{温度|おんど}が、口の中で下がるから。", "食べた物が、小さくなっておなかに入るから。", "食事の{量|りょう}が、いつもより多くなるから。", "朝に食べるほうが、体が動くから。"],
+      "answer": 1,
+      "explain": "Satz 3: Das Essen wird fein zerkleinert.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von Temperatur ist keine Rede.",
+          "ja": "{温度|おんど}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „das Essen wird fein“.",
+          "ja": "食べ物が{細|こま}かくなるからです。",
+          "stellen": [[2, "細かくなれば"]]
+        },
+        {
+          "de": "Man isst eher weniger.",
+          "ja": "少ない{量|りょう}で満足しやすいです。",
+          "stellen": [[3, "少ない量でも"]]
+        },
+        {
+          "de": "Die Tageszeit ist nicht der Grund.",
+          "ja": "{時間帯|じかんたい}は関係ありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "時間をかけて食べると、少ない{量|りょう}でも満足しやすいのは、なぜか。",
+      "qDe": "Warum wird man beim langsamen Essen mit weniger satt?",
+      "options": ["料理がさめて、おいしくなくなるから。", "話をしながら食べると、食べるのを忘れるから。", "おなかがいっぱいだという感覚は、少し後で来るから。", "かむことで、食べ物の味がうすくなるから。"],
+      "answer": 2,
+      "explain": "Satz 5: Das Sättigungsgefühl braucht Zeit.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "さめる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gespräche kommen nicht vor.",
+          "ja": "会話の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „bis der Körper genug meldet, dauert es“.",
+          "ja": "体が{十分|じゅうぶん}だと感じるまで時間がかかるからです。",
+          "stellen": [[4, "時間がかかる"]]
+        },
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "味がうすくなるとは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆっくり食べるための方法として、{筆者|ひっしゃ}がすすめているのはどれか。",
+      "qDe": "Welcher Tipp wird gegeben?",
+      "options": ["一口ごとに、かんだ回数を紙に書く。", "小さいスプーンを買って、それだけを使う。", "食事の前に、水をたくさん飲んでおく。", "食べる道具を手からはなして、間を作る。"],
+      "answer": 3,
+      "explain": "Satz 7: das Besteck zwischendurch ablegen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Zählen findet der Text freudlos.",
+          "ja": "数えながら食べるのは楽しくありません。",
+          "stellen": [[5, "楽しくない"]]
+        },
+        {
+          "de": "Kaufen wird nicht empfohlen.",
+          "ja": "買う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wasser kommt nicht vor.",
+          "ja": "水の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „Löffel oder Stäbchen kurz ablegen“.",
+          "ja": "はしを置いてから次を食べます。",
+          "stellen": [[6, "一度置いてから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の{提案|ていあん}はどれか。",
+      "qDe": "Was schlägt der Text am Ende vor?",
+      "options": ["はじめは毎日一度だけでも、落ち着いて食べてみる。", "毎回の食事で、必ず同じ回数かむようにする。", "忙しい朝は、食事をとらないことにする。", "昼休みを長くして、ゆっくり休むようにする。"],
+      "answer": 0,
+      "explain": "Satz 8: eine Mahlzeit am Tag in Ruhe.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "一日一回ゆっくり食べてみることです。",
+          "stellen": [[7, "一日に一回"]]
+        },
+        {
+          "de": "Strenges Zählen wird abgelehnt.",
+          "ja": "回数を数える方法はすすめていません。",
+          "stellen": [[5, "回数を数えながら"]]
+        },
+        {
+          "de": "Frühstück auslassen wird nicht empfohlen.",
+          "ja": "食べないとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Es geht um das Essen, nicht um die Pausenlänge.",
+          "ja": "休み時間の長さの話ではありません。",
+          "stellen": [[0, "ランチの時間"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

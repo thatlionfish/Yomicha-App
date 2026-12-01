@@ -1,0 +1,138 @@
+{
+ "titel": "By night bus to a town at dawn",
+ "woerter": {
+  "Nacht- (Verkehr)": "overnight",
+  "Bus": "bus",
+  "Morgen": "morning",
+  "Stadt": "town",
+  "letztes Jahr": "last year",
+  "Herbst": "autumn",
+  "zum ersten Mal": "for the first time",
+  "Reise": "trip",
+  "tat, machte": "did",
+  "Expresszug": "limited express",
+  "Zug": "train",
+  "vergleichen": "to compare",
+  "Zeit": "time",
+  "brauchen, kosten (Zeit, Geld)": "to take (time, money)",
+  "Fahrpreis, Gebühr": "fare, fee",
+  "Hälfte": "half",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "Nacht": "night",
+  "elf Uhr": "eleven o'clock",
+  "Bahnhof": "station",
+  "hinausgehen, abfahren; auftauchen": "to leave; to turn up",
+  "Mitte, Inneres": "inside, middle",
+  "sofort, gleich": "right away",
+  "dunkel": "dark",
+  "werden": "to become",
+  "nebenan": "next to",
+  "Mensch, Person": "person",
+  "Schnarchen": "snoring",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "Anfang": "beginning",
+  "(mit Verneinung) einfach nicht": "(with negative) not easily",
+  "schlafen können": "to be able to sleep",
+  "jedoch": "however",
+  "Ohrstöpsel": "earplugs",
+  "Schlafmaske": "eye mask",
+  "halten; 持ってくる = mitbringen": "to hold; 持ってくる = to bring",
+  "kommen": "to come",
+  "dank": "thanks to",
+  "eine Weile": "for a while",
+  "tun, machen": "to do",
+  "schlafen": "to sleep",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "sechs Uhr": "six o'clock",
+  "Fenster": "window",
+  "Vorhang": "curtain",
+  "öffnen": "to open",
+  "wissen, kennen": "to know",
+  "hell": "bright",
+  "leuchten": "to shine",
+  "ankommen": "to arrive",
+  "früher Morgen": "early morning",
+  "weil": "because",
+  "Laden": "shop",
+  "noch": "still, yet",
+  "zu sein, schließen": "to close",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Bahnhofsvorplatz": "area in front of the station",
+  "gehen, laufen": "to walk",
+  "Markt": "market",
+  "aufgehen, öffnen": "to open",
+  "warten": "to wait",
+  "ruhig": "quiet",
+  "sehen": "to see",
+  "ein wenig": "a little",
+  "Gewinn; 得をする = profitieren": "gain; 得をする = to benefit",
+  "Gefühl, Stimmung": "feeling, mood",
+  "kennen, wissen": "to know"
+ },
+ "fragen": [
+  {
+   "frage": "Which description of the night bus compared with the express train matches the text?",
+   "erklaerung": "Sentence 2: it takes longer but costs only about half.",
+   "gruende": [
+    "Both are reversed: the bus takes longer and costs less.",
+    "安く行ける restates 料金は半分ほどで済む.",
+    "The bus does take more time.",
+    "The text says nothing about wide seats."
+   ]
+  },
+  {
+   "frage": "Why was “I” able to sleep in the end?",
+   "erklaerung": "Sentence 5: the earplugs and eye mask helped.",
+   "gruende": [
+    "The text does not say the neighbour stopped.",
+    "No change of seat is mentioned.",
+    "It was dark from the start, yet “I” could not sleep.",
+    "It restates bringing earplugs and an eye mask."
+   ]
+  },
+  {
+   "frage": "Why did “I” decide to wait for the market to open?",
+   "erklaerung": "Sentences 7 and 8: so early the shops were still closed.",
+   "gruende": [
+    "It restates arriving early when the shops were closed.",
+    "Tickets are not mentioned.",
+    "There is no appointment in the text.",
+    "“I” was walking outside in front of the station."
+   ]
+  },
+  {
+   "frage": "How did “I” feel about the morning of this trip?",
+   "erklaerung": "Sentence 9: a feeling of having gained something.",
+   "gruende": [
+    "No such decision appears.",
+    "The town was quiet, not busy.",
+    "よかった restates 少し得をした気分.",
+    "There is no regret."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + に比べて: compared with …",
+   "beispiel": "Compared with the older brother, the younger one is tall."
+  },
+  "g2": {
+   "bedeutung": "Clause + おかげで: thanks to … (reason for something good).",
+   "beispiel": "Thanks to the map, I did not get lost."
+  },
+  "g3": {
+   "bedeutung": "Dictionary form + ことにする: to decide to do something.",
+   "beispiel": "It was raining, so I decided to read at home."
+  }
+ },
+ "saetze": {
+  "1": "It takes longer than the limited express, but costs only about half as much.",
+  "2": "After leaving the station at 11 p.m., the inside of the bus soon went dark.",
+  "3": "My neighbor's snoring bothered me, and at first I could hardly sleep.",
+  "4": "However, thanks to the earplugs and eye mask I'd brought, I fell asleep after a while.",
+  "6": "We arrived early in the morning, so the shops were still closed.",
+  "7": "So I decided to walk around in front of the station while waiting for the market to open.",
+  "8": "Looking at the quiet morning town, I felt I had gained a little something."
+ }
+}

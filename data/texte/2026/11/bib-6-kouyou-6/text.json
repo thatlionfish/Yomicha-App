@@ -1,0 +1,445 @@
+{
+  "id": "bib-6-kouyou-6",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Wenn sich das Herbstlaub verschiebt",
+  "title": [
+    {"t": "紅葉", "r": "こうよう", "g": "Herbstlaub", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "見ごろ", "r": "みごろ", "ruby": [["見", "み"], ["ごろ", ""]], "g": "beste Zeit zum Anschauen"},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "紅葉", "r": "こうよう", "g": "Herbstlaub", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "風景", "r": "ふうけい", "g": "Landschaft, Anblick", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "色づく", "r": "いろづく", "ruby": [["色", "いろ"], ["づく", ""]], "g": "sich färben"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝晩", "r": "あさばん", "g": "morgens und abends"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気温", "r": "きおん", "g": "Temperatur", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一定", "r": "いってい", "g": "festgelegt", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水準", "r": "すいじゅん", "g": "Niveau", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "下がる", "r": "さがる", "ruby": [["下", "さ"], ["がる", ""]], "g": "sinken", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Damit sich die Blätter färben, müssen angeblich die Temperaturen morgens und abends unter ein bestimmtes Niveau sinken."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "続く", "r": "つづく", "ruby": [["続", "つづ"], ["く", ""]], "g": "anhalten", "j": 4},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "見ごろ", "r": "みごろ", "ruby": [["見", "み"], ["ごろ", ""]], "g": "beste Zeit zum Anschauen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "遅く", "r": "おそく", "ruby": [["遅", "おそ"], ["く", ""]], "b": "遅い", "g": "spät", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "傾向", "r": "けいこう", "g": "Tendenz", "j": 3, "gr": "g1"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb tritt die beste Zeit in Jahren mit lange anhaltender Wärme tendenziell später ein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "観光地", "r": "かんこうち", "g": "Touristenort"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日程", "r": "にってい", "g": "Zeitplan", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合わせて", "r": "あわせて", "ruby": [["合", "あ"], ["わせて", ""]], "b": "合わせる", "g": "(に合わせて = entsprechend)", "j": 3},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開いた", "r": "ひらいた", "ruby": [["開", "ひら"], ["いた", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "木の葉", "r": "このは", "ruby": [["木", "こ"], ["の", ""], ["葉", "は"]], "g": "Blätter"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "緑", "r": "みどり", "g": "Grün", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "例", "r": "れい", "g": "Fall, Beispiel", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es gibt Touristenorte, die ihr Fest nach dem bisherigen Termin abhielten, während die Blätter noch grün waren."
+    },
+    {
+      "tokens": [
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一時期", "r": "いちじき", "g": "eine bestimmte Zeit"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "色づき", "r": "いろづき", "ruby": [["色", "いろ"], ["づき", ""]], "g": "Färbung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "遅れ", "r": "おくれ", "ruby": [["遅", "おく"], ["れ", ""]], "g": "Verspätung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "商売", "r": "しょうばい", "g": "Geschäft", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "ひびく", "g": "sich auswirken", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil sich Hotelbuchungen auf kurze Zeit ballen, trifft eine verspätete Färbung auch das örtliche Geschäft stark."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長めに", "r": "ながめに", "ruby": [["長", "なが"], ["めに", ""]], "b": "長め", "g": "eher lang"},
+        {"t": "設定", "r": "せってい", "g": "Festlegung", "j": 1},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "現地", "r": "げんち", "g": "vor Ort", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "発信", "r": "はっしん", "g": "Mitteilen"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "始まっている", "r": "はじまっている", "ruby": [["始", "はじ"], ["まっている", ""]], "b": "始まる", "g": "beginnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb hat man begonnen, die Festzeit länger anzusetzen oder täglich Fotos vom Stand vor Ort zu veröffentlichen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "移り変わり", "r": "うつりかわり", "ruby": [["移", "うつ"], ["り", ""], ["変", "か"], ["わり", ""]], "g": "Wechsel"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "人間", "r": "にんげん", "g": "Mensch", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "スケジュール", "g": "Zeitplan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "進まない", "r": "すすまない", "ruby": [["進", "すす"], ["まない", ""]], "b": "進む", "g": "vorangehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Wandel der Natur richtet sich nicht nach menschlichen Terminplänen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "当たり前", "r": "あたりまえ", "ruby": [["当", "あ"], ["たり", ""], ["前", "まえ"]], "g": "selbstverständlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "事実", "r": "じじつ", "g": "Tatsache", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "忘れ", "r": "わすれ", "ruby": [["忘", "わす"], ["れ", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "、"},
+        {"t": "決まった", "r": "きまった", "ruby": [["決", "き"], ["まった", ""]], "b": "決まる", "g": "festgelegt", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "最高", "r": "さいこう", "g": "beste", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求めれば", "r": "もとめれば", "ruby": [["求", "もと"], ["めれば", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "、"},
+        {"t": "がっかり", "g": "enttäuscht", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Vergisst man diese Selbstverständlichkeit und verlangt an einem festen Tag die schönste Aussicht, wird man wohl enttäuscht."
+    },
+    {
+      "tokens": [
+        {"t": "色づき", "r": "いろづき", "ruby": [["色", "いろ"], ["づき", ""]], "b": "色づく", "g": "Färbung"},
+        {"t": "始め", "r": "はじめ", "ruby": [["始", "はじ"], ["め", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "散った", "r": "ちった", "ruby": [["散", "ち"], ["った", ""]], "b": "散る", "g": "abfallen", "j": 3},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "重なる", "r": "かさなる", "ruby": [["重", "かさ"], ["なる", ""]], "g": "sich häufen", "j": 3},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "それぞれ", "g": "jeweilig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "美しさ", "r": "うつくしさ", "ruby": [["美", "うつく"], ["しさ", ""]], "g": "Schönheit"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch die gerade beginnende Färbung und der Boden mit übereinanderliegenden Blättern haben ihre eigene Schönheit."
+    },
+    {
+      "tokens": [
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "楽しみ方", "r": "たのしみかた", "ruby": [["楽", "たの"], ["しみ", ""], ["方", "かた"]], "g": "Art zu genießen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "広げる", "r": "ひろげる", "ruby": [["広", "ひろ"], ["げる", ""]], "g": "ausbreiten", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "付き合う", "r": "つきあう", "ruby": [["付", "つ"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "umgehen mit", "j": 3},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist es nicht auch eine Art, mit dem Wandel umzugehen, wenn Besucher ihre Weisen des Genießens erweitern?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜傾向がある",
+      "j": 3,
+      "de": "„es gibt die Tendenz“.",
+      "ex": "{若|わか}い{人|ひと}は{朝食|ちょうしょく}を{抜|ぬ}く{傾向|けいこう}がある。",
+      "exDe": "Junge Leute lassen eher das Frühstück aus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ものの",
+      "j": 2,
+      "de": "„zwar …, aber“.",
+      "ex": "{急|いそ}いだものの、{間|ま}に{合|あ}わなかった。",
+      "exDe": "Ich habe mich zwar beeilt, kam aber zu spät."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "紅葉の見ごろが遅くなりやすいのは、どんな年か。",
+      "qDe": "In welchen Jahren verzögert sich die Färbung?",
+      "options": ["雨の日がほとんどなく、空気がかわく年。", "観光客が多く、道がひどくこみ合う年。", "気温の高い日が長くて、冷え込みが遅れる年。", "朝晩が急に寒くなって、{霜|しも}が早くおりる年。"],
+      "answer": 2,
+      "explain": "Satz 3: bei lang anhaltender Wärme.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Von Trockenheit ist keine Rede.",
+          "ja": "雨の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Besucherzahlen ändern die Natur nicht.",
+          "ja": "観光客の数は関係ありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt lange Wärme und spätes Abkühlen.",
+          "ja": "{暖|あたた}かい日が長く続くからです。",
+          "stellen": [[2, "暖かい日が長く続く年"]]
+        },
+        {
+          "de": "Das würde die Färbung eher beschleunigen.",
+          "ja": "寒くなると色づきます。",
+          "stellen": [[1, "気温が一定の水準まで下がる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "色づきの遅れが地域の商売に{影響|えいきょう}するのは、なぜか。",
+      "qDe": "Warum trifft die Verspätung das Geschäft?",
+      "options": ["泊まる人の予約が、特定の時期にかたまっているから。", "落ち葉の掃除に、多くの費用がかかるようになるから。", "祭りを開くことが、法律で一日に限られているから。", "写真を発信する店が、ほとんどないから。"],
+      "answer": 0,
+      "explain": "Satz 5: Die Buchungen konzentrieren sich auf eine Zeit.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt gebündelte Buchungen.",
+          "ja": "予約が一つの時期に集まるからです。",
+          "stellen": [[4, "予約が一時期に集中する"]]
+        },
+        {
+          "de": "Reinigungskosten werden nicht erwähnt.",
+          "ja": "掃除の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine gesetzliche Beschränkung gibt es nicht.",
+          "ja": "法律の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fotos posten ist gerade eine Gegenmaßnahme.",
+          "ja": "写真の発信は工夫の一つです。",
+          "stellen": [[5, "写真で発信"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その当たり前の事実」とは、何か。",
+      "qDe": "Welche Selbstverständlichkeit ist gemeint?",
+      "options": ["祭りの期間は、長いほど客が増えるということ。", "色づいた葉は、すぐに散ってしまうということ。", "観光地の宿は、秋に最もこみ合うということ。", "自然は、人が立てた計画に合わせてくれないこと。"],
+      "answer": 3,
+      "explain": "Satz 7: Die Natur richtet sich nicht nach Terminplänen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das wird nicht als Tatsache genannt.",
+          "ja": "祭りの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom schnellen Fallen ist nicht die Rede.",
+          "ja": "散る早さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht im vorangehenden Satz.",
+          "ja": "宿の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Die Natur folgt keinem Kalender des Menschen.",
+          "ja": "自然は予定の通りに進まないことです。",
+          "stellen": [[6, "スケジュールの通りには進まない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["紅葉の祭りは、毎年同じ日に開くことを守るべきだ。", "{盛|も}りの時期以外のよさも味わえば、変化に{対応|たいおう}できる。", "葉の色が最高でない時は、旅行を取りやめるのがよい。", "地域の商売のためには、自然を人の力で{調整|ちょうせい}すべきだ。"],
+      "answer": 1,
+      "explain": "Sätze 9 und 10: auch andere Stadien genießen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Starre Termine werden hinterfragt.",
+          "ja": "期間を長くする工夫があります。",
+          "stellen": [[5, "期間を長めに設定"]]
+        },
+        {
+          "de": "Das umschreibt: die Genussmöglichkeiten erweitern.",
+          "ja": "いろいろな美しさを楽しむことです。",
+          "stellen": [[9, "楽しみ方を広げる"]]
+        },
+        {
+          "de": "Der Text rät zu Offenheit, nicht zum Absagen.",
+          "ja": "旅をやめろとは言っていません。",
+          "stellen": [[8, "それぞれの美しさ"]]
+        },
+        {
+          "de": "Eingriffe in die Natur kommen nicht vor.",
+          "ja": "自然を変える話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

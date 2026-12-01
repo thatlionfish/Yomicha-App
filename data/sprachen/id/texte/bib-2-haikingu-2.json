@@ -1,0 +1,120 @@
+{
+ "titel": "Ajakan mendaki",
+ "woerter": {
+  "Wandern": "mendaki",
+  "(Zugehörigkeit)": "(dari)",
+  "Einladung": "ajakan",
+  "Anna (Name)": "Anna (nama)",
+  "an": "untuk",
+  "nächstes Mal": "lain kali",
+  "Sonntag": "hari Minggu",
+  "(Thema)": "(topik)",
+  "freie Zeit haben": "senggang",
+  "ist": "adalah",
+  "oder": "atau",
+  "Firma": "perusahaan",
+  "Mensch, Person": "orang",
+  "und": "dan",
+  "Grün": "hijau",
+  "Berg": "gunung",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "gehen, fahren": "pergi",
+  "Sache; das, was …": "hal",
+  "werden": "menjadi",
+  "(といっても = auch wenn man sagt)": "(といっても = walaupun disebut)",
+  "auch": "juga",
+  "hoch": "tinggi",
+  "weil": "karena",
+  "zum ersten Mal": "pertama kali",
+  "auch, selbst": "juga",
+  "kein Problem": "tidak apa-apa",
+  "Morgen": "pagi",
+  "halb neun": "pukul setengah sembilan",
+  "Bahnhof": "stasiun",
+  "Nordausgang": "pintu utara",
+  "sich versammeln": "berkumpul",
+  "Lunchbox (mitgebrachtes Essen)": "bekal makan",
+  "Getränk": "minuman",
+  "(Objekt)": "(objek)",
+  "halten; 持ってくる = mitbringen": "membawa",
+  "kommen": "datang",
+  "bitte": "tolong",
+  "Regen": "hujan",
+  "(Subjekt)": "(subjek)",
+  "fallen": "turun",
+  "Absage": "pembatalan",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "sieben Uhr": "jam tujuh",
+  "bis": "sampai",
+  "E-Mail": "email",
+  "benachrichtigen": "memberi tahu",
+  "hingehen können": "bisa pergi",
+  "wie": "seperti",
+  "Donnerstag": "hari Kamis",
+  "Antwort": "balasan",
+  "Mai (Name)": "Mai (nama)",
+  "als (Vergleich)": "daripada"
+ },
+ "fragen": [
+  {
+   "frage": "Untuk apa surel ini?",
+   "erklaerung": "Kalimat 3: ajakan mendaki.",
+   "gruende": [
+    "Bukan soal jam kerja.",
+    "Bawa bekal sendiri.",
+    "Benar: ajakan mendaki.",
+    "Tidak pindahan."
+   ]
+  },
+  {
+   "frage": "Bagaimana jika hujan?",
+   "erklaerung": "Kalimat 7: dibatalkan.",
+   "gruende": [
+    "Tidak ada gunung lain.",
+    "Benar: dibatalkan.",
+    "Batal, bukan diundur.",
+    "Tidak ada mobil."
+   ]
+  },
+  {
+   "frage": "Apa yang harus dilakukan Anna?",
+   "erklaerung": "Kalimat 8: membalas sebelum Kamis.",
+   "gruende": [
+    "Tidak bayar.",
+    "Jam tujuh waktu pemberitahuan.",
+    "Sabtu tidak disebut.",
+    "Benar: membalas sebelum Kamis."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 北口?",
+   "erklaerung": "北口 dibaca きたぐち.",
+   "gruende": [
+    "Benar: 北口 dibaca きたぐち.",
+    "にしぐち ditulis 西口.",
+    "ひがしぐち ditulis 東口.",
+    "みなみぐち ditulis 南口."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja + ことになる: sudah diputuskan bahwa …",
+   "beispiel": "Sudah diputuskan saya pindah bulan depan."
+  },
+  "g2": {
+   "bedeutung": "… といっても: walaupun disebut …",
+   "beispiel": "Disebut memasak, tetapi hanya salad."
+  },
+  "g3": {
+   "bedeutung": "Klausa + かどうか: apakah … atau tidak",
+   "beispiel": "Saya belum tahu apakah akan pergi."
+  }
+ },
+ "saetze": {
+  "2": "Saya jadi akan pergi mendaki ke Gunung Midori bersama orang-orang kantor.",
+  "4": "Kita berkumpul di pintu utara stasiun pukul 8.30 pagi.",
+  "6": "Kalau hujan, acaranya batal, dan saya akan memberi tahu lewat email paling lambat jam tujuh.",
+  "7": "Tolong balas paling lambat Kamis apakah kamu bisa ikut."
+ }
+}

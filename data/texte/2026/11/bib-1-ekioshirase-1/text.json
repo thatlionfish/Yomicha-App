@@ -1,0 +1,262 @@
+{
+  "id": "bib-1-ekioshirase-1",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 1,
+  "titleDe": "Aushang: Bauarbeiten am Bahnhof",
+  "title": [
+    {"t": "えき", "g": "Bahnhof", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "こうじ", "g": "Bauarbeiten", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "おしらせ", "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "おきゃくさま", "g": "werte Fahrgäste"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "一日", "r": "ついたち", "say": "ついたち", "g": "der Erste", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "von, aus, ab; weil", "gr": "g1"},
+        {"t": "十日", "r": "とおか", "g": "der Zehnte", "j": 5, "gr": "g1"},
+        {"t": "まで", "g": "bis", "gr": "g1"},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Vom 1. bis zum 10. Dezember finden Bauarbeiten am Bahnhof statt."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "間", "r": "あいだ", "say": "あいだ", "g": "Zeitraum; その間 = währenddessen", "j": 4},
+        {"t": "、"},
+        {"t": "北", "r": "きた", "g": "Norden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出口", "r": "でぐち", "g": "Ausgang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "使えません", "r": "つかえません", "ruby": [["使", "つか"], ["えません", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In dieser Zeit kann der Nordausgang nicht benutzt werden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "南", "r": "みなみ", "g": "Süden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出口", "r": "でぐち", "g": "Ausgang", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte benutzen Sie den Südausgang."
+    },
+    {
+      "tokens": [
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g2"},
+        {"t": "おなじ", "g": "gleich", "j": 5, "gr": "g2"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4, "gr": "g2"},
+        {"t": "使えます", "r": "つかえます", "ruby": [["使", "つか"], ["えます", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Aufzug kann wie gewohnt benutzt werden."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "九時", "r": "くじ", "say": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ごめいわく", "g": "Unannehmlichkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "よろしく", "g": "(Grußformel)", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜から〜まで",
+      "j": 5,
+      "de": "A から B まで: von A bis B.",
+      "ex": "{九時|くじ}から{五時|ごじ}まで{働|はたら}きます。",
+      "exDe": "Ich arbeite von neun bis fünf."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ように",
+      "j": 4,
+      "de": "おなじように: genauso wie.",
+      "ex": "{昨日|きのう}と{同|おな}じように{寝|ね}ました。",
+      "exDe": "Ich schlief wie gestern."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "こうじはいつまでですか。",
+      "qDe": "Bis wann wird gebaut?",
+      "options": ["十二月一日", "十一月十日", "十二月十日", "一月十日"],
+      "answer": 2,
+      "explain": "Satz 2: bis zum 10. Dezember.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "„十二月一日“ steht nicht im Text.",
+          "ja": "「十二月一日」とは書いていません。",
+          "stellen": [[1, "十日まで"]]
+        },
+        {
+          "de": "„十一月十日“ steht nicht im Text.",
+          "ja": "「十一月十日」とは書いていません。",
+          "stellen": [[1, "十日まで"]]
+        },
+        {
+          "de": "Satz 2: bis zum 10.",
+          "ja": "十日までです。",
+          "stellen": [[1, "十日まで"]]
+        },
+        {
+          "de": "„一月十日“ steht nicht im Text.",
+          "ja": "「一月十日」とは書いていません。",
+          "stellen": [[1, "十日まで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "こうじの間、どの{出口|でぐち}を{使|つか}いますか。",
+      "qDe": "Welchen Ausgang nimmt man?",
+      "options": ["南がわの{出口|でぐち}", "北の{出口|でぐち}", "東の{出口|でぐち}", "どの{出口|でぐち}も{使|つか}えない"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: den Südausgang.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Satz 4: 南の出口を使ってください.",
+          "ja": "南の{出口|でぐち}を{使|つか}います。",
+          "stellen": [[3, "南の出口を使ってください"]]
+        },
+        {
+          "de": "Der ist gesperrt.",
+          "ja": "北は{使|つか}えません。",
+          "stellen": [[2, "北の出口は使えません"]]
+        },
+        {
+          "de": "Ein Ostausgang kommt nicht vor.",
+          "ja": "東はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Südausgang geht.",
+          "ja": "南は{使|つか}えます。",
+          "stellen": [[3, "南の出口"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "エレベーターはこうじの間、どうなりますか。",
+      "qDe": "Was ist mit dem Aufzug?",
+      "options": ["{使|つか}えなくなります", "ふだんのとおり{使|つか}えます", "午後だけ{使|つか}えます", "お金がかかります"],
+      "answer": 1,
+      "explain": "Satz 5: wie immer nutzbar.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Er bleibt in Betrieb.",
+          "ja": "{使|つか}えます。",
+          "stellen": [[4, "使えます"]]
+        },
+        {
+          "de": "Umschreibt いつもとおなじように使えます.",
+          "ja": "いつもとおなじです。",
+          "stellen": [[4, "いつもとおなじように使えます"]]
+        },
+        {
+          "de": "Eine Einschränkung gibt es nicht.",
+          "ja": "午後だけではありません。",
+          "stellen": [[4, "いつもとおなじ"]]
+        },
+        {
+          "de": "Gebühren kommen nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{使|つか}えません」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „使えません“?",
+      "options": ["{使|つか}いたくありません", "{使|つか}ってもいいです", "{使|つか}っています", "{使|つか}うことができません"],
+      "answer": 3,
+      "explain": "Potential verneint: nicht benutzbar.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das wäre „nicht wollen“.",
+          "ja": "ほしくない意味ではありません。",
+          "stellen": [[2, "使えません"]]
+        },
+        {
+          "de": "Das wäre eine Erlaubnis.",
+          "ja": "はんたいです。",
+          "stellen": [[2, "使えません"]]
+        },
+        {
+          "de": "Das wäre „benutzt gerade“.",
+          "ja": "今使う意味ではありません。",
+          "stellen": [[2, "使えません"]]
+        },
+        {
+          "de": "Kann nicht benutzt werden.",
+          "ja": "できない、という意味です。",
+          "stellen": [[2, "使えません"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

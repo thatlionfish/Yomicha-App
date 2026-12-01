@@ -1,0 +1,349 @@
+{
+  "id": "bib-3-nikki-3",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Ein Tagebuch in drei Zeilen",
+  "title": [
+    {"t": "三行", "r": "さんぎょう", "g": "drei", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日記", "r": "にっき", "g": "Tagebuch", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日記", "r": "にっき", "g": "Tagebuch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書こう", "r": "かこう", "ruby": [["書", "か"], ["こう", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "三日", "r": "みっか", "g": "der 3.", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "やめて", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "毎晩", "r": "まいばん", "g": "jeden Abend", "j": 5},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うめよう", "b": "うめる", "g": "füllen", "j": 3, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つらく", "b": "つらい", "g": "mühsam", "j": 3},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Versucht man, jeden Abend eine Heftseite zu füllen, werden die Tage ohne Stoff zur Qual."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "三行", "r": "さんぎょう", "g": "drei", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb beschloss ich, es mit nur drei Zeilen pro Tag zu versuchen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "、"},
+        {"t": "うれしかった", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "、"},
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "やりたい", "b": "やる", "g": "tun wollen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "それぞれ", "g": "jeweilig", "j": 3},
+        {"t": "一行", "r": "いちぎょう", "g": "eins"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Je eine Zeile fasst zusammen, was ich getan habe, worüber ich mich gefreut habe und was ich morgen tun möchte."
+    },
+    {
+      "tokens": [
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten"},
+        {"t": "も", "g": "auch"},
+        {"t": "かからない", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "つかれて", "b": "つく", "g": "müde sein", "j": 5},
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "続けられる", "r": "つづけられる", "ruby": [["続", "つづ"], ["けられる", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es dauert keine fünf Minuten, sodass ich es selbst dann schaffe, wenn ich müde ins Bett gehe."
+    },
+    {
+      "tokens": [
+        {"t": "半年", "r": "はんとし", "g": "ein halbes Jahr"},
+        {"t": "分", "r": "ぶん", "g": "Ausmaß", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読み返す", "r": "よみかえす", "ruby": [["読", "よ"], ["み", ""], ["返", "かえ"], ["す", ""]], "g": "noch einmal lesen"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "忘れていた", "r": "わすれていた", "ruby": [["忘", "わす"], ["れていた", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "喜び", "r": "よろこび", "ruby": [["喜", "よろこ"], ["び", ""]], "g": "Freude", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "見つかった", "r": "みつかった", "ruby": [["見", "み"], ["つかった", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Beim Nachlesen eines halben Jahres fand ich viele kleine Freuden, die ich vergessen hatte."
+    },
+    {
+      "tokens": [
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続けたいなら", "r": "つづけたいなら", "ruby": [["続", "つづ"], ["けたいなら", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "計画", "r": "けいかく", "g": "Plan", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立てない", "r": "たてない", "ruby": [["立", "た"], ["てない", ""]], "b": "立てる", "g": "aufrecht hinstellen", "j": 4},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn man etwas durchhalten will, sollte man meiner Meinung nach am Anfang keinen großen Plan machen."
+    },
+    {
+      "tokens": [
+        {"t": "やさし", "b": "やさしい", "g": "einfach", "j": 5},
+        {"t": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "くらい", "g": "ungefähr, wenigstens", "gr": "g3"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g3"},
+        {"t": "、", "gr": "g3"},
+        {"t": "ちょうど", "g": "genau", "j": 5, "gr": "g3"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g3"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Vielleicht ist es gerade richtig, wenn es fast zu leicht ist."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようとする",
+      "j": 3,
+      "de": "„versuchen zu …“.",
+      "ex": "{全部|ぜんぶ}{覚|おぼ}えようとすると、つかれる。",
+      "exDe": "Wenn man alles auswendig lernen will, wird man müde."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことにする",
+      "j": 3,
+      "de": "„beschließen zu …“.",
+      "ex": "{今日|きょう}は{早|はや}く{帰|かえ}ることにした。",
+      "exDe": "Ich habe beschlossen, heute früh zu gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜くらいがちょうどいい",
+      "j": 3,
+      "de": "„… ist gerade richtig“.",
+      "ex": "{少|すこ}し{寒|さむ}いくらいがちょうどいい。",
+      "exDe": "Etwas kühl ist gerade richtig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が以前、日記を続けるのが苦しくなったのは、どんなときか。",
+      "qDe": "Wann wurde das Tagebuch früher zur Last?",
+      "options": ["書く内容がないのに、紙面を全部使おうとしたとき。", "仕事が忙しくて、ノートを買いに行けないとき。", "昔の日記を読み返して、はずかしくなったとき。", "家族に日記を見られてしまったとき。"],
+      "answer": 0,
+      "explain": "Satz 3: wenn es nichts zu schreiben gab, aber eine Seite voll werden sollte.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt die volle Seite ohne Stoff.",
+          "ja": "書くことがない日に一ページ書こうとしたときです。",
+          "stellen": [[2, "書くことがない日"]]
+        },
+        {
+          "de": "Das Heft war vorhanden.",
+          "ja": "ノートの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Nachlesen bringt Freude.",
+          "ja": "読み返すのは楽しいことでした。",
+          "stellen": [[6, "読み返すと"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "家族の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "新しい書き方では、何を書くか。",
+      "qDe": "Was schreibt man bei der neuen Methode?",
+      "options": ["天気と、食べた物と、使ったお金。", "一日の行動と、よかったことと、次の日の{希望|きぼう}。", "失敗したことと、その理由と、直し方。", "読んだ本と、会った人と、見たテレビ。"],
+      "answer": 1,
+      "explain": "Satz 5: Getanes, Erfreuliches, Vorhaben.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Davon ist keine Rede.",
+          "ja": "天気やお金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die drei Zeilen.",
+          "ja": "したこと、うれしかったこと、やりたいことです。",
+          "stellen": [[4, "明日やりたいこと"]]
+        },
+        {
+          "de": "Fehler stehen nicht im Mittelpunkt.",
+          "ja": "失敗を書くとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht im Text.",
+          "ja": "そのような内容ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "三行の日記が続けやすいのは、なぜか。",
+      "qDe": "Warum lässt sich das Drei-Zeilen-Tagebuch durchhalten?",
+      "options": ["書かない日があっても、よいことになっているから。", "半年たつと、ほうびがもらえるから。", "{短|みじか}い時間で書き終わるので、{負担|ふたん}が小さいから。", "ほかの人と見せ合うことができるから。"],
+      "answer": 2,
+      "explain": "Satz 6: Es dauert keine fünf Minuten.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ausnahmetage werden nicht erwähnt.",
+          "ja": "休む日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Belohnung gibt es nicht.",
+          "ja": "ほうびの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „keine fünf Minuten“.",
+          "ja": "すぐ書けて楽だからです。",
+          "stellen": [[5, "五分もかからない"]]
+        },
+        {
+          "de": "Austausch kommt nicht vor.",
+          "ja": "人に見せる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Ansicht?",
+      "options": ["日記を続けるには、高い{目標|もくひょう}を決める必要がある。", "日記は、毎晩一ページ書かなければ意味がない。", "一度やめたことは、もう始めないほうがよい。", "長く続けるには、{無理|むり}のない小さな形で始めるのがよい。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: klein anfangen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Satz 8 sagt das Gegenteil.",
+          "ja": "大きな計画は立てないほうがいいです。",
+          "stellen": [[7, "立てないほうがよい"]]
+        },
+        {
+          "de": "Genau das führte zum Aufgeben.",
+          "ja": "一ページはつらくなります。",
+          "stellen": [[2, "一枚をうめようとすると"]]
+        },
+        {
+          "de": "Der Verfasser hat neu angefangen.",
+          "ja": "{筆者|ひっしゃ}はもう一度始めました。",
+          "stellen": [[3, "ことにしてみた"]]
+        },
+        {
+          "de": "Das umschreibt „keine großen Ziele, lieber ganz einfach“.",
+          "ja": "{簡単|かんたん}なことから始めるのがいいという考えです。",
+          "stellen": [[7, "大きな計画を立てないほうがよい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

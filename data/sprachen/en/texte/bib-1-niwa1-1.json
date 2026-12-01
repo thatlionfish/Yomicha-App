@@ -1,0 +1,101 @@
+{
+ "titel": "Flowers in the garden",
+ "woerter": {
+  "Garten": "garden",
+  "(Zugehörigkeit)": "(of)",
+  "Blume": "flower",
+  "Zuhause": "home",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "klein": "small",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "Frühling": "spring",
+  "werden": "to become",
+  "und": "and",
+  "weiß": "white",
+  "(Partikel: und)": "(particle: and)",
+  "rot": "red",
+  "blühen": "to bloom",
+  "(meine) Mutter": "(my) mother",
+  "jeden Morgen": "every morning",
+  "Wasser": "water",
+  "(Objekt)": "(object)",
+  "(やってくる = kommen)": "(やってくる = to arrive)",
+  "ich": "I",
+  "auch": "also",
+  "manchmal": "sometimes",
+  "helfen": "to help",
+  "gestern": "yesterday",
+  "sauber, schön": "clean",
+  "Tulpe": "tulip",
+  "Foto": "photo",
+  "(しゃしんをとる = fotografieren)": "(しゃしんをとる = to take a photo)",
+  "Großvater": "grandfather",
+  "E-Mail": "email",
+  "machen": "to make",
+  "sehr": "very",
+  "sich freuen": "to be glad",
+  "Lieblings-": "favourite",
+  "Platz, Ort": "place",
+  "ist": "is"
+ },
+ "fragen": [
+  {
+   "frage": "Who waters every morning?",
+   "erklaerung": "Sentence 3: the mother.",
+   "gruende": [
+    "Grandpa received the email.",
+    "No father.",
+    "Correct: the mother.",
+    "No friends."
+   ]
+  },
+  {
+   "frage": "What bloomed yesterday?",
+   "erklaerung": "Sentence 5: a tulip.",
+   "gruende": [
+    "Correct: a tulip.",
+    "Not cherry blossoms.",
+    "Not sunflowers.",
+    "Not roses."
+   ]
+  },
+  {
+   "frage": "What was sent to Grandpa?",
+   "erklaerung": "Sentence 6: a photo by email.",
+   "gruende": [
+    "No flowers were taken over.",
+    "Correct: a photo by email.",
+    "No phone call.",
+    "No help was requested."
+   ]
+  },
+  {
+   "frage": "How is 白い read?",
+   "erklaerung": "白い is read しろい.",
+   "gruende": [
+    "あかい is written 赤い.",
+    "あおい is written 青い.",
+    "Correct: 白い is read しろい.",
+    "くろい is written 黒い."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + になると: when it becomes …",
+   "beispiel": "When summer comes, I go to the sea."
+  },
+  "g2": {
+   "bedeutung": "A や B: A and B (among others)",
+   "beispiel": "There are books, pens and so on on the desk."
+  }
+ },
+ "saetze": {
+  "1": "In spring, white and red flowers bloom.",
+  "2": "My mother waters them every morning.",
+  "4": "Yesterday a beautiful tulip bloomed.",
+  "5": "I took a photo and emailed it to my grandfather."
+ }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "bib-0-hanaya-0",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Im Blumenladen",
+  "title": [
+    {"t": "はな", "g": "Blume", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "みせ", "b": "みせる", "g": "Laden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まえ", "g": "vor", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "はな", "g": "Blume", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Vor dem Bahnhof gibt es ein Blumengeschäft."
+    },
+    {
+      "tokens": [
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "バラ", "g": "Rose"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "しろい", "g": "weiß", "j": 5},
+        {"t": "ユリ", "g": "Lilie"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es gibt rote Rosen und weiße Lilien."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "バラ", "g": "Rose"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe Rosen gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あかるく", "b": "あかるい", "g": "hell", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はなやはどこにありますか。",
+      "qDe": "Wo ist der Blumenladen?",
+      "options": ["がっこうのなか", "こうえんのよこ", "うちのうしろ", "えきのまえ"],
+      "answer": 3,
+      "explain": "Satz 1: vor dem Bahnhof.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "がっこうではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Park kommt nicht vor.",
+          "ja": "こうえんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Hinter dem Haus steht nichts davon.",
+          "ja": "うちのうしろではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Er liegt vor dem Bahnhof.",
+          "ja": "えきのまえです。",
+          "stellen": [[0, "えきのまえ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "なにをかいましたか。",
+      "qDe": "Was wurde gekauft?",
+      "options": ["バラ", "ユリ", "さくら", "ひまわり"],
+      "answer": 0,
+      "explain": "Satz 3: Rosen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: Gekauft wurden Rosen.",
+          "ja": "バラをかいました。",
+          "stellen": [[2, "バラをかいました"]]
+        },
+        {
+          "de": "Lilien gibt es, gekauft wurden sie nicht.",
+          "ja": "ユリはかっていません。",
+          "stellen": [[1, "ユリ"]]
+        },
+        {
+          "de": "Kirschblüten kommen nicht vor.",
+          "ja": "さくらはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Sonnenblumen kommen nicht vor.",
+          "ja": "ひまわりはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

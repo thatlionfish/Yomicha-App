@@ -1,0 +1,155 @@
+{
+ "titel": "The colours of a lunchbox",
+ "woerter": {
+  "Lunchbox": "lunchbox",
+  "(Zugehörigkeit)": "(of)",
+  "Farbe": "colour",
+  "Essen, Gericht": "cooking, dish",
+  "(Subjekt)": "(subject)",
+  "gut (darin)": "good at",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "nicht; es gibt nicht": "not; there is not",
+  "ich": "I",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "にとって = für": "にとって = for",
+  "jeden Morgen": "every morning",
+  "Zubereitung": "making",
+  "groß": "big",
+  "Arbeit": "work",
+  "Nährstoffe": "nutrition",
+  "Sache; das, was …": "thing; the act of …",
+  "(Objekt)": "(object)",
+  "überlegen": "to think",
+  "und": "and",
+  "tun, machen": "to do",
+  "auch": "also",
+  "was": "what",
+  "welcher": "which",
+  "ungefähr": "about",
+  "hineintun": "to put in",
+  "gut": "good",
+  "oder": "or",
+  "verstehen; wissen": "to understand",
+  "weil": "because",
+  "es gibt, sein": "there is, to be",
+  "so ein, solch": "such",
+  "Zeit, wenn": "time, when",
+  "(meine) Mutter": "(my) mother",
+  "aus": "from",
+  "ansehen": "to look at",
+  "(Aufforderung)": "(command)",
+  "sagen": "to say",
+  "Rot": "red",
+  "Gelb": "yellow",
+  "und dann": "and then",
+  "Brokkoli": "broccoli",
+  "und so weiter": "and so on",
+  "kräftig (Farbe)": "deep (colour)",
+  "Gemüse": "vegetables",
+  "weiß": "white",
+  "Reis": "rice",
+  "braun": "brown",
+  "Fleisch": "meat",
+  "dieser": "this",
+  "drei": "three",
+  "hinzufügen": "to add",
+  "nur": "only",
+  "tatsächlich": "actually",
+  "(やってくる = kommen)": "(やってくる = to arrive)",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Tomate": "tomato",
+  "Ei": "egg",
+  "blau": "blue",
+  "Bereitstellung": "preparation",
+  "werden": "to become",
+  "essen": "to eat",
+  "Sache, Ding": "thing",
+  "Art": "manner",
+  "von selbst": "naturally",
+  "zunehmen": "to increase",
+  "genau, fein": "detailed",
+  "Berechnung": "calculation",
+  "Deckel": "lid",
+  "öffnen": "to open",
+  "(時には = manchmal)": "(時には = sometimes)",
+  "Aussehen": "appearance",
+  "genügen": "to be enough",
+  "bemerken können": "to be able to notice",
+  "selbstverständlich": "of course",
+  "alles": "all of it",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "jedoch": "however",
+  "jeden Tag": "every day",
+  "weitermachen": "to continue",
+  "dies": "this",
+  "einfach": "simple",
+  "Richtwert": "rough guide",
+  "genau": "exact",
+  "empfinden": "to feel",
+  "reichen": "to be enough"
+ },
+ "fragen": [
+  {
+   "frage": "What did the writer struggle with?",
+   "erklaerung": "Sentence 2: what to put in and how much.",
+   "gruende": [
+    "A broken box is not mentioned.",
+    "The mother only gave advice.",
+    "Waking times are not mentioned.",
+    "It restates not knowing what and how much."
+   ]
+  },
+  {
+   "frage": "What method did the mother suggest?",
+   "erklaerung": "Sentences 3–5: watch colours and add three.",
+   "gruende": [
+    "It restates adding the colours.",
+    "Reducing rice is not mentioned.",
+    "Shop lunchboxes are not mentioned.",
+    "Variety increased."
+   ]
+  },
+  {
+   "frage": "Which advantage is given?",
+   "erklaerung": "Sentence 7: you can see at a glance what is missing.",
+   "gruende": [
+    "Time saved is not mentioned.",
+    "It restates spotting gaps by sight.",
+    "Colour does not tell everything.",
+    "Money is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 9: a simple rule of thumb suits daily life.",
+   "gruende": [
+    "They make it themselves.",
+    "They still think it good.",
+    "It restates the usefulness of a simple guide.",
+    "Detailed calculation isn't needed."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "にとって: for.",
+   "beispiel": "It is an important book to me."
+  },
+  "g2": {
+   "bedeutung": "わけではない: not necessarily.",
+   "beispiel": "I don't go every day."
+  }
+ },
+ "saetze": {
+  "0": "For someone like me who isn't good at cooking, making a boxed lunch every morning was a big job.",
+  "1": "Even when I tried to think about nutrition, I didn't know what to put in or how much.",
+  "2": "Then my mother told me, \"Look at the colors.\"",
+  "3": "Put in red, yellow, and deep-colored vegetables like broccoli.",
+  "4": "Just adding these three to the white rice and brown meat is enough, she said.",
+  "5": "When I actually tried it, I started preparing tomatoes, eggs and green vegetables, and the variety of what I ate naturally grew.",
+  "6": "Without detailed calculations, you can spot what's missing just by how it looks when you open the lid.",
+  "7": "Of course, colors alone don't tell you everything about nutrition.",
+  "8": "But for keeping it up daily, I find such a simple guideline just right."
+ }
+}

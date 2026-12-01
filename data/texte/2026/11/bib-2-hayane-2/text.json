@@ -1,0 +1,313 @@
+{
+  "id": "bib-2-hayane-2",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "tagebuch",
+  "stufe": 2,
+  "titleDe": "Früher ins Bett",
+  "title": [
+    {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+    {"t": "ねる", "g": "schlafen gehen", "j": 5},
+    {"t": "生活", "r": "せいかつ", "g": "Leben, Alltag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "früher; vor", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht, Abend", "j": 5},
+        {"t": "おそく", "b": "おそい", "g": "spät", "j": 5},
+        {"t": "まで"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を"},
+        {"t": "見ていました", "r": "みていました", "ruby": [["見", "み"], ["ていました", ""]], "b": "見る", "g": "schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Früher habe ich bis spät in die Nacht aufs Smartphone geschaut."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "ため", "g": "Grund; そのため = deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "つらくて", "b": "つらい", "g": "schwer, mühsam", "j": 3},
+        {"t": "、"},
+        {"t": "教室", "r": "きょうしつ", "g": "Unterrichtsraum", "j": 5},
+        {"t": "でも", "g": "sogar in", "j": 5},
+        {"t": "、"},
+        {"t": "うとうと", "g": "am Einnicken"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "ねむかった", "b": "ねむい", "g": "müde, schläfrig", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Deshalb fiel mir das Aufstehen schwer, und selbst im Klassenzimmer war ich so müde, dass ich fast einnickte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "ねる", "g": "schlafen gehen", "j": 5},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "前", "r": "まえ", "g": "früher; vor", "j": 5},
+        {"t": "に"},
+        {"t": "なったら", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を"},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "に"},
+        {"t": "おく", "g": "hinlegen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことにする = beschließen", "j": 4},
+        {"t": "に"},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Seit letztem Monat lege ich eine Stunde vor dem Schlafengehen das Smartphone in die Küche."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz; 代わりに = stattdessen", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "読ん", "r": "よん", "ruby": [["読", "よ"], ["ん", ""]], "b": "読む", "g": "lesen", "j": 5, "gr": "g1"},
+        {"t": "だり", "gr": "g1"},
+        {"t": "、", "gr": "g1"},
+        {"t": "かるい", "g": "leicht", "j": 5, "gr": "g1"},
+        {"t": "ストレッチ", "g": "Dehnübungen", "gr": "g1"},
+        {"t": "を", "gr": "g1"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "たり", "gr": "g1"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Stattdessen lese ich ein Buch oder mache leichte Dehnübungen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "の"},
+        {"t": "三日", "r": "みっか", "g": "drei Tage", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことにする = beschließen", "j": 4},
+        {"t": "が"},
+        {"t": "ない", "g": "nicht (vorhanden)", "j": 5},
+        {"t": "と"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken, finden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In den ersten drei Tagen dachte ich, es gäbe nichts zu tun."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "ぐらい", "g": "etwa"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "früher; vor", "j": 5, "gr": "g2"},
+        {"t": "より", "g": "als (Vergleich)", "gr": "g2"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "ね", "gr": "g3"},
+        {"t": "られる", "gr": "g3"},
+        {"t": "ように", "b": "よう", "g": "so dass; 〜ようになる = nun können", "j": 4, "gr": "g3"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Aber nach etwa einer Woche konnte ich früher einschlafen als vorher."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "朝ご飯", "r": "あさごはん", "ruby": [["朝", "あさ"], ["ご", ""], ["飯", "はん"]], "g": "Frühstück", "j": 5},
+        {"t": "を"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "出かけています", "r": "でかけています", "ruby": [["出", "で"], ["かけています", ""]], "b": "出かける", "g": "aus dem Haus gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Jetzt frühstücke ich in Ruhe, bevor ich losgehe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たり〜たりする",
+      "j": 4,
+      "de": "た-Form + り: Beispiele aus mehreren Tätigkeiten aufzählen.",
+      "ex": "{休|やす}みの{日|ひ}は、そうじしたり{買|か}い{物|もの}したりします。",
+      "exDe": "An freien Tagen putze ich, gehe einkaufen und so weiter."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜より",
+      "j": 4,
+      "de": "A より: „als A“ im Vergleich.",
+      "ex": "きょうはきのうより{暑|あつ}いです。",
+      "exDe": "Heute ist es heißer als gestern."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようになる",
+      "j": 4,
+      "de": "Wörterbuchform (oft können) + ようになる: etwas ändert sich, man kann es nun.",
+      "ex": "{漢字|かんじ}が{少|すこ}し{読|よ}めるようになりました。",
+      "exDe": "Ich kann jetzt ein wenig Kanji lesen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "前は、どうして朝起きるのがつらかったですか。",
+      "qDe": "Warum fiel das Aufstehen früher schwer?",
+      "options": ["朝早くストレッチをしていたから", "夜おそくまで本を読んでいたから", "夜おそくまでがめんを使っていたから", "ねる前にたくさん食べていたから"],
+      "answer": 2,
+      "explain": "Sätze 1 und 2: spät noch aufs Smartphone geschaut.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Dehnen kam erst später, und zwar abends.",
+          "ja": "ストレッチは今、夜にしています。",
+          "stellen": [[3, "かるいストレッチ"]]
+        },
+        {
+          "de": "Bücher liest „ich“ erst seit der Umstellung.",
+          "ja": "本は今読んでいます。",
+          "stellen": [[3, "本を読んだり"]]
+        },
+        {
+          "de": "がめん (Bildschirm) meint hier das Smartphone.",
+          "ja": "おそくまでスマートフォンを見ていたからです。",
+          "stellen": [[0, "夜おそくまでスマートフォンを見ていました"]]
+        },
+        {
+          "de": "Vom Essen am Abend steht nichts im Text.",
+          "ja": "食べ物のことは書いてありません。",
+          "stellen": [[0, "夜おそくまで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、ねる前の一時間は何をしていますか。",
+      "qDe": "Was macht „ich“ jetzt in der Stunde vor dem Schlafen?",
+      "options": ["読書をしたり、少し体を動かしたりする", "{台所|だいどころ}でつぎの日の朝ご飯を作る", "スマートフォンで本を読む", "外へ出かけて長く走る"],
+      "answer": 0,
+      "explain": "Satz 4: lesen und leicht dehnen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "読書 umschreibt 本を読む, 体を動かす die ストレッチ.",
+          "ja": "本を読んだり、ストレッチをしたりします。",
+          "stellen": [[3, "本を読んだり、かるいストレッチをしたり"]]
+        },
+        {
+          "de": "In der Küche liegt nur das Smartphone.",
+          "ja": "{台所|だいどころ}にはスマートフォンをおきます。",
+          "stellen": [[2, "スマートフォンを台所におく"]]
+        },
+        {
+          "de": "Das Smartphone ist dann ja weggelegt.",
+          "ja": "スマートフォンは使いません。",
+          "stellen": [[2, "台所におくことにしました"]]
+        },
+        {
+          "de": "Nach draußen geht „ich“ erst morgens.",
+          "ja": "夜は走っていません。",
+          "stellen": [[6, "出かけています"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{生活|せいかつ}はどうかわりましたか。",
+      "qDe": "Was hat sich verändert?",
+      "options": ["夜の時間が長くなって、ひまになった", "朝、時間をかけて食事ができるようになった", "朝ご飯を食べなくてもよくなった", "ねる時間が前よりおそくなった"],
+      "answer": 1,
+      "explain": "Sätze 6 und 7: früher schlafen, in Ruhe frühstücken.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Langeweile war nur in den ersten Tagen.",
+          "ja": "ひまだったのは、はじめだけです。",
+          "stellen": [[4, "はじめの三日は"]]
+        },
+        {
+          "de": "時間をかけて食事ができる umschreibt 朝ご飯をゆっくり食べて.",
+          "ja": "朝ご飯をゆっくり食べています。",
+          "stellen": [[6, "朝ご飯をゆっくり食べてから"]]
+        },
+        {
+          "de": "Im Gegenteil: Gefrühstückt wird jetzt in Ruhe.",
+          "ja": "朝ご飯は食べています。",
+          "stellen": [[6, "朝ご飯を"]]
+        },
+        {
+          "de": "„Ich“ geht jetzt früher schlafen.",
+          "ja": "前より早くねています。",
+          "stellen": [[5, "前より早くねられる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ねられるようになりました」の意味はどれですか。",
+      "qDe": "Was bedeutet „ねられるようになりました“?",
+      "options": ["ねなければならなくなった", "前はできなかったが、今はねられる", "ねてもいいと言われた", "ねようと思ったことがある"],
+      "answer": 1,
+      "explain": "〜ようになる zeigt eine Veränderung: nun kann man es.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ein Müssen steckt nicht darin.",
+          "ja": "「しなければならない」ではありません。",
+          "stellen": [[5, "ようになりました"]]
+        },
+        {
+          "de": "Können + ようになる: vorher nicht, jetzt schon.",
+          "ja": "前とかわって、今はできます。",
+          "stellen": [[5, "ねられるようになりました"]]
+        },
+        {
+          "de": "Niemand erteilt hier eine Erlaubnis.",
+          "ja": "だれかに言われたのではありません。",
+          "stellen": [[5, "ねられる"]]
+        },
+        {
+          "de": "Es geht nicht um eine Absicht oder Erfahrung.",
+          "ja": "思ったことではありません。",
+          "stellen": [[5, "ようになりました"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

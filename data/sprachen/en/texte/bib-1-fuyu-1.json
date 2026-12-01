@@ -1,0 +1,105 @@
+{
+ "titel": "Winter pleasures",
+ "woerter": {
+  "Winter": "winter",
+  "(Zugehörigkeit)": "(of)",
+  "Vorfreude": "looking forward",
+  "(Thema)": "(topic)",
+  "kalt": "cold",
+  "ist": "is",
+  "(Subjekt)": "(subject)",
+  "ich": "I",
+  "mögen": "to like",
+  "Abend, Nacht": "evening, night",
+  "warm": "warm",
+  "Eintopf": "hot pot",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Familie": "family",
+  "alle": "everyone",
+  "ein": "one",
+  "sich um etwas setzen": "to gather around",
+  "freier Tag, Ferien": "day off, holiday",
+  "Tag": "day",
+  "Heiztisch (Kotatsu)": "kotatsu heated table",
+  "Buch": "book",
+  "lesen": "to read",
+  "oben, über": "above, over",
+  "immer": "always",
+  "Mandarinen": "mandarins",
+  "da sein, haben": "to have",
+  "draußen": "outside",
+  "Schnee": "snow",
+  "fallen": "to fall",
+  "Kind": "child",
+  "wie": "like",
+  "froh": "happy",
+  "werden": "to become",
+  "bald": "soon",
+  "sehen wollen": "want to see",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "kochend heiß": "piping hot"
+ },
+ "fragen": [
+  {
+   "frage": "What does the family do in the evening?",
+   "erklaerung": "Sentences 2 and 3: share a hot pot.",
+   "gruende": [
+    "It sums up both sentences.",
+    "That is not the evening routine.",
+    "Reading happens on days off.",
+    "No restaurant."
+   ]
+  },
+  {
+   "frage": "What is always on the kotatsu?",
+   "erklaerung": "Sentence 5: mandarins.",
+   "gruende": [
+    "“りんご” is not in the text.",
+    "“おかし” is not in the text.",
+    "Sentence 5: mandarins.",
+    "“おちゃ” is not in the text."
+   ]
+  },
+  {
+   "frage": "How does “I” feel when it snows?",
+   "erklaerung": "Sentence 6: happy like a child.",
+   "gruende": [
+    "The writer likes winter.",
+    "Sleepiness is not mentioned.",
+    "Not stated.",
+    "It restates being happy like a child."
+   ]
+  },
+  {
+   "frage": "What does みんなで mean?",
+   "erklaerung": "みんなで = all together.",
+   "gruende": [
+    "The opposite.",
+    "みんなで: everyone together.",
+    "That would be frequency.",
+    "That would be later."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + と: whenever …",
+   "beispiel": "When spring comes, flowers bloom."
+  },
+  "g2": {
+   "bedeutung": "Noun + みたいに: like a …",
+   "beispiel": "I'm happy like a child."
+  }
+ },
+ "saetze": {
+  "0": "Winter is cold, but I like it.",
+  "1": "In the evening we eat piping hot hotpot.",
+  "2": "The whole family gathers around one pot.",
+  "3": "On my days off, I read books at the kotatsu.",
+  "4": "There are always mandarins on top of the kotatsu.",
+  "5": "When it snows outside, I get as happy as a child."
+ }
+}

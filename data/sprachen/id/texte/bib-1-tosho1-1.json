@@ -1,0 +1,100 @@
+{
+ "titel": "Pengumuman perpustakaan sekolah",
+ "woerter": {
+  "Schule": "sekolah",
+  "(Zugehörigkeit)": "(dari)",
+  "Buch": "buku",
+  "Zimmer": "ruangan",
+  "aus": "dari",
+  "(Thema)": "(topik)",
+  "Montag": "hari Senin",
+  "Freitag": "hari Jumat",
+  "bis": "sampai",
+  "geöffnet sein": "buka",
+  "Zeit": "waktu",
+  "Vormittag": "pagi",
+  "neun Uhr": "jam sembilan",
+  "Nachmittag": "sore",
+  "fünf Uhr": "pukul lima",
+  "ist": "adalah",
+  "eine Person, allein": "satu orang",
+  "fünf": "lima",
+  "(Zählwort für Bücher)": "(satuan buku)",
+  "ausleihen": "meminjam",
+  "zwei": "dua",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = satu minggu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "zurückgeben": "mengembalikan",
+  "bitte": "tolong",
+  "Mitte, Inneres": "dalam",
+  "Saft": "jus",
+  "(Partikel: und)": "dan",
+  "Süßigkeiten": "camilan manis",
+  "nicht erlaubt": "tidak boleh",
+  "Wasser": "air",
+  "Flasche": "botol",
+  "wenn (es nur das ist)": "kalau",
+  "gut": "enak, harum",
+  "alle (Anrede)": "semuanya (sapaan)",
+  "kommen": "datang",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya"
+ },
+ "fragen": [
+  {
+   "frage": "Hari apa tutup?",
+   "erklaerung": "Kalimat 1: hanya buka Senin sampai Jumat.",
+   "gruende": [
+    "Benar: hanya buka Senin sampai Jumat.",
+    "Senin buka.",
+    "Rabu buka.",
+    "Jumat buka."
+   ]
+  },
+  {
+   "frage": "Boleh pinjam berapa buku?",
+   "erklaerung": "Kalimat 3: maksimal lima.",
+   "gruende": [
+    "Dua jumlah minggu.",
+    "Sembilan adalah jam.",
+    "Benar: maksimal lima.",
+    "Ada batas."
+   ]
+  },
+  {
+   "frage": "Apa yang boleh di dalam?",
+   "erklaerung": "Kalimat 6: air botol boleh.",
+   "gruende": [
+    "Jus tidak boleh.",
+    "Benar: air botol boleh.",
+    "Camilan tidak boleh.",
+    "Batasnya dua minggu."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 午前?",
+   "erklaerung": "午前 dibaca ごぜん.",
+   "gruende": [
+    "ごご ditulis 午後.",
+    "まえ ditulis 前.",
+    "あさ ditulis 朝.",
+    "Benar: 午前 dibaca ごぜん."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A から B まで: dari A sampai B",
+   "beispiel": "Saya belajar dari jam satu sampai tiga."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + ください: tolong …",
+   "beispiel": "Tolong tulis nama di sini."
+  }
+ },
+ "saetze": {
+  "0": "Ruang buku buka dari Senin sampai Jumat.",
+  "1": "Jam buka dari pukul 9 pagi sampai 5 sore.",
+  "2": "Setiap orang boleh meminjam sampai lima buku.",
+  "5": "Air boleh, asalkan dalam botol."
+ }
+}

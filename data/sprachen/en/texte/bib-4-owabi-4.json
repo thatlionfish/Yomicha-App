@@ -1,0 +1,141 @@
+{
+ "titel": "E-mail: apology for a missed appointment",
+ "woerter": {
+  "Zusage, Abmachung": "promise, agreement",
+  "(Zugehörigkeit)": "(of)",
+  "Zeit": "time",
+  "(Objekt)": "(object)",
+  "sich irren, Fehler machen": "to make a mistake",
+  "Entschuldigung": "apology",
+  "Ueda (Name)": "Ueda (name)",
+  "Lehrerin, Lehrer": "teacher",
+  "Japanisch": "Japanese",
+  "Klasse, Kurs": "class",
+  "Lin (Name)": "Lin (name)",
+  "ist": "is",
+  "heute": "today",
+  "Nachmittag": "p.m.",
+  "Gesprächstermin": "meeting",
+  "bekommen (höflich)": "to receive (humble)",
+  "um zu; obwohl": "for doing; although",
+  "vorbeikommen können": "to be able to visit",
+  "wirklich": "truly",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(失礼いたしました = bitte verzeihen Sie)": "(失礼いたしました = my apologies)",
+  "tun (bescheiden)": "to do (humble)",
+  "(Thema)": "(topic)",
+  "zwei Uhr": "two o'clock",
+  "(Subjekt)": "(subject)",
+  "ich": "I",
+  "vier Uhr": "four o'clock",
+  "und": "and",
+  "fest annehmen": "to assume",
+  "sein (bescheiden)": "to be (humble)",
+  "Plan, Vorhaben": "plan",
+  "Notiz": "note",
+  "tun, machen": "to do",
+  "Zeit, wenn": "time, when",
+  "Zahl": "figure",
+  "vorn": "forward",
+  "Büro (Uni)": "office",
+  "an": "to",
+  "hingegangen": "gone",
+  "Moment, Lage": "moment, situation",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "Heimkehr": "return home",
+  "werden": "to become",
+  "danach": "after",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Mitte, Inneres": "inside, middle",
+  "machen, kochen": "to make",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "Unannehmlichkeit (höflich)": "trouble (polite)",
+  "bereiten (höflich)": "to cause (humble)",
+  "von nun an": "from now on",
+  "tat, machte": "did",
+  "Inhalt": "content",
+  "jener, dieser": "that",
+  "Platz": "open square",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Prüfung": "check",
+  "Vortag": "the day before",
+  "auch": "also",
+  "überdenken": "to rethink",
+  "falls": "if",
+  "wenn es Ihnen recht ist": "if it is all right",
+  "einmal": "once",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "nächste Woche": "next week",
+  "Montag": "Monday",
+  "Donnerstag": "Thursday",
+  "frei sein": "to be free",
+  "bitte": "please",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request"
+ },
+ "fragen": [
+  {
+   "frage": "What does Lin mainly want to convey?",
+   "erklaerung": "Sentences 3 and 9: an apology and a request for another time.",
+   "gruende": [
+    "No absence is requested.",
+    "Lin made the mistake.",
+    "It joins apology and new request.",
+    "The content is not requested."
+   ]
+  },
+  {
+   "frage": "Why did Lin miss the appointment?",
+   "erklaerung": "Sentences 4 and 5: Lin had the time wrong, apparently from a note.",
+   "gruende": [
+    "It restates the wrong time.",
+    "Lin did reach the office.",
+    "No other errand is mentioned.",
+    "The time never changed."
+   ]
+  },
+  {
+   "frage": "How will Lin avoid this in future?",
+   "erklaerung": "Sentence 8: confirm on the spot and check again the day before.",
+   "gruende": [
+    "Giving up notes isn't stated.",
+    "Arriving early isn't mentioned.",
+    "Lin will check personally.",
+    "It restates sentence 8."
+   ]
+  },
+  {
+   "frage": "Which matches the e-mail?",
+   "erklaerung": "Sentence 10: Lin is free Monday and Thursday afternoons next week.",
+   "gruende": [
+    "The teacher had left.",
+    "It restates the two free afternoons.",
+    "Only two afternoons are given.",
+    "It is still a request."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "たところ: when I …, (it turned out).",
+   "beispiel": "When I called, they were closed."
+  },
+  "g2": {
+   "bedeutung": "お〜になる: honorific.",
+   "beispiel": "The teacher has already left."
+  },
+  "g3": {
+   "bedeutung": "ようにいたします: I will make sure to.",
+   "beispiel": "I will be careful."
+  }
+ },
+ "saetze": {
+  "2": "I am truly sorry that I failed to attend our scheduled meeting this afternoon.",
+  "3": "The appointment was at two, but I had been convinced it was at four.",
+  "4": "It seems I got the number wrong when I wrote down the plan.",
+  "5": "When I went to your office just before four, you had already left.",
+  "7": "From now on, I will confirm what we agree on right then and check it again the day before.",
+  "8": "If possible, could I ask you to make time for me once more?",
+  "9": "Next week I am free on Monday and Thursday afternoons."
+ }
+}

@@ -1,0 +1,345 @@
+{
+  "id": "bib-4-kakueki-4",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Vom Vergnügen, im Bummelzug zu fahren",
+  "title": [
+    {"t": "各駅停車", "r": "かくえきていしゃ", "g": "Bummelzug (hält überall)"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen, aufbrechen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "特急", "r": "とっきゅう", "g": "Expresszug", "j": 4, "gr": "g1"},
+        {"t": "ばかり", "g": "nur, nichts als", "gr": "g1"},
+        {"t": "選んでいた", "r": "えらんでいた", "ruby": [["選", "えら"], ["んでいた", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Auf Reisen habe ich früher nur Schnellzüge gewählt."
+    },
+    {
+      "tokens": [
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "schnell", "j": 5},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考えていた", "r": "かんがえていた", "ruby": [["考", "かんが"], ["えていた", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich es für wichtig hielt, auch nur ein wenig früher am Ziel zu sein."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "まちがえて", "b": "まちがえる", "g": "sich irren, Fehler machen", "j": 4},
+        {"t": "各駅停車", "r": "かくえきていしゃ", "g": "Bummelzug (hält überall)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "乗って", "r": "のって", "ruby": [["乗", "の"], ["って", ""]], "b": "乗る", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eines Tages stieg ich jedoch versehentlich in einen Bummelzug."
+    },
+    {
+      "tokens": [
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "ずつ", "g": "jeweils"},
+        {"t": "止まり", "r": "とまり", "ruby": [["止", "と"], ["まり", ""]], "b": "止まる", "g": "halten", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g2"},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Zug hielt an jedem kleinen Bahnhof, und jedes Mal strömte durch die Türen Außenluft herein."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まわり", "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "はたけ", "g": "Feld, Acker", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "ホーム", "g": "Bahnsteig", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "楽しそうに", "r": "たのしそうに", "ruby": [["楽", "たの"], ["しそうに", ""]], "b": "楽しい", "g": "fröhlich wirkend", "j": 5},
+        {"t": "わいわい", "g": "fröhlich durcheinander (Stimmen)"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "高校生", "r": "こうこうせい", "g": "Oberschüler", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "特急", "r": "とっきゅう", "g": "Expresszug", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "乗っていたら", "r": "のっていたら", "ruby": [["乗", "の"], ["っていたら", ""]], "b": "乗る", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Felder rund um die Bahnhöfe und die Stimmen der Oberschüler, die auf dem Bahnsteig fröhlich durcheinanderredeten, hätte ich im Schnellzug nie kennengelernt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "おそく", "b": "おそい", "g": "spät, langsam", "j": 5},
+        {"t": "着いた", "r": "ついた", "ruby": [["着", "つ"], ["いた", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "なぜ", "g": "warum", "j": 5},
+        {"t": "か"},
+        {"t": "そん", "g": "Verlust; そんをする = zu kurz kommen", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しなかった", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich kam mehr als eine Stunde später an als geplant, hatte aber seltsamerweise nicht das Gefühl, etwas verloren zu haben."
+    },
+    {
+      "tokens": [
+        {"t": "乗っている", "r": "のっている", "ruby": [["乗", "の"], ["っている", ""]], "b": "乗る", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "ので", "g": "のである = es ist nämlich so"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich hatte gemerkt, dass auch die Zeit im Zug Teil der Reise ist."
+    },
+    {
+      "tokens": [
+        {"t": "急ぐ", "r": "いそぐ", "ruby": [["急", "いそ"], ["ぐ", ""]], "g": "sich beeilen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あえて", "g": "bewusst, absichtlich", "j": 1},
+        {"t": "ゆっくり", "g": "langsam, gemütlich"},
+        {"t": "進む", "r": "すすむ", "ruby": [["進", "すす"], ["む", ""]], "g": "vorankommen", "j": 4},
+        {"t": "ルート", "g": "Route"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "悪くない", "r": "わるくない", "ruby": [["悪", "わる"], ["くない", ""]], "b": "悪い", "g": "nicht schlecht", "j": 5, "bg": "schlecht"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "An Tagen ohne Eile ist es nicht schlecht, bewusst eine langsame Route zu wählen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ばかり",
+      "j": 3,
+      "de": "ばかり: immer nur …",
+      "ex": "{弟|おとうと}は{肉|にく}ばかり{食|た}べている。",
+      "exDe": "Mein Bruder isst immer nur Fleisch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たびに",
+      "j": 3,
+      "de": "そのたびに: jedes Mal dabei.",
+      "ex": "{会|あ}うたびに、{話|はなし}が{長|なが}くなる。",
+      "exDe": "Jedes Mal, wenn wir uns treffen, wird das Gespräch lang."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前の{筆者|ひっしゃ}が特急を選んでいたのは、なぜか。",
+      "qDe": "Warum nahm die Person früher den Express?",
+      "options": ["小さな駅の景色がきらいだったから", "特急のほうが料金が安かったから", "早く到着することを重く見ていたから", "{各駅停車|かくえきていしゃ}の乗り方を知らなかったから"],
+      "answer": 2,
+      "explain": "Satz 2: Schnell anzukommen schien wichtig.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Eine Abneigung gegen kleine Bahnhöfe kommt nicht vor.",
+          "ja": "きらいだとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über Preise sagt der Text nichts.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 早く着くことが大切だと考えていた.",
+          "ja": "早く着きたかったからです。",
+          "stellen": [[1, "早く着くことが大切だと考えていた"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "そのたびにとあるが、いつのことか。",
+      "qDe": "Worauf bezieht sich „jedes Mal“?",
+      "options": ["電車がそれぞれの駅で{停車|ていしゃ}するとき", "{筆者|ひっしゃ}がまちがいに気づくとき", "高校生が電車を降りるとき", "特急がとなりを通るとき"],
+      "answer": 0,
+      "explain": "Satz 4: bei jedem Halt an einem kleinen Bahnhof.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 小さな駅に一つずつ止まり.",
+          "ja": "駅に止まるときです。",
+          "stellen": [[3, "小さな駅に一つずつ止まり"]]
+        },
+        {
+          "de": "Das Bemerken des Irrtums geschieht nicht mehrfach.",
+          "ja": "まちがいの話ではありません。",
+          "stellen": [[2, "まちがえて"]]
+        },
+        {
+          "de": "Vom Aussteigen der Schüler ist nicht die Rede.",
+          "ja": "降りるとは書いてありません。",
+          "stellen": [[4, "高校生の声"]]
+        },
+        {
+          "de": "Ein vorbeifahrender Express kommt nicht vor.",
+          "ja": "特急が通る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "予定よりおそく着いて、{筆者|ひっしゃ}はどう感じたか。",
+      "qDe": "Wie empfand die Person die späte Ankunft?",
+      "options": ["次は必ず特急にしようと思った", "駅の人に{文句|もんく}を言いたくなった", "着いた先で何もできず、残念だった", "時間をむだにしたとは思わなかった"],
+      "answer": 3,
+      "explain": "Satz 6 und 7: kein Gefühl von Verlust.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Im Gegenteil: Die Person sah die Fahrt positiv.",
+          "ja": "特急にしたいとは言っていません。",
+          "stellen": [[7, "ゆっくり進むルート"]]
+        },
+        {
+          "de": "Beschwerden kommen nicht vor.",
+          "ja": "{文句|もんく}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über das Programm am Ziel steht nichts da.",
+          "ja": "着いた後のことは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt そんをした気はしなかった.",
+          "ja": "そんをしたと思いませんでした。",
+          "stellen": [[5, "そんをした気はしなかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["旅では、どんな日も{各駅停車|かくえきていしゃ}に乗るべきだ", "時間があるなら、のんびりした行き方にも{価値|かち}がある", "旅は着いた所から始まるものだ", "予定どおりに動けない旅は失敗である"],
+      "answer": 1,
+      "explain": "Satz 7 und 8: Der Weg gehört zur Reise.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Nur an Tagen ohne Eile.",
+          "ja": "急がない日の話です。",
+          "stellen": [[7, "急ぐ必要のない日"]]
+        },
+        {
+          "de": "Umschreibt 急ぐ必要のない日には … ゆっくり進むルート.",
+          "ja": "急がない日は、ゆっくりもいいです。",
+          "stellen": [[7, "あえてゆっくり進むルートを選ぶのも悪くない"]]
+        },
+        {
+          "de": "Der Text sagt, schon der Weg gehöre dazu.",
+          "ja": "乗る時間も旅の一部です。",
+          "stellen": [[6, "乗っている時間も旅の一部"]]
+        },
+        {
+          "de": "Die verspätete Fahrt wird nicht als Fehlschlag gesehen.",
+          "ja": "失敗とは考えていません。",
+          "stellen": [[5, "そんをした気はしなかった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

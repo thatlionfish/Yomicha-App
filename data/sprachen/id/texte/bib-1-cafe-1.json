@@ -1,0 +1,94 @@
+{
+ "titel": "Hari libur di kafe",
+ "woerter": {
+  "freier Tag, Ferien": "hari libur",
+  "Tag": "hari",
+  "Café": "kafe",
+  "Freund, Freundin": "teman",
+  "gehen": "pergi",
+  "Bahnhof": "stasiun",
+  "Nähe; 〜のちかく = in der Nähe von …": "dekat; 〜のちかく = di dekat …",
+  "sich befinden (Dinge)": "ada (benda)",
+  "ich": "aku",
+  "Kaffee": "kopi",
+  "trinken": "minum",
+  "Saft": "jus",
+  "Kuchen": "kue",
+  "bestellen": "memesan",
+  "sehr": "sangat",
+  "groß": "besar",
+  "zwei Personen; 二人で = zu zweit": "berdua; 二人で = berdua",
+  "zusammen; いっしょに = zusammen": "bersama; いっしょに = bersama-sama",
+  "essen": "makan",
+  "nachmittags": "siang/sore hari",
+  "drei Uhr": "pukul tiga",
+  "verschieden; いろいろな = allerlei": "macam-macam; いろいろな = berbagai",
+  "Gespräch; 話をする = sich unterhalten": "obrolan; 話をする = mengobrol",
+  "machen, tun": "melakukan",
+  "wieder": "lagi"
+ },
+ "fragen": [
+  {
+   "frage": "Di mana kafenya?",
+   "erklaerung": "Kalimat 2: カフェはえきのちかくにあります – di dekat stasiun.",
+   "gruende": [
+    "Teks tidak menyebut sekolah. Kafenya ada di dekat stasiun.",
+    "Teksnya mengatakan persis ini: えきのちかく – di dekat stasiun.",
+    "Rumah tidak disebut – yang disebut hanya stasiun.",
+    "Taman tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang aku minum?",
+   "erklaerung": "Kalimat 3: わたしはコーヒーをのみました. Jus dipesan temanku (kalimat 4).",
+   "gruende": [
+    "Orangnya tertukar: yang memesan jus adalah temannya.",
+    "Teh tidak ada dalam teks.",
+    "わたしはコーヒーをのみました – aku minum kopi.",
+    "Susu tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang mereka lakukan dengan kuenya?",
+   "erklaerung": "Kalimat 6: 二人でいっしょに食べました – kuenya dimakan berdua.",
+   "gruende": [
+    "Bukan sendirian: kue itu dimakan berdua.",
+    "Kuenya besar sekali, dan 二人でいっしょに食べました – dimakan berdua.",
+    "Tidak ada soal membawanya pulang – kuenya dimakan di kafe.",
+    "Teks mengatakan sebaliknya: kuenya dimakan (食べました)."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 午後?",
+   "erklaerung": "午後 dibaca ごご (siang/sore hari).",
+   "gruende": [
+    "午 dibaca ご dan 後 juga dibaca ご: ごご (siang/sore).",
+    "午 dibaca pendek: ご, bukan ごう.",
+    "Tanda suaranya hilang: suku pertama ご, bukan こ.",
+    "Tidak ada tambahan う di akhir – 後 di sini dibaca ご."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Batang kata kerja + たい: “ingin …” (keinginan sendiri).",
+   "beispiel": "Aku ingin minum air."
+  },
+  "g2": {
+   "bedeutung": "“sampai” (waktu atau tempat).",
+   "beispiel": "Aku tidur sampai pukul sembilan."
+  },
+  "g3": {
+   "bedeutung": "Jumlah orang + で: berapa orang yang melakukannya bersama.",
+   "beispiel": "Aku pergi sendirian."
+  }
+ },
+ "saetze": {
+  "1": "Kafe itu dekat stasiun.",
+  "2": "Saya minum kopi.",
+  "3": "Teman saya memesan jus dan kue.",
+  "4": "Kuenya besar sekali.",
+  "5": "Kami memakannya berdua.",
+  "6": "Kami mengobrol macam-macam sampai jam tiga sore."
+ }
+}

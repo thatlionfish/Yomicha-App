@@ -1,0 +1,458 @@
+{
+  "id": "bib-7-setsumeisho-7",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die ungelesene Anleitung",
+  "title": [
+    {"t": "読まれない", "r": "よまれない", "ruby": [["読", "よ"], ["まれない", ""]], "b": "読む", "g": "lesen", "j": 5},
+    {"t": "説明書", "r": "せつめいしょ", "g": "Anleitung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "製品", "r": "せいひん", "g": "Produkt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "説明書", "r": "せつめいしょ", "g": "Anleitung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "いるだろう", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wie viele lesen wohl beim Kauf eines neuen Elektrogeräts die Anleitung von vorn bis hinten?"
+    },
+    {
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "本体", "r": "ほんたい", "g": "das Gerät selbst", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "触れ", "r": "ふれ", "ruby": [["触", "ふ"], ["れ", ""]], "b": "触れる", "g": "berühren", "j": 3},
+        {"t": "、"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探す", "r": "さがす", "ruby": [["探", "さが"], ["す", ""]], "g": "suchen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Viele fassen zuerst das Gerät an und suchen die nötige Seite erst, wenn etwas unklar ist."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "厚い", "r": "あつい", "ruby": [["厚", "あつ"], ["い", ""]], "g": "herzlich", "j": 5},
+        {"t": "冊子", "r": "さっし", "g": "Heft, Broschüre"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "しまいこんでいる", "b": "しまいこむ", "g": "wegpacken"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "説明書", "r": "せつめいしょ", "g": "Anleitung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "悩ましい", "r": "なやましい", "ruby": [["悩", "なや"], ["ましい", ""]], "g": "vertrackt", "j": 1},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Für die Verfasser ist das ein heikles Problem."
+    },
+    {
+      "tokens": [
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝えなければ", "r": "つたえなければ", "ruby": [["伝", "つた"], ["えなければ", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "bg": "werden"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どんどん", "g": "immer weiter", "j": 4},
+        {"t": "増え", "r": "ふえ", "ruby": [["増", "ふ"], ["え", ""]], "b": "増える", "g": "mehr werden", "j": 4},
+        {"t": "、"},
+        {"t": "書けば", "r": "かけば", "ruby": [["書", "か"], ["けば", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "読みにくく", "r": "よみにくく", "ruby": [["読", "よ"], ["みにくく", ""]], "b": "読みにくい", "g": "schwer lesbar"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Warnungen, die der Sicherheit halber mitgeteilt werden müssen, werden immer mehr, und je mehr man schreibt, desto schwerer lesbar wird das Ganze."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "知りたい", "r": "しりたい", "ruby": [["知", "し"], ["りたい", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今目", "r": "いまめ", "g": "(今目の前で = gerade vor Augen)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "困っている", "r": "こまっている", "ruby": [["困", "こま"], ["っている", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "解決法", "r": "かいけつほう", "g": "Lösungsweg"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "両者", "r": "りょうしゃ", "g": "beide"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "関心", "r": "かんしん", "g": "Interesse", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かみ合わない", "r": "かみあわない", "ruby": [["かみ", ""], ["合", "あ"], ["わない", ""]], "b": "かみ合う", "g": "ineinandergreifen"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "、"},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言える", "r": "いえる", "ruby": [["言", "い"], ["える", ""]], "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "ほしい", "g": "haben wollen", "j": 5},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめ", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "、"},
+        {"t": "くわしい", "g": "ausführlich; くわしくは = Näheres", "j": 3},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "さがせるように", "b": "さがせる", "g": "suchen können"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Eine Firma fasste das, was man zuerst lesen soll, auf einem Blatt zusammen und machte die ausführlichen Erklärungen am Smartphone durchsuchbar."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "問い合わせ", "r": "といあわせ", "ruby": [["問", "と"], ["い", ""], ["合", "あ"], ["わせ", ""]], "g": "Anfrage", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目立って", "r": "めだって", "ruby": [["目立", "めだ"], ["って", ""]], "b": "目立つ", "g": "auffallen", "j": 2},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Daraufhin sollen Anfragen mit demselben Inhalt deutlich weniger geworden sein."
+    },
+    {
+      "tokens": [
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そろえれば", "b": "そろえる", "g": "vollzählig bereitstellen", "j": 3},
+        {"t": "伝わる", "r": "つたわる", "ruby": [["伝", "つた"], ["わる", ""]], "g": "sich übertragen", "j": 3},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Information kommt nicht schon dadurch an, dass man sie vollständig bereitstellt."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "、"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "順番", "r": "じゅんばん", "g": "Reihenfolge", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整える", "r": "ととのえる", "ruby": [["整", "ととの"], ["える", ""]], "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "書き手", "r": "かきて", "ruby": [["書", "か"], ["き", ""], ["手", "て"]], "g": "Verfasser"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "重要な", "r": "じゅうような", "ruby": [["重要", "じゅうよう"], ["な", ""]], "b": "重要", "g": "wichtig", "j": 3},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Zu überlegen, wann und in welcher Lage das Gegenüber sie braucht, und die Reihenfolge danach zu ordnen, ist eine wichtige Aufgabe der Schreibenden."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "説明書", "r": "せつめいしょ", "g": "Anleitung", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "限らず", "r": "かぎらず", "ruby": [["限", "かぎ"], ["らず", ""]], "b": "限る", "g": "(とも限らない = nicht gesagt)", "j": 3, "gr": "g2", "bg": "begrenzen"},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "連絡", "r": "れんらく", "g": "Kontakt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "当てはまる", "r": "あてはまる", "ruby": [["当", "あ"], ["てはまる", ""]], "g": "zutreffen", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Gilt das nicht über Anleitungen hinaus auch für Arbeitsberichte und Mitteilungen der Schule?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜というものではない",
+      "j": 2,
+      "de": "„es ist nicht einfach so, dass …“.",
+      "ex": "{高|たか}ければよいというものではない。",
+      "exDe": "Teuer heißt nicht automatisch gut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に限らず",
+      "j": 2,
+      "de": "„nicht nur bei …“.",
+      "ex": "{子|こ}どもに{限|かぎ}らず、{大人|おとな}にも{人気|にんき}がある。",
+      "exDe": "Nicht nur bei Kindern, auch bei Erwachsenen beliebt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "多くの人は、説明書をどのように使っているか。",
+      "qDe": "Wie nutzen die meisten die Anleitung?",
+      "options": ["{購入|こうにゅう}したその日に、全部を声に出して読む。", "困ったことが起きたときに、関係する{部分|ぶぶん}を調べる。", "箱を開ける前に、注意の{部分|ぶぶん}だけを読む。", "会社に電話して、内容を読んでもらう。"],
+      "answer": 1,
+      "explain": "Satz 2: erst bei Fragen die Stelle suchen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Alles zu lesen tun die wenigsten.",
+          "ja": "全部読む人は少ないです。",
+          "stellen": [[0, "どれほどいるだろうか"]]
+        },
+        {
+          "de": "Das umschreibt das Nachschlagen bei Problemen.",
+          "ja": "{分|わ}からないときに、そのページを探します。",
+          "stellen": [[1, "分からないことが出てから"]]
+        },
+        {
+          "de": "Zuerst wird das Gerät angefasst.",
+          "ja": "まず本体に触れます。",
+          "stellen": [[1, "まず本体に触れ"]]
+        },
+        {
+          "de": "Anrufe zum Vorlesen kommen nicht vor.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「これは悩ましい問題である」とあるが、作る側は何に悩むのか。",
+      "qDe": "Worunter leiden die Verfasser von Anleitungen?",
+      "options": ["紙の値段が上がり、冊子を作れなくなったこと。", "利用者が、安全をまったく気にしないこと。", "必要な注意を足すほど、全体が{分|わ}かりにくくなること。", "画面で{検索|けんさく}する方法が、禁止されていること。"],
+      "answer": 2,
+      "explain": "Satz 5: Immer mehr Warnhinweise machen alles schwer lesbar.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Papierpreise werden nicht erwähnt.",
+          "ja": "紙の値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "気にしないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: je mehr geschrieben, desto unlesbarer.",
+          "ja": "書くほど読みにくくなるからです。",
+          "stellen": [[4, "書けば書くほど全体は読みにくくなる"]]
+        },
+        {
+          "de": "Eine Suche ist gerade die Lösung.",
+          "ja": "{検索|けんさく}は解決の方法です。",
+          "stellen": [[7, "画面でさがせる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある会社の工夫の{結果|けっか}はどうだったか。",
+      "qDe": "Was brachte die Änderung?",
+      "options": ["似た内容の質問が、はっきりと少なくなった。", "説明書を読む人が、一人もいなくなった。", "{製品|せいひん}の{故障|こしょう}が、急に多くなった。", "紙の冊子が、前より厚くなった。"],
+      "answer": 0,
+      "explain": "Satz 9: deutlich weniger gleiche Nachfragen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt den Rückgang gleicher Anfragen.",
+          "ja": "同じ問い合わせが減りました。",
+          "stellen": [[8, "問い合わせが目立って減った"]]
+        },
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "読まなくなったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Defekte kommen nicht vor.",
+          "ja": "{故障|こしょう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vorn steht nur noch ein Blatt.",
+          "ja": "最初は一枚の紙です。",
+          "stellen": [[7, "一枚の紙にまとめ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["情報は、多ければ多いほど相手に届く。", "説明書は、もう作る必要がなくなった。", "利用者は、最初に全部読む{義務|ぎむ}がある。", "受け手が必要とする場面を考えて、情報を並べるべきだ。"],
+      "answer": 3,
+      "explain": "Sätze 11 und 12: nach Bedarf der Lesenden ordnen.",
+      "evidence": [10, 11],
+      "why": [
+        {
+          "de": "Das verneint der Text ausdrücklich.",
+          "ja": "そろえるだけでは伝わりません。",
+          "stellen": [[9, "そろえれば伝わるというものではない"]]
+        },
+        {
+          "de": "Abschaffen will niemand.",
+          "ja": "いらないとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Pflicht wird nicht gefordert.",
+          "ja": "{義務|ぎむ}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Ordnen nach Situation und Bedarf.",
+          "ja": "相手の状況に合わせて順番を考えます。",
+          "stellen": [[10, "順番を整える"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,54 @@
+{
+ "titel": "My room",
+ "woerter": {
+  "ich": "I",
+  "von; (Zugehörigkeit)": "of; (belonging)",
+  "Zimmer": "room",
+  "eng, klein": "small, cramped",
+  "aber": "but",
+  "hell": "bright",
+  "Bett": "bed",
+  "und": "and",
+  "Schreibtisch": "desk",
+  "da sein, geben (Dinge)": "there is (things)",
+  "Vorhang": "curtain",
+  "grün": "green",
+  "oben, auf": "on, top",
+  "klein": "small",
+  "Blume": "flower",
+  "Abend, Nacht": "evening, night",
+  "Tee": "tea",
+  "trinken": "to drink",
+  "während (gleichzeitig)": "while",
+  "Buch": "book",
+  "lesen": "to read",
+  "dieser, diese": "this",
+  "sehr gern haben": "to love"
+ },
+ "fragen": [
+  {
+   "frage": "What is the room like?",
+   "erklaerung": "Sentence 1: せまいですが、あかるいです – cramped, so small, but bright.",
+   "gruende": [
+    "Both are the wrong way round: the room is cramped, not spacious, and bright, not dark.",
+    "Only half right: bright is correct, but the room is cramped (せまい), not spacious.",
+    "Only half right: small is correct, but the room is bright (あかるい), not dark.",
+    "せまい means cramped, so small – and bright (あかるい) is stated word for word."
+   ]
+  },
+  {
+   "frage": "What happens in the evening?",
+   "erklaerung": "Sentence 5: おちゃをのみながら、ほんをよみます – reading while drinking tea.",
+   "gruende": [
+    "ほんをよみます – in the evening there is reading, with tea.",
+    "There is no television in the text.",
+    "No letters are mentioned – the evening is for reading, not writing.",
+    "The drink is tea (おちゃ), not coffee, and nothing is said about making it."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "My room is small, but bright.",
+  "4": "At night, I read a book while drinking tea."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "titel": "My day off",
+ "woerter": {
+  "ich": "I",
+  "(Zugehörigkeit)": "(of)",
+  "Ruhetag, geschlossen": "day off, closed",
+  "Tag": "day",
+  "(Thema)": "(topic)",
+  "in Ruhe": "unhurriedly",
+  "(vorsorglich) tun": "to do (in advance)",
+  "Morgen": "morning",
+  "Brot": "bread",
+  "und": "and",
+  "Kaffee": "coffee",
+  "ist": "is",
+  "Mittag": "midday",
+  "Zimmer": "room",
+  "(Objekt)": "(object)",
+  "Putzen": "cleaning",
+  "tun, machen": "to do",
+  "Abend, Nacht": "evening, night",
+  "Fernseher": "television",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Fußball": "football, soccer",
+  "ansehen": "to watch"
+ },
+ "fragen": [
+  {
+   "frage": "What is the morning drink?",
+   "erklaerung": "Sentence 2: coffee.",
+   "gruende": [
+    "Tea is not mentioned.",
+    "Milk is not mentioned.",
+    "Correct: coffee with bread.",
+    "Juice is not mentioned."
+   ]
+  },
+  {
+   "frage": "What happens at midday?",
+   "erklaerung": "Sentence 3: cleaning.",
+   "gruende": [
+    "Laundry is not mentioned.",
+    "Correct: the room is cleaned.",
+    "Shopping is not mentioned.",
+    "Cooking is not mentioned."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "In the morning it's bread and coffee.",
+  "2": "At noon I clean my room."
+ }
+}

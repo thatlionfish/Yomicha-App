@@ -1,0 +1,146 @@
+{
+  "id": "bib-0-asa-0",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Der Morgenspaziergang",
+  "title": [
+    {"t": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit; Nominalisierung)"},
+    {"t": "さんぽ", "g": "Spaziergang", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "あるく", "g": "gehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit; Nominalisierung)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すき", "g": "mögen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ろくじ", "g": "sechs Uhr"},
+        {"t": "に", "g": "um"},
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "でます", "b": "でる", "g": "herauskommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Um sechs Uhr stehe ich auf."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit; Nominalisierung)"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "で", "g": "an"},
+        {"t": "ストレッチ", "g": "Dehnübungen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am Fluss mache ich Dehnübungen."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいます", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Danach kaufe ich Brot."
+    },
+    {
+      "tokens": [
+        {"t": "あさごはん", "g": "Frühstück", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "なんじにベッドからでますか。",
+      "qDe": "Wann steht „ich“ auf?",
+      "options": ["しちじ", "くじ", "ろくじ", "じゅうじ"],
+      "answer": 2,
+      "explain": "Satz 2: ろくじに。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Sieben Uhr steht nicht da.",
+          "ja": "しちじではありません。",
+          "stellen": [[1, "ろくじ"]]
+        },
+        {
+          "de": "Neun Uhr steht nicht da.",
+          "ja": "くじではありません。",
+          "stellen": [[1, "ろくじ"]]
+        },
+        {
+          "de": "Satz 2: ろくじ.",
+          "ja": "「ろくじにベッドからでます」とあります。",
+          "stellen": [[1, "ろくじにベッドからでます"]]
+        },
+        {
+          "de": "Zehn Uhr steht nicht da.",
+          "ja": "じゅうじではありません。",
+          "stellen": [[1, "ろくじ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かわのそばでなにをしますか。",
+      "qDe": "Was macht „ich“ am Fluss?",
+      "options": ["ストレッチ", "パンをかう", "ねる", "ほんをよむ"],
+      "answer": 0,
+      "explain": "Satz 3: ストレッチをします。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: ストレッチ.",
+          "ja": "「ストレッチをします」とあります。",
+          "stellen": [[2, "ストレッチをします"]]
+        },
+        {
+          "de": "Das macht „ich“ danach.",
+          "ja": "パンはそのあとでかいます。",
+          "stellen": [[3, "それから、パンをかいます"]]
+        },
+        {
+          "de": "Geschlafen wird nicht.",
+          "ja": "ねるはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Lesen kommt nicht vor.",
+          "ja": "ほんはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

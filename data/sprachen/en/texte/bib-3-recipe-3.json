@@ -1,0 +1,129 @@
+{
+ "titel": "My mother's recipe notebook",
+ "woerter": {
+  "Mutter": "mother",
+  "Rezept": "recipe",
+  "Heft": "notebook",
+  "alleine wohnen": "living alone",
+  "anfangen": "to start",
+  "Zeit, wenn": "time, when",
+  "ein (Heft)": "one (book)",
+  "geben (mir)": "to give (me)",
+  "Mitte, Inneres": "inside, middle",
+  "Zuhause": "home",
+  "oft; gut": "often; well",
+  "essen": "to eat",
+  "Gericht": "dish",
+  "Zubereitung": "how to make",
+  "handgeschrieben": "handwritten",
+  "aufgereiht sein": "to be lined up",
+  "Punkt, Stelle": "point, place",
+  "tatsächlich": "actually",
+  "kochen": "to cook",
+  "tun, machen": "to do",
+  "Sojasoße": "soy sauce",
+  "ein wenig": "a little",
+  "Geschmack": "taste",
+  "sehen": "to see",
+  "entscheiden": "to decide",
+  "schreiben": "to write",
+  "es gibt, sein": "there is, to be",
+  "Menge": "amount",
+  "verstehen; wissen": "to understand",
+  "wie oft auch": "any number of times",
+  "Fehlschlag": "failure",
+  "tat, machte": "did",
+  "danach": "after",
+  "Anruf": "phone call",
+  "man selbst, eigen": "oneself, own",
+  "gern haben": "to like",
+  "machen": "to make",
+  "gut": "good",
+  "lachen": "to laugh",
+  "das": "that",
+  "gut; うまくいく = gelingen": "good; うまくいく = to work out",
+  "うまくいく = gelingen": "うまくいく = to work out",
+  "Schrift": "handwriting",
+  "dazuschreiben": "to add in writing",
+  "jetzt": "now",
+  "Curry": "curry",
+  "Suppe": "soup",
+  "Seite": "page",
+  "zwei Personen": "two people",
+  "sich mischen": "to mix",
+  "irgendwann": "some day",
+  "ich": "I",
+  "dieser": "this",
+  "jemand": "someone",
+  "weitergeben": "to pass on",
+  "Tag": "day",
+  "kommen": "to come",
+  "かもしれない = vielleicht": "かもしれない = maybe",
+  "verstehen": "to understand"
+ },
+ "fragen": [
+  {
+   "frage": "Why was it hard to cook from the notebook?",
+   "erklaerung": "Sentence 3: amounts are missing.",
+   "gruende": [
+    "The handwriting is not the problem.",
+    "They are familiar home dishes.",
+    "It restates not knowing the amounts.",
+    "No missing pages."
+   ]
+  },
+  {
+   "frage": "What did the mother mean?",
+   "erklaerung": "Sentence 4: cook to your own taste.",
+   "gruende": [
+    "It restates making it the way you like.",
+    "She does not say that.",
+    "Cooking oneself is meant.",
+    "Quite the opposite of fixed amounts."
+   ]
+  },
+  {
+   "frage": "Why are there two people's handwriting?",
+   "erklaerung": "Sentence 5: the writer adds amounts.",
+   "gruende": [
+    "“I” lives alone.",
+    "The mother did not rewrite it.",
+    "No friends.",
+    "It restates adding the amounts that worked."
+   ]
+  },
+  {
+   "frage": "How does the writer see the notebook?",
+   "erklaerung": "Sentence 7: may pass it on some day.",
+   "gruende": [
+    "It is not thrown away.",
+    "It restates that it may be handed on.",
+    "It was a gift.",
+    "It is handwritten and personal."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Volitional + とすると: when one tries to …",
+   "beispiel": "Whenever I try to sleep, the phone rings."
+  },
+  "g2": {
+   "bedeutung": "ば-form + いい: just …",
+   "beispiel": "If you don't know, just ask."
+  },
+  "g3": {
+   "bedeutung": "Clause + かもしれない: may …",
+   "beispiel": "It may rain."
+  }
+ },
+ "saetze": {
+  "0": "When I started living on my own, my mother gave me a notebook.",
+  "1": "Inside, handwritten, were recipes for dishes we often ate at home.",
+  "2": "But when I actually try to cook them, it only says \"a little soy sauce\" or \"taste and decide,\" with no amounts.",
+  "3": "After a few failures, I called my mother, who laughed and said, \"Just season it the way you like.\"",
+  "4": "Since then, I add in my own handwriting the amounts that worked well.",
+  "5": "Now both our handwriting is mixed together on the curry and soup pages.",
+  "6": "Someday the day may come when I, too, pass this notebook on to someone."
+ }
+}

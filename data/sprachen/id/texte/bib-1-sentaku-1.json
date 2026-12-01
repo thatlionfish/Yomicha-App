@@ -1,0 +1,107 @@
+{
+ "titel": "Mencuci di hari Minggu",
+ "woerter": {
+  "(日よう日 = Sonntag)": "(日よう日 = hari Minggu)",
+  "Tag": "hari",
+  "(Zugehörigkeit)": "(dari)",
+  "Wäsche": "cucian",
+  "heute": "hari ini",
+  "(Thema)": "(topik)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Morgen": "pagi",
+  "aus": "dari",
+  "gut": "enak, harum",
+  "Wetter": "cuaca",
+  "ist": "adalah",
+  "ich": "aku",
+  "Hemd": "kemeja",
+  "(Partikel: und)": "dan",
+  "Handtuch": "handuk",
+  "(Objekt)": "(objek)",
+  "viele": "banyak",
+  "waschen": "mencuci",
+  "Balkon": "balkon",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "hinausstellen": "mengeluarkan",
+  "trocknen": "kering",
+  "warten": "menunggu",
+  "Mittag": "siang",
+  "Nähe; 〜のちかく = in der Nähe von …": "dekat; 〜のちかく = di dekat …",
+  "Laden": "toko",
+  "Brot": "roti",
+  "kaufen": "membeli",
+  "Nachmittag": "sore",
+  "drei Uhr": "pukul tiga",
+  "etwa um": "sekitar",
+  "Himmel": "langit",
+  "(Subjekt)": "(subjek)",
+  "dunkel": "gelap",
+  "werden": "menjadi",
+  "Regen": "hujan",
+  "fallen": "turun",
+  "vor; vorher": "di depan; sebelum",
+  "sich beeilen": "bergegas",
+  "Mitte, Inneres": "dalam",
+  "hineintun": "memasukkan",
+  "Abend, Nacht": "malam",
+  "benutzen": "memakai"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dilakukan di pagi hari?",
+   "erklaerung": "Kalimat 2: mencuci kemeja dan handuk.",
+   "gruende": [
+    "Gunung tidak disebut.",
+    "Roti dibeli siang hari.",
+    "Benar: kemeja dan handuk dicuci.",
+    "Kemeja dicuci, bukan dibeli."
+   ]
+  },
+  {
+   "frage": "Siang hari pergi ke mana?",
+   "erklaerung": "Kalimat 4: toko dekat rumah.",
+   "gruende": [
+    "Benar: toko di dekat rumah.",
+    "Toserba tidak disebut.",
+    "Restoran tidak disebut.",
+    "Teman tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mengapa cucian cepat dimasukkan?",
+   "erklaerung": "Kalimat 5 dan 6: tampak akan hujan.",
+   "gruende": [
+    "Baru sekitar jam tiga.",
+    "Kotor tidak disebut.",
+    "Pergi tidak disebut.",
+    "Benar: langit gelap sebelum hujan."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 午後?",
+   "erklaerung": "午後 dibaca ごご.",
+   "gruende": [
+    "ごぜん adalah pagi.",
+    "Benar: ごご artinya sore hari.",
+    "ひる ditulis ひる.",
+    "ゆうがた kata lain."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja + のを: (hal) … sebagai objek",
+   "beispiel": "Saya menunggu bus datang."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + 前に: sebelum …",
+   "beispiel": "Saya membaca sebelum tidur."
+  }
+ },
+ "saetze": {
+  "1": "Saya mencuci banyak kemeja dan handuk.",
+  "3": "Siang hari saya membeli roti di toko dekat rumah.",
+  "4": "Sekitar jam tiga sore, langit menjadi gelap.",
+  "5": "Saya cepat-cepat memasukkannya sebelum hujan turun."
+ }
+}

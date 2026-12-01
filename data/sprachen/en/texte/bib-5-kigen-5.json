@@ -1,0 +1,157 @@
+{
+ "titel": "Living with date labels",
+ "woerter": {
+  "Frist": "deadline",
+  "(Zugehörigkeit)": "(of)",
+  "Angabe, Kennzeichnung": "label, indication",
+  "und": "and",
+  "umgehen mit": "to get along with",
+  "Lebensmittel": "food",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "Mindesthaltbarkeitsdatum": "best-before date",
+  "(Partikel: und)": "(particle: and)",
+  "Verbrauchsdatum": "use-by date",
+  "(Subjekt)": "(subject)",
+  "tun, machen": "to do",
+  "dieser": "this",
+  "zwei": "two",
+  "ähneln": "to resemble",
+  "Bedeutung, Sinn": "meaning",
+  "groß; 大きくちがう = sehr verschieden": "big; 大きくちがう = very different",
+  "sich unterscheiden": "to differ",
+  "lecker": "tasty",
+  "essen": "to eat",
+  "(Objekt)": "(object)",
+  "zeigen": "to indicate",
+  "um zu; obwohl": "for doing; although",
+  "(のに対し = während dagegen)": "(のに対し = whereas)",
+  "sicher": "certain",
+  "ausdrücken, anzeigen": "to show, express",
+  "Sache, Ding": "thing",
+  "folglich": "therefore",
+  "ein Tag": "one day",
+  "vorbeigehen": "to walk past",
+  "aus": "from",
+  "からといって = bloß weil": "からといって = just because",
+  "sofort, gleich": "right away",
+  "wegwerfen": "to throw away",
+  "nötig": "necessary",
+  "nicht; es gibt nicht": "not; there is not",
+  "Farbe": "colour",
+  "Duft, Geruch": "smell",
+  "nachprüfen": "to check",
+  "oben; より上 = darüber": "above",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(かどうか = ob)": "(かどうか = whether)",
+  "Urteil": "judgement",
+  "machen": "to make",
+  "gut": "good",
+  "Moment, Lage": "moment, situation",
+  "Supermarkt": "supermarket",
+  "ein wenig": "a little",
+  "(少しでも = wenn auch nur)": "(少しでも = even a little)",
+  "neu": "new",
+  "Ware": "product",
+  "verlangen, bitten um": "to ask for",
+  "Regal": "shelf",
+  "hinterer Teil": "the back",
+  "holen, nehmen": "to take, fetch",
+  "Mensch, Person": "person",
+  "nicht wenige": "not a few",
+  "jener, dieser": "that",
+  "Ergebnis": "result",
+  "vorn, vorderer Teil": "the front",
+  "unverkauft bleiben": "to remain unsold",
+  "noch": "more",
+  "auch": "also",
+  "(にもかかわらず = obwohl)": "(にもかかわらず = although)",
+  "Entsorgung": "disposal",
+  "Sache; das, was …": "thing; the act of …",
+  "werden": "to become",
+  "selbstverständlich": "of course",
+  "Neuheit": "newness",
+  "(気にする = darauf achten)": "(気にする = to care about)",
+  "natürlich": "natural",
+  "es gibt, sein": "there is, to be",
+  "jedoch": "however",
+  "heute Abend": "tonight",
+  "weil": "because",
+  "Joghurt": "yogurt",
+  "wählen": "to choose",
+  "in Verlegenheit sein": "to be troubled",
+  "müsste eigentlich": "should",
+  "jede einzelne Person": "each person",
+  "klein": "small",
+  "Art zu wählen": "way of choosing",
+  "weggeworfen werden": "to be thrown away",
+  "verringern": "to reduce",
+  "führen zu": "to lead to"
+ },
+ "fragen": [
+  {
+   "frage": "Which explanation of the best-before date is correct?",
+   "erklaerung": "Sentence 3: it marks how long food tastes good.",
+   "gruende": [
+    "It restates that it is the limit for eating food while it tastes good.",
+    "Safety is the meaning of the use-by date.",
+    "The text says nothing about shop display limits.",
+    "Sentence 2 says the two differ greatly."
+   ]
+  },
+  {
+   "frage": "Why do the items at the front end up being thrown away?",
+   "erklaerung": "Sentences 6 and 7: many take items from the back, so the front ones stay unsold.",
+   "gruende": [
+    "The text does not say the position changes the taste.",
+    "It restates that many people take newer items from the back.",
+    "The newer items are at the back, not the old ones.",
+    "On the contrary, customers care about freshness."
+   ]
+  },
+  {
+   "frage": "What does the writer advise for food slightly past its best-before date?",
+   "erklaerung": "Sentence 5: check colour and smell, then decide.",
+   "gruende": [
+    "Sentence 4 says there is no need to throw it away at once.",
+    "Cooking it is not mentioned.",
+    "Eyes and nose stand for checking colour and smell.",
+    "Asking the shop is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentences 9 and 10: if you will use it soon, take the front one; this reduces waste.",
+   "gruende": [
+    "The writer talks about shoppers' choices, not shops.",
+    "The point is not about price.",
+    "The writer never asks to change the labels.",
+    "It sums up sentences 9 and 10."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "からといって: just because …, (it does not mean).",
+   "beispiel": "Just because it is expensive does not mean it is good."
+  },
+  "g2": {
+   "bedeutung": "た上で: after doing … (and on that basis).",
+   "beispiel": "Please apply after reading the explanation."
+  },
+  "g3": {
+   "bedeutung": "にもかかわらず: despite, although.",
+   "beispiel": "Many people came despite the rain."
+  }
+ },
+ "saetze": {
+  "1": "The two look alike but differ greatly in meaning.",
+  "2": "The \"best-before\" date shows how long food will taste good, whereas the \"use-by\" date shows how long it is safe to eat.",
+  "3": "So there's no need to throw something out at once just because it's a day past its best-before date.",
+  "4": "Check the color and smell, then decide whether to eat it.",
+  "5": "Yet in supermarkets, quite a few people reach to the back of the shelf for the freshest items.",
+  "6": "As a result, the front items go unsold and are discarded even though they're still edible.",
+  "8": "But if you're going to eat it tonight, taking the yogurt at the front should cause no problem.",
+  "9": "Don't each person's small choices help cut the amount of food thrown away?"
+ }
+}

@@ -1,0 +1,384 @@
+{
+  "id": "bib-5-kenshin-5",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 5,
+  "titleDe": "Aushang: städtische Vorsorgeuntersuchung",
+  "title": [
+    {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+    {"t": "健康診断", "r": "けんこうしんだん", "g": "Vorsorgeuntersuchung"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年度", "r": "こんねんど", "g": "dieses Haushaltsjahr"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+        {"t": "健康診断", "r": "けんこうしんだん", "g": "Vorsorgeuntersuchung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4, "gr": "g2"},
+        {"t": "実施", "r": "じっし", "g": "Durchführung", "j": 3},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "対象", "r": "たいしょう", "g": "Gegenstand", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "四十歳", "r": "よんじゅっさい", "g": "vierzig Jahre alt"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "市内", "r": "しない", "g": "Stadt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住所", "r": "じゅうしょ", "g": "Adresse", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あり", "b": "ある", "g": "haben, vorhanden sein", "j": 5},
+        {"t": "、"},
+        {"t": "勤務先", "r": "きんむさき", "g": "Arbeitsstelle"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "診断", "r": "しんだん", "g": "Untersuchung, Diagnose", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受ける", "r": "うける", "ruby": [["受", "う"], ["ける", ""]], "g": "bekommen", "j": 4},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Teilnehmen können Personen ab vierzig mit Wohnsitz in der Stadt, die keine Untersuchung beim Arbeitgeber erhalten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "六月", "r": "ろくがつ", "g": "Juni"},
+        {"t": "一日", "r": "ついたち", "g": "ein Tag", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "七月", "r": "しちがつ", "g": "Juli"},
+        {"t": "三十一日", "r": "さんじゅういちにち", "g": "der 31."},
+        {"t": "まで", "g": "bis"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "保健", "r": "ほけん", "g": "Gesundheitspflege", "j": 2},
+        {"t": "センター", "g": "Zentrum (Gemeindehaus)", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "、"},
+        {"t": "指定", "r": "してい", "g": "Festlegung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "選べます", "r": "えらべます", "ruby": [["選", "えら"], ["べます", ""]], "b": "選べる", "g": "wählen können"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Zeitraum ist vom 1. Juni bis 31. Juli; neben dem städtischen Gesundheitszentrum können Sie unter den benannten Kliniken wählen."
+    },
+    {
+      "tokens": [
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かかりません", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "追加", "r": "ついか", "g": "zusätzlich", "j": 2},
+        {"t": "検査", "r": "けんさ", "g": "Untersuchung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es entstehen keine Kosten, für manche Zusatzuntersuchungen auf Wunsch fällt jedoch eine Gebühr an."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "受診", "r": "じゅしん", "g": "Teilnahme an der Untersuchung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Für die Untersuchung ist eine Reservierung erforderlich."
+    },
+    {
+      "tokens": [
+        {"t": "五月", "r": "ごがつ", "g": "Mai"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書かれた", "r": "かかれた", "ruby": [["書", "か"], ["かれた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご用意", "r": "ごようい", "ruby": [["ご", ""], ["用意", "ようい"]], "g": "Bereitstellung"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "うえ", "g": "oben, auf", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お申し込み", "r": "おもうしこみ", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anfrage, Anmeldung"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Halten Sie die Nummer aus dem Anschreiben bereit, das Anfang Mai versendet wird, und melden Sie sich telefonisch oder online an."
+    },
+    {
+      "tokens": [
+        {"t": "検査", "r": "けんさ", "g": "Untersuchung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "以降", "r": "いこう", "g": "ab", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やめ", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "、"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "以外", "r": "いがい", "g": "außer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しないで", "b": "する", "g": "machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Essen Sie am Vortag nach 21 Uhr nichts mehr und nehmen Sie am Morgen der Untersuchung nur Wasser zu sich."
+    },
+    {
+      "tokens": [
+        {"t": "薬", "r": "くすり", "g": "Medikament", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲んでいる", "r": "のんでいる", "ruby": [["飲", "の"], ["んでいる", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あらかじめ", "g": "im Voraus", "j": 1},
+        {"t": "医師", "r": "いし", "g": "Ärztin, Arzt", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おすすめ", "g": "empfehlen (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "体調", "r": "たいちょう", "g": "Befinden"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐれない", "b": "すぐれる", "g": "(体調がすぐれない = sich nicht wohlfühlen)", "j": 3, "bg": "ausgezeichnet sein"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "せず", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn Sie sich nicht wohlfühlen, zwingen Sie sich nicht, sondern ändern Sie bitte den Termin."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のうえ(で)",
+      "j": 2,
+      "de": "„nachdem …, bitte dann …“ – förmlich.",
+      "ex": "{内容|ないよう}をご{確認|かくにん}のうえ、お{申|もう}し{込|こ}みください。",
+      "exDe": "Bitte prüfen Sie den Inhalt und melden Sie sich dann an."
+    },
+    {
+      "id": "g2",
+      "pattern": "次の通り",
+      "j": 2,
+      "de": "„wie folgt“.",
+      "ex": "{日程|にってい}は{次|つぎ}の{通|とお}りです。",
+      "exDe": "Der Zeitplan ist wie folgt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この{健康診断|けんこうしんだん}を受けられるのは、どんな人か。",
+      "qDe": "Wer darf teilnehmen?",
+      "options": ["市内の会社で働いている人なら、年齢に関係なくだれでも。", "市に住む四十代以上で、職場で{健診|けんしん}を受けられない人。", "四十歳より若くて、病院に{定期的|ていきてき}に通っている人。", "市の外に住んでいて、勤め先だけが市内にある人。"],
+      "answer": 1,
+      "explain": "Satz 2: ab 40, in der Stadt gemeldet, ohne Untersuchung beim Arbeitgeber.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Entscheidend sind Wohnsitz und Alter.",
+          "ja": "市内に住む四十歳以上の人です。",
+          "stellen": [[1, "四十歳以上で市内に住所があり"]]
+        },
+        {
+          "de": "Das umschreibt Alter, Wohnsitz und fehlende Untersuchung im Betrieb.",
+          "ja": "職場で受けられない人が対象です。",
+          "stellen": [[1, "勤務先で診断を受ける機会のない方"]]
+        },
+        {
+          "de": "Man muss mindestens 40 sein.",
+          "ja": "四十歳以上でなければなりません。",
+          "stellen": [[1, "四十歳以上"]]
+        },
+        {
+          "de": "Ein Wohnsitz in der Stadt ist nötig.",
+          "ja": "市内の住所が必要です。",
+          "stellen": [[1, "市内に住所があり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "申し込むときに用意しておくものはどれか。",
+      "qDe": "Was braucht man bei der Anmeldung?",
+      "options": ["勤め先の会社が発行した、{身分|みぶん}を示す書類。", "いつも通う病院でもらった、薬の名前の{一覧|いちらん}。", "前の年に受けた{検査|けんさ}の{結果|けっか}が書かれた紙。", "事前に送られてくる通知に記された数字。"],
+      "answer": 3,
+      "explain": "Satz 6: die Nummer aus dem Anfang Mai verschickten Schreiben.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Firmenpapiere werden nicht verlangt.",
+          "ja": "会社の書類はいりません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Medikamentenliste wird nicht verlangt.",
+          "ja": "薬の{一覧|いちらん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Alte Ergebnisse werden nicht erwähnt.",
+          "ja": "前の{結果|けっか}は必要ありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Nummer im zugeschickten Schreiben.",
+          "ja": "{案内|あんない}にある番号を用意します。",
+          "stellen": [[5, "案内に書かれた番号"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{検査|けんさ}の日の朝に、してもよいことはどれか。",
+      "qDe": "Was ist am Morgen der Untersuchung erlaubt?",
+      "options": ["のどがかわいたら、水を飲むこと。", "軽い朝ご飯を、少しだけとること。", "温めた牛乳を、一杯だけ飲むこと。", "口がさびしければ、あめをなめること。"],
+      "answer": 0,
+      "explain": "Satz 7: nur Wasser.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Wasser ist ausdrücklich ausgenommen.",
+          "ja": "水はいいと書いてあります。",
+          "stellen": [[6, "水以外のもの"]]
+        },
+        {
+          "de": "Auch wenig Essen ist nicht erlaubt.",
+          "ja": "食べてはいけません。",
+          "stellen": [[6, "口にしないでください"]]
+        },
+        {
+          "de": "Milch ist etwas anderes als Wasser.",
+          "ja": "水以外はだめです。",
+          "stellen": [[6, "水以外"]]
+        },
+        {
+          "de": "Auch ein Bonbon zählt zu allem außer Wasser.",
+          "ja": "あめも口にしてはいけません。",
+          "stellen": [[6, "水以外"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容に合っているものはどれか。",
+      "qDe": "Was stimmt laut Aushang?",
+      "options": ["会場は、市の{保健|ほけん}センター一か所に決められている。", "予約をしていなくても、当日直接行けば受けられる。", "追加の{検査|けんさ}を受けるときは、お金をはらうことになる。", "体の調子が悪くても、予約した日に受ける必要がある。"],
+      "answer": 2,
+      "explain": "Satz 4: Zusatzuntersuchungen kosten Geld.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Man kann auch bestimmte Krankenhäuser wählen.",
+          "ja": "病院も選べます。",
+          "stellen": [[2, "指定の病院から選べます"]]
+        },
+        {
+          "de": "Eine Reservierung ist Pflicht.",
+          "ja": "予約が必要です。",
+          "stellen": [[4, "予約が必要です"]]
+        },
+        {
+          "de": "Das umschreibt, dass für Zusatztests Gebühren anfallen.",
+          "ja": "追加の{検査|けんさ}には料金がかかります。",
+          "stellen": [[3, "料金が必要です"]]
+        },
+        {
+          "de": "Dann soll man den Termin ändern.",
+          "ja": "予約を変更できます。",
+          "stellen": [[8, "予約の変更"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

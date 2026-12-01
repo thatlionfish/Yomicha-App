@@ -1,0 +1,301 @@
+{
+  "id": "bib-1-ongaku-1",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 1,
+  "titleDe": "Aushang: Konzert in der Schule",
+  "title": [
+    {"t": "コンサート", "g": "Konzert", "j": 4},
+    {"t": "の"},
+    {"t": "おしらせ", "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "へや", "g": "Raum", "j": 5},
+        {"t": "で"},
+        {"t": "コンサート", "g": "Konzert", "j": 4},
+        {"t": "を"},
+        {"t": "します", "b": "する", "g": "machen, veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Nächsten Samstag geben wir im großen Saal der Schule ein Konzert."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "から", "g": "von, ab"},
+        {"t": "三時半", "r": "さんじはん", "g": "halb vier"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es dauert von zwei Uhr nachmittags bis halb vier."
+    },
+    {
+      "tokens": [
+        {"t": "学生", "r": "がくせい", "g": "Studierende, Schüler", "j": 5},
+        {"t": "が"},
+        {"t": "ピアノ", "g": "Klavier", "j": 4},
+        {"t": "を"},
+        {"t": "ひい", "b": "ひく", "g": "(ein Instrument) spielen", "j": 5, "gr": "g1"},
+        {"t": "たり", "gr": "g1"},
+        {"t": "、", "gr": "g1"},
+        {"t": "うた", "g": "Lied", "j": 5, "gr": "g1"},
+        {"t": "を", "gr": "g1"},
+        {"t": "うたっ", "b": "うたう", "g": "singen", "j": 5, "gr": "g1"},
+        {"t": "たり", "gr": "g1"},
+        {"t": "します", "b": "する", "g": "machen, veranstalten", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Schüler spielen Klavier oder singen Lieder."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は"},
+        {"t": "かかりません", "b": "かかる", "g": "kosten (Geld, Zeit)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Eintritt ist frei."
+    },
+    {
+      "tokens": [
+        {"t": "どなた", "g": "wer (höflich)", "j": 5},
+        {"t": "でも", "g": "auch; どなたでも = jede Person", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Alle sind herzlich willkommen."
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Raum", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "drinnen", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "のん", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "だり"},
+        {"t": "しないで", "b": "する", "g": "machen, veranstalten", "j": 5, "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "コンサート", "g": "Konzert", "j": 4},
+        {"t": "の"},
+        {"t": "あと", "g": "danach; 〜のあとで = nach …", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "で"},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を"},
+        {"t": "のみ", "b": "のむ", "g": "trinken", "j": 5, "gr": "g3"},
+        {"t": "ながら", "gr": "g3"},
+        {"t": "話しましょう", "r": "はなしましょう", "ruby": [["話", "はな"], ["しましょう", ""]], "b": "話す", "g": "sich unterhalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Lassen Sie uns nach dem Konzert draußen bei einem Kaffee plaudern."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "drinnen", "j": 5},
+        {"t": "の"},
+        {"t": "ロビー", "g": "Foyer", "j": 2},
+        {"t": "で"},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を"},
+        {"t": "出します", "r": "だします", "ruby": [["出", "だ"], ["します", ""]], "b": "出す", "g": "ausgeben, servieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "An Regentagen servieren wir den Kaffee in der Lobby drinnen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たり〜たりします",
+      "j": 5,
+      "de": "た-Form + り: nennt Beispiele für mehrere Handlungen.",
+      "ex": "{日曜日|にちようび}は{本|ほん}を{読|よ}んだり、さんぽしたりします。",
+      "exDe": "Sonntags lese ich zum Beispiel oder gehe spazieren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないでください",
+      "j": 5,
+      "de": "ない-Form + でください: „bitte nicht …“.",
+      "ex": "ここで{写真|しゃしん}をとらないでください。",
+      "exDe": "Bitte hier nicht fotografieren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ながら",
+      "j": 5,
+      "de": "Verbstamm + ながら: „während man …“.",
+      "ex": "{音楽|おんがく}を{聞|き}きながら、りょうりをします。",
+      "exDe": "Ich koche und höre dabei Musik."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "コンサートは何時間ですか。",
+      "qDe": "Wie lange dauert das Konzert?",
+      "options": ["一時間", "一時間半", "二時間", "三時間半"],
+      "answer": 1,
+      "explain": "Satz 2: von 14:00 bis 15:30 Uhr – anderthalb Stunden.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Eine Stunde wäre nur bis drei Uhr.",
+          "ja": "三時までなら一時間です。",
+          "stellen": [[1, "三時半まで"]]
+        },
+        {
+          "de": "Von zwei bis halb vier sind es anderthalb Stunden.",
+          "ja": "二時から三時半まで、一時間半です。",
+          "stellen": [[1, "午後二時から三時半まで"]]
+        },
+        {
+          "de": "二時 ist der Beginn, nicht die Dauer.",
+          "ja": "「二時」ははじまる時間です。",
+          "stellen": [[1, "午後二時から"]]
+        },
+        {
+          "de": "三時半 ist das Ende, nicht die Dauer.",
+          "ja": "「三時半」はおわる時間です。",
+          "stellen": [[1, "三時半まで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このコンサートについて、{正|ただ}しいものはどれですか。",
+      "qDe": "Was stimmt über das Konzert?",
+      "options": ["お金をはらわなくてもいい", "この学校の学生しか行けない", "{毎週|まいしゅう}{土曜日|どようび}にある", "先生がピアノをひく"],
+      "answer": 0,
+      "explain": "Satz 4: お金はかかりません – man muss nichts bezahlen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "お金はかかりません heißt: Der Eintritt kostet nichts.",
+          "ja": "お金はかかりません。",
+          "stellen": [[3, "お金はかかりません"]]
+        },
+        {
+          "de": "Alle dürfen kommen, nicht nur Studierende.",
+          "ja": "どなたでも行くことができます。",
+          "stellen": [[4, "どなたでも来てください"]]
+        },
+        {
+          "de": "Angekündigt ist nur der nächste Samstag.",
+          "ja": "コンサートは{来週|らいしゅう}の{土曜日|どようび}です。",
+          "stellen": [[0, "来週の土曜日"]]
+        },
+        {
+          "de": "Am Klavier sitzen Studierende, nicht Lehrkräfte.",
+          "ja": "ピアノをひくのは学生です。",
+          "stellen": [[2, "学生がピアノをひいたり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨がふったら、どうなりますか。",
+      "qDe": "Was passiert bei Regen?",
+      "options": ["コンサートがなくなる", "コーヒーはたてものの中でもらえる", "コンサートは外のにわでする", "コーヒーはもらえなくなる"],
+      "answer": 1,
+      "explain": "Satz 8: Bei Regen gibt es den Kaffee drinnen im Foyer.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das Konzert findet im Raum statt und fällt nicht aus.",
+          "ja": "コンサートは、へやの中でします。",
+          "stellen": [[0, "へやでコンサート"]]
+        },
+        {
+          "de": "中のロビー liegt im Gebäude – dort wird der Kaffee ausgegeben.",
+          "ja": "中のロビーでコーヒーを出します。",
+          "stellen": [[7, "中のロビーでコーヒーを出します"]]
+        },
+        {
+          "de": "Draußen ist nur der Kaffee bei gutem Wetter, das Konzert nicht.",
+          "ja": "外でするのは、コーヒーの時間です。",
+          "stellen": [[6, "外でコーヒーをのみながら"]]
+        },
+        {
+          "de": "Kaffee gibt es auch bei Regen, nur an einem anderen Ort.",
+          "ja": "雨の日もコーヒーはあります。",
+          "stellen": [[7, "雨の日は、中のロビーでコーヒー"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「午後」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 午後?",
+      "options": ["ごぜん", "ごあと", "ごご", "ここ"],
+      "answer": 2,
+      "explain": "午後 liest man ごご (nachmittags).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "ごぜん ist 午前, der Vormittag.",
+          "ja": "「ごぜん」は「午前」です。",
+          "stellen": [[1, "午後"]]
+        },
+        {
+          "de": "後 liest man allein oft あと, in 午後 aber ご.",
+          "ja": "ここでは「あと」と読みません。",
+          "stellen": [[1, "午後"]]
+        },
+        {
+          "de": "午 = ご, 後 = ご: ごご.",
+          "ja": "「午後」は「ごご」と読みます。",
+          "stellen": [[1, "午後"]]
+        },
+        {
+          "de": "ここ heißt „hier“ – beide Silben von 午後 sind stimmhaft.",
+          "ja": "「ここ」はちがうことばです。",
+          "stellen": [[1, "午後"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,100 @@
+{
+ "titel": "Kerja di restoran",
+ "woerter": {
+  "Restaurant": "restoran",
+  "(Zugehörigkeit)": "(dari)",
+  "Arbeit": "pekerjaan",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "Woche": "minggu",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "dreimal": "tiga kali",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "arbeiten": "bekerja",
+  "Nachmittag": "sore",
+  "fünf Uhr": "pukul lima",
+  "aus": "dari",
+  "neun Uhr": "jam sembilan",
+  "bis": "sampai",
+  "ist": "adalah",
+  "Gast": "tamu",
+  "Wasser": "air",
+  "(Objekt)": "(objek)",
+  "hinausstellen": "mengeluarkan",
+  "Essen, Gericht": "masakan",
+  "tragen": "membawa",
+  "Speisekarte": "menu",
+  "Name": "nama",
+  "sich merken": "menghafal",
+  "(Subjekt)": "(subjek)",
+  "anstrengend": "berat",
+  "(Vergangenheit)": "(lampau)",
+  "auch, selbst": "juga",
+  "jetzt": "sekarang",
+  "schon; もう一度 = noch einmal": "sudah",
+  "kein Problem": "tidak apa-apa",
+  "danach": "setelah, nanti",
+  "essen": "makan",
+  "Reis, Essen": "nasi, makanan",
+  "sehr": "sangat",
+  "lecker": "enak"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa kali seminggu?",
+   "erklaerung": "Kalimat 1: tiga kali.",
+   "gruende": [
+    "Bukan sekali.",
+    "Benar: tiga kali.",
+    "Lima adalah jam.",
+    "Sembilan adalah jam."
+   ]
+  },
+  {
+   "frage": "Apa pekerjaannya?",
+   "erklaerung": "Kalimat 3: menyajikan air dan makanan.",
+   "gruende": [
+    "Tidak memasak.",
+    "Tidak mencuci piring.",
+    "Hanya menghafal.",
+    "Benar: menyajikan air dan makanan."
+   ]
+  },
+  {
+   "frage": "Apa yang sulit di awal?",
+   "erklaerung": "Kalimat 4: menghafal nama menu.",
+   "gruende": [
+    "Benar: menghafal nama menu.",
+    "Kerja sore hari.",
+    "Tidak ada surat.",
+    "Tidak soal uang."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 九時?",
+   "erklaerung": "九時 dibaca くじ.",
+   "gruende": [
+    "きゅうじつ ditulis 休日.",
+    "くがつ ditulis 九月.",
+    "Benar: 九時 dibaca くじ.",
+    "ここのつ ditulis 九つ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + いる: sedang / rutin",
+   "beispiel": "Kakak saya bekerja di bank."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + の後で: setelah …",
+   "beispiel": "Mari bertemu setelah pelajaran."
+  }
+ },
+ "saetze": {
+  "0": "Saya bekerja di restoran tiga kali seminggu.",
+  "1": "Jam kerjanya dari pukul lima sore sampai sembilan.",
+  "2": "Saya menyajikan air kepada tamu dan mengantar makanan.",
+  "3": "Menghafal nama-nama di menu dulu sulit."
+ }
+}

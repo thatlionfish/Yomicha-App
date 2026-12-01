@@ -1,0 +1,292 @@
+{
+  "id": "bib-2-taisou-2",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Frühsport im Park",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "体そう", "r": "たいそう", "ruby": [["体", "たい"], ["そう", ""]], "g": "Gymnastik", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "六時半", "r": "ろくじはん", "g": "halb sieben"},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "体そう", "r": "たいそう", "ruby": [["体", "たい"], ["そう", ""]], "g": "Gymnastik", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "している", "b": "する", "g": "machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ほとんど", "g": "fast alle", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "お年より", "r": "おとしより", "ruby": [["お", ""], ["年", "とし"], ["より", ""]], "g": "ältere Menschen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Teilnehmenden sind fast alle ältere Menschen."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "目", "r": "め", "g": "Auge; 目がさめる = aufwachen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "さめた", "b": "さめる", "g": "目がさめる = aufwachen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "後ろ", "r": "うしろ", "ruby": [["後", "うし"], ["ろ", ""]], "g": "hinten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立って", "r": "たって", "ruby": [["立", "た"], ["って", ""]], "b": "立つ", "g": "sich stellen", "j": 5, "gr": "g1"},
+        {"t": "みました", "b": "みる", "g": "ausprobieren (〜てみる)", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eines Tages bin ich früh aufgewacht und habe mich auch hinten dazugestellt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "たった", "g": "nur", "j": 3},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あたたかく", "b": "あたたかい", "g": "warm", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es waren nur zehn Minuten, aber mein Körper wurde warm, und es tat gut."
+    },
+    {
+      "tokens": [
+        {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "zu Ende sein", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "おばあさん", "g": "ältere Dame", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "「"},
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけて", "b": "かける", "g": "こえをかける = ansprechen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als es vorbei war, sagte eine alte Frau zu mir: „Komm morgen wieder.“"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "三回", "r": "さんかい", "g": "dreimal", "gr": "g2"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "通っています", "r": "かよっています", "ruby": [["通", "かよ"], ["っています", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Seitdem gehe ich etwa dreimal pro Woche hin."
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "よる", "g": "Nacht", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "よく", "g": "oft", "j": 5},
+        {"t": "ねむれるように", "b": "ねむれる", "g": "schlafen können"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich schlafe nachts jetzt auch besser als früher."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "て-Form + みる: ausprobieren.",
+      "ex": "{一度|いちど}{食|た}べてみます。",
+      "exDe": "Ich probiere es einmal."
+    },
+    {
+      "id": "g2",
+      "pattern": "週に〜回",
+      "j": 4,
+      "de": "Zeitraum + に + Anzahl: … mal pro …",
+      "ex": "{月|つき}に{二回|にかい}{行|い}きます。",
+      "exDe": "Ich gehe zweimal im Monat."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "体そうに来ている人は、どんな人が多いですか。",
+      "qDe": "Wer macht meist mit?",
+      "options": ["年を{取|と}った人", "学生", "子ども", "会社の人"],
+      "answer": 0,
+      "explain": "Satz 2: ältere Menschen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Umschreibt お年より.",
+          "ja": "お年よりです。",
+          "stellen": [[1, "ほとんどがお年よりです"]]
+        },
+        {
+          "de": "Studierende kommen nicht vor.",
+          "ja": "学生はでてきません。",
+          "stellen": [[1, "お年より"]]
+        },
+        {
+          "de": "Kinder kommen nicht vor.",
+          "ja": "子どもはでてきません。",
+          "stellen": [[1, "お年より"]]
+        },
+        {
+          "de": "Firmenleute kommen nicht vor.",
+          "ja": "会社の話はありません。",
+          "stellen": [[1, "さんかしている人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめて体そうをしたのは、どうしてですか。",
+      "qDe": "Warum machte „ich“ erstmals mit?",
+      "options": ["医者にすすめられたから", "おばあさんにたのまれたから", "いつもより早く起きたから", "夜ねられなかったから"],
+      "answer": 2,
+      "explain": "Satz 3: früh aufgewacht.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Ein Arzt kommt nicht vor.",
+          "ja": "医者はでてきません。",
+          "stellen": [[2, "わたしも"]]
+        },
+        {
+          "de": "Die Dame sprach erst danach.",
+          "ja": "こえをかけたのは後です。",
+          "stellen": [[4, "おばあさんが"]]
+        },
+        {
+          "de": "Umschreibt 早く目がさめた.",
+          "ja": "早く目がさめたからです。",
+          "stellen": [[2, "早く目がさめたので"]]
+        },
+        {
+          "de": "Das ist erst die Folge.",
+          "ja": "ねむれるようになったのは後です。",
+          "stellen": [[6, "よるもよくねむれる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "体そうを{続|つづ}けて、どんな{変化|へんか}がありましたか。",
+      "qDe": "Was änderte sich?",
+      "options": ["朝ねぼうするようになった", "体そうの先生になった", "{公園|こうえん}に行かなくなった", "ねむりがよくなった"],
+      "answer": 3,
+      "explain": "Satz 7: besserer Schlaf.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "ねぼうは書いていません。",
+          "stellen": [[2, "早く目がさめた"]]
+        },
+        {
+          "de": "Sie nimmt nur teil.",
+          "ja": "通っているだけです。",
+          "stellen": [[5, "通っています"]]
+        },
+        {
+          "de": "Im Gegenteil.",
+          "ja": "通っています。",
+          "stellen": [[5, "週に三回ぐらい通っています"]]
+        },
+        {
+          "de": "Umschreibt よくねむれる.",
+          "ja": "よくねむれるようになりました。",
+          "stellen": [[6, "よるもよくねむれるようになりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「たった{十分|じゅうふん}」の「たった」の意味はどれですか。",
+      "qDe": "Was bedeutet „たった“?",
+      "options": ["もっと", "わずか", "やっと", "いつも"],
+      "answer": 1,
+      "explain": "たった = nur.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "もっと heißt mehr.",
+          "ja": "多くする意味です。",
+          "stellen": [[3, "たった"]]
+        },
+        {
+          "de": "たった betont die kleine Menge.",
+          "ja": "少ない、という気もちです。",
+          "stellen": [[3, "たった十分"]]
+        },
+        {
+          "de": "やっと heißt endlich.",
+          "ja": "時間がかかった意味です。",
+          "stellen": [[3, "たった"]]
+        },
+        {
+          "de": "いつも heißt immer.",
+          "ja": "回数のことばです。",
+          "stellen": [[3, "たった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

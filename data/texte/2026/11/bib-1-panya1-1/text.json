@@ -1,0 +1,265 @@
+{
+  "id": "bib-1-panya1-1",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Die Bäckerei am Morgen",
+  "title": [
+    {"t": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "パン", "g": "Brot", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "みせ", "b": "みせる", "g": "Laden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ちかく", "b": "ちかい", "g": "Nähe; 〜のちかく = in der Nähe von …", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "から", "g": "aus"},
+        {"t": "あいています", "b": "あく", "g": "geöffnet sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Sie hat ab sieben Uhr morgens geöffnet."
+    },
+    {
+      "tokens": [
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "メロンパン", "g": "Melonen-Brötchen (süß)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "ごろ", "g": "etwa um", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5, "gr": "g1"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gegen neun Uhr gibt es sie schon nicht mehr."
+    },
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "はやく", "b": "はやい", "g": "früh", "j": 5},
+        {"t": "おきて", "b": "おきる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Heute bin ich früh aufgestanden und habe zwei gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "あげます", "b": "あげる", "g": "geben (an andere)", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eines gebe ich meiner Mutter."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "あまくて", "b": "あまい", "g": "süß", "j": 5},
+        {"t": "、"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "もう〜ない",
+      "j": 4,
+      "de": "もう + Verneinung: nicht mehr.",
+      "ex": "お{金|かね}はもうありません。",
+      "exDe": "Ich habe kein Geld mehr."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にあげる",
+      "j": 5,
+      "de": "Person + にあげる: jemandem etwas geben.",
+      "ex": "{妹|いもうと}にペンをあげます。",
+      "exDe": "Ich gebe meiner Schwester einen Stift."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "みせは何時にあきますか。",
+      "qDe": "Wann öffnet der Laden?",
+      "options": ["午前六時", "午前九時", "ひるの十二時", "午前七時"],
+      "answer": 3,
+      "explain": "Satz 2: ab sieben.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Sechs Uhr steht nicht da.",
+          "ja": "六時ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um neun ist das Brot schon weg.",
+          "ja": "九時はパンがなくなる時間です。",
+          "stellen": [[3, "九時ごろ"]]
+        },
+        {
+          "de": "Mittags steht nicht da.",
+          "ja": "ひるではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ab sieben Uhr morgens.",
+          "ja": "あさ七時です。",
+          "stellen": [[1, "あさ七時"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "九時ごろ、メロンパンはどうなりますか。",
+      "qDe": "Was ist um neun mit den Melonenbrötchen?",
+      "options": ["{安|やす}くなります。", "{全部|ぜんぶ}{売|う}れて、なくなります。", "{新|あたら}しいものが来ます。", "大きくなります。"],
+      "answer": 1,
+      "explain": "Satz 4: ausverkauft.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Rabatt wird nicht genannt.",
+          "ja": "{安|やす}くなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Dann sind keine mehr da.",
+          "ja": "もうありません。",
+          "stellen": [[3, "もうありません"]]
+        },
+        {
+          "de": "Nachschub wird nicht genannt.",
+          "ja": "{新|あたら}しいものは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Größer werden sie nicht.",
+          "ja": "大きさの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人はパンをどうしますか。",
+      "qDe": "Was macht die Person mit den Brötchen?",
+      "options": ["二つとも{自分|じぶん}で食べます。", "二つとも母にあげます。", "{自分|じぶん}と母で一つずつにします。", "友だちに一つあげます。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: zwei gekauft, eins für die Mutter.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Eines wird verschenkt.",
+          "ja": "一つはあげます。",
+          "stellen": [[5, "あげます"]]
+        },
+        {
+          "de": "Nur eines geht an die Mutter.",
+          "ja": "母は一つです。",
+          "stellen": [[5, "一つは"]]
+        },
+        {
+          "de": "Richtig: Eins für sich, eins für die Mutter.",
+          "ja": "一つは母にあげます。",
+          "stellen": [[5, "一つは母に"]]
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「二つ」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 二つ?",
+      "options": ["ふたつ", "ひとつ", "みっつ", "よっつ"],
+      "answer": 0,
+      "explain": "二つ liest man ふたつ.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: ふたつ heißt zwei Stück.",
+          "ja": "二つ（ふたつ）です。",
+          "stellen": [[4, "二つ"]]
+        },
+        {
+          "de": "ひとつ ist 一つ.",
+          "ja": "ひとつは一つです。",
+          "stellen": []
+        },
+        {
+          "de": "みっつ ist 三つ.",
+          "ja": "みっつは三つです。",
+          "stellen": []
+        },
+        {
+          "de": "よっつ ist 四つ.",
+          "ja": "よっつは四つです。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

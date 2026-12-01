@@ -1,0 +1,343 @@
+{
+  "id": "bib-2-mejiro-2",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Der Vogel vor meinem Fenster",
+  "title": [
+    {"t": "へや", "g": "Zimmer", "j": 5},
+    {"t": "から"},
+    {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+    {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "が"},
+        {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が"},
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "に"},
+        {"t": "来ます", "r": "きます", "ruby": [["来", "き"], ["ます", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn der Frühling kommt, besucht jeden Morgen ein kleiner Vogel diesen Baum."
+    },
+    {
+      "tokens": [
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "は"},
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Auge", "j": 5},
+        {"t": "の"},
+        {"t": "まわり", "g": "Umgebung; um … herum", "j": 4},
+        {"t": "が"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es ist ein Vogel mit grünem Körper und weißen Ringen um die Augen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "の"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "で"},
+        {"t": "しらべたら", "b": "しらべる", "g": "nachschlagen", "j": 4},
+        {"t": "、"},
+        {"t": "メジロ", "g": "Brillenvogel"},
+        {"t": "と"},
+        {"t": "いう", "g": "namens", "j": 5},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "分かりました", "r": "わかりました", "ruby": [["分", "わ"], ["かりました", ""]], "b": "分かる", "g": "herausfinden, verstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich in einem Buch aus der Bibliothek nachschlug, fand ich heraus, dass er Mejiro (Brillenvogel) heißt."
+    },
+    {
+      "tokens": [
+        {"t": "メジロ", "g": "Brillenvogel"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "あまい", "g": "süß", "j": 5},
+        {"t": "物", "r": "もの", "g": "Ding", "j": 5},
+        {"t": "が"},
+        {"t": "すきだ", "b": "すき", "g": "gern mögen", "j": 5, "gr": "g2"},
+        {"t": "そう", "g": "wohl, wie es aussieht", "j": 5, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Brillenvogel soll Süßes mögen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "に"},
+        {"t": "切った", "r": "きった", "ruby": [["切", "き"], ["った", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "みかん", "g": "Mandarine"},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "弟", "r": "おとうと", "g": "jüngerer Bruder", "j": 5},
+        {"t": "と"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "に"},
+        {"t": "つけて", "b": "つける", "g": "befestigen", "j": 5, "gr": "g1"},
+        {"t": "みました", "b": "みる", "g": "(in 〜てみる) ausprobieren", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb habe ich mit meinem kleinen Bruder halbierte Mandarinen an den Baum gesteckt."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "二わ", "r": "にわ", "ruby": [["二", "に"], ["わ", ""]], "g": "zwei (Vögel)", "j": 5},
+        {"t": "の"},
+        {"t": "メジロ", "g": "Brillenvogel"},
+        {"t": "が"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "、"},
+        {"t": "おいしそうに", "b": "おいしい", "g": "genüsslich", "j": 5},
+        {"t": "食べていました", "r": "たべていました", "ruby": [["食", "た"], ["べていました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "びっくり", "g": "Erschrecken"},
+        {"t": "させないように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "を"},
+        {"t": "開けず", "r": "あけず", "ruby": [["開", "あ"], ["けず", ""]], "b": "開ける", "g": "öffnen", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "、"},
+        {"t": "しずかに", "b": "しずか", "g": "leise", "j": 5},
+        {"t": "見ています", "r": "みています", "ruby": [["見", "み"], ["ています", ""]], "b": "見る", "g": "schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Um sie nicht zu erschrecken, beobachte ich sie leise, ohne das Fenster zu öffnen."
+    },
+    {
+      "tokens": [
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を"},
+        {"t": "とりたい", "b": "とる", "g": "(ein Foto) machen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "に"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "の"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "を"},
+        {"t": "習っています", "r": "ならっています", "ruby": [["習", "なら"], ["っています", ""]], "b": "習う", "g": "lernen (bei jemandem)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ich möchte sie fotografieren, deshalb lasse ich mir gerade von meinem Vater die Kamera erklären."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "て-Form + みる: etwas ausprobieren.",
+      "ex": "この{料理|りょうり}を{食|た}べてみてください。",
+      "exDe": "Probier doch mal dieses Gericht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ（伝聞）",
+      "j": 4,
+      "de": "Einfache Form + そうだ: Gehörtes oder Gelesenes weitergeben.",
+      "ex": "あしたは{雨|あめ}だそうです。",
+      "exDe": "Morgen soll es regnen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ずに",
+      "j": 4,
+      "de": "ない-Stamm + ずに: „ohne zu …“.",
+      "ex": "{朝|あさ}ご{飯|はん}を{食|た}べずに{出|で}かけました。",
+      "exDe": "Ich bin ohne Frühstück losgegangen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "メジロはどんな鳥ですか。",
+      "qDe": "Wie sieht der Brillenvogel aus?",
+      "options": ["白い体で、目のまわりがみどりの鳥", "みどりの体で、目のまわりに白いわがある鳥", "大きくて、目のまわりが黒い鳥", "みかんと同じ色の鳥"],
+      "answer": 1,
+      "explain": "Satz 3: grüner Körper, weiß um die Augen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Farben sind vertauscht.",
+          "ja": "色が{反対|はんたい}です。",
+          "stellen": [[2, "体はみどりで、目のまわりが白い"]]
+        },
+        {
+          "de": "Genau so beschreibt der Text den Vogel.",
+          "ja": "体はみどりで、目のまわりが白いです。",
+          "stellen": [[2, "体はみどりで、目のまわりが白い鳥です"]]
+        },
+        {
+          "de": "Der Vogel ist klein.",
+          "ja": "小さい鳥です。",
+          "stellen": [[1, "小さい鳥"]]
+        },
+        {
+          "de": "Die Mandarine ist sein Futter, nicht seine Farbe.",
+          "ja": "みかんは食べ物です。",
+          "stellen": [[5, "みかん"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "どうして木にみかんをつけましたか。",
+      "qDe": "Warum wurde eine Mandarine an den Baum gehängt?",
+      "options": ["メジロがあまい食べ物をこのむと知ったから", "弟がみかんをきらいだったから", "木を春らしくしたかったから", "図書館の人にたのまれたから"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Weil der Vogel Süßes mag.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "あまい食べ物をこのむ umschreibt あまい物がすき.",
+          "ja": "メジロはあまい物がすきだからです。",
+          "stellen": [[4, "あまい物がすきだそうです"]]
+        },
+        {
+          "de": "Was der Bruder mag, steht nicht da.",
+          "ja": "弟のすきな物は書いてありません。",
+          "stellen": [[5, "弟と"]]
+        },
+        {
+          "de": "Um Schmuck ging es nicht.",
+          "ja": "かざりではありません。",
+          "stellen": [[5, "木につけてみました"]]
+        },
+        {
+          "de": "In der Bibliothek wurde nur nachgeschlagen.",
+          "ja": "図書館ではしらべただけです。",
+          "stellen": [[3, "図書館の本でしらべたら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "まどを開けないで見ているのは、どうしてですか。",
+      "qDe": "Warum bleibt das Fenster beim Beobachten zu?",
+      "options": ["外がまださむいから", "写真がきれいにとれるから", "鳥がおどろいてにげないようにするため", "父に開けるなと言われたから"],
+      "answer": 2,
+      "explain": "Satz 8: Die Vögel sollen nicht erschrecken.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Von Kälte ist nicht die Rede.",
+          "ja": "{寒|さむ}さのことは書いてありません。",
+          "stellen": [[7, "まどを開けずに"]]
+        },
+        {
+          "de": "Fotos will „ich“ erst noch machen lernen.",
+          "ja": "写真はりゆうではありません。",
+          "stellen": [[8, "写真をとりたいので"]]
+        },
+        {
+          "de": "おどろいてにげないように umschreibt びっくりさせないように.",
+          "ja": "鳥をびっくりさせないためです。",
+          "stellen": [[7, "びっくりさせないように"]]
+        },
+        {
+          "de": "Der Vater zeigt nur die Kamera.",
+          "ja": "父はカメラを教えています。",
+          "stellen": [[8, "父にカメラの使い方を習っています"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「すきだそうです」の「そうです」は、どんな意味ですか。",
+      "qDe": "Was bedeutet „そうです“ in „すきだそうです“?",
+      "options": ["今にもそうなりそうだ", "本や人から知ったことだ", "{自分|じぶん}がそうしたいと思う", "そうしなければならない"],
+      "answer": 1,
+      "explain": "Einfache Form + そうです gibt Gelesenes oder Gehörtes weiter.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre der Stamm + そうです (降りそうです).",
+          "ja": "これは「ふりそう」の使い方です。",
+          "stellen": [[4, "だそうです"]]
+        },
+        {
+          "de": "Nach der einfachen Form steht そうです für eine Information von außen.",
+          "ja": "本でしらべて知ったことです。",
+          "stellen": [[4, "すきだそうです"]]
+        },
+        {
+          "de": "Ein Wunsch wäre 〜たい.",
+          "ja": "したいことではありません。",
+          "stellen": [[4, "そうです"]]
+        },
+        {
+          "de": "Eine Pflicht wäre 〜なければならない.",
+          "ja": "「しなければ」の意味はありません。",
+          "stellen": [[4, "そうです"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

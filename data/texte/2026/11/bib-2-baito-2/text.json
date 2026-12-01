@@ -1,0 +1,324 @@
+{
+  "id": "bib-2-baito-2",
+  "date": "2026-11-24",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Mein neuer Nebenjob",
+  "title": [
+    {"t": "アルバイト", "g": "Nebenjob, Aushilfsjob", "j": 4},
+    {"t": "を"},
+    {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で"},
+        {"t": "アルバイト", "g": "Nebenjob, Aushilfsjob", "j": 4},
+        {"t": "を"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に"},
+        {"t": "三日", "r": "みっか", "g": "drei Tage", "j": 5},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "が"},
+        {"t": "終わって", "r": "おわって", "ruby": [["終", "お"], ["わって", ""]], "b": "終わる", "g": "zu Ende sein", "gr": "g1"},
+        {"t": "から", "gr": "g1"},
+        {"t": "、"},
+        {"t": "夕方", "r": "ゆうがた", "g": "früher Abend", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "から"},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "はたらきます", "b": "はたらく", "g": "arbeiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich arbeite drei Tage pro Woche nach der Schule von fünf bis acht Uhr abends."
+    },
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit, Aufgabe", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を"},
+        {"t": "ならべ", "b": "ならべる", "g": "aufreihen, einräumen", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "で"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を"},
+        {"t": "もらっ", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "たり"},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことです = besteht darin, …", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zu meiner Arbeit gehört es, Brot einzuräumen und an der Kasse zu kassieren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "おきゃくさん", "g": "Kunde, Kundin"},
+        {"t": "の"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "が"},
+        {"t": "はやくて", "b": "はやい", "g": "schnell", "j": 5},
+        {"t": "、"},
+        {"t": "よく", "g": "gut", "j": 5},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "verstehen", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am Anfang sprachen die Kunden so schnell Japanisch, dass ich es nicht gut verstand."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "店長", "r": "てんちょう", "g": "Filialleiter, Filialleiterin"},
+        {"t": "が"},
+        {"t": "やさしく", "b": "やさしい", "g": "freundlich", "j": 5},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "beibringen, erklären", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は"},
+        {"t": "あまり", "g": "(nicht) sehr", "j": 5},
+        {"t": "こまりません", "b": "こまる", "g": "Probleme haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Aber weil der Filialleiter es mir freundlich beigebracht hat, habe ich jetzt kaum noch Probleme."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が"},
+        {"t": "しまる", "g": "schließen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "のこった", "b": "のこる", "g": "übrig bleiben", "j": 4},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を"},
+        {"t": "安く", "r": "やすく", "ruby": [["安", "やす"], ["く", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache; 〜ことです = besteht darin, …", "j": 4, "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "できる", "g": "können", "j": 5, "gr": "g3"},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "うれしい", "g": "froh, schön", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "もっと", "g": "mehr", "j": 5},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit; Stunden", "j": 5},
+        {"t": "はたらいて", "b": "はたらく", "g": "arbeiten", "j": 5, "gr": "g4"},
+        {"t": "みたい", "b": "みる", "g": "(versuchen)", "j": 5, "gr": "g4"},
+        {"t": "と"},
+        {"t": "思っています", "r": "おもっています", "ruby": [["思", "おも"], ["っています", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "て-Form + から: „nachdem …“, „erst …, dann …“.",
+      "ex": "{手|て}をあらってから、{食|た}べます。",
+      "exDe": "Ich esse, nachdem ich mir die Hände gewaschen habe."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Grund, sachlich und höflich: „weil …“.",
+      "ex": "{雨|あめ}がふっているので、{出|で}かけません。",
+      "exDe": "Weil es regnet, gehe ich nicht raus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことができる",
+      "j": 4,
+      "de": "Wörterbuchform + ことができる: „kann …“, „es ist möglich, …“.",
+      "ex": "ここでお{茶|ちゃ}を{飲|の}むことができます。",
+      "exDe": "Hier kann man Tee trinken."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜てみたい",
+      "j": 4,
+      "de": "て-Form + みたい: „möchte (einmal) versuchen …“.",
+      "ex": "{着物|きもの}を{着|き}てみたいです。",
+      "exDe": "Ich möchte einmal einen Kimono anziehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はいつアルバイトをしていますか。",
+      "qDe": "Wann arbeitet „ich“ im Nebenjob?",
+      "options": ["毎日、朝から", "一週間のうち三日、学校のあと", "土曜日と日曜日だけ", "学校に行く前"],
+      "answer": 1,
+      "explain": "Satz 2: 週に三日、学校が終わってから – dreimal pro Woche nach der Schule.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Weder täglich noch morgens: Es sind drei Tage pro Woche, ab dem frühen Abend.",
+          "ja": "毎日ではありません。週に三日、夕方からです。",
+          "stellen": [[1, "週に三日"], [1, "夕方五時から"]]
+        },
+        {
+          "de": "„Drei Tage in der Woche, nach der Schule“ umschreibt 週に三日、学校が終わってから.",
+          "ja": "「週に三日、学校が終わってから」と同じ意味です。",
+          "stellen": [[1, "週に三日、学校が終わってから"]]
+        },
+        {
+          "de": "Vom Wochenende ist nicht die Rede – genannt sind drei Tage nach dem Unterricht.",
+          "ja": "土曜日と日曜日だけとは書いてありません。",
+          "stellen": [[1, "週に三日"]]
+        },
+        {
+          "de": "Falsche Reihenfolge: Gearbeitet wird erst, wenn die Schule vorbei ist.",
+          "ja": "学校の前ではなくて、学校のあとです。",
+          "stellen": [[1, "学校が終わってから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめ、何がたいへんでしたか。",
+      "qDe": "Was war am Anfang schwierig?",
+      "options": ["パンをならべること", "おきゃくさんの話を聞きとること", "お金をかぞえること", "朝早く起きること"],
+      "answer": 1,
+      "explain": "Satz 4: Die Kunden sprachen schnell, „ich“ hat sie nicht gut verstanden.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Brote einzuräumen gehört zur Arbeit, wird aber nicht als schwierig beschrieben.",
+          "ja": "パンをならべるのがたいへんだとは書いてありません。",
+          "stellen": [[2, "パンをならべたり"]]
+        },
+        {
+          "de": "Die Kunden sprachen schnell und „ich“ habe sie nicht gut verstanden – also war das Zuhören schwer.",
+          "ja": "おきゃくさんの日本語がはやくて、よく{分|わ}かりませんでした。",
+          "stellen": [[3, "日本語がはやくて、よく分かりませんでした"]]
+        },
+        {
+          "de": "Geld an der Kasse anzunehmen wird nur als Aufgabe genannt, nicht als Problem.",
+          "ja": "お金は仕事の一つです。たいへんだとは書いてありません。",
+          "stellen": [[2, "レジでお金をもらったり"]]
+        },
+        {
+          "de": "Vom frühen Aufstehen steht nichts da – gearbeitet wird abends.",
+          "ja": "仕事は夕方からです。朝早く起きる話はありません。",
+          "stellen": [[1, "夕方五時から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、あまりこまらないのはどうしてですか。",
+      "qDe": "Warum gibt es jetzt kaum noch Probleme?",
+      "options": ["日本語のじゅぎょうに行ったから", "店長がていねいに{説明|せつめい}してくれたから", "仕事がかんたんになったから", "おきゃくさんが少なくなったから"],
+      "answer": 1,
+      "explain": "Satz 4 und 5: Anfangs war es schwer, aber die Filialleiterin hat es freundlich erklärt (やさしく).",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Von einem Japanischkurs steht nichts im Text.",
+          "ja": "じゅぎょうのことは書いてありません。",
+          "stellen": [[4, "店長がやさしく教えてくれた"]]
+        },
+        {
+          "de": "„Sorgfältig erklärt“ umschreibt 店長がやさしく教えてくれた – das ist der Grund (ので).",
+          "ja": "店長がやさしく教えてくれたからです。",
+          "stellen": [[4, "店長がやさしく教えてくれたので"]]
+        },
+        {
+          "de": "Die Arbeit selbst ist nicht leichter geworden; geholfen hat die Erklärung.",
+          "ja": "仕事がかわったのではありません。教えてもらいました。",
+          "stellen": [[4, "教えてくれたので"]]
+        },
+        {
+          "de": "Über weniger Kundschaft sagt der Text nichts.",
+          "ja": "おきゃくさんが少なくなったとは書いてありません。",
+          "stellen": [[4, "店長がやさしく教えてくれた"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「夕方」の読み方はどれですか。",
+      "qDe": "Wie liest man 夕方?",
+      "options": ["ゆうがた", "ゆうかた", "ゆうほう", "よるがた"],
+      "answer": 0,
+      "explain": "夕方 liest man ゆうがた (früher Abend).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "夕 = ゆう, 方 = がた: ゆうがた (früher Abend).",
+          "ja": "「夕方」は「ゆうがた」と読みます。",
+          "stellen": [[1, "夕方"]]
+        },
+        {
+          "de": "In diesem Wort wird 方 stimmhaft: がた, nicht かた.",
+          "ja": "ここは「かた」ではなくて「がた」です。",
+          "stellen": [[1, "夕方"]]
+        },
+        {
+          "de": "ほう ist eine andere Lesung von 方, etwa in „この方“ der Richtung – hier heißt es がた.",
+          "ja": "「ほう」は方向（ほうこう）の読み方です。",
+          "stellen": [[1, "夕方"]]
+        },
+        {
+          "de": "夕 liest man ゆう; よる ist die Lesung des Zeichens 夜.",
+          "ja": "「よる」は「夜」の読み方です。",
+          "stellen": [[1, "夕方"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

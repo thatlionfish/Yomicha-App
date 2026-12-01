@@ -1,0 +1,359 @@
+{
+  "id": "bib-4-kansou-4",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Trockene Zimmerluft im Winter",
+  "title": [
+    {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "空気", "r": "くうき", "g": "Luft", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "起きた", "r": "おきた", "ruby": [["起", "お"], ["きた", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "のど", "g": "Kehle", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "痛い", "r": "いたい", "ruby": [["痛", "いた"], ["い", ""]], "g": "schmerzhaft", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Winter hat man beim Aufwachen manchmal Halsschmerzen."
+    },
+    {
+      "tokens": [
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "もともと", "g": "ursprünglich", "j": 2},
+        {"t": "かわいている", "b": "かわく", "g": "trocken sein", "j": 4},
+        {"t": "うえ", "g": "(うえに = obendrein)", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "さらに", "g": "außerdem", "j": 3},
+        {"t": "かわく", "g": "trocken werden", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn die Außenluft ist ohnehin trocken, und mit Klimaanlage wird es im Zimmer noch trockener."
+    },
+    {
+      "tokens": [
+        {"t": "かわいた", "b": "かわく", "g": "trocken werden", "j": 4},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "はだ", "g": "Haut", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "よくない", "b": "よい", "g": "nicht gut", "j": 5, "bg": "gut"},
+        {"t": "と", "g": "und"},
+        {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "sagen; 〜と言われている = man sagt, dass …", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "考えられる", "r": "かんがえられる", "ruby": [["考", "かんが"], ["えられる", ""]], "b": "考える", "g": "denken", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水分", "r": "すいぶん", "g": "Wasser(gehalt)", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "加える", "r": "くわえる", "ruby": [["加", "くわ"], ["える", ""]], "g": "hinzufügen", "j": 3},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくて", "b": "ない", "g": "nicht haben", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "洗った", "r": "あらった", "ruby": [["洗", "あら"], ["った", ""]], "b": "洗う", "g": "waschen", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かけて", "b": "かける", "g": "aufhängen", "j": 5},
+        {"t": "おけば", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "程度", "r": "ていど", "g": "ungefähr", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "役", "r": "やく", "g": "役に立つ = nützlich sein", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立つ", "r": "たつ", "ruby": [["立", "た"], ["つ", ""]], "g": "stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch ohne Gerät hilft es bis zu einem gewissen Grad, gewaschene Kleidung im Zimmer aufzuhängen."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "コップ", "g": "Becher, Glas", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "机", "r": "つくえ", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置く", "r": "おく", "ruby": [["置", "お"], ["く", ""]], "g": "legen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "、"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Manche stellen auch einfach ein Glas Wasser auf den Schreibtisch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "水分", "r": "すいぶん", "g": "Wasser(gehalt)", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "増やし", "r": "ふやし", "ruby": [["増", "ふ"], ["やし", ""]], "b": "増やす", "g": "erhöhen", "j": 3},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ぬれて", "b": "ぬれる", "g": "nass werden", "j": 4},
+        {"t": "、"},
+        {"t": "カビ", "g": "Schimmel"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生えやすく", "r": "はえやすく", "ruby": [["生", "は"], ["えやすく", ""]], "b": "生えやすい", "g": "leicht wachsen (Schimmel)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Allerdings: Gibt man zu viel Feuchtigkeit hinzu, werden die Fenster nass, und es bildet sich leichter Schimmel."
+    },
+    {
+      "tokens": [
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "、"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れかえる", "r": "いれかえる", "ruby": [["入", "い"], ["れかえる", ""]], "g": "austauschen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "忘れて", "r": "わすれて", "ruby": [["忘", "わす"], ["れて", ""]], "b": "忘れる", "g": "vergessen", "j": 5, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "gr": "g2", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man darf auch nicht vergessen, je nach Zustand des Zimmers ab und zu das Fenster zu öffnen und zu lüften."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜うえに",
+      "j": 3,
+      "de": "„zusätzlich zu … auch noch“.",
+      "ex": "この{店|みせ}は{安|やす}いうえに、おいしい。",
+      "exDe": "Das Lokal ist nicht nur billig, sondern auch lecker."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てはならない",
+      "j": 3,
+      "de": "„man darf nicht …“ – schriftsprachlich für てはいけない.",
+      "ex": "{約束|やくそく}を{忘|わす}れてはならない。",
+      "exDe": "Man darf ein Versprechen nicht vergessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "冬の部屋の中が特にかわくのは、なぜか。",
+      "qDe": "Warum ist die Zimmerluft im Winter besonders trocken?",
+      "options": ["寒い間は、水を飲む回数がずっと少なくなるから。", "窓を閉めていると、部屋の{水分|すいぶん}が外に出ていくから。", "部屋にかけた服が、空気の中の{水分|すいぶん}をすってしまうから。", "雨の少ない{季節|きせつ}に、部屋を{温|あたた}める{機械|きかい}まで使うから。"],
+      "answer": 3,
+      "explain": "Satz 2: trockene Außenluft und zusätzlich die Klimaanlage.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Vom Trinken steht nichts da.",
+          "ja": "水を飲む話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geschlossene Fenster werden nicht als Ursache genannt.",
+          "ja": "窓が原因だとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Aufgehängte Wäsche gibt im Gegenteil Feuchtigkeit ab.",
+          "ja": "服をかけると、{水分|すいぶん}が増えます。",
+          "stellen": [[4, "洗った服"]]
+        },
+        {
+          "de": "Das umschreibt: ohnehin trockene Luft und obendrein die Klimaanlage.",
+          "ja": "外もかわいていて、エアコンも使うからです。",
+          "stellen": [[1, "エアコンを使うと"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{機械|きかい}がないときの方法として、{述|の}べられているものはどれか。",
+      "qDe": "Welche Methode ohne Gerät wird genannt?",
+      "options": ["ねる前に、あたたかいお{湯|ゆ}を飲む。", "洗たくした物を、室内につるしておく。", "晴れた日に、窓を長い間開けておく。", "エアコンの{温度|おんど}を、できるだけ上げる。"],
+      "answer": 1,
+      "explain": "Satz 5: gewaschene Kleidung im Zimmer aufhängen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Heißes Wasser trinken kommt nicht vor.",
+          "ja": "お{湯|ゆ}を飲む話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ist dasselbe wie gewaschene Kleidung im Zimmer aufhängen.",
+          "ja": "洗った服を部屋にかける方法です。",
+          "stellen": [[4, "洗った服を部屋の中にかけて"]]
+        },
+        {
+          "de": "Das Lüften dient dazu, zu viel Feuchte zu vermeiden, nicht zum Befeuchten.",
+          "ja": "窓を開けるのは空気を入れかえるためです。",
+          "stellen": [[7, "空気を入れかえる"]]
+        },
+        {
+          "de": "Höheres Heizen würde die Luft eher trockener machen.",
+          "ja": "エアコンを使うと、もっとかわきます。",
+          "stellen": [[1, "さらにかわく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{水分|すいぶん}を増やしすぎると、どんな問題が起きるか。",
+      "qDe": "Was passiert bei zu viel Feuchtigkeit?",
+      "options": ["窓に水がついて、カビの出やすい部屋になる。", "部屋の中が冷えて、のどがもっと痛くなる。", "{機械|きかい}がこわれやすくなり、電気代も高くなる。", "かけた服がかわかず、着られなくなってしまう。"],
+      "answer": 0,
+      "explain": "Satz 7: nasse Fenster, Schimmel.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das entspricht nassen Fenstern, an denen leichter Schimmel entsteht.",
+          "ja": "窓がぬれて、カビが生えやすくなるからです。",
+          "stellen": [[6, "カビが生えやすくなる"]]
+        },
+        {
+          "de": "Von Kälte durch Feuchte steht nichts da.",
+          "ja": "部屋が冷える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geräteschäden und Stromkosten kommen nicht vor.",
+          "ja": "電気代の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nicht trocknende Kleidung wird nicht erwähnt.",
+          "ja": "服がかわかないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の内容に合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt?",
+      "options": ["冬の間は一日中、窓を閉めたままにするのがよい。", "コップの水は、{機械|きかい}よりもずっと大きな{効果|こうか}がある。", "{水分|すいぶん}を足しながら、外の空気も入れるようにするとよい。", "朝ののどの痛みは、空気のかわきとは関係がない。"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: befeuchten, aber auch lüften.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Man soll im Gegenteil manchmal lüften.",
+          "ja": "ときどき窓を開けます。",
+          "stellen": [[7, "ときどき窓を開けて"]]
+        },
+        {
+          "de": "Die beiden Methoden werden so nicht verglichen.",
+          "ja": "コップの方がいいとは言っていません。",
+          "stellen": [[5, "コップを机の上に置く"]]
+        },
+        {
+          "de": "Das fasst Befeuchten und Lüften zusammen.",
+          "ja": "{水分|すいぶん}と空気の入れかえの両方が大切です。",
+          "stellen": [[7, "空気を入れかえること"]]
+        },
+        {
+          "de": "Der Text erklärt die Halsschmerzen gerade mit der trockenen Luft.",
+          "ja": "のどの痛みは空気がかわくからです。",
+          "stellen": [[0, "のどが痛い"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,100 @@
+{
+ "titel": "Notice from the school library",
+ "woerter": {
+  "Schule": "school",
+  "(Zugehörigkeit)": "(of)",
+  "Buch": "book",
+  "Zimmer": "room",
+  "aus": "from",
+  "(Thema)": "(topic)",
+  "Montag": "Monday",
+  "Freitag": "Friday",
+  "bis": "until",
+  "geöffnet sein": "to be open",
+  "Zeit": "time",
+  "Vormittag": "a.m.",
+  "neun Uhr": "nine o'clock",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "ist": "is",
+  "eine Person, allein": "one person",
+  "fünf": "five",
+  "(Zählwort für Bücher)": "(counter for books)",
+  "ausleihen": "to borrow",
+  "zwei": "two",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = one week)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "zurückgeben": "to return",
+  "bitte": "please",
+  "Mitte, Inneres": "inside, middle",
+  "Saft": "juice",
+  "(Partikel: und)": "(particle: and)",
+  "Süßigkeiten": "sweets",
+  "nicht erlaubt": "not allowed",
+  "Wasser": "water",
+  "Flasche": "bottle",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "gut": "good",
+  "alle (Anrede)": "everyone (greeting)",
+  "kommen": "to come",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it"
+ },
+ "fragen": [
+  {
+   "frage": "On which day is it closed?",
+   "erklaerung": "Sentence 1: open only Monday to Friday.",
+   "gruende": [
+    "Correct: open only Monday to Friday.",
+    "It is open on Monday.",
+    "It is open on Wednesday.",
+    "It is open on Friday."
+   ]
+  },
+  {
+   "frage": "How many books may one borrow?",
+   "erklaerung": "Sentence 3: up to five.",
+   "gruende": [
+    "Two is the number of weeks.",
+    "Nine is a time.",
+    "Correct: up to five.",
+    "There is a limit."
+   ]
+  },
+  {
+   "frage": "What is allowed inside?",
+   "erklaerung": "Sentence 6: bottled water is fine.",
+   "gruende": [
+    "Juice is not allowed.",
+    "Correct: bottled water is fine.",
+    "Snacks are not allowed.",
+    "The limit is two weeks."
+   ]
+  },
+  {
+   "frage": "How is 午前 read?",
+   "erklaerung": "午前 is read ごぜん.",
+   "gruende": [
+    "ごご is written 午後.",
+    "まえ is written 前.",
+    "あさ is written 朝.",
+    "Correct: 午前 is read ごぜん."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A から B まで: from A to B",
+   "beispiel": "I study from one to three."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + ください: please …",
+   "beispiel": "Please write your name here."
+  }
+ },
+ "saetze": {
+  "0": "The book room is open from Monday to Friday.",
+  "1": "Hours are from 9 a.m. to 5 p.m.",
+  "2": "Each person can borrow up to five books.",
+  "5": "Water is fine if it's in a bottle."
+ }
+}

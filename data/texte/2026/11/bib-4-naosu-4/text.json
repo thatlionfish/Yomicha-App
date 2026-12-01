@@ -1,0 +1,382 @@
+{
+  "id": "bib-4-naosu-4",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Reparieren statt neu kaufen",
+  "title": [
+    {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+    {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "こわれた", "b": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "reparieren", "j": 4, "gr": "g1"},
+        {"t": "より", "gr": "g1"},
+        {"t": "買いかえた", "r": "かいかえた", "ruby": [["買", "か"], ["いかえた", ""]], "b": "買いかえる", "g": "durch Neues ersetzen", "gr": "g1"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3, "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "早くて", "r": "はやくて", "ruby": [["早", "はや"], ["くて", ""]], "b": "早い", "g": "früh, schnell", "j": 5},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Bei kaputten Dingen ist neu kaufen schneller und billiger als reparieren."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先日", "r": "せんじつ", "g": "neulich", "j": 3},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "五年", "r": "ごねん", "g": "fünf Jahre"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "バッグ", "g": "Tasche", "j": 3},
+        {"t": "の"},
+        {"t": "ファスナー", "g": "Reißverschluss", "j": 2},
+        {"t": "が"},
+        {"t": "こわれて", "b": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "へ"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "いった", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "reparieren", "j": 4},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "新品", "r": "しんぴん", "g": "Neuware"},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "の"},
+        {"t": "と"},
+        {"t": "あまり", "g": "nicht besonders", "j": 5},
+        {"t": "変わらなかった", "r": "かわらなかった", "ruby": [["変", "か"], ["わらなかった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das Geld für die Reparatur unterschied sich kaum von dem für eine billige neue."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "どの", "g": "jeder", "j": 5},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Dass ich sie trotzdem reparieren ließ, lag daran, dass sie auf jeder Reise dabei gewesen war."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "受け取った", "r": "うけとった", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["った", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "バッグ", "g": "Tasche", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "こわれた", "b": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "が"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "より"},
+        {"t": "じょうぶに", "b": "じょうぶ", "g": "robust", "j": 5},
+        {"t": "なっていた", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bei der Tasche, die ich zurückbekam, war die defekte Stelle robuster als vorher."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "g": "Verarbeitung", "j": 1},
+        {"t": "の"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は"},
+        {"t": "何度", "r": "なんど", "g": "何度でも = immer wieder"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "直せる", "r": "なおせる", "ruby": [["直", "なお"], ["せる", ""]], "g": "reparierbar sein"},
+        {"t": "と"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Die Person im Laden erklärte mir, dass gut gemachte Dinge sich immer wieder reparieren lassen."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5, "gr": "g3"},
+        {"t": "以来", "r": "いらい", "g": "seitdem", "j": 3, "gr": "g3"},
+        {"t": "、"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "直せる", "r": "なおせる", "ruby": [["直", "なお"], ["せる", ""]], "g": "reparierbar sein"},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "考えるように", "r": "かんがえるように", "ruby": [["考", "かんが"], ["えるように", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Seitdem überlege ich beim Kaufen, ob sich etwas reparieren lässt."
+    },
+    {
+      "tokens": [
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を"},
+        {"t": "選べば", "r": "えらべば", "ruby": [["選", "えら"], ["べば", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "、"},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis; 結果として = im Ergebnis", "j": 3, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "も"},
+        {"t": "出費", "r": "しゅっぴ", "g": "Ausgaben", "j": 1},
+        {"t": "も"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "weniger", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wählt man langlebige Dinge, werden am Ende Müll und Ausgaben weniger."
+    },
+    {
+      "tokens": [
+        {"t": "安さ", "r": "やすさ", "ruby": [["安", "やす"], ["さ", ""]], "g": "niedriger Preis"},
+        {"t": "だけ"},
+        {"t": "で"},
+        {"t": "決めない", "r": "きめない", "ruby": [["決", "き"], ["めない", ""]], "b": "決める", "g": "entscheiden", "j": 4},
+        {"t": "買い方", "r": "かいかた", "ruby": [["買", "か"], ["い", ""], ["方", "かた"]], "g": "Art einzukaufen"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "大切で", "r": "たいせつで", "ruby": [["大切", "たいせつ"], ["で", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "は"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist es nicht auch wichtig, nicht allein nach dem Preis einzukaufen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜より〜ほうが",
+      "j": 4,
+      "de": "A より B ほうが: B ist … als A.",
+      "ex": "バスより{電車|でんしゃ}のほうが{早|はや}い。",
+      "exDe": "Der Zug ist schneller als der Bus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜として",
+      "j": 3,
+      "de": "結果として: im Ergebnis.",
+      "ex": "{結果|けっか}として、{計画|けいかく}は{成功|せいこう}した。",
+      "exDe": "Im Ergebnis war der Plan erfolgreich."
+    },
+    {
+      "id": "g3",
+      "pattern": "それ以来",
+      "j": 3,
+      "de": "それ以来: seit damals.",
+      "ex": "それ{以来|いらい}、{彼|かれ}に{会|あ}っていない。",
+      "exDe": "Seitdem habe ich ihn nicht gesehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がバッグを直すことにしたのは、なぜか。",
+      "qDe": "Warum ließ die Person die Tasche reparieren?",
+      "options": ["直すほうが、新品を買うよりずっと安かったから", "同じバッグがもう売られていなかったから", "何度も旅をともにした、思い出のある一品だから", "店の人に強くすすめられたから"],
+      "answer": 2,
+      "explain": "Satz 5: ein Begleiter auf jeder Reise.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Die Kosten waren fast gleich.",
+          "ja": "お金はあまり変わりませんでした。",
+          "stellen": [[3, "あまり変わらなかった"]]
+        },
+        {
+          "de": "Das steht nicht im Text.",
+          "ja": "売っていないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt どの旅行にもいっしょに行った物.",
+          "ja": "いつも旅行にいっしょだったからです。",
+          "stellen": [[4, "どの旅行にもいっしょに行った物だからだ"]]
+        },
+        {
+          "de": "Die Entscheidung traf die Person selbst.",
+          "ja": "すすめられたのではありません。",
+          "stellen": [[6, "店の人は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "受け取ったバッグは、どうなっていたか。",
+      "qDe": "Wie war die Tasche nach der Reparatur?",
+      "options": ["直した所が、以前より強くなっていた", "全体の色が新しくなっていた", "少し小さくなっていた", "別の所がまたこわれていた"],
+      "answer": 0,
+      "explain": "Satz 6: Die Stelle war robuster.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt こわれた部分が前よりじょうぶ.",
+          "ja": "前よりじょうぶでした。",
+          "stellen": [[5, "こわれた部分が前よりじょうぶになっていた"]]
+        },
+        {
+          "de": "Von der Farbe ist nicht die Rede.",
+          "ja": "色の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Größe ändert sich nicht.",
+          "ja": "大きさは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein neuer Schaden kommt nicht vor.",
+          "ja": "こわれた話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その後、{筆者|ひっしゃ}の買い物の仕方は、どう変わったか。",
+      "qDe": "Wie änderte sich das Einkaufsverhalten?",
+      "options": ["いちばん安い物を探すようになった", "旅行に使う物は買わないようになった", "必ず店の人に相談してから買うようになった", "こわれても使い続けられる品かを、前もって気にするようになった"],
+      "answer": 3,
+      "explain": "Satz 8: Reparierbarkeit wird mitbedacht.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Gerade der Preis allein zählt nicht.",
+          "ja": "安さだけではありません。",
+          "stellen": [[9, "安さだけで決めない"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine solche Regel gibt es nicht.",
+          "ja": "相談するとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 直せるかどうかを考える.",
+          "ja": "直せるかを考えます。",
+          "stellen": [[7, "直せるかどうかを考えるようになった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["こわれた物は、すぐに買いかえるべきだ", "値段の{低|ひく}さだけを{基準|きじゅん}にしない選び方にも、意味がある", "{修理|しゅうり}は、いつでも新品より安くできる", "ねだんが高い物ほど、こわれにくい"],
+      "answer": 1,
+      "explain": "Satz 10: nicht allein nach dem Preis entscheiden.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Das ist die Ansicht, der der Text widerspricht.",
+          "ja": "{筆者|ひっしゃ}は直して使いました。",
+          "stellen": [[0, "直すより買いかえたほうが"]]
+        },
+        {
+          "de": "Umschreibt 安さだけで決めない買い方も大切.",
+          "ja": "安さだけで決めないことも大切です。",
+          "stellen": [[9, "安さだけで決めない買い方も、大切"]]
+        },
+        {
+          "de": "Hier kostete es etwa gleich viel.",
+          "ja": "いつも安いとは限りません。",
+          "stellen": [[3, "あまり変わらなかった"]]
+        },
+        {
+          "de": "Diese Behauptung steht nicht da.",
+          "ja": "そうは書いてありません。",
+          "stellen": [[6, "作りのよい物"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

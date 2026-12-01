@@ -1,0 +1,48 @@
+{
+ "titel": "A new hat",
+ "woerter": {
+  "neu": "new",
+  "Mütze": "hat",
+  "Kaufhaus": "department store",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Objekt)": "(object)",
+  "kaufen": "to buy",
+  "Farbe": "colour",
+  "(Thema)": "(topic)",
+  "Blau": "blue",
+  "ist": "is",
+  "leicht": "light",
+  "sehr": "very",
+  "gut": "good",
+  "morgen": "tomorrow",
+  "(Zugehörigkeit)": "(of)",
+  "Picknick": "picnic",
+  "aufsetzen": "to wear (on head)"
+ },
+ "fragen": [
+  {
+   "frage": "What colour is the hat?",
+   "erklaerung": "Sentence 2: blue.",
+   "gruende": [
+    "Correct: blue.",
+    "Not red.",
+    "Not white.",
+    "Not black."
+   ]
+  },
+  {
+   "frage": "When will it be worn?",
+   "erklaerung": "Sentence 4: tomorrow at the picnic.",
+   "gruende": [
+    "Not tonight.",
+    "Not next year.",
+    "Correct: tomorrow at the picnic.",
+    "Not yesterday."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "The color is blue.",
+  "3": "I'll wear it at tomorrow's picnic."
+ }
+}

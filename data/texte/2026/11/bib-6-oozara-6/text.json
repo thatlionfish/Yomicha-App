@@ -1,0 +1,437 @@
+{
+  "id": "bib-6-oozara-6",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Essen von der großen Platte",
+  "title": [
+    {"t": "大皿", "r": "おおざら", "g": "große Platte"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "囲む", "r": "かこむ", "ruby": [["囲", "かこ"], ["む", ""]], "g": "sich versammeln um", "j": 3},
+    {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "よそう", "g": "auftun (Essen)", "j": 3},
+        {"t": "食べ方", "r": "たべかた", "ruby": [["食", "た"], ["べ", ""], ["方", "かた"]], "g": "essen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広まる", "r": "ひろまる", "ruby": [["広", "ひろ"], ["まる", ""]], "g": "sich verbreiten", "j": 3},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "大皿", "r": "おおざら", "g": "große Platte"},
+        {"t": "から", "g": "aus"},
+        {"t": "取り分ける", "r": "とりわける", "ruby": [["取", "と"], ["り", ""], ["分", "わ"], ["ける", ""]], "g": "sich nehmen, austeilen"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よさ", "g": "Vorzüge"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見直す", "r": "みなおす", "ruby": [["見直", "みなお"], ["す", ""]], "g": "überdenken", "j": 2},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Während es immer üblicher wird, Essen portionsweise aufzutun, gibt es Stimmen, die den Wert des Nehmens von großen Platten neu entdecken."
+    },
+    {
+      "tokens": [
+        {"t": "大皿", "r": "おおざら", "g": "große Platte"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あらかじめ", "g": "im Voraus", "j": 1},
+        {"t": "決まっていない", "r": "きまっていない", "ruby": [["決", "き"], ["まっていない", ""]], "b": "決まる", "g": "feststehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bei Gerichten auf großen Platten steht nicht vorher fest, wer wie viel isst."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "残り", "r": "のこり", "ruby": [["残", "のこ"], ["り", ""]], "g": "Rest", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "おたがい", "g": "gegenseitig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うかがう", "g": "kommen (bescheiden)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wird der Rest knapp, achtet man deshalb ganz von selbst aufeinander."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一切れ", "r": "ひときれ", "ruby": [["一切", "ひとき"], ["れ", ""]], "g": "ein Stück"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ゆずり合う", "r": "ゆずりあう", "ruby": [["ゆずり", ""], ["合", "あ"], ["う", ""]], "g": "einander den Vortritt lassen"},
+        {"t": "光景", "r": "こうけい", "g": "Anblick, Szene", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おなじみ", "g": "vertraut"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あろう", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Dass man sich beim letzten Stück gegenseitig den Vortritt lässt, kennen wohl viele Familien."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "やり取り", "r": "やりとり", "ruby": [["やり", ""], ["取", "と"], ["り", ""]], "g": "Hin und Her"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "面倒", "r": "めんどう", "g": "lästig", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Solches Hin und Her mag umständlich wirken, ist aber auch ein Ort, an dem man Rücksicht lernt."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "苦手", "r": "にがて", "g": "nicht liegen", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食材", "r": "しょくざい", "g": "Zutat"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おいしそうに", "b": "おいしい", "g": "genüsslich", "j": 5},
+        {"t": "食べていれば", "r": "たべていれば", "ruby": [["食", "た"], ["べていれば", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "はし", "g": "Essstäbchen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のばして", "b": "のばす", "g": "strecken", "j": 3},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch bei ungeliebten Zutaten bekommt man Lust, einmal zuzugreifen, wenn die anderen es sich schmecken lassen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もっとも", "g": "allerdings", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "体調", "r": "たいちょう", "g": "Befinden"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "好み", "r": "このみ", "ruby": [["好", "この"], ["み", ""]], "g": "Vorlieben", "j": 3},
+        {"t": "、"},
+        {"t": "清潔さ", "r": "せいけつさ", "ruby": [["清潔", "せいけつ"], ["さ", ""]], "g": "Sauberkeit"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "面", "r": "めん", "g": "Seite, Gesichtspunkt", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "各自", "r": "かくじ", "g": "jeder selbst", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皿", "r": "さら", "g": "Teller", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "分けた", "r": "わけた", "ruby": [["分", "わ"], ["けた", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "確かだ", "r": "たしかだ", "ruby": [["確", "たし"], ["かだ", ""]], "b": "確か", "g": "freilich", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Allerdings gibt es gewiss Fälle, in denen es wegen Gesundheit, Vorlieben oder Hygiene besser ist, auf eigene Teller zu verteilen."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "形式", "r": "けいしき", "g": "Form", "j": 2},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "人どうし", "r": "ひとどうし", "ruby": [["人", "ひと"], ["どうし", ""]], "g": "Mensch, Person"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "交わす", "r": "かわす", "ruby": [["交", "か"], ["わす", ""]], "g": "wechseln (Worte)", "j": 1},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wichtig ist nicht die Form selbst, sondern dass die Essenden Anlass haben, miteinander zu reden."
+    },
+    {
+      "tokens": [
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "分かれていて", "r": "わかれていて", "ruby": [["分", "わ"], ["かれていて", ""]], "b": "分かれる", "g": "sich aufteilen", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "、"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "感想", "r": "かんそう", "g": "Eindruck", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伝え合う", "r": "つたえあう", "ruby": [["伝", "つた"], ["え", ""], ["合", "あ"], ["う", ""]], "g": "einander mitteilen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch bei Einzelportionen kann man einander sagen: „Das schmeckt gut, oder?“"
+    },
+    {
+      "tokens": [
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "皿", "r": "さら", "g": "Teller", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決まる", "r": "きまる", "ruby": [["決", "き"], ["まる", ""]], "g": "feststehen", "j": 4},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Der Wert eines Esstischs entscheidet sich nicht allein an der Größe der Teller."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜一方で",
+      "j": 2,
+      "de": "„während andererseits“.",
+      "ex": "{便利|べんり}になる{一方|いっぽう}で、{問題|もんだい}も{増|ふ}えた。",
+      "exDe": "Es wurde bequemer, andererseits wuchsen die Probleme."
+    },
+    {
+      "id": "g2",
+      "pattern": "もっとも",
+      "j": 2,
+      "de": "„allerdings“.",
+      "ex": "{行|い}きたい。もっとも、{時間|じかん}があればの{話|はなし}だ。",
+      "exDe": "Ich möchte hin – allerdings nur, wenn Zeit ist."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "大皿料理で、おたがいの様子をうかがうことになるのはなぜか。",
+      "qDe": "Warum achtet man aufeinander?",
+      "options": ["各自の{取|と}り{分|ぶん}が前もって定められていないから。", "料理の味を、全員で採点することになっているから。", "大きな皿は重く、一人では運べないから。", "食べる順番が、年の順に決められているから。"],
+      "answer": 0,
+      "explain": "Sätze 2 und 3: Niemandes Anteil ist festgelegt.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das umschreibt: Es ist nicht vorab festgelegt, wer wie viel nimmt.",
+          "ja": "どれだけ食べるかが決まっていないからです。",
+          "stellen": [[1, "あらかじめ決まっていない"]]
+        },
+        {
+          "de": "Eine Bewertung gibt es nicht.",
+          "ja": "採点の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gewicht spielt keine Rolle.",
+          "ja": "皿の重さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Reihenfolge wird nicht erwähnt.",
+          "ja": "順番の決まりはありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こうしたやり取り」について、筆者はどう考えているか。",
+      "qDe": "Wie bewertet der Verfasser dieses Hin und Her?",
+      "options": ["むだな時間なので、各家庭でやめるべきだ。", "子どもには難しいので、大人だけがすればよい。", "手間のようでも、他人を気づかう力が育つ機会だ。", "料理の量を増やせば、起こらなくなる問題だ。"],
+      "answer": 2,
+      "explain": "Satz 5: lästig scheinbar, aber eine Schule der Rücksicht.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Der Text verteidigt es gerade.",
+          "ja": "心を学ぶ場だと言っています。",
+          "stellen": [[4, "相手を思う心を学ぶ場"]]
+        },
+        {
+          "de": "Eine Beschränkung auf Erwachsene fehlt.",
+          "ja": "大人だけとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: scheinbar lästig, doch lehrreich.",
+          "ja": "面倒でも、思いやりを学べます。",
+          "stellen": [[4, "面倒に見えるかもしれないが"]]
+        },
+        {
+          "de": "Mehr Essen wird nicht vorgeschlagen.",
+          "ja": "量を増やす話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "各自の皿に{分|わ}ける食べ方について、本文に合うものはどれか。",
+      "qDe": "Was sagt der Text zu Einzelportionen?",
+      "options": ["会話が生まれないので、{避|さ}けなければならない。", "大皿よりも古い食べ方で、今は広まっていない。", "好ききらいを直すには、最も効果がある。", "{健康|けんこう}や{清潔|せいけつ}さを考えると、適している時もある。"],
+      "answer": 3,
+      "explain": "Satz 7: Manchmal ist das besser.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Gespräche sind auch damit möglich.",
+          "ja": "感想を伝え合うことはできます。",
+          "stellen": [[8, "伝え合うことはできる"]]
+        },
+        {
+          "de": "Sie verbreitet sich gerade.",
+          "ja": "広まっています。",
+          "stellen": [[0, "食べ方が広まる"]]
+        },
+        {
+          "de": "Beim Abbau von Abneigungen hilft laut Text eher die große Platte.",
+          "ja": "苦手な物を試すのは大皿の話です。",
+          "stellen": [[5, "少しはしをのばして"]]
+        },
+        {
+          "de": "Das umschreibt Gründe wie Befinden und Hygiene.",
+          "ja": "体調や{清潔|せいけつ}さを考えると、よい場合があります。",
+          "stellen": [[6, "体調や好み、清潔さの面から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["食事は、必ず大皿から{取|と}り{分|わ}ける形にするべきだ。", "{盛|も}り{方|かた}よりも、食べながら心を通わせることが大事だ。", "皿が大きいほど、{食卓|しょくたく}の{価値|かち}は高くなる。", "食事中の会話は、料理の味を落とすことがある。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 10: Wichtig ist das Gespräch, nicht die Form.",
+      "evidence": [7, 9],
+      "why": [
+        {
+          "de": "Eine Pflicht zur großen Platte wird nicht erhoben.",
+          "ja": "形が大切なのではありません。",
+          "stellen": [[7, "形式そのものではなく"]]
+        },
+        {
+          "de": "Das umschreibt: Es zählt der Austausch.",
+          "ja": "言葉を交わすことが大切です。",
+          "stellen": [[7, "言葉を交わすきっかけ"]]
+        },
+        {
+          "de": "Genau das verneint der Schluss.",
+          "ja": "大きさだけでは決まりません。",
+          "stellen": [[9, "皿の大きさだけで決まるわけではない"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "味が落ちる話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

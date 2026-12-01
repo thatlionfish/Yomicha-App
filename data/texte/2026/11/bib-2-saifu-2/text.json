@@ -1,0 +1,350 @@
+{
+  "id": "bib-2-saifu-2",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Das verlorene Portemonnaie",
+  "title": [
+    {"t": "なくした", "b": "なくす", "g": "verlieren", "j": 5},
+    {"t": "さいふ", "g": "Portemonnaie", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "、"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "から", "g": "von"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "zurückkommen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "に"},
+        {"t": "さいふ", "g": "Portemonnaie", "j": 5},
+        {"t": "が"},
+        {"t": "ありません", "b": "ある", "g": "(vorhanden) sein", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich am Sonntag vom Einkaufen zurückkam, war mein Portemonnaie nicht in der Tasche."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "だけ", "g": "nur", "gr": "g1"},
+        {"t": "で", "gr": "g1"},
+        {"t": "は", "gr": "g1"},
+        {"t": "なく", "b": "ない", "g": "nicht", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "も"},
+        {"t": "入っていた", "r": "はいっていた", "ruby": [["入", "はい"], ["っていた", ""]], "b": "入る", "g": "darin sein", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge; 心配する = sich Sorgen machen", "j": 4},
+        {"t": "しました", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Darin war nicht nur Geld, sondern auch wichtige Karten, deshalb machte ich mir große Sorgen."
+    },
+    {
+      "tokens": [
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "を"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "eins", "j": 5, "gr": "g2"},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen", "gr": "g2"},
+        {"t": "まわりました", "b": "まわる", "g": "reihum abgehen"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "見つかりません", "r": "みつかりません", "ruby": [["見", "み"], ["つかりません", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "から", "g": "von"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Anruf", "j": 5},
+        {"t": "が"},
+        {"t": "ありました", "b": "ある", "g": "(vorhanden) sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am Abend kam ein Anruf aus der Bäckerei."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に"},
+        {"t": "落ちていました", "r": "おちていました", "ruby": [["落", "お"], ["ちていました", ""]], "b": "落ちる", "g": "herunterfallen, liegen"},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "のです", "g": "es ist nämlich so, dass …"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "„Es lag auf dem Boden vor der Kasse“, hieß es."
+    },
+    {
+      "tokens": [
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch; 店の人 = Verkäufer", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "男の子", "r": "おとこのこ", "ruby": [["男", "おとこ"], ["の", ""], ["子", "こ"]], "g": "Junge", "j": 5},
+        {"t": "が"},
+        {"t": "とどけて", "b": "とどける", "g": "abgeben, bringen", "j": 4, "gr": "g3"},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g3"},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "mitteilen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich ging sofort hin, und die Person im Laden erzählte mir: „Ein kleiner Junge hat es abgegeben.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "dieses, dieser", "j": 5},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "の"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "は"},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "wissen, erfahren", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Den Namen des Kindes erfuhr ich nicht."
+    },
+    {
+      "tokens": [
+        {"t": "おれい", "g": "Dank", "j": 4},
+        {"t": "が"},
+        {"t": "言えなくて", "r": "いえなくて", "ruby": [["言", "い"], ["えなくて", ""]], "b": "言える", "g": "sagen können", "gr": "g4"},
+        {"t": "、"},
+        {"t": "ざんねん", "say": "残念", "g": "schade", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Schade, dass ich mich nicht bedanken konnte."
+    },
+    {
+      "tokens": [
+        {"t": "いつか", "g": "irgendwann", "j": 5},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "こまっている", "b": "こまる", "g": "in Not sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch; 店の人 = Verkäufer", "j": 5},
+        {"t": "に"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich, dasselbe", "j": 5},
+        {"t": "こと", "g": "Sache", "j": 4},
+        {"t": "を"},
+        {"t": "したい", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜だけではなく",
+      "j": 4,
+      "de": "„nicht nur …, sondern auch …“.",
+      "ex": "この{店|みせ}はパンだけではなく、ケーキも{売|う}っています。",
+      "exDe": "Dieser Laden verkauft nicht nur Brot, sondern auch Kuchen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずつ",
+      "j": 4,
+      "de": "Menge + ずつ: „jeweils“, „einen nach dem anderen“.",
+      "ex": "{一人|ひとり}ずつ{名前|なまえ}を{言|い}ってください。",
+      "exDe": "Sagen Sie bitte nacheinander Ihre Namen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "て-Form + くれる: jemand tut etwas für mich.",
+      "ex": "{友|とも}だちが{手伝|てつだ}ってくれました。",
+      "exDe": "Ein Freund hat mir geholfen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜なくて",
+      "j": 4,
+      "de": "Verneinung + て: Grund für ein Gefühl („weil nicht …“).",
+      "ex": "パーティーに{行|い}けなくて、ざんねんです。",
+      "exDe": "Schade, dass ich nicht zur Feier gehen kann."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "さいふはどこにありましたか。",
+      "qDe": "Wo war das Portemonnaie?",
+      "options": ["「わたし」のかばんの中", "パンを売っている店", "学校の前", "駅の電話のそば"],
+      "answer": 1,
+      "explain": "Satz 4 und 5: Die Bäckerei rief an – es lag dort vor der Kasse.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "In der Tasche fehlte es ja gerade.",
+          "ja": "かばんの中にはありませんでした。",
+          "stellen": [[0, "かばんの中にさいふがありませんでした"]]
+        },
+        {
+          "de": "パンの店 ist ein Laden, der Brot verkauft – dort lag es vor der Kasse.",
+          "ja": "パンの店にありました。",
+          "stellen": [[3, "パンの店から電話"], [4, "レジの前に落ちていました"]]
+        },
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "学校のことは書いてありません。",
+          "stellen": [[5, "男の子"]]
+        },
+        {
+          "de": "Telefoniert wurde nur; ein Bahnhof wird nicht erwähnt.",
+          "ja": "駅のことは書いてありません。",
+          "stellen": [[3, "電話がありました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "さいふを見つけて、とどけたのはだれですか。",
+      "qDe": "Wer hat das Portemonnaie gefunden und abgegeben?",
+      "options": ["パンの店で{働|はたら}いている人", "「わたし」の友だち", "けいさつの人", "「わたし」が知らない子ども"],
+      "answer": 3,
+      "explain": "Satz 6 und 7: ein kleiner Junge, dessen Name unbekannt blieb.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Verkäuferin oder der Verkäufer hat nur davon erzählt.",
+          "ja": "店の人は、教えてくれた人です。",
+          "stellen": [[5, "店の人は"]]
+        },
+        {
+          "de": "Es war niemand aus dem Freundeskreis.",
+          "ja": "友だちではありません。",
+          "stellen": [[6, "名前は分かりませんでした"]]
+        },
+        {
+          "de": "Die Polizei kommt im Text nicht vor.",
+          "ja": "けいさつのことは書いてありません。",
+          "stellen": [[5, "とどけてくれた"]]
+        },
+        {
+          "de": "Ein kleiner Junge, den „ich“ nicht kennt – auch der Name bleibt unbekannt.",
+          "ja": "名前の{分|わ}からない小さい男の子です。",
+          "stellen": [[5, "小さい男の子がとどけてくれた"], [6, "名前は分かりません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどうしてざんねんでしたか。",
+      "qDe": "Warum fand „ich“ es schade?",
+      "options": ["お金が少なくなっていたから", "子どもに「ありがとう」をつたえられなかったから", "パンの店がもうしまっていたから", "カードがもどってこなかったから"],
+      "answer": 1,
+      "explain": "Satz 8: おれいが言えなくて – „ich“ konnte sich nicht bedanken.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Dass Geld fehlte, sagt der Text nicht.",
+          "ja": "お金がなくなったとは書いてありません。",
+          "stellen": [[7, "おれいが言えなくて"]]
+        },
+        {
+          "de": "おれいが言えない heißt: Das Dankeschön konnte das Kind nicht erreichen.",
+          "ja": "おれいが言えなかったからです。",
+          "stellen": [[7, "おれいが言えなくて、ざんねんでした"]]
+        },
+        {
+          "de": "Der Laden war offen: „ich“ ging sofort hin.",
+          "ja": "すぐに店へ行きました。",
+          "stellen": [[5, "すぐに行くと"]]
+        },
+        {
+          "de": "Von fehlenden Karten ist nach dem Fund nicht die Rede.",
+          "ja": "カードのことは、りゆうではありません。",
+          "stellen": [[1, "大切なカードも入っていた"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「大切」の読み方はどれですか。",
+      "qDe": "Wie liest man 大切?",
+      "options": ["たいせつ", "だいせつ", "おおきり", "たいきり"],
+      "answer": 0,
+      "explain": "大切 liest man たいせつ (wichtig, wertvoll).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "大 = たい, 切 = せつ: たいせつ.",
+          "ja": "「大切」は「たいせつ」と読みます。",
+          "stellen": [[1, "大切"]]
+        },
+        {
+          "de": "大 liest man oft だい, hier aber たい.",
+          "ja": "「だい」ではなくて「たい」です。",
+          "stellen": [[1, "大切"]]
+        },
+        {
+          "de": "Das sind die kun-Lesungen der einzelnen Zeichen, das Wort heißt anders.",
+          "ja": "「おおきり」とは読みません。",
+          "stellen": [[1, "大切"]]
+        },
+        {
+          "de": "切 wird hier せつ gelesen, nicht きり.",
+          "ja": "「きり」ではなくて「せつ」です。",
+          "stellen": [[1, "大切"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

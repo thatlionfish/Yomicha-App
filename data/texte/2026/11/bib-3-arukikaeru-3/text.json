@@ -1,0 +1,332 @@
+{
+  "id": "bib-3-arukikaeru-3",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Eine Station zu Fuß",
+  "title": [
+    {"t": "一", "r": "ひと", "g": "ein (一駅分 = eine Station weit)", "j": 2},
+    {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+    {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "一日中", "r": "いちにちじゅう", "g": "den ganzen Tag", "j": 5},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "向かっている", "r": "むかっている", "ruby": [["向", "む"], ["かっている", ""]], "b": "向かう", "g": "sitzen vor", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "運動", "r": "うんどう", "g": "Bewegung, Sport", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "体育館", "r": "たいいくかん", "g": "Sporthalle"},
+        {"t": "へ", "g": "an"},
+        {"t": "通おう", "r": "かよおう", "ruby": [["通", "かよ"], ["おう", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "いそがしくて", "b": "いそがしい", "g": "beschäftigt, hektisch", "j": 5},
+        {"t": "続かなかった", "r": "つづかなかった", "ruby": [["続", "つづ"], ["かなかった", ""]], "b": "続く", "g": "durchhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich habe auch schon versucht, für mehr Bewegung in eine Sporthalle zu gehen, aber ich war zu beschäftigt, um dabeizubleiben."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Heimkehr", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "降り", "r": "おり", "ruby": [["降", "お"], ["り", ""]], "b": "降りる", "g": "aussteigen", "j": 5},
+        {"t": "、"},
+        {"t": "スニーカー", "g": "Turnschuhe"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb habe ich beschlossen, auf dem Heimweg eine Station früher auszusteigen und in Sneakern nach Hause zu laufen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二十分", "r": "にじゅっぷん", "g": "20 Minuten"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es dauert etwa zwanzig Minuten länger."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "わざわざ", "g": "eigens", "j": 1},
+        {"t": "運動", "r": "うんどう", "g": "Bewegung, Sport", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "むり", "g": "Zwang, Überlastung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Aber weil ich nicht extra Zeit für Sport schaffen muss, ist es nicht anstrengend."
+    },
+    {
+      "tokens": [
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5, "gr": "g1"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つける", "r": "みつける", "ruby": [["見", "み"], ["つける", ""]], "g": "finden", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一か月後", "r": "いちかげつご", "ruby": [["一", "いち"], ["か", ""], ["月後", "げつご"]], "g": "nach einem Monat", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "かいだん", "g": "Treppe", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "上って", "r": "のぼって", "ruby": [["上", "のぼ"], ["って", ""]], "b": "上る", "g": "hinaufgehen", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "つかれにくく", "b": "つかれにくい", "g": "nicht leicht müde", "gr": "g2"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nach einem Monat wurde ich auch beim Treppensteigen nicht mehr so leicht müde."
+    },
+    {
+      "tokens": [
+        {"t": "ひどい", "g": "schlimm, arg", "j": 4},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "やめて", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich finde, es war auch gut, festzulegen, dass ich an Tagen mit heftigem Regen darauf verzichten darf."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "„während“.",
+      "ex": "{歩|ある}きながら{考|かんが}える。",
+      "exDe": "Ich denke beim Gehen nach."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にくい",
+      "j": 4,
+      "de": "„schwer zu …, kaum“.",
+      "ex": "このペンは{書|か}きにくい。",
+      "exDe": "Mit diesem Stift schreibt es sich schlecht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "体育館に通うのが続かなかったのはなぜか。",
+      "qDe": "Warum hielt der Sport in der Halle nicht an?",
+      "options": ["家から遠い所へ{移|うつ}ったから。", "時間の{余裕|よゆう}がなかったから。", "運動をしてけがをしたから。", "料金が急に高くなったから。"],
+      "answer": 1,
+      "explain": "Satz 2: zu beschäftigt.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Umzug kommt nicht vor.",
+          "ja": "引っ越しの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Beschäftigt“ wird zu „keine Zeit“.",
+          "ja": "いそがしかったからです。",
+          "stellen": [[1, "いそがしくて続かなかった"]]
+        },
+        {
+          "de": "Eine Verletzung kommt nicht vor.",
+          "ja": "けがの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kosten kommen nicht vor.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が新しく始めたことはどれか。",
+      "qDe": "Was begann die Person?",
+      "options": ["週末に長い散歩をすること。", "昼休みに会社のかいだんを上ること。", "朝、一つ先の駅まで走ること。", "帰りに、手前の駅から{自分|じぶん}の足で帰ること。"],
+      "answer": 3,
+      "explain": "Satz 3: eine Station früher aussteigen und gehen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Wochenenden kommen nicht vor.",
+          "ja": "週末の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Treppen sind nur ein Ergebnis.",
+          "ja": "かいだんは後の変化の話です。",
+          "stellen": [[6, "かいだんを上っても"]]
+        },
+        {
+          "de": "Es ist abends und kein Laufen.",
+          "ja": "帰りに歩きます。",
+          "stellen": [[2, "帰りは"]]
+        },
+        {
+          "de": "„Eine Station früher, dann gehen“ ist umschrieben.",
+          "ja": "一つ前の駅で降りて、歩きます。",
+          "stellen": [[2, "一つ前の駅で電車を降り"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この方法にむりがないのは、どうしてか。",
+      "qDe": "Warum ist die Methode ohne Zwang?",
+      "options": ["体育館の人が、いつも手伝ってくれるから。", "歩く時間が、前より{短|みじか}くなるから。", "帰り道を使うので、別に時間を用意しなくてよいから。", "雨の日も必ず歩くと決めたから。"],
+      "answer": 2,
+      "explain": "Satz 5: keine Extrazeit nötig.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Halle spielt keine Rolle mehr.",
+          "ja": "体育館は使っていません。",
+          "stellen": [[1, "続かなかった"]]
+        },
+        {
+          "de": "Der Weg dauert länger.",
+          "ja": "時間は長くなります。",
+          "stellen": [[3, "長くなる"]]
+        },
+        {
+          "de": "Das umschreibt „keine Zeit extra schaffen“.",
+          "ja": "運動の時間を作らなくていいからです。",
+          "stellen": [[4, "運動の時間を作る必要がない"]]
+        },
+        {
+          "de": "Bei starkem Regen darf pausiert werden.",
+          "ja": "雨の日はやめてもいいです。",
+          "stellen": [[7, "やめてもよい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一か月続けて、どんな変化があったか。",
+      "qDe": "Was änderte sich nach einem Monat?",
+      "options": ["かいだんで、以前ほどつかれを感じなくなった。", "仕事が早く終わるようになった。", "雨の日が少なくなった。", "毎日、帰りの電車で座れるようになった。"],
+      "answer": 0,
+      "explain": "Satz 7: Treppen ermüden weniger.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "„Weniger leicht müde“ ist umschrieben.",
+          "ja": "かいだんでつかれにくくなりました。",
+          "stellen": [[6, "つかれにくくなった"]]
+        },
+        {
+          "de": "Die Arbeitszeit ändert sich nicht.",
+          "ja": "仕事の終わりの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Wetter hängt nicht davon ab.",
+          "ja": "天気の変化ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sitzplätze kommen nicht vor.",
+          "ja": "席の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

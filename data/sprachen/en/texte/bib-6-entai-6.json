@@ -1,0 +1,158 @@
+{
+ "titel": "Notice: please return books on time",
+ "woerter": {
+  "zurückgeben": "to return",
+  "Frist": "deadline",
+  "(Objekt)": "(object)",
+  "(お守りください = bitte einhalten)": "(お守りください = please observe)",
+  "bitte": "please",
+  "Stadt": "town",
+  "Bibliothek": "library",
+  "Benutzung (höflich)": "use (polite)",
+  "(Zugehörigkeit)": "(of)",
+  "Sie alle (höflich)": "everyone (polite)",
+  "an": "to",
+  "unser Haus": "this library",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "vorbeigehen": "to walk past",
+  "Unterlagen": "materials",
+  "(Subjekt)": "(subject)",
+  "neuerdings": "recently",
+  "zunehmen": "to increase",
+  "sein (bescheiden)": "to be (humble)",
+  "nächste": "next",
+  "Benutzung": "use",
+  "Warten (höflich)": "waiting (humble)",
+  "Person (höflich)": "person (polite)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "tun, machen": "to do",
+  "Leihfrist": "loan period",
+  "Buch": "book",
+  "und": "and",
+  "Zeitschrift": "magazine",
+  "zwei Wochen": "two weeks",
+  "Videobild": "footage",
+  "eine Woche": "one week",
+  "ist": "is",
+  "außerdem": "also",
+  "andere": "other",
+  "Anmeldung": "reservation",
+  "hineingehen, eintreten": "to enter",
+  "Fall": "case",
+  "äußerst": "extremely",
+  "ein Mal": "one time",
+  "nur": "only",
+  "Verlängerung": "extension",
+  "möglich": "possible",
+  "Schalter": "counter",
+  "Anruf": "phone call",
+  "außerdem; wieder": "also; again",
+  "Webseite": "website",
+  "aus": "from",
+  "innerhalb der Frist": "within the deadline",
+  "Verfahren (höflich)": "procedure (polite)",
+  "April": "April",
+  "ein Tag": "one day",
+  "als (Vergleich)": "than",
+  "der 14.": "the 14th",
+  "mehr als": "more than",
+  "es gibt, sein": "there is, to be",
+  "bis": "until",
+  "neu": "new",
+  "Verleih": "rental",
+  "Stillstand": "stoppage",
+  "tun (bescheiden)": "to do (humble)",
+  "während geschlossen ist": "while closed",
+  "Vorderseite": "front",
+  "Eingang": "entrance",
+  "Seite, neben": "side, beside",
+  "für, zum Zweck": "for, in order to",
+  "Briefkasten, Rückgabekasten": "return box",
+  "wann; いつでも = jederzeit": "when; いつでも = any time",
+  "auch, selbst": "even",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "allerdings": "however",
+  "kaputtgehen": "to break",
+  "Gefahr": "risk",
+  "unbedingt": "by all means",
+  "Öffnung": "opening",
+  "innerhalb der Zeit": "within the time",
+  "Gegengeschenk": "return gift",
+  "falls doch einmal": "in the unlikely event",
+  "verlieren": "to lose",
+  "gleich": "same",
+  "Sache, Ding": "thing",
+  "kaufen": "to purchase",
+  "bekommen (höflich)": "to receive (humble)",
+  "Sache; das, was …": "thing; the act of …",
+  "weil": "because",
+  "so viel wie möglich": "as much as possible",
+  "umgehend": "promptly",
+  "sich melden": "to let us know"
+ },
+ "fragen": [
+  {
+   "frage": "What problem prompted the notice?",
+   "erklaerung": "Sentence 2: overdue items are increasing.",
+   "gruende": [
+    "Damaged books are not the issue.",
+    "No phone trouble is mentioned.",
+    "It restates overdue items inconveniencing others.",
+    "Rubbish is not mentioned."
+   ]
+  },
+  {
+   "frage": "When can a loan be renewed?",
+   "erklaerung": "Sentence 4: once, only if no one has reserved it.",
+   "gruende": [
+    "It restates that there is no reservation.",
+    "It must be done before the due date.",
+    "Videos are irrelevant to this.",
+    "Only one renewal is allowed."
+   ]
+  },
+  {
+   "frage": "What changes from April?",
+   "erklaerung": "Sentence 6: no new loans until return if two weeks overdue.",
+   "gruende": [
+    "No fees are mentioned.",
+    "It restates the suspension until return.",
+    "The card is not cancelled.",
+    "Nothing is mailed out."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 8: videos must be returned at the desk.",
+   "gruende": [
+    "There is a return box.",
+    "The video loan period is shorter.",
+    "Loss must be reported.",
+    "It restates handing videos in at the desk."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "に限り: only.",
+   "beispiel": "Free for members only."
+  },
+  "g2": {
+   "bedeutung": "より: from (formal).",
+   "beispiel": "Opening hours change from next month."
+  }
+ },
+ "saetze": {
+  "1": "Overdue materials have recently increased at our library, inconveniencing those waiting to use them.",
+  "2": "The loan period is two weeks for books and magazines and one week for audiovisual items.",
+  "3": "Provided no one else has reserved the item, it may be renewed once for two weeks.",
+  "4": "Please renew within the loan period at the counter, by phone or on the library website.",
+  "5": "From April 1st, those with items overdue by 14 days or more cannot borrow anything new until they are returned.",
+  "6": "When the library is closed, you may use the return box beside the main entrance at any time.",
+  "7": "However, audiovisual items may be damaged, so please return them to the counter during opening hours.",
+  "8": "Should you lose an item, you may be asked to buy a replacement, so please report it to the counter as soon as possible."
+ }
+}

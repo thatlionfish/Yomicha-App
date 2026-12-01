@@ -1,0 +1,141 @@
+{
+  "id": "bib-0-library-0",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Die Buchhandlung",
+  "title": [
+    {"t": "ほん", "g": "Buch", "j": 5},
+    {"t": "やさん", "g": "Laden"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ほん", "g": "Buch", "j": 5},
+        {"t": "や", "g": "Laden"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すき", "g": "mögen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しずか", "g": "ruhig", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "うしろ", "g": "hinten", "j": 5},
+        {"t": "に", "g": "in, an"},
+        {"t": "まんが", "g": "Manga", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Hinten gibt es Mangas."
+    },
+    {
+      "tokens": [
+        {"t": "まえ", "g": "vorne", "j": 5},
+        {"t": "に", "g": "in, an"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "es gibt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Vorne gibt es auch ein Café."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "まんが", "g": "Manga", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よみます", "b": "よむ", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich lese immer Mangas."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "まんがはどこにありますか。",
+      "qDe": "Wo sind die Mangas?",
+      "options": ["まえ", "うしろ", "カフェのなか", "えき"],
+      "answer": 1,
+      "explain": "Satz 3: うしろにまんががあります。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vorne ist das Café.",
+          "ja": "まえはカフェです。",
+          "stellen": [[3, "まえにはカフェ"]]
+        },
+        {
+          "de": "Satz 3: うしろにまんが.",
+          "ja": "「うしろにまんががあります」とあります。",
+          "stellen": [[2, "うしろにまんが"]]
+        },
+        {
+          "de": "Im Café sind keine Mangas.",
+          "ja": "カフェのなかではありません。",
+          "stellen": [[2, "うしろに"]]
+        },
+        {
+          "de": "Ein Bahnhof kommt nicht vor.",
+          "ja": "えきはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "わたしはいつもなにをよみますか。",
+      "qDe": "Was liest „ich“ immer?",
+      "options": ["ざっし", "しんぶん", "メニュー", "まんが"],
+      "answer": 3,
+      "explain": "Satz 5: まんがをよみます。",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Zeitschriften kommen nicht vor.",
+          "ja": "ざっしはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Zeitung kommt nicht vor.",
+          "ja": "しんぶんはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Speisekarte kommt nicht vor.",
+          "ja": "メニューはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 5: まんがをよみます.",
+          "ja": "「まんがをよみます」とあります。",
+          "stellen": [[4, "まんがをよみます"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

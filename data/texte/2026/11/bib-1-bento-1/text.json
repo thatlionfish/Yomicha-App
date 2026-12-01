@@ -1,0 +1,292 @@
+{
+  "id": "bib-1-bento-1",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Meine Lunchbox",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の"},
+    {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "、"},
+        {"t": "じぶん", "g": "selbst", "j": 5},
+        {"t": "で"},
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "を"},
+        {"t": "つくります", "b": "つくる", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Ich mache mir jeden Tag selbst ein Bento."
+    },
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "へ"},
+        {"t": "もって", "b": "もつ", "g": "tragen; もっていく = mitnehmen", "j": 5, "gr": "g1"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "に"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "の"},
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "と"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "と"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mein heutiges Bento besteht aus Reis, Ei und Tomaten."
+    },
+    {
+      "tokens": [
+        {"t": "にく", "g": "Fleisch", "j": 5},
+        {"t": "も"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "切って", "r": "きって", "ruby": [["切", "き"], ["って", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "入れました", "r": "いれました", "ruby": [["入", "い"], ["れました", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich habe auch klein geschnittenes Fleisch hineingetan."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の"},
+        {"t": "リサさん", "g": "Lisa (mit höflichem さん)"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "を"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "おいしそう", "b": "おいしい", "g": "sieht lecker aus", "j": 5, "gr": "g2"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "を"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein Stück", "j": 5},
+        {"t": "あげました", "b": "あげる", "g": "geben (an andere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe ihr ein Ei gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "リサさん", "g": "Lisa (mit höflichem さん)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "を"},
+        {"t": "くれました", "b": "くれる", "g": "(mir) geben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Lisa hat mir einen Apfel gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "は"},
+        {"t": "サンドイッチ", "g": "Sandwich", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "します", "b": "する", "g": "machen; …にする = … nehmen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Morgen mache ich Sandwiches."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜て",
+      "j": 5,
+      "de": "て-Form: verbindet zwei Handlungen („… und …“).",
+      "ex": "パンを{買|か}って、うちへ{帰|かえ}ります。",
+      "exDe": "Ich kaufe Brot und gehe nach Hause."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そう（見た目）",
+      "j": 4,
+      "de": "い-Adjektiv ohne い + そう: „sieht … aus“.",
+      "ex": "このケーキはおいしそうです。",
+      "exDe": "Dieser Kuchen sieht lecker aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にします",
+      "j": 5,
+      "de": "Nomen + にします: sich für etwas entscheiden („ich nehme …“).",
+      "ex": "わたしはコーヒーにします。",
+      "exDe": "Ich nehme Kaffee."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」のおべんとうは、だれがつくりますか。",
+      "qDe": "Wer macht die Lunchbox von „ich“?",
+      "options": ["お母さん", "「わたし」", "リサさん", "お父さん"],
+      "answer": 1,
+      "explain": "Satz 1: じぶんでおべんとうをつくります – „ich“ macht sie selbst.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Von der Mutter steht nichts im Text – „ich“ macht die Lunchbox selbst.",
+          "ja": "お母さんのことは書いてありません。",
+          "stellen": [[0, "じぶんで"]]
+        },
+        {
+          "de": "じぶんで heißt „selbst“: „Ich“ bereitet das Essen allein zu.",
+          "ja": "「じぶんで」つくります。",
+          "stellen": [[0, "じぶんでおべんとうをつくります"]]
+        },
+        {
+          "de": "Lisa isst nur ein Ei davon und gibt einen Apfel – sie macht die Lunchbox nicht.",
+          "ja": "リサさんはたまごをもらった人です。",
+          "stellen": [[5, "たまごを一つあげました"]]
+        },
+        {
+          "de": "Der Vater kommt im Text nicht vor.",
+          "ja": "お父さんのことは書いてありません。",
+          "stellen": [[0, "じぶんで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "きょうのおべんとうに、はじめから入っていなかったものはどれですか。",
+      "qDe": "Was war heute nicht von Anfang an in der Lunchbox?",
+      "options": ["たまご", "トマト", "にく", "りんご"],
+      "answer": 3,
+      "explain": "Satz 3 und 4 nennen Reis, Ei, Tomate und Fleisch. Den Apfel gibt erst Lisa (Satz 7).",
+      "evidence": [2, 3, 6],
+      "why": [
+        {
+          "de": "Das Ei gehört zur Lunchbox von heute.",
+          "ja": "たまごはおべんとうに入っていました。",
+          "stellen": [[2, "たまご"]]
+        },
+        {
+          "de": "Die Tomate wird bei der Lunchbox mit aufgezählt.",
+          "ja": "トマトはおべんとうに入っていました。",
+          "stellen": [[2, "トマト"]]
+        },
+        {
+          "de": "Das Fleisch hat „ich“ klein geschnitten und dazugetan.",
+          "ja": "にくも入れました。",
+          "stellen": [[3, "にくも小さく切って入れました"]]
+        },
+        {
+          "de": "Den Apfel bekommt „ich“ erst mittags von Lisa.",
+          "ja": "りんごはリサさんがくれました。",
+          "stellen": [[6, "りんごをくれました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リサさんは何をしましたか。",
+      "qDe": "Was hat Lisa gemacht?",
+      "options": ["「わたし」にサンドイッチをつくった", "トマトをもらって、にくをあげた", "たまごをもらって、くだものをくれた", "「わたし」のおべんとうをぜんぶ食べた"],
+      "answer": 2,
+      "explain": "Satz 6 und 7: Sie bekommt ein Ei und gibt einen Apfel – also Obst.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das Sandwich ist der Plan von „ich“ für morgen.",
+          "ja": "サンドイッチは、あしたの「わたし」のおべんとうです。",
+          "stellen": [[7, "あしたはサンドイッチにします"]]
+        },
+        {
+          "de": "Getauscht wurden Ei und Apfel, nicht Tomate und Fleisch.",
+          "ja": "リサさんがもらったのはたまごです。",
+          "stellen": [[5, "たまごを一つあげました"]]
+        },
+        {
+          "de": "Sie bekommt ein Ei, und りんご ist eine Frucht (くだもの).",
+          "ja": "りんごはくだものです。",
+          "stellen": [[5, "たまごを一つ"], [6, "りんごをくれました"]]
+        },
+        {
+          "de": "Sie hat nur ein Ei bekommen, nicht alles.",
+          "ja": "もらったのは、たまご一つです。",
+          "stellen": [[5, "一つ"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「毎日」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 毎日?",
+      "options": ["まいにち", "まいび", "まいじつ", "まいひ"],
+      "answer": 0,
+      "explain": "毎日 liest man まいにち (jeden Tag).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "毎 = まい, 日 = にち: まいにち (jeden Tag).",
+          "ja": "「毎日」は「まいにち」と読みます。",
+          "stellen": [[0, "毎日"]]
+        },
+        {
+          "de": "日 klingt in 毎日 nicht び.",
+          "ja": "「び」とは読みません。",
+          "stellen": [[0, "毎日"]]
+        },
+        {
+          "de": "じつ ist hier nicht die Lesung von 日.",
+          "ja": "「じつ」とは読みません。",
+          "stellen": [[0, "毎日"]]
+        },
+        {
+          "de": "ひ ist 日 allein (die Sonne, der Tag), in 毎日 heißt es にち.",
+          "ja": "ここでは「ひ」ではなくて「にち」です。",
+          "stellen": [[0, "毎日"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

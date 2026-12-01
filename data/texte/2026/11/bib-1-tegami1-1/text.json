@@ -1,0 +1,271 @@
+{
+  "id": "bib-1-tegami1-1",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 1,
+  "titleDe": "Mail an die Mutter",
+  "title": [
+    {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+    {"t": "へ", "g": "an"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "メール", "g": "E-Mail"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "、"},
+        {"t": "おげんき", "g": "(おげんきですか = wie geht es?)"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Hier ist jeden Tag schönes Wetter."
+    },
+    {
+      "tokens": [
+        {"t": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Seit letzter Woche jobbe ich in einem Café vor dem Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Alle in dem Laden sind nett."
+    },
+    {
+      "tokens": [
+        {"t": "八月", "r": "はちがつ", "g": "August"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いっ", "b": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "しゅうかん", "g": "(いっしゅうかん = eine Woche)", "j": 5},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "から", "g": "aus", "gr": "g2"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "時", "r": "とき", "g": "(時には = manchmal)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Im August habe ich eine Woche frei, dann komme ich nach Hause."
+    },
+    {
+      "tokens": [
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かって", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お体", "r": "おからだ", "ruby": [["お", ""], ["体", "からだ"]], "g": "Ihre Gesundheit"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "(気をつける = aufpassen)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つけて", "b": "つける", "g": "befestigen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "j": 5,
+      "de": "Verb (て-Form) + いる: etwas läuft gerade oder regelmäßig.",
+      "ex": "{兄|あに}は{銀行|ぎんこう}ではたらいています。",
+      "exDe": "Mein Bruder arbeitet bei einer Bank."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜から（理由）",
+      "j": 5,
+      "de": "Satz + から: weil.",
+      "ex": "{時間|じかん}がありませんから、{急|いそ}ぎます。",
+      "exDe": "Weil ich keine Zeit habe, beeile ich mich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この人は今、何をしていますか。",
+      "qDe": "Was macht die Person jetzt?",
+      "options": ["大学で日本語を{教|おし}えています。", "コーヒーのみせではたらいています。", "えきで電車をまっています。", "母のみせを{手|て}つだっています。"],
+      "answer": 1,
+      "explain": "Satz 3: Aushilfsjob im Café.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vom Unterrichten steht nichts da.",
+          "ja": "{教|おし}えているとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Person jobbt im Café vor dem Bahnhof.",
+          "ja": "カフェでアルバイトをしています。",
+          "stellen": [[2, "カフェでアルバイト"]]
+        },
+        {
+          "de": "Der Bahnhof beschreibt nur die Lage.",
+          "ja": "えきはみせの{場所|ばしょ}です。",
+          "stellen": [[2, "えきの前"]]
+        },
+        {
+          "de": "Es ist nicht der Laden der Mutter.",
+          "ja": "母のみせではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人はいつかえりますか。",
+      "qDe": "Wann fährt die Person heim?",
+      "options": ["せんしゅうの日よう日", "{毎週|まいしゅう}の土よう日", "八月の休みの時", "来年の一月"],
+      "answer": 2,
+      "explain": "Satz 5: in der freien Woche im August.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Letzte Woche begann nur der Job.",
+          "ja": "せんしゅうはアルバイトを{始|はじ}めた時です。",
+          "stellen": [[2, "せんしゅうから"]]
+        },
+        {
+          "de": "Ein wöchentlicher Besuch steht nicht da.",
+          "ja": "{毎週|まいしゅう}とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: In der freien Woche im August.",
+          "ja": "八月の休みにかえります。",
+          "stellen": [[4, "八月にいっしゅうかん休み"]]
+        },
+        {
+          "de": "Januar kommt nicht vor.",
+          "ja": "一月は出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みせの人はどんな人ですか。",
+      "qDe": "Wie sind die Leute im Laden?",
+      "options": ["いそがしくてこわい人たち", "とてもしずかな人たち", "年を{取|と}った人ばかり", "しんせつな人たち"],
+      "answer": 3,
+      "explain": "Satz 4: freundlich.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Furchteinflößend sind sie nicht.",
+          "ja": "こわいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Stille ist keine Rede.",
+          "ja": "しずかとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Alter wird nicht genannt.",
+          "ja": "年は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Alle sind nett.",
+          "ja": "みんなやさしいです。",
+          "stellen": [[3, "みんなやさしい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「毎日」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 毎日?",
+      "options": ["まいにち", "まいあさ", "いちにち", "まいばん"],
+      "answer": 0,
+      "explain": "毎日 liest man まいにち.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: まいにち heißt jeden Tag.",
+          "ja": "毎日（まいにち）です。",
+          "stellen": [[1, "毎日"]]
+        },
+        {
+          "de": "まいあさ ist 毎あさ, jeden Morgen.",
+          "ja": "まいあさは毎あさです。",
+          "stellen": []
+        },
+        {
+          "de": "いちにち ist 一日, ein Tag.",
+          "ja": "いちにちは一日です。",
+          "stellen": []
+        },
+        {
+          "de": "まいばん ist 毎晩, jeden Abend.",
+          "ja": "まいばんは毎晩です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

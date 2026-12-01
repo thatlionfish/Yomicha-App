@@ -1,0 +1,373 @@
+{
+  "id": "bib-4-kokyuu-4",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Lang ausatmen",
+  "title": [
+    {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+    {"t": "息", "r": "いき", "g": "Atem", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "はく", "g": "(Schuhe) anziehen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "スピーチ", "g": "Rede", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "むね", "g": "Brust, Herz", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どきどき", "g": "Herzklopfen", "j": 2},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "落ち着かなく", "r": "おちつかなく", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かなく", ""]], "b": "落ち着く", "g": "(落ち着かない = unruhig)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "落ち着け", "r": "おちつけ", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["け", ""]], "b": "落ち着く", "g": "zur Ruhe kommen"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "言い聞かせて", "r": "いいきかせて", "ruby": [["言", "い"], ["い", ""], ["聞", "き"], ["かせて", ""]], "b": "言い聞かせる", "g": "sich einreden"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なかなか", "g": "(mit Verneinung) einfach nicht", "j": 4},
+        {"t": "思い", "r": "おもい", "ruby": [["思", "おも"], ["い", ""]], "b": "思う", "g": "Gefühl", "j": 4},
+        {"t": "どおり", "g": "wie (gewollt)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ならない", "b": "なる", "g": "(思いどおりにならない = klappt nicht)", "j": 5, "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch wenn man sich selbst sagt: „Ganz ruhig“, gehorcht das Herz kaum."
+    },
+    {
+      "tokens": [
+        {"t": "そんな", "g": "so ein, solch", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "役立つ", "r": "やくだつ", "ruby": [["役立", "やくだ"], ["つ", ""]], "g": "hilfreich sein"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "呼吸", "r": "こきゅう", "g": "Atmung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向ける", "r": "むける", "ruby": [["向", "む"], ["ける", ""]], "g": "richten (auf)", "j": 3},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In solchen Momenten hilft es, die Aufmerksamkeit auf den Atem zu richten."
+    },
+    {
+      "tokens": [
+        {"t": "きんちょう", "g": "Anspannung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "息", "r": "いき", "g": "Atem", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あさく", "b": "あさい", "g": "flach", "j": 4},
+        {"t": "、"},
+        {"t": "速く", "r": "はやく", "ruby": [["速", "はや"], ["く", ""]], "b": "速い", "g": "schnell", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bei Anspannung wird der Atem unbemerkt flach und schnell."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "鼻", "r": "はな", "g": "Nase", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "息", "r": "いき", "g": "Atem", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "吸い", "r": "すい", "ruby": [["吸", "す"], ["い", ""]], "b": "吸う", "g": "einatmen", "j": 5},
+        {"t": "、"},
+        {"t": "吸う", "r": "すう", "ruby": [["吸", "す"], ["う", ""]], "g": "einatmen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二倍", "r": "にばい", "g": "doppelt", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけて", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "、"},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "はく", "g": "(Schuhe) anziehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Man atmet also zuerst langsam durch die Nase ein und lässt sich etwa doppelt so lange Zeit, um ruhig durch den Mund auszuatmen."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "五回", "r": "ごかい", "g": "fünfmal", "j": 3},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "くり返す", "r": "くりかえす", "ruby": [["くり", ""], ["返", "かえ"], ["す", ""]], "g": "wiederholen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "抜けて", "r": "ぬけて", "ruby": [["抜", "ぬ"], ["けて", ""]], "b": "抜ける", "g": "weichen", "j": 3},
+        {"t": "、"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wiederholt man das etwa fünfmal, löst sich die Anspannung im Körper, und auch das Gemüt wird etwas ruhiger."
+    },
+    {
+      "tokens": [
+        {"t": "特別な", "r": "とくべつな", "ruby": [["特別", "とくべつ"], ["な", ""]], "b": "特別", "g": "besonders", "j": 4},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いらず", "b": "いる", "g": "ohne zu brauchen", "j": 5},
+        {"t": "、"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "座った", "r": "すわった", "ruby": [["座", "すわ"], ["った", ""]], "b": "座る", "g": "sitzen", "j": 5, "gr": "g2"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g2"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Man braucht keine Hilfsmittel und kann es auch im Sitzen auf seinem Platz tun."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "きんちょう", "g": "Anspannung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "消える", "r": "きえる", "ruby": [["消", "き"], ["える", ""]], "g": "verschwinden", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Natürlich verschwindet nicht die ganze Nervosität."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "本番", "r": "ほんばん", "g": "der Ernstfall"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "むかえられる", "b": "むかえる", "g": "empfangen, begrüßen", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem dürfte schon das Wissen, selbst etwas tun zu können, helfen, dem großen Moment beruhigt entgegenzugehen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ものだ",
+      "j": 3,
+      "de": "„so ist es nun mal“ (allgemeine Erfahrung).",
+      "ex": "{子|こ}どもはよく{泣|な}くものだ。",
+      "exDe": "Kinder weinen nun mal oft."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たまま",
+      "j": 3,
+      "de": "„im Zustand … bleibend“.",
+      "ex": "{電気|でんき}をつけたまま{寝|ね}た。",
+      "exDe": "Ich schlief bei brennendem Licht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "きんちょうすると、呼吸はどうなると{述|の}べられているか。",
+      "qDe": "Wie verändert sich der Atem bei Nervosität?",
+      "options": ["気づかないうちに、小さく速い息になる。", "{鼻|はな}ではできず、口だけになる。", "一度止まって、しばらく出なくなる。", "深くなって、一回が長く続く。"],
+      "answer": 0,
+      "explain": "Satz 4: unbemerkt flach und schnell.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "„Unbemerkt flach und schnell“ ist umschrieben.",
+          "ja": "息があさく、速くなります。",
+          "stellen": [[3, "あさく、速くなる"]]
+        },
+        {
+          "de": "Nase und Mund kommen erst in der Übung vor.",
+          "ja": "それは{練習|れんしゅう}の方法の話です。",
+          "stellen": [[4, "鼻から"]]
+        },
+        {
+          "de": "Dass der Atem stockt, steht nicht da.",
+          "ja": "息が止まる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil steht im Text.",
+          "ja": "深くはなりません。",
+          "stellen": [[3, "あさく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "すすめられている呼吸の方法はどれか。",
+      "qDe": "Welche Atemübung wird empfohlen?",
+      "options": ["息をできるだけ長く止めてから、速くはく。", "{鼻|はな}から吸って、それより長い時間をかけて口からはく。", "口から大きく吸って、{鼻|はな}から一度に強くはく。", "吸うのとはくのを、同じ速さで五十回くり返す。"],
+      "answer": 1,
+      "explain": "Sätze 5 und 6: doppelt so lang ausatmen wie einatmen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Vom Anhalten steht nichts da.",
+          "ja": "息を止める話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Doppelt so lang“ wird zu „länger“.",
+          "ja": "はく時間は、吸う時間より長いです。",
+          "stellen": [[4, "二倍ぐらいの時間をかけて"]]
+        },
+        {
+          "de": "Nase und Mund sind vertauscht.",
+          "ja": "{鼻|はな}から吸って、口からはきます。",
+          "stellen": [[4, "鼻からゆっくり息を吸い"]]
+        },
+        {
+          "de": "Es sind etwa fünf Wiederholungen mit ungleicher Länge.",
+          "ja": "五回ほどで、長さは違います。",
+          "stellen": [[5, "五回ほど"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この方法のよい点として{挙|あ}げられているのはどれか。",
+      "qDe": "Welcher Vorteil wird genannt?",
+      "options": ["寝ている間に、自然にできるようになる。", "一度覚えれば、二度ときんちょうしなくなる。", "広い場所があれば、{大勢|おおぜい}で楽しめる。", "何も用意しなくても、座ったままで行える。"],
+      "answer": 3,
+      "explain": "Satz 7: keine Geräte, auch im Sitzen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Schlaf kommt nicht vor.",
+          "ja": "寝る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Nervosität verschwindet nicht ganz.",
+          "ja": "きんちょうが全部消えるわけではありません。",
+          "stellen": [[7, "すべて消えるわけではない"]]
+        },
+        {
+          "de": "Von Gruppen steht nichts da.",
+          "ja": "{大勢|おおぜい}でする話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beide Punkte aus Satz 7 sind umschrieben.",
+          "ja": "道具がなく、座ったままできます。",
+          "stellen": [[6, "道具はいらず"], [6, "座ったまま"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["きんちょうしない人になることを、{目標|もくひょう}にするべきだ。", "「落ち着け」とくり返し言うのが一番{効果|こうか}がある。", "不安が残っても、対処の手段があれば心強い。", "大事な発表の前には、何も考えないほうがよい。"],
+      "answer": 2,
+      "explain": "Sätze 8 und 9: Nicht alles verschwindet, aber das Wissen um ein Mittel beruhigt.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Völlige Ruhe wird nicht verlangt.",
+          "ja": "きんちょうが残ってもいいという考えです。",
+          "stellen": [[7, "消えるわけではない"]]
+        },
+        {
+          "de": "Selbstzureden hilft laut Text wenig.",
+          "ja": "言い聞かせても、うまくいきません。",
+          "stellen": [[1, "なかなか思いどおりにならない"]]
+        },
+        {
+          "de": "Das verbindet beide Schlusssätze.",
+          "ja": "できることがあると知れば、安心できます。",
+          "stellen": [[8, "自分でできることがある"], [8, "安心して"]]
+        },
+        {
+          "de": "Gar nicht denken wird nicht empfohlen.",
+          "ja": "呼吸に注意を向ける方法です。",
+          "stellen": [[2, "呼吸に注意を向ける"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

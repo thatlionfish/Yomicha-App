@@ -1,0 +1,332 @@
+{
+  "id": "bib-3-kumo-3",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Das Wetter aus den Wolken lesen",
+  "title": [
+    {"t": "雲", "r": "くも", "g": "Wolke", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+    {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見れば", "r": "みれば", "ruby": [["見", "み"], ["れば", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "一時間ごと", "r": "いちじかんごと", "ruby": [["一時間", "いちじかん"], ["ごと", ""]], "g": "stündlich", "gr": "g1", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "はたけ", "g": "Feld, Acker", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見上げる", "r": "みあげる", "ruby": [["見上", "みあ"], ["げる", ""]], "g": "hinaufschauen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Trotzdem schaut mein Großvater, der auf dem Feld arbeitet, jeden Morgen unbedingt zum Himmel hinauf."
+    },
+    {
+      "tokens": [
+        {"t": "雲", "r": "くも", "g": "Wolke", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "動き方", "r": "うごきかた", "ruby": [["動", "うご"], ["き", ""], ["方", "かた"]], "g": "Art der Bewegung", "j": 4},
+        {"t": "、"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "向き", "r": "むき", "ruby": [["向", "む"], ["き", ""]], "g": "Richtung"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aus Form und Bewegung der Wolken und der Windrichtung schließt er auf das Wetter am Nachmittag."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ひくくて", "b": "ひくい", "g": "niedrig", "j": 5},
+        {"t": "黒い", "r": "くろい", "ruby": [["黒", "くろ"], ["い", ""]], "g": "schwarz", "j": 5},
+        {"t": "雲", "r": "くも", "g": "Wolke", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どんどん", "g": "immer mehr, rasch", "j": 4},
+        {"t": "広がって", "r": "ひろがって", "ruby": [["広", "ひろ"], ["がって", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "もう", "g": "(もうすぐ = bald)", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "降る", "r": "ふる", "ruby": [["降", "ふ"], ["る", ""]], "g": "fallen (Regen)", "j": 5},
+        {"t": "ぞ"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "じゅんばん", "g": "Reihenfolge", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変える", "r": "かえる", "ruby": [["変", "か"], ["える", ""]], "g": "ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn sich tiefe, schwarze Wolken immer weiter ausbreiten, sagt er „Gleich regnet es“ und ändert die Reihenfolge seiner Arbeit."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "予想", "r": "よそう", "g": "Vermutung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "不思議", "r": "ふしぎ", "g": "seltsam; 不思議と = merkwürdigerweise", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "当たる", "r": "あたる", "ruby": [["当", "あ"], ["たる", ""]], "g": "auftreffen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "よる", "g": "(によると = laut)", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "特別な", "r": "とくべつな", "ruby": [["特別", "とくべつ"], ["な", ""]], "b": "特別", "g": "besonders", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "何十年", "r": "なんじゅうねん", "g": "viele Jahrzehnte"},
+        {"t": "も", "g": "auch"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mein Großvater sagt, das sei keine besondere Gabe, sondern das Ergebnis davon, jahrzehntelang den Himmel am selben Ort beobachtet zu haben."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "帰り道", "r": "かえりみち", "ruby": [["帰", "かえ"], ["り", ""], ["道", "みち"]], "g": "Heimweg"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "ビル", "g": "Hochhaus", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "zwischen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見るように", "r": "みるように", "ruby": [["見", "み"], ["るように", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch ich schaue auf dem Heimweg jetzt nicht mehr auf den Bildschirm, sondern in den Himmel zwischen den Hochhäusern."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ごと",
+      "j": 3,
+      "de": "„je, alle …“.",
+      "ex": "バスは{十分|じゅっぷん}ごとに{来|く}る。",
+      "exDe": "Der Bus kommt alle zehn Minuten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜によると",
+      "j": 3,
+      "de": "„laut …“.",
+      "ex": "ニュースによると、{雪|ゆき}になる。",
+      "exDe": "Laut Nachrichten gibt es Schnee."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "祖父が毎朝空を見るのは、何のためか。",
+      "qDe": "Wozu schaut der Großvater in den Himmel?",
+      "options": ["これからの天気を、{自分|じぶん}で判断するため。", "写真をとって、{孫|まご}に送るため。", "鳥の数を数えて{記録|きろく}するため。", "目を休めて、体の調子を{整|ととの}えるため。"],
+      "answer": 0,
+      "explain": "Sätze 2 und 3: Aus Wolken und Wind schließt er aufs Wetter.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "„Nachmittagswetter überlegen“ ist umschrieben.",
+          "ja": "{雲|くも}や風から、天気を考えるためです。",
+          "stellen": [[2, "午後の天気を考える"]]
+        },
+        {
+          "de": "Fotos werden nicht gemacht.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vögel kommen nicht vor.",
+          "ja": "鳥の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um die Augen geht es nicht.",
+          "ja": "目を休める話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ひくくて黒い{雲|くも}が急に広がると、祖父はどうするか。",
+      "qDe": "Was tut er bei tiefen dunklen Wolken?",
+      "options": ["{雲|くも}が消えるまで、そのまま仕事を続ける。", "仕事を全部やめて、町へ出かける。", "スマートフォンで天気を調べ直す。", "雨になると考えて、作業の{順序|じゅんじょ}を変更する。"],
+      "answer": 3,
+      "explain": "Satz 4: Er ändert die Reihenfolge der Arbeit.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Er reagiert sofort.",
+          "ja": "じゅんばんを変えます。",
+          "stellen": [[3, "じゅんばんを変える"]]
+        },
+        {
+          "de": "Er hört nicht auf zu arbeiten.",
+          "ja": "町へ行く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Er verlässt sich auf den Himmel.",
+          "ja": "調べ直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Reihenfolge ändern“ ist umschrieben.",
+          "ja": "仕事のじゅんばんを変えます。",
+          "stellen": [[3, "仕事のじゅんばんを変える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "予想がよく当たる理由として、祖父が言っているのはどれか。",
+      "qDe": "Warum trifft er laut eigener Aussage oft?",
+      "options": ["生まれつき、特別な力を持っているから。", "長い間、同じ土地の空を見続けてきたから。", "天気の本を、{何十冊|なんじゅうさつ}も読んだから。", "毎朝、テレビの予報を聞いているから。"],
+      "answer": 1,
+      "explain": "Satz 6: jahrzehntelanges Beobachten.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Besondere Kräfte verneint er.",
+          "ja": "特別な力ではないと言っています。",
+          "stellen": [[5, "特別な力ではなく"]]
+        },
+        {
+          "de": "„Jahrzehnte, gleicher Ort“ ist umschrieben.",
+          "ja": "同じ場所の空を長く見てきたからです。",
+          "stellen": [[5, "何十年も同じ場所の空を見てきた"]]
+        },
+        {
+          "de": "Bücher kommen nicht vor.",
+          "ja": "本の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fernsehen kommt nicht vor.",
+          "ja": "テレビの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "祖父の様子を知って、{筆者|ひっしゃ}はどう変わったか。",
+      "qDe": "Was änderte sich bei der Person?",
+      "options": ["天気の画面を、前より何度も調べるようになった。", "祖父の仕事を手伝うようになった。", "帰るときに、実際の空にも目を向けるようになった。", "雨の日は出かけないようになった。"],
+      "answer": 2,
+      "explain": "Satz 7: Auf dem Heimweg schaut die Person zum Himmel.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Der Bildschirm wird gerade weniger genutzt.",
+          "ja": "画面ではなく、空を見ます。",
+          "stellen": [[6, "画面ではなく"]]
+        },
+        {
+          "de": "Mithilfe wird nicht erwähnt.",
+          "ja": "手伝う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Himmel statt Bildschirm“ ist umschrieben.",
+          "ja": "空を見るようになりました。",
+          "stellen": [[6, "画面ではなくビルの間の空を見る"]]
+        },
+        {
+          "de": "Vom Daheimbleiben steht nichts da.",
+          "ja": "出かけない話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

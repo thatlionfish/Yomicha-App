@@ -1,0 +1,317 @@
+{
+  "id": "bib-3-onigiri-3",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Reisbällchen beim Ausflug",
+  "title": [
+    {"t": "遠足", "r": "えんそく", "g": "Schulausflug", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "遠足", "r": "えんそく", "g": "Schulausflug", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "覚めた", "r": "さめた", "ruby": [["覚", "さ"], ["めた", ""]], "b": "覚める", "g": "aufwachen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als Kind wurde ich an Ausflugstagen davon wach, dass meine Mutter in der Küche Reisbällchen formte."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入っている", "r": "はいっている", "ruby": [["入", "はい"], ["っている", ""]], "b": "入る", "g": "hineingehen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "まで", "g": "bis", "gr": "g1"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5, "gr": "g1"},
+        {"t": "もらえない", "b": "もらえる", "g": "bekommen können", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Was darin steckte, verriet sie mir erst, wenn ich hineinbiss."
+    },
+    {
+      "tokens": [
+        {"t": "うめ", "g": "Salzpflaume", "j": 3, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "チーズ", "g": "Käse", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mal war es eingelegte Pflaume, mal Käse oder Ei."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "当たり", "r": "あたり", "ruby": [["当", "あ"], ["たり", ""]], "g": "Treffer, Gewinn", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "喜んだ", "r": "よろこんだ", "ruby": [["喜", "よろこ"], ["んだ", ""]], "b": "喜ぶ", "g": "sich freuen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "覚えている", "r": "おぼえている", "ruby": [["覚", "おぼ"], ["えている", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich erinnere mich noch gut, wie ich sie mit Freunden oben auf dem Berg öffnete und jubelte: „Volltreffer!“"
+    },
+    {
+      "tokens": [
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als Erwachsener habe ich versucht, sie genauso selbst zu machen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かっている", "r": "わかっている", "ruby": [["分", "わ"], ["かっている", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "楽しさ", "r": "たのしさ", "ruby": [["楽", "たの"], ["しさ", ""]], "g": "macht Freude", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "生まれない", "r": "うまれない", "ruby": [["生", "う"], ["まれない", ""]], "b": "生まれる", "g": "entstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Doch wenn man weiß, was drin ist, entsteht diese Freude nicht."
+    },
+    {
+      "tokens": [
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決めていた", "r": "きめていた", "ruby": [["決", "き"], ["めていた", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "サプライズ", "g": "Überraschung"},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Den Geschmack hatten nicht die Zutaten ausgemacht, sondern die kleine Überraschung, die sich meine Mutter ausgedacht hatte."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜まで〜ない",
+      "j": 4,
+      "de": "„erst wenn …“.",
+      "ex": "{会|あ}うまで{分|わ}からない。",
+      "exDe": "Man weiß es erst beim Treffen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜もあれば、〜もある",
+      "j": 3,
+      "de": "„mal …, mal …“.",
+      "ex": "{晴|は}れの{日|ひ}もあれば、{雨|あめ}の{日|ひ}もある。",
+      "exDe": "Mal ist es sonnig, mal regnet es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "遠足のおにぎりの{中身|なかみ}は、いつ{分|わ}かったか。",
+      "qDe": "Wann erfuhr man die Füllung?",
+      "options": ["友だちに教えてもらったとき。", "口に入れて食べるとき。", "前の日の夜、母に聞いたとき。", "朝、母が作っているとき。"],
+      "answer": 1,
+      "explain": "Satz 2: erst beim Essen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Freunde wussten es nicht.",
+          "ja": "友だちは教えていません。",
+          "stellen": []
+        },
+        {
+          "de": "„Bis zum Essen“ ist umschrieben.",
+          "ja": "食べるまで{分|わ}かりませんでした。",
+          "stellen": [[1, "食べるまで教えてもらえない"]]
+        },
+        {
+          "de": "Gefragt wurde am Vorabend nicht.",
+          "ja": "前の日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Morgens hörte das Kind nur die Geräusche.",
+          "ja": "朝は音を聞いただけです。",
+          "stellen": [[0, "作る音で目が覚めた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「当たりだ」と喜んだのは、どんな場面か。",
+      "qDe": "In welcher Lage freute man sich?",
+      "options": ["大人になって、{自分|じぶん}で作ったとき。", "店でくじを引いて、{賞|しょう}をもらったとき。", "山で{包|つつ}みを開いて、うれしい{中身|なかみ}が出たとき。", "朝早く起きて、母を手伝ったとき。"],
+      "answer": 2,
+      "explain": "Satz 4: beim Auspacken auf dem Berg.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Als Erwachsener fehlte die Freude.",
+          "ja": "大人になってからは違います。",
+          "stellen": [[5, "あの楽しさは生まれない"]]
+        },
+        {
+          "de": "Eine Lotterie gibt es nicht.",
+          "ja": "くじの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ort und Anlass stimmen.",
+          "ja": "山の上で開けたときです。",
+          "stellen": [[3, "山の上で開けて"]]
+        },
+        {
+          "de": "Mitgeholfen wurde nicht.",
+          "ja": "手伝った話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{自分|じぶん}で作ると、あの楽しさが生まれないのはなぜか。",
+      "qDe": "Warum fehlt beim Selbermachen die Freude?",
+      "options": ["山の上で食べる時間がないから。", "母ほど上手に形を作れないから。", "昔と同じ{材料|ざいりょう}が、もう売られていないから。", "何が入っているか、前から{分|わ}かっているから。"],
+      "answer": 3,
+      "explain": "Satz 6: Man kennt den Inhalt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Der Ort wird nicht als Grund genannt.",
+          "ja": "場所は理由ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Form wird nicht genannt.",
+          "ja": "形の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von fehlenden Zutaten steht nichts da.",
+          "ja": "同じように作れました。",
+          "stellen": [[4, "同じように作ってみた"]]
+        },
+        {
+          "de": "„Inhalt kennen“ ist der Grund.",
+          "ja": "{中身|なかみ}を知っているからです。",
+          "stellen": [[5, "中が分かっていると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこの{文章|ぶんしょう}で伝えたいことは何か。",
+      "qDe": "Was will der Text sagen?",
+      "options": ["おいしさの理由は、母が用意した{驚|おどろ}きにあった。", "遠足の食事は、子どもが{自分|じぶん}で作るべきだ。", "大人になると、味が{分|わ}からなくなる。", "おにぎりは、高い{材料|ざいりょう}ほどおいしい。"],
+      "answer": 0,
+      "explain": "Satz 7: Nicht Zutaten, sondern die Überraschung.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "„Überraschung der Mutter“ ist umschrieben.",
+          "ja": "母のサプライズが味を決めていました。",
+          "stellen": [[6, "母が考えてくれた小さなサプライズ"]]
+        },
+        {
+          "de": "Eine solche Forderung gibt es nicht.",
+          "ja": "子どもが作る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Geschmackssinn steht nichts da.",
+          "ja": "味が{分|わ}からない話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Zutaten werden gerade verneint.",
+          "ja": "{材料|ざいりょう}ではないと言っています。",
+          "stellen": [[6, "材料ではなく"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

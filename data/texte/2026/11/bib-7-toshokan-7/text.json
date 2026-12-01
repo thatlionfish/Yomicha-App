@@ -1,0 +1,457 @@
+{
+  "id": "bib-7-toshokan-7",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Muss eine Bibliothek still sein? (zwei Meinungen)",
+  "title": [
+    {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "静かで", "r": "しずかで", "ruby": [["静", "しず"], ["かで", ""]], "b": "静か", "g": "ruhig", "j": 5},
+    {"t": "あるべき", "b": "ある", "g": "es gibt, sein", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "静けさ", "r": "しずけさ", "ruby": [["静", "しず"], ["けさ", ""]], "g": "Stille"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "された", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "数", "r": "かず", "g": "(数少ない = wenige)", "j": 3},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "公共", "r": "こうきょう", "g": "öffentlich", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "落ち着ける", "r": "おちつける", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["ける", ""]], "g": "zur Ruhe kommen können"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "調べ物", "r": "しらべもの", "ruby": [["調", "しら"], ["べ", ""], ["物", "もの"]], "g": "Nachforschung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Für Studierende ohne ruhiges Zimmer zu Hause und für alle, die konzentriert recherchieren wollen, ist ihr Wert groß."
+    },
+    {
+      "tokens": [
+        {"t": "近年", "r": "きんねん", "g": "in den letzten Jahren"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "交流", "r": "こうりゅう", "g": "Austausch", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "目指す", "r": "めざす", "ruby": [["目指", "めざ"], ["す", ""]], "g": "anstreben", "j": 2},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "話し声", "r": "はなしごえ", "ruby": [["話", "はな"], ["し", ""], ["声", "ごえ"]], "g": "Stimmen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がれば", "r": "ひろがれば", "ruby": [["広", "ひろ"], ["がれば", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "、"},
+        {"t": "静けさ", "r": "しずけさ", "ruby": [["静", "しず"], ["けさ", ""]], "g": "Stille"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "行き場", "r": "いきば", "ruby": [["行", "い"], ["き", ""], ["場", "ば"]], "g": "Ort, wohin man kann"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "失いかねない", "r": "うしないかねない", "ruby": [["失", "うしな"], ["いかねない", ""]], "b": "失う", "g": "verlieren", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In letzter Zeit streben auch immer mehr Bibliotheken danach, Begegnungsorte zu sein, doch wenn sich Stimmen ausbreiten, verlieren die, die Stille brauchen, womöglich ihren Platz."
+    },
+    {
+      "tokens": [
+        {"t": "にぎわい", "g": "belebt sein"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくる", "g": "machen", "j": 5},
+        {"t": "施設", "r": "しせつ", "g": "Einrichtung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Einrichtungen, die für Leben sorgen, gibt es auch anderswo."
+    },
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "まで", "g": "sogar"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "役割", "r": "やくわり", "g": "Aufgabe, Rolle", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引き受ける", "r": "ひきうける", "ruby": [["引", "ひ"], ["き", ""], ["受", "う"], ["ける", ""]], "g": "übernehmen", "j": 2},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Bibliothek muss wohl nicht auch noch diese Rolle übernehmen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "黙って", "r": "だまって", "ruby": [["黙", "だま"], ["って", ""]], "b": "黙る", "g": "schweigend", "j": 3},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Still ein Buch zu lesen ist nicht die einzige Art, eine Bibliothek zu nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "物語", "r": "ものがたり", "g": "Geschichte", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "聞かせ", "r": "きかせ", "ruby": [["聞", "き"], ["かせ", ""]], "b": "聞く", "g": "(読んで聞かせる = vorlesen)", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "課題", "r": "かだい", "g": "Aufgabe, Problem", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話し合っ", "r": "はなしあっ", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["っ", ""]], "b": "話し合う", "g": "diskutieren", "j": 3},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "触れる", "r": "ふれる", "ruby": [["触", "ふ"], ["れる", ""]], "g": "berühren", "j": 3},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Kindern Geschichten vorzulesen oder in Gruppen über Fragen der Region zu sprechen, sind ebenfalls wichtige Wege zum Wissen."
+    },
+    {
+      "tokens": [
+        {"t": "静けさ", "r": "しずけさ", "ruby": [["静", "しず"], ["けさ", ""]], "g": "Stille"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重んじる", "r": "おもんじる", "ruby": [["重", "おも"], ["んじる", ""]], "g": "hochhalten", "j": 1},
+        {"t": "あまり", "g": "nicht besonders", "j": 5},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "連れた", "r": "つれた", "ruby": [["連", "つ"], ["れた", ""]], "b": "連れる", "g": "mitbringen", "j": 4},
+        {"t": "親", "r": "おや", "g": "Eltern", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向けにくく", "r": "むけにくく", "ruby": [["向", "む"], ["けにくく", ""]], "b": "向けにくい", "g": "schwer lenken (Schritte)"},
+        {"t": "なるようで", "b": "なる", "g": "werden", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "公共", "r": "こうきょう", "g": "öffentlich", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "施設", "r": "しせつ", "g": "Einrichtung", "j": 1},
+        {"t": "とは", "g": "(とは言いがたい = kaum zu nennen)"},
+        {"t": "言いがたい", "r": "いいがたい", "ruby": [["言", "い"], ["いがたい", ""]], "g": "sagen", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "階", "r": "かい", "g": "Stockwerk", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "スペース", "g": "Fläche", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分ける", "r": "わける", "ruby": [["分", "わ"], ["ける", ""]], "g": "aufteilen", "j": 3},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "次第", "r": "しだい", "g": "sobald", "j": 3, "gr": "g3"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "過ごしたい", "r": "すごしたい", "ruby": [["過", "す"], ["ごしたい", ""]], "b": "過ごす", "g": "verbringen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "両立", "r": "りょうりつ", "g": "Vereinbarkeit", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十分に", "r": "じゅうぶんに", "ruby": [["十分", "じゅうぶん"], ["に", ""]], "b": "十分", "g": "durchaus, ausreichend", "j": 4},
+        {"t": "可能で", "r": "かのうで", "ruby": [["可能", "かのう"], ["で", ""]], "b": "可能", "g": "möglich", "j": 3},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Mit etwas Einfallsreichtum, etwa getrennter Nutzung nach Stockwerken oder Bereichen, lässt sich das durchaus mit den Wünschen derer vereinen, die Ruhe suchen."
+    },
+    {
+      "tokens": [
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "nach vorn kommen", "j": 5},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "認めない", "r": "みとめない", "ruby": [["認", "みと"], ["めない", ""]], "b": "認める", "g": "nicht zulassen", "j": 3, "bg": "anerkennen, zulassen"},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "場所ごと", "r": "ばしょごと", "ruby": [["場所", "ばしょ"], ["ごと", ""]], "g": "Ort"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "と", "g": "und"},
+        {"t": "一緒", "r": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "求められる", "r": "もとめられる", "ruby": [["求", "もと"], ["められる", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かねない",
+      "j": 2,
+      "de": "„könnte (Unerwünschtes) …“.",
+      "ex": "このままでは、{事故|じこ}になりかねない。",
+      "exDe": "So könnte es zu einem Unfall kommen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜がたい",
+      "j": 2,
+      "de": "„lässt sich schwer …“.",
+      "ex": "それは{信|しん}じがたい{話|はなし}だ。",
+      "exDe": "Das ist schwer zu glauben."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜次第で",
+      "j": 2,
+      "de": "„je nachdem, wie …“.",
+      "ex": "{努力|どりょく}{次第|しだい}で、{結果|けっか}は{変|か}わる。",
+      "exDe": "Je nach Einsatz ändert sich das Ergebnis."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが心配していることは何か。",
+      "qDe": "Was befürchtet A?",
+      "options": ["多くの人が使うことで、大切な本が{傷|いた}んでしまうこと。", "人が集まるための{施設|しせつ}が、町に足りなくなること。", "学生が、家では勉強しなくなってしまうこと。", "落ち着いた{環境|かんきょう}を求める人が、利用しづらくなること。"],
+      "answer": 3,
+      "explain": "Satz 4: Wer Ruhe braucht, verliert seinen Ort.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Schäden an Büchern kommen nicht vor.",
+          "ja": "本が{傷|いた}む話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "A sagt, solche Orte gebe es durchaus.",
+          "ja": "そういう{施設|しせつ}はほかにもあります。",
+          "stellen": [[4, "ほかにもある"]]
+        },
+        {
+          "de": "Manchen fehlt zu Hause der Platz; das ist ein Argument für die Bibliothek.",
+          "ja": "家に場所がない学生の話です。",
+          "stellen": [[2, "落ち着ける部屋のない学生"]]
+        },
+        {
+          "de": "Das umschreibt „keinen Ort mehr haben“.",
+          "ja": "静かさが必要な人の居場所がなくなることです。",
+          "stellen": [[3, "行き場を失いかねない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bは、図書館の役割についてどう考えているか。",
+      "qDe": "Wie sieht B die Aufgabe der Bibliothek?",
+      "options": ["声を出して知識を{分|わ}け{合|あ}う活動も、その一部である。", "一人で静かに読書をするための場所に、限るべきである。", "子どもが自由に走り回る遊び場にするのが、一番よい。", "本の貸し出しをやめて、話し合いの場に変えるべきだ。"],
+      "answer": 0,
+      "explain": "Sätze 8 und 9: Auch Vorlesen und Diskutieren gehören dazu.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt Vorlesen und Gruppengespräche.",
+          "ja": "話したり読み聞かせたりすることも大切な使い方です。",
+          "stellen": [[8, "知識に触れる大切な方法"]]
+        },
+        {
+          "de": "Genau das verneint B.",
+          "ja": "{黙|だま}って読むだけではないと言っています。",
+          "stellen": [[7, "ことだけが、図書館の使い方ではない"]]
+        },
+        {
+          "de": "Vom Toben ist keine Rede.",
+          "ja": "遊び場にするとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "B will ergänzen, nicht ersetzen.",
+          "ja": "貸し出しをやめる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの両方が認めていることは何か。",
+      "qDe": "Was erkennen A und B beide an?",
+      "options": ["図書館の中で、話し合いを{積極的|せっきょくてき}に行うべきこと。", "静かな{状態|じょうたい}で利用したいと考える人がいること。", "小さな子どもの利用は、制限したほうがよいこと。", "町には、にぎわいをつくる{施設|しせつ}がほとんどないこと。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 11: Es gibt Menschen, die Ruhe wollen.",
+      "evidence": [3, 10],
+      "why": [
+        {
+          "de": "Das vertritt nur B.",
+          "ja": "それはBだけの意見です。",
+          "stellen": [[8, "話し合ったり"]]
+        },
+        {
+          "de": "A sorgt sich um sie, B will mit ihnen auskommen.",
+          "ja": "二人とも、静かさを望む人に触れています。",
+          "stellen": [[3, "静けさを必要とする人"], [10, "静かに過ごしたい人"]]
+        },
+        {
+          "de": "Keiner von beiden fordert das.",
+          "ja": "どちらも制限を求めていません。",
+          "stellen": []
+        },
+        {
+          "de": "A behauptet das Gegenteil.",
+          "ja": "Aはほかにもあると言っています。",
+          "stellen": [[4, "ほかにもある"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの意見の説明として、正しいものはどれか。",
+      "qDe": "Welche Beschreibung beider Meinungen stimmt?",
+      "options": ["AもBも、図書館を交流の場にすることに賛成している。", "Aは時間や場所で{使|つか}い{分|わ}けることを{勧|すす}め、Bはそれに反対している。", "Aは静けさを守ることを重く見て、Bは{分|わ}けて使えば両方できると考える。", "Aは子どもの利用に反対し、Bは学生の利用に反対している。"],
+      "answer": 2,
+      "explain": "Sätze 6 und 11: A will Stille bewahren, B Nutzung aufteilen.",
+      "evidence": [5, 10],
+      "why": [
+        {
+          "de": "A ist dagegen.",
+          "ja": "Aは賛成していません。",
+          "stellen": [[5, "必要はないだろう"]]
+        },
+        {
+          "de": "Es ist umgekehrt: Den Vorschlag macht B.",
+          "ja": "{使|つか}い{分|わ}けを{提案|ていあん}したのはBです。",
+          "stellen": [[10, "使い方を分ける"]]
+        },
+        {
+          "de": "Das fasst Satz 6 und 11 zusammen.",
+          "ja": "Aは静かさを大事にし、Bは{使|つか}い{分|わ}けを{提案|ていあん}しています。",
+          "stellen": [[5, "必要はないだろう"], [10, "両立は十分に可能"]]
+        },
+        {
+          "de": "Keiner lehnt eine Gruppe ab.",
+          "ja": "だれの利用にも反対していません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

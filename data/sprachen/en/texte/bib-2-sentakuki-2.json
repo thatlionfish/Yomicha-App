@@ -1,0 +1,114 @@
+{
+ "titel": "About the washing machine",
+ "woerter": {
+  "Wäsche": "laundry",
+  "(せんたくき = Waschmaschine)": "(せんたくき = washing machine)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "über, wegen": "about",
+  "Yamada (Name)": "Yamada (name)",
+  "an": "to",
+  "erster Stock": "second floor",
+  "wohnen": "to live",
+  "Lee (Name)": "Lee (name)",
+  "ist": "is",
+  "Zimmer": "room",
+  "(Zugehörigkeit)": "(of)",
+  "(Subjekt)": "(subject)",
+  "gestern": "yesterday",
+  "Nacht": "night",
+  "aus": "from",
+  "geschickt; うまく = gut": "skilful; うまく = well",
+  "sich bewegen": "to move",
+  "Knopf": "button",
+  "(Objekt)": "(object)",
+  "drücken": "to press",
+  "und": "and",
+  "Ton": "sound",
+  "(Thema)": "(topic)",
+  "tun, machen": "to do",
+  "Wasser": "water",
+  "hinausgehen": "to go out",
+  "Steckdose": "socket",
+  "(Partikel: und)": "(particle: and)",
+  "Wasserleitung": "water supply, water pipes",
+  "überprüfen": "to check",
+  "Problem": "problem",
+  "es gibt, sein": "there is, to be",
+  "(Vergangenheit)": "(past)",
+  "Reparatur": "repair",
+  "Mensch, Person": "person",
+  "kommen": "to come",
+  "bekommen": "to receive",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "oder": "or",
+  "Montag": "Monday",
+  "Mittwoch": "Wednesday",
+  "Nachmittag": "p.m.",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "Zuhause": "home",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Moment, Lage": "moment, situation",
+  "Entschuldigung": "apology",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request"
+ },
+ "fragen": [
+  {
+   "frage": "What is the problem?",
+   "erklaerung": "Sentence 4: no water comes out.",
+   "gruende": [
+    "The button can be pressed.",
+    "Not about the lights.",
+    "Correct: no water comes out.",
+    "No water comes at all."
+   ]
+  },
+  {
+   "frage": "What has Lee already done?",
+   "erklaerung": "Sentence 5: checked the socket and water supply.",
+   "gruende": [
+    "Nothing was bought.",
+    "Correct: checked the socket and water supply.",
+    "Repair is only being requested.",
+    "No self-repair."
+   ]
+  },
+  {
+   "frage": "When can someone come?",
+   "erklaerung": "Sentence 7: Monday or Wednesday afternoon.",
+   "gruende": [
+    "Not every morning.",
+    "Not the weekend.",
+    "Wrong days.",
+    "Correct: Monday or Wednesday afternoon."
+   ]
+  },
+  {
+   "frage": "How is 水道 read?",
+   "erklaerung": "水道 is read すいどう.",
+   "gruende": [
+    "Correct: 水道 is read すいどう.",
+    "すいよう is written 水曜.",
+    "どうろ is written 道路.",
+    "すいえい is written 水泳."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + もらう: to have someone do …",
+   "beispiel": "I had the teacher take a look."
+  },
+  "g2": {
+   "bedeutung": "Noun + なら: if it's …",
+   "beispiel": "If it's Sunday, I'm free."
+  }
+ },
+ "saetze": {
+  "3": "When I press the button it makes a sound, but no water comes out.",
+  "4": "I checked the outlet and the water supply, and there was no problem.",
+  "6": "I'm home on Monday and Wednesday afternoons."
+ }
+}

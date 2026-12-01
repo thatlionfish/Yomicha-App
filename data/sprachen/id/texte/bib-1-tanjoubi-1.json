@@ -1,0 +1,102 @@
+{
+ "titel": "Pesan tentang pesta",
+ "woerter": {
+  "Party, Feier": "pesta",
+  "Notiz, Zettel": "catatan, pesan",
+  "Ann (Name)": "Ann (nama)",
+  "nächste(r)": "berikutnya",
+  "Samstag": "hari Sabtu",
+  "Ken (Name)": "Ken (nama)",
+  "Geburtstag": "ulang tahun",
+  "nachmittags": "siang/sore hari",
+  "sechs Uhr": "pukul enam",
+  "ich": "aku",
+  "Zimmer": "ruangan",
+  "klein": "kecil",
+  "machen, veranstalten": "melakukan, mengadakan",
+  "noch (nicht)": "belum",
+  "sagen": "berkata",
+  "bitte (…)": "tolong (…)",
+  "Pizza": "piza",
+  "Salat": "salad",
+  "machen, zubereiten": "membuat, menyiapkan",
+  "Saft": "jus",
+  "mitnehmen": "membawa",
+  "kommen": "datang",
+  "(für mich) tun": "(melakukan untukku)",
+  "Wohnung, Haus": "tempat tinggal, rumah",
+  "Bahnhof": "stasiun",
+  "Norden": "utara",
+  "zu Fuß gehen": "berjalan kaki",
+  "Minuten": "menit",
+  "weiß": "putih",
+  "Tür": "pintu",
+  "Rina (Name)": "Rina (nama)",
+  "Geburt (たんじょうび = Geburtstag)": "kelahiran (たんじょうび = ulang tahun)",
+  "Tag (in たんじょうび)": "hari (dalam たんじょうび)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa pesan utama catatan ini?",
+   "erklaerung": "Kalimat 3 dan 6: ada pesta ulang tahun dan Ann diminta membawa minuman – artinya datanglah.",
+   "gruende": [
+    "Intinya undangan – Ann diharapkan datang membawa minuman.",
+    "Kue tidak disebut; Rina sendiri membuat pizza dan salad.",
+    "Pindahan rumah tidak disebut.",
+    "Rina tidak minta dijemput – ia menjelaskan jalannya."
+   ]
+  },
+  {
+   "frage": "Apa yang harus dibawa Ann?",
+   "erklaerung": "Kalimat 6: ジュースをもって来てくれませんか – jus termasuk minuman.",
+   "gruende": [
+    "Pizza dibuat oleh Rina.",
+    "Salad juga dibuat Rina.",
+    "ジュース termasuk minuman – itulah yang diminta Rina.",
+    "Hadiah tidak disebut."
+   ]
+  },
+  {
+   "frage": "Pernyataan mana tentang Ken yang benar?",
+   "erklaerung": "Kalimat 4: まだいわないでください – Ken belum boleh diberi tahu.",
+   "gruende": [
+    "Yang menyiapkan adalah Rina; Ken tidak boleh tahu.",
+    "Karena belum boleh diberi tahu, berarti Ken belum tahu.",
+    "Pekerjaan Ken tidak disebut.",
+    "Pizza dibuat Rina, bukan Ken."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 北?",
+   "erklaerung": "北 dibaca きた (utara).",
+   "gruende": [
+    "みなみ adalah selatan (南).",
+    "ひがし adalah timur (東).",
+    "にし adalah barat (西).",
+    "北 dibaca きた: utara."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk ない + でください: “tolong jangan …”.",
+   "beispiel": "Tolong jangan merokok di sini."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + くれませんか: permintaan kepada teman (“bisakah kamu …?”).",
+   "beispiel": "Bisakah kamu membantu saya?"
+  },
+  "g3": {
+   "bedeutung": "Di akhir surat: “dari …”.",
+   "beispiel": "Dari Ibu"
+  }
+ },
+ "saetze": {
+  "1": "Sabtu ini ulang tahun Ken.",
+  "2": "Mulai jam enam sore, saya mengadakan pesta kecil di kamar saya.",
+  "3": "Tolong jangan beri tahu Ken dulu.",
+  "4": "Saya akan membuat piza dan salad.",
+  "5": "Anne, bisakah kamu membawa jus?",
+  "6": "Rumah saya lima menit jalan kaki ke utara dari stasiun."
+ }
+}

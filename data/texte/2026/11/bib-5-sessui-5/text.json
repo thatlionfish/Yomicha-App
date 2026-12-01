@@ -1,0 +1,409 @@
+{
+  "id": "bib-5-sessui-5",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Sparsam mit Wasser umgehen",
+  "title": [
+    {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5},
+    {"t": "すぎない", "b": "すぎる", "g": "zu sehr tun", "j": 4, "bg": "zu viel sein"},
+    {"t": "ため", "g": "für, zum Zweck", "j": 4},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ハンドル", "g": "Hahn, Griff", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ひねれば", "b": "ひねる", "g": "aufdrehen", "j": 2},
+        {"t": "、"},
+        {"t": "きれいな", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いくら", "g": "(いくら〜ても = so sehr auch)", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Dreht man am Wasserhahn, kommt beliebig viel sauberes Wasser heraus."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "わたしたち", "g": "wir"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使っている", "r": "つかっている", "ruby": [["使", "つか"], ["っている", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "ふだん", "g": "sonst", "j": 3},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Deshalb ist uns im Alltag nicht bewusst, wie viel Wasser wir verbrauchen."
+    },
+    {
+      "tokens": [
+        {"t": "調査", "r": "ちょうさ", "g": "Untersuchung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "バケツ", "g": "Eimer", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "二十杯", "r": "にじゅっぱい", "g": "zwanzig Eimer voll"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "超える", "r": "こえる", "ruby": [["超", "こ"], ["える", ""]], "g": "übersteigen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Laut Untersuchungen verbraucht eine Person zu Hause täglich mehr als zwanzig Eimer Wasser."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "、"},
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "シャワー", "g": "Dusche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "三分", "r": "さんぷん", "g": "drei Minuten"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "流しっぱなしに", "r": "ながしっぱなしに", "ruby": [["流", "なが"], ["しっぱなしに", ""]], "b": "流しっぱなし", "g": "laufen lassen", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "バケツ", "g": "Eimer", "j": 2},
+        {"t": "数杯", "r": "すうはい", "g": "mehrere (Eimer) voll"},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "失われる", "r": "うしなわれる", "ruby": [["失", "うしな"], ["われる", ""]], "b": "失う", "g": "verloren gehen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "節水", "r": "せっすい", "g": "Wassersparen"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "不便", "r": "ふべん", "g": "unpraktisch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "我慢", "r": "がまん", "g": "Verzicht, Aushalten", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Andererseits denkt vielleicht mancher, Wassersparen bedeute, Unbequemlichkeit zu ertragen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変える", "r": "かえる", "ruby": [["変", "か"], ["える", ""]], "g": "ändern", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "In Wirklichkeit genügt es jedoch oft, kleine Gewohnheiten zu ändern."
+    },
+    {
+      "tokens": [
+        {"t": "食器", "r": "しょっき", "g": "Geschirr", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "汚れ", "r": "よごれ", "ruby": [["汚", "よご"], ["れ", ""]], "g": "Schmutz", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ふいて", "b": "ふく", "g": "abwischen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "洗っ", "r": "あらっ", "ruby": [["洗", "あら"], ["っ", ""]], "b": "洗う", "g": "waschen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "歯", "r": "は", "g": "Zahn", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "磨く", "r": "みがく", "ruby": [["磨", "みが"], ["く", ""]], "g": "putzen", "j": 5},
+        {"t": "間", "r": "ま", "g": "Zeitraum, Zwischenraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "止め", "r": "とめ", "ruby": [["止", "と"], ["め", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man wischt etwa das Geschirr vor dem Spülen mit Papier ab oder dreht beim Zähneputzen das Wasser ab."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "届ける", "r": "とどける", "ruby": [["届", "とど"], ["ける", ""]], "g": "abgeben, melden", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "使われている", "r": "つかわれている", "ruby": [["使", "つか"], ["われている", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Um Wasser zu reinigen und bis ins Haus zu liefern, wird auch viel Strom verbraucht."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "エネルギー", "g": "Energie", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "節約", "r": "せつやく", "g": "Sparen", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Sorgsam mit Wasser umzugehen führt also auch dazu, Energie zu sparen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜っぱなし",
+      "j": 2,
+      "de": "„etwas in dem Zustand lassen“ (meist negativ).",
+      "ex": "テレビをつけっぱなしで{寝|ね}てしまった。",
+      "exDe": "Ich bin bei laufendem Fernseher eingeschlafen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜というと",
+      "j": 2,
+      "de": "„wenn man von … spricht, (denkt man)“.",
+      "ex": "{京都|きょうと}というと、お{寺|てら}を{思|おも}い{出|だ}す。",
+      "exDe": "Bei Kyōto denke ich an Tempel."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "人が水の使用量をふだん意識しないのは、なぜか。",
+      "qDe": "Warum achtet man nicht auf den Verbrauch?",
+      "options": ["家庭で使う水の料金が、{無料|むりょう}になっているから。", "水の使い方を、学校で教わることがないから。", "いつでも好きなだけ、簡単に手に入るから。", "調査の{結果|けっか}が、公開されていないから。"],
+      "answer": 2,
+      "explain": "Sätze 1 und 2: Wasser kommt jederzeit reichlich.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Von kostenlosem Wasser steht nichts da.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schulunterricht kommt nicht vor.",
+          "ja": "学校の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Man dreht auf, und es kommt so viel man will.",
+          "ja": "水がいくらでも出るからです。",
+          "stellen": [[0, "いくらでも出てくる"]]
+        },
+        {
+          "de": "Eine Untersuchung wird gerade zitiert.",
+          "ja": "調査の数字が書いてあります。",
+          "stellen": [[2, "調査によると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{節水|せっすい}について、筆者はどのように述べているか。",
+      "qDe": "Was sagt der Verfasser über das Sparen?",
+      "options": ["大変な{我慢|がまん}をしなくても、日常の工夫でできることが多い。", "不便な生活に{耐|た}えなければ、効果はほとんど出ない。", "おふろに入るのをやめることが、いちばん確実である。", "高い機械を買わなければ、始めることができない。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: Oft reichen kleine Gewohnheiten.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt: kleine Änderungen genügen oft.",
+          "ja": "小さな習慣を変えるだけでいいのです。",
+          "stellen": [[6, "小さな習慣を変えるだけで済む"]]
+        },
+        {
+          "de": "Verzicht gilt gerade als Missverständnis.",
+          "ja": "{我慢|がまん}だけではありません。",
+          "stellen": [[5, "我慢することだと考える人"]]
+        },
+        {
+          "de": "Auf das Bad soll niemand verzichten.",
+          "ja": "おふろをやめろとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Geräte werden nicht verlangt.",
+          "ja": "機械の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "水の{節約|せつやく}がエネルギーの{節約|せつやく}にもなるのは、なぜか。",
+      "qDe": "Warum spart Wassersparen auch Energie?",
+      "options": ["水を使うと、家の電灯が自動でつく仕組みだから。", "{節水|せっすい}すれば、{食器|しょっき}を洗う回数が増えるから。", "トイレの水は、電気を作るのに利用されるから。", "水を処理して運ぶ過程で、電力が消費されるから。"],
+      "answer": 3,
+      "explain": "Satz 9: Aufbereitung und Transport brauchen Strom.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "So ein Mechanismus kommt nicht vor.",
+          "ja": "電灯の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Häufigeres Spülen ist nicht gemeint.",
+          "ja": "洗う回数の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Stromerzeugung aus Toilettenwasser steht nirgends.",
+          "ja": "電気を作る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Reinigen und Liefern verbraucht Strom.",
+          "ja": "水をきれいにして届けるのに電気を使います。",
+          "stellen": [[8, "多くの電気も使われている"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文で{挙|あ}げられている工夫は、どれか。",
+      "qDe": "Welcher Kniff wird genannt?",
+      "options": ["シャワーの代わりに、毎回長くおふろに入る。", "洗う前に、皿についた油などをふき取っておく。", "{食器|しょっき}は、まとめて週に一度だけ洗うようにする。", "歯を磨くときは、水を弱く出し続ける。"],
+      "answer": 1,
+      "explain": "Satz 8: Geschirr vorher abwischen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Langes Baden wird nicht empfohlen.",
+          "ja": "長いおふろの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Abwischen mit Papier vor dem Spülen.",
+          "ja": "汚れを先にふくことです。",
+          "stellen": [[7, "汚れを紙でふいてから"]]
+        },
+        {
+          "de": "Wöchentliches Spülen kommt nicht vor.",
+          "ja": "週に一度とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Wasser soll beim Putzen ganz aus sein.",
+          "ja": "水は止めます。",
+          "stellen": [[7, "水を止めたり"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

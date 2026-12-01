@@ -1,0 +1,104 @@
+{
+ "titel": "Pengumuman: parkir sepeda",
+ "woerter": {
+  "Fahrrad": "sepeda",
+  "Abstellplatz": "tempat parkir",
+  "(Zugehörigkeit)": "(dari)",
+  "Mitteilung": "pengumuman",
+  "Wohnhaus": "apartemen",
+  "wohnen": "tinggal",
+  "Sie alle": "Bapak/Ibu",
+  "an": "untuk",
+  "nächster Monat": "bulan depan",
+  "Nutzungsweise": "cara pakai",
+  "(Subjekt)": "(subjek)",
+  "sich ändern": "berubah",
+  "(Thema)": "(topik)",
+  "Vermieter": "pemilik apartemen",
+  "bekommen": "menerima",
+  "Aufkleber": "stiker",
+  "(Objekt)": "(objek)",
+  "aufkleben": "menempelkan",
+  "bitte": "tolong",
+  "nicht haben": "tidak punya",
+  "April": "April",
+  "der Erste": "tanggal satu",
+  "anderer": "lain",
+  "Ort": "tempat",
+  "wegbringen": "memindahkan",
+  "ein (Fahrzeug)": "satu unit",
+  "ein (Flaches)": "selembar",
+  "Geld": "uang",
+  "kosten": "memerlukan biaya",
+  "nicht mehr": "lagi",
+  "benutzen": "memakai",
+  "da sein, haben": "ada",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "noch in diesem Monat": "dalam bulan ini",
+  "kennen": "tahu, kenal",
+  "Ihre Mithilfe": "kerja sama Anda",
+  "Bitte": "permohonan",
+  "machen": "membuat",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang harus dilakukan pada sepeda?",
+   "erklaerung": "Kalimat 3: tempel stiker.",
+   "gruende": [
+    "Dari pemilik hanya mendapat stiker.",
+    "Menempel stiker.",
+    "Tidak diminta menulis nama.",
+    "Gratis."
+   ]
+  },
+  {
+   "frage": "Apa yang terjadi pada sepeda tanpa stiker?",
+   "erklaerung": "Kalimat 4: dipindahkan.",
+   "gruende": [
+    "Tidak dibuang.",
+    "Soal uang hanya untuk stiker.",
+    "Tidak dibiarkan.",
+    "Dipindahkan ke tempat lain."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan sepeda yang tak dipakai?",
+   "erklaerung": "Kalimat 6: lapor bulan ini.",
+   "gruende": [
+    "Lapor dalam bulan ini.",
+    "Hanya diminta melapor.",
+    "Satu stiker per sepeda.",
+    "Harus melapor."
+   ]
+  },
+  {
+   "frage": "Apa arti お金はかかりません?",
+   "erklaerung": "Tidak ada biaya.",
+   "gruende": [
+    "Bukan menerima uang.",
+    "Bukan kekurangan uang.",
+    "Tidak perlu membayar.",
+    "Tidak juga bayar nanti."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Waktu + から: mulai …",
+   "beispiel": "Dimulai minggu depan."
+  },
+  "g2": {
+   "bedeutung": "今月中に: dalam bulan ini.",
+   "beispiel": "Tolong serahkan hari ini."
+  }
+ },
+ "saetze": {
+  "2": "Harap tempelkan pada sepeda stiker yang diberikan pemilik apartemen.",
+  "3": "Sepeda tanpa stiker akan dipindahkan ke tempat lain mulai 1 April.",
+  "4": "Satu stiker untuk satu sepeda, tanpa biaya.",
+  "5": "Bagi yang punya sepeda yang sudah tidak dipakai, harap beri tahu dalam bulan ini."
+ }
+}

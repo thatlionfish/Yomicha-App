@@ -1,0 +1,103 @@
+{
+ "titel": "Festival musim panas",
+ "woerter": {
+  "Sommer": "musim panas",
+  "Fest": "festival",
+  "August": "Agustus",
+  "Anfang": "awal",
+  "Zuhause": "rumah (sendiri)",
+  "Nähe": "dekat",
+  "stattfinden, geben": "diadakan, ada",
+  "ich": "aku",
+  "Mitbewohnerin": "teman serumah",
+  "Risa (Name)": "Risa (nama)",
+  "gehen": "pergi",
+  "Yukata (leichter Sommerkimono)": "yukata (kimono tipis musim panas)",
+  "anziehen, tragen": "memakai, mengenakan",
+  "zum ersten Mal": "pertama kali",
+  "Essen, Speisen": "makanan",
+  "Stand, Laden": "kios, toko",
+  "viele": "banyak",
+  "zu zweit": "berdua",
+  "gebratene Nudeln": "mi goreng",
+  "essen": "makan",
+  "Saft": "jus",
+  "trinken": "minum",
+  "acht Uhr": "pukul delapan",
+  "werden": "menjadi",
+  "Fluss": "sungai",
+  "oben, über": "atas",
+  "groß": "besar",
+  "Feuerwerk": "kembang api",
+  "aufsteigen": "naik, meluncur",
+  "nächstes Jahr": "tahun depan",
+  "zusammen": "bersama",
+  "kommen": "datang",
+  "Versprechen": "janji",
+  "machen": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Kira-kira pukul berapa kembang api dinyalakan?",
+   "erklaerung": "Kalimat 6: 八時になると – begitu pukul delapan.",
+   "gruende": [
+    "Pukul enam tidak ada dalam teks.",
+    "八時になると、はなびが上がりました – dimulai pukul delapan.",
+    "Pukul sembilan tidak disebut.",
+    "Pukul sepuluh salah; di teks pukul delapan."
+   ]
+  },
+  {
+   "frage": "Pernyataan mana tentang Risa yang benar?",
+   "erklaerung": "Kalimat 3: ゆかたをきるのがはじめてでした – baru kali itu Risa memakai yukata.",
+   "gruende": [
+    "Risa makan mi goreng, bukan menjualnya.",
+    "はじめて dan さいしょ sama-sama berarti pertama kali.",
+    "Risa teman sekamar/serumah (ルームメイト), bukan adik.",
+    "Tidak disebut Risa pulang duluan – di akhir mereka berjanji untuk tahun depan."
+   ]
+  },
+  {
+   "frage": "Apa rencana mereka berdua tahun depan?",
+   "erklaerung": "Kalimat 7: 来年もいっしょに来ましょう – mereka ingin datang bersama lagi.",
+   "gruende": [
+    "Justru sebaliknya: mereka ingin datang bersama.",
+    "Tidak ada soal bekerja di kios.",
+    "いっしょに来ましょう dan やくそく: mereka berjanji ke festival lagi.",
+    "Sungai adalah tempat kembang api; tidak ada yang berenang."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 八月?",
+   "erklaerung": "八月 dibaca はちがつ (Agustus).",
+   "gruende": [
+    "Nama bulan berakhiran がつ: はちがつ.",
+    "月 dibaca げつ dalam kata seperti 月曜日, bukan pada nama bulan.",
+    "や dan つき adalah bacaan lain dari kedua huruf itu.",
+    "はち tidak dipendekkan sebelum がつ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja + の: mengubah kata kerja menjadi kata benda (“memakai”).",
+   "beispiel": "Saya suka membaca buku."
+  },
+  "g2": {
+   "bedeutung": "Waktu + になると: “begitu tiba pukul …”.",
+   "beispiel": "Begitu pukul lima, toko tutup."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + ましょう: usulan yang ramah (“ayo …”).",
+   "beispiel": "Ayo pulang bersama."
+  }
+ },
+ "saetze": {
+  "0": "Awal Agustus ada festival di dekat rumah saya.",
+  "1": "Saya pergi bersama teman sekamar saya, Lisa.",
+  "2": "Itu pertama kalinya Lisa memakai yukata.",
+  "4": "Kami berdua makan mi goreng dan minum jus.",
+  "5": "Pukul delapan, kembang api besar meluncur di atas sungai.",
+  "6": "“Tahun depan kita datang lagi bersama,” janji kami berdua."
+ }
+}

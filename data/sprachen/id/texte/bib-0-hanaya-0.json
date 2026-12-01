@@ -1,0 +1,52 @@
+{
+ "titel": "Di toko bunga",
+ "woerter": {
+  "Blume": "bunga",
+  "(Zugehörigkeit)": "(dari)",
+  "Laden": "toko",
+  "Bahnhof": "stasiun",
+  "vor": "sebelum",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "rot": "merah",
+  "Rose": "mawar",
+  "und": "dan",
+  "weiß": "putih",
+  "Lilie": "lili",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "(Objekt)": "(objek)",
+  "kaufen": "membeli",
+  "Zimmer": "ruangan",
+  "hell": "terang",
+  "werden": "menjadi"
+ },
+ "fragen": [
+  {
+   "frage": "Di mana toko bunganya?",
+   "erklaerung": "Kalimat 1: di depan stasiun.",
+   "gruende": [
+    "Tidak ada sekolah.",
+    "Tidak ada taman.",
+    "Bukan di belakang rumah.",
+    "Benar: ada di depan stasiun."
+   ]
+  },
+  {
+   "frage": "Apa yang dibeli?",
+   "erklaerung": "Kalimat 3: mawar.",
+   "gruende": [
+    "Benar: yang dibeli mawar.",
+    "Lili ada, tetapi tidak dibeli.",
+    "Sakura tidak disebut.",
+    "Bunga matahari tidak disebut."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Di depan stasiun ada toko bunga.",
+  "1": "Ada mawar merah dan lili putih.",
+  "2": "Saya membeli mawar."
+ }
+}

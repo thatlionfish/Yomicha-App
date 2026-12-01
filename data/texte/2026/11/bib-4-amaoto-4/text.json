@@ -1,0 +1,393 @@
+{
+  "id": "bib-4-amaoto-4",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Geräusche eines Regentags",
+  "title": [
+    {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "音", "r": "おと", "g": "Ton", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "nach vorn kommen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おっくう", "g": "lästig"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ぬれる", "g": "nass werden", "j": 4},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "せんたく物", "r": "せんたくぶつ", "ruby": [["せんたく", ""], ["物", "ぶつ"]], "g": "Wäsche"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かわかない", "b": "かわく", "g": "nicht trocknen", "j": 4, "bg": "trocknen"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あまり", "g": "nicht besonders", "j": 5},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch ich habe mich als Kind nicht oft über Regen gefreut."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "そば", "g": "neben, Nähe", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読むように", "r": "よむように", "ruby": [["読", "よ"], ["むように", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "だ", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Meine Meinung änderte sich erst ein wenig, als ich anfing, am Fenster Bücher zu lesen."
+    },
+    {
+      "tokens": [
+        {"t": "屋根", "r": "やね", "g": "Dach", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "当たる", "r": "あたる", "ruby": [["当", "あ"], ["たる", ""]], "g": "auftreffen", "j": 3},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "、"},
+        {"t": "葉", "r": "は", "g": "Blatt", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "落ちる", "r": "おちる", "ruby": [["落", "お"], ["ちる", ""]], "g": "herunterfallen, liegen", "j": 4},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "リズム", "g": "Rhythmus", "j": 2},
+        {"t": "、"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "走る", "r": "はしる", "ruby": [["走", "はし"], ["る", ""]], "g": "rennen", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すます", "g": "(耳をすます = lauschen)", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つく", "g": "(気がつく = bemerken)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn man genau hinhört, merkt man, dass der Regen nicht nur ein Geräusch hat."
+    },
+    {
+      "tokens": [
+        {"t": "しかも", "g": "zudem", "j": 3},
+        {"t": "、"},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "よって", "b": "よる", "g": "(によって = je nach)", "j": 5, "gr": "g2"},
+        {"t": "聞こえ方", "r": "きこえかた", "ruby": [["聞", "き"], ["こえ", ""], ["方", "かた"]], "g": "klingen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Außerdem klingt er je nach Jahreszeit anders."
+    },
+    {
+      "tokens": [
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "静かで", "r": "しずかで", "ruby": [["静", "しず"], ["かで", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "、"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "にぎやかに", "b": "にぎやか", "g": "lebhaft", "j": 5},
+        {"t": "ばらばら", "g": "prasselnd (Tropfen)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たたく", "g": "klopfen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Der Frühlingsregen ist leise, der Sommerregen prasselt lebhaft auf den Boden."
+    },
+    {
+      "tokens": [
+        {"t": "晴れた", "r": "はれた", "ruby": [["晴", "は"], ["れた", ""]], "b": "晴れる", "g": "aufklaren", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "聞こえない", "r": "きこえない", "ruby": [["聞", "き"], ["こえない", ""]], "b": "聞こえる", "g": "klingen", "j": 4},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "流れるように", "r": "ながれるように", "ruby": [["流", "なが"], ["れるように", ""]], "b": "流れる", "g": "fließen", "j": 3},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Inmitten von Klängen, die man an sonnigen Tagen nicht hört, scheint die Zeit langsamer zu fließen als sonst."
+    },
+    {
+      "tokens": [
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "くるった", "b": "くるう", "g": "durcheinandergeraten", "j": 3},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "消して", "r": "けして", "ruby": [["消", "け"], ["して", ""]], "b": "消す", "g": "ausschalten", "j": 5},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しんで", "r": "たのしんで", "ruby": [["楽", "たの"], ["しんで", ""]], "b": "楽しむ", "g": "genießen"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "悪くない", "r": "わるくない", "ruby": [["悪", "わる"], ["くない", ""]], "b": "悪い", "g": "nicht schlecht", "j": 5, "gr": "g3", "bg": "schlecht"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Gerade an Tagen, an denen die Pläne durcheinandergeraten sind, ist es nicht schlecht, den Fernseher auszuschalten und diese Klänge zu genießen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "„seit / nachdem“.",
+      "ex": "{日本|にほん}に{来|き}てから、{料理|りょうり}を{始|はじ}めた。",
+      "exDe": "Seit ich in Japan bin, koche ich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "„je nach“.",
+      "ex": "{人|ひと}によって{考|かんが}え{方|かた}が{違|ちが}う。",
+      "exDe": "Jeder Mensch denkt anders."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜のも悪くない",
+      "j": 3,
+      "de": "„auch nicht schlecht, zu …“.",
+      "ex": "たまには{歩|ある}くのも{悪|わる}くない。",
+      "exDe": "Ab und zu zu Fuß gehen ist auch nicht übel."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "子どものころ、{筆者|ひっしゃ}は雨をどう感じていたか。",
+      "qDe": "Wie empfand die erzählende Person Regen als Kind?",
+      "options": ["本を読むのによい日だと、楽しみにしていた。", "{季節|きせつ}の変化を知らせる、大切なものだと思っていた。", "大きな音がするので、こわいと感じていた。", "喜ぶようなものだとは、ほとんど考えなかった。"],
+      "answer": 3,
+      "explain": "Satz 3: selten erfreulich.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das kam erst später.",
+          "ja": "それは考えが変わった後です。",
+          "stellen": [[3, "考えが少し変わった"]]
+        },
+        {
+          "de": "So dachte das Kind nicht.",
+          "ja": "子どものころの考えではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Angst wird nicht erwähnt.",
+          "ja": "こわいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „kaum je gefreut“.",
+          "ja": "雨はうれしくありませんでした。",
+          "stellen": [[2, "あまりなかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "考えが変わるきっかけになったのは何か。",
+      "qDe": "Was änderte die Einstellung?",
+      "options": ["雨でもぬれないくつを買ったこと。", "テレビで雨の音の番組を見たこと。", "窓の近くで読書する習慣ができたこと。", "夏に大雨で外へ出られなくなったこと。"],
+      "answer": 2,
+      "explain": "Satz 4: das Lesen am Fenster.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Neue Schuhe kommen nicht vor.",
+          "ja": "くつを買った話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Fernseher soll gerade ausbleiben.",
+          "ja": "番組の話はありません。",
+          "stellen": [[9, "テレビを消して"]]
+        },
+        {
+          "de": "Das umschreibt Satz 4.",
+          "ja": "窓のそばで本を読むようになったことです。",
+          "stellen": [[3, "窓のそばで本を読む"]]
+        },
+        {
+          "de": "Ein solches Erlebnis wird nicht erzählt.",
+          "ja": "そのような出来事は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の音について、{述|の}べられていることはどれか。",
+      "qDe": "Was wird über Regengeräusche gesagt?",
+      "options": ["春の雨は強く、夏の雨は静かに聞こえる。", "いろいろな種類があり、時期で{印象|いんしょう}も{異|こと}なる。", "どの{季節|きせつ}も同じなので、すぐにあきてしまう。", "晴れた日にも、同じように聞くことができる。"],
+      "answer": 1,
+      "explain": "Sätze 6 und 7: vielfältig und je nach Jahreszeit anders.",
+      "evidence": [5, 6, 7],
+      "why": [
+        {
+          "de": "Es ist umgekehrt.",
+          "ja": "春が静かで、夏がにぎやかです。",
+          "stellen": [[7, "春の雨は静か"]]
+        },
+        {
+          "de": "Das verbindet „nicht nur einer“ und „je nach Jahreszeit“.",
+          "ja": "音は一つではなく、{季節|きせつ}で違います。",
+          "stellen": [[5, "一つではない"], [6, "時期によって"]]
+        },
+        {
+          "de": "Sie unterscheiden sich.",
+          "ja": "{季節|きせつ}によって違います。",
+          "stellen": [[6, "ちがう"]]
+        },
+        {
+          "de": "An sonnigen Tagen hört man sie nicht.",
+          "ja": "晴れの日には聞こえません。",
+          "stellen": [[8, "晴れた日には聞こえない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の{提案|ていあん}はどれか。",
+      "qDe": "Was wird vorgeschlagen?",
+      "options": ["思いどおりにならない日は、雨を聞いて過ごすのもよい。", "雨の日でも、予定は必ず守るようにするべきだ。", "雨の音を{録音|ろくおん}して、晴れた日に聞くとよい。", "雨の日は、テレビを見てゆっくり休むとよい。"],
+      "answer": 0,
+      "explain": "Satz 10: bei geplatzten Plänen dem Regen zuhören.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 10.",
+          "ja": "予定が変わった日は、音を楽しむのもいいということです。",
+          "stellen": [[9, "楽しんでみる"]]
+        },
+        {
+          "de": "Davon ist keine Rede.",
+          "ja": "予定を守る話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Aufnehmen wird nicht erwähnt.",
+          "ja": "{録音|ろくおん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Fernseher soll aus.",
+          "ja": "テレビは消すと書いてあります。",
+          "stellen": [[9, "テレビを消して"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

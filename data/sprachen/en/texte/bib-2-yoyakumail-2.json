@@ -1,0 +1,116 @@
+{
+ "titel": "A restaurant reservation",
+ "woerter": {
+  "Restaurant": "restaurant",
+  "(Zugehörigkeit)": "(of)",
+  "Reservierung": "reservation",
+  "Green (Name des Cafés)": "Green (café name)",
+  "Café": "café",
+  "Sie alle": "everyone",
+  "an": "to",
+  "nächsten Monat": "next month",
+  "der zehnte": "the tenth",
+  "Samstag": "Saturday",
+  "Nacht": "night",
+  "sechs Uhr": "six o'clock",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "vier Personen": "four people",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "ist": "is",
+  "jener, dieser": "that",
+  "Tag": "day",
+  "(Thema)": "(topic)",
+  "Vater": "father",
+  "Geburt; たんじょうび = Geburtstag": "birth; たんじょうび = birthday",
+  "weil": "because",
+  "Familie": "family",
+  "Feier, Glückwunsch": "celebration",
+  "wenn möglich": "if possible",
+  "Garten": "garden",
+  "(Subjekt)": "(subject)",
+  "zu sehen sein": "to be visible",
+  "Sitzplatz": "seat",
+  "Bitte": "request",
+  "(meine) Mutter": "(my) mother",
+  "Fleisch": "meat",
+  "essen": "to eat",
+  "es ist nämlich so, dass …": "it is that …",
+  "Gemüse": "vegetables",
+  "nur": "only",
+  "Menü (mehrere Gänge)": "set course",
+  "es gibt, sein": "there is, to be",
+  "oder": "or",
+  "Mahlzeit": "meal",
+  "nach": "after",
+  "klein": "small",
+  "Kuchen": "cake",
+  "servieren": "to serve",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "und": "and",
+  "froh": "happy",
+  "Antwort": "reply",
+  "warten": "to wait",
+  "Sara (Name)": "Sara (name)",
+  "von (Absender)": "from"
+ },
+ "fragen": [
+  {
+   "frage": "How many people, and when?",
+   "erklaerung": "Sentence 2: four people on Saturday evening.",
+   "gruende": [
+    "Six is the time.",
+    "Correct: four people on Saturday evening.",
+    "Not Sunday.",
+    "Not Friday morning."
+   ]
+  },
+  {
+   "frage": "What is asked for the mother?",
+   "erklaerung": "Sentence 5: a vegetable-only course.",
+   "gruende": [
+    "The seat is a separate request.",
+    "Bringing one is not asked.",
+    "Correct: a vegetable-only course.",
+    "Parking is not mentioned."
+   ]
+  },
+  {
+   "frage": "When should the cake be served?",
+   "erklaerung": "Sentence 6: after the meal.",
+   "gruende": [
+    "Correct: after the meal.",
+    "Not on arrival.",
+    "Not before the meal.",
+    "Not when leaving."
+   ]
+  },
+  {
+   "frage": "How is 家族 read?",
+   "erklaerung": "家族 is read かぞく.",
+   "gruende": [
+    "かてい is written 家庭.",
+    "かない is written 家内.",
+    "みんぞく is written 民族.",
+    "Correct: 家族 is read かぞく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Negative potential: cannot …",
+   "beispiel": "I can't eat fish."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + いただけると: I'd be grateful if you …",
+   "beispiel": "I'd be grateful if you could tell me."
+  }
+ },
+ "saetze": {
+  "1": "I'd like to book for four people at 6 p.m. on Saturday the 10th of next month.",
+  "2": "It's my father's birthday that day, so our family will be celebrating.",
+  "4": "My mother can't eat meat; do you have a vegetables-only course?",
+  "5": "We'd be grateful if you could bring out a small cake after the meal."
+ }
+}

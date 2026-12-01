@@ -1,0 +1,103 @@
+{
+ "titel": "Sunday cleaning",
+ "woerter": {
+  "Sonntag": "Sunday",
+  "(Zugehörigkeit)": "(of)",
+  "Putzen": "cleaning",
+  "(Thema)": "(topic)",
+  "Zimmer": "room",
+  "(Objekt)": "(object)",
+  "machen": "to make",
+  "Tag": "day",
+  "ist": "is",
+  "zuerst": "first",
+  "Fenster": "window",
+  "öffnen": "to open",
+  "danach": "after, later",
+  "Fußboden": "floor",
+  "sauber": "clean",
+  "Buch": "book",
+  "und": "and",
+  "Kleidung": "clothes",
+  "auch": "also",
+  "aufräumen": "to tidy",
+  "Lieblings-": "favourite",
+  "Musik": "music",
+  "fragen": "to ask",
+  "während": "while",
+  "schön": "fun",
+  "zwei Stunden": "two hours",
+  "ungefähr": "about",
+  "fertig sein": "to finish",
+  "diese, jene": "that",
+  "nach": "after",
+  "Kaffee": "coffee",
+  "trinken": "to drink",
+  "ausruhen": "to rest",
+  "sehr": "very",
+  "gut": "good",
+  "Gefühl": "feeling",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "What comes first?",
+   "erklaerung": "Sentence 2: open the window.",
+   "gruende": [
+    "Sentence 2: first open the window.",
+    "That comes after.",
+    "That is last.",
+    "Nothing is bought."
+   ]
+  },
+  {
+   "frage": "How long does it take?",
+   "erklaerung": "Sentence 6: about two hours.",
+   "gruende": [
+    "Thirty minutes is wrong.",
+    "Not all day.",
+    "It restates about two hours.",
+    "Five minutes is wrong."
+   ]
+  },
+  {
+   "frage": "What makes cleaning fun?",
+   "erklaerung": "Sentence 5: listen to favourite music.",
+   "gruende": [
+    "Phoning is not mentioned.",
+    "TV is not mentioned.",
+    "Sweets are not mentioned.",
+    "It restates listening to favourite music."
+   ]
+  },
+  {
+   "frage": "What is close to かたづけます?",
+   "erklaerung": "かたづける = to tidy up.",
+   "gruende": [
+    "That means buying.",
+    "かたづける: put things back.",
+    "That means dirtying.",
+    "That means giving away."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + ながら: while …",
+   "beispiel": "I cook while singing."
+  },
+  "g2": {
+   "bedeutung": "まず: first of all.",
+   "beispiel": "First I wash my hands."
+  }
+ },
+ "saetze": {
+  "1": "First, I open the window.",
+  "2": "Then I clean the floor.",
+  "3": "I also tidy up my books and clothes.",
+  "4": "It's fun to do it while listening to my favorite music.",
+  "5": "It takes about two hours.",
+  "6": "After that, I rest with a cup of coffee."
+ }
+}

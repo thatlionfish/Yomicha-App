@@ -1,0 +1,123 @@
+{
+ "titel": "My first kimono",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "Kimono": "kimono",
+  "letzte Woche": "last week",
+  "Samstag": "Saturday",
+  "Stadt, Ort": "town",
+  "Halle": "hall",
+  "anziehen": "to put on (clothes)",
+  "Veranstaltung": "event",
+  "(vorhanden) sein; stattfinden": "to be; to take place",
+  "ich": "I",
+  "weiß": "white",
+  "Blume": "flower",
+  "blau": "blue",
+  "aussuchen": "to choose",
+  "Art, etwas anzuziehen": "way of putting on",
+  "schwierig": "difficult",
+  "weil, da": "because, since",
+  "zwei Personen": "two people",
+  "Lehrerin, Lehrer": "teacher",
+  "helfen": "to help",
+  "bekommen; 〜てもらう = sich helfen lassen": "to receive; 〜てもらう = to get help doing",
+  "Obi (Kimonogürtel)": "obi (kimono sash)",
+  "stark, fest": "strong, tight",
+  "binden": "to tie",
+  "Anfang; はじめは = anfangs": "beginning; はじめは = at first",
+  "ein wenig": "a little",
+  "beengend, schwer zu atmen": "tight, hard to breathe",
+  "aber": "but",
+  "Spiegel": "mirror",
+  "sehen, schauen": "to see, to look",
+  "sonst, immer": "usually, always",
+  "anders sein": "to be different",
+  "selbst": "oneself",
+  "(da) sein": "to be (there)",
+  "froh": "happy",
+  "werden": "to become",
+  "dieser": "this, that",
+  "danach": "after, later",
+  "Garten": "garden",
+  "Foto": "photo",
+  "(ein Foto) machen": "to take (a photo)",
+  "Zeit; 着物のとき = im Kimono": "time; 着物のとき = when wearing a kimono",
+  "klein": "small",
+  "Fuß, Bein": "foot, leg",
+  "vorsetzen": "to put forward",
+  "gehen": "to go",
+  "kurz": "short",
+  "Weg": "way, road",
+  "Zeit": "time",
+  "(Zeit) brauchen": "to take (time)",
+  "nächstes Mal": "next time",
+  "zum Lernen": "in order to learn",
+  "denken, vorhaben": "to think, to plan",
+  "mit Herzklopfen": "with a pounding heart",
+  "tun, machen": "to do",
+  "so sehr, dass": "so much that"
+ },
+ "fragen": [
+  {
+   "frage": "How did “I” put on the kimono?",
+   "erklaerung": "Sentence 3: two teachers helped.",
+   "gruende": [
+    "It did not work alone because putting it on is difficult.",
+    "手をかりる means “to get help” – that is what 手伝ってもらいました says.",
+    "Nothing in the text is about friends.",
+    "The mother does not appear."
+   ]
+  },
+  {
+   "frage": "Why did it feel a bit tight at first?",
+   "erklaerung": "Sentence 4: おびを強くむすんだので – the sash was tied tightly.",
+   "gruende": [
+    "きつくしめる means the same as 強くむすぶ: tying the sash tightly.",
+    "Heat is not mentioned.",
+    "The weight is not mentioned.",
+    "How many people were there does not matter."
+   ]
+  },
+  {
+   "frage": "Why did the short way take so long?",
+   "erklaerung": "Sentence 7: in a kimono you have to take small steps.",
+   "gruende": [
+    "No people on the way are mentioned.",
+    "The photos were taken earlier in the garden; they are not the reason.",
+    "Nobody got lost.",
+    "小さく足を出して歩かなければならない: you cannot take big steps in a kimono."
+   ]
+  },
+  {
+   "frage": "How do you read 着方?",
+   "erklaerung": "着方 is read きかた (how to put something on).",
+   "gruende": [
+    "Before 方 comes the verb stem き, not the whole form きる.",
+    "The on readings do not fit here.",
+    "Stem of 着る (き) + かた.",
+    "つき belongs to 着く (to arrive); here it is 着る (to put on)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + 方（かた）: “the way of doing …”.",
+   "beispiel": "I learned how to use chopsticks."
+  },
+  "g2": {
+   "bedeutung": "“must, have to …”.",
+   "beispiel": "I have to get up early tomorrow."
+  },
+  "g3": {
+   "bedeutung": "Volitional form + と思う: “I am thinking of …-ing”.",
+   "beispiel": "I am planning to travel in the summer holidays."
+  }
+ },
+ "saetze": {
+  "2": "Putting it on is difficult, so two instructors helped me.",
+  "3": "The obi was tied tightly, so at first it was a bit uncomfortable.",
+  "5": "After that, we took pictures in the garden.",
+  "6": "In a kimono you have to walk with small steps, so even short distances took time."
+ }
+}

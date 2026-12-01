@@ -1,0 +1,336 @@
+{
+  "id": "bib-3-sonae-3",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Der Notfallrucksack",
+  "title": [
+    {"t": "非常用", "r": "ひじょうよう", "g": "für den Notfall"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "かばん", "g": "Tasche", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "地震", "r": "じしん", "g": "Erdbeben", "j": 4},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "備えて", "r": "そなえて", "ruby": [["備", "そな"], ["えて", ""]], "b": "備える", "g": "sich vorbereiten", "j": 3},
+        {"t": "、"},
+        {"t": "非常用", "r": "ひじょうよう", "g": "für den Notfall"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele Haushalte halten für Erdbeben und Ähnliches eine Notfalltasche bereit."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "、"},
+        {"t": "ライト", "g": "Licht, Beleuchtung"},
+        {"t": "、"},
+        {"t": "マスク", "g": "Mundschutz", "j": 2},
+        {"t": "、"},
+        {"t": "薬", "r": "くすり", "g": "Medikament", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5, "gr": "g1"},
+        {"t": "おく", "g": "(vorher) tun", "j": 5, "gr": "g1"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Hinein kommen Wasser, Essen, eine Lampe, Masken, Medikamente und so weiter."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "じゅんび", "g": "Vorbereitung"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "いけない", "g": "darf nicht", "j": 1, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先日", "r": "せんじつ", "g": "neulich", "j": 3},
+        {"t": "、"},
+        {"t": "わが家", "r": "わがや", "ruby": [["わが", ""], ["家", "や"]], "g": "unser Zuhause"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "切れていた", "r": "きれていた", "ruby": [["切", "き"], ["れていた", ""]], "b": "切れる", "g": "abgelaufen sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich neulich die Tasche unserer Familie öffnete, war das Wasser abgelaufen."
+    },
+    {
+      "tokens": [
+        {"t": "子ども用", "r": "こどもよう", "ruby": [["子", "こ"], ["ども", ""], ["用", "よう"]], "g": "für Kinder"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "すぎて", "b": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "、"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "着られなかった", "r": "きられなかった", "ruby": [["着", "き"], ["られなかった", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Kinderkleidung war viel zu klein geworden und passte nicht mehr."
+    },
+    {
+      "tokens": [
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三年", "r": "さんねん", "g": "drei Jahre"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g3"},
+        {"t": "だっ", "b": "だ", "gr": "g3"},
+        {"t": "た", "gr": "g3"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Das Leben der Familie verändert sich nach und nach, doch der Inhalt war auf dem Stand von vor drei Jahren."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "月", "r": "つき", "g": "Monat", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見直す", "r": "みなおす", "ruby": [["見直", "みなお"], ["す", ""]], "g": "überdenken", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Deshalb haben wir beschlossen, ihn jedes Jahr im selben Monat gemeinsam zu überprüfen."
+    },
+    {
+      "tokens": [
+        {"t": "確かめ", "r": "たしかめ", "ruby": [["確", "たし"], ["かめ", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "話し合えば", "r": "はなしあえば", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["えば", ""]], "b": "話し合う", "g": "sich beraten", "j": 3},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "逃げる", "r": "にげる", "ruby": [["逃", "に"], ["げる", ""]], "g": "fliehen", "j": 4},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn man dabei alles durchgeht und bespricht, ist das auch ein Anlass, sich zu erinnern, wohin man flüchtet."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "„(vorsorglich) etwas tun“.",
+      "ex": "{旅行|りょこう}の{前|まえ}に、{切符|きっぷ}を{買|か}っておく。",
+      "exDe": "Vor der Reise die Fahrkarte schon kaufen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てはいけない",
+      "j": 3,
+      "de": "„darf man nicht“.",
+      "ex": "ここに{車|くるま}を{止|と}めてはいけない。",
+      "exDe": "Hier darf man nicht parken."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ままだ",
+      "j": 3,
+      "de": "„unverändert so“.",
+      "ex": "まどは{開|あ}いたままだった。",
+      "exDe": "Das Fenster stand immer noch offen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "非常用のかばんは、何のためのものか。",
+      "qDe": "Wozu dient der Notfallrucksack?",
+      "options": ["{災害|さいがい}が起きたときに必要な物を、まとめておくため。", "旅行に行くときの{荷物|にもつ}を、運ぶため。", "子どもの古い服を、しまっておくため。", "毎年の買い物の{記録|きろく}を、残すため。"],
+      "answer": 0,
+      "explain": "Sätze 1 und 2: Vorsorge für Katastrophen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das umschreibt Vorsorge mit Wasser, Essen, Medizin.",
+          "ja": "{地震|じしん}などのときに使う物を入れておきます。",
+          "stellen": [[0, "地震などに備えて"]]
+        },
+        {
+          "de": "Es geht um Notfälle.",
+          "ja": "旅行用ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Kleidung ist nur ein Teil des Inhalts.",
+          "ja": "服をしまうかばんではありません。",
+          "stellen": [[4, "子ども用の服"]]
+        },
+        {
+          "de": "Aufzeichnungen kommen nicht vor.",
+          "ja": "{記録|きろく}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かばんを開けて、{分|わ}かった問題はどれか。",
+      "qDe": "Welches Problem zeigte sich?",
+      "options": ["ライトや薬が、どこかになくなっていた。", "かばんが重すぎて、子どもには持てなかった。", "水の{量|りょう}が、家族の人数より少なかった。", "使えなくなった物が、いくつか入っていた。"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: Wasser abgelaufen, Kleidung zu klein.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Verlorenes wird nicht erwähnt.",
+          "ja": "なくなった物は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gewicht ist kein Thema.",
+          "ja": "重さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Menge wird nicht bemängelt.",
+          "ja": "{量|りょう}の問題ではありません。",
+          "stellen": [[3, "水の期限"]]
+        },
+        {
+          "de": "Abgelaufenes Wasser und zu kleine Kleidung sind unbrauchbar.",
+          "ja": "期限切れの水と小さい服がありました。",
+          "stellen": [[3, "期限が切れていた"], [4, "もう着られなかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{中身|なかみ}が合わなくなったのは、なぜか。",
+      "qDe": "Warum passte der Inhalt nicht mehr?",
+      "options": ["店で買うときに、大きさをまちがえたから。", "暮らしが変化しても、長い間入れかえなかったから。", "{地震|じしん}で、かばんの中がこわれたから。", "家族がかってに物を持ち出したから。"],
+      "answer": 1,
+      "explain": "Satz 6: Das Leben änderte sich, der Inhalt nicht.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Kleidung passte früher.",
+          "ja": "買いまちがいではありません。",
+          "stellen": [[4, "小さくなりすぎて"]]
+        },
+        {
+          "de": "Das umschreibt „Familie ändert sich, Inhalt seit drei Jahren gleich“.",
+          "ja": "三年間そのままだったからです。",
+          "stellen": [[5, "三年前のままだった"]]
+        },
+        {
+          "de": "Ein Beben fand nicht statt.",
+          "ja": "{地震|じしん}は起きていません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "持ち出した話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "毎年見直すことのよい点として、{中身|なかみ}を直せるほかに何があるか。",
+      "qDe": "Welchen weiteren Vorteil hat die jährliche Prüfung?",
+      "options": ["かばんを新しく買うお金を、ためられる。", "子どもが一人で料理できるようになる。", "{避難|ひなん}する場所を、家族でもう一度確認できる。", "近所の人と{仲|なか}よくなる機会がふえる。"],
+      "answer": 2,
+      "explain": "Satz 8: Man erinnert sich an den Zufluchtsort.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Geld spielt keine Rolle.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kochen kommt nicht vor.",
+          "ja": "料理の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „sich erinnern, wohin man flieht“.",
+          "ja": "どこへ行くか話し合えます。",
+          "stellen": [[7, "どこに逃げるか"]]
+        },
+        {
+          "de": "Besprochen wird in der Familie.",
+          "ja": "家族で話し合います。",
+          "stellen": [[6, "家族みんなで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

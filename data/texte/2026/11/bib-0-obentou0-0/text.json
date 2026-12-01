@@ -1,0 +1,126 @@
+{
+  "id": "bib-0-obentou0-0",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Die Lunchbox von heute",
+  "title": [
+    {"t": "きょう", "g": "heute", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "サンドイッチ", "g": "Sandwich", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mein Bento heute sind Sandwiches."
+    },
+    {
+      "tokens": [
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "ハム", "g": "Schinken"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "はいっています", "b": "はいる", "g": "hineingehen, enthalten sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "デザート", "g": "Nachtisch", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zum Nachtisch gibt es einen Apfel."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おべんとうはなんですか。",
+      "qDe": "Was ist in der Lunchbox?",
+      "options": ["おにぎり", "うどん", "サンドイッチ", "カレー"],
+      "answer": 2,
+      "explain": "Satz 1: Sandwiches.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Reisbällchen kommen nicht vor.",
+          "ja": "おにぎりではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nudeln kommen nicht vor.",
+          "ja": "うどんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es sind Sandwiches.",
+          "ja": "サンドイッチです。",
+          "stellen": [[0, "サンドイッチ"]]
+        },
+        {
+          "de": "Curry kommt nicht vor.",
+          "ja": "カレーではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "デザートはなんですか。",
+      "qDe": "Was ist der Nachtisch?",
+      "options": ["りんご", "ケーキ", "プリン", "バナナ"],
+      "answer": 0,
+      "explain": "Satz 4: Apfel.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: Nachtisch ist ein Apfel.",
+          "ja": "りんごです。",
+          "stellen": [[3, "りんご"]]
+        },
+        {
+          "de": "Kuchen kommt nicht vor.",
+          "ja": "ケーキではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Pudding kommt nicht vor.",
+          "ja": "プリンではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Banane kommt nicht vor.",
+          "ja": "バナナではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,107 @@
+{
+ "titel": "Sunday laundry",
+ "woerter": {
+  "(日よう日 = Sonntag)": "(日よう日 = Sunday)",
+  "Tag": "day",
+  "(Zugehörigkeit)": "(of)",
+  "Wäsche": "laundry",
+  "heute": "today",
+  "(Thema)": "(topic)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Morgen": "morning",
+  "aus": "from",
+  "gut": "good",
+  "Wetter": "weather",
+  "ist": "is",
+  "ich": "I",
+  "Hemd": "shirt",
+  "(Partikel: und)": "(particle: and)",
+  "Handtuch": "towel",
+  "(Objekt)": "(object)",
+  "viele": "many",
+  "waschen": "to wash",
+  "Balkon": "balcony",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "hinausstellen": "to put out",
+  "trocknen": "to dry",
+  "warten": "to wait",
+  "Mittag": "midday",
+  "Nähe; 〜のちかく = in der Nähe von …": "near; 〜のちかく = near …",
+  "Laden": "shop",
+  "Brot": "bread",
+  "kaufen": "to buy",
+  "Nachmittag": "p.m.",
+  "drei Uhr": "three o’clock",
+  "etwa um": "around",
+  "Himmel": "sky",
+  "(Subjekt)": "(subject)",
+  "dunkel": "dark",
+  "werden": "to become",
+  "Regen": "rain",
+  "fallen": "to fall",
+  "vor; vorher": "before; in front",
+  "sich beeilen": "to hurry",
+  "Mitte, Inneres": "inside, middle",
+  "hineintun": "to put in",
+  "Abend, Nacht": "evening, night",
+  "benutzen": "to use"
+ },
+ "fragen": [
+  {
+   "frage": "What did the writer do in the morning?",
+   "erklaerung": "Sentence 2: washed shirts and towels.",
+   "gruende": [
+    "No mountain appears.",
+    "The bread was bought at noon.",
+    "Correct: shirts and towels were washed.",
+    "The shirts were washed, not bought."
+   ]
+  },
+  {
+   "frage": "Where did the writer go at noon?",
+   "erklaerung": "Sentence 4: a nearby shop.",
+   "gruende": [
+    "Correct: a shop close by.",
+    "No department store appears.",
+    "No restaurant appears.",
+    "No friend appears."
+   ]
+  },
+  {
+   "frage": "Why was the laundry brought in quickly?",
+   "erklaerung": "Sentences 5 and 6: it looked like rain.",
+   "gruende": [
+    "It was only around three.",
+    "Dirt is not mentioned.",
+    "Going out is not mentioned.",
+    "Correct: the sky darkened before rain."
+   ]
+  },
+  {
+   "frage": "How is 午後 read?",
+   "erklaerung": "午後 is read ごご.",
+   "gruende": [
+    "ごぜん is morning.",
+    "Correct: ごご is afternoon.",
+    "ひる is written ひる.",
+    "ゆうがた is another word."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + のを: …ing as an object",
+   "beispiel": "I wait for the bus to come."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + 前に: before …ing",
+   "beispiel": "I read before going to bed."
+  }
+ },
+ "saetze": {
+  "1": "I washed lots of shirts and towels.",
+  "3": "At noon I bought bread at a nearby shop.",
+  "4": "Around three in the afternoon, the sky got dark.",
+  "5": "I hurried to bring it all in before it rained."
+ }
+}

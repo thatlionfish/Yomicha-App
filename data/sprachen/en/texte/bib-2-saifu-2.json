@@ -1,0 +1,128 @@
+{
+ "titel": "The lost wallet",
+ "woerter": {
+  "verlieren": "to lose",
+  "Portemonnaie": "purse, wallet",
+  "Sonntag": "Sunday",
+  "Einkauf": "shopping",
+  "von": "from",
+  "zurückkommen": "to come back",
+  "Tasche": "bag",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "(vorhanden) sein": "to be (there)",
+  "Geld": "money",
+  "nur": "only",
+  "nicht": "not",
+  "wichtig": "important",
+  "Karte": "card",
+  "darin sein": "to be inside",
+  "weil, da": "because, since",
+  "sehr": "very",
+  "Sorge; 心配する = sich Sorgen machen": "worry; 心配する = to worry",
+  "machen, tun": "to do",
+  "gehen": "to go",
+  "Laden": "shop",
+  "eins": "one",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "reihum abgehen": "to go round",
+  "gefunden werden": "to be found",
+  "Abend, Nacht": "evening, night",
+  "werden": "to become",
+  "Brot": "bread",
+  "Telefon, Anruf": "phone, call",
+  "Kasse": "cash register",
+  "vor": "in front of",
+  "herunterfallen, liegen": "to fall, to lie (on the floor)",
+  "sagen": "to say",
+  "es ist nämlich so, dass …": "it is that …",
+  "sofort": "right away",
+  "Mensch; 店の人 = Verkäufer": "person; 店の人 = shop assistant",
+  "klein": "small",
+  "Junge": "boy",
+  "abgeben, bringen": "to hand in, to deliver",
+  "(für mich) tun": "to do (for me)",
+  "mitteilen": "to tell",
+  "dieses, dieser": "this, that",
+  "Kind": "child",
+  "Name": "name",
+  "wissen, erfahren": "to know, to learn",
+  "Dank": "thanks",
+  "sagen können": "to be able to say",
+  "schade": "a pity",
+  "irgendwann": "someday",
+  "ich": "I",
+  "in Not sein": "to be in trouble",
+  "gleich, dasselbe": "the same",
+  "Sache": "thing",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "Where was the wallet?",
+   "erklaerung": "Sentences 4 and 5: the bread shop phoned – it was lying in front of the till.",
+   "gruende": [
+    "It was missing from the bag.",
+    "パンの店 is a shop that sells bread – it lay there in front of the till.",
+    "No school appears.",
+    "There was only a phone call; no station is mentioned."
+   ]
+  },
+  {
+   "frage": "Who found the wallet and handed it in?",
+   "erklaerung": "Sentences 6 and 7: a little boy whose name remained unknown.",
+   "gruende": [
+    "The shop assistant only told about it.",
+    "It was not one of “my” friends.",
+    "The police do not appear in the text.",
+    "A little boy “I” do not know – even his name remains unknown."
+   ]
+  },
+  {
+   "frage": "Why did “I” think it was a pity?",
+   "erklaerung": "Sentence 8: おれいが言えなくて – “I” could not say thank you.",
+   "gruende": [
+    "The text does not say money was missing.",
+    "おれいが言えない means the thanks could not reach the child.",
+    "The shop was open: “I” went there right away.",
+    "Nothing about missing cards after it was found."
+   ]
+  },
+  {
+   "frage": "How do you read 大切?",
+   "erklaerung": "大切 is read たいせつ (important, precious).",
+   "gruende": [
+    "大 = たい, 切 = せつ: たいせつ.",
+    "大 is often read だい, but here たい.",
+    "Those are the kun readings of the single characters; the word is read differently.",
+    "切 is read せつ here, not きり."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "“not only … but also …”.",
+   "beispiel": "This shop sells not only bread but cake too."
+  },
+  "g2": {
+   "bedeutung": "Amount + ずつ: “each”, “one by one”.",
+   "beispiel": "Please say your names one at a time."
+  },
+  "g3": {
+   "bedeutung": "て-form + くれる: someone does something for me.",
+   "beispiel": "A friend helped me."
+  },
+  "g4": {
+   "bedeutung": "Negative + て: reason for a feeling (“because not …”).",
+   "beispiel": "It is a pity I cannot go to the party."
+  }
+ },
+ "saetze": {
+  "0": "On Sunday, when I got home from shopping, my wallet wasn't in my bag.",
+  "1": "It held not only money but also important cards, so I was very worried.",
+  "3": "In the evening, I got a call from the bakery.",
+  "4": "\"It had been dropped in front of the register,\" they said.",
+  "5": "I went right away, and the clerk told me, \"A little boy brought it in.\"",
+  "6": "I couldn't find out the child's name.",
+  "7": "It was a pity I couldn't thank him."
+ }
+}

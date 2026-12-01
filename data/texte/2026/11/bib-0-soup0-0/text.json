@@ -1,0 +1,129 @@
+{
+  "id": "bib-0-soup0-0",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Gemüsesuppe",
+  "title": [
+    {"t": "やさい", "g": "Gemüse", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "スープ", "g": "Suppe", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくります", "b": "つくる", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute koche ich eine Suppe."
+    },
+    {
+      "tokens": [
+        {"t": "にんじん", "g": "Karotte"},
+        {"t": "と", "g": "und"},
+        {"t": "たまねぎ", "g": "Zwiebel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "きります", "b": "きる", "g": "schneiden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "なべ", "g": "Eintopf", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いれます", "b": "いれる", "g": "hineingeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich gieße Wasser in den Topf."
+    },
+    {
+      "tokens": [
+        {"t": "さいご", "g": "zuletzt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しお", "g": "Salz", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "いれます", "b": "いれる", "g": "hineingeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zum Schluss gebe ich etwas Salz dazu."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "なにをつくりますか。",
+      "qDe": "Was wird gekocht?",
+      "options": ["サラダ", "スープ", "パン", "ケーキ"],
+      "answer": 1,
+      "explain": "Satz 1: Suppe.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Salat wird nicht gemacht.",
+          "ja": "サラダではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es wird Suppe gekocht.",
+          "ja": "スープです。",
+          "stellen": [[0, "スープ"]]
+        },
+        {
+          "de": "Brot wird nicht gebacken.",
+          "ja": "パンではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kuchen wird nicht gebacken.",
+          "ja": "ケーキではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "さいごになにをいれますか。",
+      "qDe": "Was kommt zuletzt hinein?",
+      "options": ["さとう", "みず", "たまご", "しお"],
+      "answer": 3,
+      "explain": "Satz 4: etwas Salz.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Zucker kommt nicht vor.",
+          "ja": "さとうではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wasser kommt schon vorher.",
+          "ja": "みずはさきにいれます。",
+          "stellen": [[2, "みずをいれます"]]
+        },
+        {
+          "de": "Eier kommen nicht vor.",
+          "ja": "たまごではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Zum Schluss etwas Salz.",
+          "ja": "しおをいれます。",
+          "stellen": [[3, "しお"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

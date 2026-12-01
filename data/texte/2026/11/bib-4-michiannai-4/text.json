@@ -1,0 +1,373 @@
+{
+  "id": "bib-4-michiannai-4",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Als mich jemand nach dem Weg fragte",
+  "title": [
+    {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "聞かれた", "r": "きかれた", "ruby": [["聞", "き"], ["かれた", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "外国", "r": "がいこく", "g": "Ausland", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "来た", "r": "きた", "ruby": [["来", "き"], ["た", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "旅行者", "r": "りょこうしゃ", "g": "Reisende"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞かれた", "r": "きかれた", "ruby": [["聞", "き"], ["かれた", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "お寺", "r": "おてら", "ruby": [["お", ""], ["寺", "てら"]], "g": "Tempel"},
+        {"t": "へ", "g": "an"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "乗り場", "r": "のりば", "ruby": [["乗", "の"], ["り", ""], ["場", "ば"]], "g": "Haltestelle"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "と", "g": "und"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "英語", "r": "えいご", "g": "Englisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "自信", "r": "じしん", "g": "Selbstvertrauen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "ごめん", "g": "Entschuldigung", "j": 2},
+        {"t": "なさい", "b": "なさる", "g": "ごめんなさい = Entschuldigung", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "通りすぎよう", "r": "とおりすぎよう", "ruby": [["通", "とお"], ["りすぎよう", ""]], "b": "通りすぎる", "g": "vorbeigehen", "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich traute meinem Englisch nicht und wollte erst „Entschuldigung“ sagen und weitergehen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "止まった", "r": "とまった", "ruby": [["止", "と"], ["まった", ""]], "b": "止まる", "g": "stoppen, abgestellt sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch als ich das ratlose Gesicht des Menschen mit der Karte sah, blieb ich stehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "英語", "r": "えいご", "g": "Englisch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少なかった", "r": "すくなかった", "ruby": [["少", "すく"], ["なかった", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "指", "r": "ゆび", "g": "Finger", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "方向", "r": "ほうこう", "g": "Richtung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示し", "r": "しめし", "ruby": [["示", "しめ"], ["し", ""]], "b": "示す", "g": "zeigen", "j": 3},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かんたんな", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "絵", "r": "え", "g": "Bild", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいた", "b": "かく", "g": "zeichnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil ich nur wenig Englisch konnte, zeigte ich mit dem Finger die Richtung und zeichnete ein einfaches Bild auf Papier."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "分かりにくそうだった", "r": "わかりにくそうだった", "ruby": [["分", "わ"], ["かりにくそうだった", ""]], "b": "分かりにくい", "g": "schwer verständlich", "gr": "g2"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "乗り場", "r": "のりば", "ruby": [["乗", "の"], ["り", ""], ["場", "ば"]], "g": "Haltestelle"},
+        {"t": "まで", "g": "bis"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Da es trotzdem schwer verständlich schien, beschloss ich, bis zur Haltestelle mitzugehen."
+    },
+    {
+      "tokens": [
+        {"t": "三分", "r": "さんぷん", "say": "さんぷん", "g": "drei Minuten"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "覚えた", "r": "おぼえた", "ruby": [["覚", "おぼ"], ["えた", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auf dem etwa dreiminütigen Weg benutzte mein Gegenüber immer wieder sein frisch gelerntes Japanisch."
+    },
+    {
+      "tokens": [
+        {"t": "別れる", "r": "わかれる", "ruby": [["別", "わか"], ["れる", ""]], "g": "sich trennen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "「"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "」"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "あたたかく", "b": "あたたかい", "g": "warm", "j": 5},
+        {"t": "聞こえた", "r": "きこえた", "ruby": [["聞", "き"], ["こえた", ""]], "b": "聞こえる", "g": "klingen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "上手で", "r": "じょうずで", "ruby": [["上手", "じょうず"], ["で", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "なくて", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "伝えよう", "r": "つたえよう", "ruby": [["伝", "つた"], ["えよう", ""]], "b": "伝える", "g": "mitteilen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なん", "g": "was", "j": 5, "gr": "g3"},
+        {"t": "と", "g": "und", "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g3"},
+        {"t": "だ", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch ohne gute Sprachkenntnisse klappt es irgendwie, wenn man sich mitteilen will."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜(よ)うと思う",
+      "j": 4,
+      "de": "(よ)うと思う: vorhaben.",
+      "ex": "{今日|きょう}は{早|はや}くねようと{思|おも}う。",
+      "exDe": "Heute will ich früh schlafen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ",
+      "j": 4,
+      "de": "そうだ: sieht so aus.",
+      "ex": "このケーキはおいしそうだ。",
+      "exDe": "Der Kuchen sieht lecker aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ものだ",
+      "j": 3,
+      "de": "ものだ: so ist es eben.",
+      "ex": "{時間|じかん}がたつのは{早|はや}いものだ。",
+      "exDe": "Wie schnell doch die Zeit vergeht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が一度は通りすぎようと思ったのは、なぜか。",
+      "qDe": "Warum wollte die Person erst vorbeigehen?",
+      "options": ["次のバスの時間がせまっていたから", "お{寺|てら}の場所をまったく知らなかったから", "外国語で説明する力に不安があったから", "相手が怒った顔をしていたから"],
+      "answer": 2,
+      "explain": "Satz 3: wenig Vertrauen ins eigene Englisch.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von Eile ist nicht die Rede.",
+          "ja": "急いでいたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Den Weg zeigt die Person später selbst.",
+          "ja": "道は教えています。",
+          "stellen": [[4, "指で方向を示し"]]
+        },
+        {
+          "de": "Umschreibt 英語に自信がなく.",
+          "ja": "英語に自信がなかったからです。",
+          "stellen": [[2, "英語に自信がなく"]]
+        },
+        {
+          "de": "Das Gesicht war ratlos.",
+          "ja": "困った顔でした。",
+          "stellen": [[3, "困った顔"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "乗り場までいっしょに歩くことにしたのは、なぜか。",
+      "qDe": "Warum ging die Person mit?",
+      "options": ["{筆者|ひっしゃ}もお{寺|てら}へ行くつもりだったから", "相手に、いっしょに来てほしいと言われたから", "日本語を教えてもらいたかったから", "{身|み}ぶりや絵だけでは、うまく伝わらないようだったから"],
+      "answer": 3,
+      "explain": "Satz 5 und 6: Zeichen und Skizze reichten nicht.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Der Besuch war nicht geplant.",
+          "ja": "お{寺|てら}へ行くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Bitte darum kommt nicht vor.",
+          "ja": "たのまれたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das war nicht der Anlass.",
+          "ja": "理由は道の説明です。",
+          "stellen": [[5, "分かりにくそう"]]
+        },
+        {
+          "de": "Umschreibt それでも分かりにくそうだった.",
+          "ja": "絵をかいても{分|わ}かりにくそうでした。",
+          "stellen": [[5, "それでも分かりにくそうだった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "歩いている間の相手の様子は、どうだったか。",
+      "qDe": "Wie verhielt sich das Gegenüber unterwegs?",
+      "options": ["習って間もないことばを、くり返し口にしていた", "地図を見ながら、ずっとだまっていた", "英語の使い方を{筆者|ひっしゃ}に説明した", "早く着きたくて、先に走っていった"],
+      "answer": 0,
+      "explain": "Satz 7: nutzte immer wieder frisch gelerntes Japanisch.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Umschreibt 覚えたばかりの日本語を何度も使って.",
+          "ja": "覚えたばかりの日本語を何回も使いました。",
+          "stellen": [[6, "覚えたばかりの日本語を何度も使ってくれた"]]
+        },
+        {
+          "de": "Es wurde gesprochen.",
+          "ja": "日本語を使いました。",
+          "stellen": [[6, "何度も使ってくれた"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie gingen zusammen.",
+          "ja": "いっしょに歩きました。",
+          "stellen": [[5, "いっしょに歩く"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この経験から、{筆者|ひっしゃ}が思ったことは何か。",
+      "qDe": "Was schließt die Person daraus?",
+      "options": ["英語が上手になるまで、道は教えないほうがよい", "言葉が{十分|じゅうぶん}でなくても、通じ合おうとする心が助けになる", "旅行者は、日本語を勉強してから来るべきだ", "道を説明するには、絵がいちばんよい"],
+      "answer": 1,
+      "explain": "Satz 9: Der Wille zur Verständigung hilft weiter.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Der Schluss ist gegenteilig.",
+          "ja": "上手でなくてもいいのです。",
+          "stellen": [[8, "上手でなくても"]]
+        },
+        {
+          "de": "Umschreibt 伝えようとする気持ちがあれば、何とかなる.",
+          "ja": "伝えたい気持ちがあれば{大丈夫|だいじょうぶ}です。",
+          "stellen": [[8, "伝えようとする気持ちがあれば、何とかなる"]]
+        },
+        {
+          "de": "Eine Forderung an Reisende fehlt.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Bild reichte allein nicht.",
+          "ja": "絵だけでは{分|わ}かりにくそうでした。",
+          "stellen": [[5, "分かりにくそう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

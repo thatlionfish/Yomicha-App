@@ -1,0 +1,100 @@
+{
+ "titel": "Using chopsticks",
+ "woerter": {
+  "Essstäbchen": "chopsticks",
+  "(Zugehörigkeit)": "(of)",
+  "Gebrauch": "how to use",
+  "Japan": "Japan",
+  "(Thema)": "(topic)",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Anfang, zuerst": "beginning, first",
+  "schwierig": "difficult",
+  "ist": "is",
+  "(Subjekt)": "(subject)",
+  "jeden Tag": "every day",
+  "Übung": "practice",
+  "machen": "to make",
+  "jetzt": "now",
+  "klein": "small",
+  "Bohnen": "beans",
+  "auch": "also",
+  "geschickt": "skilful",
+  "greifen können": "can pick up",
+  "Freund, Freundin": "friend",
+  "darf nicht": "must not",
+  "(macht aus Verb ein Nomen)": "(turns a verb into a noun)",
+  "fragen": "to ask",
+  "zeigen auf": "to point",
+  "てはいけない = nicht dürfen": "てはいけない = must not",
+  "aufstellen": "to stand up",
+  "Tischsitten": "manners",
+  "wichtig": "important",
+  "denken": "to think",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Reis, Essen": "rice, meal",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Mensch": "person",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "Schritt für Schritt, fleißig": "steadily"
+ },
+ "fragen": [
+  {
+   "frage": "How was it at first?",
+   "erklaerung": "Sentence 2: difficult.",
+   "gruende": [
+    "The opposite.",
+    "It restates that it was difficult.",
+    "It was practised.",
+    "Price plays no part."
+   ]
+  },
+  {
+   "frage": "What can “I” do now?",
+   "erklaerung": "Sentence 3: pick up small beans.",
+   "gruende": [
+    "Making them is not mentioned.",
+    "Teaching is not mentioned.",
+    "Phoning is not mentioned.",
+    "It restates picking up small beans well."
+   ]
+  },
+  {
+   "frage": "What should you not do?",
+   "erklaerung": "Sentences 5 and 6: no pointing, no sticking.",
+   "gruende": [
+    "Sentence 5 forbids pointing.",
+    "That is fine.",
+    "Practice is good.",
+    "Asking is fine."
+   ]
+  },
+  {
+   "frage": "What is the opposite of じょうずに?",
+   "erklaerung": "じょうず ↔ 下手 (skilful ↔ clumsy).",
+   "gruende": [
+    "That means quietly.",
+    "That means quickly.",
+    "へた means clumsy.",
+    "That means big."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + はいけません: must not …",
+   "beispiel": "You must not eat here."
+  },
+  "g2": {
+   "bedeutung": "Tool + で: with …",
+   "beispiel": "I write with a pen."
+  }
+ },
+ "saetze": {
+  "1": "It was hard at first, but I practiced steadily every day.",
+  "2": "Now I can pick up even small beans well.",
+  "3": "I also asked a friend about things you must not do.",
+  "4": "You must not point at people with your chopsticks.",
+  "5": "You also must not stand your chopsticks upright in rice."
+ }
+}

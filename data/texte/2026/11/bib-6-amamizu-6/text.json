@@ -1,0 +1,441 @@
+{
+  "id": "bib-6-amamizu-6",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Eine Stadt nutzt den Regen",
+  "title": [
+    {"t": "雨水", "r": "あまみず", "g": "Regenwasser"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "生かす", "r": "いかす", "ruby": [["生", "い"], ["かす", ""]], "g": "nutzen", "j": 1},
+    {"t": "町", "r": "まち", "g": "Stadt", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "都市", "r": "とし", "g": "Stadt", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "降った", "r": "ふった", "ruby": [["降", "ふ"], ["った", ""]], "b": "降る", "g": "fallen (Regen)", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "コンクリート", "g": "Beton", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "b": "流れる", "g": "Ablauf", "j": 3},
+        {"t": "、"},
+        {"t": "下水道", "r": "げすいどう", "g": "Kanalisation"},
+        {"t": "へ", "g": "an"},
+        {"t": "と", "g": "und"},
+        {"t": "一気", "r": "いっき", "g": "一気に = auf einen Schlag", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集まる", "r": "あつまる", "ruby": [["集", "あつ"], ["まる", ""]], "g": "sich versammeln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Städten fließt viel Regenwasser über Betonflächen und sammelt sich schlagartig in der Kanalisation."
+    },
+    {
+      "tokens": [
+        {"t": "短時間", "r": "たんじかん", "g": "kurze Zeit"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "大量", "r": "たいりょう", "g": "große Menge"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "降る", "r": "ふる", "ruby": [["降", "ふ"], ["る", ""]], "g": "fallen (Regen)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "排水", "r": "はいすい", "g": "Abwasser, Abfluss", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "追いつかず", "r": "おいつかず", "ruby": [["追", "お"], ["いつかず", ""]], "b": "追いつく", "g": "hinterherkommen"},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "地下", "r": "ちか", "g": "Untergrund", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つかる", "g": "unter Wasser stehen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Fällt in kurzer Zeit viel Regen, kommt der Abfluss nicht nach, und Straßen oder Untergeschosse stehen mitunter unter Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "注目", "r": "ちゅうもく", "g": "Beachtung", "j": 3},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "受け止め", "r": "うけとめ", "ruby": [["受", "う"], ["け", ""], ["止", "と"], ["め", ""]], "b": "受け止める", "g": "aufnehmen", "j": 1},
+        {"t": "、"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "土", "r": "つち", "g": "Erde", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "住宅地", "r": "じゅうたくち", "g": "Wohngebiet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "浅い", "r": "あさい", "ruby": [["浅", "あさ"], ["い", ""]], "g": "flach", "j": 4},
+        {"t": "くぼみ", "g": "Mulde"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "bilden, gründen", "j": 5},
+        {"t": "、"},
+        {"t": "草", "r": "くさ", "g": "Gras, Kräuter", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "低い", "r": "ひくい", "ruby": [["低", "ひく"], ["い", ""]], "g": "niedrig", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "植えた", "r": "うえた", "ruby": [["植", "う"], ["えた", ""]], "b": "植える", "g": "pflanzen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In einer Wohnsiedlung legte man neben der Straße flache Mulden an und bepflanzte sie mit Gräsern und niedrigen Gehölzen."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たまり", "b": "たまる", "g": "sich sammeln", "j": 3},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけて", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "地中", "r": "ちちゅう", "g": "in der Erde"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しみ込んで", "r": "しみこんで", "ruby": [["しみ", ""], ["込", "こ"], ["んで", ""]], "b": "しみ込む", "g": "versickern"},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "An Regentagen sammelt sich dort das Wasser und versickert nach und nach im Boden."
+    },
+    {
+      "tokens": [
+        {"t": "晴れた", "r": "はれた", "ruby": [["晴", "は"], ["れた", ""]], "b": "晴れる", "g": "aufklaren", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "緑", "r": "みどり", "g": "Grün", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ベルト", "g": "Streifen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しませ", "r": "たのしませ", "ruby": [["楽", "たの"], ["しませ", ""]], "b": "楽しむ", "g": "genießen"},
+        {"t": "、"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やわらげる", "g": "mildern", "j": 1},
+        {"t": "効果", "r": "こうか", "g": "Wirkung", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "An sonnigen Tagen erfreuen sie als grünes Band die Anwohner und sollen auch die Sommerhitze mildern."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たまれば", "b": "たまる", "g": "sich sammeln", "j": 3},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "弱まる", "r": "よわまる", "ruby": [["弱", "よわ"], ["まる", ""]], "g": "nachlassen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "定期的", "r": "ていきてき", "g": "regelmäßig"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "手入れ", "r": "ていれ", "ruby": [["手入", "てい"], ["れ", ""]], "g": "Pflege", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Sammeln sich jedoch Laub und Müll, lässt die Wirkung nach, daher ist regelmäßige Pflege unerlässlich."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "住宅地", "r": "じゅうたくち", "g": "Wohngebiet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "当番", "r": "とうばん", "g": "Dienst, Reihe", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "In dieser Siedlung teilen sich die Anwohner die Pflege nach einem Dienstplan."
+    },
+    {
+      "tokens": [
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "頼る", "r": "たよる", "ruby": [["頼", "たよ"], ["る", ""]], "g": "sich verlassen auf", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "開発", "r": "かいはつ", "g": "Erschließung", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伴い", "r": "ともない", "ruby": [["伴", "ともな"], ["い", ""]], "b": "伴う", "g": "(に伴い = im Zuge von)", "j": 1},
+        {"t": "、"},
+        {"t": "身近な", "r": "みじかな", "ruby": [["身近", "みじか"], ["な", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り道", "r": "とおりみち", "ruby": [["通", "とお"], ["り", ""], ["道", "みち"]], "g": "Weg, Route"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "心がけ", "r": "こころがけ", "ruby": [["心", "こころ"], ["がけ", ""]], "g": "Bemühen, Haltung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "今後", "r": "こんご", "g": "künftig", "j": 3},
+        {"t": "ますます", "g": "immer mehr", "j": 3},
+        {"t": "求められるだろう", "r": "もとめられるだろう", "ruby": [["求", "もと"], ["められるだろう", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Statt allein auf große Bauprojekte zu setzen, wird es im Zuge der Stadtentwicklung immer mehr darauf ankommen, die Wege des Wassers im eigenen Umfeld mitzudenken."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "やっかい", "g": "lästig", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "同時", "r": "どうじ", "g": "gleichzeitig", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "生かし方", "r": "いかしかた", "ruby": [["生", "い"], ["かし", ""], ["方", "かた"]], "g": "Art der Nutzung", "gr": "g1"},
+        {"t": "しだい", "g": "je nachdem", "j": 3, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "味方", "r": "みかた", "g": "Verbündeter", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Regen ist lästig, kann aber, richtig genutzt, auch ein Verbündeter der Stadt werden."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜しだいで",
+      "j": 2,
+      "de": "„je nachdem, wie …“.",
+      "ex": "{考|かんが}え{方|かた}しだいで、{結果|けっか}は{変|か}わる。",
+      "exDe": "Je nach Denkweise ändert sich das Ergebnis."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と同時に",
+      "j": 3,
+      "de": "„zugleich“.",
+      "ex": "うれしいと{同時|どうじ}に、{少|すこ}し{不安|ふあん}だ。",
+      "exDe": "Ich freue mich und bin zugleich etwas unsicher."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "都市で道路が水につかることがあるのは、なぜか。",
+      "qDe": "Warum werden Straßen überflutet?",
+      "options": ["町の中の草や木が、雨を吸いすぎてしまうから。", "雨水を、わざと地下にためる仕組みがあるから。", "水が一度に流れ込み、{排水|はいすい}の力を超えてしまうから。", "地面にしみ込んだ水が、後から{噴|ふ}き{出|だ}すから。"],
+      "answer": 2,
+      "explain": "Sätze 1 und 2: Wasser läuft über versiegelte Flächen auf einmal in die Kanalisation.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Pflanzen helfen gerade.",
+          "ja": "草や木は役に立ちます。",
+          "stellen": [[3, "草や低い木を植えた"]]
+        },
+        {
+          "de": "So eine Absicht wird nicht beschrieben.",
+          "ja": "わざとためる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Alles strömt zusammen und der Abfluss schafft es nicht.",
+          "ja": "{排水|はいすい}が追いつかないからです。",
+          "stellen": [[1, "排水が追いつかず"]]
+        },
+        {
+          "de": "Von aufsteigendem Wasser ist keine Rede.",
+          "ja": "地面から出る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{道路沿|どうろそ}いのくぼみの働きとして、述べられていないものはどれか。",
+      "qDe": "Welche Wirkung wird NICHT genannt?",
+      "options": ["集めた水を、飲み水として各家庭に配る。", "雨をためて、少しずつ土の中へ送る。", "晴れた日に、緑の景色を作り出す。", "{暑|あつ}い{季節|きせつ}の気温の上昇を、おさえる。"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6 nennen Versickern, Grün und Kühlung.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Trinkwasser wird nicht gewonnen.",
+          "ja": "飲み水の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Versickern wird genannt.",
+          "ja": "水は地中にしみ込みます。",
+          "stellen": [[4, "地中にしみ込んでいく"]]
+        },
+        {
+          "de": "Der grüne Streifen wird genannt.",
+          "ja": "緑の帯になります。",
+          "stellen": [[5, "緑のベルト"]]
+        },
+        {
+          "de": "Die Milderung der Hitze wird genannt.",
+          "ja": "{暑|あつ}さをやわらげます。",
+          "stellen": [[5, "暑さをやわらげる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この仕組みを{保|たも}つために必要なことは何か。",
+      "qDe": "Was braucht das System?",
+      "options": ["毎年、新しいくぼみを掘り直すこと。", "大きな下水の{施設|しせつ}を、追加で建てること。", "雨の日は、住民が外へ出ないようにすること。", "葉やごみを取り除く世話を、続けて行うこと。"],
+      "answer": 3,
+      "explain": "Sätze 7 und 8: regelmäßige Pflege durch die Anwohner.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Neu graben muss man nicht.",
+          "ja": "掘り直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade nicht nur große Anlagen sollen es richten.",
+          "ja": "大きな{施設|しせつ}だけに頼りません。",
+          "stellen": [[8, "大きな工事に頼るだけでなく"]]
+        },
+        {
+          "de": "Ausgehverbote kommen nicht vor.",
+          "ja": "外出の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt regelmäßiges Entfernen und Pflege.",
+          "ja": "{定期的|ていきてき}な手入れが必要です。",
+          "stellen": [[6, "定期的な手入れ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["雨の害を防ぐには、地面をすべて{舗装|ほそう}するのがよい。", "{扱|あつか}い{方|かた}を工夫すれば、雨は地域の役に立つものになる。", "住民は、町の水の管理を専門家だけに任せるべきだ。", "これからの町には、下水道は必要なくなるだろう。"],
+      "answer": 1,
+      "explain": "Satz 10: Regen kann je nach Nutzung Ressource sein.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Versiegelung ist gerade das Problem.",
+          "ja": "{舗装|ほそう}は問題の原因です。",
+          "stellen": [[0, "コンクリートの地面"]]
+        },
+        {
+          "de": "Das umschreibt: Regen wird zur Ressource, wenn man ihn nutzt.",
+          "ja": "生かせば町の{資源|しげん}になります。",
+          "stellen": [[9, "町の味方にもなる"]]
+        },
+        {
+          "de": "Anwohner sollen mitmachen.",
+          "ja": "住民も参加します。",
+          "stellen": [[7, "住民が当番を決めて"]]
+        },
+        {
+          "de": "Die Kanalisation wird nicht überflüssig genannt.",
+          "ja": "不要になるとは言っていません。",
+          "stellen": [[8, "頼るだけでなく"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

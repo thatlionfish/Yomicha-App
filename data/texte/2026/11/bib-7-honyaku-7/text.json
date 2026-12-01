@@ -1,0 +1,468 @@
+{
+  "id": "bib-7-honyaku-7",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Zwei Meinungen: Braucht man noch Fremdsprachen?",
+  "title": [
+    {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+    {"t": "外国語", "r": "がいこくご", "g": "Fremdsprache"},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "不要", "r": "ふよう", "g": "unnötig", "j": 1},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自動", "r": "じどう", "g": "automatisch", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "置きかえる", "r": "おきかえる", "ruby": [["置", "お"], ["きかえる", ""]], "g": "ersetzen"},
+        {"t": "技術", "r": "ぎじゅつ", "g": "Technik", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "進んだ", "r": "すすんだ", "ruby": [["進", "すす"], ["んだ", ""]], "b": "進む", "g": "vorangehen", "j": 4, "gr": "g2"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何年", "r": "なんねん", "g": "wie viele Jahre"},
+        {"t": "も", "g": "auch"},
+        {"t": "かけて", "b": "かける", "g": "(橋をかける = eine Brücke bauen)", "j": 5},
+        {"t": "外国語", "r": "がいこくご", "g": "Fremdsprache"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "薄れ", "r": "うすれ", "ruby": [["薄", "うす"], ["れ", ""]], "b": "薄れる", "g": "verblassen", "gr": "g1"},
+        {"t": "つつ", "g": "während zugleich", "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Nachdem die Technik zum automatischen Übersetzen so weit gekommen ist, nimmt meiner Ansicht nach die Notwendigkeit ab, dass alle jahrelang Fremdsprachen lernen."
+    },
+    {
+      "tokens": [
+        {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使えば", "r": "つかえば", "ruby": [["使", "つか"], ["えば", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "短時間", "r": "たんじかん", "g": "kurze Zeit"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ob Speisekarte auf Reisen oder berufliche E-Mail: Mit einem Gerät versteht man den Sinn in kurzer Zeit."
+    },
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "限られた", "r": "かぎられた", "ruby": [["限", "かぎ"], ["られた", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "専門", "r": "せんもん", "g": "Fach-", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伸ばす", "r": "のばす", "ruby": [["伸", "の"], ["ばす", ""]], "g": "ausstrecken wollen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "回した", "r": "まわした", "ruby": [["回", "まわ"], ["した", ""]], "b": "回す", "g": "verwenden für", "j": 4},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "関心", "r": "かんしん", "g": "Interesse", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大いに", "r": "おおいに", "ruby": [["大", "おお"], ["いに", ""]], "g": "sehr", "j": 3},
+        {"t": "結構だ", "r": "けっこうだ", "ruby": [["結構", "けっこう"], ["だ", ""]], "b": "結構", "g": "in Ordnung", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Selbstverständlich ist es sehr zu begrüßen, wenn Menschen, die sich für Sprache selbst interessieren, sie lernen."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "、"},
+        {"t": "全員", "r": "ぜんいん", "g": "alle", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求める", "r": "もとめる", "ruby": [["求", "もと"], ["める", ""]], "g": "verlangen, bitten um", "j": 3},
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "強くないように", "r": "つよくないように", "ruby": [["強", "つよ"], ["くないように", ""]], "b": "強い", "g": "stark", "j": 5},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おかげ", "g": "dank", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "得る", "r": "える", "ruby": [["得", "え"], ["る", ""]], "g": "erhalten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "否定", "r": "ひてい", "g": "Verneinung", "j": 3},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "事実", "r": "じじつ", "g": "Tatsache", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es ist eine unbestreitbare Tatsache, dass Maschinen das Beschaffen von Informationen erleichtert haben."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "置きかえる", "r": "おきかえる", "ruby": [["置", "お"], ["きかえる", ""]], "g": "ersetzen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言語", "r": "げんご", "g": "Sprache", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "触れる", "r": "ふれる", "ruby": [["触", "ふ"], ["れる", ""]], "g": "berühren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "とらえ方", "r": "とらえかた", "ruby": [["とらえ", ""], ["方", "かた"]], "g": "Sichtweise"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づかされる", "r": "きづかされる", "ruby": [["気", "き"], ["づかされる", ""]], "b": "気づかす", "g": "(気づかされる = merken)"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Kommt man mit einer anderen Sprache in Berührung, merkt man, dass dasselbe Ereignis unterschiedlich aufgefasst wird."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "一言", "r": "ひとこと", "g": "ein Wort", "j": 3},
+        {"t": "話しかける", "r": "はなしかける", "ruby": [["話", "はな"], ["しかける", ""]], "g": "ansprechen", "j": 2},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "和らぐ", "r": "やわらぐ", "ruby": [["和", "やわ"], ["らぐ", ""]], "g": "sich entspannen"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通した", "r": "とおした", "ruby": [["通", "とお"], ["した", ""]], "b": "通す", "g": "durch … hindurch", "j": 3},
+        {"t": "やり取り", "r": "やりとり", "ruby": [["やり", ""], ["取", "と"], ["り", ""]], "g": "Hin und Her"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近さ", "r": "ちかさ", "ruby": [["近", "ちか"], ["さ", ""]], "g": "Nähe"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "生まれにくい", "r": "うまれにくい", "ruby": [["生", "う"], ["まれにくい", ""]], "g": "entstehen"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Beim Austausch über den Bildschirm entsteht eine solche innere Nähe zum Gegenüber kaum."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "こそ", "g": "gerade, eben"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "改めて", "r": "あらためて", "ruby": [["改", "あらた"], ["めて", ""]], "g": "noch einmal gesondert", "j": 2},
+        {"t": "問われている", "r": "とわれている", "ruby": [["問", "と"], ["われている", ""]], "b": "問う", "g": "gefragt sein", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s13.mp3",
+      "de": "Gerade weil es praktische Werkzeuge gibt, wird der Wert der Fähigkeit, etwas mit dem eigenen Mund mitzuteilen, neu zur Frage."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つつある",
+      "j": 2,
+      "de": "„im Begriff sein zu“.",
+      "ex": "{町|まち}は{変|か}わりつつある。",
+      "exDe": "Die Stadt ist im Wandel."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜以上(は)",
+      "j": 2,
+      "de": "„da nun einmal“.",
+      "ex": "{引|ひ}き{受|う}けた{以上|いじょう}、やるしかない。",
+      "exDe": "Da ich zugesagt habe, muss ich es tun."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが、全員が外国語を学ぶ必要は薄れていると考える理由はどれか。",
+      "qDe": "Warum hält A Pflichtlernen für weniger nötig?",
+      "options": ["外国へ旅行する人が、ほとんどいなくなったから。", "機械の助けで、すぐに内容を理解できるようになったから。", "学校で外国語を教えられる先生が、足りないから。", "言葉に{興味|きょうみ}を持つ人が、一人もいないから。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: Maschinen übersetzen schnell.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Reisen wird gerade erwähnt.",
+          "ja": "旅の例があります。",
+          "stellen": [[2, "旅先のレストランの案内"]]
+        },
+        {
+          "de": "Das umschreibt schnelles Verstehen per Maschine.",
+          "ja": "機械で短時間に意味が{分|わ}かるからです。",
+          "stellen": [[2, "機械を使えば短時間で意味が分かる"]]
+        },
+        {
+          "de": "Lehrermangel kommt nicht vor.",
+          "ja": "先生の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "A rechnet ausdrücklich mit Interessierten.",
+          "ja": "{興味|きょうみ}のある人は学べばよいと言っています。",
+          "stellen": [[4, "関心を持つ人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bによると、別の言語に触れることで何に気づくか。",
+      "qDe": "Was bemerkt man laut B?",
+      "options": ["{自分|じぶん}の国の言葉が、いちばん正確だということ。", "機械の{翻訳|ほんやく}には、まちがいが一つもないこと。", "外国語は、短い期間で完全に{身|み}につくこと。", "一つの{事柄|ことがら}にも、さまざまな見方があること。"],
+      "answer": 3,
+      "explain": "Satz 10: andere Sichtweisen auf dasselbe.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Eine Rangfolge der Sprachen zieht B nicht.",
+          "ja": "どの言葉が正しいかの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über Fehlerfreiheit sagt B nichts.",
+          "ja": "まちがいの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schnelles Beherrschen wird nicht behauptet.",
+          "ja": "早く{身|み}につくとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt unterschiedliche Auffassungen.",
+          "ja": "同じことでも、とらえ方が違うと{分|わ}かります。",
+          "stellen": [[9, "とらえ方が違う"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの意見について、正しいものはどれか。",
+      "qDe": "Was stimmt über beide?",
+      "options": ["どちらも、機械が情報を得る助けになることは認めている。", "どちらも、学校で外国語を教えるのをやめるべきだとしている。", "Aは学ぶことに反対し、Bは機械の使用に反対している。", "Aは心の交流を{重視|じゅうし}し、Bは時間の{節約|せつやく}を{重視|じゅうし}している。"],
+      "answer": 0,
+      "explain": "Sätze 3 und 8: Beide erkennen den Nutzen der Maschine an.",
+      "evidence": [2, 7],
+      "why": [
+        {
+          "de": "A nutzt sie als Argument, B räumt es ein.",
+          "ja": "二人とも便利さは認めています。",
+          "stellen": [[7, "否定できない事実"]]
+        },
+        {
+          "de": "Keiner fordert die Abschaffung.",
+          "ja": "やめろとは言っていません。",
+          "stellen": [[4, "大いに結構"]]
+        },
+        {
+          "de": "Beide Aussagen sind zu scharf.",
+          "ja": "Aは学ぶことに反対していません。",
+          "stellen": [[4, "もちろん"]]
+        },
+        {
+          "de": "Die Schwerpunkte sind vertauscht.",
+          "ja": "考え方が逆です。",
+          "stellen": [[11, "心の近さ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが最も言いたいことは何か。",
+      "qDe": "Was will B vor allem sagen?",
+      "options": ["便利な道具が増えたので、会話の練習はもう不要だ。", "{翻訳|ほんやく}の機械は、信用できないので使わないほうがよい。", "道具が発達した今こそ、{自分|じぶん}の言葉で話す意味は大きい。", "外国語を学べば、仕事のメールは書かなくてよくなる。"],
+      "answer": 2,
+      "explain": "Satz 13: Gerade jetzt zählt die eigene Ausdruckskraft.",
+      "evidence": [12],
+      "why": [
+        {
+          "de": "B sagt das Gegenteil.",
+          "ja": "{自分|じぶん}で話す力が大切だと言っています。",
+          "stellen": [[12, "自分の口で伝える力"]]
+        },
+        {
+          "de": "B lehnt die Technik nicht ab.",
+          "ja": "機械を使うなとは言っていません。",
+          "stellen": [[7, "楽になった"]]
+        },
+        {
+          "de": "Das umschreibt den Schlusssatz.",
+          "ja": "道具があるからこそ、話す力の{価値|かち}が問われます。",
+          "stellen": [[12, "便利な道具があるからこそ"]]
+        },
+        {
+          "de": "Ein solcher Zusammenhang fehlt.",
+          "ja": "メールの話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

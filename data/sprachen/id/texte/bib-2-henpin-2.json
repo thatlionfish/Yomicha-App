@@ -1,0 +1,105 @@
+{
+ "titel": "Surel: ukuran salah",
+ "woerter": {
+  "Größe": "ukuran",
+  "(Subjekt)": "(subjek)",
+  "falsch sein": "salah",
+  "Kleidung": "pakaian",
+  "Minato (Name)": "Minato (nama)",
+  "Bekleidungsgeschäft": "toko pakaian",
+  "(Zugehörigkeit)": "(dari)",
+  "Sie alle": "Bapak/Ibu",
+  "letzte Woche": "minggu lalu",
+  "Internet": "internet",
+  "blau": "biru",
+  "Hemd": "kemeja",
+  "(Objekt)": "(objek)",
+  "Bestellung": "pesanan",
+  "machen": "membuat",
+  "Kawada (Name)": "Kawada (nama)",
+  "ist": "adalah",
+  "gestern": "kemarin",
+  "Paket": "paket",
+  "ankommen": "sampai",
+  "M": "M",
+  "obwohl": "padahal",
+  "enthalten sein": "ada di dalam",
+  "(Thema)": "(topik)",
+  "L": "L",
+  "nächsten Monat": "bulan depan",
+  "Reise": "perjalanan",
+  "anziehen": "memakai",
+  "weil": "karena",
+  "wenn möglich": "kalau bisa",
+  "noch diese Woche": "minggu ini",
+  "Umtausch": "penukaran",
+  "(höflich) bekommen können": "(bentuk hormat) bisa menerima",
+  "noch nicht": "belum",
+  "benutzen": "memakai",
+  "(Grußformel)": "(salam permohonan)",
+  "Bitte": "permohonan",
+  "tun (bescheiden)": "melakukan (sopan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "tun, machen": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Untuk apa Kawada menulis?",
+   "erklaerung": "Kalimat 5: minta tukar.",
+   "gruende": [
+    "Bukan beli lagi.",
+    "Tidak minta uang.",
+    "Minta ditukar.",
+    "Paket sudah sampai."
+   ]
+  },
+  {
+   "frage": "Apa yang salah?",
+   "erklaerung": "Kalimat 4: L bukan M.",
+   "gruende": [
+    "L lebih besar dari M.",
+    "Warna tidak dikeluhkan.",
+    "Tidak ada noda.",
+    "Jumlah tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mengapa minggu ini?",
+   "erklaerung": "Kalimat 5: untuk wisata bulan depan.",
+   "gruende": [
+    "Bukan untuk kerja.",
+    "Tidak disebut.",
+    "Dipakai sendiri.",
+    "Ingin dipakai saat wisata."
+   ]
+  },
+  {
+   "frage": "Apa arti できれば?",
+   "erklaerung": "できれば = kalau bisa.",
+   "gruende": [
+    "Itu berarti harus.",
+    "Kalau memungkinkan.",
+    "Itu soal waktu.",
+    "Artinya misalnya."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kalimat + のに: padahal …",
+   "beispiel": "Padahal sudah belajar, tetap tidak bisa."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + いただけないでしょうか: permintaan sopan.",
+   "beispiel": "Bisakah Anda memberi tahu saya?"
+  }
+ },
+ "saetze": {
+  "1": "Saya Kawata, yang minggu lalu memesan kemeja biru lewat internet.",
+  "2": "Kemarin paketnya sampai, tetapi ukurannya salah.",
+  "3": "Padahal saya memesan ukuran M, yang ada di dalamnya ukuran L.",
+  "4": "Saya ingin memakainya saat bepergian bulan depan, jadi bisakah ditukar dalam minggu ini jika memungkinkan?",
+  "5": "Kemeja yang sampai belum saya pakai."
+ }
+}

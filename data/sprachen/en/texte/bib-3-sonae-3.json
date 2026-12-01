@@ -1,0 +1,143 @@
+{
+ "titel": "The emergency bag",
+ "woerter": {
+  "für den Notfall": "for emergencies",
+  "(Zugehörigkeit)": "(of)",
+  "Tasche": "bag",
+  "Erdbeben": "earthquake",
+  "und so weiter": "and so on",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich vorbereiten": "to prepare",
+  "(Objekt)": "(object)",
+  "Bereitstellung": "preparation",
+  "tun, machen": "to do",
+  "Haushalt": "household",
+  "(Thema)": "(topic)",
+  "viel, zahlreich": "many",
+  "Wasser": "water",
+  "(Partikel: und)": "(particle: and)",
+  "Lebensmittel": "food",
+  "Licht, Beleuchtung": "lamp, lighting",
+  "Mundschutz": "face mask",
+  "Medikament": "medicine",
+  "hineintun": "to put in",
+  "(vorher) tun": "to do in advance",
+  "Sache, Ding": "thing",
+  "jedoch": "however",
+  "einmal": "once",
+  "Vorbereitung": "preparation",
+  "tat, machte": "did",
+  "nur": "only",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Beruhigung": "relief",
+  "darf nicht": "must not",
+  "neulich": "the other day",
+  "unser Zuhause": "our home",
+  "öffnen": "to open",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "und": "and",
+  "Frist": "deadline",
+  "(Subjekt)": "(subject)",
+  "abgelaufen sein": "to have expired",
+  "für Kinder": "for children",
+  "Kleidung": "clothing",
+  "klein": "small",
+  "werden": "to become",
+  "zu sehr tun": "to do too much",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "anziehen": "to wear",
+  "Familie": "family",
+  "Alltag, Leben": "daily life",
+  "ein wenig": "somewhat",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "sich verändern": "to change",
+  "um zu; obwohl": "for doing; although",
+  "Mitte, Inneres": "inside, middle",
+  "drei Jahre": "three years",
+  "vorn": "forward",
+  "so, wie es ist": "as it is",
+  "weil": "because",
+  "es gibt, sein": "there is, to be",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "jedes Jahr": "every year",
+  "gleich": "same",
+  "Monat": "month",
+  "alle": "everyone",
+  "überdenken": "to rethink",
+  "Sache; das, was …": "thing; the act of …",
+  "festlegen": "to decide",
+  "nachprüfen": "to check",
+  "während (gleichzeitig)": "while",
+  "sich beraten": "to discuss",
+  "wo": "where",
+  "fliehen": "to evacuate",
+  "sich erinnern": "to remember",
+  "Anlass": "occasion",
+  "auch": "also"
+ },
+ "fragen": [
+  {
+   "frage": "What is the emergency bag for?",
+   "erklaerung": "Sentences 1 and 2: preparing for earthquakes and the like.",
+   "gruende": [
+    "It restates keeping necessities for disasters.",
+    "It is not for trips.",
+    "It is not storage for old clothes.",
+    "Records are not mentioned."
+   ]
+  },
+  {
+   "frage": "What problem was found?",
+   "erklaerung": "Sentences 4 and 5: expired water and outgrown clothes.",
+   "gruende": [
+    "Nothing is said to be missing.",
+    "Weight is not mentioned.",
+    "Quantity is not the problem.",
+    "It covers the expired water and small clothes."
+   ]
+  },
+  {
+   "frage": "Why did the contents no longer fit?",
+   "erklaerung": "Sentence 6: life changed but the contents stayed as they were.",
+   "gruende": [
+    "It was not a buying mistake.",
+    "It restates that nothing was replaced.",
+    "No earthquake is described.",
+    "Nobody removed things."
+   ]
+  },
+  {
+   "frage": "Besides updating contents, what is another benefit of the yearly check?",
+   "erklaerung": "Sentence 8: it reminds the family where to evacuate.",
+   "gruende": [
+    "Saving money is not mentioned.",
+    "Cooking is not mentioned.",
+    "It restates reviewing where to go.",
+    "It is a family discussion."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ておく: do in advance.",
+   "beispiel": "I buy the ticket before the trip."
+  },
+  "g2": {
+   "bedeutung": "てはいけない: must not.",
+   "beispiel": "You must not park here."
+  },
+  "g3": {
+   "bedeutung": "ままだ: still as it was.",
+   "beispiel": "The window was still open."
+  }
+ },
+ "saetze": {
+  "0": "Many households keep an emergency bag ready in case of earthquakes and the like.",
+  "1": "It holds things like water, food, a flashlight, masks and medicine.",
+  "3": "The other day when I opened ours, the water had passed its expiry date.",
+  "4": "The children's clothes had become far too small to wear.",
+  "5": "Our family's life changes bit by bit, yet the contents were just as they had been three years earlier.",
+  "6": "So we decided the whole family would review it in the same month every year.",
+  "7": "Talking it over while checking also reminds us where we would evacuate to."
+ }
+}

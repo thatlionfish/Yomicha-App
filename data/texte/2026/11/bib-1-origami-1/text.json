@@ -1,0 +1,300 @@
+{
+  "id": "bib-1-origami-1",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "aushang",
+  "stufe": 1,
+  "titleDe": "Aushang: Origami-Kurs",
+  "title": [
+    {"t": "おりがみ", "g": "Origami (Papierfalten)"},
+    {"t": "クラス", "g": "Kurs", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "センター", "g": "Zentrum (Gemeindehaus)", "j": 3},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "おりがみ", "g": "Origami (Papierfalten)"},
+        {"t": "クラス", "g": "Kurs", "j": 5},
+        {"t": "の"},
+        {"t": "おしらせ", "g": "Mitteilung"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "クラス", "g": "Kurs", "j": 5},
+        {"t": "は"},
+        {"t": "毎月", "r": "まいつき", "g": "jeden Monat", "j": 5},
+        {"t": "、"},
+        {"t": "二ばんめ", "r": "にばんめ", "ruby": [["二", "に"], ["ばんめ", ""]], "g": "der zweite"},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に"},
+        {"t": "あります", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Der Kurs findet jeden Monat am zweiten Samstag statt."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から"},
+        {"t": "十一時半", "r": "じゅういちじはん", "g": "halb zwölf"},
+        {"t": "まで"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Er dauert von zehn Uhr vormittags bis halb zwölf."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "が"},
+        {"t": "やさしく", "b": "やさしい", "g": "freundlich; geduldig", "j": 5},
+        {"t": "おしえる", "g": "beibringen", "j": 5, "gr": "g1"},
+        {"t": "ので", "g": "weil", "gr": "g1"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "も"},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Lehrkraft erklärt alles geduldig, deshalb ist es auch für Anfänger kein Problem."
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "も"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "も"},
+        {"t": "外国", "r": "がいこく", "g": "Ausland", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "どうぞ", "g": "gern, bitte", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Kinder, Erwachsene und Menschen aus dem Ausland sind herzlich eingeladen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かみ", "g": "Papier", "j": 5},
+        {"t": "は"},
+        {"t": "センター", "g": "Zentrum (Gemeindehaus)", "j": 3},
+        {"t": "に"},
+        {"t": "あります", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen", "j": 5},
+        {"t": "来なくて", "r": "こなくて", "ruby": [["来", "こ"], ["なくて", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "も", "gr": "g2"},
+        {"t": "いい", "g": "gut; in Ordnung", "j": 5, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Papier gibt es im Zentrum, Sie müssen keines mitbringen."
+    },
+    {
+      "tokens": [
+        {"t": "おかね", "g": "Geld; Gebühr", "j": 5},
+        {"t": "は"},
+        {"t": "一人", "r": "ひとり", "g": "pro Person", "j": 5},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Beitrag ist hundert Yen pro Person."
+    },
+    {
+      "tokens": [
+        {"t": "つくった", "b": "つくる", "g": "machen, basteln", "j": 5},
+        {"t": "もの", "g": "Sache", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "へ"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen", "j": 5},
+        {"t": "かえる", "g": "nach Hause nehmen", "j": 5},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4, "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Grund + ので: „weil …, daher …“.",
+      "ex": "{駅|えき}に{近|ちか}いので、べんりです。",
+      "exDe": "Weil es nah am Bahnhof ist, ist es praktisch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なくてもいい",
+      "j": 5,
+      "de": "ない-Form ohne い + くてもいい: „man muss nicht …“.",
+      "ex": "あしたは{来|こ}なくてもいいです。",
+      "exDe": "Morgen brauchen Sie nicht zu kommen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことができる",
+      "j": 4,
+      "de": "Verb (Grundform) + ことができる: etwas tun können.",
+      "ex": "ここで{本|ほん}をかりることができます。",
+      "exDe": "Hier kann man Bücher ausleihen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "クラスはいつありますか。",
+      "qDe": "Wann findet der Kurs statt?",
+      "options": ["まいしゅうの{土曜日|どようび}", "一か月に一かい", "まい日の午前", "一年に一かい"],
+      "answer": 1,
+      "explain": "Satz 2: 毎月、二ばんめの土曜日 – einmal im Monat.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Nicht jede Woche: nur am zweiten Samstag des Monats.",
+          "ja": "{毎週|まいしゅう}ではありません。二ばんめの{土曜日|どようび}です。",
+          "stellen": [[1, "二ばんめの土曜日"]]
+        },
+        {
+          "de": "毎月、二ばんめの土曜日 heißt: einmal im Monat.",
+          "ja": "一か月に{一回|いっかい}、{土曜日|どようび}にあります。",
+          "stellen": [[1, "毎月、二ばんめの土曜日"]]
+        },
+        {
+          "de": "Vormittags stimmt, aber nicht jeden Tag.",
+          "ja": "毎日ではありません。",
+          "stellen": [[1, "毎月"], [2, "午前十時から"]]
+        },
+        {
+          "de": "Einmal im Jahr wäre viel seltener; der Kurs ist monatlich.",
+          "ja": "一年ではなくて、毎月です。",
+          "stellen": [[1, "毎月"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このクラスに行けるのは、どんな人ですか。",
+      "qDe": "Wer darf in diesen Kurs kommen?",
+      "options": ["子どもだけ", "日本人の大人だけ", "おりがみがじょうずな人だけ", "行きたい人はだれでも"],
+      "answer": 3,
+      "explain": "Satz 4 und 5: Anfänger, Kinder, Erwachsene und Menschen aus dem Ausland – alle.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Nicht nur Kinder: Erwachsene werden ausdrücklich eingeladen.",
+          "ja": "大人も行くことができます。",
+          "stellen": [[4, "子どもも大人も"]]
+        },
+        {
+          "de": "Auch Menschen aus dem Ausland sind eingeladen.",
+          "ja": "外国の人も行くことができます。",
+          "stellen": [[4, "外国の人も"]]
+        },
+        {
+          "de": "Das Gegenteil: Auch wer zum ersten Mal faltet, ist willkommen.",
+          "ja": "はじめての人もだいじょうぶです。",
+          "stellen": [[3, "はじめての人もだいじょうぶ"]]
+        },
+        {
+          "de": "子どもも大人も外国の人も – gemeint ist: wer Lust hat, kann kommen.",
+          "ja": "だれでも行くことができます。",
+          "stellen": [[4, "子どもも大人も外国の人も、どうぞ来てください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "クラスに行くとき、いるものはどれですか。",
+      "qDe": "Was braucht man, wenn man zum Kurs geht?",
+      "options": ["おかね", "おりがみのかみ", "先生へのプレゼント", "じぶんの本"],
+      "answer": 0,
+      "explain": "Satz 6 und 7: Papier ist da, aber der Kurs kostet 100 Yen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Jede Person zahlt 100 Yen – Geld muss man also dabeihaben.",
+          "ja": "一人百円なので、おかねがいります。",
+          "stellen": [[6, "おかねは一人百円です"]]
+        },
+        {
+          "de": "Papier gibt es im Zentrum; man muss keines mitbringen.",
+          "ja": "かみはもって来なくてもいいです。",
+          "stellen": [[5, "もって来なくてもいいです"]]
+        },
+        {
+          "de": "Von Geschenken steht nichts im Aushang.",
+          "ja": "プレゼントのことは書いてありません。",
+          "stellen": [[6, "おかねは"]]
+        },
+        {
+          "de": "Ein Buch wird nicht verlangt.",
+          "ja": "本は出てきません。",
+          "stellen": [[5, "かみはセンターにあります"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「外国」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 外国?",
+      "options": ["そとくに", "がいごく", "がいこく", "かいこく"],
+      "answer": 2,
+      "explain": "外国 liest man がいこく (Ausland).",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "そと und くに sind die Lesungen der einzelnen Zeichen; zusammen heißt es がいこく.",
+          "ja": "二つの漢字をいっしょに「がいこく」と読みます。",
+          "stellen": [[4, "外国"]]
+        },
+        {
+          "de": "国 bleibt hier stimmlos: こく.",
+          "ja": "「ごく」ではなくて「こく」です。",
+          "stellen": [[4, "外国"]]
+        },
+        {
+          "de": "外 = がい, 国 = こく: がいこく.",
+          "ja": "「外国」は「がいこく」と読みます。",
+          "stellen": [[4, "外国"]]
+        },
+        {
+          "de": "Der Anfang ist stimmhaft: が, nicht か.",
+          "ja": "はじめは「か」ではなくて「が」です。",
+          "stellen": [[4, "外国"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

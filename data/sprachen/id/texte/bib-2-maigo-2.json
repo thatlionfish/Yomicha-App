@@ -1,0 +1,119 @@
+{
+ "titel": "Anak laki-laki di taman",
+ "woerter": {
+  "Park": "taman",
+  "an": "untuk",
+  "treffen": "bertemu",
+  "Junge": "anak laki-laki",
+  "Sonntag": "hari Minggu",
+  "(Objekt)": "(objek)",
+  "zu Fuß gehen": "berjalan kaki",
+  "klein": "kecil",
+  "(Subjekt)": "(subjek)",
+  "nicht haben": "tidak punya",
+  "Name": "nama",
+  "fragen": "bertanya",
+  "Ken (Name)": "Ken (nama)",
+  "Stimme": "suara",
+  "sagen": "berkata",
+  "Mutter": "ibu",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "werden": "menjadi",
+  "(leider) geschehen": "terlanjur",
+  "wie es heißt; wirkend": "katanya; tampak",
+  "ist": "adalah",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "Hand": "tangan",
+  "halten (Hand)": "menggandeng",
+  "(Zugehörigkeit)": "(dari)",
+  "Eingang": "pintu masuk",
+  "zuständige Person": "petugas",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "Ort": "tempat",
+  "gehen": "pergi",
+  "sofort": "segera",
+  "Durchsage": "pengumuman",
+  "machen": "membuat",
+  "(für uns) tun": "melakukan (untuk kami)",
+  "fünf Minuten": "lima menit",
+  "ungefähr": "sekitar",
+  "rennen": "berlari",
+  "kommen": "datang",
+  "froh": "senang",
+  "lachen": "tersenyum",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "いなくなる = verschwinden": "いなくなる = menghilang",
+  "endlich": "akhirnya",
+  "strahlend, lächelnd": "tersenyum-senyum",
+  "sein (Gefühl)": "merasa",
+  "tun, machen": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa anak itu menangis?",
+   "erklaerung": "Kalimat 3: ibunya hilang.",
+   "gruende": [
+    "Tidak ada sakit.",
+    "Tidak ada pertengkaran.",
+    "Karena ibunya tidak ada.",
+    "Lapar tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mereka pergi ke mana?",
+   "erklaerung": "Kalimat 4: ke kantor di pintu masuk.",
+   "gruende": [
+    "Kalimat 4.",
+    "Tidak ke rumahnya.",
+    "Petugas stasiun tidak disebut.",
+    "Stasiun tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana ibu menemukannya?",
+   "erklaerung": "Kalimat 5 dan 6: berkat pengumuman.",
+   "gruende": [
+    "Tidak ada telepon.",
+    "Mereka ke kantor.",
+    "Peta tidak disebut.",
+    "Ia datang setelah pengumuman."
+   ]
+  },
+  {
+   "frage": "Apa arti うれしそうにわらいました?",
+   "erklaerung": "そうに = tampak.",
+   "gruende": [
+    "Tidak menangis.",
+    "Tertawa tampak gembira.",
+    "Bukan pura-pura.",
+    "Ia tertawa."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "〜ていると: saat sedang …",
+   "beispiel": "Saat berjalan, hujan turun."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + しまう: sayangnya terjadi.",
+   "beispiel": "Kunci saya hilang."
+  },
+  "g3": {
+   "bedeutung": "Akar sifat + そうに: tampak …",
+   "beispiel": "Ia makan dengan lahap."
+  }
+ },
+ "saetze": {
+  "0": "Hari Minggu saat berjalan di taman, ada anak laki-laki kecil yang menangis.",
+  "1": "Saat saya tanya namanya, dia menjawab pelan, “Ken.”",
+  "2": "Katanya ibunya menghilang.",
+  "3": "Saya menggandeng Ken dan pergi ke petugas di pintu masuk taman.",
+  "4": "Petugas segera mengumumkannya lewat pengeras suara.",
+  "5": "Sekitar lima menit kemudian, ibunya datang berlari.",
+  "6": "Akhirnya Ken tersenyum-senyum dan tertawa gembira."
+ }
+}

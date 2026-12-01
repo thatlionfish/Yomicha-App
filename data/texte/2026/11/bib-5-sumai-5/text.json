@@ -1,0 +1,377 @@
+{
+  "id": "bib-5-sumai-5",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 5,
+  "titleDe": "Aushang: Wohnberatung für ausländische Studierende",
+  "title": [
+    {"t": "留学生向け", "r": "りゅうがくせいむけ", "ruby": [["留学生向", "りゅうがくせいむ"], ["け", ""]], "g": "für ausländische Studierende"},
+    {"t": "住まい", "r": "すまい", "ruby": [["住", "す"], ["まい", ""]], "b": "住まう", "g": "Wohnung", "j": 2},
+    {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+    {"t": "会", "r": "かい", "g": "Treffen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探す", "r": "さがす", "ruby": [["探", "さが"], ["す", ""]], "g": "suchen", "j": 4},
+        {"t": "留学生", "r": "りゅうがくせい", "g": "ausländische Studierende", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "向けて", "r": "むけて", "ruby": [["向", "む"], ["けて", ""]], "b": "向ける", "g": "richten auf", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りる", "r": "かりる", "ruby": [["借", "か"], ["りる", ""]], "g": "ausleihen", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "家賃", "r": "やちん", "g": "Miete", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとまった", "b": "まとまる", "g": "(まとまった = größer, zusammenhängend)", "j": 3},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wer in Japan ein Zimmer mietet, muss neben der Miete mitunter anfangs eine größere Summe aufbringen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りる", "r": "かりる", "ruby": [["借", "か"], ["りる", ""]], "g": "ausleihen", "j": 5},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "保証人", "r": "ほしょうにん", "g": "Bürge"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求められる", "r": "もとめられる", "ruby": [["求", "もと"], ["められる", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Außerdem wird beim Abschluss eines Mietvertrags nicht selten ein Bürge verlangt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "不動産会社", "r": "ふどうさんがいしゃ", "g": "Immobilienfirma"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りた", "r": "かりた", "ruby": [["借", "か"], ["りた", ""]], "b": "借りる", "g": "ausleihen", "j": 5},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お答え", "r": "おこたえ", "ruby": [["お", ""], ["答", "こた"], ["え", ""]], "g": "antworten (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am Tag selbst beantworten Mitarbeiter einer Immobilienfirma und Studierende, die bereits gemietet haben, Ihre Fragen."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "六日", "r": "むいか", "g": "der 6.", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "四時", "r": "よじ", "g": "vier Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "会館", "r": "かいかん", "g": "Gemeindehaus", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "交流室", "r": "こうりゅうしつ", "g": "Begegnungsraum"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Termin ist der 6. Februar von ein bis vier Uhr nachmittags, Ort der Begegnungsraum im Erdgeschoss des Studentenhauses."
+    },
+    {
+      "tokens": [
+        {"t": "英語", "r": "えいご", "g": "Englisch", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "中国語", "r": "ちゅうごくご", "g": "Chinesisch"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "課", "r": "か", "g": "Abteilung", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer eine Beratung auf Englisch oder Chinesisch wünscht, meldet sich bitte eine Woche vorher beim Studierendenbüro."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "パスポート", "g": "Reisepass", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "家賃", "r": "やちん", "g": "Miete", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "金額", "r": "きんがく", "g": "Geldbetrag", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "スムーズに", "b": "スムーズ", "g": "reibungslos"},
+        {"t": "進みます", "r": "すすみます", "ruby": [["進", "すす"], ["みます", ""]], "b": "進む", "g": "vorangehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bringen Sie Ihren Pass und eine Notiz zu Ihrem Mietbudget mit, dann verläuft die Beratung reibungslos."
+    },
+    {
+      "tokens": [
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "混雑", "r": "こんざつ", "g": "Andrang", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "順番", "r": "じゅんばん", "g": "Reihenfolge", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Eine Anmeldung ist nicht nötig, bei Andrang kann es jedoch zu Wartezeiten kommen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に向けて",
+      "j": 2,
+      "de": "„an …  gerichtet“.",
+      "ex": "{子|こ}どもに{向|む}けて{書|か}かれた{本|ほん}です。",
+      "exDe": "Ein für Kinder geschriebenes Buch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜際には",
+      "j": 2,
+      "de": "förmlich: „wenn, bei der Gelegenheit“.",
+      "ex": "{外出|がいしゅつ}の{際|さい}には、かぎをお{持|も}ちください。",
+      "exDe": "Bitte nehmen Sie beim Ausgehen den Schlüssel mit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "日本で部屋を借りるときに起こりうることは、どれか。",
+      "qDe": "Was kann beim Mieten passieren?",
+      "options": ["毎月の部屋代とは別に、支払いが必要になる。", "学校が、必要な費用をすべて代わりにはらう。", "{保証人|ほしょうにん}はいらないと、法律で決められている。", "留学生は、町の部屋を借りることが禁止される。"],
+      "answer": 0,
+      "explain": "Sätze 2 und 3: Zusatzkosten und Bürge.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das umschreibt Zusatzgebühren neben der Miete.",
+          "ja": "{家賃|やちん}のほかにもお金が必要なことがあります。",
+          "stellen": [[1, "家賃のほかに"]]
+        },
+        {
+          "de": "Eine Kostenübernahme wird nicht erwähnt.",
+          "ja": "学校がはらう話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Oft wird gerade ein Bürge verlangt.",
+          "ja": "{保証人|ほしょうにん}が必要な場合があります。",
+          "stellen": [[2, "保証人を求められる"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "借りることはできます。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "日本語以外で相談したい人は、どうすればよいか。",
+      "qDe": "Was tun, wenn man in einer anderen Sprache beraten werden will?",
+      "options": ["当日、会場で{自分|じぶん}で言葉の{分|わ}かる人を探す。", "不動産の会社に、直接電話をかけて頼んでおく。", "{開催|かいさい}の一週間以上前に、担当の窓口へ申し出る。", "部屋を予約してから、相談の料金をはらう。"],
+      "answer": 2,
+      "explain": "Satz 6: eine Woche vorher im Studierendenbüro melden.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Selbst suchen muss man nicht.",
+          "ja": "前もって知らせます。",
+          "stellen": [[5, "知らせてください"]]
+        },
+        {
+          "de": "Zuständig ist die Uni, nicht die Firma.",
+          "ja": "連絡先は学生課です。",
+          "stellen": [[5, "学生課"]]
+        },
+        {
+          "de": "Das umschreibt „eine Woche vorher dem Studierendenbüro Bescheid geben“.",
+          "ja": "一週間前までに学生課に知らせます。",
+          "stellen": [[5, "一週間前までに学生課へ"]]
+        },
+        {
+          "de": "Gebühren werden nicht erwähnt.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "相談会に持って行くとよいものは、どれか。",
+      "qDe": "Was sollte man mitbringen?",
+      "options": ["今住んでいる部屋の写真と、大学の成績の表。", "{身分|みぶん}を示すものと、出せる{家賃|やちん}を書いた紙。", "{保証人|ほしょうにん}の顔写真と、その人が使う{印鑑|いんかん}。", "引っ越しに使う車を予約したことを示す書類。"],
+      "answer": 1,
+      "explain": "Satz 7: Pass und Notiz zum Mietbudget.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Fotos und Noten werden nicht verlangt.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Pass und Notiz zum Budget.",
+          "ja": "パスポートと予算のメモです。",
+          "stellen": [[6, "パスポートと、家賃に使える金額が分かるメモ"]]
+        },
+        {
+          "de": "Unterlagen eines Bürgen werden nicht verlangt.",
+          "ja": "{印鑑|いんかん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Umzug ist noch kein Thema.",
+          "ja": "車の予約は必要ありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Aushang?",
+      "options": ["相談会は、朝から夜まで一日中開かれている。", "部屋を借りた学生は来ず、会社の担当者だけが質問に答える。", "参加するには、前もって必ず予約しなければならない。", "申し込まなくても参加できるが、待たされることもある。"],
+      "answer": 3,
+      "explain": "Satz 8: keine Reservierung, eventuell Wartezeit.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es geht nur von ein bis vier Uhr.",
+          "ja": "時間は午後だけです。",
+          "stellen": [[4, "午後一時から四時まで"]]
+        },
+        {
+          "de": "Studierende mit Mieterfahrung antworten mit.",
+          "ja": "学生も答えます。",
+          "stellen": [[3, "学生が、質問に"]]
+        },
+        {
+          "de": "Eine Reservierung ist ausdrücklich unnötig.",
+          "ja": "予約は不要です。",
+          "stellen": [[7, "予約は必要ありません"]]
+        },
+        {
+          "de": "Das umschreibt: ohne Anmeldung, bei Andrang Wartezeit.",
+          "ja": "予約はいりませんが、待つこともあります。",
+          "stellen": [[7, "予約は必要ありません"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

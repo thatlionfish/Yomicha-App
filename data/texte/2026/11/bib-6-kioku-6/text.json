@@ -1,0 +1,469 @@
+{
+  "id": "bib-6-kioku-6",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 6,
+  "titleDe": "Das Gedächtnis der Maschine überlassen",
+  "title": [
+    {"t": "記憶", "r": "きおく", "g": "Gedächtnis", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "任せる", "r": "まかせる", "ruby": [["任", "まか"], ["せる", ""]], "g": "überlassen", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "知りたい", "r": "しりたい", "ruby": [["知", "し"], ["りたい", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "指", "r": "ゆび", "g": "Finger", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "触れる", "r": "ふれる", "ruby": [["触", "ふ"], ["れる", ""]], "g": "berühren", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "たちまち", "g": "im Nu", "j": 2},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "現れる", "r": "あらわれる", "ruby": [["現", "あらわ"], ["れる", ""]], "g": "erscheinen", "j": 3},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wir leben in einer Zeit, in der auf einen Fingertipp aufs Smartphone sofort die Antwort erscheint, wenn man etwas wissen will."
+    },
+    {
+      "tokens": [
+        {"t": "電話番号", "r": "でんわばんごう", "g": "Telefonnummer"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "通い", "r": "かよい", "ruby": [["通", "かよ"], ["い", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "慣れた", "r": "なれた", "ruby": [["慣", "な"], ["れた", ""]], "b": "慣れる", "g": "gewohnt sein", "j": 4},
+        {"t": "道順", "r": "みちじゅん", "g": "Wegstrecke", "j": 2},
+        {"t": "さえ", "g": "sogar"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "覚えていない", "r": "おぼえていない", "ruby": [["覚", "おぼ"], ["えていない", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "珍しくないだろう", "r": "めずらしくないだろう", "ruby": [["珍", "めずら"], ["しくないだろう", ""]], "b": "珍しい", "g": "selten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Nicht selten merkt sich wohl jemand weder Telefonnummern noch selbst vertraute Wege."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "人間", "r": "にんげん", "g": "Mensch", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "能力", "r": "のうりょく", "g": "Fähigkeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "低下", "r": "ていか", "g": "Abnahme", "j": 2},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "残念がる", "r": "ざんねんがる", "ruby": [["残念", "ざんねん"], ["がる", ""]], "g": "bedauern"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Manche bedauern diese Lage als Verfall menschlicher Fähigkeiten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "記憶", "r": "きおく", "g": "Gedächtnis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "任せる", "r": "まかせる", "ruby": [["任", "まか"], ["せる", ""]], "g": "überlassen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "自体", "r": "じたい", "g": "an sich", "j": 3, "gr": "g1"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "始まった", "r": "はじまった", "ruby": [["始", "はじ"], ["まった", ""]], "b": "始まる", "g": "beginnen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch Werkzeugen das Gedächtnis zu überlassen ist an sich nichts Neues."
+    },
+    {
+      "tokens": [
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "忘れて", "r": "わすれて", "ruby": [["忘", "わす"], ["れて", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書き", "r": "かき", "ruby": [["書", "か"], ["き", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "、"},
+        {"t": "細かい", "r": "こまかい", "ruby": [["細", "こま"], ["かい", ""]], "g": "genau, klein", "j": 4},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "確かめていた", "r": "たしかめていた", "ruby": [["確", "たし"], ["かめていた", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch früher schrieb man Dinge, die man nicht vergessen durfte, ins Heft und prüfte genaue Zahlen dort nach."
+    },
+    {
+      "tokens": [
+        {"t": "覚える", "r": "おぼえる", "ruby": [["覚", "おぼ"], ["える", ""]], "g": "sich merken", "j": 5},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "省けた", "r": "はぶけた", "ruby": [["省", "はぶ"], ["けた", ""]], "b": "省ける", "g": "sich sparen können", "gr": "g2"},
+        {"t": "分", "r": "ぶん", "g": "(省けた分 = in dem Maße)", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "なら", "b": "だ", "g": "wenn"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "むしろ", "g": "vielmehr", "j": 3},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn man dank der gesparten Merkarbeit den Kopf zum Denken nutzen kann, ist das vielleicht sogar gut."
+    },
+    {
+      "tokens": [
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "任せ", "r": "まかせ", "ruby": [["任", "まか"], ["せ", ""]], "b": "任せる", "g": "überlassen", "j": 3},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Problem liegt darin, unbewusst zu entscheiden, was man der Maschine überlässt und was man in sich behält."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どこか", "g": "irgendwohin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "保存", "r": "ほぞん", "g": "Aufbewahrung", "j": 3},
+        {"t": "されていれば", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "役", "r": "やく", "g": "役に立つ = nützlich sein", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立つ", "r": "たつ", "ruby": [["立", "た"], ["つ", ""]], "g": "stehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wissen nützt nicht schon dadurch, dass es irgendwo gespeichert ist."
+    },
+    {
+      "tokens": [
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "知識どうし", "r": "ちしきどうし", "ruby": [["知識", "ちしき"], ["どうし", ""]], "g": "Wissen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "思いがけず", "r": "おもいがけず", "ruby": [["思", "おも"], ["いがけず", ""]], "b": "思いがける", "g": "unerwartet"},
+        {"t": "結び付く", "r": "むすびつく", "ruby": [["結", "むす"], ["び", ""], ["付", "つ"], ["く", ""]], "g": "sich verbinden", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によって = durch)", "j": 5},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "生まれる", "r": "うまれる", "ruby": [["生", "う"], ["まれる", ""]], "g": "entstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Neue Gedanken entstehen, wenn sich Wissensstücke im Kopf unerwartet verbinden."
+    },
+    {
+      "tokens": [
+        {"t": "調べれば", "r": "しらべれば", "ruby": [["調", "しら"], ["べれば", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "身", "r": "み", "g": "(身に付く = sich aneignen)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "付いている", "r": "ついている", "ruby": [["付", "つ"], ["いている", ""]], "b": "付く", "g": "dranhängen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Zwischen dem, was man nachschlagen kann, und dem, was man sich zu eigen gemacht hat, liegt ein großer Unterschied."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使いこなす", "r": "つかいこなす", "ruby": [["使", "つか"], ["いこなす", ""]], "g": "gekonnt nutzen"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "土台", "r": "どだい", "g": "Grundlage", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "おきたい", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Gerade um praktische Werkzeuge zu beherrschen, möchte man grundlegendes Wissen in sich tragen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜自体",
+      "j": 2,
+      "de": "„… an sich“.",
+      "ex": "{旅行|りょこう}{自体|じたい}は{楽|たの}しかった。",
+      "exDe": "Die Reise an sich war schön."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜た分",
+      "j": 2,
+      "de": "„in dem Maße, wie …“, „dafür, dass …“.",
+      "ex": "{早|はや}く{起|お}きた{分|ぶん}、ゆっくり{朝食|ちょうしょく}をとれた。",
+      "exDe": "Weil ich früher aufstand, hatte ich entsprechend Zeit fürs Frühstück."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことにある",
+      "j": 2,
+      "de": "„(das Problem) liegt darin, dass …“.",
+      "ex": "この{計画|けいかく}の{目的|もくてき}は、{交流|こうりゅう}を{増|ふ}やすことにある。",
+      "exDe": "Der Zweck des Plans liegt darin, den Austausch zu fördern."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「こうした状況」とは、どのような状況か。",
+      "qDe": "Was ist mit „dieser Lage“ gemeint?",
+      "options": ["知りたいことがあっても、答えがなかなか見つからない状況。", "{身近|みじか}な情報ですら、頭に入れずに済ませている状況。", "古い道具が使われなくなり、紙の記録が減っている状況。", "友人と直接顔を合わせる機会が、少なくなった状況。"],
+      "answer": 1,
+      "explain": "Satz 2: Viele merken sich nicht einmal Alltägliches selbst.",
+      "evidence": [0, 1, 2],
+      "why": [
+        {
+          "de": "Laut Satz 1 erscheinen Antworten sofort.",
+          "ja": "答えはすぐに出てきます。",
+          "stellen": [[0, "たちまち答えが現れる"]]
+        },
+        {
+          "de": "Das fasst Satz 2 zusammen: Nummern und Wege merkt man sich nicht.",
+          "ja": "よく使う情報も覚えていないということです。",
+          "stellen": [[1, "自分では覚えていない"]]
+        },
+        {
+          "de": "Vom Verschwinden von Papier ist nicht die Rede.",
+          "ja": "紙が減った話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Treffen mit Freunden steht nichts da.",
+          "ja": "会う機会の話はありません。",
+          "stellen": [[1, "電話番号はもちろん"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "それはむしろよいことかもしれない、とあるが、どのような場合か。",
+      "qDe": "In welchem Fall wäre das laut Verfasser sogar zu begrüßen?",
+      "options": ["機械が、すべての判断を代わりにしてくれる場合。", "昔の人よりも、多くの数字を暗記できる場合。", "暗記の苦労が減った{分|ぶん}を、思考に回せる場合。", "紙に書き残す習慣が、完全になくなる場合。"],
+      "answer": 2,
+      "explain": "Satz 6: wenn die gesparte Mühe dem Denken zugutekommt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das Denken soll gerade beim Menschen bleiben.",
+          "ja": "考えるのは人間です。",
+          "stellen": [[5, "考えることに頭を使える"]]
+        },
+        {
+          "de": "Mehr Zahlen zu lernen ist nicht das Ziel.",
+          "ja": "数字をたくさん覚える話ではありません。",
+          "stellen": [[4, "細かい数字は"]]
+        },
+        {
+          "de": "Das umschreibt: gesparte Merkarbeit, dafür Kopf zum Denken.",
+          "ja": "覚える代わりに考えることができる場合です。",
+          "stellen": [[5, "考えることに頭を使える"]]
+        },
+        {
+          "de": "Das Aufschreiben wird als altes, normales Hilfsmittel genannt.",
+          "ja": "紙の習慣をなくす話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は、何が問題だと述べているか。",
+      "qDe": "Was hält der Verfasser für das Problem?",
+      "options": ["何を覚えるかを深く考えず、道具任せにしてしまうこと。", "道具に{記憶|きおく}の一部を任せるという、{行為|こうい}そのもの。", "電話番号を覚えられない人が、急に増えたこと。", "機械が示す答えに、誤りが多く含まれていること。"],
+      "answer": 0,
+      "explain": "Satz 7: unbewusst zu entscheiden, was man auslagert.",
+      "evidence": [3, 6],
+      "why": [
+        {
+          "de": "Das umschreibt: ohne Bewusstsein entscheiden, was bei der Maschine bleibt.",
+          "ja": "考えないで決めてしまうことが問題です。",
+          "stellen": [[6, "意識しないまま決めてしまう"]]
+        },
+        {
+          "de": "Satz 4: Das an sich ist nichts Neues und nicht das Problem.",
+          "ja": "任せること自体は問題ではありません。",
+          "stellen": [[3, "任せること自体は"]]
+        },
+        {
+          "de": "Das ist nur das Beispiel am Anfang.",
+          "ja": "それは例として出されただけです。",
+          "stellen": [[1, "電話番号はもちろん"]]
+        },
+        {
+          "de": "Fehlerhafte Antworten werden nicht erwähnt.",
+          "ja": "答えの間違いは書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["調べれば{分|わ}かることは、すべて機械に任せればよい。", "{記憶|きおく}の力を{保|たも}つためには、道具の使用を{控|ひか}えるべきだ。", "知識はどこに置いてあっても、同じように役に立つものだ。", "発想の支えとなる{事柄|ことがら}は、{自分|じぶん}の内に備えておくべきだ。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 11: Grundwissen im eigenen Kopf behalten.",
+      "evidence": [8, 10],
+      "why": [
+        {
+          "de": "Satz 10 betont den Unterschied zwischen Nachschlagen und Können.",
+          "ja": "調べられることと{身|み}に付くことは違います。",
+          "stellen": [[9, "大きな違いがある"]]
+        },
+        {
+          "de": "Werkzeuge sollen laut Satz 11 gut genutzt werden.",
+          "ja": "道具をやめるようには言っていません。",
+          "stellen": [[10, "便利な道具を使いこなす"]]
+        },
+        {
+          "de": "Satz 8 verneint das.",
+          "ja": "{保存|ほぞん}するだけでは役に立ちません。",
+          "stellen": [[7, "役に立つというものではない"]]
+        },
+        {
+          "de": "Das verbindet Satz 9 (neue Ideen aus Wissen) mit Satz 11.",
+          "ja": "考えのもとになる知識は{自分|じぶん}の中に必要です。",
+          "stellen": [[8, "新しい考えは生まれる"], [10, "土台となる知識は自分の中に"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

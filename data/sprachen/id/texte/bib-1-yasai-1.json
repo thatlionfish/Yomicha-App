@@ -1,0 +1,98 @@
+{
+ "titel": "Swalayan hari Selasa",
+ "woerter": {
+  "Dienstag": "hari Selasa",
+  "(Zugehörigkeit)": "(dari)",
+  "Supermarkt": "pasar swalayan",
+  "immer": "selalu",
+  "(Thema)": "(topik)",
+  "(Subjekt)": "(subjek)",
+  "billig": "murah",
+  "ist": "adalah",
+  "Ei": "telur",
+  "zehn (Stück)": "sepuluh butir",
+  "150 Yen": "150 yen",
+  "Gemüse": "sayur",
+  "auch": "juga",
+  "ich": "aku",
+  "groß": "besar",
+  "Tasche": "tas",
+  "(Objekt)": "(objek)",
+  "halten, tragen": "membawa, memegang",
+  "gehen": "pergi",
+  "heute": "hari ini",
+  "Tomate": "tomat",
+  "Banane": "pisang",
+  "kaufen": "membeli",
+  "Abend": "malam",
+  "Curry": "kari",
+  "machen": "membuat",
+  "(meine) Mutter": "ibu(ku)",
+  "Foto": "foto",
+  "schicken": "mengirim",
+  "morgen": "besok",
+  "viel": "banyak",
+  "essen": "makan",
+  "(Preis) für": "seharga",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan swalayannya murah?",
+   "erklaerung": "Kalimat 1: hari Selasa.",
+   "gruende": [
+    "Bukan hari Senin.",
+    "Kalimat 1: hari Selasa murah.",
+    "Bukan hari Minggu.",
+    "Bukan setiap hari."
+   ]
+  },
+  {
+   "frage": "Berapa harga sepuluh telur?",
+   "erklaerung": "Kalimat 2: 150 yen.",
+   "gruende": [
+    "Bukan 100.",
+    "Bukan 350.",
+    "Kalimat 2: 150 yen.",
+    "Bukan 1000."
+   ]
+  },
+  {
+   "frage": "Makan malam hari ini apa?",
+   "erklaerung": "Kalimat 6: kari.",
+   "gruende": [
+    "Kalimat 6: kari.",
+    "Pisang hanya dibeli.",
+    "Sup tidak disebut.",
+    "Telur dadar tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa lawan kata やすい?",
+   "erklaerung": "やすい (murah) ↔ 高い (mahal).",
+   "gruende": [
+    "ひろい artinya luas.",
+    "新しい artinya baru.",
+    "近い artinya dekat.",
+    "高い artinya mahal."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Jumlah + で + harga: … seharga …",
+   "beispiel": "Tiga buah 100 yen."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + にします: memilih …",
+   "beispiel": "Saya pilih kopi."
+  }
+ },
+ "saetze": {
+  "0": "Supermarket langganan saya murah setiap Selasa.",
+  "1": "Sepuluh butir telur 150 yen.",
+  "4": "Hari ini saya membeli tomat dan pisang.",
+  "5": "Malam ini saya akan memasak kari."
+ }
+}

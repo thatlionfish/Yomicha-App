@@ -1,0 +1,359 @@
+{
+  "id": "bib-3-camera-3",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Opas Kamera",
+  "title": [
+    {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+    {"t": "の"},
+    {"t": "カメラ", "g": "Kamera", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "物置", "r": "ものおき", "g": "Abstellraum", "j": 2},
+        {"t": "を"},
+        {"t": "そうじ", "g": "Putzen", "j": 5},
+        {"t": "していたら", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "が"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Beim Putzen des Schuppens kam eine alte Kamera zum Vorschein."
+    },
+    {
+      "tokens": [
+        {"t": "十年", "r": "じゅうねん", "g": "zehn Jahre"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "亡くなった", "r": "なくなった", "ruby": [["亡", "な"], ["くなった", ""]], "b": "亡くなる", "g": "sterben (schonend)", "j": 4},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "が"},
+        {"t": "使っていた", "r": "つかっていた", "ruby": [["使", "つか"], ["っていた", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "フィルム", "g": "Film", "j": 5},
+        {"t": "が"},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5, "gr": "g1"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "なっていた", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es war noch ein Film darin."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が"},
+        {"t": "写っている", "r": "うつっている", "ruby": [["写", "うつ"], ["っている", ""]], "b": "写る", "g": "auf dem Foto sein", "j": 3},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の"},
+        {"t": "写真屋", "r": "しゃしんや", "g": "Fotogeschäft"},
+        {"t": "に"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "いった", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich war neugierig, was darauf war, und brachte ihn zum Fotoladen am Bahnhof."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一週間後", "r": "いっしゅうかんご", "g": "eine Woche später"},
+        {"t": "に"},
+        {"t": "受け取った", "r": "うけとった", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["った", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "が"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "変わっていた", "r": "かわっていた", "ruby": [["変", "か"], ["わっていた", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+        {"t": "で"},
+        {"t": "笑う", "r": "わらう", "ruby": [["笑", "わら"], ["う", ""]], "g": "lachen", "j": 4},
+        {"t": "若い", "r": "わかい", "ruby": [["若", "わか"], ["い", ""]], "g": "jung", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "いた", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Darauf waren meine junge Mutter, die im Garten lachte, und ich als kleines Kind vor einem Kuchen."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "は"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5, "gr": "g2"},
+        {"t": "とたん", "g": "in dem Moment", "j": 3, "gr": "g2"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も"},
+        {"t": "言わなく", "r": "いわなく", "ruby": [["言", "い"], ["わなく", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "お父さん", "r": "おとうさん", "ruby": [["お", ""], ["父", "とう"], ["さん", ""]], "g": "Vater", "j": 5},
+        {"t": "は"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "は"},
+        {"t": "写らないで", "r": "うつらないで", "ruby": [["写", "うつ"], ["らないで", ""]], "b": "写る", "g": "auf dem Foto sein", "j": 3},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5, "gr": "g3"},
+        {"t": "の", "gr": "g3"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5, "gr": "g3"},
+        {"t": "ばかり", "gr": "g3"},
+        {"t": "とっていた", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "の"},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dann sagte sie: „Dein Großvater war selbst nie im Bild; er hat immer nur Fotos von der Familie gemacht.“"
+    },
+    {
+      "tokens": [
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "は"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)"},
+        {"t": "も"},
+        {"t": "写っていない", "r": "うつっていない", "ruby": [["写", "うつ"], ["っていない", ""]], "b": "写る", "g": "auf dem Foto sein", "j": 3},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "の"},
+        {"t": "目", "r": "め", "g": "Auge", "j": 5},
+        {"t": "を"},
+        {"t": "通して", "r": "とおして", "ruby": [["通", "とお"], ["して", ""]], "b": "通す", "g": "durch … hindurch", "j": 3},
+        {"t": "、"},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "を"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Mein Großvater ist auf keinem einzigen Bild zu sehen, aber mir war, als sähe ich die Familie von damals durch seine Augen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たままになる",
+      "j": 3,
+      "de": "た-Form + まま: ein Zustand bleibt unverändert.",
+      "ex": "{窓|まど}が{開|あ}いたままになっている。",
+      "exDe": "Das Fenster steht immer noch offen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たとたん",
+      "j": 3,
+      "de": "た-Form + とたん: in dem Moment, als …",
+      "ex": "{立|た}ったとたん、めまいがした。",
+      "exDe": "Kaum war ich aufgestanden, wurde mir schwindlig."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ばかり",
+      "j": 4,
+      "de": "Nomen + ばかり: nur, immer nur …",
+      "ex": "{弟|おとうと}はゲームばかりしている。",
+      "exDe": "Mein Bruder spielt immer nur."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が写真屋へ行ったのは、なぜか。",
+      "qDe": "Warum ging „ich“ ins Fotogeschäft?",
+      "options": ["フィルムに何がのこっているか知りたかったから", "カメラがこわれていて、直したかったから", "母に新しいカメラを買いたかったから", "祖父の写真を大きくしたかったから"],
+      "answer": 0,
+      "explain": "Satz 4: Neugier, was auf dem Film ist.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Umschreibt 何が写っているのか気になって.",
+          "ja": "何が写っているか知りたかったからです。",
+          "stellen": [[3, "何が写っているのか気になって"]]
+        },
+        {
+          "de": "Von einem Defekt steht nichts da.",
+          "ja": "こわれたとは書いてありません。",
+          "stellen": [[0, "古いカメラ"]]
+        },
+        {
+          "de": "Gekauft wird keine Kamera.",
+          "ja": "買い物の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Was auf dem Film ist, wusste „ich“ noch gar nicht.",
+          "ja": "写真はまだ見ていませんでした。",
+          "stellen": [[3, "何が写っているのか"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "受け取った写真には、何が写っていたか。",
+      "qDe": "Was war auf den Fotos zu sehen?",
+      "options": ["祖父が一人で立っているすがた", "古い写真屋の建物", "わかかったお母さんと、子どものころの「わたし」", "祖父といっしょに働いていた人たち"],
+      "answer": 2,
+      "explain": "Satz 6: die junge Mutter und das kleine „ich“.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Der Großvater ist auf keinem Foto.",
+          "ja": "祖父は写っていません。",
+          "stellen": [[8, "祖父は一枚も写っていない"]]
+        },
+        {
+          "de": "Das Geschäft hat nur entwickelt.",
+          "ja": "写真屋は写っていません。",
+          "stellen": [[3, "駅前の写真屋"]]
+        },
+        {
+          "de": "Umschreibt 若いころの母と小さな私.",
+          "ja": "若い母と小さい私です。",
+          "stellen": [[5, "若いころの母と、ケーキを前にした小さな私"]]
+        },
+        {
+          "de": "Kolleginnen oder Kollegen kommen nicht vor.",
+          "ja": "仕事の人は出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母の言葉から、祖父についてどんなことが{分|わ}かるか。",
+      "qDe": "Was erfährt man aus den Worten der Mutter über den Großvater?",
+      "options": ["写真にとられるのが大好きだった", "{自分|じぶん}のことより、{身近|みじか}な人たちのすがたを残そうとしていた", "カメラはほとんど使わなかった", "母の写真だけは、とろうとしなかった"],
+      "answer": 1,
+      "explain": "Satz 8: Er fotografierte immer die Familie, nie sich selbst.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Er ließ sich gerade nicht fotografieren.",
+          "ja": "{自分|じぶん}は写りませんでした。",
+          "stellen": [[7, "自分は写らないで"]]
+        },
+        {
+          "de": "Umschreibt 自分は写らないで家族の写真ばかり.",
+          "ja": "家族の写真をたくさんとっていました。",
+          "stellen": [[7, "家族の写真ばかりとっていた"]]
+        },
+        {
+          "de": "Er fotografierte ständig.",
+          "ja": "写真をよくとっていました。",
+          "stellen": [[7, "写真ばかりとっていた"]]
+        },
+        {
+          "de": "Gerade die Mutter ist auf den Fotos.",
+          "ja": "母は写真に写っています。",
+          "stellen": [[5, "若いころの母"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「祖父の目を通して、あのころの家族を見ている気がした」とは、どういうことか。",
+      "qDe": "Was bedeutet es, die Familie „durch Opas Augen“ zu sehen?",
+      "options": ["祖父のめがねをかけて、写真を見たということ", "祖父が今も家のどこかから見ているということ", "写真に祖父の目が大きく写っていたということ", "写真から、祖父が家族をどう見ていたかを感じたということ"],
+      "answer": 3,
+      "explain": "Satz 9: Die Fotos zeigen, wie er seine Familie sah.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Eine Brille kommt nicht vor.",
+          "ja": "めがねの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es ist ein Eindruck beim Betrachten, kein Geist.",
+          "ja": "写真を見て感じたことです。",
+          "stellen": [[8, "気がした"]]
+        },
+        {
+          "de": "Er ist auf keinem Bild.",
+          "ja": "祖父は写っていません。",
+          "stellen": [[8, "一枚も写っていない"]]
+        },
+        {
+          "de": "Er hielt die Kamera, also zeigen die Bilder seinen Blick.",
+          "ja": "写真は祖父が見た家族です。",
+          "stellen": [[7, "家族の写真ばかりとっていた"], [8, "祖父の目を通して"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

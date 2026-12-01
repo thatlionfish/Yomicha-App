@@ -1,0 +1,147 @@
+{
+ "titel": "Notice: bicycle safety class",
+ "woerter": {
+  "Fahrrad": "bicycle",
+  "sicher": "certain",
+  "Klassenzimmer": "classroom",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Stadt": "town",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "Unfall": "accident",
+  "(Objekt)": "(object)",
+  "weniger": "fewer",
+  "tun, machen": "to do",
+  "für, zum Zweck": "for, in order to",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "veranstalten": "to hold",
+  "Datum und Uhrzeit": "date and time",
+  "Dezember": "December",
+  "der 20.": "the 20th",
+  "Vormittag": "a.m.",
+  "zehn Uhr": "ten o'clock",
+  "aus": "from",
+  "Mittag": "noon",
+  "bis": "until",
+  "Ort": "place",
+  "Park": "park",
+  "Platz": "open square",
+  "ist": "is",
+  "erste Hälfte": "first half",
+  "Verkehr": "traffic",
+  "Regeln": "rules",
+  "Erklärung": "commentary",
+  "Tun": "actions",
+  "zweite Hälfte": "second half",
+  "tatsächlich": "actually",
+  "einsteigen, fahren mit": "to ride",
+  "Übung": "practice",
+  "Teilnahme": "participation",
+  "können": "was able to",
+  "wohnen": "to live",
+  "Schule": "school",
+  "(Partikel: und)": "(particle: and)",
+  "Firma": "company",
+  "regelmäßig hingehen": "to attend",
+  "Mittelschüler": "junior high student",
+  "mehr als": "more than",
+  "Person (höflich)": "person (polite)",
+  "Geld": "money",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "(Subjekt)": "(subject)",
+  "Teilnehmerzahl": "capacity",
+  "30 Personen": "30 people",
+  "weiter vorn; 三つ先 = drei (Halte) weiter": "further on; 三つ先 = three stops further",
+  "sich anmelden": "to apply",
+  "annehmen": "to accept",
+  "und": "and",
+  "Helm": "helmet",
+  "jeweilig": "each",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring",
+  "bitte": "please",
+  "nicht; es gibt nicht": "not; there is not",
+  "am selben Tag": "on the day",
+  "verleihen": "to lend",
+  "weil": "because",
+  "Anmeldung": "reservation",
+  "bei Gelegenheit": "on the occasion",
+  "mitteilen": "to inform",
+  "der zehnte": "the tenth",
+  "Rathaus": "city hall",
+  "Schalter": "counter",
+  "Anruf": "phone call",
+  "Bitte": "request",
+  "Regen": "rain",
+  "Fall": "case",
+  "Bürger": "citizens",
+  "Gemeindehaus": "hall",
+  "nur": "only",
+  "eine Stunde": "one hour",
+  "durchführen": "to carry out"
+ },
+ "fragen": [
+  {
+   "frage": "What is the purpose of the class?",
+   "erklaerung": "Sentence 1: to reduce bicycle accidents.",
+   "gruende": [
+    "Increasing riders is not the aim.",
+    "Repairs are not mentioned.",
+    "It restates sentence 1.",
+    "The square is just the venue."
+   ]
+  },
+  {
+   "frage": "Who can take part?",
+   "erklaerung": "Sentence 4: junior high age and up who live, study or work in the city.",
+   "gruende": [
+    "Working in the city qualifies.",
+    "Only junior high and up.",
+    "A link to the city is required.",
+    "Visiting is not enough."
+   ]
+  },
+  {
+   "frage": "What should someone without a helmet do?",
+   "erklaerung": "Sentence 7: say so when applying; one will be lent on the day.",
+   "gruende": [
+    "One can be borrowed.",
+    "Notice is needed in advance.",
+    "A loan is offered.",
+    "It restates telling them when applying."
+   ]
+  },
+  {
+   "frage": "What happens if it rains?",
+   "erklaerung": "Sentence 9: only a one-hour talk at the civic hall.",
+   "gruende": [
+    "It is not cancelled.",
+    "It restates the indoor talk only.",
+    "There is no riding practice.",
+    "Venue and length change."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "か: or.",
+   "beispiel": "Please contact us by phone or e-mail."
+  },
+  "g2": {
+   "bedeutung": "の際に: when, at the time of.",
+   "beispiel": "Please show your card at reception."
+  },
+  "g3": {
+   "bedeutung": "のみ: only.",
+   "beispiel": "Cash only."
+  }
+ },
+ "saetze": {
+  "0": "The city will hold a safety class to reduce bicycle accidents.",
+  "1": "It takes place on December 20th from 10 a.m. to noon in the plaza of the city park.",
+  "3": "It is open to anyone of junior high age or older who lives, studies or works in the city.",
+  "5": "Please bring your own bicycle and helmet.",
+  "6": "If you don't have a helmet, we'll lend you one on the day, so please tell us when you apply.",
+  "8": "In case of rain, only a one-hour talk will be held at the civic hall."
+ }
+}

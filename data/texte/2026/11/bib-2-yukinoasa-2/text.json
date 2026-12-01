@@ -1,0 +1,296 @@
+{
+  "id": "bib-2-yukinoasa-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ein Morgen im Schnee",
+  "title": [
+    {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今朝", "r": "けさ", "g": "heute früh", "j": 5},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "真っ白", "r": "まっしろ", "ruby": [["真", "ま"], ["っ", ""], ["白", "しろ"]], "g": "schneeweiß", "j": 2},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich heute Morgen aufstand, war draußen alles weiß vom Schnee."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふらない", "b": "ふる", "g": "fallen", "j": 5, "gr": "g1"},
+        {"t": "ので", "g": "weil", "gr": "g1"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "見ました", "r": "みました", "ruby": [["見", "み"], ["ました", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In meiner Heimat schneit es nicht, deshalb sah ich ihn zum ersten Mal."
+    },
+    {
+      "tokens": [
+        {"t": "うれしくて", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "、"},
+        {"t": "パジャマ", "g": "Schlafanzug", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出ました", "r": "でました", "ruby": [["出", "で"], ["ました", ""]], "b": "出る", "g": "aus dem Haus gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor Freude zog ich den Mantel über den Schlafanzug und ging sofort hinaus."
+    },
+    {
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "さわる", "g": "anfassen", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "、"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "つめたくて", "b": "つめたい", "g": "kalt", "j": 5},
+        {"t": "、"},
+        {"t": "びっくり", "g": "Überraschung"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "die Kinder"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "雪だるま", "r": "ゆきだるま", "ruby": [["雪", "ゆき"], ["だるま", ""]], "g": "Schneemann"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作りました", "r": "つくりました", "ruby": [["作", "つく"], ["りました", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "(ところが = jedoch)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "止まって", "r": "とまって", "ruby": [["止", "と"], ["まって", ""]], "b": "止まる", "g": "stoppen, abgestellt sein", "j": 5},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "も", "g": "auch"},
+        {"t": "おくれました", "b": "おくれる", "g": "sich verspäten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "aus dem Haus gehen", "j": 5},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein Kollege erklärte mir: „An Schneetagen geht man früher aus dem Haus.“"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Satz + ので: weil, da (sachliche Begründung).",
+      "ex": "{雨|あめ}なので、うちにいます。",
+      "exDe": "Weil es regnet, bleibe ich zu Hause."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と（条件）",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + と: wenn / sobald …",
+      "ex": "このボタンをおすと、{水|みず}が{出|で}ます。",
+      "exDe": "Wenn man diesen Knopf drückt, kommt Wasser."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{雪|ゆき}を見て、まず何をしましたか。",
+      "qDe": "Was tat die Person zuerst?",
+      "options": ["会社に電話をした", "まどをしめて、またねた", "家族に写真を送った", "上着をはおって外へ行った"],
+      "answer": 3,
+      "explain": "Satz 3: Mantel an und raus.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Telefoniert wurde nicht.",
+          "ja": "電話はしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie ging nicht zurück ins Bett.",
+          "ja": "外に出ました。",
+          "stellen": []
+        },
+        {
+          "de": "Fotos kommen nicht vor.",
+          "ja": "写真の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Mantel an und raus.",
+          "ja": "コートを着て外に出ました。",
+          "stellen": [[2, "すぐ外に出ました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{雪|ゆき}をはじめて見たのはなぜですか。",
+      "qDe": "Warum war es das erste Mal?",
+      "options": ["いつも朝おそく起きるから", "生まれた{所|ところ}では見られないから", "{雪|ゆき}の日は外に出ないから", "山へ行ったことがないから"],
+      "answer": 1,
+      "explain": "Satz 2: In der Heimat schneit es nicht.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das Aufstehen ist nicht der Grund.",
+          "ja": "時間の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: In der Heimat schneit es nicht.",
+          "ja": "国では{雪|ゆき}がふらないからです。",
+          "stellen": [[1, "雪がふらない"]]
+        },
+        {
+          "de": "Sie ging sofort hinaus.",
+          "ja": "今日は外に出ました。",
+          "stellen": []
+        },
+        {
+          "de": "Berge werden nicht genannt.",
+          "ja": "山の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "会社の人は何を教えましたか。",
+      "qDe": "Welchen Rat gab die Person aus der Firma?",
+      "options": ["{雪|ゆき}なら早めに出発すること", "{雪|ゆき}なら仕事を休むこと", "{雪|ゆき}だるまの上手な作り方", "あたたかい服を買う店"],
+      "answer": 0,
+      "explain": "Satz 7: bei Schnee früher losgehen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: bei Schnee früher losgehen.",
+          "ja": "早く家を出ることです。",
+          "stellen": [[6, "早く家を出る"]]
+        },
+        {
+          "de": "Fernbleiben wird nicht geraten.",
+          "ja": "休むとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Zum Schneemann gab es keinen Rat.",
+          "ja": "{雪|ゆき}だるまの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kleidung war nicht Thema.",
+          "ja": "服の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「真っ白」の読み方はどれですか。",
+      "qDe": "Wie liest man 真っ白?",
+      "options": ["まっくろ", "まっか", "まっしろ", "まっさお"],
+      "answer": 2,
+      "explain": "真っ白 liest man まっしろ.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "まっくろ schreibt man 真っ黒.",
+          "ja": "まっくろは真っ黒です。",
+          "stellen": []
+        },
+        {
+          "de": "まっか schreibt man 真っ赤.",
+          "ja": "まっかは真っ赤です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 真っ白 liest man まっしろ.",
+          "ja": "真っ白（まっしろ）です。",
+          "stellen": [[0, "真っ白"]]
+        },
+        {
+          "de": "まっさお schreibt man 真っ青.",
+          "ja": "まっさおは真っ青です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,318 @@
+{
+  "id": "bib-3-gakushuushitsu-3",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Hinweis zum Lernraum",
+  "title": [
+    {"t": "学習室", "r": "がくしゅうしつ", "g": "Lernraum", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "学習室", "r": "がくしゅうしつ", "g": "Lernraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "一日", "r": "ついたち", "g": "der Erste (Monatstag)", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Für den Lernraum in der zweiten Etage der Bibliothek ändern sich ab dem Ersten nächsten Monats die Nutzungsregeln."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できました", "b": "できる", "g": "können, schaffen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け取って", "r": "うけとって", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["って", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bisher konnten Sie Plätze frei benutzen, künftig holen Sie bitte am Empfang eine Karte mit einer Nummer ab."
+    },
+    {
+      "tokens": [
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "三時間", "r": "さんじかん", "g": "drei Stunden", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Nutzungsdauer beträgt höchstens drei Stunden pro Besuch."
+    },
+    {
+      "tokens": [
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "使いたい", "r": "つかいたい", "ruby": [["使", "つか"], ["いたい", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "空いていれば", "r": "あいていれば", "ruby": [["空", "あ"], ["いていれば", ""]], "b": "空く", "g": "frei sein", "j": 4},
+        {"t": "、"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "手続き", "r": "てつづき", "ruby": [["手続", "てつづ"], ["き", ""]], "g": "Formalität", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn Sie länger bleiben möchten, können Sie sich am Empfang erneut anmelden, sofern ein Platz frei ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はなれる", "g": "verlassen", "j": 3},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "三", "r": "さん", "g": "drei", "j": 5},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten (三十分 = 30 Minuten)", "j": 4},
+        {"t": "以内", "r": "いない", "g": "innerhalb", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "もどるように", "b": "もどる", "g": "zurückkommen", "j": 4},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn Sie Ihren Platz verlassen, kommen Sie bitte innerhalb von dreißig Minuten zurück."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "もどらない", "b": "もどる", "g": "zurückkommen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おあずかり", "g": "aufbewahren (bescheiden)", "gr": "g2"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Kommen Sie nach längerer Zeit nicht zurück, nehmen wir Ihre Sachen am Empfang in Verwahrung."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer einen Computer benutzt, nimmt bitte die Plätze nahe am Fenster."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "„falls …“.",
+      "ex": "{雨|あめ}の{場合|ばあい}は{中止|ちゅうし}です。",
+      "exDe": "Bei Regen fällt es aus."
+    },
+    {
+      "id": "g2",
+      "pattern": "お〜する",
+      "j": 4,
+      "de": "bescheidene Form für eigene Handlungen.",
+      "ex": "{荷物|にもつ}をお{持|も}ちします。",
+      "exDe": "Ich trage Ihr Gepäck."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "来月からの学習室について、正しいものはどれか。",
+      "qDe": "Was gilt ab nächstem Monat?",
+      "options": ["利用する前に、料金をはらわなければならない。", "学習室の場所が、{二階|にかい}から{一階|いちかい}に変わる。", "席を使う前に、受付でカードをもらう必要がある。", "一日中、好きなだけ席を使うことができる。"],
+      "answer": 2,
+      "explain": "Satz 2: Zuerst am Empfang eine Nummernkarte holen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Von Gebühren steht nichts da.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Raum bleibt im ersten Stock.",
+          "ja": "場所は変わりません。",
+          "stellen": [[0, "二階の学習室"]]
+        },
+        {
+          "de": "„Karte entgegennehmen“ ist umschrieben.",
+          "ja": "受付で番号のカードをもらいます。",
+          "stellen": [[1, "受付で番号のカードを受け取ってください"]]
+        },
+        {
+          "de": "Es gilt eine Grenze von drei Stunden.",
+          "ja": "一回は三時間までです。",
+          "stellen": [[2, "三時間まで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "三時間より長く使いたい人は、どうすればよいか。",
+      "qDe": "Was tun, wenn man länger bleiben will?",
+      "options": ["次の日まで待ってから、もう一度来る。", "空いた席があれば、受付でまた手続きをする。", "三{十分|じゅうぶん}休んでから、手続きをせずに使う。", "何もしないで、そのまま同じ席を使い続ける。"],
+      "answer": 1,
+      "explain": "Satz 4: bei freien Plätzen neu anmelden.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Man muss nicht bis morgen warten.",
+          "ja": "同じ日に続けて使えます。",
+          "stellen": [[3, "続けて使いたい場合"]]
+        },
+        {
+          "de": "Bedingung und Anmeldung stimmen.",
+          "ja": "席があれば、もう一度手続きをします。",
+          "stellen": [[3, "席が空いていれば"], [3, "もう一度手続き"]]
+        },
+        {
+          "de": "Die dreißig Minuten gelten für Pausen.",
+          "ja": "{三十分|さんじゅうふん}は、席をはなれる時間です。",
+          "stellen": [[4, "三十分以内にもどる"]]
+        },
+        {
+          "de": "Ohne neue Anmeldung geht es nicht.",
+          "ja": "手続きが必要です。",
+          "stellen": [[3, "手続き"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "席をはなれて四{十分|じゅうぶん}もどらないと、どうなるか。",
+      "qDe": "Was passiert nach vierzig Minuten Abwesenheit?",
+      "options": ["{荷物|にもつ}は、そのまま席に置いておかれる。", "次の月まで、利用できなくなる。", "利用できる時間が、四{十分|じゅうぶん}長くなる。", "{荷物|にもつ}が受付にあずけられる。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: länger als dreißig Minuten, dann nimmt der Empfang das Gepäck.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das Gepäck bleibt nicht am Platz.",
+          "ja": "{荷物|にもつ}は受付に行きます。",
+          "stellen": [[5, "受付で"]]
+        },
+        {
+          "de": "Eine Sperre wird nicht angekündigt.",
+          "ja": "利用できなくなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Zeit wird nicht verlängert.",
+          "ja": "時間は長くなりません。",
+          "stellen": []
+        },
+        {
+          "de": "Vierzig Minuten sind länger als dreißig.",
+          "ja": "三{十分|じゅうぶん}より長いので、{荷物|にもつ}をあずかります。",
+          "stellen": [[5, "荷物を受付でおあずかりします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "パソコンを使いたい人は、どうするように書かれているか。",
+      "qDe": "Was sollen Leute mit Rechner tun?",
+      "options": ["まどのそばの席を使う。", "カードを受け取らずに席を使う。", "受付の前の席を使う。", "学習室の外で使う。"],
+      "answer": 0,
+      "explain": "Satz 7: Plätze am Fenster benutzen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "„In der Nähe des Fensters“ ist umschrieben.",
+          "ja": "まどの近くの席を使います。",
+          "stellen": [[6, "まどの近くの席"]]
+        },
+        {
+          "de": "Die Karte gilt für alle.",
+          "ja": "だれでもカードが必要です。",
+          "stellen": [[1, "カードを受け取ってください"]]
+        },
+        {
+          "de": "Plätze vorn am Empfang werden nicht genannt.",
+          "ja": "受付の前とは書いてありません。",
+          "stellen": [[6, "まどの近く"]]
+        },
+        {
+          "de": "Im Raum darf man sie benutzen.",
+          "ja": "学習室の中で使えます。",
+          "stellen": [[6, "ご利用ください"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,147 @@
+{
+ "titel": "Taking in the morning light",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "Licht": "light",
+  "(Objekt)": "(object)",
+  "(Licht) abbekommen, baden in": "to bask in",
+  "Mensch, Person": "person",
+  "Körper": "body",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "ein Tag": "one day",
+  "Ablauf": "flow",
+  "wissen, kennen": "to know",
+  "Uhr": "watch",
+  "ähnlich wie": "like",
+  "Funktion": "function",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "dieser": "this",
+  "Mitte, Inneres": "inside, middle",
+  "実は = in Wahrheit": "実は = actually",
+  "24 Stunden": "24 hours",
+  "von (Absender)": "from",
+  "ein wenig": "a little",
+  "lang": "long",
+  "und": "and",
+  "sagen": "to say",
+  "so, wie es ist": "as it is",
+  "was": "what",
+  "auch": "also",
+  "tun, machen": "to do",
+  "schlafen gehen": "to go to bed",
+  "Zeit": "time",
+  "aufstehen": "to get up",
+  "nach und nach": "gradually",
+  "spät": "late",
+  "werden": "to become",
+  "(ganz, leider) tun": "to end up doing",
+  "Verschiebung": "gap, drift",
+  "reparieren": "to repair",
+  "(für mich) tun": "to do (for me)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "sofort, gleich": "right away",
+  "Sonne": "sun",
+  "Beginn": "start",
+  "und dann": "and then",
+  "Nacht": "night",
+  "von selbst": "naturally",
+  "müde, schläfrig": "sleepy",
+  "besonders": "special",
+  "Gerät, Hilfsmittel": "tool",
+  "nötig": "necessary",
+  "nicht; es gibt nicht": "not; there is not",
+  "Vorhang": "curtain",
+  "öffnen": "to open",
+  "Fenster": "window",
+  "Nähe": "nearby",
+  "Mahlzeit": "meal",
+  "eins": "one",
+  "Bahnhof": "station",
+  "Anteil, Menge": "portion",
+  "nur": "only",
+  "gehen, laufen": "to walk",
+  "gut": "good",
+  "Gegenteil; 反対に = umgekehrt": "opposite; 反対に = conversely",
+  "bis": "until",
+  "Smartphone": "smartphone",
+  "stark": "strong",
+  "sehen": "to see",
+  "Tag, Mittag": "daytime",
+  "fest glauben": "to come to believe",
+  "oft; gut": "often; well",
+  "schlafen können": "to be able to sleep",
+  "empfinden": "to feel",
+  "Gebrauch": "use",
+  "überdenken": "to rethink",
+  "wie": "how",
+  "wohl": "probably"
+ },
+ "fragen": [
+  {
+   "frage": "What happens if nothing is done?",
+   "erklaerung": "Sentence 3: sleep times drift later.",
+   "gruende": [
+    "The inner clock is longer, not shorter.",
+    "This is not stated.",
+    "Things get later, not earlier.",
+    "It restates bedtime and waking growing later."
+   ]
+  },
+  {
+   "frage": "Which way of getting morning light is mentioned?",
+   "erklaerung": "Sentence 8: eating by the window or walking one station.",
+   "gruende": [
+    "No device is needed.",
+    "Long exercise is not mentioned.",
+    "It restates eating near the window.",
+    "The phone is mentioned only as a night-time problem."
+   ]
+  },
+  {
+   "frage": "Why is looking at a phone late at night bad?",
+   "erklaerung": "Sentence 9: the body takes it for daytime.",
+   "gruende": [
+    "Eye strain is not mentioned.",
+    "It restates the body believing it is day.",
+    "Meals are not connected to it.",
+    "Heat is not mentioned."
+   ]
+  },
+  {
+   "frage": "What does the writer recommend?",
+   "erklaerung": "Sentence 10: review how light is used morning and night.",
+   "gruende": [
+    "It restates reviewing the use of light.",
+    "The text says no tools are needed.",
+    "The drift is something to correct.",
+    "Avoiding daylight is not advised."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "といわれている: it is said that …",
+   "beispiel": "This temple is said to be the oldest in Japan."
+  },
+  "g2": {
+   "bedeutung": "なければ: if one does not …",
+   "beispiel": "If we don't hurry, we won't make it."
+  },
+  "g3": {
+   "bedeutung": "てはどうだろうか: how about …?",
+   "beispiel": "How about talking it over once?"
+  }
+ },
+ "saetze": {
+  "1": "This internal clock is actually said to run slightly longer than twenty-four hours.",
+  "2": "Left alone, your bedtime and waking time gradually drift later.",
+  "3": "What corrects this drift is morning light.",
+  "6": "No special equipment is needed.",
+  "7": "All it takes is opening the curtains and eating near the window, or walking just one station.",
+  "8": "On the other hand, if you stare at your phone's bright light late into the night, your body is fooled into thinking it's daytime.",
+  "9": "If you feel you aren't sleeping well, why not reconsider how you use light in the morning and evening?"
+ }
+}

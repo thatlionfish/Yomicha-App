@@ -1,0 +1,432 @@
+{
+  "id": "bib-5-kakinoki-5",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Der Kakibaum im Garten",
+  "title": [
+    {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "かき", "g": "Kakipflaume"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "木", "r": "き", "g": "Baum", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "実家", "r": "じっか", "g": "Elternhaus", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一本", "r": "いっぽん", "g": "eine (Blume)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かき", "g": "Kakipflaume"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "結婚", "r": "けっこん", "g": "Heirat", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "植えた", "r": "うえた", "ruby": [["植", "う"], ["えた", ""]], "b": "植える", "g": "pflanzen", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "聞いている", "r": "きいている", "ruby": [["聞", "き"], ["いている", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なれば", "b": "なる", "g": "werden", "j": 5},
+        {"t": "甘い", "r": "あまい", "ruby": [["甘", "あま"], ["い", ""]], "g": "süß", "j": 5},
+        {"t": "実", "r": "み", "g": "Frucht", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "、"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "当たり前", "r": "あたりまえ", "ruby": [["当", "あ"], ["たり", ""], ["前", "まえ"]], "g": "selbstverständlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Für mich als Kind war dieser Baum eine Selbstverständlichkeit, die im Herbst süße Früchte schenkte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "亡くなって", "r": "なくなって", "ruby": [["亡", "な"], ["くなって", ""]], "b": "亡くなる", "g": "sterben (schonend)", "j": 4},
+        {"t": "庭", "r": "にわ", "g": "Garten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手入れ", "r": "ていれ", "ruby": [["手入", "てい"], ["れ", ""]], "g": "Pflege", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いなく", "b": "いる", "g": "いなくなる = verschwinden", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "切る", "r": "きる", "ruby": [["切", "き"], ["る", ""]], "g": "schneiden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "考えたらしい", "r": "かんがえたらしい", "ruby": [["考", "かんが"], ["えたらしい", ""]], "b": "考える", "g": "überlegen", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als nach dem Tod meiner Großmutter niemand mehr den Garten pflegte, dachte mein Vater offenbar sogar daran, den Baum zu fällen."
+    },
+    {
+      "tokens": [
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "隣", "r": "となり", "g": "nebenan", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "飛ぶ", "r": "とぶ", "ruby": [["飛", "と"], ["ぶ", ""]], "g": "fliegen", "j": 5},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "枝", "r": "えだ", "g": "Zweig", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "実", "r": "み", "g": "Frucht", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "食べられる", "r": "たべられる", "ruby": [["食", "た"], ["べられる", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "ばかり", "g": "nur", "gr": "g1"},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Denn das Laub wehte zum Nachbarhaus, und die Früchte an den hohen Ästen fraßen nur die Krähen."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "(ところが = doch)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "、"},
+        {"t": "久しぶり", "r": "ひさしぶり", "ruby": [["久", "ひさ"], ["しぶり", ""]], "g": "nach langer Zeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "エプロン", "g": "Schürze", "j": 2},
+        {"t": "姿", "r": "すがた", "g": "Gestalt, Aufzug", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "はしご", "g": "Leiter", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "登り", "r": "のぼり", "ruby": [["登", "のぼ"], ["り", ""]], "b": "登る", "g": "hinaufsteigen", "j": 5},
+        {"t": "、"},
+        {"t": "実", "r": "み", "g": "Frucht", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取っていた", "r": "とっていた", "ruby": [["取", "と"], ["っていた", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Doch als ich letzten Herbst nach langer Zeit heimkam, stand meine Mutter in der Schürze auf einer langen Leiter und pflückte die Früchte."
+    },
+    {
+      "tokens": [
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "配る", "r": "くばる", "ruby": [["配", "くば"], ["る", ""]], "g": "verteilen", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "喜ばれ", "r": "よろこばれ", "ruby": [["喜", "よろこ"], ["ばれ", ""]], "b": "喜ぶ", "g": "Freude bereiten", "j": 4},
+        {"t": "、"},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengabe"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn sie sie an die Nachbarn verteile, freuten sich diese, und manchmal bekomme sie Gemüse zurück."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "「"},
+        {"t": "おばあちゃん", "say": "おばーちゃん", "g": "Oma"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "したくて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "植えた", "r": "うえた", "ruby": [["植", "う"], ["えた", ""]], "b": "植える", "g": "pflanzen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "笑った", "r": "わらった", "ruby": [["笑", "わら"], ["った", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "„Vielleicht hat Oma ihn gepflanzt, weil sie genau so etwas tun wollte“, sagte meine Mutter lachend."
+    },
+    {
+      "tokens": [
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "実らせる", "r": "みのらせる", "ruby": [["実", "みの"], ["らせる", ""]], "b": "実る", "g": "Früchte tragen lassen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "果物", "r": "くだもの", "g": "Obst", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ein Baum trägt nicht nur Früchte."
+    },
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "つながり", "g": "Verbindung", "j": 2},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "とも", "g": "(とともに = zusammen mit)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "育つ", "r": "そだつ", "ruby": [["育", "そだ"], ["つ", ""]], "g": "wachsen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ようやく", "g": "endlich", "j": 2},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ついた", "b": "つく", "g": "(気がつく = bemerken)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Dass auch die Verbindungen zwischen Menschen mit diesem Baum wachsen, habe ich endlich begriffen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ばかりだ",
+      "j": 2,
+      "de": "„nur noch …“ – es passiert immer bloß das (oft negativ).",
+      "ex": "{部屋|へや}は{汚|よご}れるばかりだ。",
+      "exDe": "Das Zimmer wird nur noch schmutziger."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜らしい",
+      "j": 3,
+      "de": "„anscheinend, offenbar“ – aus Gehörtem geschlossen.",
+      "ex": "{田中|たなか}さんは{来|こ}ないらしい。",
+      "exDe": "Tanaka kommt anscheinend nicht."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜もまた",
+      "j": 2,
+      "de": "„auch … wiederum“ – schriftsprachlich für も.",
+      "ex": "{失敗|しっぱい}もまた、よい{経験|けいけん}だ。",
+      "exDe": "Auch ein Misserfolg ist wiederum eine gute Erfahrung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "子どものころの筆者は、かきの木をどう思っていたか。",
+      "qDe": "Wie sah die erzählende Person den Baum als Kind?",
+      "options": ["祖母の思い出がこもった、特別に大切なものだった。", "掃除の手間がかかる、めいわくなものだった。", "近所の人と付き合うために、必要なものだった。", "そこにあるのが当然で、特に意識しないものだった。"],
+      "answer": 3,
+      "explain": "Satz 3: selbstverständlich vorhanden.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Diese Bedeutung erkennt die Person erst später.",
+          "ja": "子どものころはそう考えていません。",
+          "stellen": [[2, "当たり前"]]
+        },
+        {
+          "de": "Die Laubsorgen gehören zur Überlegung des Vaters.",
+          "ja": "落ち葉で困ったのは後の話です。",
+          "stellen": [[4, "落ち葉は隣の家まで飛ぶ"]]
+        },
+        {
+          "de": "Das zeigt sich erst im letzten Herbst.",
+          "ja": "近所との関係は最近の話です。",
+          "stellen": [[6, "近所の人に配る"]]
+        },
+        {
+          "de": "Das umschreibt „selbstverständlich da“.",
+          "ja": "あるのが普通だと思っていました。",
+          "stellen": [[2, "あって当たり前のもの"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "父が木を切ることを考えたのは、なぜか。",
+      "qDe": "Warum dachte der Vater daran, den Baum zu fällen?",
+      "options": ["木が古くなって、実がならなくなったから。", "祖母に、そうするようにと頼まれていたから。", "世話が行き届かなくなり、困ることが目立ってきたから。", "庭に、新しい建物を作ることになったから。"],
+      "answer": 2,
+      "explain": "Sätze 4 und 5: niemand pflegte ihn, Laub und Krähen machten Ärger.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Er trägt noch Früchte; die Krähen fressen sie.",
+          "ja": "実はまだなっています。",
+          "stellen": [[4, "高い枝の実"]]
+        },
+        {
+          "de": "Eine Bitte der Großmutter wird nicht erwähnt.",
+          "ja": "祖母の頼みは書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst fehlende Pflege und die Laub- und Krähenprobleme zusammen.",
+          "ja": "手入れする人がいなくて、問題があったからです。",
+          "stellen": [[3, "手入れをする人がいなくなる"], [4, "落ち葉は隣の家まで飛ぶ"]]
+        },
+        {
+          "de": "Von Bauplänen steht nichts da.",
+          "ja": "建物の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こういうこと」とは、どのようなことか。",
+      "qDe": "Was ist mit „so etwas“ gemeint?",
+      "options": ["長いはしごに登って、{自分|じぶん}で実を取ること。", "実を{分|わ}けることをきっかけに、周りの家と行き来すること。", "高い枝の実を、カラスに食べさせておくこと。", "庭の落ち葉を集めて、きれいに掃除すること。"],
+      "answer": 1,
+      "explain": "Satz 7: Früchte verschenken und dafür Gemüse bekommen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das Pflücken ist nur der erste Schritt; die Mutter meint das, was daraus entsteht.",
+          "ja": "取ることより、配った後の交流を指します。",
+          "stellen": [[5, "はしごに登り"]]
+        },
+        {
+          "de": "Das umschreibt Verschenken und Gegengaben.",
+          "ja": "実を配って、近所の人と交流することです。",
+          "stellen": [[6, "近所の人に配ると喜ばれ"]]
+        },
+        {
+          "de": "Das galt als Problem.",
+          "ja": "それは困ったこととして書かれています。",
+          "stellen": [[4, "カラスに食べられる"]]
+        },
+        {
+          "de": "Vom Kehren erzählt die Mutter nicht.",
+          "ja": "掃除の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が気づいたことは何か。",
+      "qDe": "Was ist der erzählenden Person klar geworden?",
+      "options": ["この木は、周りの人との関係を深める役目も果たすこと。", "木を切らなかったのは、父の大きな間違いだったこと。", "果物は、買うより{自分|じぶん}で育てたほうがおいしいこと。", "祖母は、木の世話をあまり好んでいなかったこと。"],
+      "answer": 0,
+      "explain": "Sätze 9 und 10: Der Baum lässt auch Beziehungen wachsen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Das umschreibt „auch Verbindungen wachsen mit diesem Baum“.",
+          "ja": "木が人の関係も育てるということです。",
+          "stellen": [[9, "つながりもまた、この木とともに育つ"]]
+        },
+        {
+          "de": "Die Person sieht den Wert des Baums.",
+          "ja": "木を残してよかったという内容です。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Geschmack ist keine Rede.",
+          "ja": "味を比べてはいません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nirgends gesagt.",
+          "ja": "そのようなことは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

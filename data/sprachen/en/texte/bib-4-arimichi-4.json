@@ -1,0 +1,145 @@
+{
+ "titel": "A line of ants",
+ "woerter": {
+  "Ameise": "ant",
+  "(Zugehörigkeit)": "(of)",
+  "Reihe, Kolonne": "line, column",
+  "Garten": "garden",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Zucker": "sugar",
+  "(Objekt)": "(object)",
+  "ein wenig": "a little",
+  "verschütten": "to spill",
+  "und": "and",
+  "eine Weile": "for a while",
+  "tun, machen": "to do",
+  "(Subjekt)": "(subject)",
+  "eine Reihe": "one line",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich aufreihen": "to line up",
+  "(やってくる = kommen)": "(やってくる = to arrive)",
+  "kommen": "to come",
+  "Spitze": "head of the line",
+  "aufstehen": "to get up",
+  "Anweisung": "orders",
+  "Anführer": "leader",
+  "sein, da sein": "to be",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "(Thema)": "(topic)",
+  "nicht; es gibt nicht": "not; there is not",
+  "das": "that",
+  "um zu; obwohl": "for doing; although",
+  "warum": "why",
+  "viele": "many",
+  "gleich": "same",
+  "Weg": "road",
+  "entlanggehen können": "can pass along",
+  "wohl": "probably",
+  "(Frage)": "(question)",
+  "Futter": "food",
+  "entdecken": "to discover",
+  "Nest": "nest",
+  "heimgehen": "to go home",
+  "Zeit, wenn": "time, when",
+  "Boden": "ground",
+  "Duft, Geruch": "smell",
+  "bewahren": "to keep",
+  "(hin)gehen": "to go",
+  "andere": "other",
+  "jener, dieser": "that",
+  "folgen": "to follow",
+  "vorangehen": "to proceed",
+  "tragen": "to carry",
+  "Heimkehr": "return home",
+  "während (gleichzeitig)": "while",
+  "wie": "how",
+  "man selbst, eigen": "oneself, own",
+  "hinzufügen": "to add",
+  "so": "so",
+  "oft; gut": "often; well",
+  "benutzen": "to use",
+  "so sehr, dass": "to the extent that",
+  "stark": "strong",
+  "werden": "to become",
+  "außerdem": "additionally",
+  "Gefährten": "companions",
+  "sich versammeln": "to gather",
+  "Gegenteil; 反対側 = andere Seite": "opposite; 反対側 = other side",
+  "verschwinden": "to disappear",
+  "Sache, Ding": "thing",
+  "いなくなる = verschwinden": "いなくなる = to go missing",
+  "von selbst": "naturally",
+  "jeweils, einzeln": "each",
+  "einfach": "simple",
+  "Sache; das, was …": "thing; the act of …",
+  "nur": "only",
+  "Gruppe": "group",
+  "Gesamtheit": "the whole group",
+  "sehr": "very",
+  "geschickt; うまく = gut": "skilful; うまく = well",
+  "arbeiten": "to work",
+  "System, Aufbau": "system",
+  "in langer Reihe, einer nach dem anderen": "in a long stream"
+ },
+ "fragen": [
+  {
+   "frage": "What lets the ants follow the same path?",
+   "erklaerung": "Sentences 4 and 5: they follow the scent trail.",
+   "gruende": [
+    "It restates following the scent on the ground.",
+    "The sugar is the food, not a line.",
+    "No fixed time is mentioned.",
+    "There is no leader."
+   ]
+  },
+  {
+   "frage": "On which path do many ants gather?",
+   "erklaerung": "Sentence 6: the more used, the stronger the smell.",
+   "gruende": [
+    "A new path has no scent.",
+    "Length is not mentioned.",
+    "It restates the frequently used path.",
+    "Darkness is not mentioned."
+   ]
+  },
+  {
+   "frage": "What happens to the path when the food is gone?",
+   "erklaerung": "Sentence 7: no ant renews the scent and it fades.",
+   "gruende": [
+    "Ants do not gather without food.",
+    "It restates the path fading.",
+    "No ant gives orders.",
+    "The path does not stay."
+   ]
+  },
+  {
+   "frage": "What does the writer find noteworthy?",
+   "erklaerung": "Sentence 8: simple acts make a system that works very well.",
+   "gruende": [
+    "No single ant decides.",
+    "Paths can disappear.",
+    "Human language is not mentioned.",
+    "It restates the final sentence."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ながら: while.",
+   "beispiel": "I talk while walking."
+  },
+  "g2": {
+   "bedeutung": "ほど: the more …, the more.",
+   "beispiel": "The more someone practises, the better they get."
+  }
+ },
+ "saetze": {
+  "0": "If you spill a little sugar in the garden, before long ants come streaming in a single file.",
+  "1": "There is no leader at the front giving orders.",
+  "3": "An ant that has found food leaves a scent on the ground as it returns to the nest.",
+  "4": "Other ants follow that scent, and as they carry food home, they add their own in the same way.",
+  "5": "In this way, the more a path is used, the stronger its scent, drawing even more of their companions.",
+  "6": "Conversely, when the food runs out, no ant leaves scent anymore, and the path naturally vanishes.",
+  "7": "Each ant does only something simple, yet as a group it becomes a system that works remarkably well."
+ }
+}

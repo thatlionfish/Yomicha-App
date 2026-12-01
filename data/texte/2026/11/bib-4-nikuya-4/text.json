@@ -1,0 +1,393 @@
+{
+  "id": "bib-4-nikuya-4",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Der Metzger in der Einkaufsstraße",
+  "title": [
+    {"t": "商店街", "r": "しょうてんがい", "g": "Einkaufsstraße"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "肉屋", "r": "にくや", "g": "Metzgerei"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "北側", "r": "きたがわ", "g": "Nordseite"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "商店街", "r": "しょうてんがい", "g": "Einkaufsstraße"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "引っこして", "r": "ひっこして", "ruby": [["引", "ひ"], ["っこして", ""]], "b": "引っこす", "g": "umziehen", "gr": "g1"},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "ばかり", "g": "nur", "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "済ませていた", "r": "すませていた", "ruby": [["済", "す"], ["ませていた", ""]], "b": "済む", "g": "erledigen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als ich gerade hergezogen war, erledigte ich alle Einkäufe in einem großen Supermarkt."
+    },
+    {
+      "tokens": [
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "も", "g": "auch"},
+        {"t": "話さず", "r": "はなさず", "ruby": [["話", "はな"], ["さず", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "みじかい", "g": "kurz", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "用事", "r": "ようじ", "g": "Erledigung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "enden, fertig sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Denn so ist alles schnell erledigt, ohne mit jemandem zu reden."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夕方", "r": "ゆうがた", "g": "früher Abend", "j": 5},
+        {"t": "、"},
+        {"t": "コロッケ", "g": "Krokette"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "さそわれて", "b": "さそう", "g": "einladen, locken", "j": 3},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "肉屋", "r": "にくや", "g": "Metzgerei"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "止めた", "r": "とめた", "ruby": [["止", "と"], ["めた", ""]], "b": "止める", "g": "anhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "An einem regnerischen Abend lockte mich der Duft von Kroketten, und ich blieb vor einer kleinen Metzgerei stehen."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おばさん", "g": "ältere Frau", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あげたて", "g": "frisch frittiert"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つつみ", "b": "つつむ", "g": "einwickeln", "j": 4},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "だ"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "笑った", "r": "わらった", "ruby": [["笑", "わら"], ["った", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Frau im Laden wickelte die frisch frittierten in Papier und sagte lachend: „Dich sehe ich zum ersten Mal.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5, "gr": "g2"},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "きっかけ", "g": "Anlass", "j": 2, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "へ", "g": "(Partikel: nach, zu)"},
+        {"t": "通うように", "r": "かようように", "ruby": [["通", "かよ"], ["うように", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕方", "r": "しかた", "g": "Art und Weise", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "もらっ", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "行事", "r": "ぎょうじ", "g": "Veranstaltung", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "聞い", "r": "きい", "ruby": [["聞", "き"], ["い", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich lasse mir erklären, wie man etwas kocht, oder frage nach Veranstaltungen in der Stadt."
+    },
+    {
+      "tokens": [
+        {"t": "おかげ", "g": "dank", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "知らなかった", "r": "しらなかった", "ruby": [["知", "し"], ["らなかった", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "感じられるように", "r": "かんじられるように", "ruby": [["感", "かん"], ["じられるように", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dadurch fühlt sich der unbekannte Ort allmählich wie meine eigene Stadt an."
+    },
+    {
+      "tokens": [
+        {"t": "便利さ", "r": "べんりさ", "ruby": [["便利", "べんり"], ["さ", ""]], "g": "Bequemlichkeit"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くらべれば", "b": "くらべる", "g": "vergleichen", "j": 4},
+        {"t": "、"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5, "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Vergleicht man nur die Bequemlichkeit, liegt der Supermarkt vielleicht vorn."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "覚えて", "r": "おぼえて", "ruby": [["覚", "おぼ"], ["えて", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "安心", "r": "あんしん", "g": "Gefühl der Sicherheit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つながっている", "b": "つながる", "g": "führen zu, verbinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Trotzdem gibt ein Laden, der sich dein Gesicht merkt, dem Alltag Sicherheit."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たばかり",
+      "j": 3,
+      "de": "たばかり: gerade erst …",
+      "ex": "{起|お}きたばかりで、まだねむい。",
+      "exDe": "Ich bin gerade erst aufgestanden und noch müde."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜をきっかけに",
+      "j": 3,
+      "de": "をきっかけに: ausgelöst durch.",
+      "ex": "{旅行|りょこう}をきっかけに、{写真|しゃしん}を{始|はじ}めた。",
+      "exDe": "Durch eine Reise fing ich mit dem Fotografieren an."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "かもしれない: vielleicht.",
+      "ex": "{午後|ごご}は{雨|あめ}かもしれない。",
+      "exDe": "Nachmittags regnet es vielleicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "引っこしたころ、{筆者|ひっしゃ}がスーパーを利用していたのは、なぜか。",
+      "qDe": "Warum ging die Person anfangs in den Supermarkt?",
+      "options": ["{商店街|しょうてんがい}の店がどこも閉まっていたから", "スーパーのコロッケがおいしかったから", "店のおばさんと友だちだったから", "人と口をきかず、手早く買い物ができたから"],
+      "answer": 3,
+      "explain": "Satz 3: schnell fertig, ohne reden zu müssen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Die Läden waren nicht geschlossen.",
+          "ja": "閉まっていたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Kroketten stammen vom Metzger.",
+          "ja": "コロッケは肉屋の話です。",
+          "stellen": [[3, "コロッケのにおい"]]
+        },
+        {
+          "de": "Man kannte sich noch nicht.",
+          "ja": "まだ知り合いではありませんでした。",
+          "stellen": [[4, "初めて見る顔"]]
+        },
+        {
+          "de": "Umschreibt だれとも話さずに、みじかい時間で用事が終わる.",
+          "ja": "話さないで早く終わるからです。",
+          "stellen": [[2, "だれとも話さずに、みじかい時間で用事が終わる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が肉屋の前で立ち止まったのは、なぜか。",
+      "qDe": "Warum blieb die Person vor der Metzgerei stehen?",
+      "options": ["急に雨がひどくなったから", "おばさんに名前を呼ばれたから", "食欲をそそる{香|かお}りがしてきたから", "町の行事の紙がはってあったから"],
+      "answer": 2,
+      "explain": "Satz 4: vom Kroketten-Duft angelockt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Regen ist nur der Rahmen, nicht der Grund.",
+          "ja": "雨が理由ではありません。",
+          "stellen": [[3, "ある雨の夕方"]]
+        },
+        {
+          "de": "Sie kannte den Namen nicht.",
+          "ja": "呼ばれていません。",
+          "stellen": [[4, "初めて見る顔"]]
+        },
+        {
+          "de": "Umschreibt コロッケのにおいにさそわれて.",
+          "ja": "いいにおいがしたからです。",
+          "stellen": [[3, "コロッケのにおいにさそわれて"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "紙がはってあるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その店へ通うようになって、{筆者|ひっしゃ}はどう変わったか。",
+      "qDe": "Was änderte sich durch die Besuche?",
+      "options": ["スーパーへはまったく行けなくなった", "住んでいる町に、だんだん親しみがわいてきた", "料理をする時間がなくなった", "別の町へ引っこしたくなった"],
+      "answer": 1,
+      "explain": "Satz 8: Der fremde Ort fühlte sich nach und nach wie die eigene Stadt an.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 知らなかった土地が … 自分の町に感じられる.",
+          "ja": "町が{自分|じぶん}の町のように感じられます。",
+          "stellen": [[7, "少しずつ自分の町に感じられるようになった"]]
+        },
+        {
+          "de": "Im Gegenteil: Kochwissen wird gelernt.",
+          "ja": "料理の仕方を教えてもらっています。",
+          "stellen": [[6, "料理の仕方を教えてもらったり"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "引っこしたいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["便利でなくても、顔なじみの店には大切な{価値|かち}がある", "買い物は、速くて便利な店だけを選ぶべきだ", "{商店街|しょうてんがい}は、スーパーより何でも便利である", "店の人と話すのは、時間のむだである"],
+      "answer": 0,
+      "explain": "Satz 10: Ein Laden, der einen kennt, gibt Sicherheit.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Umschreibt 顔を覚えてくれる店 … 安心につながっている.",
+          "ja": "顔を知っている店は安心です。",
+          "stellen": [[9, "顔を覚えてくれる店があることは、暮らしの安心につながっている"]]
+        },
+        {
+          "de": "Bequemlichkeit allein zählt nicht.",
+          "ja": "それだけではありません。",
+          "stellen": [[9, "それでも"]]
+        },
+        {
+          "de": "Beim Komfort kann der Supermarkt vorn liegen.",
+          "ja": "便利さはスーパーが上かもしれません。",
+          "stellen": [[8, "スーパーのほうが上かもしれない"]]
+        },
+        {
+          "de": "Die Gespräche werden geschätzt.",
+          "ja": "話を楽しんでいます。",
+          "stellen": [[6, "聞いたりする"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

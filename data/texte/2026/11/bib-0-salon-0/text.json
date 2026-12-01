@@ -1,0 +1,56 @@
+{
+  "id": "bib-0-salon-0",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Friseursalon",
+  "title": [{"t": "ヘアサロン", "g": "Friseursalon"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "カット", "g": "Schneiden", "j": 1},
+        {"t": "、"},
+        {"t": "シャンプー", "g": "Shampoo"},
+        {"t": "、"},
+        {"t": "カラー", "g": "Färben", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パーマ", "g": "Dauerwelle"},
+        {"t": "も", "g": "auch"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "モデル", "g": "Model, Vorlage", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

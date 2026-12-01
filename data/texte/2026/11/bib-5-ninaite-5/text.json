@@ -1,0 +1,393 @@
+{
+  "id": "bib-5-ninaite-5",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Wer die Feste trägt",
+  "title": [
+    {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "支える", "r": "ささえる", "ruby": [["支", "ささ"], ["える", ""]], "g": "stützen", "j": 3},
+    {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Mensch, Person"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "担う", "r": "になう", "ruby": [["担", "にな"], ["う", ""]], "g": "tragen, übernehmen", "j": 1},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "減っている", "r": "へっている", "ruby": [["減", "へ"], ["っている", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "たいこ", "g": "Trommel", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たたく", "g": "klopfen", "j": 3},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "足りず", "r": "たりず", "ruby": [["足", "た"], ["りず", ""]], "b": "足りる", "g": "genügen", "j": 4},
+        {"t": "、"},
+        {"t": "三年", "r": "さんねん", "g": "drei Jahre"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "メンバー", "g": "Mitglied", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変えた", "r": "かえた", "ruby": [["変", "か"], ["えた", ""]], "b": "変える", "g": "wechseln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In einer Stadt fehlten Kinder, die beim Fest die Trommeln schlagen, weshalb man vor drei Jahren die Bedingungen für die Teilnahme änderte."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "地区", "r": "ちく", "g": "Viertel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "家の子", "r": "いえのこ", "ruby": [["家", "いえ"], ["の", ""], ["子", "こ"]], "g": "Kind eines Haushalts"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "限っていた", "r": "かぎっていた", "ruby": [["限", "かぎ"], ["っていた", ""]], "b": "限る", "g": "beschränken auf", "j": 3, "gr": "g1"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "受け入れる", "r": "うけいれる", "ruby": [["受", "う"], ["け", ""], ["入", "い"], ["れる", ""]], "g": "aufnehmen, empfangen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bis dahin war sie auf Kinder aus Familien im Viertel beschränkt, nun wurden auch Kinder von außerhalb aufgenommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "当初", "r": "とうしょ", "g": "anfangs", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "伝統", "r": "でんとう", "g": "Tradition", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "と", "g": "und"},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Anfangs gab es auch Stimmen, die fürchteten, die überlieferte Form könne zerbrechen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "通う", "r": "かよう", "ruby": [["通", "かよ"], ["う", ""]], "g": "regelmäßig hingehen", "j": 4},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "die Kinder"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "熱心な", "r": "ねっしんな", "ruby": [["熱心", "ねっしん"], ["な", ""]], "b": "熱心", "g": "eifrig", "j": 4},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "次第", "r": "しだい", "g": "sobald", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Doch als sie sahen, wie eifrig die Kinder zum Üben kamen, änderten offenbar auch die Gegner nach und nach ihre Meinung."
+    },
+    {
+      "tokens": [
+        {"t": "引っ越して", "r": "ひっこして", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["して", ""]], "b": "引っ越す", "g": "umziehen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知り合い", "r": "しりあい", "ruby": [["知", "し"], ["り", ""], ["合", "あ"], ["い", ""]], "g": "Bekannte", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "チャンス", "g": "Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Für zugezogene Familien ist das Fest auch eine Chance, in der Gegend Bekannte zu gewinnen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "伝統", "r": "でんとう", "g": "Tradition", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "変えない", "r": "かえない", "ruby": [["変", "か"], ["えない", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思われがちだ", "r": "おもわれがちだ", "ruby": [["思", "おも"], ["われがちだ", ""]], "b": "思う", "g": "oft gehalten werden für", "bg": "denken, halten für"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "担い手", "r": "にないて", "ruby": [["担", "にな"], ["い", ""], ["手", "て"]], "g": "Träger, Nachwuchs"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いなく", "b": "いる", "g": "いなくなる = verschwinden", "j": 5},
+        {"t": "なれば", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "守るべき", "r": "まもるべき", "ruby": [["守", "まも"], ["るべき", ""]], "b": "守る", "g": "schützen", "j": 3, "gr": "g2"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "消えて", "r": "きえて", "ruby": [["消", "き"], ["えて", ""]], "b": "消える", "g": "verschwinden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Doch gibt es niemanden mehr, der sie trägt, verschwindet gerade die Form, die man bewahren will."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残し", "r": "のこし", "ruby": [["残", "のこ"], ["し", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "広げる", "r": "ひろげる", "ruby": [["広", "ひろ"], ["げる", ""]], "g": "ausbreiten", "j": 3},
+        {"t": "勇気", "r": "ゆうき", "g": "Mut", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Es braucht wohl auch den Mut, das Wichtige zu bewahren und zugleich den Zugang zu öffnen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に限る (に限っていた)",
+      "j": 2,
+      "de": "„auf … beschränken“.",
+      "ex": "この{割引|わりびき}は{学生|がくせい}に{限|かぎ}ります。",
+      "exDe": "Der Rabatt gilt nur für Studierende."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜べき",
+      "j": 2,
+      "de": "„das, was man … sollte“.",
+      "ex": "{学|まな}ぶべきことはまだ{多|おお}い。",
+      "exDe": "Es gibt noch viel zu lernen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この町が三年前に変えたことは何か。",
+      "qDe": "Was änderte der Ort?",
+      "options": ["祭りを開く日を、年に二回に増やしたこと。", "{太鼓|たいこ}をたたく役を、大人だけに任せたこと。", "地区の外に住む子どもも、参加できるようにしたこと。", "練習の回数を、これまでより少なくしたこと。"],
+      "answer": 2,
+      "explain": "Satz 3: Auch Kinder von außerhalb dürfen mitmachen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das Datum wird nicht erwähnt.",
+          "ja": "回数の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kinder trommeln weiterhin.",
+          "ja": "子どもがたたいています。",
+          "stellen": [[4, "子どもたち"]]
+        },
+        {
+          "de": "Das umschreibt die Öffnung für Auswärtige.",
+          "ja": "町の外の子も入れるようになりました。",
+          "stellen": [[2, "町の外の子も受け入れる"]]
+        },
+        {
+          "de": "Weniger Proben werden nicht beschrieben.",
+          "ja": "練習を減らした話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "反対していた人の考えが変わったのは、なぜか。",
+      "qDe": "Warum änderten die Gegner ihre Meinung?",
+      "options": ["子どもが{一生懸命|いっしょうけんめい}に取り組む{姿|すがた}を目にしたから。", "町の人口が、急に増えるようになったから。", "{伝統|でんとう}の形を変えないと、約束されたから。", "引っ越してきた家族が、寄付をしたから。"],
+      "answer": 0,
+      "explain": "Satz 5: der Eifer der Kinder beim Üben.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt den beobachteten Übungseifer.",
+          "ja": "熱心に練習する様子を見たからです。",
+          "stellen": [[4, "熱心な様子を見て"]]
+        },
+        {
+          "de": "Bevölkerungszahlen kommen nicht vor.",
+          "ja": "人口の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Zusage wird nicht erwähnt.",
+          "ja": "約束の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Spenden ist keine Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "引っ越してきた家族にとって、祭りはどんな意味があるか。",
+      "qDe": "Was bedeutet das Fest für Zugezogene?",
+      "options": ["地区の決まりを、{厳|きび}しく教えられる場である。", "子どもの勉強の時間を、減らす原因である。", "前に住んでいた町を、思い出すだけの日である。", "近所の人と顔なじみになるきっかけである。"],
+      "answer": 3,
+      "explain": "Satz 6: Gelegenheit, Bekannte zu finden.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Von Regeln ist nicht die Rede.",
+          "ja": "決まりの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lernzeit kommt nicht vor.",
+          "ja": "勉強の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Heimweh wird nicht erwähnt.",
+          "ja": "前の町の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Bekanntschaften in der Gegend knüpfen.",
+          "ja": "知り合いを作る機会です。",
+          "stellen": [[5, "知り合いを作るチャンス"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["{伝統|でんとう}は、少しも変えずに受けつぐことが何より大切だ。", "{核|かく}になる{部分|ぶぶん}は{保|たも}ちつつ、参加しやすくする決断も要る。", "担い手が足りない祭りは、早く終わりにするのがよい。", "町の外の人は、見る側にとどまるべきである。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: Wichtiges bewahren und sich öffnen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Gegen reines Festhalten argumentiert der Text.",
+          "ja": "変えないだけでは消えてしまいます。",
+          "stellen": [[7, "守るべき形そのものが消えてしまう"]]
+        },
+        {
+          "de": "Das umschreibt: bewahren und die Tür weiter öffnen.",
+          "ja": "大事な{部分|ぶぶん}を残して、入り口を広げます。",
+          "stellen": [[8, "入り口を広げる"]]
+        },
+        {
+          "de": "Ein Ende wird nicht vorgeschlagen.",
+          "ja": "やめろとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Aufnahme Auswärtiger wird gerade begrüßt.",
+          "ja": "外の子も受け入れています。",
+          "stellen": [[2, "受け入れる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

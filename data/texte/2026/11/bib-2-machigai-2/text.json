@@ -1,0 +1,338 @@
+{
+  "id": "bib-2-machigai-2",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Eine Mail von Unbekannt",
+  "title": [
+    {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+    {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+    {"t": "から"},
+    {"t": "の"},
+    {"t": "メール", "g": "E-Mail, Nachricht"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ある", "g": "ein gewisser", "j": 5},
+        {"t": "夜", "r": "よる", "g": "Nacht, Abend", "j": 5},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "から"},
+        {"t": "メール", "g": "E-Mail, Nachricht"},
+        {"t": "が"},
+        {"t": "来ました", "r": "きました", "ruby": [["来", "き"], ["ました", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Eines Abends kam eine E-Mail von einer unbekannten Person."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "の"},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "北口", "r": "きたぐち", "g": "Nordausgang"},
+        {"t": "で"},
+        {"t": "待っています", "r": "まっています", "ruby": [["待", "ま"], ["っています", ""]], "b": "待つ", "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "„Ich warte morgen um zehn Uhr am Nordausgang des Bahnhofs."
+    },
+    {
+      "tokens": [
+        {"t": "ケーキ", "g": "Kuchen, Torte", "j": 4},
+        {"t": "は"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "tragen, mitbringen", "j": 5},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"},
+        {"t": "」"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Den Kuchen bringe ich mit.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ちがう", "g": "anders, falsch sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "しまった", "b": "しまう", "g": "(leider) …", "j": 4},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Weil ich den Namen nicht kannte, dachte ich, sie sei an die falsche Person geschickt worden."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "まま", "g": "Zustand; so wie es ist", "j": 4},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "メール", "g": "E-Mail, Nachricht"},
+        {"t": "が"},
+        {"t": "とどかなかった", "b": "とどく", "g": "ankommen (Post)", "j": 3},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "が"},
+        {"t": "こまる", "g": "in Schwierigkeiten sein", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "も", "gr": "g1"},
+        {"t": "しれません", "b": "しれる", "g": "(in かもしれない) vielleicht", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Aber wenn es so bliebe, könnte der Freund, bei dem die Mail nicht ankam, Schwierigkeiten bekommen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "アドレス", "g": "Adresse (E-Mail)"},
+        {"t": "が"},
+        {"t": "ちがうよう", "b": "ちがう", "g": "anders, falsch sein", "j": 5, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "よ", "gr": "g2"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を"},
+        {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb habe ich geantwortet: „Anscheinend ist die Adresse falsch.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に"},
+        {"t": "「"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "Bescheid sagen", "j": 5},
+        {"t": "くださって", "b": "くださる", "g": "(höflich) für mich tun", "j": 4},
+        {"t": "、"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) sein", "j": 4},
+        {"t": "。"},
+        {"t": "たすかりました", "b": "たすかる", "g": "geholfen sein", "j": 3},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いう", "g": "mit den Worten", "j": 5},
+        {"t": "メール", "g": "E-Mail, Nachricht"},
+        {"t": "が"},
+        {"t": "来ました", "r": "きました", "ruby": [["来", "き"], ["ました", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "会った", "r": "あった", "ruby": [["会", "あ"], ["った", ""]], "b": "会う", "g": "treffen", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache; 〜たことがない = noch nie", "j": 4, "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "ない", "g": "nicht", "j": 5, "gr": "g3"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "次の日", "r": "つぎのひ", "ruby": [["次", "つぎ"], ["の", ""], ["日", "ひ"]], "g": "der nächste Tag"},
+        {"t": "の"},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, macht Spaß", "j": 5},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "いい", "g": "gut; 〜といい = hoffentlich", "j": 5},
+        {"t": "な"},
+        {"t": "と"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich bin dieser Person nie begegnet, aber am nächsten Tag um zehn habe ich ihr einen schönen Tag gewünscht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "Einfache Form + かもしれない: „vielleicht …“.",
+      "ex": "あしたは{雪|ゆき}かもしれません。",
+      "exDe": "Vielleicht schneit es morgen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようだ",
+      "j": 4,
+      "de": "Einfache Form + ようだ: Vermutung nach dem, was man sieht („es scheint“).",
+      "ex": "だれもいないようです。",
+      "exDe": "Es scheint niemand da zu sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たことがない",
+      "j": 4,
+      "de": "た-Form + ことがない: etwas noch nie getan haben.",
+      "ex": "{北海道|ほっかいどう}へ{行|い}ったことがありません。",
+      "exDe": "Ich war noch nie in Hokkaido."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめのメールを読んで、「わたし」はどう思いましたか。",
+      "qDe": "Was dachte „ich“ nach der ersten Mail?",
+      "options": ["友だちが名前をかえたと思った", "{自分|じぶん}をパーティーによんでいると思った", "送るあいてをまちがえたと思った", "店からのお知らせだと思った"],
+      "answer": 2,
+      "explain": "Satz 4: an die falsche Person geschickt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Der Name ist unbekannt – von einem Freund ist nicht die Rede.",
+          "ja": "知らない人の名前です。",
+          "stellen": [[3, "知らない名前だった"]]
+        },
+        {
+          "de": "„Ich“ glaubt gerade nicht, gemeint zu sein.",
+          "ja": "{自分|じぶん}へのメールではないと思いました。",
+          "stellen": [[3, "ちがう人に送ってしまった"]]
+        },
+        {
+          "de": "送るあいてをまちがえた umschreibt ちがう人に送ってしまった.",
+          "ja": "ちがう人に送ったのだと思いました。",
+          "stellen": [[3, "ちがう人に送ってしまったのだ"]]
+        },
+        {
+          "de": "Nichts deutet auf Werbung eines Ladens hin.",
+          "ja": "店のメールではありません。",
+          "stellen": [[0, "知らない人から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」がへんじを書いたのは、どうしてですか。",
+      "qDe": "Warum hat „ich“ geantwortet?",
+      "options": ["ケーキがほしかったから", "ほんとうに知らせたい人につたわらないとたいへんだから", "知らない人と友だちになりたかったから", "駅の北口へ行けないと{伝|つた}えたかったから"],
+      "answer": 1,
+      "explain": "Satz 5: Sonst hätte die gemeinte Person ein Problem.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Um den Kuchen ging es „ich“ nicht.",
+          "ja": "ケーキはりゆうではありません。",
+          "stellen": [[2, "ケーキ"]]
+        },
+        {
+          "de": "Das umschreibt: Der Freund, den die Mail nicht erreicht, käme in Schwierigkeiten.",
+          "ja": "友だちがこまるかもしれないからです。",
+          "stellen": [[4, "メールがとどかなかった友だちがこまるかもしれません"]]
+        },
+        {
+          "de": "Eine Freundschaft sucht „ich“ nicht.",
+          "ja": "友だちになりたいとは書いてありません。",
+          "stellen": [[7, "会ったこともない人"]]
+        },
+        {
+          "de": "„Ich“ war gar nicht eingeladen und sagt nichts ab.",
+          "ja": "「わたし」はよばれていません。",
+          "stellen": [[1, "駅の北口"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "さいごの文から、どんなことが{分|わ}かりますか。",
+      "qDe": "Was zeigt der letzte Satz?",
+      "options": ["十時に駅へ見に行った", "知らない人の一日がうまくいくようにねがった", "その人ともう一度メールをしたいと思った", "{次|つぎ}の{日|ひ}は{自分|じぶん}のたん生日だった"],
+      "answer": 1,
+      "explain": "Satz 8: Hoffentlich wird es ein schöner Tag.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Hingegangen ist „ich“ nicht, nur daran gedacht.",
+          "ja": "駅へは行っていません。",
+          "stellen": [[7, "次の日の十時には"]]
+        },
+        {
+          "de": "うまくいくようにねがう umschreibt 楽しい一日になるといいな.",
+          "ja": "楽しい一日になってほしいと思いました。",
+          "stellen": [[7, "楽しい一日になるといいなと思いました"]]
+        },
+        {
+          "de": "Von weiteren Mails ist keine Rede.",
+          "ja": "もう一度とは書いてありません。",
+          "stellen": [[7, "会ったこともない人"]]
+        },
+        {
+          "de": "Wessen Geburtstag es ist, sagt der Text nicht – schon gar nicht der eigene.",
+          "ja": "{自分|じぶん}のたん生日ではありません。",
+          "stellen": [[7, "次の日"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「こまるかもしれません」の意味はどれですか。",
+      "qDe": "Was bedeutet „こまるかもしれません“?",
+      "options": ["きっとこまるはずがない", "こまることもあるだろう", "こまってはいけない", "こまっているのを見た"],
+      "answer": 1,
+      "explain": "かもしれない = vielleicht, es ist möglich.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das hieße „kann unmöglich Probleme haben“.",
+          "ja": "反対の意味です。",
+          "stellen": [[4, "かもしれません"]]
+        },
+        {
+          "de": "こまることもあるだろう: es ist möglich.",
+          "ja": "こまることもある、という意味です。",
+          "stellen": [[4, "こまるかもしれません"]]
+        },
+        {
+          "de": "Ein Verbot steckt nicht darin.",
+          "ja": "「いけない」の意味はありません。",
+          "stellen": [[4, "こまる"]]
+        },
+        {
+          "de": "Gesehen hat „ich“ nichts, es ist eine Vermutung.",
+          "ja": "見たことではありません。",
+          "stellen": [[4, "かもしれません"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

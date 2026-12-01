@@ -1,0 +1,269 @@
+{
+  "id": "bib-1-niwa1-1",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Blumen im Garten",
+  "title": [
+    {"t": "にわ", "g": "Garten", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "花", "r": "はな", "g": "Blume", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "にわ", "g": "Garten", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はる", "g": "Frühling", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "、"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5, "gr": "g2"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5, "gr": "g2"},
+        {"t": "や", "g": "(Partikel: und)", "gr": "g2"},
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "さきます", "b": "さく", "g": "blühen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Frühling blühen weiße und rote Blumen."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎あさ", "r": "まいあさ", "ruby": [["毎", "まい"], ["あさ", ""]], "g": "jeden Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やります", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Meine Mutter gießt jeden Morgen."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "てつだいます", "b": "てつだう", "g": "helfen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "きれいな", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "チューリップ", "g": "Tulpe"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "さきました", "b": "さく", "g": "blühen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Gestern ist eine schöne Tulpe aufgeblüht."
+    },
+    {
+      "tokens": [
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とって", "b": "とる", "g": "(しゃしんをとる = fotografieren)", "j": 5},
+        {"t": "、"},
+        {"t": "おじいさん", "g": "Großvater", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe ein Foto gemacht und es meinem Großvater per E-Mail geschickt."
+    },
+    {
+      "tokens": [
+        {"t": "おじいさん", "g": "Großvater", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "よろこびました", "b": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "にわ", "g": "Garten", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "すきな", "b": "すき", "g": "Lieblings-", "j": 5},
+        {"t": "ばしょ", "g": "Platz, Ort", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜になると",
+      "j": 4,
+      "de": "Nomen + になると: immer wenn es … wird.",
+      "ex": "{夏|なつ}になると、{海|うみ}へ{行|い}きます。",
+      "exDe": "Im Sommer fahre ich immer ans Meer."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜や〜",
+      "j": 5,
+      "de": "A や B: A und B (unter anderem).",
+      "ex": "つくえに{本|ほん}やペンがあります。",
+      "exDe": "Auf dem Tisch liegen Bücher, Stifte und so weiter."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{毎朝|まいあさ}、水をやるのはだれですか。",
+      "qDe": "Wer gießt jeden Morgen?",
+      "options": ["おじいさん", "お父さん", "お母さん", "友だち"],
+      "answer": 2,
+      "explain": "Satz 3: die Mutter.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Der Großvater bekommt das Foto.",
+          "ja": "おじいさんはメールをもらいました。",
+          "stellen": []
+        },
+        {
+          "de": "Der Vater kommt nicht vor.",
+          "ja": "父はいません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: die Mutter.",
+          "ja": "母です。",
+          "stellen": [[2, "母は毎あさ"]]
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちはいません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "きのう、何がさきましたか。",
+      "qDe": "Was blühte gestern?",
+      "options": ["チューリップ", "さくら", "ひまわり", "バラ"],
+      "answer": 0,
+      "explain": "Satz 5: eine schöne Tulpe.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: eine schöne Tulpe.",
+          "ja": "チューリップです。",
+          "stellen": [[4, "チューリップがさきました"]]
+        },
+        {
+          "de": "Kirschblüten kommen nicht vor.",
+          "ja": "さくらではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sonnenblumen kommen nicht vor.",
+          "ja": "ひまわりではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Rosen kommen nicht vor.",
+          "ja": "バラではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人はおじいさんに何をしましたか。",
+      "qDe": "Was schickte die Person dem Großvater?",
+      "options": ["{花|はな}を{持|も}って行きました。", "{花|はな}のしゃしんをおくりました。", "電話をしました。", "にわの{手|て}つだいをたのみました。"],
+      "answer": 1,
+      "explain": "Satz 6: ein Foto per Mail.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Blumen wurden nicht gebracht.",
+          "ja": "{持|も}って行っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ein Foto per Mail.",
+          "ja": "しゃしんをメールしました。",
+          "stellen": [[5, "しゃしんをとって"]]
+        },
+        {
+          "de": "Angerufen wurde nicht.",
+          "ja": "電話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Hilfe bat niemand.",
+          "ja": "たのんでいません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「白い」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 白い?",
+      "options": ["あかい", "あおい", "しろい", "くろい"],
+      "answer": 2,
+      "explain": "白い liest man しろい.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "あかい schreibt man 赤い.",
+          "ja": "あかいは赤いです。",
+          "stellen": []
+        },
+        {
+          "de": "あおい schreibt man 青い.",
+          "ja": "あおいは青いです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 白い liest man しろい.",
+          "ja": "白い（しろい）です。",
+          "stellen": [[1, "白い"]]
+        },
+        {
+          "de": "くろい schreibt man 黒い.",
+          "ja": "くろいは黒いです。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

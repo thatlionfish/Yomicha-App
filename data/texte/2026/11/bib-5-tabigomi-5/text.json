@@ -1,0 +1,388 @@
+{
+  "id": "bib-5-tabigomi-5",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Wohin mit dem Reisemüll?",
+  "title": [
+    {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ごみ", "g": "Müll", "j": 4},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "どこ", "g": "wo", "j": 5},
+    {"t": "へ", "g": "an"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べ歩き", "r": "たべあるき", "ruby": [["食", "た"], ["べ", ""], ["歩", "ある"], ["き", ""]], "g": "Essen im Gehen, Schlemmertour"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しんだ", "r": "たのしんだ", "ruby": [["楽", "たの"], ["しんだ", ""]], "b": "楽しむ", "g": "genießen"},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "捨てる", "r": "すてる", "ruby": [["捨", "す"], ["てる", ""]], "g": "wegwerfen", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見つからず", "r": "みつからず", "ruby": [["見", "み"], ["つからず", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "観光地", "r": "かんこうち", "g": "Touristenort"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置く", "r": "おく", "ruby": [["置", "お"], ["く", ""]], "g": "legen", "j": 5},
+        {"t": "ごみ箱", "r": "ごみばこ", "ruby": [["ごみ", ""], ["箱", "ばこ"]], "g": "Mülleimer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "g": "Bewegung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In vielen Touristenorten gibt es die Tendenz, die Mülleimer an den Straßen zu verringern."
+    },
+    {
+      "tokens": [
+        {"t": "回収", "r": "かいしゅう", "g": "Abholung, Einsammeln", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "、"},
+        {"t": "置けば", "r": "おけば", "ruby": [["置", "お"], ["けば", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "空", "r": "から", "g": "Himmel", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ペットボトル", "g": "PET-Flasche"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あふれて", "b": "あふれる", "g": "überquellen", "j": 2},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Denn das Leeren kostet Geld, und stellt man welche auf, quellen sie sofort von leeren PET-Flaschen und Ähnlichem über."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "、"},
+        {"t": "観光客", "r": "かんこうきゃく", "g": "Touristen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "植木", "r": "うえき", "g": "Gartenpflanzen, Büsche", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かげ", "g": "Schatten, Versteck", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "押し込んで", "r": "おしこんで", "ruby": [["押", "お"], ["し", ""], ["込", "こ"], ["んで", ""]], "b": "押し込む", "g": "hineinstopfen", "j": 1},
+        {"t": "立ち去る", "r": "たちさる", "ruby": [["立", "た"], ["ち", ""], ["去", "さ"], ["る", ""]], "g": "weggehen", "j": 1},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Infolgedessen stopfen manche Touristen ihren Müll in den Schatten von Zierpflanzen und gehen weg."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "片づけ", "r": "かたづけ", "ruby": [["片", "かた"], ["づけ", ""]], "g": "Aufräumen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Für die Anwohner wiederum ist das tägliche Aufräumen eine große Last."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "売った", "r": "うった", "ruby": [["売", "う"], ["った", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "入れ物", "r": "いれもの", "ruby": [["入", "い"], ["れ", ""], ["物", "もの"]], "g": "Behälter", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引き取る", "r": "ひきとる", "ruby": [["引", "ひ"], ["き", ""], ["取", "と"], ["る", ""]], "g": "abholen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "ルール", "g": "Regeln", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In einem Ort wurde die Regel eingeführt, dass der Laden, der das Essen verkauft hat, auch die Verpackung zurücknimmt."
+    },
+    {
+      "tokens": [
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "終えるように", "r": "おえるように", "ruby": [["終", "お"], ["えるように", ""]], "b": "終える", "g": "beenden", "j": 3},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "汚れ", "r": "よごれ", "ruby": [["汚", "よご"], ["れ", ""]], "g": "Schmutz", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見えて", "r": "みえて", "ruby": [["見", "み"], ["えて", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Seitdem essen die Kunden vor dem Laden auf, und die Verschmutzung der Straßen soll sichtbar abgenommen haben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "出た", "r": "でた", "ruby": [["出", "で"], ["た", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "持ち帰る", "r": "もちかえる", "ruby": [["持", "も"], ["ち", ""], ["帰", "かえ"], ["る", ""]], "g": "mit nach Hause nehmen"},
+        {"t": "くらい", "g": "ungefähr, wenigstens"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "心がまえ", "r": "こころがまえ", "ruby": [["心", "こころ"], ["がまえ", ""]], "g": "innere Haltung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持ちたい", "r": "もちたい", "ruby": [["持", "も"], ["ちたい", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5, "gr": "g2"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Auch Reisende sollten die Einstellung haben, den eigenen Müll mit nach Hause zu nehmen."
+    },
+    {
+      "tokens": [
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "暮らしている", "r": "くらしている", "ruby": [["暮", "く"], ["らしている", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Schließlich ist der besuchte Ort für jemanden der Alltag."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "„für (aus Sicht von)“.",
+      "ex": "{私|わたし}にとって、{大切|たいせつ}な{一日|いちにち}だった。",
+      "exDe": "Für mich war es ein wichtiger Tag."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たいものだ",
+      "j": 2,
+      "de": "„man sollte / möchte doch wirklich …“.",
+      "ex": "{約束|やくそく}は{守|まも}りたいものだ。",
+      "exDe": "Versprechen möchte man doch wirklich halten."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "観光地でごみ箱を減らす動きがあるのは、なぜか。",
+      "qDe": "Warum werden Mülleimer abgebaut?",
+      "options": ["集めるのにお金がかかり、すぐいっぱいになるから。", "観光客が、ごみを必ず持ち帰るようになったから。", "町の人が、掃除をやめたいと言い出したから。", "木を植えるための場所が、足りなくなったから。"],
+      "answer": 0,
+      "explain": "Satz 3: Kosten und Überfüllung.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Das umschreibt Kosten der Abholung und schnelles Überquellen.",
+          "ja": "費用がかかって、すぐあふれるからです。",
+          "stellen": [[2, "回収に費用がかかる"]]
+        },
+        {
+          "de": "Gerade nicht alle nehmen Müll mit.",
+          "ja": "ごみを捨てて行く人もいます。",
+          "stellen": [[3, "押し込んで立ち去る"]]
+        },
+        {
+          "de": "Eine solche Äußerung kommt nicht vor.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Platz für Bäume ist kein Grund.",
+          "ja": "木を植える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "地元の住民が大きな負担だと感じるのは、何か。",
+      "qDe": "Was belastet die Anwohner?",
+      "options": ["観光客に、毎朝食べ物を用意しなければならないこと。", "ごみ箱を買う代金を、{自分|じぶん}たちで払わされること。", "残されたごみを、日ごとに片づけなければならないこと。", "店から出る入れ物を、家まで運ばされること。"],
+      "answer": 2,
+      "explain": "Satz 5: das morgendliche Aufräumen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Essen zubereiten müssen sie nicht.",
+          "ja": "食べ物を作る話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Kaufkosten steht nichts da.",
+          "ja": "代金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das tägliche Aufräumen jeden Morgen.",
+          "ja": "毎朝の片づけが大変だからです。",
+          "stellen": [[4, "毎朝の片づけ"]]
+        },
+        {
+          "de": "Die Behälter nehmen die Läden zurück.",
+          "ja": "入れ物は店が引き取ります。",
+          "stellen": [[5, "店がその入れ物を引き取る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある町でルールを作った{結果|けっか}、どうなったか。",
+      "qDe": "Was bewirkte die Regel in einem Ort?",
+      "options": ["店が次つぎに閉まり、観光客が来なくなった。", "客が入れ物を持ち帰り、家で使うようになった。", "道に置くごみ箱が、前よりも多くなった。", "その場で食べる客が増えて、通りがきれいになった。"],
+      "answer": 3,
+      "explain": "Satz 7: Man isst vor dem Laden, die Straße ist sauberer.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Schließungen werden nicht erwähnt.",
+          "ja": "店が閉まる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mitnehmen der Behälter ist nicht der Effekt.",
+          "ja": "入れ物は店に返します。",
+          "stellen": [[5, "引き取る"]]
+        },
+        {
+          "de": "Von mehr Eimern ist keine Rede.",
+          "ja": "ごみ箱が増えたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Essen vor dem Laden und weniger Schmutz.",
+          "ja": "店の前で食べて、汚れが減りました。",
+          "stellen": [[6, "道の汚れは目に見えて減った"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が言いたいことは何か。",
+      "qDe": "Was will der Verfasser sagen?",
+      "options": ["観光地は、道のごみ箱を必ず増やすべきである。", "訪れる人は、土地の生活を考えて行動するべきだ。", "食べ歩きは、法律で禁止するのが一番よい。", "掃除は、地元の人の仕事として任せておけばよい。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: Rücksicht auf den Lebensort anderer.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Mehr Eimer werden nicht gefordert.",
+          "ja": "ごみ箱を増やせとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Der Reiseort ist anderer Leute Alltag.",
+          "ja": "旅行者も町の暮らしを考えるべきです。",
+          "stellen": [[8, "だれかが毎日暮らしている場所"]]
+        },
+        {
+          "de": "Ein Verbot wird nicht vorgeschlagen.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade das hält der Verfasser für falsch.",
+          "ja": "旅の側も責任を持つべきです。",
+          "stellen": [[7, "持ち帰る"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

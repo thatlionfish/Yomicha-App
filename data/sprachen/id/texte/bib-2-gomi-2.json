@@ -1,0 +1,122 @@
+{
+ "titel": "Cara membuang sampah",
+ "woerter": {
+  "(in について) über": "(dalam について) tentang",
+  "über, zu": "tentang",
+  "bisher": "selama ini",
+  "bitte": "tolong",
+  "Müll": "sampah",
+  "Art, etwas hinauszustellen": "cara membuang",
+  "Wohnhaus, Mietshaus": "apartemen",
+  "alle (höflich)": "Anda sekalian",
+  "Mitteilung": "pemberitahuan",
+  "mitteilen": "memberitahukan",
+  "tun, machen": "melakukan",
+  "nächsten Monat": "bulan depan",
+  "der Erste (des Monats)": "tanggal satu",
+  "Plastik": "plastik",
+  "hinausstellen": "mengeluarkan",
+  "Wochentag": "hari (dalam seminggu)",
+  "sich ändern": "berubah",
+  "jetzt": "sekarang",
+  "Dienstag": "hari Selasa",
+  "von nun an": "mulai sekarang",
+  "Freitag": "hari Jumat",
+  "werden": "menjadi",
+  "Morgen": "pagi",
+  "halb neun": "pukul setengah sembilan",
+  "acht": "delapan",
+  "Uhr": "pukul",
+  "halb": "setengah",
+  "bis spätestens": "paling lambat",
+  "Inneres": "bagian dalam",
+  "nachdem": "setelah",
+  "zu sehen sein": "terlihat",
+  "Beutel, Tüte": "kantong",
+  "hineintun": "memasukkan",
+  "der Tag davor": "hari sebelumnya",
+  "vorher": "sebelum",
+  "Tag": "hari",
+  "Nacht, Abend": "malam",
+  "Vogel": "burung",
+  "öffnen": "membuka",
+  "Sache; 〜ことがある = manchmal": "hal; 〜ことがある = kadang-kadang",
+  "es gibt; vorkommen": "ada; terjadi",
+  "weil": "karena",
+  "lassen, aufhören": "berhenti, jangan dilakukan",
+  "schmutzig werden": "menjadi kotor",
+  "Ding": "barang",
+  "Wasser": "air",
+  "waschen": "mencuci",
+  "verstehen": "mengerti",
+  "nebenan": "sebelah",
+  "Haus": "rumah",
+  "wohnen": "tinggal",
+  "Vermieterin, Vermieter": "pemilik kontrakan",
+  "Yamashita (Familienname)": "Yamashita (nama keluarga)",
+  "fragen": "bertanya"
+ },
+ "fragen": [
+  {
+   "frage": "Mulai bulan depan, kapan sampah plastik dikeluarkan?",
+   "erklaerung": "Kalimat 3 dan 4: hari baru Jumat, pagi paling lambat 8.30.",
+   "gruende": [
+    "Selasa adalah hari yang lama.",
+    "Kamis malam adalah malam sebelumnya – justru dilarang.",
+    "Hari barunya Jumat, dikeluarkan pagi hari.",
+    "Harus sudah keluar pukul 8.30 pagi; malam terlambat."
+   ]
+  },
+  {
+   "frage": "Mengapa sampah tidak boleh dikeluarkan malam sebelumnya?",
+   "erklaerung": "Kalimat 5: burung kadang membuka kantongnya.",
+   "gruende": [
+    "Ini sama dengan 鳥がふくろを開けることがあります.",
+    "Soal tidur tidak disebut.",
+    "Hujan tidak disebut.",
+    "Jalan gelap tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan pada barang yang kotor?",
+   "erklaerung": "Kalimat 6: cuci dengan air dulu, baru masukkan.",
+   "gruende": [
+    "Tidak diminta kantong terpisah.",
+    "Selasa tidak berlaku lagi, dan harus dicuci dulu.",
+    "Pemilik hanya untuk bertanya.",
+    "きれいにしてから sama dengan 水であらったあとで."
+   ]
+  },
+  {
+   "frage": "Apa arti 八時半までに?",
+   "erklaerung": "までに = paling lambat pada waktu itu.",
+   "gruende": [
+    "Setelah 8.30 sudah terlambat.",
+    "までに: pada waktu itu atau lebih awal.",
+    "Lebih awal juga boleh.",
+    "“Mulai 8.30” adalah 八時半から."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + について: “tentang …”.",
+   "beispiel": "Saya akan berbicara tentang budaya Jepang."
+  },
+  "g2": {
+   "bedeutung": "Waktu + までに: paling lambat pada waktu itu.",
+   "beispiel": "Tolong pulang paling lambat pukul lima."
+  },
+  "g3": {
+   "bedeutung": "Bentuk kamus + ことがある: “kadang-kadang terjadi …”.",
+   "beispiel": "Di musim dingin kereta kadang berhenti."
+  }
+ },
+ "saetze": {
+  "2": "Selama ini hari Selasa, mulai sekarang menjadi hari Jumat.",
+  "3": "Harap keluarkan sebelum pukul 8.30 pagi dalam kantong yang isinya terlihat.",
+  "4": "Jangan keluarkan pada malam sebelumnya, karena burung bisa membuka kantongnya.",
+  "5": "Barang yang kotor harap dicuci dengan air dulu sebelum dimasukkan.",
+  "6": "Jika ada yang tidak jelas, tanyakan kepada pemilik apartemen, Yamashita, yang tinggal di rumah sebelah."
+ }
+}

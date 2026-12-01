@@ -1,0 +1,99 @@
+{
+ "titel": "A trip on the shinkansen",
+ "woerter": {
+  "Shinkansen (Schnellzug)": "shinkansen",
+  "(Zugehörigkeit)": "(of)",
+  "Reise": "trip",
+  "nächsten Monat": "next month",
+  "Osaka": "Osaka",
+  "gehen": "to go",
+  "Tokio": "Tokyo",
+  "zwei Stunden": "two hours",
+  "halb": "half",
+  "ist": "is",
+  "Fahrkarte": "ticket",
+  "(Thema)": "(topic)",
+  "Internet": "internet",
+  "kaufen": "to buy",
+  "Fenster": "window",
+  "Nähe": "near",
+  "Sitzplatz": "seat",
+  "(Subjekt)": "(subject)",
+  "gut": "good",
+  "Wetter": "weather",
+  "Fuji (Name)": "Fuji (name)",
+  "Berg": "mountain",
+  "zu sehen sein": "to be visible",
+  "Zug": "train",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "Lunchbox": "boxed lunch",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Hotel": "hotel",
+  "Bahnhof": "station",
+  "vor": "before",
+  "sehr": "very",
+  "Vorfreude": "looking forward",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "How long does the trip take?",
+   "erklaerung": "Sentence 2: two and a half hours.",
+   "gruende": [
+    "The half hour is missing.",
+    "Twelve and a half hours is wrong.",
+    "Sentence 2: two and a half hours.",
+    "Thirty minutes is wrong."
+   ]
+  },
+  {
+   "frage": "How was the ticket bought?",
+   "erklaerung": "Sentence 3: online.",
+   "gruende": [
+    "Sentence 3: online.",
+    "Not at the station.",
+    "Not at the hotel.",
+    "It was not a present."
+   ]
+  },
+  {
+   "frage": "What can be seen in good weather?",
+   "erklaerung": "Sentence 5: Mount Fuji.",
+   "gruende": [
+    "The sea is not mentioned.",
+    "The hotel is by the station.",
+    "No castle is mentioned.",
+    "Sentence 5: Mount Fuji."
+   ]
+  },
+  {
+   "frage": "What does 見えます mean?",
+   "erklaerung": "見える = to be visible.",
+   "gruende": [
+    "That would be “go to see”.",
+    "見える: something is visible.",
+    "That would be “to show”.",
+    "That would be a wish."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Place + から: from …",
+   "beispiel": "I came from Tokyo."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + たい: want to …",
+   "beispiel": "I want to drink water."
+  }
+ },
+ "saetze": {
+  "1": "It's two and a half hours from Tokyo by Shinkansen.",
+  "2": "I bought the ticket online.",
+  "4": "If the weather is good, you can see Mt. Fuji.",
+  "6": "The hotel is in front of the station."
+ }
+}

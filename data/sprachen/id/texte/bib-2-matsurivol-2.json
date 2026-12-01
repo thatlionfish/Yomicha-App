@@ -1,0 +1,122 @@
+{
+ "titel": "Membantu di festival",
+ "woerter": {
+  "Fest": "festival",
+  "(Zugehörigkeit)": "(dari)",
+  "Mithilfe": "bantuan",
+  "Sommer": "musim panas",
+  "zum ersten Mal": "pertama kali",
+  "(Objekt)": "(objek)",
+  "machen": "melakukan",
+  "ich": "aku",
+  "Aufgabe": "tugas",
+  "(Thema)": "(topik)",
+  "klein": "kecil",
+  "Kind": "anak",
+  "Goldfischfangen": "menangkap ikan mas",
+  "wie es geht": "cara melakukan",
+  "erklären": "menjelaskan",
+  "(macht aus Verb ein Nomen)": "(mengubah kata kerja menjadi kata benda)",
+  "ist": "adalah",
+  "Japanisch": "bahasa Jepang",
+  "Erklärung": "penjelasan",
+  "Sorge": "khawatir",
+  "(Subjekt)": "(subjek)",
+  "Kinder": "anak-anak",
+  "oft": "sering",
+  "zuhören": "mendengarkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "geschickt": "pandai",
+  "schöpfen können": "bisa menyendok",
+  "weinen": "menangis",
+  "schon": "sudah",
+  "einmal": "sekali",
+  "(für jemanden) tun": "melakukan (untuk orang)",
+  "Ende": "akhir",
+  "Zeit": "masa",
+  "werden": "menjadi",
+  "Viertel": "kampung",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "kalt": "dingin",
+  "Tee": "teh",
+  "wieder": "lagi",
+  "nächstes Jahr": "tahun depan",
+  "auch": "juga",
+  "Bitte": "permohonan",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "sagen": "berkata",
+  "sehr": "sangat",
+  "froh": "senang",
+  "sehen": "melihat",
+  "nur": "hanya",
+  "von (Absender)": "dari",
+  "Teilnahme": "ikut serta",
+  "Erinnerung": "kenangan",
+  "bleiben": "tertinggal",
+  "denken": "berpikir",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "ほうが = eher (Vergleich)": "ほうが = lebih"
+ },
+ "fragen": [
+  {
+   "frage": "Apa tugas “aku”?",
+   "erklaerung": "Kalimat 2: mengajarkan anak-anak.",
+   "gruende": [
+    "Bukan menjual.",
+    "Teh diterima.",
+    "Tidak memandu.",
+    "Menjelaskan cara bermain."
+   ]
+  },
+  {
+   "frage": "Apa yang dikhawatirkan?",
+   "erklaerung": "Kalimat 3: menjelaskan dalam bahasa Jepang.",
+   "gruende": [
+    "Menangis terjadi kemudian.",
+    "Menjelaskan dalam bahasa Jepang.",
+    "Tidak disebut.",
+    "Ikan kabur tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa pendapat “aku”?",
+   "erklaerung": "Kalimat 7: ikut serta lebih berkesan.",
+   "gruende": [
+    "Ikut serta lebih berkesan.",
+    "Kebalikannya.",
+    "Justru senang.",
+    "Tidak dikatakan."
+   ]
+  },
+  {
+   "frage": "Apa arti やらせてあげました?",
+   "erklaerung": "Membiarkan melakukan.",
+   "gruende": [
+    "Bukan memaksa.",
+    "Anak yang melakukannya.",
+    "Memberi kesempatan.",
+    "Kebalikannya."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kausatif て + あげる: membiarkan.",
+   "beispiel": "Saya membiarkan adik bermain."
+  },
+  "g2": {
+   "bedeutung": "A より B ほうが: B lebih … daripada A.",
+   "beispiel": "Saya lebih suka mendengar daripada membaca."
+  }
+ },
+ "saetze": {
+  "1": "Tugas saya adalah mengajari anak-anak kecil cara menyerok ikan mas.",
+  "2": "Saya cemas menjelaskan dalam bahasa Jepang, tetapi anak-anak mendengarkan dengan baik.",
+  "3": "Anak yang menangis karena tidak berhasil saya beri kesempatan sekali lagi.",
+  "4": "Saat waktunya selesai, warga memberi saya teh dingin.",
+  "5": "Saya senang sekali saat dibilang, “Tahun depan tolong bantu lagi, ya.”",
+  "6": "Menurut saya, festival lebih berkesan kalau ikut serta daripada hanya menonton."
+ }
+}

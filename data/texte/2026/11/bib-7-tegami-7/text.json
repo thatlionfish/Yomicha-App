@@ -1,0 +1,477 @@
+{
+  "id": "bib-7-tegami-7",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die Zeit, bis es ankommt",
+  "title": [
+    {"t": "届く", "r": "とどく", "ruby": [["届", "とど"], ["く", ""]], "g": "ankommen", "j": 3},
+    {"t": "まで", "g": "bis"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "片付けていたら", "r": "かたづけていたら", "ruby": [["片付", "かたづ"], ["けていたら", ""]], "b": "片付ける", "g": "beim Aufräumen sein", "j": 4},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "何通", "r": "なんつう", "g": "(何通も = viele Briefe)"},
+        {"t": "も", "g": "auch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手紙", "r": "てがみ", "g": "Brief", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "若い", "r": "わかい", "ruby": [["若", "わか"], ["い", ""]], "g": "jung", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "b": "働く", "g": "Funktion", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書き送った", "r": "かきおくった", "ruby": [["書", "か"], ["き", ""], ["送", "おく"], ["った", ""]], "b": "書き送る", "g": "brieflich schicken"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "手紙", "r": "てがみ", "g": "Brief", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あいさつ", "g": "Begrüßung, sich vorstellen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "始まり", "r": "はじまり", "ruby": [["始", "はじ"], ["まり", ""]], "b": "始まる", "g": "Beginn", "j": 5},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伝え", "r": "つたえ", "ruby": [["伝", "つた"], ["え", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "気づかう", "r": "きづかう", "ruby": [["気", "き"], ["づかう", ""]], "g": "sich sorgen um"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "終わっていた", "r": "おわっていた", "ruby": [["終", "お"], ["わっていた", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Jeder Brief begann mit einem Gruß zur Jahreszeit, berichtete von der Arbeit und endete mit Worten der Sorge um die Gesundheit der Empfängerin."
+    },
+    {
+      "tokens": [
+        {"t": "読み進める", "r": "よみすすめる", "ruby": [["読", "よ"], ["み", ""], ["進", "すす"], ["める", ""]], "g": "weiterlesen", "gr": "g1"},
+        {"t": "うち", "g": "während", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "文面", "r": "ぶんめん", "g": "Wortlaut"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "表れている", "r": "あらわれている", "ruby": [["表", "あらわ"], ["れている", ""]], "b": "表れる", "g": "sich zeigen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Beim Weiterlesen merkte ich, dass sich die Wartezeit auf Antwort unmittelbar in den Zeilen zeigte."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "手紙", "r": "てがみ", "g": "Brief", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そちら", "g": "bei Ihnen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "サクラ", "g": "Kirschblüte"},
+        {"t": "も", "g": "auch"},
+        {"t": "咲いている", "r": "さいている", "ruby": [["咲", "さ"], ["いている", ""]], "b": "咲く", "g": "blühen", "j": 5},
+        {"t": "でしょう", "b": "です", "g": "ist"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "書いている", "r": "かいている", "ruby": [["書", "か"], ["いている", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "„Wenn dieser Brief ankommt, blühen bei dir wohl auch die Kirschen“, schreibt mein Großvater."
+    },
+    {
+      "tokens": [
+        {"t": "数日後", "r": "すうじつご", "g": "einige Tage später"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "姿", "r": "すがた", "g": "Gestalt, Aufzug", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い浮かべ", "r": "おもいうかべ", "ruby": [["思", "おも"], ["い", ""], ["浮", "う"], ["かべ", ""]], "b": "思い浮かべる", "g": "sich vorstellen"},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選んでいた", "r": "えらんでいた", "ruby": [["選", "えら"], ["んでいた", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Er wählte seine Worte, während er sich vorstellte, wie sie in einigen Tagen sein würde."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "用件", "r": "ようけん", "g": "Anliegen", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "打てば", "r": "うてば", "ruby": [["打", "う"], ["てば", ""]], "b": "打つ", "g": "tippen", "j": 4},
+        {"t": "数秒", "r": "すうびょう", "g": "wenige Sekunden"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "届く", "r": "とどく", "ruby": [["届", "とど"], ["く", ""]], "g": "ankommen", "j": 3},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "慣れ", "r": "なれ", "ruby": [["慣", "な"], ["れ", ""]], "b": "慣れる", "g": "sich gewöhnen", "j": 4},
+        {"t": "、"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "遅い", "r": "おそい", "ruby": [["遅", "おそ"], ["い", ""]], "g": "spät", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "落ち着かなく", "r": "おちつかなく", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かなく", ""]], "b": "落ち着く", "g": "zur Ruhe kommen"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich bin heute an Geräte gewöhnt, bei denen eine getippte Nachricht in Sekunden ankommt, und werde schon unruhig, wenn die Antwort ein wenig dauert."
+    },
+    {
+      "tokens": [
+        {"t": "速さ", "r": "はやさ", "ruby": [["速", "はや"], ["さ", ""]], "g": "Schnelligkeit"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "引き換え", "r": "ひきかえ", "ruby": [["引", "ひ"], ["き", ""], ["換", "か"], ["え", ""]], "g": "Gegenleistung", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "失った", "r": "うしなった", "ruby": [["失", "うしな"], ["った", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ist das, was wir gegen die Schnelligkeit eingetauscht haben, nicht die Zeit, im Warten an den anderen zu denken?"
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "戻りたい", "r": "もどりたい", "ruby": [["戻", "もど"], ["りたい", ""]], "b": "戻る", "g": "zurückkehren", "j": 4},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Allerdings will ich nicht in jene Zeit zurück."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "、"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あてて", "b": "あてる", "g": "(an jemanden) richten", "j": 3},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "くらい", "g": "ungefähr, wenigstens", "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "想像", "r": "そうぞう", "g": "Vorstellung", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "みたい", "b": "みる", "g": "(てみたい = möchte gern)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Nur wenigstens beim Schreiben an wichtige Menschen möchte ich mir vorstellen, in welcher Lage sie es lesen."
+    },
+    {
+      "tokens": [
+        {"t": "インク", "g": "Tinte", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "にじんだ", "b": "にじむ", "g": "verlaufen sein", "j": 1},
+        {"t": "祖父", "r": "そふ", "g": "Großvater", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "文字", "r": "もじ", "g": "Schrift", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Die Schrift meines Großvaters mit der verlaufenen Tinte hat mich das still gelehrt."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "心がけ", "r": "こころがけ", "ruby": [["心", "こころ"], ["がけ", ""]], "g": "Vorsatz", "j": 1},
+        {"t": "次第", "r": "しだい", "g": "sobald", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "取り戻せる", "r": "とりもどせる", "ruby": [["取", "と"], ["り", ""], ["戻", "もど"], ["せる", ""]], "g": "zurückgewinnen können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜うちに",
+      "j": 3,
+      "de": "„während … (ändert sich etwas)“.",
+      "ex": "{話|はな}しているうちに、{思|おも}い{出|だ}した。",
+      "exDe": "Beim Reden fiel es mir wieder ein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と引き換えに",
+      "j": 2,
+      "de": "„im Tausch gegen“.",
+      "ex": "{便利|べんり}さと{引|ひ}き{換|か}えに、{失|うしな}うものもある。",
+      "exDe": "Im Tausch gegen Bequemlichkeit geht manches verloren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜くらいは",
+      "j": 3,
+      "de": "„wenigstens …“.",
+      "ex": "{朝|あさ}ご{飯|はん}くらいは{食|た}べなさい。",
+      "exDe": "Iss wenigstens Frühstück."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "返事を待つ時間が文面に表れているとは、どのようなことか。",
+      "qDe": "Wie zeigt sich die Wartezeit im Text der Briefe?",
+      "options": ["相手が読むころの様子を想像して、書かれていること。", "返事が遅いことへの不満が、くり返し書かれていること。", "一通を書き上げるのに、何日もかかったと{分|わ}かること。", "仕事の予定が、日付ごとに細かく記されていること。"],
+      "answer": 0,
+      "explain": "Sätze 5 und 6: Er schreibt für den Zeitpunkt, an dem der Brief gelesen wird.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 5 und 6.",
+          "ja": "手紙が着くころを考えて書いているということです。",
+          "stellen": [[5, "思い浮かべながら"]]
+        },
+        {
+          "de": "Klagen gibt es nicht.",
+          "ja": "不満の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über die Schreibdauer steht nichts da.",
+          "ja": "書くのにかかった日数ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Berichtet wird nur allgemein von der Arbeit.",
+          "ja": "細かい予定は書かれていません。",
+          "stellen": [[2, "仕事の様子"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今の筆者は、どのようになりがちか。",
+      "qDe": "Wie reagiert die schreibende Person heute?",
+      "options": ["一通の文章を書くのに、時間をかけすぎてしまう。", "伝えるべき用件を、うっかり忘れてしまう。", "相手の返事を、何日でも静かに待つことができる。", "すぐに返信がないと、不安な気持ちになってしまう。"],
+      "answer": 3,
+      "explain": "Satz 7: Schon kleine Verzögerungen machen unruhig.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das moderne Gerät ist schnell.",
+          "ja": "時間をかける話ではありません。",
+          "stellen": [[6, "用件を打てば"]]
+        },
+        {
+          "de": "Vergessen kommt nicht vor.",
+          "ja": "忘れる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade das gelingt nicht.",
+          "ja": "少し遅いだけで気になります。",
+          "stellen": [[6, "少し遅いだけで"]]
+        },
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "返事が遅いと落ち着かなくなります。",
+          "stellen": [[6, "落ち着かなくなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者は、速さと引き換えに何が失われたと考えているか。",
+      "qDe": "Was ging laut Text durch das Tempo verloren?",
+      "options": ["用件を、まちがいなく正確に伝える力。", "返信が来るまで、相手のことを心に置いておく機会。", "{季節|きせつ}ごとの花を、ゆっくり楽しむ習慣。", "{離|はな}れて暮らす家族と、一緒に過ごす時間。"],
+      "answer": 1,
+      "explain": "Satz 8: die Zeit, beim Warten an den anderen zu denken.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Genauigkeit ist nicht das Thema.",
+          "ja": "正確さの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "待ちながら相手を考える時間です。",
+          "stellen": [[7, "相手を思う時間"]]
+        },
+        {
+          "de": "Die Blüte ist nur Teil des Briefbeispiels.",
+          "ja": "花の楽しみの話ではありません。",
+          "stellen": [[4, "サクラ"]]
+        },
+        {
+          "de": "Das nennt der Text nicht als Verlust.",
+          "ja": "家族と過ごす時間ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の気持ちに最も近いものはどれか。",
+      "qDe": "Was kommt der Haltung am nächsten?",
+      "options": ["便利な道具はやめて、これからは手紙だけを使いたい。", "返事は、どんな相手にもできるだけ早く送りたい。", "昔に帰る気はないが、大事な相手には読む様子を思って書きたい。", "古い手紙は、早いうちに{整理|せいり}してしまいたい。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: nicht zurückwollen, aber beim Schreiben an den Leser denken.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 9 lehnt eine Rückkehr ab.",
+          "ja": "昔に戻りたいわけではありません。",
+          "stellen": [[8, "わけではない"]]
+        },
+        {
+          "de": "Tempo ist nicht das Ziel.",
+          "ja": "速さを求める話ではありません。",
+          "stellen": [[7, "速さと引き換えに"]]
+        },
+        {
+          "de": "Das verbindet Satz 9 und 10.",
+          "ja": "昔に戻らなくても、相手を想像して書きたいということです。",
+          "stellen": [[8, "戻りたいわけではない"], [9, "想像してみたい"]]
+        },
+        {
+          "de": "Die Briefe haben gerade etwas gelehrt.",
+          "ja": "手紙は大切なことを教えてくれました。",
+          "stellen": [[10, "教えてくれた"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

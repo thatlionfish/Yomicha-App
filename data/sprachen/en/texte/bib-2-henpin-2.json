@@ -1,0 +1,105 @@
+{
+ "titel": "Email: wrong size",
+ "woerter": {
+  "Größe": "size",
+  "(Subjekt)": "(subject)",
+  "falsch sein": "to be wrong",
+  "Kleidung": "clothing",
+  "Minato (Name)": "Minato (name)",
+  "Bekleidungsgeschäft": "clothing store",
+  "(Zugehörigkeit)": "(of)",
+  "Sie alle": "everyone",
+  "letzte Woche": "last week",
+  "Internet": "internet",
+  "blau": "blue",
+  "Hemd": "shirt",
+  "(Objekt)": "(object)",
+  "Bestellung": "order",
+  "machen": "to make",
+  "Kawada (Name)": "Kawada (name)",
+  "ist": "is",
+  "gestern": "yesterday",
+  "Paket": "parcel",
+  "ankommen": "to arrive",
+  "M": "M",
+  "obwohl": "although",
+  "enthalten sein": "to be inside",
+  "(Thema)": "(topic)",
+  "L": "L",
+  "nächsten Monat": "next month",
+  "Reise": "trip",
+  "anziehen": "to wear",
+  "weil": "because",
+  "wenn möglich": "if possible",
+  "noch diese Woche": "within this week",
+  "Umtausch": "exchange",
+  "(höflich) bekommen können": "(humble) to be able to receive",
+  "noch nicht": "not yet",
+  "benutzen": "to use",
+  "(Grußformel)": "(set phrase)",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why is Kawada writing?",
+   "erklaerung": "Sentence 5: to exchange the shirt.",
+   "gruende": [
+    "No new purchase.",
+    "No refund is requested.",
+    "It restates asking for an exchange.",
+    "It did arrive."
+   ]
+  },
+  {
+   "frage": "What was wrong?",
+   "erklaerung": "Sentence 4: L instead of M.",
+   "gruende": [
+    "L is larger than M.",
+    "Colour is not criticised.",
+    "No stains.",
+    "Number is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why by this week?",
+   "erklaerung": "Sentence 5: for next month's trip.",
+   "gruende": [
+    "Not for work.",
+    "Not stated.",
+    "The writer will wear it.",
+    "It restates wanting to wear it on the trip."
+   ]
+  },
+  {
+   "frage": "What does できれば mean?",
+   "erklaerung": "できれば = if possible.",
+   "gruende": [
+    "That would be without fail.",
+    "A polite softening.",
+    "That is about time.",
+    "That means for example."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + のに: even though …",
+   "beispiel": "Although I studied, I couldn't do it."
+  },
+  "g2": {
+   "bedeutung": "て-form + いただけないでしょうか: polite request.",
+   "beispiel": "Could you please tell me?"
+  }
+ },
+ "saetze": {
+  "1": "My name is Kawata, and I ordered a blue shirt online last week.",
+  "2": "The package arrived yesterday, but the size was wrong.",
+  "3": "Although I ordered size M, the one inside was size L.",
+  "4": "I'd like to wear it on a trip next month, so could you possibly exchange it within this week?",
+  "5": "I haven't used the shirt that arrived."
+ }
+}

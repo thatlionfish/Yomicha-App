@@ -1,0 +1,103 @@
+{
+ "titel": "Ke dokter gigi",
+ "woerter": {
+  "Zahn; (Thema)": "gigi; (topik)",
+  "Arzt, Ärztin": "dokter",
+  "(Zugehörigkeit)": "(dari)",
+  "Tag": "hari",
+  "gestern": "kemarin",
+  "Abend, Nacht": "malam",
+  "(Subjekt)": "(subjek)",
+  "weh": "sakit",
+  "werden": "menjadi",
+  "deshalb": "karena itu",
+  "heute": "hari ini",
+  "gehen": "pergi",
+  "Lehrerin, Lehrer": "guru",
+  "freundlich, lieb": "ramah, baik hati",
+  "weiblich, Frau": "perempuan",
+  "Mensch": "orang",
+  "ist": "adalah",
+  "süß": "manis",
+  "Süßigkeiten": "camilan manis",
+  "(Objekt)": "(objek)",
+  "sagen": "berkata",
+  "ab jetzt": "mulai sekarang",
+  "jeden Tag": "setiap hari",
+  "gründlich": "dengan baik",
+  "putzen": "menyikat",
+  "Schokolade": "cokelat",
+  "auch": "juga",
+  "ein bisschen": "sedikit",
+  "pausieren": "berhenti sebentar",
+  "Milchtee": "teh susu",
+  "Zucker": "gula",
+  "ohne": "tanpa",
+  "machen": "membuat",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "zu viel essen": "makan terlalu banyak",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "pochend (Schmerz)": "berdenyut-denyut",
+  "tun; sein": "melakukan; merasa"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa “aku” pergi ke dokter gigi?",
+   "erklaerung": "Kalimat 1: sakit gigi.",
+   "gruende": [
+    "Bukan sakit perut.",
+    "Giginya sakit.",
+    "Bukan alasan.",
+    "Cokelat justru dikurangi."
+   ]
+  },
+  {
+   "frage": "Apa kata dokter?",
+   "erklaerung": "Kalimat 4: terlalu banyak camilan manis.",
+   "gruende": [
+    "Tidur tidak disebut.",
+    "Air tidak disebut.",
+    "Tidak dipuji.",
+    "Kalimat 4: terlalu banyak camilan."
+   ]
+  },
+  {
+   "frage": "Apa yang akan dilakukan “aku”?",
+   "erklaerung": "Kalimat 5: menyikat dengan baik.",
+   "gruende": [
+    "Kalimat 5: menyikat gigi.",
+    "Tidak ke dokter setiap hari.",
+    "Kebalikannya.",
+    "Cokelat dikurangi."
+   ]
+  },
+  {
+   "frage": "Apa arti さとうなし?",
+   "erklaerung": "なし = tanpa.",
+   "gruende": [
+    "Kebalikannya.",
+    "Bukan membeli.",
+    "Tanpa gula.",
+    "Bukan soal suka."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Akar kata kerja + すぎ: terlalu …",
+   "beispiel": "Minumnya berlebihan."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + なし: tanpa …",
+   "beispiel": "Saya berangkat tanpa sarapan."
+  }
+ },
+ "saetze": {
+  "0": "Tadi malam gigi saya mulai sakit berdenyut-denyut.",
+  "1": "Karena itu, hari ini saya pergi ke dokter gigi.",
+  "3": "Saya dibilang, “Kamu terlalu banyak makan yang manis.”",
+  "4": "Mulai sekarang saya akan menyikat gigi dengan baik setiap hari.",
+  "5": "Saya juga akan berhenti makan cokelat sebentar.",
+  "6": "Teh susu pun akan saya minum tanpa gula."
+ }
+}

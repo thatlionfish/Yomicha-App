@@ -1,0 +1,311 @@
+{
+  "id": "bib-2-hanami-2",
+  "date": "2026-11-24",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Kirschblütenfest im Park",
+  "title": [
+    {"t": "お花見", "r": "おはなみ", "ruby": [["お", ""], ["花見", "はなみ"]], "g": "Kirschblütenfest (Hanami)"},
+    {"t": "に"},
+    {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の"},
+        {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Leute"},
+        {"t": "と"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "へ", "g": "nach, zu"},
+        {"t": "お花見", "r": "おはなみ", "ruby": [["お", ""], ["花見", "はなみ"]], "g": "Kirschblütenfest (Hanami)"},
+        {"t": "に"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "さくら", "g": "Kirschblüte", "j": 3},
+        {"t": "の"},
+        {"t": "花", "r": "はな", "g": "Blüte, Blume", "j": 5},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "さいていて", "b": "さく", "g": "blühen", "j": 5},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "きれい", "g": "schön", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es blühten viele Kirschblüten, und es war wunderschön."
+    },
+    {
+      "tokens": [
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "が"},
+        {"t": "来ていました", "r": "きていました", "ruby": [["来", "き"], ["ていました", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Im Park waren schon viele Leute."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたしたち", "g": "wir"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "来た", "r": "きた", "ruby": [["来", "き"], ["た", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Tanaka (Name)"},
+        {"t": "が"},
+        {"t": "とって", "b": "とる", "g": "freihalten, besetzen (einen Platz)", "j": 5, "gr": "g1"},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g1"},
+        {"t": "ばしょ", "g": "Platz, Ort", "j": 4},
+        {"t": "に"},
+        {"t": "すわりました", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wir haben uns auf den Platz gesetzt, den Herr Tanaka früh am Morgen für uns reserviert hatte."
+    },
+    {
+      "tokens": [
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で"},
+        {"t": "おべんとう", "g": "Lunchbox (Bentō)", "j": 5},
+        {"t": "を"},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "たり", "gr": "g2"},
+        {"t": "、"},
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "を"},
+        {"t": "飲ん", "r": "のん", "ruby": [["飲", "の"], ["ん", ""]], "b": "飲む", "g": "trinken", "j": 5, "gr": "g2"},
+        {"t": "だり", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "(und dabei) tun", "bg": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "わいわい", "g": "fröhlich durcheinander (Stimmen)"},
+        {"t": "楽しみました", "r": "たのしみました", "ruby": [["楽", "たの"], ["しみました", ""]], "b": "楽しむ", "g": "genossen, hatten Spaß", "bg": "genießen"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "と", "gr": "g3"},
+        {"t": "、"},
+        {"t": "ライト", "g": "Licht, Beleuchtung"},
+        {"t": "が"},
+        {"t": "ついて", "b": "つく", "g": "angehen (Licht)", "j": 5},
+        {"t": "、"},
+        {"t": "花", "r": "はな", "g": "Blüte, Blume", "j": 5},
+        {"t": "が"},
+        {"t": "もっと", "g": "noch mehr", "j": 5},
+        {"t": "あかるく", "b": "あかるい", "g": "hell", "j": 5},
+        {"t": "見えました", "r": "みえました", "ruby": [["見", "み"], ["えました", ""]], "b": "見える", "g": "aussehen, zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als es Abend wurde, gingen die Lichter an, und die Blüten wirkten noch heller."
+    },
+    {
+      "tokens": [
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で"},
+        {"t": "お花見", "r": "おはなみ", "ruby": [["お", ""], ["花見", "はなみ"]], "g": "Kirschblütenfest (Hanami)"},
+        {"t": "を"},
+        {"t": "しよう", "b": "する", "g": "machen", "j": 5, "gr": "g4"},
+        {"t": "と", "gr": "g4"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, vorhaben", "j": 4, "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nächstes Jahr wollen wir wieder alle zusammen die Kirschblüte genießen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "て-Form + くれる: Jemand tut etwas für mich (oder uns).",
+      "ex": "{友|とも}だちが{駅|えき}まで{送|おく}ってくれました。",
+      "exDe": "Eine Freundin hat mich bis zum Bahnhof gebracht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たり〜たりする",
+      "j": 4,
+      "de": "Beispiele aufzählen: „unter anderem … und …“.",
+      "ex": "{休|やす}みの{日|ひ}は、{本|ほん}を{読|よ}んだり{散歩|さんぽ}したりします。",
+      "exDe": "An freien Tagen lese ich zum Beispiel oder gehe spazieren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜と（なると）",
+      "j": 4,
+      "de": "„wenn / sobald“: Auf A folgt ganz natürlich B.",
+      "ex": "{春|はる}になると、{暖|あたた}かくなります。",
+      "exDe": "Wenn es Frühling wird, wird es warm."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ようと思う",
+      "j": 4,
+      "de": "Willensform + と思う: „ich habe vor, …“.",
+      "ex": "{来週|らいしゅう}、{新|あたら}しいくつを{買|か}おうと{思|おも}います。",
+      "exDe": "Ich habe vor, nächste Woche neue Schuhe zu kaufen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "こうえんに着いたとき、こうえんはどうでしたか。",
+      "qDe": "Wie war es im Park, als sie ankamen?",
+      "options": ["花はきれいだったが、人はいなかった", "花がきれいで、人もたくさんいた", "花はまだ少なかったが、人は多かった", "人が多くて、花はよく見えなかった"],
+      "answer": 1,
+      "explain": "Satz 2 und 3: Die Kirschblüten blühten schön, und es waren schon viele Leute da.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Die Blüten waren schön, aber es waren schon viele Menschen da.",
+          "ja": "人はたくさんいました。",
+          "stellen": [[2, "もうたくさんの人が来ていました"]]
+        },
+        {
+          "de": "Beides steht da: Die Kirschblüten waren schön, und viele Leute waren schon gekommen.",
+          "ja": "花はきれいで、人もたくさん来ていました。",
+          "stellen": [[1, "とてもきれいでした"], [2, "もうたくさんの人が来ていました"]]
+        },
+        {
+          "de": "Nur halb richtig: Viele Menschen stimmt, aber es blühten schon viele Blüten.",
+          "ja": "花もたくさんさいていました。",
+          "stellen": [[1, "さくらの花がたくさんさいていて"]]
+        },
+        {
+          "de": "Dass man die Blüten nicht gut sehen konnte, steht nicht da – sie waren sehr schön.",
+          "ja": "花が見えなかったとは書いてありません。",
+          "stellen": [[1, "とてもきれいでした"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたしたち」がすわったばしょは、だれが用意しましたか。",
+      "qDe": "Wer hat den Platz für die Gruppe besorgt?",
+      "options": ["「わたし」", "会社の人みんな", "田中さん", "こうえんの人"],
+      "answer": 2,
+      "explain": "Satz 4: 田中さんがとってくれたばしょ – Tanaka war früh da und hat den Platz freigehalten.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "„Ich“ habe mich nur dorthin gesetzt; den Platz hat jemand anderes freigehalten.",
+          "ja": "「わたし」はすわっただけです。",
+          "stellen": [[3, "田中さんがとってくれたばしょ"]]
+        },
+        {
+          "de": "Nicht alle zusammen: Nur Tanaka war früh da.",
+          "ja": "みんなではありません。田中さんです。",
+          "stellen": [[3, "朝早く来た田中さん"]]
+        },
+        {
+          "de": "田中さんがとってくれたばしょ – Tanaka hat den Platz freigehalten.",
+          "ja": "朝早く来た田中さんがとってくれました。",
+          "stellen": [[3, "田中さんがとってくれたばしょ"]]
+        },
+        {
+          "de": "Personal des Parks kommt im Text nicht vor.",
+          "ja": "こうえんの人は出てきません。",
+          "stellen": [[3, "田中さん"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "夜、花はどう見えましたか。",
+      "qDe": "Wie sahen die Blüten am Abend aus?",
+      "options": ["{暗|くら}くてよく見えなかった", "ひるよりあかるく見えた", "色がちがって見えた", "小さく見えた"],
+      "answer": 1,
+      "explain": "Satz 6: Mit der Beleuchtung sahen die Blüten noch heller aus (もっとあかるく).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das Gegenteil: Mit dem Licht sahen die Blüten heller aus.",
+          "ja": "ライトがついて、あかるく見えました。",
+          "stellen": [[5, "ライトがついて、花がもっとあかるく見えました"]]
+        },
+        {
+          "de": "もっとあかるく見えました – noch heller als am Tag.",
+          "ja": "夜は花がもっとあかるく見えました。",
+          "stellen": [[5, "花がもっとあかるく見えました"]]
+        },
+        {
+          "de": "Von einer anderen Farbe ist nicht die Rede, nur von mehr Helligkeit.",
+          "ja": "色がかわったとは書いてありません。",
+          "stellen": [[5, "もっとあかるく"]]
+        },
+        {
+          "de": "Über die Größe sagt der Text nichts.",
+          "ja": "小さく見えたとは書いてありません。",
+          "stellen": [[5, "もっとあかるく見えました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「来年」の読み方はどれですか。",
+      "qDe": "Wie liest man 来年?",
+      "options": ["らいねん", "くるねん", "らいとし", "きねん"],
+      "answer": 0,
+      "explain": "来年 liest man らいねん (nächstes Jahr).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "来 = らい, 年 = ねん: らいねん (nächstes Jahr).",
+          "ja": "「来年」は「らいねん」と読みます。",
+          "stellen": [[6, "来年"]]
+        },
+        {
+          "de": "くる ist die Lesung des Verbs 来る; im Wort 来年 liest man らい.",
+          "ja": "「くる」は「来る」の読み方です。",
+          "stellen": [[6, "来年"]]
+        },
+        {
+          "de": "年 liest man hier ねん, nicht とし.",
+          "ja": "ここの「年」は「ねん」です。",
+          "stellen": [[6, "来年"]]
+        },
+        {
+          "de": "き ist eine Lesung aus Formen wie 来ます; hier heißt es らい.",
+          "ja": "「き」は「来ます」の読み方です。",
+          "stellen": [[6, "来年"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

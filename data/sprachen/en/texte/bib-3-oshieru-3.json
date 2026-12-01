@@ -1,0 +1,133 @@
+{
+ "titel": "Learning by teaching",
+ "woerter": {
+  "erklären, lehren": "to teach",
+  "lernen": "to learn",
+  "Japanisch": "Japanese",
+  "Klasse": "class",
+  "neu": "new",
+  "dazukommen": "to join",
+  "Maria (Name)": "Maria (name)",
+  "Kanji": "kanji",
+  "Merkmethode": "way of memorising",
+  "fragen": "to ask",
+  "ich": "I",
+  "ein halbes Jahr": "half a year",
+  "schnell": "fast",
+  "Lernen": "study",
+  "anfangen": "to start",
+  "weil": "because",
+  "Selbstvertrauen": "confidence",
+  "nicht; es gibt nicht": "not; there is not",
+  "それでも = trotzdem": "それでも = even so",
+  "zusammen": "together",
+  "Wiederholung": "review",
+  "tun, machen": "to do",
+  "Sache; das, was …": "thing; the act of …",
+  "tat, machte": "did",
+  "Erklärung": "explanation",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "verstehen; wissen": "to understand",
+  "Meinung (zu können)": "belief",
+  "unerwartet": "surprisingly",
+  "vage": "vague",
+  "bemerken": "to notice",
+  "warten": "to wait",
+  "halten": "to hold",
+  "Form": "shape",
+  "warum": "why",
+  "ähneln": "to resemble",
+  "zu zweit": "the two of us",
+  "Wörterbuch": "dictionary",
+  "aufschlagen": "to open",
+  "nachschlagen": "to look up",
+  "links": "left",
+  "Teil": "part",
+  "anders sein": "to be different",
+  "Bedeutung": "meaning",
+  "sich ändern": "to change",
+  "erfahren": "to learn",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "Staunen": "admiration",
+  "(ganz, leider) tun": "to end up doing",
+  "Mensch, Person": "person",
+  "man selbst, eigen": "oneself, own",
+  "Wissen": "knowledge",
+  "Lücke": "gap",
+  "finden": "to find",
+  "auch, selbst": "even",
+  "es gibt, sein": "there is, to be",
+  "jetzt": "now",
+  "wöchentlich": "weekly",
+  "Lerntreffen": "study session",
+  "am meisten": "most",
+  "schön": "fun",
+  "Unterrichtsstunde": "lesson",
+  "werden": "to become"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” lack confidence at first?",
+   "erklaerung": "Sentence 2: only half a year ahead.",
+   "gruende": [
+    "No dislike.",
+    "Maria is new.",
+    "It restates only starting half a year earlier.",
+    "Not stated."
+   ]
+  },
+  {
+   "frage": "What did explaining reveal?",
+   "erklaerung": "Sentence 4: things thought clear were vague.",
+   "gruende": [
+    "It restates that assumed knowledge was vague.",
+    "Quite the opposite.",
+    "No errors in the dictionary.",
+    "Not mentioned."
+   ]
+  },
+  {
+   "frage": "What impressed “I”?",
+   "erklaerung": "Sentences 5 and 6: the left part changes the meaning.",
+   "gruende": [
+    "Speed is not the point.",
+    "Class size is not mentioned.",
+    "They differ in meaning.",
+    "It restates the left part changing the meaning."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 7: teaching exposes gaps.",
+   "gruende": [
+    "Little experience still worked.",
+    "It restates finding gaps in one's knowledge.",
+    "The session is now the favourite.",
+    "Studying together helped."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + つもりだった: I thought I had …",
+   "beispiel": "I thought I understood."
+  },
+  "g2": {
+   "bedeutung": "Clause + だけなので: since only …",
+   "beispiel": "I was only there three days, so I don't know much."
+  },
+  "g3": {
+   "bedeutung": "Noun + でもある: is also …",
+   "beispiel": "A mistake is also a lesson."
+  }
+ },
+ "saetze": {
+  "0": "In Japanese class, Maria, who had just joined, asked me how to memorize kanji.",
+  "1": "I had only started studying six months earlier, so I wasn't confident I could teach.",
+  "3": "When I tried explaining, I realized that things I thought I knew were surprisingly vague.",
+  "4": "Asked why 待つ and 持つ look so similar, we opened a dictionary together and checked.",
+  "5": "Learning that a different left-hand part changes the meaning, I ended up being the more impressed one.",
+  "6": "Teaching someone also means finding the holes in your own knowledge.",
+  "7": "Now our weekly study session has become my favorite lesson."
+ }
+}

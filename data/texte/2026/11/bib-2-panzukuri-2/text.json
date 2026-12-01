@@ -1,0 +1,291 @@
+{
+  "id": "bib-2-panzukuri-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Freude am Brotbacken",
+  "title": [
+    {"t": "パン", "g": "Brot", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+    {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An freien Tagen Brot zu backen ist meine Freude."
+    },
+    {
+      "tokens": [
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いし", "g": "Stein", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "かたく", "b": "かたい", "g": "hart", "j": 4},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das erste Brot, das ich gebacken habe, wurde hart wie ein Stein."
+    },
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あつ", "b": "あつい", "g": "heiß", "j": 5, "gr": "g1"},
+        {"t": "すぎたよう", "b": "すぎる", "g": "zu sehr tun", "j": 4, "gr": "g1"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als ich im Buch genau nachlas, war das Wasser offenbar zu heiß gewesen."
+    },
+    {
+      "tokens": [
+        {"t": "二回目", "r": "にかいめ", "g": "zweite(s) Mal"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "みました", "b": "みる", "g": "ausprobieren (〜てみる)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "オーブン", "g": "Ofen"},
+        {"t": "から", "g": "aus"},
+        {"t": "出した", "r": "だした", "ruby": [["出", "だ"], ["した", ""]], "b": "出す", "g": "herausholen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "広がりました", "r": "ひろがりました", "ruby": [["広", "ひろ"], ["がりました", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "妹", "r": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ふわふわ", "g": "weich und luftig", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Meine kleine Schwester aß gleich drei Stück von dem luftig weichen Brot und sagte: „Back das wieder.“"
+    },
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "チーズ", "g": "Käse", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5, "gr": "g2"},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g2"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜すぎる",
+      "j": 4,
+      "de": "Stamm + すぎる: zu sehr, zu …",
+      "ex": "このかばんは{重|おも}すぎます。",
+      "exDe": "Diese Tasche ist zu schwer."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜つもりだ",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + つもりだ: beabsichtigen.",
+      "ex": "{夏|なつ}に{帰|かえ}るつもりです。",
+      "exDe": "Ich habe vor, im Sommer heimzufahren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめて作ったパンはどうでしたか。",
+      "qDe": "Wie wurde das erste Brot?",
+      "options": ["あまくなりすぎた", "やわらかくできなかった", "黒くやけてしまった", "大きくなりすぎた"],
+      "answer": 1,
+      "explain": "Satz 2: Es wurde steinhart.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Der Geschmack wird nicht genannt.",
+          "ja": "あまいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es wurde steinhart.",
+          "ja": "とてもかたくなりました。",
+          "stellen": [[1, "かたくなりました"]]
+        },
+        {
+          "de": "Verbrannt ist es nicht.",
+          "ja": "黒いとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Größe ist kein Thema.",
+          "ja": "大きさの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "うまくできなかった{理由|りゆう}は何だと考えましたか。",
+      "qDe": "Woran lag es vermutlich?",
+      "options": ["使ったミルクが古かった", "やく時間が{短|みじか}かった", "使った水の{温度|おんど}が高かった", "作る本が{分|わ}かりにくかった"],
+      "answer": 2,
+      "explain": "Satz 3: Das Wasser war zu heiß.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Milch kam erst beim zweiten Mal dazu.",
+          "ja": "ミルクは{二回目|にかいめ}です。",
+          "stellen": []
+        },
+        {
+          "de": "Die Backzeit wird nicht genannt.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Das Wasser war zu heiß.",
+          "ja": "水があつすぎました。",
+          "stellen": [[2, "水があつすぎた"]]
+        },
+        {
+          "de": "Das Buch half beim Verstehen.",
+          "ja": "本を読んで{分|わ}かりました。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "妹はパンをどう思ったようですか。",
+      "qDe": "Wie fand es die Schwester?",
+      "options": ["また食べたいほどおいしい", "少しからくて食べにくい", "一つだけで{十分|じゅうぶん}だ", "{自分|じぶん}で作るほうがいい"],
+      "answer": 0,
+      "explain": "Satz 6: Sie wünscht sich mehr davon.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: Sie wünscht sich mehr davon.",
+          "ja": "「また作って」と言いました。",
+          "stellen": [[5, "また作って"]]
+        },
+        {
+          "de": "Scharf war nichts.",
+          "ja": "三つも食べました。",
+          "stellen": []
+        },
+        {
+          "de": "Sie aß drei Stück.",
+          "ja": "三つ食べています。",
+          "stellen": []
+        },
+        {
+          "de": "Selbst backen will sie nicht.",
+          "ja": "作ってほしいと言っています。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「楽しみ」の読み方はどれですか。",
+      "qDe": "Wie liest man 楽しみ?",
+      "options": ["かなしみ", "くるしみ", "やすみ", "たのしみ"],
+      "answer": 3,
+      "explain": "楽しみ liest man たのしみ.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "かなしみ schreibt man 悲しみ.",
+          "ja": "かなしみは悲しみです。",
+          "stellen": []
+        },
+        {
+          "de": "くるしみ schreibt man 苦しみ.",
+          "ja": "くるしみは苦しみです。",
+          "stellen": []
+        },
+        {
+          "de": "やすみ schreibt man 休み.",
+          "ja": "やすみは休みです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 楽しみ liest man たのしみ.",
+          "ja": "楽しみ（たのしみ）です。",
+          "stellen": [[0, "楽しみ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

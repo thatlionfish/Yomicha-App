@@ -1,0 +1,137 @@
+{
+  "id": "bib-0-tenki-0",
+  "date": "2026-11-24",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Das Wetter",
+  "title": [{"t": "てんき", "g": "Wetter", "j": 5}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は"},
+        {"t": "あめ", "g": "Regen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute regnet es."
+    },
+    {
+      "tokens": [
+        {"t": "そと", "g": "draußen", "j": 5},
+        {"t": "は"},
+        {"t": "すこし", "g": "ein bisschen", "j": 5},
+        {"t": "さむい", "g": "kalt", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "もって", "b": "もつ", "g": "halten, tragen", "j": 5},
+        {"t": "いきます", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "は"},
+        {"t": "はれ", "b": "はれる", "g": "sonnig, schönes Wetter", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Morgen scheint die Sonne."
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "は"},
+        {"t": "ともだち", "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "mit"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "に"},
+        {"t": "いきます", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Morgen gehe ich mit Freunden in den Park."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "きょうのてんきはどうですか。",
+      "qDe": "Wie ist das Wetter heute?",
+      "options": ["はれ", "あめ", "ゆき", "くもり"],
+      "answer": 1,
+      "explain": "Satz 1: きょうはあめです – heute regnet es.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Falscher Tag: Sonnig (はれ) wird es erst morgen.",
+          "ja": "はれは、あしたです。きょうはあめです。",
+          "stellen": [[3, "あしたははれです"]]
+        },
+        {
+          "de": "きょうはあめです – heute regnet es.",
+          "ja": "ほんぶんに「きょうはあめです」とあります。",
+          "stellen": [[0, "きょうはあめです"]]
+        },
+        {
+          "de": "Es ist zwar etwas kalt, aber von Schnee steht nichts da.",
+          "ja": "すこしさむいですが、ゆきではありません。",
+          "stellen": [[0, "あめです"]]
+        },
+        {
+          "de": "Bewölkt kommt im Text nicht vor – es regnet.",
+          "ja": "くもりではありません。あめです。",
+          "stellen": [[0, "あめです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あした、だれとこうえんにいきますか。",
+      "qDe": "Mit wem geht „ich“ morgen in den Park?",
+      "options": ["かぞく", "ひとりで", "ともだち", "せんせい"],
+      "answer": 2,
+      "explain": "Satz 5: ともだちとこうえんにいきます – mit einer Freundin / einem Freund.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Von der Familie ist nicht die Rede.",
+          "ja": "かぞくはでてきません。ともだちといきます。",
+          "stellen": [[4, "ともだちとこうえんにいきます"]]
+        },
+        {
+          "de": "Nicht allein: ともだちと heißt „mit einem Freund / einer Freundin“.",
+          "ja": "ひとりではありません。ともだちといきます。",
+          "stellen": [[4, "ともだちと"]]
+        },
+        {
+          "de": "ともだちとこうえんにいきます – mit einem Freund oder einer Freundin.",
+          "ja": "あしたは、ともだちとこうえんにいきます。",
+          "stellen": [[4, "ともだちとこうえんにいきます"]]
+        },
+        {
+          "de": "Eine Lehrkraft kommt im Text nicht vor.",
+          "ja": "せんせいはでてきません。ともだちです。",
+          "stellen": [[4, "ともだちと"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

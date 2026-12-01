@@ -1,0 +1,390 @@
+{
+  "id": "bib-5-machijikan-5",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Was wir mit Wartezeit machen",
+  "title": [
+    {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホーム", "g": "Bahnsteig", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "ほんの", "g": "nur, bloß", "j": 2},
+        {"t": "数分間", "r": "すうふんかん", "g": "einige Minuten"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "、"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früher war Wartezeit eine Zeit, in der man nichts zu tun hatte."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ニュース", "g": "Nachrichten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読ん", "r": "よん", "ruby": [["読", "よ"], ["ん", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "だり"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書い", "r": "かい", "ruby": [["書", "か"], ["い", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "たり"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Heute aber kann man auch in kurzer Zeit vieles erledigen, etwa Nachrichten lesen oder Antworten schreiben."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "ぼんやり", "g": "gedankenverloren", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "減っている", "r": "へっている", "ruby": [["減", "へ"], ["っている", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "So praktisch das ist, die Gelegenheiten zum Gedankenschweifen werden weniger."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "研究者", "r": "けんきゅうしゃ", "g": "Forscher"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "していない", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整理", "r": "せいり", "g": "ordnen", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Einem Forscher zufolge ordnen Menschen gerade dann ihre Erfahrungen im Kopf, wenn sie nichts tun."
+    },
+    {
+      "tokens": [
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "アイデア", "g": "Idee", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "散歩中", "r": "さんぽちゅう", "g": "beim Spazierengehen"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "入浴中", "r": "にゅうよくちゅう", "g": "beim Baden"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "浮かびやすい", "r": "うかびやすい", "ruby": [["浮", "う"], ["かびやすい", ""]], "g": "in den Sinn kommen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だ"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch dass neue Ideen leicht beim Spazieren oder Baden auftauchen, soll daran liegen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Natürlich ist es nicht schlecht, auf Bildschirme zu schauen."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "、"},
+        {"t": "空いた", "r": "あいた", "ruby": [["空", "あ"], ["いた", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "埋めて", "r": "うめて", "ruby": [["埋", "う"], ["めて", ""]], "b": "埋める", "g": "füllen", "j": 3},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "深める", "r": "ふかめる", "ruby": [["深", "ふか"], ["める", ""]], "g": "vertiefen", "j": 3},
+        {"t": "余地", "r": "よち", "g": "Raum, Spielraum", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくなりかねない", "b": "なくなる", "g": "verschwinden", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Doch wenn man jede freie Zeit mit Information füllt, bleibt womöglich kein Raum, eigene Gedanken zu vertiefen."
+    },
+    {
+      "tokens": [
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "くらい", "g": "ungefähr, wenigstens"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あえて", "g": "bewusst, absichtlich", "j": 1},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "せず", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "眺めて", "r": "ながめて", "ruby": [["眺", "なが"], ["めて", ""]], "b": "眺める", "g": "betrachten, hinausschauen", "j": 3},
+        {"t": "みたい", "b": "みる", "g": "(てみたい = möchte gern)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenigstens einmal am Tag möchte ich bewusst nichts tun und aus dem Fenster schauen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜一方で",
+      "j": 2,
+      "de": "一方で: während einerseits …, andererseits.",
+      "ex": "{町|まち}は{便利|べんり}になった{一方|いっぽう}で、{緑|みどり}が{減|へ}った。",
+      "exDe": "Die Stadt ist praktischer geworden, andererseits gibt es weniger Grün."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜とされる",
+      "j": 2,
+      "de": "とされる: es gilt als, man nimmt an.",
+      "ex": "{朝|あさ}の{光|ひかり}は{体|からだ}によいとされる。",
+      "exDe": "Morgenlicht gilt als gut für den Körper."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かねない",
+      "j": 2,
+      "de": "かねない: kann (leider) dazu führen, dass.",
+      "ex": "このままでは、{大|おお}きな{失敗|しっぱい}になりかねない。",
+      "exDe": "So könnte es ein großer Fehlschlag werden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「そのため」とあるが、何のためか。",
+      "qDe": "Worauf bezieht sich „deshalb“?",
+      "options": ["散歩や入浴の時間が前より長くなったため", "ぼうっとしている間に、経験がまとめられるため", "画面から新しい情報をたくさん得られるため", "研究者が散歩や入浴をすすめているため"],
+      "answer": 1,
+      "explain": "Satz 5 und 6: Wer nichts tut, ordnet im Kopf seine Erfahrungen – deshalb kommen dann Ideen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Dass diese Zeiten länger wurden, steht nirgends.",
+          "ja": "時間が長くなったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 頭の中で経験を整理している.",
+          "ja": "頭の中で経験を{整理|せいり}する、と同じ意味です。",
+          "stellen": [[4, "頭の中で経験を整理している"]]
+        },
+        {
+          "de": "Beim Spazieren und Baden geht es gerade nicht um den Bildschirm.",
+          "ja": "画面の情報の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Forscher empfiehlt nichts, er erklärt nur.",
+          "ja": "研究者は何かをすすめてはいません。",
+          "stellen": [[4, "研究者によると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者によると、待つ時間は昔と比べてどう変わったか。",
+      "qDe": "Wie hat sich die Wartezeit laut Text gegenüber früher verändert?",
+      "options": ["短い間にもいろいろなことをして過ごせるようになった", "電車が速くなって、待つことがほとんどなくなった", "何もすることがなくて困る人が増えた", "一人で静かに考える人が多くなった"],
+      "answer": 0,
+      "explain": "Satz 2 und 3: Früher gab es nichts zu tun, heute kann man auch in kurzer Zeit vieles erledigen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Umschreibt 短い時間でも多くのことができる.",
+          "ja": "短い時間でも多くのことができる、と同じです。",
+          "stellen": [[2, "短い時間でも多くのことができる"]]
+        },
+        {
+          "de": "Von schnelleren Zügen ist keine Rede.",
+          "ja": "電車が速くなった話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nichts zu tun war früher so, und von Problemen steht nichts da.",
+          "ja": "困る人が増えたとは書いてありません。",
+          "stellen": [[1, "何もすることのない時間"]]
+        },
+        {
+          "de": "Der Text sagt das Gegenteil: Man döst seltener.",
+          "ja": "ぼんやりする機会は減っています。",
+          "stellen": [[3, "ぼんやりする機会は減っている"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「余地がなくなりかねない」とあるが、どういうことか。",
+      "qDe": "Was heißt „es könnte kein Raum mehr bleiben“?",
+      "options": ["空いた時間を作る必要がなくなるということ", "情報が足りなくて考えられなくなるということ", "{自分|じぶん}でじっくり考える機会を失うおそれがあるということ", "考えが深くなりすぎて困るということ"],
+      "answer": 2,
+      "explain": "Satz 8: Wer jede freie Minute mit Informationen füllt, verliert vielleicht die Gelegenheit zum Nachdenken.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Der Text warnt vor dem Verlust, nicht davor, dass freie Zeit unnötig wird.",
+          "ja": "時間が必要なくなる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es ist umgekehrt: Zu viel Information füllt die Zeit.",
+          "ja": "情報は足りないのではなく、多すぎます。",
+          "stellen": [[7, "すべて情報で埋めてしまう"]]
+        },
+        {
+          "de": "Umschreibt 自分の考えを深める余地がなくなりかねない.",
+          "ja": "考えを深める機会がなくなるかもしれない、という意味です。",
+          "stellen": [[7, "自分の考えを深める余地がなくなりかねない"]]
+        },
+        {
+          "de": "Zu tiefes Denken ist kein Problem im Text.",
+          "ja": "考えすぎて困るとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was passt zur Meinung des Verfassers?",
+      "options": ["待つ時間にはできるだけ多くの情報を集めるべきだ", "スマートフォンは使わないようにするべきだ", "散歩や入浴の時間は今より減らしたほうがいい", "ときには何もしない時間を持つことも大切だ"],
+      "answer": 3,
+      "explain": "Satz 7 bis 9: Bildschirme sind nicht schlecht, aber einmal am Tag möchte man bewusst nichts tun.",
+      "evidence": [6, 8],
+      "why": [
+        {
+          "de": "Der Verfasser warnt gerade davor, alles mit Information zu füllen.",
+          "ja": "情報で全部埋めることに注意しています。",
+          "stellen": [[7, "すべて情報で埋めてしまう"]]
+        },
+        {
+          "de": "Er sagt ausdrücklich, dass Bildschirme nicht schlecht sind.",
+          "ja": "画面を見ることは悪くない、と書いています。",
+          "stellen": [[6, "悪いわけではない"]]
+        },
+        {
+          "de": "Spazieren und Baden werden nicht kritisiert.",
+          "ja": "散歩や入浴を減らす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt あえて何もせずに窓の外を眺めてみたい.",
+          "ja": "何もしない時間を持ちたい、と同じです。",
+          "stellen": [[8, "あえて何もせずに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

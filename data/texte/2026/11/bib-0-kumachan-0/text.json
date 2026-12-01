@@ -1,0 +1,163 @@
+{
+  "id": "bib-0-kumachan-0",
+  "date": "2026-11-25",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Kumachans Kekse",
+  "title": [
+    {"t": "くまちゃん", "g": "Kumachan (eine kleine Bärin)"},
+    {"t": "の", "g": "von; (Zugehörigkeit)"},
+    {"t": "クッキー", "g": "Keks"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "くまちゃん", "g": "Kumachan (eine kleine Bärin)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "が"},
+        {"t": "だいすき", "g": "sehr gern haben", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "ab, seit"},
+        {"t": "クッキー", "g": "Keks"},
+        {"t": "を"},
+        {"t": "つくりました", "b": "つくる", "g": "machen, backen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Heute hat sie schon am Morgen Kekse gebacken."
+    },
+    {
+      "tokens": [
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "が"},
+        {"t": "します", "b": "する", "g": "machen; (Duft) da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこへ = gerade da", "j": 5},
+        {"t": "へ"},
+        {"t": "、"},
+        {"t": "ともだち", "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "うさぎ", "g": "Hase", "j": 3},
+        {"t": "が"},
+        {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Da kam ihr Freund, der Hase."
+    },
+    {
+      "tokens": [
+        {"t": "ふたり", "g": "die beiden", "j": 5},
+        {"t": "は"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を"},
+        {"t": "のみ", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "クッキー", "g": "Keks"},
+        {"t": "を"},
+        {"t": "たべました", "b": "たべる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "クッキー", "g": "Keks"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, bald"},
+        {"t": "に"},
+        {"t": "なくなりました", "b": "なくなる", "g": "alle werden, verschwinden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "くまちゃんは、なにをつくりましたか。",
+      "qDe": "Was hat Kumachan gebacken?",
+      "options": ["ケーキ", "パン", "クッキー", "プリン"],
+      "answer": 2,
+      "explain": "Satz 2: あさからクッキーをつくりました – Kekse.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Kuchen kommt nicht vor – Kumachan backt Kekse (クッキー).",
+          "ja": "ケーキではありません。クッキーです。",
+          "stellen": [[1, "クッキーをつくりました"]]
+        },
+        {
+          "de": "Von Brot steht nichts da. Sie backt Kekse.",
+          "ja": "パンはでてきません。クッキーをつくりました。",
+          "stellen": [[1, "クッキーをつくりました"]]
+        },
+        {
+          "de": "クッキーをつくりました – sie hat Kekse gebacken.",
+          "ja": "くまちゃんは、あさからクッキーをつくりました。",
+          "stellen": [[1, "クッキーをつくりました"]]
+        },
+        {
+          "de": "Pudding kommt in dieser Geschichte nicht vor.",
+          "ja": "プリンはでてきません。クッキーです。",
+          "stellen": [[1, "クッキーをつくりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "だれがきましたか。",
+      "qDe": "Wer kam zu Besuch?",
+      "options": ["うさぎ", "ねこ", "いぬ", "とり"],
+      "answer": 0,
+      "explain": "Satz 4: ともだちのうさぎがきました – ein befreundeter Hase.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "ともだちのうさぎがきました – ihr Freund, der Hase, ist gekommen.",
+          "ja": "ともだちのうさぎがきました。",
+          "stellen": [[3, "うさぎがきました"]]
+        },
+        {
+          "de": "Eine Katze kommt nicht vor – der Gast ist ein Hase (うさぎ).",
+          "ja": "ねこではありません。うさぎです。",
+          "stellen": [[3, "うさぎがきました"]]
+        },
+        {
+          "de": "Ein Hund wird nicht erwähnt.",
+          "ja": "いぬはでてきません。うさぎがきました。",
+          "stellen": [[3, "うさぎがきました"]]
+        },
+        {
+          "de": "Ein Vogel kommt in der Geschichte nicht vor.",
+          "ja": "とりはでてきません。うさぎがきました。",
+          "stellen": [[3, "うさぎがきました"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

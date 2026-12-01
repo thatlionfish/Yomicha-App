@@ -1,0 +1,118 @@
+{
+ "titel": "Melihat sakura di taman",
+ "woerter": {
+  "Kirschblütenfest (Hanami)": "piknik melihat sakura (hanami)",
+  "gehen": "pergi",
+  "letzte Woche": "minggu lalu",
+  "Samstag": "hari Sabtu",
+  "Firma": "perusahaan",
+  "Leute": "orang-orang",
+  "Park": "taman",
+  "nach, zu": "ke",
+  "Kirschblüte": "sakura",
+  "Blüte, Blume": "bunga",
+  "viele": "banyak",
+  "blühen": "mekar",
+  "sehr": "sangat",
+  "schön": "indah",
+  "schon": "sudah",
+  "Mensch": "orang",
+  "kommen": "datang",
+  "wir": "kami",
+  "Morgen": "pagi",
+  "früh": "awal, pagi-pagi",
+  "Tanaka (Name)": "Tanaka (nama)",
+  "freihalten, besetzen (einen Platz)": "mengamankan (tempat)",
+  "(für mich) tun": "(melakukan untuk kami)",
+  "Platz, Ort": "tempat",
+  "sich setzen": "duduk",
+  "alle": "semua",
+  "Lunchbox (Bentō)": "bekal makan (bento)",
+  "essen": "makan",
+  "Saft": "jus",
+  "trinken": "minum",
+  "machen": "melakukan",
+  "Abend, Nacht": "malam",
+  "werden": "menjadi",
+  "Licht, Beleuchtung": "lampu, penerangan",
+  "angehen (Licht)": "menyala",
+  "noch mehr": "lebih lagi",
+  "hell": "terang",
+  "aussehen, zu sehen sein": "terlihat",
+  "nächstes Jahr": "tahun depan",
+  "wieder": "lagi",
+  "denken, vorhaben": "berpikir, berniat",
+  "(und dabei) tun": "sambil",
+  "tun, machen": "melakukan",
+  "fröhlich durcheinander (Stimmen)": "ramai dan gembira",
+  "genossen, hatten Spaß": "bersenang-senang",
+  "genießen": "menikmati"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana keadaan taman saat mereka tiba?",
+   "erklaerung": "Kalimat 2 dan 3: bunga sakura mekar dengan indah, dan sudah banyak orang.",
+   "gruende": [
+    "Bunganya memang indah, tetapi orangnya sudah banyak.",
+    "Keduanya tertulis: bunganya indah dan sudah banyak orang datang.",
+    "Hanya setengah benar: orangnya banyak, tetapi bunganya juga sudah banyak mekar.",
+    "Tidak disebut bunganya sulit dilihat – bunganya sangat indah."
+   ]
+  },
+  {
+   "frage": "Siapa yang menyiapkan tempat untuk rombongan?",
+   "erklaerung": "Kalimat 4: 田中さんがとってくれたばしょ – Tanaka datang pagi-pagi dan mengamankan tempat.",
+   "gruende": [
+    "“Aku” hanya duduk; tempatnya disiapkan orang lain.",
+    "Bukan semua orang: hanya Tanaka yang datang pagi-pagi.",
+    "田中さんがとってくれたばしょ – tempat yang disiapkan Tanaka.",
+    "Petugas taman tidak ada dalam teks."
+   ]
+  },
+  {
+   "frage": "Bagaimana bunganya terlihat pada malam hari?",
+   "erklaerung": "Kalimat 6: dengan penerangan lampu, bunganya terlihat lebih terang lagi (もっとあかるく).",
+   "gruende": [
+    "Justru sebaliknya: dengan lampu, bunganya tampak lebih terang.",
+    "もっとあかるく見えました – tampak lebih terang daripada siang.",
+    "Perubahan warna tidak disebut, hanya lebih terang.",
+    "Teks tidak menyebut soal ukuran."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 来年?",
+   "erklaerung": "来年 dibaca らいねん (tahun depan).",
+   "gruende": [
+    "来 = らい, 年 = ねん: らいねん (tahun depan).",
+    "くる adalah bacaan kata kerja 来る; dalam 来年 dibaca らい.",
+    "Di sini 年 dibaca ねん, bukan とし.",
+    "き berasal dari bentuk seperti 来ます; di sini dibaca らい."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + くれる: seseorang melakukan sesuatu untukku (atau kami).",
+   "beispiel": "Temanku mengantarku sampai stasiun."
+  },
+  "g2": {
+   "bedeutung": "Menyebut contoh: “antara lain … dan …”.",
+   "beispiel": "Di hari libur aku misalnya membaca atau jalan-jalan."
+  },
+  "g3": {
+   "bedeutung": "“kalau / begitu”: sesudah A, B terjadi dengan sendirinya.",
+   "beispiel": "Begitu musim semi tiba, udara jadi hangat."
+  },
+  "g4": {
+   "bedeutung": "Bentuk ajakan/niat + と思う: “aku berniat …”.",
+   "beispiel": "Aku berniat membeli sepatu baru minggu depan."
+  }
+ },
+ "saetze": {
+  "1": "Bunga sakura banyak sekali yang mekar, dan indah sekali.",
+  "2": "Di taman sudah banyak orang yang datang.",
+  "3": "Kami duduk di tempat yang sudah diambilkan oleh Tanaka yang datang pagi-pagi.",
+  "5": "Saat malam, lampu menyala, dan bunganya terlihat lebih terang.",
+  "6": "Tahun depan kami ingin melihat sakura bersama-sama lagi."
+ }
+}

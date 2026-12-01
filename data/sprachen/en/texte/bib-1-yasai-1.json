@@ -1,0 +1,98 @@
+{
+ "titel": "The supermarket on Tuesday",
+ "woerter": {
+  "Dienstag": "Tuesday",
+  "(Zugehörigkeit)": "(of)",
+  "Supermarkt": "supermarket",
+  "immer": "always",
+  "(Thema)": "(topic)",
+  "(Subjekt)": "(subject)",
+  "billig": "cheap",
+  "ist": "is",
+  "Ei": "egg",
+  "zehn (Stück)": "ten (pieces)",
+  "150 Yen": "150 yen",
+  "Gemüse": "vegetables",
+  "auch": "also",
+  "ich": "I",
+  "groß": "big",
+  "Tasche": "bag",
+  "(Objekt)": "(object)",
+  "halten, tragen": "to hold, to carry",
+  "gehen": "to go",
+  "heute": "today",
+  "Tomate": "tomato",
+  "Banane": "banana",
+  "kaufen": "to buy",
+  "Abend": "evening",
+  "Curry": "curry",
+  "machen": "to make",
+  "(meine) Mutter": "(my) mother",
+  "Foto": "photo",
+  "schicken": "to send",
+  "morgen": "tomorrow",
+  "viel": "a lot",
+  "essen": "to eat",
+  "(Preis) für": "for (price)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)"
+ },
+ "fragen": [
+  {
+   "frage": "When is the supermarket cheap?",
+   "erklaerung": "Sentence 1: on Tuesday.",
+   "gruende": [
+    "Monday is not stated.",
+    "Sentence 1: Tuesday is cheap.",
+    "Sunday is not stated.",
+    "Only on Tuesday."
+   ]
+  },
+  {
+   "frage": "How much are ten eggs?",
+   "erklaerung": "Sentence 2: 150 yen.",
+   "gruende": [
+    "100 is not stated.",
+    "350 is not stated.",
+    "Sentence 2: 150 yen.",
+    "1000 is not stated."
+   ]
+  },
+  {
+   "frage": "What is for dinner today?",
+   "erklaerung": "Sentence 6: curry.",
+   "gruende": [
+    "Sentence 6: curry.",
+    "Bananas were only bought.",
+    "No soup is mentioned.",
+    "No omelette is mentioned."
+   ]
+  },
+  {
+   "frage": "What is the opposite of やすい?",
+   "erklaerung": "やすい (cheap) ↔ 高い (expensive).",
+   "gruende": [
+    "ひろい means wide.",
+    "新しい means new.",
+    "近い means near.",
+    "高い means expensive here."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Quantity + で + price: … for …",
+   "beispiel": "Three for 100 yen."
+  },
+  "g2": {
+   "bedeutung": "Noun + にします: to decide on …",
+   "beispiel": "I'll have coffee."
+  }
+ },
+ "saetze": {
+  "0": "My usual supermarket is cheap on Tuesdays.",
+  "1": "Ten eggs cost 150 yen.",
+  "4": "Today I bought tomatoes and bananas.",
+  "5": "Tonight I'll make curry."
+ }
+}

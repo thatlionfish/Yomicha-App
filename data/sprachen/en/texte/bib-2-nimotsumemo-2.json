@@ -1,0 +1,117 @@
+{
+ "titel": "A note about a parcel",
+ "woerter": {
+  "Paket": "parcel",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "über, wegen": "about",
+  "(Zugehörigkeit)": "(of)",
+  "Notiz": "note",
+  "Yuki (Name)": "Yuki (name)",
+  "an": "to",
+  "heute": "today",
+  "Nachmittag": "p.m.",
+  "drei Uhr": "three o’clock",
+  "etwa um": "around",
+  "ich": "I",
+  "(Subjekt)": "(subject)",
+  "ankommen": "to arrive",
+  "und": "and",
+  "denken": "to think",
+  "Inhalt": "contents",
+  "(Thema)": "(topic)",
+  "Bestellung": "order",
+  "tat, machte": "did",
+  "Buch": "book",
+  "(meine) Mutter": "(my) mother",
+  "aus": "from",
+  "schicken": "to send",
+  "bekommen": "to receive",
+  "Tee": "tea",
+  "ist": "is",
+  "fünf Uhr": "five o'clock",
+  "bis": "until",
+  "Universität": "university",
+  "sein, da sein": "to be",
+  "weil": "because",
+  "Ersatz": "substitute",
+  "entgegennehmen": "to receive",
+  "bekommen können": "could get",
+  "oder": "or",
+  "Geld": "money",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "bezahlen": "to pay",
+  "es gibt, sein": "there is, to be",
+  "Küche": "kitchen",
+  "Tisch": "desk",
+  "hinlegen, stellen": "to put (down)",
+  "bitte": "please",
+  "Dank, Dankeschön": "thanks, thank-you",
+  "Heimkehr": "return home",
+  "Kuchen": "cake",
+  "(Objekt)": "(object)",
+  "kaufen": "to buy",
+  "kommen": "to come",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "tun, machen": "to do",
+  "Nao (Name)": "Nao (name)",
+  "als (Vergleich)": "than"
+ },
+ "fragen": [
+  {
+   "frage": "What is Nao asking for?",
+   "erklaerung": "Sentence 4: to receive the parcel for them.",
+   "gruende": [
+    "Correct: to receive the parcel for them.",
+    "Nothing is to be brought to university.",
+    "It is already paid.",
+    "Nao buys the cake."
+   ]
+  },
+  {
+   "frage": "What is in the parcel?",
+   "erklaerung": "Sentence 3: books and tea.",
+   "gruende": [
+    "No cake in it.",
+    "No clothes.",
+    "Correct: books and tea.",
+    "No letter is mentioned."
+   ]
+  },
+  {
+   "frage": "Where should it be put?",
+   "erklaerung": "Sentence 6: on the kitchen table.",
+   "gruende": [
+    "Not the bed.",
+    "Correct: on the kitchen table.",
+    "Not outside.",
+    "Not the university."
+   ]
+  },
+  {
+   "frage": "How is 注文 read?",
+   "erklaerung": "注文 is read ちゅうもん.",
+   "gruende": [
+    "ちゅうい is written 注意.",
+    "さくぶん is written 作文.",
+    "しつもん is written 質問.",
+    "Correct: 注文 is read ちゅうもん."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + もらえませんか: could you please …?",
+   "beispiel": "Could you help me?"
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + ある: resulting state",
+   "beispiel": "A name is written on the door."
+  }
+ },
+ "saetze": {
+  "2": "Inside are books I ordered and tea my mother sent.",
+  "3": "I'll be at university until five, so could you receive it for me?",
+  "5": "Once you receive it, please put it on the kitchen table."
+ }
+}

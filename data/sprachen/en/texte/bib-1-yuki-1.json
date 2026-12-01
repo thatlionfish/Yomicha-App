@@ -1,0 +1,105 @@
+{
+ "titel": "The first snow",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "Schnee": "snow",
+  "heute Morgen": "this morning",
+  "Fenster": "window",
+  "aus, von": "out of, from",
+  "draußen": "outside",
+  "sehen, schauen": "to see, to look",
+  "Garten": "garden",
+  "Auto": "car",
+  "weiß": "white",
+  "werden": "to become",
+  "ich": "I",
+  "Land, Heimat": "country, home country",
+  "fallen (Schnee, Regen)": "to fall (snow, rain)",
+  "sein (höflich)": "to be (polite)",
+  "Pullover": "sweater",
+  "anziehen": "to put on (clothes)",
+  "sofort": "right away",
+  "hinausgehen": "to go out",
+  "Nachbar-, nebenan": "neighbouring, next door",
+  "die Kinder": "the children",
+  "zusammen": "together",
+  "klein": "small",
+  "Daruma-Figur; ゆきだるま = Schneemann": "Daruma doll; ゆきだるま = snowman",
+  "bauen, machen": "to build, to make",
+  "Hand": "hand",
+  "sehr": "very",
+  "kalt": "cold",
+  "lustig, schön": "fun, enjoyable",
+  "Zuhause": "home",
+  "zurückkommen": "to come back",
+  "warm": "warm",
+  "Kakao": "cocoa",
+  "trinken": "to drink"
+ },
+ "fragen": [
+  {
+   "frage": "Why was it the first time “I” saw snow?",
+   "erklaerung": "Sentences 3 and 4: it does not snow in the home country, so this was the first time.",
+   "gruende": [
+    "The text does not say when “I” usually get up.",
+    "わたしの国では、ゆきがふりません – there is no snow back home.",
+    "The text does not say that “I” never go outside.",
+    "The window is only mentioned for this morning, not as a reason."
+   ]
+  },
+  {
+   "frage": "What did “I” do outside?",
+   "erklaerung": "Sentence 6: built a snowman with the neighbours’ children – so played in the snow.",
+   "gruende": [
+    "The car was just white – nothing says it was cleared.",
+    "“I” was not alone but with children, and nobody went for a walk.",
+    "Building a snowman with the children next door means playing in the snow with children from nearby.",
+    "There is no phone call in the text."
+   ]
+  },
+  {
+   "frage": "Which statement matches the text?",
+   "erklaerung": "Sentence 7: the hands were very cold, but it was fun.",
+   "gruende": [
+    "Wrong: it was the first time.",
+    "つめたかったですが、たのしかったです – cold, but fun.",
+    "Not only the car, the garden was white too.",
+    "At home there was warm cocoa, nothing cold."
+   ]
+  },
+  {
+   "frage": "How do you read 白い?",
+   "erklaerung": "白い is read しろい (white).",
+   "gruende": [
+    "白い = しろい, white.",
+    "くろい is black (黒い).",
+    "あおい is blue (青い).",
+    "しら only appears in some compounds; the adjective is しろい."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "い-adjective without い + くなる: “to become …”.",
+   "beispiel": "The sky has become dark."
+  },
+  "g2": {
+   "bedeutung": "“therefore, so”: gives the result of the sentence before.",
+   "beispiel": "Tomorrow is a day off. So I will sleep in."
+  },
+  "g3": {
+   "bedeutung": "が between two clauses: “…, but …”.",
+   "beispiel": "This room is small but pretty."
+  }
+ },
+ "saetze": {
+  "0": "This morning I looked out the window.",
+  "1": "Both the garden and the car had turned white.",
+  "2": "It doesn't snow in my country.",
+  "3": "So it was my first time seeing snow.",
+  "4": "I put on a sweater and went straight outside.",
+  "5": "I made a small snowman with the neighbors' children.",
+  "6": "My hands were very cold, but it was fun.",
+  "7": "Back home, I drank hot cocoa."
+ }
+}

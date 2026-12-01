@@ -1,0 +1,323 @@
+{
+  "id": "bib-2-onsen-2",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Mit dem Zug zur heißen Quelle",
+  "title": [
+    {"t": "電車", "r": "でんしゃ", "g": "Zug, Bahn", "j": 5},
+    {"t": "で"},
+    {"t": "おんせん", "g": "heiße Quelle, Thermalbad", "j": 2},
+    {"t": "へ"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "の"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "の"},
+        {"t": "リンさん", "g": "Lin (Name)"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug, Bahn", "j": 5},
+        {"t": "で"},
+        {"t": "おんせん", "g": "heiße Quelle, Thermalbad", "j": 2},
+        {"t": "へ"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "fahren, gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "の"},
+        {"t": "特急", "r": "とっきゅう", "g": "Schnellzug (Express)", "j": 4},
+        {"t": "に"},
+        {"t": "のる", "g": "einsteigen, mitfahren", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "ねぼう", "g": "Verschlafen", "j": 4, "gr": "g1"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "しまいました", "b": "しまう", "g": "(leider) …", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Eigentlich wollten wir den Schnellzug um neun Uhr nehmen, aber ich habe verschlafen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "仕方", "r": "しかた", "g": "Art und Weise; 仕方がない = nichts zu machen", "j": 4},
+        {"t": "が"},
+        {"t": "ない", "g": "nicht (vorhanden)", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "ふつう", "g": "normal; Bummelzug", "j": 4},
+        {"t": "の"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug, Bahn", "j": 5},
+        {"t": "で"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "fahren, gehen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; 〜ことにする = beschließen", "j": 4, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "も"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "かかりました", "b": "かかる", "g": "(Zeit) dauern", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "が"},
+        {"t": "よく", "g": "gut", "j": 5},
+        {"t": "見えました", "r": "みえました", "ruby": [["見", "み"], ["えました", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es dauerte eine ganze Stunde länger, aber vom Fenster aus konnte man das Meer gut sehen."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で"},
+        {"t": "サンドイッチ", "g": "Sandwich", "j": 4},
+        {"t": "を"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "を"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen, schauen", "j": 5, "gr": "g3"},
+        {"t": "ながら", "g": "während", "gr": "g3"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wir haben am Bahnhof Sandwiches gekauft und sie mit Blick aufs Meer gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "リンさん", "g": "Lin (Name)"},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "ゆっくり", "g": "gemütlich, langsam"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "fahren, gehen", "j": 5},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, macht Spaß", "j": 5},
+        {"t": "ね"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Lin sagte: „Gemütlich zu reisen macht auch Spaß, oder?“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "おんせん", "g": "heiße Quelle, Thermalbad", "j": 2},
+        {"t": "に"},
+        {"t": "着いた", "r": "ついた", "ruby": [["着", "つ"], ["いた", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "昼すぎ", "r": "ひるすぎ", "ruby": [["昼", "ひる"], ["すぎ", ""]], "g": "kurz nach Mittag"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "を"},
+        {"t": "借りて", "r": "かりて", "ruby": [["借", "か"], ["りて", ""]], "b": "借りる", "g": "leihen", "j": 5},
+        {"t": "お", "g": "(Höflichkeitsvorsilbe)", "j": 5},
+        {"t": "ゆ", "g": "heißes Wasser"},
+        {"t": "に"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl; 気持ちがいい = angenehm", "j": 4},
+        {"t": "が"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "て-Form + しまう: etwas ist (leider) passiert.",
+      "ex": "{電車|でんしゃ}にかさをわすれてしまいました。",
+      "exDe": "Ich habe leider meinen Schirm im Zug vergessen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Wörterbuchform + ことにする: „beschließen, … zu tun“.",
+      "ex": "{毎朝|まいあさ}{歩|ある}くことにしました。",
+      "exDe": "Ich habe beschlossen, jeden Morgen zu gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "Verbstamm + ながら: zwei Dinge gleichzeitig tun.",
+      "ex": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
+      "exDe": "Ich lerne und höre dabei Musik."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "二人はどうして特急にのりませんでしたか。",
+      "qDe": "Warum sind die beiden nicht mit dem Schnellzug gefahren?",
+      "options": ["特急のお金が高かったから", "リンさんが海を見たがったから", "「わたし」が朝おそくまでねていたから", "特急が雨で止まったから"],
+      "answer": 2,
+      "explain": "Satz 2: „Ich“ hat verschlafen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Vom Preis ist nicht die Rede.",
+          "ja": "お金のことは書いてありません。",
+          "stellen": [[1, "特急にのるつもり"]]
+        },
+        {
+          "de": "Das Meer war eine Freude unterwegs, nicht der Grund.",
+          "ja": "海はりゆうではありません。",
+          "stellen": [[3, "まどから海がよく見えました"]]
+        },
+        {
+          "de": "朝おそくまでねていた umschreibt ねぼうして.",
+          "ja": "「わたし」がねぼうしたからです。",
+          "stellen": [[1, "わたしがねぼうしてしまいました"]]
+        },
+        {
+          "de": "Regen und ausgefallene Züge kommen nicht vor.",
+          "ja": "電車は止まっていません。",
+          "stellen": [[1, "特急"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ふつうの電車は、どうでしたか。",
+      "qDe": "Wie war die Fahrt mit dem normalen Zug?",
+      "options": ["時間はかかったが、けしきを楽しめた", "特急より早く着いた", "人が多くて、何も食べられなかった", "時間がかかって、つまらなかった"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: länger, aber mit Blick aufs Meer.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "けしきを楽しめた fasst die Aussicht aufs Meer zusammen.",
+          "ja": "時間はかかりましたが、海が見えました。",
+          "stellen": [[3, "長くかかりましたが、まどから海がよく見えました"]]
+        },
+        {
+          "de": "Er brauchte länger, nicht kürzer.",
+          "ja": "一時間も長くかかりました。",
+          "stellen": [[3, "一時間も長くかかりました"]]
+        },
+        {
+          "de": "Gegessen wurde sehr wohl: Sandwiches mit Meerblick.",
+          "ja": "サンドイッチを食べました。",
+          "stellen": [[4, "海を見ながら食べました"]]
+        },
+        {
+          "de": "Lang war es, langweilig nicht.",
+          "ja": "つまらなくなかったです。",
+          "stellen": [[5, "楽しいね"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リンさんのことばから、どんなことが{分|わ}かりますか。",
+      "qDe": "Was zeigen Lins Worte?",
+      "options": ["早く帰りたいと思っている", "ねぼうしたことをおこっていない", "今度は特急にしたいと思っている", "おんせんがきらいだ"],
+      "answer": 1,
+      "explain": "Satz 6: Lin findet auch die langsame Fahrt schön.",
+      "evidence": [1, 5],
+      "why": [
+        {
+          "de": "Wer gemütliches Reisen schön findet, will nicht schnell heim.",
+          "ja": "ゆっくり行くのを楽しんでいます。",
+          "stellen": [[5, "ゆっくり行くのも楽しいね"]]
+        },
+        {
+          "de": "„Gemütlich fahren ist auch schön“ – kein Vorwurf wegen des Verschlafens.",
+          "ja": "おこっていないことが{分|わ}かります。",
+          "stellen": [[5, "ゆっくり行くのも楽しいね"]]
+        },
+        {
+          "de": "Vom nächsten Mal sagt Lin nichts.",
+          "ja": "{次|つぎ}のことは言っていません。",
+          "stellen": [[5, "楽しいね"]]
+        },
+        {
+          "de": "Über das Bad selbst äußert Lin nichts.",
+          "ja": "おんせんの話ではありません。",
+          "stellen": [[5, "ゆっくり行くのも"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ねぼうする」の意味はどれですか。",
+      "qDe": "Was bedeutet „ねぼうする“?",
+      "options": ["夜おそくまで起きている", "昼に少しねる", "朝、起きる時間をすぎてもねている", "早く起きすぎる"],
+      "answer": 2,
+      "explain": "ねぼうする = verschlafen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das wäre 夜ふかし (lange aufbleiben).",
+          "ja": "これは夜のことです。",
+          "stellen": [[1, "ねぼう"]]
+        },
+        {
+          "de": "Das wäre ein Mittagsschlaf (昼ね).",
+          "ja": "これは「昼ね」です。",
+          "stellen": [[1, "ねぼう"]]
+        },
+        {
+          "de": "Genau: länger schlafen, als man wollte.",
+          "ja": "起きる時間におきられないことです。",
+          "stellen": [[1, "ねぼうしてしまいました"]]
+        },
+        {
+          "de": "Das ist das Gegenteil.",
+          "ja": "反対の意味です。",
+          "stellen": [[1, "ねぼう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,378 @@
+{
+  "id": "bib-5-recipekan-5",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Rezept und Geschmackssinn",
+  "title": [
+    {"t": "レシピ", "g": "Rezept"},
+    {"t": "と", "g": "und"},
+    {"t": "舌", "r": "した", "g": "Zunge", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "覚え", "r": "おぼえ", "ruby": [["覚", "おぼ"], ["え", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "レシピ", "g": "Rezept"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "分量", "r": "ぶんりょう", "g": "Menge", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "グラム", "g": "Gramm", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "単位", "r": "たんい", "g": "Einheit", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "きちんと", "g": "ordentlich", "j": 3},
+        {"t": "守るように", "r": "まもるように", "ruby": [["守", "まも"], ["るように", ""]], "b": "守る", "g": "schützen", "j": 3},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich anfing, kochen zu lernen, hielt ich die Mengenangaben der Rezepte grammgenau ein."
+    },
+    {
+      "tokens": [
+        {"t": "塩", "r": "しお", "g": "Salz", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さじ", "r": "こさじ", "ruby": [["小", "こ"], ["さじ", ""]], "g": "Teelöffel"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "、"},
+        {"t": "煮る", "r": "にる", "ruby": [["煮", "に"], ["る", ""]], "g": "kochen, schmoren", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "進めれば", "r": "すすめれば", "ruby": [["進", "すす"], ["めれば", ""]], "b": "進める", "g": "vorgehen", "j": 3},
+        {"t": "、"},
+        {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Einen halben Teelöffel Salz, fünfzehn Minuten kochen – hielt ich mich an die Zahlen, misslang kaum etwas."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "手順", "r": "てじゅん", "g": "Ablauf", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch ich merkte, dass der Geschmack trotz gleicher Schritte je nach Tag etwas anders war."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水分", "r": "すいぶん", "g": "Wasser(gehalt)", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
+        {"t": "し", "g": "tun, machen"},
+        {"t": "、"},
+        {"t": "なべ", "g": "Eintopf", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "厚さ", "r": "あつさ", "ruby": [["厚", "あつ"], ["さ", ""]], "g": "Dicke"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "火", "r": "ひ", "g": "Feuer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り方", "r": "とおりかた", "ruby": [["通", "とお"], ["り", ""], ["方", "かた"]], "g": "Art des Durchdringens"},
+        {"t": "も", "g": "auch"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Wassergehalt von Gemüse schwankt mit der Jahreszeit, und je nach Topfdicke gart es anders."
+    },
+    {
+      "tokens": [
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "調味料", "r": "ちょうみりょう", "g": "Würzmittel", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "足していた", "r": "たしていた", "ruby": [["足", "た"], ["していた", ""]], "b": "足す", "g": "hinzufügen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合わせる", "r": "あわせる", "ruby": [["合", "あ"], ["わせる", ""]], "g": "anpassen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Dass meine Großmutter immer abschmeckte und nachwürzte, diente dazu, sich auf solche kleinen Unterschiede einzustellen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "レシピ", "g": "Rezept"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ein Rezept ist wie eine Karte, die zu einem neuen Gericht führt."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ながめていて", "b": "ながめる", "g": "betrachten", "j": 3, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "気づけないだろう", "r": "きづけないだろう", "ruby": [["気", "き"], ["づけないだろう", ""]], "b": "気づける", "g": "bemerken können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer jedoch nur die Karte studiert, bemerkt wohl nicht, wie der Weg vor ihm wirklich aussieht."
+    },
+    {
+      "tokens": [
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手がかり", "r": "てがかり", "ruby": [["手", "て"], ["がかり", ""]], "g": "Anhaltspunkt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "つつ", "g": "während zugleich", "gr": "g1"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "舌", "r": "した", "g": "Zunge", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "持ちたい", "r": "もちたい", "ruby": [["持", "も"], ["ちたい", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思っている", "r": "おもっている", "ruby": [["思", "おも"], ["っている", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Von nun an möchte ich mich an den Zahlen orientieren und mir zugleich angewöhnen, mit der eigenen Zunge zu prüfen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つつ",
+      "j": 2,
+      "de": "„während …, und zugleich“ – schriftsprachlich.",
+      "ex": "{景色|けしき}を{楽|たの}しみつつ、{歩|ある}く。",
+      "exDe": "Man geht und genießt dabei die Landschaft."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていては",
+      "j": 2,
+      "de": "„wenn man nur ständig …, dann (schlecht)“.",
+      "ex": "{休|やす}んでばかりいては、{終|お}わらない。",
+      "exDe": "Wenn man nur pausiert, wird man nie fertig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "料理を始めたころ、筆者はどのように作っていたか。",
+      "qDe": "Wie kochte der Verfasser anfangs?",
+      "options": ["祖母のやり方をまねて、味を見ながら作っていた。", "書かれた量や時間を、そのまま正確に守っていた。", "{季節|きせつ}に合わせて、野菜の量を自由に変えていた。", "数字を気にせず、{自分|じぶん}の感覚を大事にしていた。"],
+      "answer": 1,
+      "explain": "Sätze 1 und 2: exakt nach Mengen und Zeiten.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "So kochte die Großmutter, nicht der Anfänger.",
+          "ja": "それは祖母の作り方です。",
+          "stellen": [[4, "味を見ながら"]]
+        },
+        {
+          "de": "Das umschreibt: kein Gramm abweichen, nach den Zahlen vorgehen.",
+          "ja": "レシピの数字の通りに作っていました。",
+          "stellen": [[0, "きちんと守る"]]
+        },
+        {
+          "de": "Anfangs wurde nichts frei geändert.",
+          "ja": "量は変えていませんでした。",
+          "stellen": [[0, "守るようにしていた"]]
+        },
+        {
+          "de": "Das Gegenteil: Die Zahlen waren maßgeblich.",
+          "ja": "数字を大切にしていました。",
+          "stellen": [[1, "数字の通りに"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "同じ作り方でも味が違うことがあるのは、なぜか。",
+      "qDe": "Warum schmeckt es trotz gleicher Schritte verschieden?",
+      "options": ["レシピに書かれた数字に、まちがいが多いから。", "料理をする人のその日の{気分|きぶん}が、味を決めるから。", "調味料は、時間がたつと味がなくなってしまうから。", "材料や道具の{状態|じょうたい}が、いつも同じとは限らないから。"],
+      "answer": 3,
+      "explain": "Satz 4: Zutaten und Geschirr verhalten sich verschieden.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Fehler im Rezept werden nicht erwähnt.",
+          "ja": "まちがいの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Stimmung wird nicht als Grund genannt.",
+          "ja": "{気分|きぶん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Verfall der Würzmittel steht nichts da.",
+          "ja": "調味料が古くなる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt wechselnde Feuchtigkeit und unterschiedliche Topfdicke.",
+          "ja": "野菜やなべによって違うからです。",
+          "stellen": [[3, "季節によって異なる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「地図のようなもの」とは、どういうことか。",
+      "qDe": "Was heißt „wie eine Landkarte“?",
+      "options": ["{目標|もくひょう}へ向かう助けにはなるが、それだけでは足りないということ。", "おいしい料理の店がある場所を、くわしく教えてくれるということ。", "一度覚えてしまえば、二度と開いて見る必要がないということ。", "台所の道具を置く場所が、順番に書かれているということ。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: Hilfe zum Ziel, aber nicht alles.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Karte und Weg: Sie führt hin, zeigt aber nicht den Zustand vor Ort.",
+          "ja": "役に立つけれど、それだけでは足りません。",
+          "stellen": [[6, "地図だけをながめていては"]]
+        },
+        {
+          "de": "Um Restaurants geht es nicht.",
+          "ja": "店の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Text will Zahlen weiter als Anhalt nutzen.",
+          "ja": "レシピは手がかりとして使います。",
+          "stellen": [[7, "手がかりにしつつ"]]
+        },
+        {
+          "de": "Um Geräte-Plätze geht es nicht.",
+          "ja": "道具の場所の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["レシピは信用せずに、{勘|かん}だけを頼りに作るべきだ。", "毎回まったく同じ{分量|ぶんりょう}にすれば、同じ味になる。", "数値を参考にしながら、味は{自分|じぶん}で調べるのがよい。", "料理の腕は、年を取るまで上がらないものだ。"],
+      "answer": 2,
+      "explain": "Satz 8: Zahlen nutzen und selbst abschmecken.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Rezepte werden nicht verworfen.",
+          "ja": "レシピも役に立ちます。",
+          "stellen": [[5, "案内してくれる"]]
+        },
+        {
+          "de": "Gerade das stimmt laut Text nicht.",
+          "ja": "同じに作っても味は変わります。",
+          "stellen": [[2, "味が少し違う"]]
+        },
+        {
+          "de": "Das umschreibt den Schlusssatz.",
+          "ja": "数字を見ながら、味を確かめます。",
+          "stellen": [[7, "自分の舌で確かめる"]]
+        },
+        {
+          "de": "Vom Alter als Bedingung steht nichts da.",
+          "ja": "年の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,137 @@
+{
+  "id": "bib-0-lunchmail-0",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 0,
+  "titleDe": "Nachricht an Mika",
+  "title": [{"t": "ミカさん", "g": "Mika (Name)"}, {"t": "へ", "g": "an"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Richtung, Art)"},
+        {"t": "ランチ", "g": "Mittagessen", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まえ", "g": "vor", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "で", "g": "in, bei"},
+        {"t": "あいましょう", "b": "あう", "g": "treffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Treffen wir uns im Café vor dem Bahnhof."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じかん", "g": "Uhrzeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Zeit ist ein Uhr."
+    },
+    {
+      "tokens": [
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "パスタ", "g": "Nudeln"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "エマ", "g": "Emma (Name)"},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "どこであいますか。",
+      "qDe": "Wo treffen sie sich?",
+      "options": ["えきのなか", "エマのうち", "えきのまえのカフェ", "がっこう"],
+      "answer": 2,
+      "explain": "Satz 2: えきのまえのカフェで。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das Café ist vor dem Bahnhof, nicht darin.",
+          "ja": "なかではありません。まえです。",
+          "stellen": [[1, "えきのまえ"]]
+        },
+        {
+          "de": "Emmas Wohnung kommt nicht vor.",
+          "ja": "うちはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2 nennt genau diesen Ort.",
+          "ja": "「えきのまえのカフェであいましょう」とあります。",
+          "stellen": [[1, "えきのまえのカフェ"]]
+        },
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "がっこうはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "なんじにあいますか。",
+      "qDe": "Um wie viel Uhr?",
+      "options": ["いちじ", "じゅうじ", "さんじ", "しちじ"],
+      "answer": 0,
+      "explain": "Satz 3: いちじ。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: いちじ, also ein Uhr.",
+          "ja": "「じかんはいちじです」とあります。",
+          "stellen": [[2, "いちじ"]]
+        },
+        {
+          "de": "Zehn Uhr steht nicht da.",
+          "ja": "じゅうじではありません。",
+          "stellen": [[2, "いちじ"]]
+        },
+        {
+          "de": "Drei Uhr steht nicht da.",
+          "ja": "さんじはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Sieben Uhr steht nicht da.",
+          "ja": "しちじはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,143 @@
+{
+  "id": "bib-0-inu-0",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Der Hund Pochi",
+  "title": [
+    {"t": "いぬ", "g": "Hund", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ポチ", "g": "Pochi (Name)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ポチ", "g": "Pochi (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いぬ", "g": "Hund", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ちゃいろくて", "b": "ちゃいろい", "g": "braun", "j": 2},
+        {"t": "、"},
+        {"t": "おおきい", "g": "groß", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "、"},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "を", "g": "(durch, Objekt)"},
+        {"t": "さんぽ", "g": "Spaziergang", "j": 5},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Jeden Tag gehen wir im Park spazieren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ポチ", "g": "Pochi (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "だいすき", "g": "sehr gern haben", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Pochi liebt Bälle."
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Nacht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まえ", "g": "vor", "j": 5},
+        {"t": "で"},
+        {"t": "ね"},
+        {"t": "ます"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Nachts schläft er vor der Tür."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ポチはまいにちどこへいきますか。",
+      "qDe": "Wohin geht Pochi jeden Tag?",
+      "options": ["がっこう", "こうえん", "ドアのまえ", "うみ"],
+      "answer": 1,
+      "explain": "Satz 3: こうえんをさんぽします。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "がっこうはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Genau das steht da: こうえんをさんぽします.",
+          "ja": "「こうえんをさんぽします」とあります。",
+          "stellen": [[2, "こうえんをさんぽします"]]
+        },
+        {
+          "de": "Dort schläft Pochi nachts.",
+          "ja": "そこはねるところです。",
+          "stellen": [[4, "ドアのまえでねます"]]
+        },
+        {
+          "de": "Das Meer kommt nicht vor.",
+          "ja": "うみはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ポチがすきなものはなんですか。",
+      "qDe": "Was mag Pochi besonders?",
+      "options": ["ドア", "ごはん", "ボール", "ベッド"],
+      "answer": 2,
+      "explain": "Satz 4: ボールがだいすきです。",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Vor der Tür schläft Pochi nur.",
+          "ja": "ドアのまえでねるだけです。",
+          "stellen": [[4, "ドアのまえで"]]
+        },
+        {
+          "de": "Futter wird nicht erwähnt.",
+          "ja": "ごはんはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht in Satz 4: ボールがだいすき.",
+          "ja": "「ボールがだいすきです」とあります。",
+          "stellen": [[3, "ボールがだいすきです"]]
+        },
+        {
+          "de": "Ein Bett kommt nicht vor.",
+          "ja": "ベッドはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

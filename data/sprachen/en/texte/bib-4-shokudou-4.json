@@ -1,0 +1,142 @@
+{
+ "titel": "Notice: changes to the staff canteen",
+ "woerter": {
+  "Betriebskantine": "staff canteen",
+  "Nutzungsweise": "how to use",
+  "Änderung": "change",
+  "über": "about",
+  "Mitarbeitende": "employees",
+  "Sie alle": "everyone",
+  "nächstes Jahr": "next year",
+  "Januar": "January",
+  "der fünfte": "the fifth",
+  "ab; より上 = darüber": "from; より上 = above",
+  "folgend": "following",
+  "wie; ように = wie": "like; ように = as",
+  "tun (bescheiden)": "to do (humble)",
+  "Bezahlung": "payment",
+  "Karte": "card",
+  "nur": "only",
+  "werden": "to become",
+  "Bargeld": "cash",
+  "benutzbar sein": "to be usable",
+  "Betrag": "price",
+  "Monat": "month",
+  "Gehalt": "salary",
+  "abziehen": "to deduct",
+  "Mittag": "midday",
+  "sich drängen": "to get crowded",
+  "verhindern": "to prevent",
+  "für, zum Zweck": "for, in order to",
+  "Nutzung": "use",
+  "Zeit": "time",
+  "zwei": "two",
+  "teilen": "to divide",
+  "Erdgeschoss (1. Etage)": "first floor",
+  "zweite Etage": "second floor",
+  "arbeiten": "to work",
+  "Person (höflich)": "person (polite)",
+  "halb zwölf": "half past eleven",
+  "dritte Etage": "third floor",
+  "oben; より上 = darüber": "above",
+  "zwölf Uhr": "twelve o'clock",
+  "15 Minuten": "fifteen minutes",
+  "Benutzung (höflich)": "use (polite)",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "allerdings": "however",
+  "Besprechung": "meeting",
+  "und Ähnliches": "and the like",
+  "innerhalb der Zeit": "within the time",
+  "kommen": "to come",
+  "Fall": "case",
+  "welcher von beiden": "either",
+  "auch, selbst": "even",
+  "fertig werden": "to be ready",
+  "Essensreste": "leftover food",
+  "verringern": "to reduce",
+  "Reis": "rice",
+  "Menge": "amount",
+  "drei": "three",
+  "Mitte; の中から = aus": "middle; の中から = from among",
+  "wählen können": "to be able to choose",
+  "klein": "small",
+  "wählen": "to choose",
+  "zwanzig Yen": "20 yen",
+  "billig": "cheap",
+  "verlieren": "to lose",
+  "noch am selben Tag": "by the end of that day",
+  "Personal(abteilung)": "personnel",
+  "zuständige Stelle": "person in charge",
+  "wissen, kennen": "to know",
+  "neu": "new",
+  "Zeit bis": "period",
+  "Ersatz": "substitute",
+  "Übergabe (höflich)": "handing over (polite)",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "What is true about payment from 5 January?",
+   "erklaerung": "Sentences 3 and 4: card only, deducted from next month's salary.",
+   "gruende": [
+    "Cash is no longer accepted.",
+    "Cash is no longer accepted.",
+    "It is paid later through salary.",
+    "It restates deduction from next month's salary."
+   ]
+  },
+  {
+   "frage": "When does someone on the fourth floor normally start?",
+   "erklaerung": "Sentence 6: third floor and above start at 12:15.",
+   "gruende": [
+    "That is for the first and second floors.",
+    "The fourth floor is above the third.",
+    "That time is not given.",
+    "Free choice only in exceptional cases."
+   ]
+  },
+  {
+   "frage": "What happens if you choose a small portion of rice?",
+   "erklaerung": "Sentence 9: 20 yen cheaper.",
+   "gruende": [
+    "It restates being 20 yen cheaper.",
+    "No extra side dish is mentioned.",
+    "Times do not depend on portion size.",
+    "No cash is returned."
+   ]
+  },
+  {
+   "frage": "What should someone do who loses their card?",
+   "erklaerung": "Sentence 10: report it the same day.",
+   "gruende": [
+    "No cash, and it must be reported the same day.",
+    "A substitute card is provided.",
+    "It restates informing the section the same day.",
+    "One cannot make it oneself."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Time + より: from … (formal for から).",
+   "beispiel": "Construction starts from next week."
+  },
+  "g2": {
+   "bedeutung": "Noun + のみ: only (formal).",
+   "beispiel": "Members only."
+  },
+  "g3": {
+   "bedeutung": "Dictionary form + ために: in order to …",
+   "beispiel": "I exercise to protect my health."
+  }
+ },
+ "saetze": {
+  "2": "1. Payment will be by employee card only; cash will no longer be accepted.",
+  "3": "The cost will be deducted from the following month's salary.",
+  "5": "Those working on the first and second floors may use it from 11:30, and those on the third floor and above from 12:15.",
+  "6": "However, if a meeting or similar prevents you from coming in your slot, you may use either one.",
+  "8": "Choosing the small portion lowers the price by 20 yen.",
+  "9": "If you lose your employee card, please notify the personnel section the same day.",
+  "10": "You will be given a temporary card until the new one is ready."
+ }
+}

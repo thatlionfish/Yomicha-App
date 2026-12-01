@@ -1,0 +1,122 @@
+{
+ "titel": "The year-end clean-up",
+ "woerter": {
+  "dies": "this",
+  "Jahr": "year",
+  "Ende": "end",
+  "Großputz": "big clean-up",
+  "Dezember": "December",
+  "bei uns zu Hause": "our home",
+  "Familie": "family",
+  "alle": "everyone",
+  "tun, machen": "to do",
+  "dieses Jahr": "this year",
+  "Mutter": "mother",
+  "Fenster": "window",
+  "Vorhang": "curtain",
+  "Vater": "father",
+  "Klimaanlage": "air conditioner",
+  "ich": "I",
+  "jüngere Schwester": "younger sister",
+  "wir selbst; unsere eigenen": "ourselves, our own",
+  "selbst": "oneself",
+  "(Mehrzahl)": "(plural)",
+  "Zimmer": "room",
+  "sauber, schön": "clean",
+  "Sache; 〜ことになる = es ergibt sich, dass": "thing; 〜ことになる = it was decided that",
+  "werden": "to become",
+  "alt": "old",
+  "Manga": "comic",
+  "finden": "to find",
+  "sofort": "right away",
+  "lesen": "to read",
+  "anfangen": "to start",
+  "(leider) …": "to end up (unfortunately)",
+  "jedes Mal dann": "each time",
+  "dieser": "that",
+  "Mal; 〜たびに = jedes Mal wenn": "time; 〜たびに = every time",
+  "Ermahnung, Hinweis": "warning",
+  "ermahnen": "to warn, to tell off",
+  "Mittag": "noon",
+  "Kochen, Gericht": "cooking",
+  "Zeit": "time",
+  "nicht (vorhanden)": "not (existing)",
+  "weil": "because",
+  "Pizza": "pizza",
+  "bestellen, bitten": "to order, to ask",
+  "(für uns) tun": "to do (for us)",
+  "früher Abend": "early evening",
+  "sehen": "to see",
+  "sehr": "very",
+  "Gefühl; 気持ちがいい = angenehm": "feeling; 気持ちがいい = pleasant",
+  "gut": "good",
+  "damit": "with this",
+  "Stimmung": "mood",
+  "neu": "new",
+  "empfangen, begrüßen": "to welcome",
+  "empfangen können": "to be able to welcome",
+  "es sieht so aus, als ob": "it looks like"
+ },
+ "fragen": [
+  {
+   "frage": "What was the father's job this year?",
+   "erklaerung": "Sentence 2: the father takes the air conditioner.",
+   "gruende": [
+    "The windows are the mother's job.",
+    "父がエアコン, with きれいにする at the end of the sentence.",
+    "The sisters clean their own rooms.",
+    "Nobody cooks; pizza is ordered."
+   ]
+  },
+  {
+   "frage": "What does そのたびに refer to?",
+   "erklaerung": "Sentences 3 and 4: every time the sister starts reading.",
+   "gruende": [
+    "読み出す means the same as 読みはじめる.",
+    "The mother is not part of this paragraph.",
+    "It is the sister who reads; “I” tells her off.",
+    "Nothing says the father comes in."
+   ]
+  },
+  {
+   "frage": "What did they do about lunch?",
+   "erklaerung": "Sentence 5: the mother ordered pizza.",
+   "gruende": [
+    "There was no time to cook.",
+    "They did not go out to eat.",
+    "It restates ピザをたのんで.",
+    "They had pizza."
+   ]
+  },
+  {
+   "frage": "Which expression means the same as 読みはじめて?",
+   "erklaerung": "〜はじめる and 〜出す both mean “start to”.",
+   "gruende": [
+    "〜終わる means “to finish”.",
+    "〜つづける means “to keep on”.",
+    "〜出す: to start doing.",
+    "〜なおす means “to do again”."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + はじめる: to start doing.",
+   "beispiel": "It started to rain."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことになる: it has been decided.",
+   "beispiel": "It has been decided that I will go to Kyoto next month."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + そうだ: “it looks like …”.",
+   "beispiel": "It looks like this work will be done today."
+  }
+ },
+ "saetze": {
+  "1": "This year, it was decided that my mother would clean the windows and curtains, my father the air conditioner, and my sister and I our own rooms.",
+  "2": "Whenever my little sister finds old manga, she starts reading them right away.",
+  "3": "Each time, I had to tell her off.",
+  "4": "There was no time to cook at lunch, so my mother ordered pizza."
+ }
+}

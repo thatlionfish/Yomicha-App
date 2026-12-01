@@ -1,0 +1,133 @@
+{
+  "id": "bib-0-yuki0-0",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Ein Schneetag",
+  "title": [
+    {"t": "ゆき", "g": "Schnee", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "けさ", "g": "heute Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "そと", "g": "draußen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まっしろ", "g": "schneeweiß", "j": 2},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "ふりました", "b": "ふる", "g": "fallen (Schnee)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ちいさい", "g": "klein", "j": 5},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "だるま", "g": "Daruma-Figur; ゆきだるま = Schneemann"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくりました", "b": "つくる", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe einen kleinen Schneemann gebaut."
+    },
+    {
+      "tokens": [
+        {"t": "て", "g": "Hand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つめたい", "g": "kalt", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ココア", "g": "Kakao"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Meine Hände waren kalt, also habe ich Kakao getrunken."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "なにをつくりましたか。",
+      "qDe": "Was wurde gebaut?",
+      "options": ["ゆきだるま", "いえ", "ケーキ", "ふね"],
+      "answer": 0,
+      "explain": "Satz 3: ein Schneemann.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: Ein kleiner Schneemann entstand.",
+          "ja": "ゆきだるまです。",
+          "stellen": [[2, "ゆきだるま"]]
+        },
+        {
+          "de": "Ein Haus wird nicht gebaut.",
+          "ja": "いえではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Kuchen wird nicht gebacken.",
+          "ja": "ケーキではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Schiff kommt nicht vor.",
+          "ja": "ふねではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "どうしてココアをのみましたか。",
+      "qDe": "Warum wurde Kakao getrunken?",
+      "options": ["あつかったから", "ねむかったから", "てがつめたいから", "いたかったから"],
+      "answer": 2,
+      "explain": "Satz 4: kalte Hände.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Heiß war es nicht.",
+          "ja": "あつくありません。",
+          "stellen": []
+        },
+        {
+          "de": "Müdigkeit wird nicht genannt.",
+          "ja": "ねむいとはかいてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Hände waren kalt.",
+          "ja": "てがつめたいからです。",
+          "stellen": [[3, "てがつめたい"]]
+        },
+        {
+          "de": "Schmerzen werden nicht genannt.",
+          "ja": "いたいとはかいてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

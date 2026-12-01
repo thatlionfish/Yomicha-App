@@ -1,0 +1,140 @@
+{
+ "titel": "Repair and keep using",
+ "woerter": {
+  "reparieren": "to repair",
+  "benutzen": "to use",
+  "kaputtgehen": "to break",
+  "Sache, Ding": "thing",
+  "durch Neues ersetzen": "to replace",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "früh, schnell": "early, soon",
+  "billig": "cheap",
+  "wie man hört": "they say",
+  "überlegen": "to think about",
+  "Mensch, Person": "person",
+  "viel, zahlreich": "many",
+  "tatsächlich": "actually",
+  "sagen": "to say",
+  "Fall": "case",
+  "es gibt, sein": "there is, to be",
+  "neulich": "the other day",
+  "ich": "I",
+  "fünf Jahre": "five years",
+  "Tasche": "bag",
+  "Reißverschluss": "zip",
+  "Laden": "shop",
+  "halten; 持ってくる = mitbringen": "to hold; 持ってくる = to bring",
+  "gehen": "to go",
+  "um zu; obwohl": "for doing; although",
+  "nötig": "necessary",
+  "Geld": "money",
+  "Neuware": "brand-new item",
+  "kaufen": "to buy",
+  "nicht besonders": "not much",
+  "sich verändern": "to change",
+  "それでも = trotzdem": "それでも = even so",
+  "bekommen": "to receive",
+  "Sache; das, was …": "thing; the act of …",
+  "tat, machte": "did",
+  "jeder": "every",
+  "Reise": "trip",
+  "zusammen": "together",
+  "gehen, fahren": "to go",
+  "deshalb; だからこそ = gerade deshalb": "so; だからこそ = precisely because of that",
+  "entgegennehmen": "to collect",
+  "Teil": "part",
+  "vor; vorher": "before; in front",
+  "robust": "sturdy",
+  "werden": "to become",
+  "Verarbeitung": "make",
+  "gut": "good",
+  "何度でも = immer wieder": "何度でも = any number of times",
+  "auch, selbst": "even",
+  "reparierbar sein": "to be repairable",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "das": "that",
+  "seitdem": "since then",
+  "Zeit, wenn": "time, when",
+  "wie": "how",
+  "lang": "long",
+  "benutzbar sein": "to be usable",
+  "wählen": "to choose",
+  "Ergebnis; 結果として = im Ergebnis": "result; 結果として = as a result",
+  "tun, machen": "to do",
+  "Müll": "rubbish",
+  "Ausgaben": "expenses",
+  "weniger": "fewer",
+  "niedriger Preis": "cheapness",
+  "entscheiden": "to decide",
+  "Art einzukaufen": "way of buying",
+  "wichtig, kostbar": "precious",
+  "nicht; es gibt nicht": "not; there is not"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer have the bag repaired?",
+   "erklaerung": "Sentence 5: it had come on every trip.",
+   "gruende": [
+    "The cost was about the same.",
+    "This is not stated.",
+    "It restates having been on every trip.",
+    "The writer decided alone."
+   ]
+  },
+  {
+   "frage": "What was the repaired bag like?",
+   "erklaerung": "Sentence 6: the repaired part was sturdier.",
+   "gruende": [
+    "It restates the broken part being sturdier.",
+    "Colour is not mentioned.",
+    "Size is not mentioned.",
+    "No new damage appears."
+   ]
+  },
+  {
+   "frage": "How did the writer's shopping change?",
+   "erklaerung": "Sentence 8: now considers whether it can be repaired.",
+   "gruende": [
+    "Price alone is exactly what is rejected.",
+    "Not mentioned.",
+    "No such rule appears.",
+    "It restates thinking about whether it can be repaired."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 10: do not decide by price alone.",
+   "gruende": [
+    "That is the view the text questions.",
+    "It restates that not choosing by price alone matters.",
+    "Here it cost about the same.",
+    "No such claim is made."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A より B ほうが: B is more … than A.",
+   "beispiel": "The train is faster than the bus."
+  },
+  "g2": {
+   "bedeutung": "結果として: as a result.",
+   "beispiel": "As a result, the plan succeeded."
+  },
+  "g3": {
+   "bedeutung": "それ以来: since then.",
+   "beispiel": "I haven't seen him since then."
+  }
+ },
+ "saetze": {
+  "0": "With broken things, replacing them is quicker and cheaper than repairing them.",
+  "3": "The repair cost about as much as buying a cheap new one.",
+  "4": "I had it fixed anyway because it had come with me on every trip.",
+  "5": "When I got the bag back, the broken part was sturdier than before.",
+  "6": "The shopkeeper told me that well-made things can be repaired again and again.",
+  "7": "Since then, when buying something, I consider whether it can be repaired.",
+  "8": "Choosing things that last ends up reducing both waste and spending.",
+  "9": "Isn't it also important to shop without deciding on price alone?"
+ }
+}

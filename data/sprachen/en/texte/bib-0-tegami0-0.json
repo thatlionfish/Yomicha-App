@@ -1,0 +1,51 @@
+{
+ "titel": "A letter to a friend",
+ "woerter": {
+  "Freund, Freundin": "friend",
+  "an": "to",
+  "(Zugehörigkeit)": "(of)",
+  "Brief": "letter",
+  "Lisa (mit höflichem さん)": "Lisa (with polite さん)",
+  "(おげんきですか = wie geht es?)": "(おげんきですか = how are you?)",
+  "ist": "is",
+  "(Frage)": "(question)",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "jeden Tag": "every day",
+  "gesund, munter": "well, healthy",
+  "nächstes Mal": "next time",
+  "zusammen": "together",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Pfannkuchen": "pancake",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "freier Tag": "day off",
+  "wie": "how"
+ },
+ "fragen": [
+  {
+   "frage": "What do they want to eat?",
+   "erklaerung": "Sentence 3: pancakes.",
+   "gruende": [
+    "Curry is not mentioned.",
+    "Correct: the letter suggests pancakes.",
+    "Ramen is not mentioned.",
+    "Pizza is not mentioned."
+   ]
+  },
+  {
+   "frage": "When is suggested?",
+   "erklaerung": "Sentence 4: on the next day off.",
+   "gruende": [
+    "Tonight is not in the letter.",
+    "Tomorrow morning is not in the letter.",
+    "Correct: the next day off is suggested.",
+    "Next year is not in the letter."
+   ]
+  }
+ ],
+ "saetze": {
+  "2": "Shall we have pancakes together sometime soon?",
+  "3": "How about your next day off?"
+ }
+}

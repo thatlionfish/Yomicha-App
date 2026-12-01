@@ -1,0 +1,113 @@
+{
+ "titel": "Learning flower names in the park",
+ "woerter": {
+  "Park": "park",
+  "(Zugehörigkeit)": "(of)",
+  "Blume": "flower",
+  "Name": "name",
+  "letztes Jahr": "last year",
+  "bis": "until",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "(Objekt)": "(object)",
+  "fast gar nicht": "hardly",
+  "kennen": "to know",
+  "ist": "is",
+  "da sein, haben": "to have",
+  "Tag": "day",
+  "Foto": "photo",
+  "(Foto) machen": "to take",
+  "alter Herr": "old man",
+  "treffen": "to meet",
+  "ein Stück": "one (piece)",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "erklären": "to teach",
+  "(für mich) tun": "to do (for me)",
+  "seitdem": "since then",
+  "Spaziergang": "walk",
+  "unterwegs": "on the way",
+  "sehen": "to see",
+  "(Subjekt)": "(subject)",
+  "schön": "fun",
+  "werden": "to become",
+  "wissen": "to know",
+  "Haus": "house",
+  "nachschlagen": "to look up",
+  "gleich": "same",
+  "Weg": "road",
+  "aber": "however",
+  "jeden Tag": "every day",
+  "anders sein": "to differ",
+  "aussehen": "to look",
+  "jetzt": "now",
+  "Jahreszeit": "season",
+  "wechseln": "to change",
+  "vor": "before",
+  "von (Absender)": "from",
+  "früh": "early",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "verstehen": "to understand"
+ },
+ "fragen": [
+  {
+   "frage": "What did the old man do?",
+   "erklaerung": "Sentence 3: he taught the names.",
+   "gruende": [
+    "No flowers were given.",
+    "It restates teaching names.",
+    "He was taking his own photos.",
+    "No tour."
+   ]
+  },
+  {
+   "frage": "What if a flower is unknown?",
+   "erklaerung": "Sentence 5: photograph and look up.",
+   "gruende": [
+    "No phoning.",
+    "Only the photo goes home.",
+    "It restates photographing and checking later.",
+    "Names are not made up."
+   ]
+  },
+  {
+   "frage": "What changed?",
+   "erklaerung": "Sentences 6 and 7: the road looks different daily.",
+   "gruende": [
+    "Not stated.",
+    "No job.",
+    "The opposite.",
+    "It restates noticing the seasons."
+   ]
+  },
+  {
+   "frage": "What does とちゅうで mean?",
+   "erklaerung": "とちゅう = on the way.",
+   "gruende": [
+    "While doing it.",
+    "That would be before.",
+    "That would be after.",
+    "That would be all day."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Quantity + ずつ: each, one by one.",
+   "beispiel": "Each says their name in turn."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + と: once …",
+   "beispiel": "Once spring comes, flowers bloom."
+  }
+ },
+ "saetze": {
+  "1": "One day in the park, I met an old man taking pictures of flowers.",
+  "2": "He told me their names one by one.",
+  "3": "Since then, looking at flowers on my walks has become fun.",
+  "4": "For flowers I don't know, I take a photo and look them up at home.",
+  "5": "Once you know their names, even the same road looks different every day.",
+  "6": "Now I notice the change of seasons sooner than before."
+ }
+}

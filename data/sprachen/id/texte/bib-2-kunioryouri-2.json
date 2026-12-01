@@ -1,0 +1,118 @@
+{
+ "titel": "Malam masakan kampung halaman",
+ "woerter": {
+  "Land": "negara",
+  "(Zugehörigkeit)": "(dari)",
+  "Gericht, Kochen": "masakan",
+  "Tag": "hari",
+  "Samstag": "hari Sabtu",
+  "Freund, Freundin": "teman",
+  "Haus": "rumah",
+  "jeweilig": "masing-masing",
+  "(Objekt)": "(objek)",
+  "machen, kochen": "membuat, memasak",
+  "Treffen": "acara",
+  "machen": "membuat",
+  "Vietnam": "Vietnam",
+  "Lan": "Lan",
+  "(Thema)": "(topik)",
+  "Frühlingsrollen": "lumpia",
+  "Mexiko": "Meksiko",
+  "Carlos (Name)": "Carlos (nama)",
+  "Tacos": "taco",
+  "ich": "aku",
+  "(meine) Mutter": "ibu(ku)",
+  "Telefon": "telepon",
+  "Rezept": "cara membuat",
+  "fragen": "bertanya",
+  "Curry": "kari",
+  "Suppe": "sup",
+  "Geschmack": "rasa",
+  "(Subjekt)": "(subjek)",
+  "ein wenig": "sedikit",
+  "anders sein": "berbeda",
+  "alle": "semua",
+  "Nachschlag": "tambah",
+  "(für mich) tun": "melakukan (untukku)",
+  "essen": "makan",
+  "während": "sambil",
+  "Kind": "anak",
+  "Zeit": "masa",
+  "Gespräch; 話をする = sich unterhalten": "obrolan; 話をする = mengobrol",
+  "viele": "banyak",
+  "auch": "juga",
+  "wichtig; 大切にする = schätzen": "penting; 大切にする = menghargai",
+  "Gefühl": "perasaan",
+  "gleich": "sama",
+  "denken": "berpikir",
+  "nächstes Mal": "berikutnya",
+  "Japan": "Jepang",
+  "zusammen": "bersama",
+  "lernen": "belajar",
+  "Absicht": "rencana",
+  "ist": "adalah",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana tahu resepnya?",
+   "erklaerung": "Kalimat 3: dari ibu lewat telepon.",
+   "gruende": [
+    "Buku tidak disebut.",
+    "Lan membuat lumpia.",
+    "Lewat telepon.",
+    "Bertanya pada ibu."
+   ]
+  },
+  {
+   "frage": "Bagaimana reaksi teman-teman?",
+   "erklaerung": "Kalimat 4: tambah porsi.",
+   "gruende": [
+    "Tidak disisakan.",
+    "Makan lagi.",
+    "Tidak disebut.",
+    "Mereka bereaksi."
+   ]
+  },
+  {
+   "frage": "Apa yang disadari?",
+   "erklaerung": "Kalimat 6.",
+   "gruende": [
+    "Perasaannya sama.",
+    "Tidak dibandingkan.",
+    "Tidak disebut.",
+    "Justru banyak mengobrol."
+   ]
+  },
+  {
+   "frage": "Apa arti それぞれ?",
+   "erklaerung": "それぞれ = masing-masing.",
+   "gruende": [
+    "Kebalikannya.",
+    "Itu berarti salah satu.",
+    "Masing-masing orang.",
+    "Bukan kata tunjuk."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "それぞれ: masing-masing.",
+   "beispiel": "Masing-masing membaca buku favorit."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + も: meskipun …",
+   "beispiel": "Saya pergi meski hujan."
+  }
+ },
+ "saetze": {
+  "0": "Hari Sabtu, di rumah teman, kami mengadakan acara memasak makanan negara masing-masing.",
+  "1": "Lan dari Vietnam membuat lumpia, dan Carlos dari Meksiko membuat taco.",
+  "2": "Saya bertanya cara membuatnya kepada ibu lewat telepon, lalu memasak sup kari.",
+  "3": "Rasanya agak berbeda dari buatan ibu, tetapi semua orang menambah.",
+  "4": "Sambil makan, kami banyak bercerita tentang masa kecil.",
+  "5": "Menurut saya, walaupun negaranya berbeda, perasaan menghargai cita rasa rumah itu sama."
+ }
+}

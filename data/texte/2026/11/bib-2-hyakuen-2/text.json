@@ -1,0 +1,293 @@
+{
+  "id": "bib-2-hyakuen-2",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Gedanken im 100-Yen-Laden",
+  "title": [
+    {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "考えた", "r": "かんがえた", "ruby": [["考", "かんが"], ["えた", ""]], "b": "考える", "g": "nachdenken", "j": 4},
+    {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "hingegangen", "j": 5},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "安くて", "r": "やすくて", "ruby": [["安", "やす"], ["くて", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "べんり", "g": "praktisch", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "もの", "g": "Sache", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "おどろきました", "b": "おどろく", "g": "staunen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als ich zum ersten Mal dort war, war ich sehr überrascht, wie viele billige und praktische Dinge es gibt."
+    },
+    {
+      "tokens": [
+        {"t": "ペン", "g": "Stift", "j": 5},
+        {"t": "や", "g": "Laden"},
+        {"t": "おさら", "g": "Teller", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "何", "r": "なん", "g": "was", "j": 5},
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "かご", "g": "Korb", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "しまいました", "b": "しまう", "g": "(ungewollt) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Stifte, Teller und so weiter – ohne nachzudenken habe ich alles Mögliche in den Korb gelegt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ところ", "g": "Ort", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "zurückkehren", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "はさみ", "g": "Schere", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "もう", "g": "bereits", "j": 5},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch als ich nach Hause kam, hatte ich dort schon zwei ganz ähnliche Scheren."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "seitdem", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "もの", "g": "Sache", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書くように", "r": "かくように", "ruby": [["書", "か"], ["くように", ""]], "b": "書く", "g": "schreiben", "j": 5, "gr": "g1"},
+        {"t": "しています", "b": "する", "g": "machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seitdem schreibe ich vor dem Losgehen auf, was ich brauche."
+    },
+    {
+      "tokens": [
+        {"t": "書いていない", "r": "かいていない", "ruby": [["書", "か"], ["いていない", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "もの", "g": "Sache", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "安くて", "r": "やすくて", "ruby": [["安", "やす"], ["くて", ""]], "b": "安い", "g": "billig", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "買いません", "r": "かいません", "ruby": [["買", "か"], ["いません", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Was nicht auf der Liste steht, kaufe ich nicht, auch wenn es billig ist."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "es sieht so aus", "j": 5},
+        {"t": "したら", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ずっと", "g": "viel (mehr)", "j": 3},
+        {"t": "きれいに", "b": "きれい", "g": "ordentlich", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようにしている",
+      "j": 4,
+      "de": "Wörterbuchform + ようにしている: darauf achten.",
+      "ex": "{野菜|やさい}を{食|た}べるようにしています。",
+      "exDe": "Ich achte darauf, Gemüse zu essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ても",
+      "j": 4,
+      "de": "て-Form + も: auch wenn …",
+      "ex": "{雨|あめ}がふっても{行|い}きます。",
+      "exDe": "Ich gehe auch bei Regen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめて店に行ったとき、「わたし」は何をしましたか。",
+      "qDe": "Was tat „ich“ beim ersten Besuch?",
+      "options": ["紙を見て、ひつような物だけ買った", "高いので、何も買わなかった", "考えないで、いろいろな物を買おうとした", "はさみを{返|かえ}した"],
+      "answer": 2,
+      "explain": "Satz 3: vieles in den Korb gelegt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Liste kam erst später.",
+          "ja": "紙は後の話です。",
+          "stellen": [[4, "紙に書くようにしています"]]
+        },
+        {
+          "de": "Es war billig.",
+          "ja": "安い店です。",
+          "stellen": [[1, "安くてべんりなもの"]]
+        },
+        {
+          "de": "Umschreibt つい何でも入れた.",
+          "ja": "いろいろな物をかごに入れました。",
+          "stellen": [[2, "つい何でもかごに入れてしまいました"]]
+        },
+        {
+          "de": "Zurückgegeben wurde nichts.",
+          "ja": "{返|かえ}していません。",
+          "stellen": [[3, "はさみ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "家に帰って気がついたことは何ですか。",
+      "qDe": "Was fiel zu Hause auf?",
+      "options": ["持っている物をまた買っていた", "お金をなくしていた", "おさらがこわれていた", "店にかごを{置|お}いて来た"],
+      "answer": 0,
+      "explain": "Satz 4: ähnliche Scheren waren schon da.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt die schon vorhandenen Scheren.",
+          "ja": "同じような物がありました。",
+          "stellen": [[3, "同じようなはさみがもう二つありました"]]
+        },
+        {
+          "de": "Geld wurde nicht verloren.",
+          "ja": "お金の話はありません。",
+          "stellen": [[3, "家に帰ると"]]
+        },
+        {
+          "de": "Kaputt ging nichts.",
+          "ja": "こわれていません。",
+          "stellen": [[2, "おさら"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[2, "かご"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、「わたし」はどうしていますか。",
+      "qDe": "Wie macht „ich“ es jetzt?",
+      "options": ["百円の店に行くのをやめた", "安い物はすぐ買う", "友だちといっしょに行く", "前もって{決|き}めた物しか買わない"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Liste vorher, sonst nichts.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Sie geht weiter hin.",
+          "ja": "やめていません。",
+          "stellen": [[4, "行く前に"]]
+        },
+        {
+          "de": "Gerade nicht.",
+          "ja": "安くても買いません。",
+          "stellen": [[5, "安くても買いません"]]
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちはでてきません。",
+          "stellen": [[4, "行く前に"]]
+        },
+        {
+          "de": "Nur was auf der Liste steht.",
+          "ja": "書いた物だけ買います。",
+          "stellen": [[5, "書いていないものは、安くても買いません"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「つい」の使い方が正しいのはどれですか。",
+      "qDe": "Welcher Satz nutzt „つい“ richtig?",
+      "options": ["つい勉強の計画を立てよう。", "おいしくて、つい食べすぎた。", "明日はつい雨だろう。", "つい六時に起きてください。"],
+      "answer": 1,
+      "explain": "つい: ohne es zu wollen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Ein geplanter Vorsatz passt nicht.",
+          "ja": "考えてすることには使いません。",
+          "stellen": [[2, "つい"]]
+        },
+        {
+          "de": "Ungewollt zu viel.",
+          "ja": "思わずしてしまうことです。",
+          "stellen": [[2, "つい"]]
+        },
+        {
+          "de": "Für Vorhersagen ungeeignet.",
+          "ja": "天気には使いません。",
+          "stellen": [[2, "つい"]]
+        },
+        {
+          "de": "Für Bitten ungeeignet.",
+          "ja": "おねがいには使いません。",
+          "stellen": [[2, "つい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,109 @@
+{
+ "titel": "Pengumuman: aturan perpustakaan",
+ "woerter": {
+  "Bibliothek": "perpustakaan",
+  "(Zugehörigkeit)": "(dari)",
+  "Gebrauch": "cara pakai",
+  "Buch": "buku",
+  "(Thema)": "(topik)",
+  "eine Person": "satu orang",
+  "zehn (Bücher)": "sepuluh buku",
+  "bis": "sampai",
+  "ausleihen": "meminjam",
+  "(macht aus Verb ein Nomen)": "(mengubah kata kerja menjadi kata benda)",
+  "(Subjekt)": "(subjek)",
+  "ausleihen können": "bisa meminjam",
+  "zwei Wochen": "dua minggu",
+  "ist": "adalah",
+  "andere": "lain",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "Vormerkung": "pemesanan",
+  "machen": "membuat",
+  "noch": "lagi",
+  "einmal": "satu kali",
+  "nur": "hanya",
+  "länger": "lebih lama",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "leise": "tenang",
+  "bitte": "tolong",
+  "Essen": "makanan",
+  "Laden": "toko",
+  "Getränke": "minuman",
+  "unten": "bawah",
+  "Pausenraum": "ruang istirahat",
+  "Bitte": "permohonan",
+  "(Objekt)": "(objek)",
+  "beschmutzen": "mengotori",
+  "verlieren": "menghilangkan",
+  "wenn": "ketika",
+  "Empfang": "resepsionis",
+  "Montag": "hari Senin",
+  "geschlossen": "tutup",
+  "Tag": "hari",
+  "können": "bisa",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "mitteilen": "memberi tahu",
+  "tun, machen": "melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa lama buku boleh dipinjam?",
+   "erklaerung": "Kalimat 2: dua minggu.",
+   "gruende": [
+    "Bukan satu minggu.",
+    "Kalimat 2.",
+    "Bukan tiga minggu.",
+    "Sepuluh itu jumlah buku."
+   ]
+  },
+  {
+   "frage": "Buku mana yang bisa diperpanjang?",
+   "erklaerung": "Kalimat 3: kalau tidak ada pemesan.",
+   "gruende": [
+    "Maksimal sepuluh.",
+    "Baru atau lama tidak penting.",
+    "Hari Senin tutup.",
+    "Buku yang tidak ditunggu orang lain."
+   ]
+  },
+  {
+   "frage": "Apa yang boleh dilakukan?",
+   "erklaerung": "Kalimat 5: makan di ruang istirahat.",
+   "gruende": [
+    "Boleh di ruang istirahat.",
+    "Hanya di ruang istirahat.",
+    "Harus tenang.",
+    "Senin tutup."
+   ]
+  },
+  {
+   "frage": "Apa arti 休館日?",
+   "erklaerung": "休 libur + 館 gedung: hari tutup.",
+   "gruende": [
+    "Bukan hari jual.",
+    "Tidak bisa masuk.",
+    "Gedungnya tutup.",
+    "Bukan soal jumlah orang."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk た + り: seperti …",
+   "beispiel": "Saya membaca, menulis, dan sebagainya."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ことができる: bisa …",
+   "beispiel": "Di sini bisa berenang."
+  }
+ },
+ "saetze": {
+  "0": "Setiap orang boleh meminjam sampai sepuluh buku.",
+  "1": "Masa pinjamnya dua minggu.",
+  "2": "Buku yang tidak dipesan orang lain boleh diperpanjang satu kali saja.",
+  "3": "Harap tenang di dalam perpustakaan.",
+  "4": "Makan dan minum harap di ruang istirahat di bawah.",
+  "6": "Hari Senin perpustakaan tutup."
+ }
+}

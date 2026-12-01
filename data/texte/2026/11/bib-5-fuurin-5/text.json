@@ -1,0 +1,422 @@
+{
+  "id": "bib-5-fuurin-5",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Kühle, die man hört",
+  "title": [
+    {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+    {"t": "すずしさ", "g": "Kühle"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "風鈴", "r": "ふうりん", "g": "Windglöckchen (Fūrin)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つるして", "b": "つるす", "g": "aufhängen", "j": 2},
+        {"t": "楽しむ", "r": "たのしむ", "ruby": [["楽", "たの"], ["しむ", ""]], "g": "genießen", "j": 4},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "吹く", "r": "ふく", "ruby": [["吹", "ふ"], ["く", ""]], "g": "wehen", "j": 5},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "ガラス", "g": "Glas", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "鉄", "r": "てつ", "g": "Eisen", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "できた", "b": "できる", "g": "(でできた = aus … gemacht)", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "風鈴", "r": "ふうりん", "g": "Windglöckchen (Fūrin)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "高く", "r": "たかく", "ruby": [["高", "たか"], ["く", ""]], "b": "高い", "g": "hoch", "j": 5},
+        {"t": "細い", "r": "ほそい", "ruby": [["細", "ほそ"], ["い", ""]], "g": "schmal", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立てる", "r": "たてる", "ruby": [["立", "た"], ["てる", ""]], "g": "(音を立てる = klingen)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bei jedem Windstoß gibt das kleine Glöckchen aus Glas oder Eisen einen hohen, feinen Ton von sich."
+    },
+    {
+      "tokens": [
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "下げる", "r": "さげる", "ruby": [["下", "さ"], ["げる", ""]], "g": "senken; 頭を下げる = nicken", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "なん", "g": "irgendwie", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "すずしく", "b": "すずしい", "g": "kühl, angenehm frisch", "j": 5},
+        {"t": "なったように", "b": "なる", "g": "werden", "j": 5},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Klang selbst kann zwar die Temperatur nicht senken, doch viele fühlen sich irgendwie kühler, wenn sie ihn hören."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "風鈴", "r": "ふうりん", "g": "Windglöckchen (Fūrin)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "心地よさ", "r": "ここちよさ", "ruby": [["心地", "ここち"], ["よさ", ""]], "g": "angenehmes Gefühl"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "長年", "r": "ながねん", "g": "lange Jahre"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "結び付いている", "r": "むすびついている", "ruby": [["結", "むす"], ["び", ""], ["付", "つ"], ["いている", ""]], "b": "結び付く", "g": "verbunden sein", "j": 1},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考えられている", "r": "かんがえられている", "ruby": [["考", "かんが"], ["えられている", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Man nimmt an, das liege daran, dass sich Glöckchenklang und angenehmer Wind durch jahrelange Erfahrung miteinander verbunden haben."
+    },
+    {
+      "tokens": [
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "聞こえれば", "r": "きこえれば", "ruby": [["聞", "き"], ["こえれば", ""]], "b": "聞こえる", "g": "klingen", "j": 4},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "吹いている", "r": "ふいている", "ruby": [["吹", "ふ"], ["いている", ""]], "b": "吹く", "g": "wehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "分かり", "r": "わかり", "ruby": [["分", "わ"], ["かり", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すずしさ", "g": "Kühle"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "わけ", "g": "(というわけだ = das heißt also)", "j": 4, "gr": "g1"},
+        {"t": "だ", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Hört man den Ton, weiß man, dass Wind geht, und der Körper erinnert sich an die Kühle."
+    },
+    {
+      "tokens": [
+        {"t": "おもしろい", "g": "interessant", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "風鈴", "r": "ふうりん", "g": "Windglöckchen (Fūrin)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なじみ", "g": "Vertrautheit"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "育った", "r": "そだった", "ruby": [["育", "そだ"], ["った", ""]], "b": "育つ", "g": "aufwachsen", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "すずしさ", "g": "Kühle"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "感じにくい", "r": "かんじにくい", "ruby": [["感", "かん"], ["じにくい", ""]], "g": "empfinden"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Interessanterweise sollen Menschen aus Gegenden ohne solche Glöckchen beim selben Klang kaum Kühle empfinden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "つまり", "g": "das heißt", "j": 3},
+        {"t": "私たち", "r": "わたしたち", "ruby": [["私", "わたし"], ["たち", ""]], "g": "wir"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "覚えた", "r": "おぼえた", "ruby": [["覚", "おぼ"], ["えた", ""]], "b": "覚える", "g": "gelernt, behalten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "照らして", "r": "てらして", "ruby": [["照", "て"], ["らして", ""]], "b": "照らす", "g": "(に照らして = im Licht von)", "j": 2, "gr": "g2"},
+        {"t": "受け取っている", "r": "うけとっている", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["っている", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wir deuten also das, was ins Ohr dringt, im Licht dessen, was wir bisher gelernt haben."
+    },
+    {
+      "tokens": [
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "きいた", "b": "きく", "g": "wirken (Klimaanlage)", "j": 5},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "比べれば", "r": "くらべれば", "ruby": [["比", "くら"], ["べれば", ""]], "b": "比べる", "g": "vergleichen", "j": 4},
+        {"t": "、"},
+        {"t": "風鈴", "r": "ふうりん", "g": "Windglöckchen (Fūrin)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "効果", "r": "こうか", "g": "Wirkung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "わずかな", "b": "わずか", "g": "gering", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "すぎない", "b": "すぎる", "g": "(にすぎない = nur)", "j": 4, "gr": "g3", "bg": "zu viel sein"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Im Vergleich zu einem klimatisierten Zimmer ist die Wirkung des Glöckchens nur gering."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "傾ける", "r": "かたむける", "ruby": [["傾", "かたむ"], ["ける", ""]], "g": "neigen; 耳を傾ける = lauschen", "j": 1},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "得られない", "r": "えられない", "ruby": [["得", "え"], ["られない", ""]], "b": "得る", "g": "erhalten", "j": 3},
+        {"t": "豊かさ", "r": "ゆたかさ", "ruby": [["豊", "ゆた"], ["かさ", ""]], "g": "Reichtum"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あるように", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem hat die Zeit, in der man bei offenem Fenster lauscht, wohl einen Reichtum, den kein Gerät bietet."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけだ",
+      "j": 2,
+      "de": "„das heißt also“, „kein Wunder, dass“ – zieht den Schluss.",
+      "ex": "{窓|まど}が{開|あ}いている。{寒|さむ}いわけだ。",
+      "exDe": "Das Fenster ist offen. Kein Wunder, dass es kalt ist."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜に照らして",
+      "j": 2,
+      "de": "„im Licht von, gemessen an“.",
+      "ex": "{経験|けいけん}に{照|て}らして{考|かんが}える。",
+      "exDe": "Im Licht der Erfahrung nachdenken."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にすぎない",
+      "j": 2,
+      "de": "„ist nur, nicht mehr als“.",
+      "ex": "これは{一|ひと}つの{例|れい}にすぎない。",
+      "exDe": "Das ist nur ein Beispiel."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{風鈴|ふうりん}の音を聞くとすずしく感じるのは、なぜだと考えられているか。",
+      "qDe": "Warum soll der Klang eines Windspiels kühl wirken?",
+      "options": ["音と気持ちのよい風の感覚が、経験を通してつながっているから。", "音が鳴ることで、周りの温度が実際に下がるから。", "ガラスの色が、目に冷たい印象を与えるから。", "高くて細い音には、体を冷やす働きがあるから。"],
+      "answer": 0,
+      "explain": "Satz 4: Klang und angenehmer Wind sind durch Erfahrung verbunden.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 4: über lange Erfahrung verknüpft.",
+          "ja": "長い経験で音と風が{結|むす}び{付|つ}いたからです。",
+          "stellen": [[3, "長年の経験の中で結び付いている"]]
+        },
+        {
+          "de": "Satz 3 verneint das ausdrücklich.",
+          "ja": "音に温度を下げる力はありません。",
+          "stellen": [[2, "温度を下げる力はない"]]
+        },
+        {
+          "de": "Das Glas wird nur als Material genannt.",
+          "ja": "色の話は書かれていません。",
+          "stellen": [[1, "ガラスや鉄でできた"]]
+        },
+        {
+          "de": "Eine kühlende Wirkung des Tons selbst gibt es laut Text nicht.",
+          "ja": "音そのものに力はありません。",
+          "stellen": [[2, "音そのものに温度を下げる力はない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{風鈴|ふうりん}になじみのない地域で育った人の話は、何を示すために書かれているか。",
+      "qDe": "Wozu erwähnt der Text Menschen, die mit Windspielen nicht aufgewachsen sind?",
+      "options": ["耳のよさは、育った地域によって大きく違うこと。", "{暑|あつ}い地域で育った人ほど、すずしさに{敏感|びんかん}であること。", "音の感じ方は、過去に何を経験したかに左右されること。", "別の地域の人には、小さな音が聞き取りにくいこと。"],
+      "answer": 2,
+      "explain": "Sätze 6 und 7: Wie man den Ton empfindet, hängt von der Erinnerung ab.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Alle hören denselben Ton; nur die Empfindung ist anders.",
+          "ja": "聞く力の違いではありません。",
+          "stellen": [[5, "同じ音を聞いても"]]
+        },
+        {
+          "de": "Von heißen Gegenden ist keine Rede.",
+          "ja": "{暑|あつ}い地域の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 7 zieht genau diesen Schluss.",
+          "ja": "感じ方は経験によって決まるということです。",
+          "stellen": [[6, "これまでに覚えたことに照らして"]]
+        },
+        {
+          "de": "Schwer fällt ihnen laut Satz 6 das Kühlegefühl, nicht das Hören.",
+          "ja": "難しいのはすずしさを感じることです。",
+          "stellen": [[5, "すずしさを感じにくい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{風鈴|ふうりん}の効果について、筆者はどう考えているか。",
+      "qDe": "Wie bewertet der Verfasser das Windspiel?",
+      "options": ["エアコンがあるので、もう必要のないものだ。", "エアコンよりも、体を冷やす効果が大きい。", "音がうるさいので、使い方に注意が必要だ。", "冷やす力は弱いが、機械にはないよさがある。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: kühlt kaum, hat aber etwas, das Geräte nicht bieten.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "„Trotzdem“ in Satz 9 widerspricht dem.",
+          "ja": "筆者はよさを認めています。",
+          "stellen": [[8, "それでも"]]
+        },
+        {
+          "de": "Satz 8 sagt das Gegenteil.",
+          "ja": "エアコンに比べれば効果はわずかです。",
+          "stellen": [[7, "わずかなものにすぎない"]]
+        },
+        {
+          "de": "Lärm wird nicht angesprochen.",
+          "ja": "うるさいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Nur gering“ (Satz 8) und „Reichtum, den Geräte nicht geben“ (Satz 9).",
+          "ja": "効果は小さくても、豊かな時間があります。",
+          "stellen": [[8, "機械では得られない豊かさ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この文章の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Text?",
+      "options": ["{風鈴|ふうりん}をつるす習慣は、最近になって世界に広まった。", "人は音の意味を、過去の体験を手がかりにして理解している。", "風がまったくなくても、{風鈴|ふうりん}は鳴り続ける。", "{風鈴|ふうりん}を楽しむには、窓を閉めたほうがよい。"],
+      "answer": 1,
+      "explain": "Satz 7: Töne werden vor dem Hintergrund des Gelernten gedeutet.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Davon steht nichts im Text.",
+          "ja": "世界に広まった話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das sagt Satz 7 mit anderen Worten.",
+          "ja": "音は前の経験と合わせて感じられます。",
+          "stellen": [[6, "覚えたことに照らして受け取っている"]]
+        },
+        {
+          "de": "Laut Satz 2 klingt es, wenn der Wind weht.",
+          "ja": "風が吹くと鳴ります。",
+          "stellen": [[1, "風が吹くたびに"]]
+        },
+        {
+          "de": "Satz 9 spricht vom geöffneten Fenster.",
+          "ja": "筆者は窓を開けています。",
+          "stellen": [[8, "窓を開けて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

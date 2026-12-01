@@ -1,0 +1,100 @@
+{
+ "titel": "Pesan suara",
+ "woerter": {
+  "(るすばん電話 = Anrufbeantworter)": "(るすばん電話 = mesin penjawab)",
+  "Anruf": "telepon",
+  "hallo (am Telefon)": "halo",
+  "Tanaka (Name)": "Tanaka (nama)",
+  "ist": "adalah",
+  "morgen": "besok",
+  "(Zugehörigkeit)": "(dari)",
+  "Party, Feier": "pesta",
+  "Sache; das, was …": "hal",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "machen": "membuat",
+  "Zeit": "waktu",
+  "(Subjekt)": "(subjek)",
+  "sechs Uhr": "pukul enam",
+  "aus": "dari",
+  "sieben Uhr": "jam tujuh",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "sich ändern": "berubah",
+  "Platz, Ort": "tempat",
+  "(Thema)": "(topik)",
+  "gleich": "sama",
+  "Restaurant": "restoran",
+  "Getränk": "minuman",
+  "hier bei uns": "di sini",
+  "kaufen": "membeli",
+  "nötig sein": "perlu",
+  "später": "nanti",
+  "E-Mail": "email",
+  "auch": "juga",
+  "schicken": "mengirim",
+  "treffen": "bertemu",
+  "kommen": "datang",
+  "Mensch, Person": "orang",
+  "heute": "hari ini",
+  "Abend, Nacht": "malam",
+  "bis": "sampai",
+  "erklären": "mengajarkan",
+  "bitte": "tolong"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang berubah?",
+   "erklaerung": "Kalimat 3: waktunya.",
+   "gruende": [
+    "Tempatnya sama.",
+    "Tetap besok.",
+    "Makanan tidak disebut.",
+    "Benar: waktunya."
+   ]
+  },
+  {
+   "frage": "Pesta mulai jam berapa?",
+   "erklaerung": "Kalimat 3: mulai jam tujuh.",
+   "gruende": [
+    "Benar: mulai jam tujuh.",
+    "Jam enam waktu lama.",
+    "Bukan jam lima.",
+    "Bukan jam delapan."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan minuman?",
+   "erklaerung": "Kalimat 5: tidak perlu membawa.",
+   "gruende": [
+    "Tidak perlu dibawa.",
+    "Benar: tidak perlu membawa.",
+    "Tidak diminta menelepon.",
+    "Akan dibeli."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 田中?",
+   "erklaerung": "田中 dibaca たなか.",
+   "gruende": [
+    "やまなか ditulis 山中.",
+    "なかた ditulis 中田.",
+    "Benar: 田中 dibaca たなか.",
+    "たうえ ditulis 田上."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Klausa + から: karena",
+   "beispiel": "Karena tidak ada waktu, saya buru-buru."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + ください: tolong …",
+   "beispiel": "Tolong tulis nama di sini."
+  }
+ },
+ "saetze": {
+  "0": "Halo, ini Tanaka.",
+  "2": "Waktunya diubah dari jam enam menjadi jam tujuh.",
+  "4": "Minuman kami yang beli, jadi tidak perlu membawa."
+ }
+}

@@ -1,0 +1,389 @@
+{
+  "id": "bib-4-nenga-4",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Eine Post im Jahr",
+  "title": [
+    {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+    {"t": "に"},
+    {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+    {"t": "の"},
+    {"t": "便り", "r": "たより", "ruby": [["便", "たよ"], ["り", ""]], "g": "Nachricht, Post", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "に"},
+        {"t": "とどくように", "b": "とどく", "g": "ankommen", "j": 3},
+        {"t": "年賀状", "r": "ねんがじょう", "g": "Neujahrskarte"},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "はがき", "g": "Postkarte", "j": 5},
+        {"t": "を"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "abschicken", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Brauch", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "は"},
+        {"t": "何十まい", "r": "なんじゅうまい", "ruby": [["何十", "なんじゅう"], ["まい", ""]], "g": "Dutzende"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "何百まい", "r": "なんびゃくまい", "ruby": [["何百", "なんびゃく"], ["まい", ""]], "g": "Hunderte"},
+        {"t": "も"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "が"},
+        {"t": "めずらしくなかった", "b": "めずらしい", "g": "selten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "や"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "れんらく", "g": "Kontakt", "j": 4},
+        {"t": "できるように", "b": "できる", "g": "können", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "abschicken", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "へって", "b": "へる", "g": "abnehmen", "j": 3, "gr": "g2"},
+        {"t": "いった", "b": "いく", "g": "gehen", "j": 2, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch seit man sich jederzeit per Telefon oder E-Mail melden kann, wurden es nach und nach weniger Absender."
+    },
+    {
+      "tokens": [
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "手間", "r": "てま", "g": "Mühe", "j": 3},
+        {"t": "や"},
+        {"t": "はがき代", "r": "はがきだい", "ruby": [["はがき", ""], ["代", "だい"]], "g": "Postkarte"},
+        {"t": "を"},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "bedenken", "j": 4},
+        {"t": "、"},
+        {"t": "やめよう", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "自然な", "r": "しぜんな", "ruby": [["自然", "しぜん"], ["な", ""]], "b": "自然", "g": "natürlich", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だろう", "b": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bedenkt man die Schreibarbeit und die Kosten der Karten, ist es wohl verständlich, damit aufhören zu wollen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "は"},
+        {"t": "やめよう", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "と"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "、"},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "は"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "続けている", "r": "つづけている", "ruby": [["続", "つづ"], ["けている", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch ich wollte einmal aufhören, mache aber am Ende mit weniger Karten weiter."
+    },
+    {
+      "tokens": [
+        {"t": "ふだん", "g": "gewöhnlich", "j": 3},
+        {"t": "会わない", "r": "あわない", "ruby": [["会", "あ"], ["わない", ""]], "b": "会う", "g": "treffen", "j": 5, "gr": "g1"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "とって", "b": "とる", "g": "(Foto) machen", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "年賀状", "r": "ねんがじょう", "g": "Neujahrskarte"},
+        {"t": "は"},
+        {"t": "元気", "r": "げんき", "g": "gesund, wohlauf", "j": 5},
+        {"t": "でいる", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を"},
+        {"t": "知らせる", "r": "しらせる", "ruby": [["知", "し"], ["らせる", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "から"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Denn für Menschen, die man sonst nicht trifft, sind Neujahrskarten eine wichtige Gelegenheit mitzuteilen, dass es einem gut geht."
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "、"},
+        {"t": "引っ越した", "r": "ひっこした", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["した", ""]], "b": "引っ越す", "g": "umziehen", "j": 4},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を"},
+        {"t": "変えた", "r": "かえた", "ruby": [["変", "か"], ["えた", ""]], "b": "変える", "g": "wechseln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein Kind ist geboren, man ist umgezogen, hat die Arbeit gewechselt."
+    },
+    {
+      "tokens": [
+        {"t": "みじかい", "g": "kurz", "j": 5},
+        {"t": "一言", "r": "ひとこと", "g": "ein Satz", "j": 3},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "を"},
+        {"t": "そうぞう", "g": "Vorstellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Aus einem kurzen Satz kann man sich das Jahr des anderen vorstellen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "は"},
+        {"t": "変わって", "r": "かわって", "ruby": [["変", "か"], ["わって", ""]], "b": "変わる", "g": "sich ändern", "j": 4, "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "かまわない", "b": "かまう", "g": "かまわない = macht nichts", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Die Form darf sich ruhig ändern."
+    },
+    {
+      "tokens": [
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "hektisch", "j": 5},
+        {"t": "毎日", "r": "まいにち", "g": "Alltag", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern an", "j": 4},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "自体", "r": "じたい", "g": "an sich", "j": 3},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ich glaube, schon dass es im geschäftigen Alltag einen Anlass gibt, an weit entfernte Menschen zu denken, hat einen Sinn."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "Nomen + にとって: für … (aus dessen Sicht).",
+      "ex": "{子|こ}どもにとって、{遊|あそ}びは{勉強|べんきょう}だ。",
+      "exDe": "Für Kinder ist Spielen Lernen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていく",
+      "j": 3,
+      "de": "て-Form + いく: eine Veränderung setzt sich fort.",
+      "ex": "{町|まち}の{人口|じんこう}は{増|ふ}えていった。",
+      "exDe": "Die Einwohnerzahl wuchs immer weiter."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てもかまわない",
+      "j": 4,
+      "de": "て-Form + もかまわない: es macht nichts, wenn …",
+      "ex": "{少|すこ}し{遅|おく}れてもかまわない。",
+      "exDe": "Eine kleine Verspätung macht nichts."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{年賀状|ねんがじょう}を出す人が{減|へ}ったのは、何がきっかけか。",
+      "qDe": "Was führte dazu, dass weniger Karten verschickt werden?",
+      "options": ["正月に{郵便|ゆうびん}が{届|とど}かなくなったこと", "ほかの手段で、{気軽|きがる}に言葉を交わせるようになったこと", "はがきを売る店がなくなったこと", "正月を{祝|いわ}う家庭が少なくなったこと"],
+      "answer": 1,
+      "explain": "Satz 3: jederzeit erreichbar durch Telefon und Mail.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Von der Post steht nichts da.",
+          "ja": "{郵便|ゆうびん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 電話やメールでいつでもれんらくできる.",
+          "ja": "電話やメールでいつでもれんらくできるからです。",
+          "stellen": [[2, "電話やメールでいつでもれんらくできるようになると"]]
+        },
+        {
+          "de": "Das kommt nicht vor.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über das Feiern steht nichts da.",
+          "ja": "正月をやめる話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{年賀状|ねんがじょう}を続けているのは、なぜか。",
+      "qDe": "Warum schreibt die Person weiter Karten?",
+      "options": ["書くことがとても好きで、手間を感じないから", "会社の仕事で必ず出さなければならないから", "毎日会う友だちに喜ばれるから", "めったに顔を見られない相手に、元気だと伝えられるから"],
+      "answer": 3,
+      "explain": "Satz 6: Lebenszeichen an Menschen, die man selten sieht.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Mühe wird eingeräumt.",
+          "ja": "手間はあると書いています。",
+          "stellen": [[3, "書く手間"]]
+        },
+        {
+          "de": "Eine Pflicht kommt nicht vor.",
+          "ja": "仕事の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade für selten Gesehene.",
+          "ja": "ふだん会わない人の話です。",
+          "stellen": [[5, "ふだん会わない人"]]
+        },
+        {
+          "de": "Umschreibt ふだん会わない人に元気でいることを知らせる.",
+          "ja": "会わない人に{無事|ぶじ}を知らせられるからです。",
+          "stellen": [[5, "元気でいることを知らせる大切な機会"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「子どもが生まれた、引っ越した、仕事を変えた」とは、何の例か。",
+      "qDe": "Wofür sind diese drei Sätze Beispiele?",
+      "options": ["はがきの{短|みじか}い文から{分|わ}かる、その人の一年の出来事", "{年賀状|ねんがじょう}をやめた人の理由", "{筆者|ひっしゃ}がこの一年にしたこと", "正月にしてはいけないこと"],
+      "answer": 0,
+      "explain": "Sätze 7 und 8: kurze Mitteilungen, die vom Jahr erzählen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Umschreibt みじかい一言から相手の一年を想像する.",
+          "ja": "はがきに書かれた出来事の例です。",
+          "stellen": [[7, "みじかい一言から、相手の一年をそうぞうする"]]
+        },
+        {
+          "de": "Gründe fürs Aufhören sind das nicht.",
+          "ja": "やめる理由ではありません。",
+          "stellen": [[3, "やめようと思う"]]
+        },
+        {
+          "de": "Es geht um die Gegenüber.",
+          "ja": "相手の一年です。",
+          "stellen": [[7, "相手の一年"]]
+        },
+        {
+          "de": "Verbote kommen nicht vor.",
+          "ja": "してはいけないことではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["{年賀状|ねんがじょう}は、昔と同じ形で守るべきだ", "忙しい人は、{無理|むり}に人を思い出さなくてよい", "やり方はどうであれ、{離|はな}れた人を心に浮かべる機会を持つことには{価値|かち}がある", "メールのほうが、はがきより気持ちがよく伝わる"],
+      "answer": 2,
+      "explain": "Satz 10: Der Anlass, an Ferne zu denken, hat Wert.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Die Form darf sich ändern.",
+          "ja": "形は変わってもいいです。",
+          "stellen": [[8, "形は変わってもかまわない"]]
+        },
+        {
+          "de": "Gerade im Trubel sei der Anlass wertvoll.",
+          "ja": "思い出すことは大切です。",
+          "stellen": [[9, "意味があるのだと思う"]]
+        },
+        {
+          "de": "Umschreibt 遠くの人を思い出すきっかけに価値がある.",
+          "ja": "遠くの人を思い出すきっかけが大切です。",
+          "stellen": [[9, "遠くの人を思い出すきっかけがあること自体に、意味がある"]]
+        },
+        {
+          "de": "Ein solcher Vergleich wird nicht gezogen.",
+          "ja": "どちらがいいかは書いていません。",
+          "stellen": [[2, "メールでいつでもれんらくできる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

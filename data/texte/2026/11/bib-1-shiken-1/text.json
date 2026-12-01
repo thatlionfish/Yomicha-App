@@ -1,0 +1,259 @@
+{
+  "id": "bib-1-shiken-1",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Der Tag vor dem Test",
+  "title": [
+    {"t": "テスト", "g": "Test", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Morgen habe ich einen Japanischtest."
+    },
+    {
+      "tokens": [
+        {"t": "かん字", "r": "かんじ", "ruby": [["かん", ""], ["字", "じ"]], "g": "Kanji", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "三十", "r": "さんじゅう"},
+        {"t": "、"},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出ます", "r": "でます", "ruby": [["出", "で"], ["ます", ""]], "b": "出る", "g": "(im Test) vorkommen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ゆうべ", "g": "gestern Abend", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "オンライン", "g": "online", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Gestern Abend habe ich online mit einem Freund gelernt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なんど", "g": "wie oft; なんども = viele Male"},
+        {"t": "も", "g": "auch"},
+        {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "「"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "」"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "„水“ und „木“ kann ich schon."
+    },
+    {
+      "tokens": [
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おわったら", "b": "おわる", "g": "enden", "j": 5},
+        {"t": "、"},
+        {"t": "アイス", "g": "Eis"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn der Test vorbei ist, will ich ein Eis essen."
+    },
+    {
+      "tokens": [
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "かって", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "かえります", "b": "かえる", "g": "heimgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich kaufe auch Brot und gehe dann heim."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜が出る",
+      "j": 5,
+      "de": "Nomen + が出る: (im Test) vorkommen.",
+      "ex": "この{字|じ}はテストに{出|で}ます。",
+      "exDe": "Dieses Zeichen kommt im Test dran."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜つもり",
+      "j": 4,
+      "de": "Wörterbuchform + つもり: vorhaben.",
+      "ex": "{日本|にほん}へ{行|い}くつもりです。",
+      "exDe": "Ich habe vor, nach Japan zu fahren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あしたは何がありますか。",
+      "qDe": "Was ist morgen?",
+      "options": ["ことばのテスト", "パーティー", "りょこう", "アルバイト"],
+      "answer": 0,
+      "explain": "Satz 1: ein Japanischtest.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Satz 1 nennt den Test.",
+          "ja": "日本語のテストがあります。",
+          "stellen": [[0, "日本語のテストがあります"]]
+        },
+        {
+          "de": "Eine Party kommt nicht vor.",
+          "ja": "パーティーはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Reise kommt nicht vor.",
+          "ja": "りょこうではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Job kommt nicht vor.",
+          "ja": "アルバイトはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆうべ、「わたし」はどうやってべんきょうしましたか。",
+      "qDe": "Wie wurde gestern gelernt?",
+      "options": ["一人でカフェでべんきょうしました", "先生の{家|いえ}でべんきょうしました", "友だちとインターネットでべんきょうしました", "友だちと本やでべんきょうしました"],
+      "answer": 2,
+      "explain": "Satz 3: online mit Freunden.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Nicht allein und kein Café.",
+          "ja": "一人ではありません。",
+          "stellen": [[2, "友だちと"]]
+        },
+        {
+          "de": "Zur Lehrkraft ging niemand.",
+          "ja": "先生はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 友だちとオンラインで.",
+          "ja": "オンラインで友だちと{勉強|べんきょう}しました。",
+          "stellen": [[2, "友だちとオンラインでべんきょうしました"]]
+        },
+        {
+          "de": "Ein Buchladen kommt nicht vor.",
+          "ja": "本やはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "テストの後で、何を食べますか。",
+      "qDe": "Was gibt es nach dem Test?",
+      "options": ["パン", "ケーキ", "ラーメン", "アイス"],
+      "answer": 3,
+      "explain": "Satz 6: ein Eis.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Brot wird nur mitgebracht.",
+          "ja": "パンはかってかえります。",
+          "stellen": [[6, "パンもかって"]]
+        },
+        {
+          "de": "Kuchen kommt nicht vor.",
+          "ja": "ケーキはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ramen kommt nicht vor.",
+          "ja": "ラーメンはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 6: アイスを食べるつもり.",
+          "ja": "アイスを食べます。",
+          "stellen": [[5, "アイスを食べる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「だいじょうぶです」はここでどんな{意味|いみ}ですか。",
+      "qDe": "Was heißt „だいじょうぶ“ hier?",
+      "options": ["まだむずかしいです", "もうおぼえました", "テストに出ません", "書きたくないです"],
+      "answer": 1,
+      "explain": "Die Zeichen sitzen schon.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[4, "もう"]]
+        },
+        {
+          "de": "Die beiden Kanji sind gelernt.",
+          "ja": "もう分かる、という意味です。",
+          "stellen": [[4, "もうだいじょうぶです"]]
+        },
+        {
+          "de": "Darum geht es nicht.",
+          "ja": "出ないという意味ではありません。",
+          "stellen": [[4, "だいじょうぶ"]]
+        },
+        {
+          "de": "Es geht nicht um Unlust.",
+          "ja": "いやという意味ではありません。",
+          "stellen": [[4, "だいじょうぶ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

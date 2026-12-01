@@ -1,0 +1,342 @@
+{
+  "id": "bib-3-koukankai-3",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "infoblatt",
+  "stufe": 3,
+  "titleDe": "Aushang: Büchertauschbörse",
+  "title": [
+    {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+    {"t": "の"},
+    {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+    {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市民", "r": "しみん", "g": "Bürger", "j": 4},
+        {"t": "センター", "g": "Zentrum", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "読み", "r": "よみ", "ruby": [["読", "よ"], ["み", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "を"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Bürgerzentrum veranstalten wir eine Tauschbörse für ausgelesene Bücher."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "来月", "r": "らいげつ", "g": "nächster Monat", "j": 5},
+        {"t": "の"},
+        {"t": "二回目", "r": "にかいめ", "g": "zweite(s) Mal"},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "まで"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Termin ist der zweite Samstag nächsten Monats von zehn Uhr vormittags bis zwei Uhr nachmittags."
+    },
+    {
+      "tokens": [
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "の"},
+        {"t": "ロビー", "g": "Eingangshalle", "j": 2},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ort ist die Lobby im Erdgeschoss."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "持ってくる = mitbringen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "受付", "r": "うけつけ", "g": "Anmeldung", "j": 4},
+        {"t": "で"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を"},
+        {"t": "受け取って", "r": "うけとって", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["って", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "ください", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "本一さつ", "r": "ほんいちさつ", "ruby": [["本一", "ほんいち"], ["さつ", ""]], "g": "ein Buch", "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "つき", "b": "つく", "g": "につき = pro", "j": 5, "gr": "g1"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "eine (Karte)"},
+        {"t": "の"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を"},
+        {"t": "お渡し", "r": "おわたし", "ruby": [["お", ""], ["渡", "わた"], ["し", ""]], "g": "Ausgabe (bescheiden)", "gr": "g3"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Pro Buch geben wir eine Karte aus."
+    },
+    {
+      "tokens": [
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "eine (Karte)"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "の"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "beliebig, Lieblings-", "j": 5},
+        {"t": "本一さつ", "r": "ほんいちさつ", "ruby": [["本一", "ほんいち"], ["さつ", ""]], "g": "ein Buch"},
+        {"t": "と"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine Karte kann man gegen ein beliebiges Buch vor Ort eintauschen."
+    },
+    {
+      "tokens": [
+        {"t": "持ちこみ", "r": "もちこみ", "ruby": [["持", "も"], ["ちこみ", ""]], "b": "持ちこむ", "g": "Mitbringen"},
+        {"t": "は"},
+        {"t": "一人", "r": "ひとり", "g": "pro Person", "j": 5},
+        {"t": "十さつ", "r": "じゅっさつ", "ruby": [["十", "じゅっ"], ["さつ", ""]], "g": "zehn (Bücher)", "gr": "g2"},
+        {"t": "まで", "gr": "g2"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Jede Person kann höchstens zehn Bücher mitbringen."
+    },
+    {
+      "tokens": [
+        {"t": "ざっし", "g": "Zeitschriften", "j": 5},
+        {"t": "や"},
+        {"t": "書きこみ", "r": "かきこみ", "ruby": [["書", "か"], ["きこみ", ""]], "g": "Notizen im Buch"},
+        {"t": "の"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は"},
+        {"t": "受け付けません", "r": "うけつけません", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["けません", ""]], "b": "受け付ける", "g": "annehmen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Zeitschriften und Bücher mit handschriftlichen Notizen werden nicht angenommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "übrig bleiben", "j": 4},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "小学校", "r": "しょうがっこう", "g": "Grundschule", "j": 4},
+        {"t": "に"},
+        {"t": "プレゼント", "g": "Geschenk", "j": 4},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Übrig gebliebene Bücher werden an eine Grundschule in der Nähe verschenkt."
+    },
+    {
+      "tokens": [
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "は"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Eine Anmeldung ist nicht erforderlich."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜につき",
+      "j": 3,
+      "de": "Menge + につき: pro …",
+      "ex": "{一人|ひとり}につき{二|ふた}つまでです。",
+      "exDe": "Pro Person höchstens zwei."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜までです",
+      "j": 4,
+      "de": "Menge + まで: höchstens …",
+      "ex": "{利用|りよう}は{一時間|いちじかん}までです。",
+      "exDe": "Nutzung höchstens eine Stunde."
+    },
+    {
+      "id": "g3",
+      "pattern": "お〜します",
+      "j": 4,
+      "de": "お + Verbstamm + します: bescheidene Höflichkeit.",
+      "ex": "{荷物|にもつ}をお{持|も}ちします。",
+      "exDe": "Ich trage Ihr Gepäck."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本を三さつ持っていった人は、どうなるか。",
+      "qDe": "Was bekommt, wer drei Bücher bringt?",
+      "options": ["カードを一まいもらい、一さつだけ選べる", "カードを十まいもらえる", "三まいのカードで、三さつまで選んで持ち帰れる", "お金を払って、好きなだけ買える"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: drei Karten, drei Bücher.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Pro Buch eine Karte.",
+          "ja": "一さつに一まいです。",
+          "stellen": [[4, "本一さつにつき一まい"]]
+        },
+        {
+          "de": "Zehn ist die Höchstzahl der Bücher.",
+          "ja": "十は持ちこみの数です。",
+          "stellen": [[6, "十さつまで"]]
+        },
+        {
+          "de": "Umschreibt die Regeln aus Sätzen 5 und 6.",
+          "ja": "カードが三まいで、三さつと{交換|こうかん}できます。",
+          "stellen": [[4, "本一さつにつき一まい"], [5, "一さつと交換できます"]]
+        },
+        {
+          "de": "Es wird getauscht, nicht gekauft.",
+          "ja": "買う会ではありません。",
+          "stellen": [[0, "交換する会"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "受け付けてもらえる物はどれか。",
+      "qDe": "Was wird angenommen?",
+      "options": ["読んだが、中に何も書いていない小説", "先月出たばかりのざっし", "{線|せん}をたくさん引いた教科書", "十一さつ目の本"],
+      "answer": 0,
+      "explain": "Satz 8: keine Zeitschriften, nichts Beschriebenes.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Ein sauberes gelesenes Buch ist willkommen.",
+          "ja": "書きこみがない本はいいです。",
+          "stellen": [[0, "読み終わった本"]]
+        },
+        {
+          "de": "Zeitschriften werden abgelehnt.",
+          "ja": "ざっしはだめです。",
+          "stellen": [[7, "ざっし"]]
+        },
+        {
+          "de": "Beschriebene Bücher werden abgelehnt.",
+          "ja": "書きこみのある本はだめです。",
+          "stellen": [[7, "書きこみのある本"]]
+        },
+        {
+          "de": "Mehr als zehn geht nicht.",
+          "ja": "十さつまでです。",
+          "stellen": [[6, "十さつまで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "会が終わって残った本は、どうなるか。",
+      "qDe": "Was geschieht mit übrigen Büchern?",
+      "options": ["持ってきた人に返される", "市民センターで安く売られる", "次の会まで受付で{保管|ほかん}される", "近くの子どもたちの学校へおくられる"],
+      "answer": 3,
+      "explain": "Satz 9: an Grundschulen verschenkt.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Zurückgegeben wird nicht.",
+          "ja": "返しません。",
+          "stellen": []
+        },
+        {
+          "de": "Verkauft wird nicht.",
+          "ja": "売りません。",
+          "stellen": []
+        },
+        {
+          "de": "Aufbewahrt werden sie nicht.",
+          "ja": "{保管|ほかん}するとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 近くの小学校にプレゼント.",
+          "ja": "近くの小学校にあげます。",
+          "stellen": [[8, "近くの小学校にプレゼントします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の内容と合っているものはどれか。",
+      "qDe": "Was stimmt mit dem Text überein?",
+      "options": ["会は毎週土曜日に開かれる", "前もって申しこまなくても参加できる", "会場は{三階|さんかい}の会議室だ", "参加できるのは小学生だけだ"],
+      "answer": 1,
+      "explain": "Satz 10: keine Anmeldung.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Genannt ist nur der zweite Samstag.",
+          "ja": "二回目の土曜日だけです。",
+          "stellen": [[1, "二回目の土曜日"]]
+        },
+        {
+          "de": "Umschreibt 予約は必要ありません.",
+          "ja": "予約はいりません。",
+          "stellen": [[9, "予約は必要ありません"]]
+        },
+        {
+          "de": "Es ist die Halle im Erdgeschoss.",
+          "ja": "{一階|いちかい}のロビーです。",
+          "stellen": [[2, "一階のロビー"]]
+        },
+        {
+          "de": "Die Grundschulen bekommen nur die Reste.",
+          "ja": "だれでも参加できます。",
+          "stellen": [[8, "小学校にプレゼント"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

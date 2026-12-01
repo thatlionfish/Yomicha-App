@@ -1,0 +1,50 @@
+{
+ "titel": "At the konbini",
+ "woerter": {
+  "Minimarkt (Konbini)": "convenience store",
+  "Morgen; morgens": "morning",
+  "gehen": "to go",
+  "sehr": "very",
+  "praktisch": "handy, convenient",
+  "Reisbällchen (Onigiri)": "rice ball (onigiri)",
+  "und; (Zitat:) „…“": "and; (quote) “…”",
+  "Tee": "tea",
+  "kaufen": "to buy",
+  "Kasse": "checkout",
+  "an, bei (Ort einer Handlung)": "at (place of an action)",
+  "Geld": "money",
+  "bezahlen": "to pay",
+  "Laden": "shop",
+  "von; (Zugehörigkeit)": "of; (belonging)",
+  "Mensch; みせのひと = Verkäufer/in": "person; みせのひと = shop assistant",
+  "danke": "thank you",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "sagen": "to say"
+ },
+ "fragen": [
+  {
+   "frage": "What did I buy?",
+   "erklaerung": "Sentence 3: おにぎりとおちゃをかいました – rice balls and tea.",
+   "gruende": [
+    "The text says exactly this: おにぎりとおちゃをかいました.",
+    "Neither bread nor coffee appears.",
+    "Only half right: rice balls are correct, but the drink is tea (おちゃ), not juice.",
+    "Only half right: tea is correct, but the food bought is rice balls, not sweets."
+   ]
+  },
+  {
+   "frage": "Where did I pay?",
+   "erklaerung": "Sentence 4: レジでおかねをはらいました – at the checkout.",
+   "gruende": [
+    "There is no station in the text.",
+    "レジでおかねをはらいました – the money is paid at the checkout.",
+    "The payment does not happen at home but in the shop, at the checkout.",
+    "ホーム is a station word (platform) and does not appear in this text."
+   ]
+  }
+ ],
+ "saetze": {
+  "2": "I bought rice balls and tea.",
+  "3": "I paid at the register."
+ }
+}

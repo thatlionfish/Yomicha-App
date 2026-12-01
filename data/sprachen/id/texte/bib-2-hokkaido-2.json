@@ -1,0 +1,124 @@
+{
+ "titel": "Perjalanan ke Hokkaido",
+ "woerter": {
+  "Hokkaidō": "Hokkaido",
+  "Reise": "perjalanan",
+  "Sommerferien": "liburan musim panas",
+  "Familie": "keluarga",
+  "mit; als (家族で = als Familie)": "dengan; sebagai (家族で = sekeluarga)",
+  "nach": "ke",
+  "fahren, gehen": "pergi",
+  "Tokio": "Tokyo",
+  "von": "dari",
+  "Flugzeug": "pesawat",
+  "eine Stunde": "satu jam",
+  "halb": "setengah",
+  "ungefähr": "kira-kira",
+  "als (Vergleich)": "daripada",
+  "viel (mehr)": "jauh (lebih)",
+  "kühl, angenehm frisch": "sejuk",
+  "erster Tag": "hari pertama",
+  "Kuh, Rind": "sapi",
+  "viele": "banyak",
+  "da sein": "ada",
+  "Ort": "tempat",
+  "Kalb": "anak sapi",
+  "Milch": "susu",
+  "geben": "memberi",
+  "zweiter Tag": "hari kedua",
+  "Meer": "laut",
+  "Nähe": "dekat",
+  "Laden, Restaurant": "toko, restoran",
+  "frisch, neu": "segar",
+  "Fisch": "ikan",
+  "essen": "makan",
+  "danach, außerdem": "lalu, selain itu",
+  "Eiscreme": "es krim",
+  "auch": "juga",
+  "Stadt": "kota",
+  "Mensch": "orang",
+  "alle": "semua",
+  "freundlich, hilfsbereit": "ramah, suka menolong",
+  "Weg": "jalan",
+  "wissen": "tahu",
+  "wenn, als": "saat, ketika",
+  "Karte, Stadtplan": "peta",
+  "zeichnen": "menggambar",
+  "(für mich) tun": "(melakukan untuk kami)",
+  "zurückkehren": "pulang",
+  "jenes": "itu",
+  "Geschmack": "rasa",
+  "vergessen": "lupa",
+  "nächstes Mal": "lain kali",
+  "Winter": "musim dingin",
+  "(versuchen)": "(mencoba)",
+  "verstehen": "mengerti"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana cuaca di Hokkaido?",
+   "erklaerung": "Kalimat 3: jauh lebih sejuk daripada Tokyo – jadi tidak sepanas Tokyo.",
+   "gruende": [
+    "Justru sebaliknya: Hokkaido jauh lebih sejuk daripada Tokyo.",
+    "“Tidak sepanas Tokyo” sama artinya dengan 東京より、ずっとすずしかった.",
+    "Teks tidak menyebut hujan.",
+    "ずっと menunjukkan perbedaan besar – jadi tidak sama dengan Tokyo."
+   ]
+  },
+  {
+   "frage": "Apa yang mereka lakukan pada hari pertama?",
+   "erklaerung": "Kalimat 4: 子牛にミルクをあげました – mereka memberi susu kepada anak sapi. Ikan dimakan pada hari kedua.",
+   "gruende": [
+    "子牛にミルクをあげました berarti memberi susu kepada anak sapi.",
+    "Berenang tidak disebut; hanya rumah makan hari kedua yang dekat laut.",
+    "Harinya salah: ikan dimakan pada hari kedua.",
+    "Peta tidak dibeli – orang setempat yang menggambarkannya."
+   ]
+  },
+  {
+   "frage": "Menurut bacaan, mana yang benar tentang orang-orang di kota itu?",
+   "erklaerung": "Kalimat 7: saat mereka tidak tahu jalan, orang-orang menggambarkan peta.",
+   "gruende": [
+    "道が分からないとき、地図をかいてくれました – mereka menunjukkan jalan dengan menggambar peta.",
+    "かいて di sini berarti menggambar, bukan menjual.",
+    "Teks tidak menyebut mereka sibuk; mereka ramah dan membantu.",
+    "Tidak disebut mereka pendiam; yang ditekankan keramahan mereka."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 旅行?",
+   "erklaerung": "旅行 dibaca りょこう (perjalanan).",
+   "gruende": [
+    "旅 = りょ, 行 = こう: りょこう (perjalanan).",
+    "Bagian pertama pendek: りょ, bukan りょう.",
+    "旅 dibaca たび bila berdiri sendiri; dalam 旅行 dibaca りょ.",
+    "Di sini 行 dibaca こう, bukan ぎょう."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Perbandingan: “A lebih … daripada B”.",
+   "beispiel": "Kereta lebih cepat daripada bus."
+  },
+  "g2": {
+   "bedeutung": "Angka + 目: bilangan urutan, “yang ke-…”.",
+   "beispiel": "Pada kali kedua hasilnya bagus."
+  },
+  "g3": {
+   "bedeutung": "Bentuk potensial negatif: “tidak bisa …” (わすれる → わすれられない).",
+   "beispiel": "Terlalu pedas, aku tidak bisa memakannya."
+  },
+  "g4": {
+   "bedeutung": "Bentuk て + みたい: “ingin mencoba …”.",
+   "beispiel": "Aku ingin mencoba mendaki Gunung Fuji."
+  }
+ },
+ "saetze": {
+  "0": "Pada liburan musim panas, saya berwisata ke Hokkaido bersama keluarga.",
+  "2": "Hokkaido jauh lebih sejuk daripada Tokyo.",
+  "3": "Hari pertama, di tempat yang banyak sapinya, saya memberi susu kepada anak sapi.",
+  "4": "Hari kedua, saya makan ikan segar di warung dekat laut.",
+  "6": "Semua orang di kota itu ramah, dan saat saya tidak tahu jalan, mereka menggambarkan peta."
+ }
+}

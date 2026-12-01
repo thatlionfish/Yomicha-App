@@ -1,0 +1,154 @@
+{
+ "titel": "A few words in the morning",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "ein Wort, ein Satz": "a few words",
+  "jetzt": "now",
+  "Wohnung (im Mietshaus)": "flat, apartment",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "wohnen": "to live",
+  "anfangen": "to start",
+  "Zeit (damals)": "time (back then)",
+  "Nachbarschaft": "neighbourhood",
+  "Mensch, Person": "person",
+  "Gesicht": "face",
+  "(Objekt)": "(object)",
+  "eine Person": "one person",
+  "auch": "also",
+  "kennen": "to know",
+  "Arbeit": "work",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Heimkehr": "return home",
+  "(Subjekt)": "(subject)",
+  "spät": "late",
+  "freier Tag, Ferien": "day off, holiday",
+  "Tag": "day",
+  "(Thema)": "(topic)",
+  "Zimmer": "room",
+  "verbringen": "to spend",
+  "Sache; das, was …": "thing; the act of …",
+  "viel, zahlreich": "many",
+  "aus": "from",
+  "sich verändern": "to change",
+  "Anlass": "occasion",
+  "jede Woche": "every week",
+  "Dienstag": "Tuesday",
+  "Müll rausbringen": "taking out the rubbish",
+  "gleich": "same",
+  "Zeit": "time",
+  "draußen": "outside",
+  "an": "to",
+  "hinausgehen": "to go out",
+  "und": "and",
+  "Erdgeschoss": "ground floor",
+  "älter (Mensch)": "elderly",
+  "Frau": "woman",
+  "oft; gut": "often; well",
+  "treffen": "to meet",
+  "Anfang, zuerst": "beginning, first",
+  "Kopf; 頭がいい = klug": "head; 頭がいい = clever",
+  "senken; 頭を下げる = nicken": "to lower; 頭を下げる = to bow",
+  "nur": "only",
+  "es gibt, sein": "there is, to be",
+  "kalt": "cold",
+  "sich ein Herz fassen": "to pluck up courage",
+  "kalt werden": "to get cold",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "Stimme": "voice",
+  "(電話をかける = anrufen)": "(電話をかける = to make a call)",
+  "Lächeln": "smile",
+  "Nähe": "nearby",
+  "lecker": "tasty",
+  "Brot": "bread",
+  "Laden": "shop",
+  "neu eröffnen": "to open (new shop)",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "das": "that",
+  "seitdem": "since then",
+  "kurz": "short",
+  "Gespräch": "talk",
+  "tun, machen": "to do",
+  "Gewohnheit": "habit",
+  "werden": "to become",
+  "vertraut, eng": "close",
+  "Freund, Freundin": "friend",
+  "sagen": "to say",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "nicht; es gibt nicht": "not; there is not",
+  "それでも = trotzdem": "それでも = even so",
+  "Name": "name",
+  "wissen, kennen": "to know",
+  "sein, da sein": "to be",
+  "Erdbeben": "earthquake",
+  "(Partikel: und)": "(particle: and)",
+  "Krankheit": "illness",
+  "Zeit, wenn": "time, when",
+  "beruhigend": "reassuring",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer know no neighbours?",
+   "erklaerung": "Sentence 2: home late and indoors on days off.",
+   "gruende": [
+    "It was every Tuesday.",
+    "It restates both reasons.",
+    "Nothing says greetings went unanswered.",
+    "Others live there."
+   ]
+  },
+  {
+   "frage": "What started the conversations?",
+   "erklaerung": "Sentence 5: plucking up courage to remark on the cold.",
+   "gruende": [
+    "No help with rubbish is mentioned.",
+    "She only told of a bread shop.",
+    "No earthquake happened.",
+    "It restates speaking up about the weather."
+   ]
+  },
+  {
+   "frage": "How does the writer view the relationship?",
+   "erklaerung": "Sentences 8 and 9: not close, but reassuring.",
+   "gruende": [
+    "It restates feeling reassured.",
+    "Chatting has become a habit.",
+    "It is not that close.",
+    "The writer finds it valuable."
+   ]
+  },
+  {
+   "frage": "Which matches the passage?",
+   "erklaerung": "The text goes from a nod to regular chats.",
+   "gruende": [
+    "At first they knew nobody.",
+    "No job there is mentioned.",
+    "It sums up the development.",
+    "They keep meeting."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "始める: start doing.",
+   "beispiel": "I started writing a diary."
+  },
+  "g2": {
+   "bedeutung": "というわけではない: it isn't that.",
+   "beispiel": "It's not that I dislike it."
+  }
+ },
+ "saetze": {
+  "0": "When I first moved into my current apartment, I didn't know a single neighbor's face.",
+  "1": "That was because I got home late from work and mostly spent days off in my room.",
+  "2": "What changed things was taking out the garbage every Tuesday morning.",
+  "3": "When I go out at the same time, I often meet an elderly woman who lives on the first floor.",
+  "4": "At first I only bowed, but one cold morning I plucked up courage and said, \"Chilly, isn't it?\"",
+  "5": "She smiled and told me a good bakery had opened nearby.",
+  "6": "Since then, short chats have become a habit.",
+  "7": "It's not that we're close friends.",
+  "8": "Still, I find it reassuring in an earthquake or illness to have someone nearby whose face and name I know."
+ }
+}

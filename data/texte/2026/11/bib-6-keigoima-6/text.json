@@ -1,0 +1,402 @@
+{
+  "id": "bib-6-keigoima-6",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Wozu Höflichkeitssprache?",
+  "title": [
+    {"t": "敬語", "r": "けいご", "g": "Höflichkeitssprache", "j": 2},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "何", "r": "なん", "g": "was", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ため", "g": "für, zum Zweck", "j": 4},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ある", "g": "es gibt, sein", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "敬語", "r": "けいご", "g": "Höflichkeitssprache", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "感じている", "r": "かんじている", "ruby": [["感", "かん"], ["じている", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "外国人", "r": "がいこくじん", "g": "Ausländer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "bg": "begrenzen"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "社会", "r": "しゃかい", "g": "Gesellschaft", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出た", "r": "でた", "ruby": [["出", "で"], ["た", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "若者", "r": "わかもの", "g": "junge Leute"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ビジネス", "g": "Geschäft", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "応対", "r": "おうたい", "g": "Umgang, Gesprächsführung", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "詰まる", "r": "つまる", "ruby": [["詰", "つ"], ["まる", ""]], "g": "stocken", "j": 2},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "珍しくないだろう", "r": "めずらしくないだろう", "ruby": [["珍", "めずら"], ["しくないだろう", ""]], "b": "珍しい", "g": "selten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "間違い", "r": "まちがい", "ruby": [["間違", "まちが"], ["い", ""]], "g": "Irrtum, Fehler", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注意", "r": "ちゅうい", "g": "Achtung, Vorsicht", "j": 4},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "恐れる", "r": "おそれる", "ruby": [["恐", "おそ"], ["れる", ""]], "g": "fürchten", "j": 3, "gr": "g1"},
+        {"t": "あまり", "g": "nicht besonders", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ていねいな", "b": "ていねい", "g": "höflich, sorgfältig", "j": 4},
+        {"t": "表現", "r": "ひょうげん", "g": "Ausdruck", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねて", "r": "かさねて", "ruby": [["重", "かさ"], ["ねて", ""]], "b": "重ねる", "g": "(工夫を重ねる = immer weiter tüfteln)", "j": 3},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aus Angst, auf Fehler hingewiesen zu werden, häufen manche mehr höfliche Wendungen an als nötig."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "「"},
+        {"t": "拝見", "r": "はいけん", "g": "ansehen (bescheiden)", "j": 4},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "」"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "言い方", "r": "いいかた", "ruby": [["言", "い"], ["い", ""], ["方", "かた"]], "g": "Ausdrucksweise"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "一", "r": "いち", "g": "eins", "j": 5},
+        {"t": "例", "r": "れい", "g": "Fall, Beispiel", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine Formulierung wie „haiken sasete itadakimasu“ (ich erlaube mir, ergebenst Einsicht zu nehmen) gilt als ein Beispiel dafür."
+    },
+    {
+      "tokens": [
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整える", "r": "ととのえる", "ruby": [["整", "ととの"], ["える", ""]], "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取られる", "r": "とられる", "ruby": [["取", "と"], ["られる", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "用件", "r": "ようけん", "g": "Anliegen", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝わりにくく", "r": "つたわりにくく", "ruby": [["伝", "つた"], ["わりにくく", ""]], "b": "伝わりにくい", "g": "schwer verständlich"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ist man damit beschäftigt, die Form zu wahren, kommt das eigentliche Anliegen schwerer beim Gegenüber an."
+    },
+    {
+      "tokens": [
+        {"t": "敬語", "r": "けいご", "g": "Höflichkeitssprache", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "本来", "r": "ほんらい", "g": "eigentlich", "j": 2},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ほどよい", "g": "angemessen"},
+        {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "保ち", "r": "たもち", "ruby": [["保", "たも"], ["ち", ""]], "b": "保つ", "g": "beibehalten", "j": 1},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "敬意", "r": "けいい", "g": "Respekt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Höflichkeitssprache ist ursprünglich ein Werkzeug, um Respekt zu zeigen und dabei ein angemessenes Verhältnis zum Gegenüber zu wahren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4, "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "場面", "r": "ばめん", "g": "Szene", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "応じて", "r": "おうじて", "ruby": [["応", "おう"], ["じて", ""]], "b": "応ずる", "g": "(に応じて = je nach)", "j": 2},
+        {"t": "加減", "r": "かげん", "g": "Dosieren", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "求められる", "r": "もとめられる", "ruby": [["求", "もと"], ["められる", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Da es ein Werkzeug ist, soll man es je nach Situation und Gegenüber dosieren."
+    },
+    {
+      "tokens": [
+        {"t": "親しい", "r": "したしい", "ruby": [["親", "した"], ["しい", ""]], "g": "vertraut, eng", "j": 3},
+        {"t": "仲間", "r": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まで", "g": "bis"},
+        {"t": "改まった", "r": "あらたまった", "ruby": [["改", "あらた"], ["まった", ""]], "b": "改まる", "g": "förmlich", "j": 1},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使えば", "r": "つかえば", "ruby": [["使", "つか"], ["えば", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "冷たい", "r": "つめたい", "ruby": [["冷", "つめ"], ["たい", ""]], "g": "kalt", "j": 5},
+        {"t": "印象", "r": "いんしょう", "g": "Eindruck", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "与えかねない", "r": "あたえかねない", "ruby": [["与", "あた"], ["えかねない", ""]], "b": "与える", "g": "(与えかねない = könnte geben)", "bg": "geben"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Benutzt man selbst in E-Mails an enge Vertraute nur förmliche Worte, kann das eher kühl wirken."
+    },
+    {
+      "tokens": [
+        {"t": "正しい", "r": "ただしい", "ruby": [["正", "ただ"], ["しい", ""]], "g": "richtig", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "想像", "r": "そうぞう", "g": "Vorstellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "心がけ", "r": "こころがけ", "ruby": [["心", "こころ"], ["がけ", ""]], "g": "Haltung, Bemühen", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Die richtigen Formen zu lernen ist natürlich wichtig, doch noch unverzichtbarer ist es wohl, sich vorzustellen, wie das Gegenüber es aufnimmt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜あまり",
+      "j": 2,
+      "de": "„vor lauter …“.",
+      "ex": "{緊張|きんちょう}のあまり、{声|こえ}が{出|で}なかった。",
+      "exDe": "Vor lauter Aufregung brachte ich keinen Ton heraus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜以上(は)",
+      "j": 2,
+      "de": "„da nun einmal …“.",
+      "ex": "{約束|やくそく}した{以上|いじょう}、{守|まも}るべきだ。",
+      "exDe": "Da man es versprochen hat, sollte man es halten."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "必要以上に{丁寧|ていねい}な表現を重ねてしまうのは、なぜか。",
+      "qDe": "Warum häuft man zu höfliche Formen?",
+      "options": ["電話では、相手の顔が見えて安心できるから。", "まちがいを正されることを、強くこわがるから。", "{丁寧|ていねい}に話すほど、用件が早く伝わるから。", "親しい仲間に、{距離|きょり}を感じてほしいから。"],
+      "answer": 1,
+      "explain": "Satz 3: aus Angst, auf Fehler hingewiesen zu werden.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Am Telefon sieht man niemanden.",
+          "ja": "顔は見えません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Furcht vor Korrektur.",
+          "ja": "間違いを{指摘|してき}されたくないからです。",
+          "stellen": [[2, "注意されることを恐れるあまり"]]
+        },
+        {
+          "de": "Das Gegenteil: Das Anliegen wird undeutlicher.",
+          "ja": "用件は伝わりにくくなります。",
+          "stellen": [[4, "伝わりにくくなる"]]
+        },
+        {
+          "de": "Das ist nicht die Absicht.",
+          "ja": "{距離|きょり}を感じさせたいのではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その一例」とは、何の例か。",
+      "qDe": "Wofür ist das ein Beispiel?",
+      "options": ["外国人が覚えやすい、簡単な表現の例。", "親しい人の間でよく使われる言い方の例。", "ていねいさを重ねすぎた言葉づかいの例。", "電話の{応対|おうたい}で、手本とされる表現の例。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: übertrieben höfliche Häufung.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Von Leichtigkeit ist keine Rede.",
+          "ja": "簡単な表現の例ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vertraute Gespräche sind nicht gemeint.",
+          "ja": "親しい人の言葉ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Übermaß an Höflichkeit.",
+          "ja": "{丁寧|ていねい}すぎる言い方の例です。",
+          "stellen": [[2, "必要以上にていねいな表現を重ねて"]]
+        },
+        {
+          "de": "Es gilt gerade nicht als Vorbild.",
+          "ja": "手本ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "敬語について、筆者はどう考えているか。",
+      "qDe": "Wie sieht der Verfasser die Höflichkeitssprache?",
+      "options": ["敬う気持ちを伝える手段で、場に合わせて{調整|ちょうせい}すべきものだ。", "形が正しければ、どんな相手にも同じように使えばよい。", "若者には難しいので、使わないことを認めるべきだ。", "仲間との会話でこそ、最も改まった形が必要だ。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: ein Werkzeug, das man dosieren muss.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt: ein Mittel des Respekts, je nach Lage zu dosieren.",
+          "ja": "相手や場面に合わせて使う道具です。",
+          "stellen": [[6, "場面や相手に応じて加減する"]]
+        },
+        {
+          "de": "Gleiche Verwendung lehnt der Text ab.",
+          "ja": "相手によって変えます。",
+          "stellen": [[6, "応じて加減する"]]
+        },
+        {
+          "de": "Ein Verzicht wird nicht vorgeschlagen.",
+          "ja": "使わなくていいとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das könnte laut Text kalt wirken.",
+          "ja": "冷たく感じられるおそれがあります。",
+          "stellen": [[7, "冷たい印象を与えかねない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["正しい形を覚えることは、もはや必要ではない。", "電話の{応対|おうたい}は、決まった文を暗記すれば{十分|じゅうぶん}だ。", "{丁寧|ていねい}な言葉は、重ねるほど相手に喜ばれる。", "形の正しさに加え、受け手の感じ方を考えることが重要だ。"],
+      "answer": 3,
+      "explain": "Satz 9: sich vorstellen, wie es beim Gegenüber ankommt.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Die richtige Form bleibt wichtig.",
+          "ja": "正しい形も大切だと言っています。",
+          "stellen": [[8, "もちろん大切"]]
+        },
+        {
+          "de": "Auswendiglernen allein genügt nicht.",
+          "ja": "相手のことを考える必要があります。",
+          "stellen": [[8, "想像する心がけ"]]
+        },
+        {
+          "de": "Zu viel Höflichkeit schadet.",
+          "ja": "重ねすぎると伝わりにくくなります。",
+          "stellen": [[4, "伝わりにくくなる"]]
+        },
+        {
+          "de": "Das umschreibt: richtig und zugleich mitgedacht.",
+          "ja": "相手がどう感じるかも大切です。",
+          "stellen": [[8, "相手がどう受け取るかを想像する"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

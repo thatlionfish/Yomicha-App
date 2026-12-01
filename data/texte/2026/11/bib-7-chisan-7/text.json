@@ -1,0 +1,481 @@
+{
+  "id": "bib-7-chisan-7",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Regionales wählen – Ideal und Wirklichkeit",
+  "title": [
+    {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "食材", "r": "しょくざい", "g": "Zutat"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とれた", "b": "とれる", "g": "geerntet werden", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "広く", "r": "ひろく", "ruby": [["広", "ひろ"], ["く", ""]], "b": "広い", "g": "weit", "j": 5},
+        {"t": "知られるように", "r": "しられるように", "ruby": [["知", "し"], ["られるように", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "道のり", "r": "みちのり", "ruby": [["道", "みち"], ["のり", ""]], "g": "Wegstrecke"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "短ければ", "r": "みじかければ", "ruby": [["短", "みじか"], ["ければ", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "燃料", "r": "ねんりょう", "g": "Treibstoff", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "消費", "r": "しょうひ", "g": "Verbrauch", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なくて", "r": "すくなくて", "ruby": [["少", "すく"], ["なくて", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "済み", "r": "すみ", "ruby": [["済", "す"], ["み", ""]], "b": "済む", "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "味わえる", "r": "あじわえる", "ruby": [["味", "あじ"], ["わえる", ""]], "g": "erleben können"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "利点", "r": "りてん", "g": "Vorteil", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Kurze Transportwege haben den Vorteil, dass weniger Treibstoff verbraucht wird und man die Ware frisch genießen kann."
+    },
+    {
+      "tokens": [
+        {"t": "代金", "r": "だいきん", "g": "Betrag", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "生産者", "r": "せいさんしゃ", "g": "Erzeuger"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "回り", "r": "まわり", "ruby": [["回", "まわ"], ["り", ""]], "b": "回る", "g": "besuchen, herumreisen", "j": 4},
+        {"t": "、"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "経済", "r": "けいざい", "g": "Wirtschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支える", "r": "ささえる", "ruby": [["支", "ささ"], ["える", ""]], "g": "stützen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Das Geld fließt an die Erzeuger vor Ort und stützt so auch die regionale Wirtschaft."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "も", "g": "auch"},
+        {"t": "守ろう", "r": "まもろう", "ruby": [["守", "まも"], ["ろう", ""]], "b": "守る", "g": "schützen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "壁", "r": "かべ", "g": "Mauer", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ぶつかる", "g": "stoßen auf", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "気候", "r": "きこう", "g": "Klima, Wetter", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "、"},
+        {"t": "作れる", "r": "つくれる", "ruby": [["作", "つく"], ["れる", ""]], "g": "machen können"},
+        {"t": "品目", "r": "ひんもく", "g": "Warenart"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "g": "äußerst", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Welche Produkte angebaut werden können, ist durch Klima und Boden begrenzt."
+    },
+    {
+      "tokens": [
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "高めで", "r": "たかめで", "ruby": [["高", "たか"], ["めで", ""]], "b": "高め", "g": "eher hoch"},
+        {"t": "、"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "取り入れられない", "r": "とりいれられない", "ruby": [["取", "と"], ["り", ""], ["入", "い"], ["れられない", ""]], "b": "取り入れる", "g": "aufnehmen", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "あるだろう", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es gibt wohl auch Haushalte, die sie wegen des höheren Preises nicht so wie billige Supermarktware in den Alltag einbauen können."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "育てる", "r": "そだてる", "ruby": [["育", "そだ"], ["てる", ""]], "g": "heranbilden", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ヒーター", "g": "Heizgerät"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使えば", "r": "つかえば", "ruby": [["使", "つか"], ["えば", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "運ぶ", "r": "はこぶ", "ruby": [["運", "はこ"], ["ぶ", ""]], "g": "tragen, transportieren", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "環境", "r": "かんきょう", "g": "Umwelt", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Setzt man außerdem viele Heizgeräte ein, um in der Nähe anzubauen, kann die Umweltbelastung größer sein als beim Transport von weit her."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "つまり", "g": "das heißt", "j": 3},
+        {"t": "、"},
+        {"t": "道のり", "r": "みちのり", "ruby": [["道", "みち"], ["のり", ""]], "g": "Wegstrecke"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近さ", "r": "ちかさ", "ruby": [["近", "ちか"], ["さ", ""]], "g": "Nähe"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "すぎない", "b": "すぎる", "g": "zu sehr tun", "j": 4, "gr": "g1", "bg": "zu viel sein"},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "関心", "r": "かんしん", "g": "Interesse", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "向くように", "r": "むくように", "ruby": [["向", "む"], ["くように", ""]], "b": "向く", "g": "sich eignen", "j": 3},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Andererseits richtet sich bei bewusster Wahl heimischer Ware das Interesse darauf, wer sie wie hergestellt hat."
+    },
+    {
+      "tokens": [
+        {"t": "朝市", "r": "あさいち", "g": "Morgenmarkt"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "農家", "r": "のうか", "g": "Bauernfamilie", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞けば", "r": "きけば", "ruby": [["聞", "き"], ["けば", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "、"},
+        {"t": "天候", "r": "てんこう", "g": "Wetter", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "左右", "r": "さゆう", "g": "(を左右する = beeinflussen)", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "苦労", "r": "くろう", "g": "Mühe", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "想像", "r": "そうぞう", "g": "Vorstellung", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Hört man Bauern auf dem Morgenmarkt zu, kann man sich auch die vom Wetter abhängigen Mühen vorstellen."
+    },
+    {
+      "tokens": [
+        {"t": "理想", "r": "りそう", "g": "Ideal", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "実現", "r": "じつげん", "g": "Verwirklichung", "j": 3},
+        {"t": "しよう", "b": "する", "g": "machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "加える", "r": "くわえる", "ruby": [["加", "くわ"], ["える", ""]], "g": "hinzufügen", "j": 3},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Statt das Ideal auf einmal verwirklichen zu wollen, beginnt man damit, eine Sache der Saison hinzuzufügen."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "背景", "r": "はいけい", "g": "Hintergrund", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知ろう", "r": "しろう", "ruby": [["知", "し"], ["ろう", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4, "gr": "g2"},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Liegt nicht gerade in dieser Gewohnheit, den Hintergrund des Essens kennen zu wollen, die große Bedeutung dieser Idee?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にすぎない",
+      "j": 2,
+      "de": "„ist nur, nicht mehr als“.",
+      "ex": "これは{一例|いちれい}にすぎない。",
+      "exDe": "Das ist nur ein Beispiel."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜こそ",
+      "j": 2,
+      "de": "„gerade, eben“.",
+      "ex": "{続|つづ}けることこそ{難|むずか}しい。",
+      "exDe": "Gerade das Dranbleiben ist schwer."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "地元の品を食べる利点として、述べられていないものはどれか。",
+      "qDe": "Welcher Vorteil wird NICHT genannt?",
+      "options": ["輸送に使う燃料が、少なくて済む。", "古くならないうちに、食べることができる。", "地域の作り手に、お金が入る。", "どんな種類の食材も、一年中そろう。"],
+      "answer": 3,
+      "explain": "Sätze 2 und 3 nennen Treibstoff, Frische und Wirtschaft.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Der Treibstoff wird genannt.",
+          "ja": "燃料を{節約|せつやく}できます。",
+          "stellen": [[1, "燃料の消費が少なくて済み"]]
+        },
+        {
+          "de": "Die Frische wird genannt.",
+          "ja": "{新鮮|しんせん}なうちに食べられます。",
+          "stellen": [[1, "新しいうちに"]]
+        },
+        {
+          "de": "Die Wirtschaft wird genannt.",
+          "ja": "生産者にお金が回ります。",
+          "stellen": [[2, "生産者に回り"]]
+        },
+        {
+          "de": "Gerade das Gegenteil: Das Sortiment ist begrenzt.",
+          "ja": "作れる物には限りがあります。",
+          "stellen": [[4, "品目には限りがある"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「道のりの近さは判断の材料の一つにすぎない」とあるが、そう言えるのはなぜか。",
+      "qDe": "Warum ist Nähe nur ein Kriterium?",
+      "options": ["近くの店ほど、品物の数が多いから。", "作り方や値段などによって、必ずしもよい{選択|せんたく}とは限らないから。", "遠くの品物は、すべて{環境|かんきょう}によいから。", "地元の食材は、味がよくないことが多いから。"],
+      "answer": 1,
+      "explain": "Sätze 5 bis 7: Begrenztes Angebot, Preis und Heizenergie.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Die Zahl der Waren ist kein Argument.",
+          "ja": "店の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Anbaubedingungen und Preis zählen mit.",
+          "ja": "ほかの{条件|じょうけん}も関係するからです。",
+          "stellen": [[6, "遠くから運ぶより環境への負担が大きくなる場合"]]
+        },
+        {
+          "de": "Das wird so nicht behauptet.",
+          "ja": "すべてとは言っていません。",
+          "stellen": [[6, "場合もある"]]
+        },
+        {
+          "de": "Über schlechten Geschmack steht nichts da.",
+          "ja": "味が悪いとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "地元の品を意識して選ぶことの効果は何か。",
+      "qDe": "Was bewirkt bewusstes Wählen?",
+      "options": ["料理にかける時間が、大幅に短くなる。", "天候の{影響|えいきょう}を、受けない食材が手に入る。", "作る人や作り方に、注意が向くようになる。", "食費が、以前よりも必ず安くなる。"],
+      "answer": 2,
+      "explain": "Satz 9: Interesse an Erzeugern und Herstellung.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Kochzeit wird nicht erwähnt.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Wetter wirkt gerade auf die Bauern.",
+          "ja": "天候の苦労があります。",
+          "stellen": [[9, "天候に左右される苦労"]]
+        },
+        {
+          "de": "Das umschreibt Interesse an Menschen und Verfahren.",
+          "ja": "生産者や作り方に関心が向きます。",
+          "stellen": [[8, "だれがどのように作ったのか"]]
+        },
+        {
+          "de": "Günstiger wird es laut Text nicht unbedingt.",
+          "ja": "値段は高めのこともあります。",
+          "stellen": [[5, "価格が高めで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["できる{範囲|はんい}で取り入れ、背景に目を向けたい。", "地元の物以外は、一切食べるべきではない。", "{価格|かかく}が高いので、この考えは意味がない。", "{環境|かんきょう}のためには、ヒーターを使って近くで作るべきだ。"],
+      "answer": 0,
+      "explain": "Sätze 11 und 12: klein anfangen und nach der Herkunft fragen.",
+      "evidence": [10, 11],
+      "why": [
+        {
+          "de": "Das umschreibt den kleinen Einstieg und das Hinsehen.",
+          "ja": "少しずつ始めて、背景を知ることが大切です。",
+          "stellen": [[10, "一つ加えるところから始める"]]
+        },
+        {
+          "de": "So streng ist der Text nicht.",
+          "ja": "一度に全部とは言っていません。",
+          "stellen": [[10, "一度に実現しようとするのではなく"]]
+        },
+        {
+          "de": "Er sieht trotzdem einen Sinn.",
+          "ja": "大きな意味があると言っています。",
+          "stellen": [[11, "大きな意味"]]
+        },
+        {
+          "de": "Beheizter Anbau wird kritisch gesehen.",
+          "ja": "{暖房|だんぼう}は負担になることがあります。",
+          "stellen": [[6, "多くのヒーターを使えば"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

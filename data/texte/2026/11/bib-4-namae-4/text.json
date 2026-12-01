@@ -1,0 +1,369 @@
+{
+  "id": "bib-4-namae-4",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Warum ich so heiße",
+  "title": [
+    {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mira sollte im Japanischkurs über die Bedeutung ihres Namens referieren."
+    },
+    {
+      "tokens": [
+        {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らなかった", "r": "しらなかった", "ruby": [["知", "し"], ["らなかった", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "ビデオ", "g": "Video", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話した", "r": "はなした", "ruby": [["話", "はな"], ["した", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil sie den Grund nicht kannte, sprach sie am Abend per Video mit ihrer Mutter in der Heimat."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "おどろいた", "b": "おどろく", "g": "staunen", "j": 4},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "なつかしそうに", "b": "なつかしい", "g": "wehmütig, nostalgisch", "j": 2},
+        {"t": "語り", "r": "かたり", "ruby": [["語", "かた"], ["り", ""]], "b": "語る", "g": "erzählen", "j": 3},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ihre Mutter wirkte etwas überrascht, begann aber mit wehmütiger Freude zu erzählen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "上がって", "r": "あがって", "ruby": [["上", "あ"], ["がって", ""]], "b": "上がる", "g": "aufhören (Regen)", "j": 4},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "光っていた", "r": "ひかっていた", "ruby": [["光", "ひか"], ["っていた", ""]], "b": "光る", "g": "leuchten", "j": 4},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "An dem Morgen, an dem Mira geboren wurde, habe ein langer Regen aufgehört, und das Meer habe wunderschön geglänzt."
+    },
+    {
+      "tokens": [
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Arztpraxis", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ながめた", "b": "ながめる", "g": "betrachten", "j": 3},
+        {"t": "両親", "r": "りょうしん", "g": "Eltern", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思わせる", "r": "おもわせる", "ruby": [["思", "おも"], ["わせる", ""]], "b": "思う", "g": "denken lassen", "j": 4},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選んだ", "r": "えらんだ", "ruby": [["選", "えら"], ["んだ", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ihre Eltern, die diese Aussicht vom Krankenhausfenster betrachteten, wählten einen Namen, der ans Meer denken lässt."
+    },
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "落ち着いた", "r": "おちついた", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["いた", ""]], "b": "落ち着く", "g": "zur Ruhe kommen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "願い", "r": "ねがい", "ruby": [["願", "ねが"], ["い", ""]], "g": "Wunsch", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "こめた", "b": "こめる", "g": "hineinlegen", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Darin liege auch der Wunsch, dass sie immer ein gelassener Mensch werde."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "、"},
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "順", "r": "じゅん", "g": "Reihenfolge", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "出した", "r": "だした", "ruby": [["出", "だ"], ["した", ""]], "b": "出す", "g": "(〜出す = anfangen zu)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Daraufhin begannen auch die anderen der Reihe nach von ihren Namen zu erzählen."
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Mira spürte, dass Geschichten über Namen ein kleiner Zugang dazu sind, die Familie eines Menschen kennenzulernen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになる",
+      "j": 3,
+      "de": "„es wird beschlossen, dass …“ – etwas steht fest, ohne dass man selbst entscheidet.",
+      "ex": "{来月|らいげつ}から{大阪|おおさか}で{働|はたら}くことになった。",
+      "exDe": "Ab nächstem Monat werde ich in Osaka arbeiten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てほしい",
+      "j": 4,
+      "de": "„ich möchte, dass jemand … tut / wird“.",
+      "ex": "{子|こ}どもには{元気|げんき}に{育|そだ}ってほしい。",
+      "exDe": "Ich möchte, dass mein Kind gesund aufwächst."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ミラさんが母と話したのはなぜか。",
+      "qDe": "Warum sprach Mira mit der Mutter?",
+      "options": ["日本語で発表する{練習|れんしゅう}を、母に聞いてほしかったから。", "生まれた町の天気を、{授業|じゅぎょう}で話すことになったから。", "名前がつけられた事情が、{自分|じぶん}には{分|わ}からなかったから。", "母が名前を変えたがっていると、人から聞いたから。"],
+      "answer": 2,
+      "explain": "Sätze 1 und 2: Sie sollte vortragen und kannte den Grund nicht.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Von einer Sprechprobe mit der Mutter steht nichts da.",
+          "ja": "{練習|れんしゅう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Thema des Vortrags ist der Name, nicht das Wetter.",
+          "ja": "発表するのは名前の意味です。",
+          "stellen": [[0, "名前の意味"]]
+        },
+        {
+          "de": "Das umschreibt „weil sie den Grund nicht kannte“.",
+          "ja": "名前の理由を知らなかったからです。",
+          "stellen": [[1, "理由を知らなかった"]]
+        },
+        {
+          "de": "Eine Namensänderung kommt nicht vor.",
+          "ja": "名前を変える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母の様子として、本文に合うものはどれか。",
+      "qDe": "Wie reagierte die Mutter?",
+      "options": ["はじめは意外そうだったが、昔を思い出しながら話した。", "すぐには答えられず、父に代わってもらってから話した。", "よく覚えていないと言って、{短|みじか}く答えただけだった。", "少し怒った様子で、なぜ知らないのかと聞き返した。"],
+      "answer": 0,
+      "explain": "Satz 3: erst überrascht, dann nostalgisch erzählend.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das entspricht „etwas überrascht, aber dann wehmütig erzählend“.",
+          "ja": "おどろいた後、なつかしそうに話しました。",
+          "stellen": [[2, "なつかしそうに語り始めた"]]
+        },
+        {
+          "de": "Der Vater übernimmt das Gespräch nicht.",
+          "ja": "父と代わったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie erinnert sich offenbar gut und erzählt ausführlich.",
+          "ja": "母はくわしく話しています。",
+          "stellen": [[3, "海がきれいに光っていた"]]
+        },
+        {
+          "de": "Von Ärger ist keine Rede.",
+          "ja": "母は怒っていません。",
+          "stellen": [[2, "なつかしそうに"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "両親が名前にこめた願いは何か。",
+      "qDe": "Welchen Wunsch legten die Eltern in den Namen?",
+      "options": ["明るくて元気な大人に育つこと。", "海の近くでずっと暮らすこと。", "雨の日にも外で{活躍|かつやく}すること。", "心がおだやかな大人に育つこと。"],
+      "answer": 3,
+      "explain": "Satz 6: Sie soll ein gelassener Mensch werden.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Fröhlichkeit wird nicht gewünscht.",
+          "ja": "元気という言葉はありません。",
+          "stellen": [[5, "落ち着いた人"]]
+        },
+        {
+          "de": "Das Meer war nur der Anlass für den Namen.",
+          "ja": "海のそばに住む願いではありません。",
+          "stellen": [[4, "海を思わせる名前"]]
+        },
+        {
+          "de": "Der Regen gehört nur zur Beschreibung des Morgens.",
+          "ja": "雨は生まれた朝の話です。",
+          "stellen": [[3, "長い雨が上がって"]]
+        },
+        {
+          "de": "„おだやか“ sagt mit anderen Worten „落ち着いた“.",
+          "ja": "落ち着いた人になってほしいという願いです。",
+          "stellen": [[5, "落ち着いた人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ミラさんは、名前の話についてどう感じたか。",
+      "qDe": "Wie sieht Mira Gespräche über Namen?",
+      "options": ["人の前で話すには、少しはずかしい。", "相手の家のことを知るきっかけになる。", "国がちがうと、理解してもらいにくい。", "発表より、手紙で伝えるほうがよい。"],
+      "answer": 1,
+      "explain": "Satz 9: ein kleiner Zugang zur Familie eines Menschen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Scham kommt nicht vor.",
+          "ja": "はずかしいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den „kleinen Eingang“ zum Kennenlernen der Familie.",
+          "ja": "家族を知る入り口だと感じました。",
+          "stellen": [[8, "家族を知る小さな入り口"]]
+        },
+        {
+          "de": "Im Gegenteil erzählen danach auch die anderen.",
+          "ja": "ほかの学生も話し出しました。",
+          "stellen": [[7, "話し出した"]]
+        },
+        {
+          "de": "Von Briefen ist nicht die Rede.",
+          "ja": "手紙の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

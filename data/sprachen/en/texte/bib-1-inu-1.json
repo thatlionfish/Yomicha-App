@@ -1,0 +1,103 @@
+{
+ "titel": "A walk with Shiro",
+ "woerter": {
+  "Shiro (Name des Hundes; „Weiß“)": "Shiro (the dog’s name; “white”)",
+  "Spaziergang": "walk",
+  "nebenan": "next door",
+  "Haus": "house",
+  "heißen": "to be called",
+  "Hund": "dog",
+  "da sein (Tiere)": "to be there (animals)",
+  "Name": "name",
+  "Farbe": "colour",
+  "braun": "brown",
+  "ich": "I",
+  "frei, Pause": "day off, break",
+  "Tag": "day",
+  "manchmal": "sometimes",
+  "machen": "to do",
+  "Fluss": "river",
+  "Nähe, neben": "near, beside",
+  "groß": "big",
+  "Park": "park",
+  "zu Fuß gehen": "to walk",
+  "gehen": "to go",
+  "Ball": "ball",
+  "Spiel": "game, play",
+  "sehr gern mögen": "to love, to like very much",
+  "werfen": "to throw",
+  "rennen": "to run",
+  "tragen": "to carry",
+  "kommen": "to come",
+  "nach Hause gehen": "to go home",
+  "wenn": "when",
+  "immer": "always",
+  "langsam": "slowly",
+  "noch": "still, yet",
+  "spielen": "to play",
+  "denken, glauben": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "What colour is Shiro?",
+   "erklaerung": "Sentence 2: the name is Shiro (“white”), but the colour is brown.",
+   "gruende": [
+    "The name is a trap: シロ sounds like “white”, but the dog is brown.",
+    "Black is not mentioned.",
+    "いろはちゃいろです – the dog is brown.",
+    "Red is not mentioned."
+   ]
+  },
+  {
+   "frage": "Where is the park?",
+   "erklaerung": "Sentence 4: 川のそばの大きいこうえん – next to the river.",
+   "gruende": [
+    "No school appears.",
+    "そば means the same as 近く: near the river.",
+    "No mountain is mentioned.",
+    "There is no station in the text."
+   ]
+  },
+  {
+   "frage": "Why does “I” think Shiro walks slowly on the way home?",
+   "erklaerung": "Sentence 8: まだあそびたいから – Shiro still wants to play.",
+   "gruende": [
+    "Nothing about being tired; the dog still wants to play.",
+    "Hunger is not mentioned.",
+    "The ball is not lost – Shiro always brings it back.",
+    "まだあそびたい means Shiro does not want to leave the park yet."
+   ]
+  },
+  {
+   "frage": "How do you read 川?",
+   "erklaerung": "川 is read かわ (river).",
+   "gruende": [
+    "川 is read かわ: river.",
+    "やま is mountain (山).",
+    "もり is a forest (森).",
+    "いけ is a pond (池)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A という B: a B called A.",
+   "beispiel": "I went to a shop called “Sakura”."
+  },
+  "g2": {
+   "bedeutung": "Verb + と: “whenever …, then …”.",
+   "beispiel": "If you press this button, the door opens."
+  },
+  "g3": {
+   "bedeutung": "“I think it is because …”.",
+   "beispiel": "I think they aren’t coming because they are busy."
+  }
+ },
+ "saetze": {
+  "1": "His name is Shiro (\"White\"), but he is brown.",
+  "3": "We walk to the big park by the river.",
+  "5": "When I throw a ball, he runs and brings it back.",
+  "6": "On the way home, Shiro always walks slowly.",
+  "7": "I think it's because he still wants to play."
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Apartemen baru",
+ "woerter": {
+  "namens": "bernama",
+  "tun, machen": "melakukan",
+  "neu": "baru",
+  "Wohnung (im Mietshaus)": "apartemen",
+  "letzten Monat": "bulan lalu",
+  "Bahnhof": "stasiun",
+  "Nähe": "dekat",
+  "umziehen": "pindah rumah",
+  "Zimmer": "kamar",
+  "eng, klein": "sempit",
+  "Fenster": "jendela",
+  "groß": "besar",
+  "hell": "terang",
+  "Tag": "hari",
+  "früher Abend": "sore hari",
+  "nebenan": "sebelah",
+  "Haus": "rumah",
+  "Begrüßung, sich vorstellen": "salam perkenalan",
+  "gehen": "pergi",
+  "herauskommen": "keluar",
+  "kommen": "datang",
+  "Tanaka (Familienname)": "Tanaka (nama keluarga)",
+  "Herr, Frau": "Bapak, Ibu",
+  "Frau": "wanita",
+  "Mensch, Person": "orang",
+  "Müll": "sampah",
+  "hinausstellen": "mengeluarkan",
+  "Wochentag": "hari (dalam seminggu)",
+  "billig": "murah",
+  "Supermarkt": "supermarket",
+  "Weg": "jalan",
+  "sagen, zeigen": "memberi tahu",
+  "(für mich) tun": "(melakukan) untuk saya",
+  "kennen": "tahu, kenal",
+  "Stadt, Ort": "kota kecil",
+  "Sorge; besorgt": "khawatir",
+  "sprechen": "berbicara",
+  "sprechen können": "bisa berbicara",
+  "entstehen; (jemanden) gewinnen": "jadi punya",
+  "Erleichterung; beruhigt": "lega",
+  "nächstes Mal": "lain kali",
+  "Heimatland": "negara asal",
+  "Süßigkeiten": "kue, camilan",
+  "mitnehmen, tragen": "membawa",
+  "wieder": "lagi",
+  "Absicht": "niat",
+  "kennen, wissen": "tahu"
+ },
+ "fragen": [
+  {
+   "frage": "Seperti apa kamar yang baru?",
+   "erklaerung": "Kalimat 2: sempit, tetapi jendelanya besar dan terang.",
+   "gruende": [
+    "Kamarnya tidak luas – sempit.",
+    "Sempit benar, tetapi tidak gelap.",
+    "小さい sama artinya dengan せまい, dan kamarnya terang.",
+    "Apartemennya dekat stasiun, tidak jauh."
+   ]
+  },
+  {
+   "frage": "Apa yang diberitahukan Tanaka?",
+   "erklaerung": "Kalimat 5: hari membuang sampah dan jalan ke supermarket murah.",
+   "gruende": [
+    "ごみをすてる日 berarti hari membuang sampah, 買い物に行くときの道 jalan ke supermarket.",
+    "Tanaka tidak bercerita tentang stasiun atau kereta.",
+    "Camilan baru muncul di akhir, sebagai oleh-oleh.",
+    "Tidak ada cerita tentang bersih-bersih atau memilah."
+   ]
+  },
+  {
+   "frage": "Mengapa “saya” merasa lega?",
+   "erklaerung": "Kalimat 6: sekarang ada orang yang bisa diajak bicara.",
+   "gruende": [
+    "Tinggal dekat stasiun bukan alasannya.",
+    "聞ける知りあいが近くにいる sama maknanya dengan 話せる人ができて.",
+    "Tidak ada teman dari negara asal yang datang.",
+    "Kotanya masih asing."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 夕方?",
+   "erklaerung": "夕方 dibaca ゆうがた (sore hari).",
+   "gruende": [
+    "Dalam 夕方, かた menjadi がた.",
+    "ゆう + がた.",
+    "ゆかた adalah kimono musim panas.",
+    "Bacaan on tidak dipakai di sini."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A という B: “B yang bernama A”.",
+   "beispiel": "Apakah kamu tahu toko bernama “Sakura”?"
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + くれる: seseorang melakukan sesuatu untuk saya.",
+   "beispiel": "Teman membantu saya."
+  },
+  "g3": {
+   "bedeutung": "Bentuk kamus + つもり: “saya berniat …”.",
+   "beispiel": "Tahun depan saya berniat pergi ke Jepang."
+  }
+ },
+ "saetze": {
+  "0": "Bulan lalu saya pindah ke apartemen dekat stasiun.",
+  "1": "Kamarnya sempit, tetapi jendelanya besar dan terang.",
+  "2": "Sore hari saat pindah, saya pergi ke rumah sebelah untuk memberi salam.",
+  "4": "Tanaka memberi tahu saya hari pembuangan sampah dan jalan ke supermarket yang murah.",
+  "5": "Saya cemas di kota yang asing, tetapi lega karena sudah punya orang yang bisa diajak bicara.",
+  "6": "Lain waktu saya berencana datang lagi sambil membawa camilan dari negara saya."
+ }
+}

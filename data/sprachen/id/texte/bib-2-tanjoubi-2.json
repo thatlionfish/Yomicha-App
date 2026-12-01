@@ -1,0 +1,112 @@
+{
+ "titel": "Pesta kejutan",
+ "woerter": {
+  "Geheimnis, heimlich": "rahasia",
+  "(Zugehörigkeit)": "(dari)",
+  "Party, Feier": "pesta",
+  "nächste Woche": "minggu depan",
+  "Freitag": "hari Jumat",
+  "(Thema)": "(topik)",
+  "Freund, Freundin": "teman",
+  "Maria (Name)": "Maria (nama)",
+  "Geburt; たんじょうび = Geburtstag": "kelahiran; たんじょうび = ulang tahun",
+  "Tag": "hari",
+  "ist": "adalah",
+  "Klasse": "kelas",
+  "alle": "semua",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Objekt)": "(objek)",
+  "tun, machen": "melakukan",
+  "Sache; das, was …": "hal",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "machen": "membuat",
+  "ich": "aku",
+  "Arbeit": "pekerjaan",
+  "Kuchen": "kue",
+  "Bestellung": "pesanan",
+  "Erdbeere": "stroberi",
+  "(Subjekt)": "(subjek)",
+  "nicht mögen": "tidak suka",
+  "weil": "karena",
+  "Schokolade": "cokelat",
+  "Tanaka (Familienname)": "Tanaka (nama keluarga)",
+  "Klassenzimmer": "ruang kelas",
+  "schmücken": "menghias",
+  "Papier": "kertas",
+  "(Partikel: und)": "dan",
+  "Luftballon": "balon",
+  "(持ってくる = mitbringen)": "(持ってくる = membawa)",
+  "kommen": "datang",
+  "Geschenk": "hadiah",
+  "Geld": "uang",
+  "(お金を出す = Geld beisteuern)": "(お金を出す = patungan)",
+  "blau": "biru",
+  "Tasche": "tas",
+  "kaufen": "membeli",
+  "die Person selbst": "orangnya sendiri",
+  "erfahren, mitbekommen": "ketahuan",
+  "(気をつける = aufpassen)": "(気をつける = berhati-hati)",
+  "werden": "menjadi"
+ },
+ "fragen": [
+  {
+   "frage": "Apa tugas penulis?",
+   "erklaerung": "Kalimat 3: memesan kue.",
+   "gruende": [
+    "Benar: memesan kue.",
+    "Itu tugas Tanaka.",
+    "Bukan tugasnya.",
+    "Tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mengapa kue cokelat?",
+   "erklaerung": "Kalimat 4: Maria tidak suka stroberi.",
+   "gruende": [
+    "Harga tidak disebut.",
+    "Bukan untuk Tanaka.",
+    "Benar: Maria tidak suka stroberi.",
+    "Bukan soal stok."
+   ]
+  },
+  {
+   "frage": "Mana yang benar tentang pesta?",
+   "erklaerung": "Kalimat 7: Maria belum tahu.",
+   "gruende": [
+    "Kelas yang merencanakan.",
+    "Benar: Maria belum tahu.",
+    "Semua patungan.",
+    "Minggu depan."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 仕事?",
+   "erklaerung": "仕事 dibaca しごと.",
+   "gruende": [
+    "しあい ditulis 試合.",
+    "ようじ ditulis 用事.",
+    "かじ ditulis 家事.",
+    "Benar: 仕事 dibaca しごと."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk kamus + ことにする: memutuskan untuk …",
+   "beispiel": "Saya memutuskan berjalan tiap hari."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + ように: agar (tidak) …",
+   "beispiel": "Saya catat agar tidak lupa."
+  },
+  "g3": {
+   "bedeutung": "なければならない: harus …",
+   "beispiel": "Saya harus minum obat."
+  }
+ },
+ "saetze": {
+  "2": "Tugas saya memesan kue.",
+  "3": "Maria tidak suka stroberi, jadi kami memilih kue cokelat.",
+  "6": "Kami harus berhati-hati agar orangnya tidak tahu."
+ }
+}

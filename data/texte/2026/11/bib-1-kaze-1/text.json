@@ -1,0 +1,311 @@
+{
+  "id": "bib-1-kaze-1",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "tagebuch",
+  "stufe": 1,
+  "titleDe": "Erkältet",
+  "title": [
+    {"t": "かぜ", "g": "Erkältung", "j": 5},
+    {"t": "の"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "ふらふら", "g": "wackelig, benommen", "j": 1},
+        {"t": "して", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "、"},
+        {"t": "あたま", "g": "Kopf", "j": 5},
+        {"t": "が"},
+        {"t": "いたくて", "b": "いたい", "g": "wehtun", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "ねつ", "g": "Fieber", "j": 4},
+        {"t": "も"},
+        {"t": "ありました", "b": "ある", "g": "haben, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Gestern Morgen war mir schwindlig, ich hatte Kopfschmerzen und auch Fieber."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "を"},
+        {"t": "休んで", "r": "やすんで", "ruby": [["休", "やす"], ["んで", ""]], "b": "休む", "g": "fehlen, sich ausruhen", "j": 5},
+        {"t": "、"},
+        {"t": "びょういん", "g": "Arztpraxis, Krankenhaus", "j": 5},
+        {"t": "へ"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Deshalb habe ich in der Schule gefehlt und bin ins Krankenhaus gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "を"},
+        {"t": "しました", "b": "する", "g": "machen, schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Lehrerin habe ich eine E-Mail geschrieben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いしゃ", "g": "Arzt, Ärztin", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "です"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "休んで", "r": "やすんで", "ruby": [["休", "やす"], ["んで", ""]], "b": "休む", "g": "fehlen, sich ausruhen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Arzt sagte: „Es ist eine Erkältung. Ruhen Sie sich zu Hause gut aus.“"
+    },
+    {
+      "tokens": [
+        {"t": "くすり", "g": "Medizin", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "と"},
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "ごはん", "g": "Essen, Mahlzeit", "j": 5},
+        {"t": "を"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "から"},
+        {"t": "飲みます", "r": "のみます", "ruby": [["飲", "の"], ["みます", ""]], "b": "飲む", "g": "(Medizin) einnehmen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Medizin nehme ich morgens und abends nach dem Essen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "が"},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "と"},
+        {"t": "フルーツゼリー", "g": "Fruchtgelee"},
+        {"t": "を"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen, tragen", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mittags hat mir meine Mutter Suppe und Fruchtgelee gebracht."
+    },
+    {
+      "tokens": [
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "ねました", "b": "ねる", "g": "schlafen", "j": 5, "gr": "g3"},
+        {"t": "から", "gr": "g3"},
+        {"t": "、"},
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は"},
+        {"t": "だいぶ", "g": "ziemlich, deutlich", "j": 4},
+        {"t": "げんき", "g": "gesund, munter", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich habe viel geschlafen, deshalb geht es mir heute deutlich besser."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "へ"},
+        {"t": "は"},
+        {"t": "出ません", "r": "でません", "ruby": [["出", "で"], ["ません", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Aber nach draußen gehe ich noch nicht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜て（りゆう）",
+      "j": 5,
+      "de": "て-Form: kann auch einen Grund oder gleichzeitige Umstände verbinden.",
+      "ex": "あたまがいたくて、ねました。",
+      "exDe": "Ich hatte Kopfweh und habe mich hingelegt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "て-Form + くれる: Jemand tut etwas für mich.",
+      "ex": "{友|とも}だちが{手|て}つだってくれました。",
+      "exDe": "Ein Freund hat mir geholfen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜から",
+      "j": 5,
+      "de": "Grund + から: „weil …, deshalb …“.",
+      "ex": "あついですから、まどをあけます。",
+      "exDe": "Weil es heiß ist, öffne ich das Fenster."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "きのう、どうして学校を休みましたか。",
+      "qDe": "Warum hat „ich“ gestern in der Schule gefehlt?",
+      "options": ["母がびょうきだったから", "ねつがあって、ちょうしがわるかったから", "学校が休みの日だったから", "びょういんではたらくから"],
+      "answer": 1,
+      "explain": "Satz 1 und 2: Kopfweh und Fieber, deshalb (それで) zu Hause.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Krank war „ich“, nicht die Mutter – sie bringt das Essen.",
+          "ja": "びょうきは母ではなくて、「わたし」です。",
+          "stellen": [[5, "母が"]]
+        },
+        {
+          "de": "Fieber und Kopfweh heißen: Es ging nicht gut.",
+          "ja": "あたまがいたくて、ねつもありました。",
+          "stellen": [[0, "ねつもありました"], [1, "それで"]]
+        },
+        {
+          "de": "Die Schule hatte nicht frei – „ich“ habe gefehlt und der Lehrkraft geschrieben.",
+          "ja": "学校はありました。「わたし」が休みました。",
+          "stellen": [[2, "先生にはメールをしました"]]
+        },
+        {
+          "de": "In die Praxis ging „ich“ als Patient oder Patientin, nicht zur Arbeit.",
+          "ja": "びょういんには、かぜで行きました。",
+          "stellen": [[1, "びょういんへ行きました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "くすりは、一日に何かいのみますか。",
+      "qDe": "Wie oft am Tag wird die Medizin eingenommen?",
+      "options": ["一かい", "三かい", "二かい", "四かい"],
+      "answer": 2,
+      "explain": "Satz 5: あさとよる – morgens und abends, also zweimal.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Einmal reicht nicht: Genannt sind Morgen und Abend.",
+          "ja": "あさとよるなので、一かいではありません。",
+          "stellen": [[4, "あさとよる"]]
+        },
+        {
+          "de": "Mittags ist keine Medizin genannt.",
+          "ja": "ひるはくすりをのみません。",
+          "stellen": [[4, "あさとよる"]]
+        },
+        {
+          "de": "あさとよる sind zwei Zeiten am Tag.",
+          "ja": "あさとよるで、二かいです。",
+          "stellen": [[4, "あさとよる"]]
+        },
+        {
+          "de": "Viermal steht nirgends.",
+          "ja": "四かいではありません。",
+          "stellen": [[4, "あさとよる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "きょうの「わたし」は、どうですか。",
+      "qDe": "Wie geht es „ich“ heute?",
+      "options": ["ねつが高くて、おきられない", "げんきになって、学校へ行った", "びょういんにとまっている", "よくなったが、まだうちにいる"],
+      "answer": 3,
+      "explain": "Satz 7 und 8: ziemlich gesund, geht aber noch nicht hinaus.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Heute geht es schon deutlich besser (だいぶげんき).",
+          "ja": "きょうはだいぶげんきです。",
+          "stellen": [[6, "だいぶげんきです"]]
+        },
+        {
+          "de": "Nur halb richtig: besser ja, aber in die Schule geht „ich“ noch nicht – nicht einmal hinaus.",
+          "ja": "まだ外へは出ません。",
+          "stellen": [[7, "まだ外へは出ません"]]
+        },
+        {
+          "de": "Übernachtet wird zu Hause; in der Praxis war „ich“ nur zur Untersuchung.",
+          "ja": "びょういんにとまっていません。",
+          "stellen": [[3, "うちでゆっくり休んでください"]]
+        },
+        {
+          "de": "„Besser, aber noch zu Hause“ fasst げんきです und まだ外へは出ません zusammen.",
+          "ja": "げんきですが、まだうちにいます。",
+          "stellen": [[6, "げんきです"], [7, "まだ外へは出ません"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「外」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 外?",
+      "options": ["そと", "うち", "なか", "まえ"],
+      "answer": 0,
+      "explain": "外 liest man hier そと (draußen).",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "外 liest man そと: draußen.",
+          "ja": "「外」は「そと」と読みます。",
+          "stellen": [[7, "外"]]
+        },
+        {
+          "de": "うち ist das Zuhause bzw. das Innere – das Gegenteil.",
+          "ja": "「うち」は「外」のはんたいです。",
+          "stellen": [[7, "外"]]
+        },
+        {
+          "de": "なか gehört zum Zeichen 中.",
+          "ja": "「なか」は「中」の読み方です。",
+          "stellen": [[7, "外"]]
+        },
+        {
+          "de": "まえ gehört zum Zeichen 前.",
+          "ja": "「まえ」は「前」の読み方です。",
+          "stellen": [[7, "外"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

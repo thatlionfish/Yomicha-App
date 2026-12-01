@@ -1,0 +1,94 @@
+{
+ "titel": "A day off at the café",
+ "woerter": {
+  "freier Tag, Ferien": "day off, holiday",
+  "Tag": "day",
+  "Café": "café",
+  "Freund, Freundin": "friend",
+  "gehen": "to go",
+  "Bahnhof": "station",
+  "Nähe; 〜のちかく = in der Nähe von …": "near; 〜のちかく = near …",
+  "sich befinden (Dinge)": "to be (things)",
+  "ich": "I",
+  "Kaffee": "coffee",
+  "trinken": "to drink",
+  "Saft": "juice",
+  "Kuchen": "cake",
+  "bestellen": "to order",
+  "sehr": "very",
+  "groß": "big",
+  "zwei Personen; 二人で = zu zweit": "two people; 二人で = the two of us",
+  "zusammen; いっしょに = zusammen": "together; いっしょに = together",
+  "essen": "to eat",
+  "nachmittags": "afternoon",
+  "drei Uhr": "three o’clock",
+  "verschieden; いろいろな = allerlei": "various; いろいろな = all sorts of",
+  "Gespräch; 話をする = sich unterhalten": "talk; 話をする = to chat",
+  "machen, tun": "to do",
+  "wieder": "again"
+ },
+ "fragen": [
+  {
+   "frage": "Where is the café?",
+   "erklaerung": "Sentence 2: カフェはえきのちかくにあります – near the station.",
+   "gruende": [
+    "The text says nothing about a school. The café is near the station.",
+    "The text says exactly this: えきのちかく – near the station.",
+    "Home is not mentioned – only the station is.",
+    "No park is mentioned."
+   ]
+  },
+  {
+   "frage": "What did “I” drink?",
+   "erklaerung": "Sentence 3: わたしはコーヒーをのみました. The friend ordered the juice (sentence 4).",
+   "gruende": [
+    "Wrong person: it was the friend who ordered juice.",
+    "There is no tea in the text.",
+    "わたしはコーヒーをのみました – I drank coffee.",
+    "Milk is not mentioned."
+   ]
+  },
+  {
+   "frage": "What did they do with the cake?",
+   "erklaerung": "Sentence 6: 二人でいっしょに食べました – they ate it together.",
+   "gruende": [
+    "Not alone: the two of them ate the cake together.",
+    "The cake was very big, and 二人でいっしょに食べました – they shared it.",
+    "Nothing is said about taking it home – it was eaten in the café.",
+    "The text says the opposite: they did eat it (食べました)."
+   ]
+  },
+  {
+   "frage": "How do you read 午後?",
+   "erklaerung": "午後 is read ごご (afternoon).",
+   "gruende": [
+    "午 is read ご and 後 is also read ご: ごご (afternoon).",
+    "午 is short: ご, not ごう.",
+    "The voicing marks are missing: the first syllable is ご, not こ.",
+    "There is no extra う at the end – 後 is read ご here."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + たい: “want to …” (your own wish).",
+   "beispiel": "I want to drink water."
+  },
+  "g2": {
+   "bedeutung": "“until, as far as” (time or place).",
+   "beispiel": "I sleep until nine o’clock."
+  },
+  "g3": {
+   "bedeutung": "Number of people + で: how many do something together.",
+   "beispiel": "I go alone."
+  }
+ },
+ "saetze": {
+  "1": "The café is near the station.",
+  "2": "I had coffee.",
+  "3": "My friend ordered juice and cake.",
+  "4": "The cake was very big.",
+  "5": "We ate it together.",
+  "6": "We talked about all sorts of things until three in the afternoon."
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bib-0-denkiya-0",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Im Elektroladen",
+  "title": [
+    {"t": "でんき", "g": "Elektrizität", "j": 5},
+    {"t": "や", "g": "Laden"}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "テレビ", "g": "Fernseher", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "エアコン", "g": "Klimaanlage"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "パソコン", "g": "Computer", "j": 4}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "カメラ", "g": "Kamera", "j": 5}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "スマホ", "g": "Smartphone"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "イヤホン", "g": "Kopfhörer"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "バッテリー", "g": "Akku", "j": 1}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "ドライヤー", "g": "Haartrockner"}],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

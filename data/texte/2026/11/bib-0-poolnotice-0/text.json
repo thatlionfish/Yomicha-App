@@ -1,0 +1,132 @@
+{
+  "id": "bib-0-poolnotice-0",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 0,
+  "titleDe": "Aushang: Schwimmbadregeln",
+  "title": [
+    {"t": "プール", "g": "Schwimmbad", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ルール", "g": "Regeln", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ぼうし", "g": "Badekappe", "j": 5},
+        {"t": "を", "g": "(entlang; Objekt)"},
+        {"t": "かぶって", "b": "かぶる", "g": "aufsetzen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Bitte tragen Sie eine Badekappe."
+    },
+    {
+      "tokens": [
+        {"t": "プール", "g": "Schwimmbad", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "を", "g": "(entlang; Objekt)"},
+        {"t": "はしらないで", "b": "はしる", "g": "rennen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bitte rennen Sie nicht am Beckenrand."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カウンター", "g": "Theke"},
+        {"t": "で", "g": "an, bei"},
+        {"t": "かります", "b": "かりる", "g": "ausleihen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Handtücher kann man an der Theke ausleihen."
+    },
+    {
+      "tokens": [
+        {"t": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "von"},
+        {"t": "はちじ", "g": "acht Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Zeiten sind von neun bis acht Uhr."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "してはいけないことはどれですか。",
+      "qDe": "Was ist verboten?",
+      "options": ["プールのそばではしること", "ぼうしをかぶること", "タオルをかりること", "くじにくること"],
+      "answer": 0,
+      "explain": "Satz 2: はしらないでください。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Satz 2: はしらないでください.",
+          "ja": "「はしらないでください」とあります。",
+          "stellen": [[1, "はしらないでください"]]
+        },
+        {
+          "de": "Die Kappe ist sogar Pflicht.",
+          "ja": "ぼうしはかぶってください。",
+          "stellen": [[0, "ぼうしをかぶってください"]]
+        },
+        {
+          "de": "Leihen ist erlaubt.",
+          "ja": "タオルはかりられます。",
+          "stellen": [[2, "タオルはカウンターでかります"]]
+        },
+        {
+          "de": "Um neun ist geöffnet.",
+          "ja": "くじからあいています。",
+          "stellen": [[3, "くじから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "タオルはどこでかりますか。",
+      "qDe": "Wo leiht man Handtücher?",
+      "options": ["プールのなか", "コンビニ", "カウンター", "うち"],
+      "answer": 2,
+      "explain": "Satz 3: カウンターで。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Im Wasser leiht man nichts.",
+          "ja": "なかではかりません。",
+          "stellen": [[2, "カウンターで"]]
+        },
+        {
+          "de": "Ein Laden kommt nicht vor.",
+          "ja": "コンビニはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 3: カウンターでかります.",
+          "ja": "「カウンターでかります」とあります。",
+          "stellen": [[2, "カウンターでかります"]]
+        },
+        {
+          "de": "Zu Hause kommt nicht vor.",
+          "ja": "うちはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

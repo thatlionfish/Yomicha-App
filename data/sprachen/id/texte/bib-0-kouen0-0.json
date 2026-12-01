@@ -1,0 +1,52 @@
+{
+ "titel": "Bermain di taman",
+ "woerter": {
+  "Park": "taman",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "spielen": "bermain",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "groß": "besar",
+  "Baum": "pohon",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "Kind": "anak",
+  "Ball": "bola",
+  "Vater": "ayah",
+  "(Thema)": "(topik)",
+  "Bank": "bangku",
+  "Buch": "buku",
+  "(Objekt)": "(objek)",
+  "(〜てみる) ausprobieren": "mencoba",
+  "Hund": "anjing",
+  "auch": "juga",
+  "rennen": "berlari"
+ },
+ "fragen": [
+  {
+   "frage": "Ayah sedang apa?",
+   "erklaerung": "Kalimat 3: melihat buku.",
+   "gruende": [
+    "Benar: ia melihat buku di bangku.",
+    "Yang bermain bola anak-anak.",
+    "Yang berlari anjing.",
+    "Tidak ada yang tidur."
+   ]
+  },
+  {
+   "frage": "Apa yang ada di taman?",
+   "erklaerung": "Kalimat 1: pohon besar.",
+   "gruende": [
+    "Kolam tidak disebut.",
+    "Mobil tidak disebut.",
+    "Jembatan tidak disebut.",
+    "Benar: ada pohon besar."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Di taman ada pohon besar.",
+  "1": "Seorang anak sedang bermain bola.",
+  "2": "Ayahnya sedang membaca buku di bangku.",
+  "3": "Seekor anjing juga sedang berlari."
+ }
+}

@@ -1,0 +1,362 @@
+{
+  "id": "bib-5-koukan-5",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 5,
+  "titleDe": "Mail: Bitte um Umtausch",
+  "title": [
+    {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+    {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ひだまり", "g": "Hidamari (Name, Sonnenplatz)"},
+        {"t": "雑貨店", "r": "ざっかてん", "g": "Haushaltswarenladen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "担当者様", "r": "たんとうしゃさま", "g": "zuständige Person (höflich)"},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "(お世話になっております = Grußformel)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "そちら", "g": "bei Ihnen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食器", "r": "しょっき", "g": "Geschirr", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "セット", "g": "Set", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "森", "r": "もり", "g": "Wald", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "申します", "r": "もうします", "ruby": [["申", "もう"], ["します", ""]], "b": "申す", "g": "heißen (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mein Name ist Mori, ich habe letzte Woche auf Ihrer Website ein Geschirrset bestellt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本日", "r": "ほんじつ", "g": "heute (förmlich)"},
+        {"t": "、"},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け取りました", "r": "うけとりました", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["りました", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けた", "r": "あけた", "ruby": [["開", "あ"], ["けた", ""]], "b": "開ける", "g": "öffnen", "j": 5, "gr": "g1"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "六枚", "r": "ろくまい", "g": "sechs (flache Stücke)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皿", "r": "さら", "g": "Teller", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うち", "g": "(のうち = von den)", "j": 5},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "割れて", "r": "われて", "ruby": [["割", "わ"], ["れて", ""]], "b": "割れる", "g": "zerbrechen", "j": 4},
+        {"t": "おりました", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Heute habe ich die Ware erhalten, doch beim Öffnen des Kartons war einer der sechs Teller zerbrochen."
+    },
+    {
+      "tokens": [
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外側", "r": "そとがわ", "g": "Außenseite"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目立った", "r": "めだった", "ruby": [["目立", "めだ"], ["った", ""]], "b": "目立つ", "g": "auffallen", "j": 2},
+        {"t": "傷", "r": "きず", "g": "Kratzer, Wunde", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "へこみ", "g": "Delle"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "見当たりません", "r": "みあたりません", "ruby": [["見当", "みあ"], ["たりません", ""]], "b": "見当たる", "g": "zu finden sein"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Außen am Karton waren keine auffälligen Schäden oder Dellen zu sehen."
+    },
+    {
+      "tokens": [
+        {"t": "割れた", "r": "われた", "ruby": [["割", "わ"], ["れた", ""]], "b": "割れる", "g": "zerbrechen", "j": 4},
+        {"t": "皿", "r": "さら", "g": "Teller", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二枚", "r": "にまい", "g": "zwei"},
+        {"t": "添付", "r": "てんぷ", "g": "Anhang"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご確認", "r": "ごかくにん", "ruby": [["ご", ""], ["確認", "かくにん"]], "g": "Prüfung"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "でしょう", "b": "です", "g": "ist"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich hänge zwei Fotos des zerbrochenen Tellers an; könnten Sie sie bitte prüfen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "招く", "r": "まねく", "ruby": [["招", "まね"], ["く", ""]], "g": "einladen", "j": 3},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
+        {"t": "今月中", "r": "こんげつちゅう", "g": "noch in diesem Monat"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4, "gr": "g2"},
+        {"t": "いただきたく", "b": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "存じます", "r": "ぞんじます", "ruby": [["存", "ぞん"], ["じます", ""]], "b": "存ずる", "g": "(bescheiden) denken", "j": 2, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Da ich Anfang nächsten Monats Freunde eingeladen habe, bitte ich, mir möglichst noch diesen Monat Ersatz zu schicken."
+    },
+    {
+      "tokens": [
+        {"t": "在庫", "r": "ざいこ", "g": "Lagerbestand", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "代金", "r": "だいきん", "g": "Betrag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "zurückerstatten"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "かまいません", "b": "かまう", "g": "かまいません = macht nichts", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Falls nichts vorrätig ist, wäre auch eine Erstattung des entsprechenden Betrags in Ordnung."
+    },
+    {
+      "tokens": [
+        {"t": "割れた", "r": "われた", "ruby": [["割", "わ"], ["れた", ""]], "b": "割れる", "g": "zerbrechen", "j": 4},
+        {"t": "皿", "r": "さら", "g": "Teller", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返送", "r": "へんそう", "g": "Rücksendung"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "あわせて", "b": "あわせる", "g": "(あわせて = zugleich)", "j": 3},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Teilen Sie mir bitte auch mit, ob ich den zerbrochenen Teller zurückschicken muss."
+    },
+    {
+      "tokens": [
+        {"t": "お忙しい", "r": "おいそがしい", "ruby": [["お", ""], ["忙", "いそが"], ["しい", ""]], "g": "beschäftigt (höflich)"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "恐れ入ります", "r": "おそれいります", "ruby": [["恐", "おそ"], ["れ", ""], ["入", "い"], ["ります", ""]], "b": "恐れ入る", "g": "恐れ入ります = entschuldigen Sie", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たところ",
+      "j": 2,
+      "de": "„als ich … tat, stellte sich heraus“.",
+      "ex": "{調|しら}べたところ、{間違|まちが}いが{見|み}つかった。",
+      "exDe": "Beim Nachsehen fand sich ein Fehler."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただきたく存じます",
+      "j": 2,
+      "de": "sehr höfliche Bitte.",
+      "ex": "ご{返事|へんじ}をいただきたく{存|ぞん}じます。",
+      "exDe": "Ich würde mich über eine Antwort freuen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "森さんがこのメールを書いた理由は何か。",
+      "qDe": "Warum schreibt Mori?",
+      "options": ["注文した{食器|しょっき}の数を、増やしたいから。", "商品がまだ届かないことを、知らせるため。", "別の色の{食器|しょっき}に、注文を変えたいから。", "届いた品の一部が、{壊|こわ}れていたから。"],
+      "answer": 3,
+      "explain": "Satz 4: Ein Teller kam zerbrochen an.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Mehr Geschirr wird nicht bestellt.",
+          "ja": "数を増やす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Ware ist angekommen.",
+          "ja": "商品は届いています。",
+          "stellen": [[3, "受け取りましたが"]]
+        },
+        {
+          "de": "Es geht nicht um die Farbe.",
+          "ja": "色の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Ein Teil der Lieferung ist zerbrochen.",
+          "ja": "皿が一枚割れていたからです。",
+          "stellen": [[3, "一枚が割れて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "森さんがメールといっしょに送ったものは何か。",
+      "qDe": "Was liegt bei?",
+      "options": ["割れた皿そのものと、空の箱。", "こわれた{部分|ぶぶん}が{分|わ}かる画像。", "代金をはらったことを示す書類。", "友人を招く日の予定表。"],
+      "answer": 1,
+      "explain": "Satz 6: zwei Fotos des Tellers.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Rücksendung ist noch offen.",
+          "ja": "皿はまだ送っていません。",
+          "stellen": [[8, "返送が必要かどうか"]]
+        },
+        {
+          "de": "Das umschreibt die beigefügten Fotos.",
+          "ja": "写真を{添付|てんぷ}しています。",
+          "stellen": [[5, "写真を二枚添付"]]
+        },
+        {
+          "de": "Ein Zahlungsbeleg wird nicht erwähnt.",
+          "ja": "書類の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Terminplan liegt nicht bei.",
+          "ja": "予定表の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "森さんがまず望んでいることは何か。",
+      "qDe": "Was wünscht sich Mori vorrangig?",
+      "options": ["月が変わる前に、代わりの品が届くこと。", "全部の代金を、すぐに返してもらうこと。", "来月になってから、改めて注文すること。", "担当者に、直接家まで{謝|あやま}りに来てもらうこと。"],
+      "answer": 0,
+      "explain": "Satz 7: Ersatz noch in diesem Monat.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt Ersatz noch im laufenden Monat.",
+          "ja": "今月中に新しい皿がほしいのです。",
+          "stellen": [[6, "今月中に新しい品を送って"]]
+        },
+        {
+          "de": "Geld zurück ist nur die Ausweichlösung und nur für ein Stück.",
+          "ja": "返金は在庫がない場合です。",
+          "stellen": [[7, "在庫がない場合は"]]
+        },
+        {
+          "de": "So lange will Mori nicht warten.",
+          "ja": "来月では遅いです。",
+          "stellen": [[6, "来月の初めに"]]
+        },
+        {
+          "de": "Ein Besuch wird nicht verlangt.",
+          "ja": "来てほしいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["届いた皿は、六枚すべてが割れていた。", "箱の外側が、大きくつぶれていた。", "外から見たところ、箱に目立つ{異常|いじょう}はなかった。", "森さんは、割れた皿をもう店に送り返した。"],
+      "answer": 2,
+      "explain": "Satz 5: Die Verpackung war außen unauffällig.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Nur einer von sechs ist zerbrochen.",
+          "ja": "割れたのは一枚です。",
+          "stellen": [[3, "一枚が割れて"]]
+        },
+        {
+          "de": "Die Kiste war äußerlich in Ordnung.",
+          "ja": "箱に{傷|きず}はありませんでした。",
+          "stellen": [[4, "目立った傷やへこみは見当たりません"]]
+        },
+        {
+          "de": "Das umschreibt: außen keine auffälligen Schäden.",
+          "ja": "外側は問題ありませんでした。",
+          "stellen": [[4, "箱の外側には"]]
+        },
+        {
+          "de": "Mori fragt erst, ob das nötig ist.",
+          "ja": "返送が必要か聞いています。",
+          "stellen": [[8, "返送が必要かどうか"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

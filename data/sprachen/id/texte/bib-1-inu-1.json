@@ -1,0 +1,103 @@
+{
+ "titel": "Jalan-jalan dengan Shiro",
+ "woerter": {
+  "Shiro (Name des Hundes; „Weiß“)": "Shiro (nama anjing; “putih”)",
+  "Spaziergang": "jalan-jalan",
+  "nebenan": "sebelah",
+  "Haus": "rumah",
+  "heißen": "bernama",
+  "Hund": "anjing",
+  "da sein (Tiere)": "ada (hewan)",
+  "Name": "nama",
+  "Farbe": "warna",
+  "braun": "cokelat",
+  "ich": "aku",
+  "frei, Pause": "libur, istirahat",
+  "Tag": "hari",
+  "manchmal": "kadang-kadang",
+  "machen": "melakukan",
+  "Fluss": "sungai",
+  "Nähe, neben": "dekat, samping",
+  "groß": "besar",
+  "Park": "taman",
+  "zu Fuß gehen": "berjalan kaki",
+  "gehen": "pergi",
+  "Ball": "bola",
+  "Spiel": "permainan",
+  "sehr gern mögen": "sangat suka",
+  "werfen": "melempar",
+  "rennen": "berlari",
+  "tragen": "membawa",
+  "kommen": "datang",
+  "nach Hause gehen": "pulang",
+  "wenn": "saat",
+  "immer": "selalu",
+  "langsam": "pelan-pelan",
+  "noch": "masih",
+  "spielen": "bermain",
+  "denken, glauben": "berpikir, mengira"
+ },
+ "fragen": [
+  {
+   "frage": "Anjing Shiro berwarna apa?",
+   "erklaerung": "Kalimat 2: namanya Shiro (“putih”), tetapi warnanya cokelat.",
+   "gruende": [
+    "Jebakan nama: シロ terdengar seperti “putih”, padahal anjingnya cokelat.",
+    "Warna hitam tidak disebut.",
+    "いろはちゃいろです – anjingnya cokelat.",
+    "Warna merah tidak disebut."
+   ]
+  },
+  {
+   "frage": "Di mana tamannya?",
+   "erklaerung": "Kalimat 4: 川のそばの大きいこうえん – di dekat sungai.",
+   "gruende": [
+    "Sekolah tidak disebut.",
+    "そば sama artinya dengan 近く: di dekat sungai.",
+    "Gunung tidak disebut.",
+    "Stasiun tidak ada dalam teks."
+   ]
+  },
+  {
+   "frage": "Menurut “aku”, mengapa Shiro berjalan pelan saat pulang?",
+   "erklaerung": "Kalimat 8: まだあそびたいから – Shiro masih ingin bermain.",
+   "gruende": [
+    "Tidak disebut lelah; anjingnya masih ingin bermain.",
+    "Lapar tidak disebut.",
+    "Bolanya tidak hilang – Shiro selalu membawanya kembali.",
+    "まだあそびたい berarti Shiro belum mau meninggalkan taman."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 川?",
+   "erklaerung": "川 dibaca かわ (sungai).",
+   "gruende": [
+    "川 dibaca かわ: sungai.",
+    "やま adalah gunung (山).",
+    "もり adalah hutan (森).",
+    "いけ adalah kolam (池)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A という B: B yang bernama A.",
+   "beispiel": "Saya pergi ke toko bernama “Sakura”."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + と: “setiap kali …, maka …”.",
+   "beispiel": "Kalau tombol ini ditekan, pintunya terbuka."
+  },
+  "g3": {
+   "bedeutung": "“Saya rasa itu karena …”.",
+   "beispiel": "Saya rasa dia tidak datang karena sibuk."
+  }
+ },
+ "saetze": {
+  "1": "Namanya Shiro (“Putih”), tetapi warnanya cokelat.",
+  "3": "Kami berjalan sampai taman besar di tepi sungai.",
+  "5": "Kalau saya melempar bola, dia berlari dan membawanya kembali.",
+  "6": "Waktu pulang, Shiro selalu berjalan pelan.",
+  "7": "Saya rasa karena dia masih ingin bermain."
+ }
+}

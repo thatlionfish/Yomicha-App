@@ -1,0 +1,95 @@
+{
+ "titel": "Mum's birthday",
+ "woerter": {
+  "(meine) Mutter": "(my) mother",
+  "(Zugehörigkeit)": "(of)",
+  "Geburt; たんじょうび = Geburtstag": "birth; たんじょうび = birthday",
+  "Tag": "day",
+  "nächste Woche": "next week",
+  "(Thema)": "(topic)",
+  "ist": "is",
+  "was": "what",
+  "(Objekt)": "(object)",
+  "schenken": "to give",
+  "gut": "good",
+  "nicht recht": "not really",
+  "wissen": "to know",
+  "deshalb": "because of that",
+  "kleine Schwester": "younger sister",
+  "wenn": "when",
+  "Kaufhaus": "department store",
+  "gehen": "to go",
+  "Blume": "flower",
+  "(Subjekt)": "(subject)",
+  "mögen": "to like",
+  "rot": "red",
+  "klein": "small",
+  "Karte": "card",
+  "kaufen": "to buy",
+  "sich freuen": "to be glad",
+  "(mir zuliebe) tun": "to do (for me)",
+  "froh": "happy",
+  "immer": "always",
+  "danke": "thank you",
+  "schreiben": "to write",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "von, aus, ab; weil": "from; because"
+ },
+ "fragen": [
+  {
+   "frage": "What is next week?",
+   "erklaerung": "Sentence 1: Mum's birthday.",
+   "gruende": [
+    "The sister only comes along.",
+    "Sentence 1.",
+    "No test.",
+    "No trip."
+   ]
+  },
+  {
+   "frage": "Who did “I” go with?",
+   "erklaerung": "Sentence 3: with the younger sister.",
+   "gruende": [
+    "The mother gets the present.",
+    "No friends.",
+    "Two people.",
+    "Sentence 3."
+   ]
+  },
+  {
+   "frage": "What did “I” buy?",
+   "erklaerung": "Sentence 5: red flowers and a card.",
+   "gruende": [
+    "Sentence 5.",
+    "No cake.",
+    "No bag.",
+    "The flowers are red."
+   ]
+  },
+  {
+   "frage": "What does ですから mean?",
+   "erklaerung": "ですから = therefore.",
+   "gruende": [
+    "しかし means but.",
+    "たとえば means for example.",
+    "Both mean therefore.",
+    "まだ means still."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Question + たらいいか: what/where should one …",
+   "beispiel": "Where should I go?"
+  },
+  "g2": {
+   "bedeutung": "ですから: therefore.",
+   "beispiel": "It's raining. So I won't go."
+  }
+ },
+ "saetze": {
+  "0": "Next week is my mother's birthday.",
+  "2": "So I went to a department store with my younger sister.",
+  "4": "So I bought red flowers and a small card."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "titel": "Reading on rainy days",
+ "woerter": {
+  "Regen": "rain",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "und": "and",
+  "Buch": "book",
+  "(Thema)": "(topic)",
+  "draußen": "outside",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "hinausgehen": "to go out",
+  "(Objekt)": "(object)",
+  "lesen": "to read",
+  "warm": "warm",
+  "Tee": "tea",
+  "Lieblings-": "favourite",
+  "Keks": "cookie",
+  "Vorbereitung": "preparation",
+  "tun, machen": "to do",
+  "ich": "I",
+  "Platz, Ort": "place",
+  "Sofa": "sofa",
+  "ist": "is",
+  "letzte Woche": "last week",
+  "Japan": "Japan",
+  "klein": "small",
+  "Dorf": "village",
+  "Gespräch": "talk",
+  "einfach": "simple",
+  "Japanisch": "Japanese",
+  "(Subjekt)": "(subject)",
+  "zwei Stunden": "two hours",
+  "(Zeit) brauchen": "to take (time)",
+  "danach": "after",
+  "jener, dieser": "that",
+  "an": "to",
+  "gehen": "to go",
+  "werden": "to become",
+  "leise (Regen)": "softly (rain)",
+  "fallen (Regen)": "to fall (rain)"
+ },
+ "fragen": [
+  {
+   "frage": "What does the writer do when it rains?",
+   "erklaerung": "Sentence 1: reads indoors.",
+   "gruende": [
+    "They only want to go there.",
+    "Baking is not mentioned.",
+    "Correct: reads indoors.",
+    "No teaching."
+   ]
+  },
+  {
+   "frage": "What was last week's book about?",
+   "erklaerung": "Sentence 4: about a village in Japan.",
+   "gruende": [
+    "Correct: about a village in Japan.",
+    "Not a tea book.",
+    "Not a cookbook.",
+    "Not a map."
+   ]
+  },
+  {
+   "frage": "What did the writer feel afterwards?",
+   "erklaerung": "Sentence 6: they want to visit.",
+   "gruende": [
+    "No wish to quit.",
+    "Not about disliking rain.",
+    "Not stated.",
+    "Correct: they want to visit."
+   ]
+  },
+  {
+   "frage": "How is 日本 read?",
+   "erklaerung": "日本 is read にほん.",
+   "gruende": [
+    "ほんじつ is written 本日.",
+    "Correct: 日本 is read にほん.",
+    "にちよう is written 日曜.",
+    "ほんや is written 本屋."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (ない-form) + で: without …ing",
+   "beispiel": "I left without eating breakfast."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + たくなる: to start wanting to …",
+   "beispiel": "Seeing the photo made me want to go."
+  }
+ },
+ "saetze": {
+  "0": "On days when it drizzles softly, I stay in and read a book.",
+  "3": "Last week I read a story about a small village in Japan.",
+  "5": "After reading it, I wanted to go to that village."
+ }
+}

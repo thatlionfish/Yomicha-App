@@ -1,0 +1,142 @@
+{
+ "titel": "Email: asking to move a meeting",
+ "woerter": {
+  "Besprechung": "meeting",
+  "Terminänderung": "change of date",
+  "Bitte": "request",
+  "Kitagawa (Name)": "Kitagawa (name)",
+  "Design": "design",
+  "Yamada (Name)": "Yamada (name)",
+  "immer": "always",
+  "Unterstützung (Grußformel)": "your support (set phrase)",
+  "werden": "to become",
+  "sein (bescheiden)": "to be (humble)",
+  "Hikari (Name)": "Hikari (name)",
+  "Firma": "company",
+  "Ogawa (Name)": "Ogawa (name)",
+  "nächste Woche": "next week",
+  "Dienstag": "Tuesday",
+  "über, wegen": "about",
+  "Rücksprache (höflich)": "consultation (polite)",
+  "tun, machen": "to do",
+  "Sache": "thing",
+  "sein (sehr höflich)": "to be (very polite)",
+  "実は = nämlich": "実は = actually",
+  "Druck": "printing",
+  "Umstände, Zeitplan": "circumstances",
+  "Buch": "book",
+  "Muster": "sample",
+  "ankommen": "to arrive",
+  "Donnerstag": "Thursday",
+  "sich ändern": "to change",
+  "nicht; es gibt nicht": "not; there is not",
+  "ohne dass sich etwas ändert": "as it is",
+  "Treffen (höflich)": "meeting (humble)",
+  "Einband": "cover",
+  "Farbe": "colour",
+  "Prüfung": "check",
+  "bekommen (höflich)": "to receive (humble)",
+  "können": "can, to be able",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "eigennützig": "selfish",
+  "申しわけございません = es tut mir leid": "申しわけございません = I am sorry",
+  "Freitag": "Friday",
+  "verlegen": "to move",
+  "erhalten dürfen": "could receive",
+  "Nachmittag": "p.m.",
+  "ein Uhr": "one o'clock",
+  "ab": "after",
+  "welche Uhrzeit; 何時でも = jederzeit": "what time; 何時でも = any time",
+  "auch, selbst": "even",
+  "vorbeikommen können": "to be able to visit",
+  "Ihr Zeitplan": "your schedule",
+  "ungünstig": "inconvenient",
+  "Fall": "case",
+  "jener, dieser": "that",
+  "nächste": "next",
+  "Woche": "week",
+  "Montag": "Monday",
+  "Mittwoch": "Wednesday",
+  "かまいません = macht nichts": "かまいません = it is fine",
+  "außerdem": "additionally",
+  "Seite": "page",
+  "Anordnung": "arrangement",
+  "Unterlagen": "materials",
+  "Plan": "plan",
+  "wie (geplant)": "as (planned)",
+  "noch diese Woche": "within this week",
+  "E-Mail": "email",
+  "Zusendung (höflich)": "sending (humble)",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Zeitpunkt": "time",
+  "恐れ入ります = entschuldigen Sie": "恐れ入ります = excuse me",
+  "Antwort": "reply",
+  "Warten (höflich)": "waiting (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose of this email?",
+   "erklaerung": "Sentence 7: moving the meeting to Friday.",
+   "gruende": [
+    "It restates moving the meeting to Friday, which is later.",
+    "The printer is not changed.",
+    "The colour is only to be checked.",
+    "Ogawa is sending the materials."
+   ]
+  },
+  {
+   "frage": "Why does Ogawa want to change the date?",
+   "erklaerung": "Sentences 5 and 6: without the sample the colour cannot be checked.",
+   "gruende": [
+    "No other appointment is mentioned.",
+    "Yamada has said nothing yet.",
+    "It restates the sample arriving only on Thursday.",
+    "The materials come as planned."
+   ]
+  },
+  {
+   "frage": "What does Ogawa say about Friday?",
+   "erklaerung": "Sentence 8: any time from 1 p.m.",
+   "gruende": [
+    "It is from the afternoon.",
+    "Any time after one works.",
+    "Ogawa will visit.",
+    "It restates any time after 1 p.m."
+   ]
+  },
+  {
+   "frage": "What if Friday does not suit Yamada?",
+   "erklaerung": "Sentence 9: Monday or Wednesday of the following week.",
+   "gruende": [
+    "Only the materials come by email.",
+    "It restates Monday or Wednesday of the following week.",
+    "The email argues against this.",
+    "Nothing like that is said."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + いただけないでしょうか: a very polite request.",
+   "beispiel": "Could you possibly send me the materials?"
+  },
+  "g2": {
+   "bedeutung": "ない + まま: without … having happened.",
+   "beispiel": "I left without breakfast."
+  },
+  "g3": {
+   "bedeutung": "Noun + どおり: just as …",
+   "beispiel": "It started as planned."
+  }
+ },
+ "saetze": {
+  "3": "There is something I would like to discuss regarding our meeting next Tuesday.",
+  "4": "In fact, due to circumstances at the printer, the sample copy will now arrive on Thursday.",
+  "5": "If we meet without the sample, you would not be able to check the cover color.",
+  "6": "I am very sorry to ask this, but could we move the meeting to Friday?",
+  "7": "On Friday, I can visit at any time from 1 p.m.",
+  "8": "If that is inconvenient, Monday or Wednesday of the following week would also be fine.",
+  "9": "The materials on the page layout will be emailed within this week as planned.",
+  "10": "I am sorry to trouble you when you are busy, and I look forward to your reply."
+ }
+}

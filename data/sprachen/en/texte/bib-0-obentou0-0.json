@@ -1,0 +1,48 @@
+{
+ "titel": "Today's lunch box",
+ "woerter": {
+  "heute": "today",
+  "(Zugehörigkeit)": "(of)",
+  "Lunchbox (mitgebrachtes Essen)": "lunchbox (food brought from home)",
+  "(Thema)": "(topic)",
+  "Sandwich": "sandwich",
+  "ist": "is",
+  "Ei": "egg",
+  "und": "and",
+  "Schinken": "ham",
+  "(Subjekt)": "(subject)",
+  "hineingehen, enthalten sein": "to go in, be inside",
+  "rot": "red",
+  "Tomate": "tomato",
+  "auch": "also",
+  "es gibt, sein": "there is, to be",
+  "Nachtisch": "dessert",
+  "Apfel": "apple"
+ },
+ "fragen": [
+  {
+   "frage": "What is the lunch?",
+   "erklaerung": "Sentence 1: sandwiches.",
+   "gruende": [
+    "No rice balls.",
+    "No noodles.",
+    "Correct: sandwiches.",
+    "No curry."
+   ]
+  },
+  {
+   "frage": "What is for dessert?",
+   "erklaerung": "Sentence 4: an apple.",
+   "gruende": [
+    "Correct: an apple.",
+    "No cake.",
+    "No pudding.",
+    "No banana."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Today's lunch box is sandwiches.",
+  "3": "Dessert is an apple."
+ }
+}

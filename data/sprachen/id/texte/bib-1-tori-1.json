@@ -1,0 +1,102 @@
+{
+ "titel": "Burung kecil di taman",
+ "woerter": {
+  "Park": "taman",
+  "(Zugehörigkeit)": "(dari)",
+  "klein": "kecil",
+  "Vogel": "burung",
+  "Sonntag": "hari Minggu",
+  "Morgen": "pagi",
+  "gehen": "pergi",
+  "Baum": "pohon",
+  "oben, über": "atas",
+  "(Subjekt)": "(subjek)",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "Kopf": "kepala",
+  "(Thema)": "(topik)",
+  "schwarz": "hitam",
+  "Bauch": "perut",
+  "weiß": "putih",
+  "ist": "adalah",
+  "sehr": "sangat",
+  "gut": "enak, harum",
+  "Stimme": "suara",
+  "ich": "aku",
+  "Bank": "bangku",
+  "sich setzen": "duduk",
+  "eine Weile": "sebentar",
+  "fragen": "bertanya",
+  "Kamera": "kamera",
+  "(Objekt)": "(objek)",
+  "dabeihaben": "membawa",
+  "weil": "karena",
+  "Bild": "gambar",
+  "zeichnen": "menggambar",
+  "Zuhause": "rumah (sendiri)",
+  "Bestimmungsbuch": "buku panduan",
+  "nachschlagen": "mencari",
+  "ausprobieren (〜てみる)": "mencoba (〜てみる)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "zwitschern, rufen": "berkicau"
+ },
+ "fragen": [
+  {
+   "frage": "Di mana burungnya?",
+   "erklaerung": "Kalimat 2: di atas pohon.",
+   "gruende": [
+    "“ベンチの下” tidak ada di teks.",
+    "Kalimat 2: di atas pohon.",
+    "“いけの中” tidak ada di teks.",
+    "“うちのまど” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Apa warna burungnya?",
+   "erklaerung": "Kalimat 3: kepala hitam, perut putih.",
+   "gruende": [
+    "Terbalik.",
+    "Merah tidak disebut.",
+    "Sesuai kalimat 3.",
+    "Biru dan kuning tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mengapa “aku” menggambarnya?",
+   "erklaerung": "Kalimat 6: tidak membawa kamera.",
+   "gruende": [
+    "Tidak ada kamera.",
+    "Tidak disebut.",
+    "Buku dilihat nanti.",
+    "Guru tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa arti しばらく?",
+   "erklaerung": "しばらく = sebentar.",
+   "gruende": [
+    "Itu berarti sepanjang tahun.",
+    "Itu berarti pertama kali.",
+    "Itu soal suara.",
+    "Beberapa saat."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata sifat い: く + て menghubungkan sifat.",
+   "beispiel": "Kamarnya luas dan terang."
+  },
+  "g2": {
+   "bedeutung": "Kalimat + ので: karena …",
+   "beispiel": "Karena hujan, saya tidak pergi."
+  }
+ },
+ "saetze": {
+  "1": "Di atas pohon ada seekor burung kecil.",
+  "2": "Kepalanya hitam dan perutnya putih.",
+  "4": "Saya duduk di bangku dan mendengarkannya sebentar.",
+  "5": "Karena tidak membawa kamera, saya menggambarnya.",
+  "6": "Di rumah saya akan mencarinya di buku ensiklopedia bergambar."
+ }
+}

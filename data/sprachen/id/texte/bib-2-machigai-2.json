@@ -1,0 +1,125 @@
+{
+ "titel": "Surel dari orang tak dikenal",
+ "woerter": {
+  "dieser": "ini",
+  "(höflich) sein": "(bentuk hormat)",
+  "kennen": "tahu, kenal",
+  "Mensch, Person": "orang",
+  "E-Mail, Nachricht": "surel",
+  "ein gewisser": "suatu",
+  "Nacht, Abend": "malam",
+  "kommen": "datang",
+  "morgen": "besok",
+  "zehn Uhr": "pukul sepuluh",
+  "Bahnhof": "stasiun",
+  "Nordausgang": "pintu utara",
+  "warten": "menunggu",
+  "Kuchen, Torte": "kue tar",
+  "ich": "saya",
+  "tragen, mitbringen": "membawa",
+  "gehen": "pergi",
+  "Name": "nama",
+  "weil": "karena",
+  "anders, falsch sein": "berbeda, salah",
+  "schicken": "mengirim",
+  "(leider) …": "(terlanjur) …",
+  "denken": "berpikir",
+  "aber": "tetapi",
+  "wenn es so bleibt": "kalau dibiarkan",
+  "Zustand; so wie es ist": "apa adanya",
+  "ankommen (Post)": "sampai (kiriman)",
+  "Freundin, Freund": "teman",
+  "in Schwierigkeiten sein": "kesulitan",
+  "vielleicht": "mungkin",
+  "(in かもしれない) vielleicht": "(dalam かもしれない) mungkin",
+  "deshalb": "maka",
+  "dort; そこで = deshalb": "situ; そこで = maka",
+  "Adresse (E-Mail)": "alamat surel",
+  "es scheint": "sepertinya",
+  "Antwort": "balasan",
+  "schreiben": "menulis",
+  "sofort": "langsung",
+  "Bescheid sagen": "memberi tahu",
+  "(höflich) für mich tun": "(bentuk hormat) melakukan untuk saya",
+  "vielen Dank": "terima kasih banyak",
+  "danke": "terima kasih",
+  "geholfen sein": "tertolong",
+  "mit den Worten": "yang berbunyi",
+  "treffen": "bertemu",
+  "Sache; 〜たことがない = noch nie": "hal; 〜たことがない = belum pernah",
+  "nicht": "tidak",
+  "der nächste Tag": "hari berikutnya",
+  "nächste": "berikutnya",
+  "Tag": "hari",
+  "schön, macht Spaß": "menyenangkan",
+  "ein Tag": "satu hari",
+  "werden": "menjadi",
+  "gut; 〜といい = hoffentlich": "baik; 〜といい = semoga",
+  "kennen, wissen": "tahu"
+ },
+ "fragen": [
+  {
+   "frage": "Apa pikiran “saya” setelah membaca surel pertama?",
+   "erklaerung": "Kalimat 4: terkirim ke orang yang salah.",
+   "gruende": [
+    "Namanya tidak dikenal; bukan teman.",
+    "“Saya” merasa pesan itu bukan untuknya.",
+    "Sama dengan ちがう人に送ってしまった.",
+    "Tidak ada tanda pemberitahuan toko."
+   ]
+  },
+  {
+   "frage": "Mengapa “saya” membalas?",
+   "erklaerung": "Kalimat 5: kalau tidak, teman yang dituju bisa kesulitan.",
+   "gruende": [
+    "Kue bukan alasannya.",
+    "Maksudnya teman yang tidak menerima surel bisa kesulitan.",
+    "“Saya” tidak mencari teman baru.",
+    "“Saya” tidak diundang dan tidak membatalkan apa pun."
+   ]
+  },
+  {
+   "frage": "Apa yang diketahui dari kalimat terakhir?",
+   "erklaerung": "Kalimat 8: semoga menjadi hari yang menyenangkan.",
+   "gruende": [
+    "“Saya” tidak pergi, hanya memikirkannya.",
+    "Sama dengan 楽しい一日になるといいな.",
+    "Tidak disebut ingin berkirim surel lagi.",
+    "Teks tidak menyebut ulang tahun “saya”."
+   ]
+  },
+  {
+   "frage": "Apa arti こまるかもしれません?",
+   "erklaerung": "かもしれない = mungkin.",
+   "gruende": [
+    "Itu berarti “tidak mungkin kesulitan”.",
+    "こまることもあるだろう: ada kemungkinan.",
+    "Bukan larangan.",
+    "“Saya” tidak melihat; ini dugaan."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk biasa + かもしれない: “mungkin …”.",
+   "beispiel": "Mungkin besok turun salju."
+  },
+  "g2": {
+   "bedeutung": "Bentuk biasa + ようだ: dugaan dari yang terlihat (“sepertinya”).",
+   "beispiel": "Sepertinya tidak ada orang."
+  },
+  "g3": {
+   "bedeutung": "Bentuk た + ことがない: belum pernah melakukan.",
+   "beispiel": "Saya belum pernah ke Hokkaido."
+  }
+ },
+ "saetze": {
+  "0": "Suatu malam datang email dari orang yang tidak dikenal.",
+  "1": "“Besok jam sepuluh saya tunggu di pintu utara stasiun.",
+  "2": "Kuenya saya yang bawa.”",
+  "3": "Namanya tidak saya kenal, jadi saya pikir email itu salah kirim.",
+  "4": "Tetapi kalau dibiarkan, teman yang tidak menerima email itu mungkin akan kesulitan.",
+  "5": "Karena itu, saya membalas, “Sepertinya alamatnya salah.”",
+  "7": "Dia orang yang belum pernah saya temui, tetapi pada jam sepuluh esok harinya saya berharap harinya menyenangkan."
+ }
+}

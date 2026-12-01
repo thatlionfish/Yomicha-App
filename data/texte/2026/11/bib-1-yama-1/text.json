@@ -1,0 +1,282 @@
+{
+  "id": "bib-1-yama-1",
+  "date": "2026-11-24",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ich bin auf einen Berg gestiegen",
+  "title": [
+    {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+    {"t": "に"},
+    {"t": "のぼりました", "b": "のぼる", "g": "hinaufsteigen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "に"},
+        {"t": "のぼりました", "b": "のぼる", "g": "hinaufsteigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "はやく", "b": "はやい", "g": "früh", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "で", "g": "mit (Verkehrsmittel); an (Ort)"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "の"},
+        {"t": "下", "r": "した", "g": "unten; 山の下 = Fuß des Berges", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früh am Morgen sind wir mit dem Zug bis zum Fuß des Berges gefahren."
+    },
+    {
+      "tokens": [
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "の"},
+        {"t": "上", "r": "うえ", "g": "oben; 山の上 = Gipfel", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "しずか", "g": "ruhig, still", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Oben auf dem Berg war es sehr still."
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が"},
+        {"t": "よくて", "b": "よい", "g": "gut", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "見えました", "r": "みえました", "ruby": [["見", "み"], ["えました", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das Wetter war gut, und man sah viele hohe Bäume."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "おひる", "g": "Mittag", "j": 3},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "の"},
+        {"t": "上", "r": "うえ", "g": "oben; 山の上 = Gipfel", "j": 5},
+        {"t": "で", "g": "mit (Verkehrsmittel); an (Ort)"},
+        {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"},
+        {"t": "を"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Mittags haben wir oben auf dem Berg Reisbällchen gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "で", "g": "mit (Verkehrsmittel); an (Ort)"},
+        {"t": "かった", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "も"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe auch den Tee aus dem Konbini getrunken."
+    },
+    {
+      "tokens": [
+        {"t": "かえり", "g": "Rückweg", "j": 4},
+        {"t": "の"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "で", "g": "mit (Verkehrsmittel); an (Ort)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "二人とも", "r": "ふたりとも", "ruby": [["二人", "ふたり"], ["とも", ""]], "g": "zwei Personen; 二人とも = alle beide"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "ねました", "b": "ねる", "g": "schlafen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "を"},
+        {"t": "もって", "b": "もつ", "g": "halten, mitnehmen", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5, "gr": "g2"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜くて",
+      "j": 5,
+      "de": "い-Adjektiv: い → くて verbindet „… und …“ oder nennt einen Grund.",
+      "ex": "この{部屋|へや}はひろくて、あかるいです。",
+      "exDe": "Dieses Zimmer ist groß und hell."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たい",
+      "j": 5,
+      "de": "Verbstamm + たい: „möchte …“.",
+      "ex": "{日本|にほん}に{行|い}きたいです。",
+      "exDe": "Ich möchte nach Japan fahren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "二人は何で山の下まで行きましたか。",
+      "qDe": "Womit sind die beiden zum Fuß des Berges gefahren?",
+      "options": ["バス", "電車", "車", "あるいて"],
+      "answer": 1,
+      "explain": "Satz 2: 電車で山の下まで行きました – mit dem Zug.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Bus kommt im Text nicht vor.",
+          "ja": "バスは出てきません。",
+          "stellen": [[1, "電車で"]]
+        },
+        {
+          "de": "電車で山の下まで行きました – mit dem Zug bis zum Fuß des Berges.",
+          "ja": "二人は電車で行きました。",
+          "stellen": [[1, "電車で山の下まで行きました"]]
+        },
+        {
+          "de": "車 steckt zwar in 電車, aber 電車 ist der Zug, kein Auto.",
+          "ja": "「電車」は「車（くるま）」ではありません。",
+          "stellen": [[1, "電車で"]]
+        },
+        {
+          "de": "Zu Fuß ging es nicht bis zum Berg – sie sind Zug gefahren.",
+          "ja": "あるいて行ったのではありません。",
+          "stellen": [[1, "電車で"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山の上はどうでしたか。",
+      "qDe": "Wie war es auf dem Gipfel?",
+      "options": ["人が{多|おお}かった", "しずかだった", "さむかった", "雨だった"],
+      "answer": 1,
+      "explain": "Satz 3: 山の上は、とてもしずかでした – sehr ruhig.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Gegenteil: Oben war es sehr still, von vielen Menschen steht nichts da.",
+          "ja": "山の上はしずかでした。",
+          "stellen": [[2, "とてもしずかでした"]]
+        },
+        {
+          "de": "山の上は、とてもしずかでした – oben war es sehr ruhig.",
+          "ja": "「とてもしずかでした」と書いてあります。",
+          "stellen": [[2, "とてもしずかでした"]]
+        },
+        {
+          "de": "Von Kälte ist nicht die Rede.",
+          "ja": "さむいとは書いてありません。",
+          "stellen": [[3, "天気がよくて"]]
+        },
+        {
+          "de": "Das Wetter war gut (天気がよくて), also kein Regen.",
+          "ja": "天気はよかったです。雨ではありません。",
+          "stellen": [[3, "天気がよくて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おひるに何を食べましたか。",
+      "qDe": "Was haben sie mittags gegessen?",
+      "options": ["パン", "おにぎり", "ケーキ", "ラーメン"],
+      "answer": 1,
+      "explain": "Satz 5: おにぎりを食べました. Den Tee hatten sie im Konbini gekauft (Satz 6).",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Brot kommt im Text nicht vor.",
+          "ja": "パンは出てきません。",
+          "stellen": [[4, "おにぎりを食べました"]]
+        },
+        {
+          "de": "おひるに、山の上でおにぎりを食べました – Reisbällchen oben auf dem Berg.",
+          "ja": "おひるにおにぎりを食べました。",
+          "stellen": [[4, "おにぎりを食べました"]]
+        },
+        {
+          "de": "Kuchen wird nicht erwähnt.",
+          "ja": "ケーキは出てきません。",
+          "stellen": [[4, "おにぎり"]]
+        },
+        {
+          "de": "Ramen kommt nicht vor – aus dem Konbini stammt nur der Tee.",
+          "ja": "ラーメンは食べていません。",
+          "stellen": [[4, "おにぎり"], [5, "コンビニでかったおちゃ"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「電車」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 電車?",
+      "options": ["でんしゃ", "てんしゃ", "でんしや", "でんくるま"],
+      "answer": 0,
+      "explain": "電車 liest man でんしゃ (Zug).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "電 = でん, 車 = しゃ: でんしゃ (Zug).",
+          "ja": "「電車」は「でんしゃ」と読みます。",
+          "stellen": [[1, "電車"]]
+        },
+        {
+          "de": "Die erste Silbe ist stimmhaft: でん, nicht てん.",
+          "ja": "はじめは「てん」ではなくて「でん」です。",
+          "stellen": [[1, "電車"]]
+        },
+        {
+          "de": "Das や ist klein: しゃ ist eine Silbe, しや wären zwei.",
+          "ja": "小さい「ゃ」をつかいます。",
+          "stellen": [[1, "電車"]]
+        },
+        {
+          "de": "くるま liest man 車 nur allein; im Wort 電車 heißt es しゃ.",
+          "ja": "「くるま」は「車」だけのときの読み方です。",
+          "stellen": [[1, "電車"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

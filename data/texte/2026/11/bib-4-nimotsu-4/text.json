@@ -1,0 +1,372 @@
+{
+  "id": "bib-4-nimotsu-4",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Mit leichtem Gepäck reisen",
+  "title": [
+    {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "軽く", "r": "かるく", "ruby": [["軽", "かる"], ["く", ""]], "b": "軽い", "g": "leicht", "j": 5},
+    {"t": "する", "g": "tun, machen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "じゅんび", "g": "Vorbereitung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "あれ", "g": "jenes", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "思えて", "r": "おもえて", "ruby": [["思", "おも"], ["えて", ""]], "b": "思える", "g": "scheinen"},
+        {"t": "、"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Beim Packen für eine Reise scheint dies und das nötig, und die Tasche wird schnell schwer."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "降る", "r": "ふる", "ruby": [["降", "ふ"], ["る", ""]], "g": "fallen (Regen)", "j": 5, "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht", "gr": "g1"},
+        {"t": "、"},
+        {"t": "寒く", "r": "さむく", "ruby": [["寒", "さむ"], ["く", ""]], "b": "寒い", "g": "kalt", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil man denkt, es könnte regnen oder kalt werden."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "heimkommen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "調べて", "r": "しらべて", "ruby": [["調", "しら"], ["べて", ""]], "b": "調べる", "g": "nachschlagen", "j": 4},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "使わなかった", "r": "つかわなかった", "ruby": [["使", "つか"], ["わなかった", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "見つかる", "r": "みつかる", "ruby": [["見", "み"], ["つかる", ""]], "g": "gefunden werden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Prüft man jedoch nach der Rückkehr, findet man immer ein paar Dinge, die man kein einziges Mal benutzt hat."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "使わなかった", "r": "つかわなかった", "ruby": [["使", "つか"], ["わなかった", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "三回分", "r": "さんかいぶん", "g": "von drei Malen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くらべる", "g": "vergleichen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "mitnehmen", "j": 5, "gr": "g2"},
+        {"t": "行き", "r": "いき", "ruby": [["行", "い"], ["き", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g2"},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4, "gr": "g2"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "同じだった", "r": "おなじだった", "ruby": [["同", "おな"], ["じだった", ""]], "b": "同じ", "g": "gleich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Beim Vergleich der Notizen von drei Reisen war das, was ich zu viel mitnahm, immer dasselbe."
+    },
+    {
+      "tokens": [
+        {"t": "予備", "r": "よび", "g": "Ersatz", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "あつい", "g": "dick", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ersatzkleidung und dicke Bücher, die ich lesen wollte."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見", "r": "み", "b": "見る", "g": "ansehen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れている", "r": "いれている", "ruby": [["入", "い"], ["れている", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Heute packe ich mit Blick auf diese Notiz."
+    },
+    {
+      "tokens": [
+        {"t": "軽く", "r": "かるく", "ruby": [["軽", "かる"], ["く", ""]], "b": "軽い", "g": "leicht", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Heimkehr", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "土産", "r": "みやげ", "g": "Mitbringsel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Das leichtere Gepäck macht nicht nur das Gehen angenehmer, sondern schafft auch Platz für Mitbringsel auf dem Rückweg."
+    },
+    {
+      "tokens": [
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "mitnehmen", "j": 5},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ich denke, man muss nicht jede Sorge mitnehmen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "„vielleicht …“.",
+      "ex": "{午後|ごご}は{雨|あめ}かもしれない。",
+      "exDe": "Nachmittags regnet es vielleicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜すぎる",
+      "j": 4,
+      "de": "„zu viel / zu sehr“.",
+      "ex": "{昨日|きのう}は{食|た}べすぎた。",
+      "exDe": "Gestern habe ich zu viel gegessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "旅の{準備|じゅんび}で{荷物|にもつ}が多くなるのは、なぜか。",
+      "qDe": "Warum wird das Gepäck so voll?",
+      "options": ["かばんが大きいほど、安く旅行できるから。", "旅行先で物が買えないと決まっているから。", "家族の{分|ぶん}の服も、いっしょに入れるから。", "起きるかもしれないことを、いろいろ心配するから。"],
+      "answer": 3,
+      "explain": "Sätze 1 und 2: Man rechnet mit allem Möglichen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Preise kommen nicht vor.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Dass man nichts kaufen kann, steht nicht da.",
+          "ja": "買えないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gepäck der Familie wird nicht erwähnt.",
+          "ja": "家族の服の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Vielleicht Regen, vielleicht Kälte“ wird zu „Sorgen“.",
+          "ja": "雨や寒さを心配して、物を入れるからです。",
+          "stellen": [[1, "雨が降るかもしれない、寒くなるかもしれない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{記録|きろく}を{比|くら}べて、どんなことが{分|わ}かったか。",
+      "qDe": "Was zeigte der Vergleich?",
+      "options": ["使わなかった物は、一つもなかった。", "よけいに持って行く物は、毎回決まっていた。", "旅行のたびに、必要な物はまったく違った。", "一番役に立ったのは、{厚|あつ}い本だった。"],
+      "answer": 1,
+      "explain": "Satz 5: Es war immer dasselbe.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Es gab Unbenutztes.",
+          "ja": "使わない物がありました。",
+          "stellen": [[2, "一度も使わなかった物"]]
+        },
+        {
+          "de": "„Immer gleich“ ist umschrieben.",
+          "ja": "持って行きすぎる物は同じでした。",
+          "stellen": [[4, "いつも同じだった"]]
+        },
+        {
+          "de": "Es war gerade gleich.",
+          "ja": "いつも同じでした。",
+          "stellen": [[4, "同じ"]]
+        },
+        {
+          "de": "Das Buch blieb ungelesen.",
+          "ja": "あつい本は持って行きすぎる物です。",
+          "stellen": [[5, "読むつもりのあつい本"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{荷物|にもつ}が{軽|かる}くなって、よかったこととして{挙|あ}げられているのはどれか。",
+      "qDe": "Welcher Vorteil wird genannt?",
+      "options": ["雨が降っても、ぬれなくなった。", "{準備|じゅんび}をまったくしなくてもよくなった。", "{移動|いどう}が楽になり、旅の品物を入れる{余裕|よゆう}もできた。", "旅行の料金が{半分|はんぶん}になった。"],
+      "answer": 2,
+      "explain": "Satz 8: leichteres Gehen und Platz für Mitbringsel.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Regenschutz kommt nicht vor.",
+          "ja": "ぬれない話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Person packt mit ihrer Liste.",
+          "ja": "{準備|じゅんび}はしています。",
+          "stellen": [[6, "かばんに物を入れている"]]
+        },
+        {
+          "de": "Beide Vorteile sind umschrieben.",
+          "ja": "歩くのが楽で、土産も入ります。",
+          "stellen": [[7, "歩くのを楽にする"], [7, "土産を入れる場所"]]
+        },
+        {
+          "de": "Kosten kommen nicht vor.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["不安なことすべてに、物で備えなくてもよい。", "メモを取ると、旅の楽しみが{減|へ}ってしまう。", "{荷物|にもつ}は多いほど、旅を安心して楽しめる。", "旅行には、何も持って行かないのが一番だ。"],
+      "answer": 0,
+      "explain": "Satz 9: Man muss nicht jede Sorge mitschleppen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "„Nicht jede Sorge mitnehmen“ ist umschrieben.",
+          "ja": "全部の心配に備える必要はありません。",
+          "stellen": [[8, "心配をすべて持って行く必要はない"]]
+        },
+        {
+          "de": "Die Notiz hilft.",
+          "ja": "メモは役に立っています。",
+          "stellen": [[6, "メモを見ながら"]]
+        },
+        {
+          "de": "Das Gegenteil wird empfohlen.",
+          "ja": "{軽|かる}い{荷物|にもつ}をよいと考えています。",
+          "stellen": [[7, "軽くなった荷物"]]
+        },
+        {
+          "de": "Gar nichts mitzunehmen wird nicht gesagt.",
+          "ja": "何も持たないとは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,309 @@
+{
+  "id": "bib-2-kunioryouri-2",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Der Abend mit Gerichten aus der Heimat",
+  "title": [
+    {"t": "国", "r": "くに", "g": "Land", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "それぞれ", "g": "jeweilig", "j": 3, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Samstag haben wir bei einem Freund ein Treffen gemacht, bei dem jeder ein Gericht aus seinem Land kochte."
+    },
+    {
+      "tokens": [
+        {"t": "ベトナム", "g": "Vietnam"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ランさん", "g": "Lan"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "春まき", "r": "はるまき", "ruby": [["春", "はる"], ["まき", ""]], "g": "Frühlingsrollen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "メキシコ", "g": "Mexiko"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カルロスさん", "g": "Carlos (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "タコス", "g": "Tacos"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作りました", "r": "つくりました", "ruby": [["作", "つく"], ["りました", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Lan aus Vietnam hat Frühlingsrollen gemacht, Carlos aus Mexiko Tacos."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "作り方", "r": "つくりかた", "ruby": [["作", "つく"], ["り", ""], ["方", "かた"]], "g": "Rezept"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "、"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作りました", "r": "つくりました", "ruby": [["作", "つく"], ["りました", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe meine Mutter am Telefon nach dem Rezept gefragt und eine Currysuppe gekocht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "ちがいました", "b": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おかわり", "g": "Nachschlag", "j": 2},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie schmeckte etwas anders als die meiner Mutter, aber alle haben Nachschlag genommen."
+    },
+    {
+      "tokens": [
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "ながら", "g": "während"},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch; 話をする = sich unterhalten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Beim Essen haben wir viel aus unserer Kindheit erzählt."
+    },
+    {
+      "tokens": [
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ちがって", "b": "ちがう", "g": "anders sein", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "同じだ", "r": "おなじだ", "ruby": [["同", "おな"], ["じだ", ""]], "b": "同じ", "g": "gleich", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich fand, dass das Gefühl, den Geschmack von zu Hause zu schätzen, überall gleich ist, auch wenn die Länder verschieden sind."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächstes Mal", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "習う", "r": "ならう", "ruby": [["習", "なら"], ["う", ""]], "g": "lernen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "それぞれ",
+      "j": 4,
+      "de": "それぞれ: jeder für sich.",
+      "ex": "それぞれ{好|す}きな{本|ほん}を{読|よ}みます。",
+      "exDe": "Jede Person liest ihr Lieblingsbuch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ても",
+      "j": 4,
+      "de": "Nomen/Verb + ても: auch wenn …",
+      "ex": "{雨|あめ}がふっても{行|い}きます。",
+      "exDe": "Ich gehe auch bei Regen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はカレースープの作り方をどうやって知りましたか。",
+      "qDe": "Woher hatte „ich“ das Rezept?",
+      "options": ["料理の本を読んだ", "ランさんに教えてもらった", "インターネットで{調|しら}べた", "はなれて住むお母さんに聞いた"],
+      "answer": 3,
+      "explain": "Satz 3: telefonisch von der Mutter.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Ein Buch kommt nicht vor.",
+          "ja": "本はでてきません。",
+          "stellen": [[2, "作り方を聞いて"]]
+        },
+        {
+          "de": "Lan machte Frühlingsrollen.",
+          "ja": "ランさんは春まきです。",
+          "stellen": [[1, "ランさんは春まきを"]]
+        },
+        {
+          "de": "Das Internet kommt nicht vor.",
+          "ja": "電話で聞きました。",
+          "stellen": [[2, "電話で"]]
+        },
+        {
+          "de": "Umschreibt 母に作り方を聞いた.",
+          "ja": "母に聞きました。",
+          "stellen": [[2, "母に電話で作り方を聞いて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みんなの{反応|はんのう}はどうでしたか。",
+      "qDe": "Wie reagierten die anderen?",
+      "options": ["味がちがうと言って{残|のこ}した", "気に入って、もう一度食べた", "作り方をすぐ聞いて帰った", "何も言わなかった"],
+      "answer": 1,
+      "explain": "Satz 4: Alle nahmen nach.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Übrig blieb nichts davon.",
+          "ja": "{残|のこ}していません。",
+          "stellen": [[3, "味が少し母のとちがいました"]]
+        },
+        {
+          "de": "Umschreibt おかわり.",
+          "ja": "もう一ぱい食べました。",
+          "stellen": [[3, "おかわりしてくれました"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "帰っていません。",
+          "stellen": [[2, "作り方"]]
+        },
+        {
+          "de": "Sie reagierten deutlich.",
+          "ja": "おかわりしました。",
+          "stellen": [[3, "みんなは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はこの日、何を{感|かん}じましたか。",
+      "qDe": "Was wurde „ich“ bewusst?",
+      "options": ["どの国の人も、{育|そだ}った家の料理を大事に思っている", "{自分|じぶん}の国の料理が{一番|いちばん}おいしい", "料理を作るのはむずかしすぎる", "国がちがうと、話ができない"],
+      "answer": 0,
+      "explain": "Satz 6: Überall liebt man den Geschmack von zu Hause.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt 気持ちは同じ.",
+          "ja": "家の味を大切にするのは同じです。",
+          "stellen": [[5, "国がちがっても、家の味を大切にする気持ちは同じ"]]
+        },
+        {
+          "de": "Kein Wettbewerb.",
+          "ja": "くらべていません。",
+          "stellen": [[5, "同じだと思いました"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[2, "カレースープを作りました"]]
+        },
+        {
+          "de": "Sie redeten viel.",
+          "ja": "たくさん話しました。",
+          "stellen": [[4, "話をたくさんしました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「それぞれ」の意味はどれですか。",
+      "qDe": "Was heißt „それぞれ“?",
+      "options": ["{全部|ぜんぶ}同じ", "どれか一つ", "一人一人の", "あれとこれ"],
+      "answer": 2,
+      "explain": "それぞれ = jeweils eigene.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "同じではありません。",
+          "stellen": [[0, "それぞれ"]]
+        },
+        {
+          "de": "Das wäre „irgendeines“.",
+          "ja": "一つだけではありません。",
+          "stellen": [[0, "それぞれ"]]
+        },
+        {
+          "de": "Jede Person ihr eigenes.",
+          "ja": "めいめい、という意味です。",
+          "stellen": [[0, "それぞれの国"]]
+        },
+        {
+          "de": "Mit Zeigewörtern hat es nichts zu tun.",
+          "ja": "指す言い方ではありません。",
+          "stellen": [[0, "それぞれ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

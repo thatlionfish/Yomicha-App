@@ -1,0 +1,434 @@
+{
+  "id": "bib-4-tsubame-4",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Warum Schwalben bei Menschen nisten",
+  "title": [
+    {"t": "ツバメ", "g": "Schwalbe"},
+    {"t": "が"},
+    {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+    {"t": "の"},
+    {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+    {"t": "を"},
+    {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+    {"t": "理由", "r": "りゆう", "g": "Grund", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "南", "r": "みなみ", "g": "Süden", "j": 5},
+        {"t": "の"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "で"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "を"},
+        {"t": "過ごした", "r": "すごした", "ruby": [["過", "す"], ["ごした", ""]], "b": "過ごす", "g": "verbringen", "j": 3},
+        {"t": "ツバメ", "g": "Schwalbe"},
+        {"t": "が"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "へ"},
+        {"t": "戻って", "r": "もどって", "ruby": [["戻", "もど"], ["って", ""]], "b": "戻る", "g": "zurückkehren", "j": 4},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Frühling kehren die Schwalben, die den Winter im Süden verbracht haben, nach Japan zurück."
+    },
+    {
+      "tokens": [
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "を"},
+        {"t": "こえて", "b": "こえる", "g": "überqueren", "j": 3},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "から"},
+        {"t": "飛んで", "r": "とんで", "ruby": [["飛", "と"], ["んで", ""]], "b": "飛ぶ", "g": "fliegen", "j": 5, "gr": "g1"},
+        {"t": "くる", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "ので", "g": "weil", "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ツバメ", "g": "Schwalbe"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "の"},
+        {"t": "のき下", "r": "のきした", "ruby": [["のき", ""], ["下", "した"]], "g": "Dachtraufe"},
+        {"t": "や"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "通る", "r": "とおる", "ruby": [["通", "とお"], ["る", ""]], "g": "vorbeikommen", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に"},
+        {"t": "巣", "r": "す", "g": "Nest", "j": 3},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "bauen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "は"},
+        {"t": "落ち着かないように", "r": "おちつかないように", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["かないように", ""]], "b": "落ち着く", "g": "sich ruhig fühlen"},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "実", "r": "じつ", "g": "実は = in Wahrheit", "j": 1},
+        {"t": "は"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "や"},
+        {"t": "ひな", "g": "Küken", "j": 1},
+        {"t": "を"},
+        {"t": "ねらう", "g": "es abgesehen haben auf", "j": 2},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "や"},
+        {"t": "ヘビ", "g": "Schlange"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を"},
+        {"t": "恐れて", "r": "おそれて", "ruby": [["恐", "おそ"], ["れて", ""]], "b": "恐れる", "g": "fürchten", "j": 3},
+        {"t": "なかなか", "g": "(nicht so) leicht", "j": 4},
+        {"t": "近づかない", "r": "ちかづかない", "ruby": [["近", "ちか"], ["づかない", ""]], "b": "近づく", "g": "sich nähern"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Krähen und Schlangen, die es auf Eier und Küken abgesehen haben, fürchten den Menschen und kommen kaum heran."
+    },
+    {
+      "tokens": [
+        {"t": "つまり", "g": "das heißt", "j": 3},
+        {"t": "ツバメ", "g": "Schwalbe"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を"},
+        {"t": "利用", "r": "りよう", "g": "Nutzung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "を"},
+        {"t": "守っている", "r": "まもっている", "ruby": [["守", "まも"], ["っている", ""]], "b": "守る", "g": "schützen", "j": 3, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "考えられている", "r": "かんがえられている", "ruby": [["考", "かんが"], ["えられている", ""]], "b": "考える", "g": "annehmen", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Man nimmt also an, dass die Schwalbe den Menschen nutzt, um ihre Familie zu schützen."
+    },
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "ツバメ", "g": "Schwalbe"},
+        {"t": "が"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "良い", "r": "よい", "ruby": [["良", "よ"], ["い", ""]], "g": "gut", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と"},
+        {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g3"},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "In Japan heißt es seit alters, ein Haus, zu dem Schwalben kommen, habe Glück."
+    },
+    {
+      "tokens": [
+        {"t": "田", "r": "た", "g": "Reisfeld", "j": 3},
+        {"t": "や"},
+        {"t": "はたけ", "g": "Acker", "j": 3},
+        {"t": "の"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "を"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "fressen, essen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "米", "r": "こめ", "g": "Reis", "j": 4},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "bauen", "j": 5},
+        {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Mensch, Person"},
+        {"t": "が"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だろう", "b": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wohl weil die Reisbauern den Vogel schätzten, der die Insekten auf ihren Feldern frisst."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ふん", "g": "Kot", "j": 5},
+        {"t": "で"},
+        {"t": "よごれる", "g": "schmutzig werden", "j": 4},
+        {"t": "の"},
+        {"t": "を"},
+        {"t": "いやがって", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "、"},
+        {"t": "巣", "r": "す", "g": "Nest", "j": 3},
+        {"t": "を"},
+        {"t": "落として", "r": "おとして", "ruby": [["落", "お"], ["として", ""]], "b": "落とす", "g": "herunterschlagen"},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "例", "r": "れい", "g": "Fall, Beispiel", "j": 3},
+        {"t": "も"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "In letzter Zeit soll es auch Fälle geben, in denen man das Nest herunterstößt, weil man den Kot-Schmutz nicht will."
+    },
+    {
+      "tokens": [
+        {"t": "巣", "r": "す", "g": "Nest", "j": 3},
+        {"t": "の"},
+        {"t": "下", "r": "した", "g": "unter", "j": 5},
+        {"t": "に"},
+        {"t": "いた", "b": "いる", "g": "Brett", "j": 5},
+        {"t": "を"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "eins (Flaches)"},
+        {"t": "つける", "g": "anbringen", "j": 5},
+        {"t": "だけ"},
+        {"t": "で"},
+        {"t": "ふせげる", "g": "verhindern können"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Oft lässt sich das schon mit einem Brett unter dem Nest verhindern."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "工夫", "r": "くふう", "g": "Kniff", "j": 2},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "は"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で"},
+        {"t": "暮らせる", "r": "くらせる", "ruby": [["暮", "く"], ["らせる", ""]], "g": "leben können"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Mit kleinen Einfällen sollten Mensch und Vogel am selben Ort leben können."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のである",
+      "j": 3,
+      "de": "Satz + のである: nachdrückliche Erklärung (Schriftsprache).",
+      "ex": "{地球|ちきゅう}は{回|まわ}っているのである。",
+      "exDe": "Die Erde dreht sich eben."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と考えられている",
+      "j": 3,
+      "de": "Satz + と考えられている: man nimmt an, dass …",
+      "ex": "この{町|まち}は千{年|ねん}{前|まえ}にできたと{考|かんが}えられている。",
+      "exDe": "Man nimmt an, dass diese Stadt vor 1000 Jahren entstand."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てきた",
+      "j": 3,
+      "de": "て-Form + きた: etwas hat bis heute angedauert.",
+      "ex": "この{歌|うた}は{長|なが}く{歌|うた}われてきた。",
+      "exDe": "Dieses Lied wird seit langem gesungen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ツバメが人のよく通る場所に{巣|す}を作るのは、なぜだと考えられているか。",
+      "qDe": "Warum bauen Schwalben ihre Nester dort, wo viele Menschen vorbeikommen?",
+      "options": ["人が食べ物を{分|わ}けてくれるから", "人の家はあたたかくて、冬も住めるから", "{敵|てき}になる生き物が、人をこわがって寄ってこないから", "人がひなの世話をしてくれるから"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Feinde meiden Menschen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Füttern kommt nicht vor.",
+          "ja": "食べ物をもらうとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Im Winter sind sie im Süden.",
+          "ja": "冬は南の国にいます。",
+          "stellen": [[0, "南の国で冬を過ごした"]]
+        },
+        {
+          "de": "Umschreibt カラスやヘビは人を恐れて近づかない.",
+          "ja": "カラスなどが人をこわがるからです。",
+          "stellen": [[4, "人を恐れてなかなか近づかない"]]
+        },
+        {
+          "de": "Die Küken pflegen die Menschen nicht.",
+          "ja": "人は世話をしません。",
+          "stellen": [[5, "人を利用して家族を守っている"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "昔の日本で、ツバメが喜ばれたのは、なぜだと{筆者|ひっしゃ}は考えているか。",
+      "qDe": "Warum waren Schwalben früher beliebt, laut Text?",
+      "options": ["作物につく{虫|むし}をとってくれて、米作りの助けになったから", "きれいな声で朝を知らせてくれたから", "南の国のめずらしい物を運んできたから", "{巣|す}が高いねだんで売れたから"],
+      "answer": 0,
+      "explain": "Satz 8: Sie fraßen Schädlinge auf den Feldern.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Umschreibt 田やはたけの虫を食べてくれる.",
+          "ja": "田やはたけの{虫|むし}を食べてくれたからです。",
+          "stellen": [[7, "田やはたけの虫を食べてくれる鳥"]]
+        },
+        {
+          "de": "Über den Gesang steht nichts da.",
+          "ja": "声の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie bringen keine Waren.",
+          "ja": "物を運ぶとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nester werden nicht verkauft.",
+          "ja": "{巣|す}を売る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "最近、{巣|す}が落とされることがあるのは、なぜか。",
+      "qDe": "Warum werden heute manchmal Nester entfernt?",
+      "options": ["カラスが{巣|す}に集まって、うるさいから", "{巣|す}が重くなって、家がこわれるから", "ツバメが{虫|むし}を家の中に持ってくるから", "鳥の落とす物で、{周|まわ}りがきたなくなるのをきらう人がいるから"],
+      "answer": 3,
+      "explain": "Satz 9: wegen Verschmutzung.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Der Lärm ist nicht der Grund.",
+          "ja": "うるさいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schäden am Haus kommen nicht vor.",
+          "ja": "家がこわれる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nicht im Text.",
+          "ja": "{虫|むし}を持ってくるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt ふんでよごれるのをいやがって.",
+          "ja": "ふんでよごれるのがいやだからです。",
+          "stellen": [[8, "ふんでよごれるのをいやがって"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["ツバメの{巣|す}は、見つけたらすぐに取るべきだ", "少し手を加えれば、鳥と人がともに生きていける", "ツバメは人にとって危険な鳥になった", "米作りをやめると、ツバメは来なくなる"],
+      "answer": 1,
+      "explain": "Sätze 10 und 11: Mit kleinen Mitteln ist Zusammenleben möglich.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Der Text will die Nester erhalten.",
+          "ja": "いっしょに暮らせると言っています。",
+          "stellen": [[10, "同じ場所で暮らせるはずだ"]]
+        },
+        {
+          "de": "Umschreibt 小さな工夫で同じ場所で暮らせる.",
+          "ja": "小さな工夫でいっしょに暮らせます。",
+          "stellen": [[10, "小さな工夫で、人と鳥は同じ場所で暮らせる"]]
+        },
+        {
+          "de": "Gefahr kommt nicht vor.",
+          "ja": "危険だとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "米作りをやめる話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

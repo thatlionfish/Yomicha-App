@@ -1,0 +1,275 @@
+{
+  "id": "bib-1-pool-1",
+  "date": "2026-11-24",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 1,
+  "titleDe": "Aushang: Das Freibad öffnet",
+  "title": [
+    {"t": "プール", "g": "Schwimmbad, Freibad", "j": 5},
+    {"t": "の"},
+    {"t": "おしらせ", "g": "Mitteilung, Bekanntmachung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "、"},
+        {"t": "こんにちは", "g": "guten Tag", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "七月", "r": "しちがつ", "g": "Juli"},
+        {"t": "一日", "r": "ついたち", "g": "der Erste (Datum)", "j": 5},
+        {"t": "から", "g": "ab, von"},
+        {"t": "、"},
+        {"t": "プール", "g": "Schwimmbad, Freibad", "j": 5},
+        {"t": "が"},
+        {"t": "はじまります", "b": "はじまる", "g": "beginnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ab dem 1. Juli öffnet das Schwimmbad."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit; Öffnungszeit", "j": 5},
+        {"t": "は"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "ab, von"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Zeiten sind von neun Uhr vormittags bis fünf Uhr nachmittags."
+    },
+    {
+      "tokens": [
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "は"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "geschlossen, Ruhetag", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Mittwochs ist geschlossen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "は"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "と"},
+        {"t": "いっしょ", "g": "zusammen; いっしょに = zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Kinder kommen bitte in Begleitung eines Erwachsenen."
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "と"},
+        {"t": "ぼうし", "g": "Mütze, Hut", "j": 5},
+        {"t": "を"},
+        {"t": "わすれないで", "b": "わすれる", "g": "vergessen", "j": 5, "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit; Öffnungszeit", "j": 5},
+        {"t": "いる", "g": "sein, sich aufhalten", "j": 5},
+        {"t": "とき", "g": "wenn, als", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を"},
+        {"t": "のみましょう", "b": "のむ", "g": "trinken", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
+        {"t": "、"},
+        {"t": "たくさん", "g": "viele, zahlreich", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "ね", "g": "(Satzende, freundlich) nicht wahr"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てください",
+      "j": 5,
+      "de": "て-Form + ください: höfliche Bitte „bitte …“.",
+      "ex": "ここに{名前|なまえ}を{書|か}いてください。",
+      "exDe": "Bitte schreiben Sie hier Ihren Namen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないでください",
+      "j": 5,
+      "de": "ない-Form + でください: „bitte nicht …“.",
+      "ex": "ここで{写真|しゃしん}をとらないでください。",
+      "exDe": "Bitte hier nicht fotografieren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ましょう",
+      "j": 5,
+      "de": "Verbstamm + ましょう: „lasst uns …“, freundlicher Vorschlag.",
+      "ex": "いっしょに{行|い}きましょう。",
+      "exDe": "Lass uns zusammen gehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "プールはいつからはじまりますか。",
+      "qDe": "Ab wann ist das Schwimmbad offen?",
+      "options": ["{六月|ろくがつ}{一日|ついたち}", "{七月|しちがつ}{一日|ついたち}", "{七月|しちがつ}{七日|なのか}", "{八月|はちがつ}{一日|ついたち}"],
+      "answer": 1,
+      "explain": "Satz 2: 七月一日から – ab dem 1. Juli.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Falscher Monat: Es geht im Juli (七月) los, nicht im Juni.",
+          "ja": "六月ではありません。七月です。",
+          "stellen": [[1, "七月一日から"]]
+        },
+        {
+          "de": "七月一日から – ab dem 1. Juli.",
+          "ja": "プールは七月一日からはじまります。",
+          "stellen": [[1, "七月一日から"]]
+        },
+        {
+          "de": "Falscher Tag: Genannt ist der Erste (ついたち), nicht der Siebte (なのか).",
+          "ja": "七日ではありません。一日（ついたち）です。",
+          "stellen": [[1, "七月一日"]]
+        },
+        {
+          "de": "Im August hat das Bad schon längst geöffnet.",
+          "ja": "八月ではありません。七月からです。",
+          "stellen": [[1, "七月一日から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "プールが休みなのは{何曜|なんよう}日ですか。",
+      "qDe": "An welchem Wochentag ist das Bad geschlossen?",
+      "options": ["{月曜日|げつようび}", "{火曜日|かようび}", "{水曜日|すいようび}", "{日曜日|にちようび}"],
+      "answer": 2,
+      "explain": "Satz 4: 水曜日は休みです – mittwochs geschlossen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Montag wird im Aushang nicht genannt.",
+          "ja": "{月曜日|げつようび}は出てきません。",
+          "stellen": [[3, "水曜日は休みです"]]
+        },
+        {
+          "de": "Dienstag steht nirgends – geschlossen ist mittwochs.",
+          "ja": "休みは{火曜日|かようび}ではありません。",
+          "stellen": [[3, "水曜日は休みです"]]
+        },
+        {
+          "de": "水曜日は休みです – mittwochs geschlossen.",
+          "ja": "「{水曜日|すいようび}は休みです」と書いてあります。",
+          "stellen": [[3, "水曜日は休みです"]]
+        },
+        {
+          "de": "Sonntag wird nicht als Ruhetag genannt.",
+          "ja": "{日曜日|にちようび}が休みとは書いてありません。",
+          "stellen": [[3, "水曜日は休みです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "子どもは、だれとプールに来ますか。",
+      "qDe": "Mit wem kommen Kinder ins Bad?",
+      "options": ["一人で", "友だちと", "大人と", "先生と"],
+      "answer": 2,
+      "explain": "Satz 5: 子どもは大人といっしょに来てください – zusammen mit einem Erwachsenen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Allein sollen Kinder nicht kommen – verlangt wird ein Erwachsener.",
+          "ja": "子どもは一人で来てはいけません。",
+          "stellen": [[4, "大人といっしょに"]]
+        },
+        {
+          "de": "Freunde reichen nicht: 大人 sind Erwachsene.",
+          "ja": "友だちではなくて、大人と来ます。",
+          "stellen": [[4, "大人といっしょに"]]
+        },
+        {
+          "de": "子どもは大人といっしょに来てください – Kinder kommen mit einem Erwachsenen.",
+          "ja": "子どもは大人といっしょに来ます。",
+          "stellen": [[4, "大人といっしょに来てください"]]
+        },
+        {
+          "de": "Von Lehrkräften ist nicht die Rede.",
+          "ja": "先生は出てきません。",
+          "stellen": [[4, "大人"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「午前」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 午前?",
+      "options": ["ごぜん", "ごうぜん", "こぜん", "ごせん"],
+      "answer": 0,
+      "explain": "午前 liest man ごぜん (vormittags).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "午 = ご, 前 = ぜん: ごぜん (vormittags).",
+          "ja": "「午前」は「ごぜん」と読みます。",
+          "stellen": [[2, "午前"]]
+        },
+        {
+          "de": "午 wird kurz gesprochen: ご, nicht ごう.",
+          "ja": "「午」はみじかい「ご」です。",
+          "stellen": [[2, "午前"]]
+        },
+        {
+          "de": "Die erste Silbe ist stimmhaft: ご, nicht こ.",
+          "ja": "はじめは「こ」ではなくて「ご」です。",
+          "stellen": [[2, "午前"]]
+        },
+        {
+          "de": "前 liest man hier mit stimmhaftem ぜ: ぜん, nicht せん.",
+          "ja": "「前」は「せん」ではなくて「ぜん」です。",
+          "stellen": [[2, "午前"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

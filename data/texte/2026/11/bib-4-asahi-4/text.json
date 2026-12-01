@@ -1,0 +1,395 @@
+{
+  "id": "bib-4-asahi-4",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Morgenlicht tanken",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "浴びる", "r": "あびる", "ruby": [["浴", "あ"], ["びる", ""]], "g": "(Licht) abbekommen, baden in", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "流れ", "r": "ながれ", "ruby": [["流", "なが"], ["れ", ""]], "g": "Ablauf", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "実", "r": "じつ", "g": "実は = in Wahrheit", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二十四時間", "r": "にじゅうよじかん", "g": "24 Stunden"},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いわれている", "b": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Diese innere Uhr geht in Wirklichkeit angeblich etwas länger als vierundzwanzig Stunden."
+    },
+    {
+      "tokens": [
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "何", "r": "なに", "g": "was", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "ねる", "g": "schlafen gehen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "だんだん", "g": "nach und nach", "j": 5},
+        {"t": "おそく", "b": "おそい", "g": "spät", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Tut man nichts, verschieben sich Schlafens- und Aufstehzeit immer weiter nach hinten."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "ずれ", "g": "Verschiebung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Diese Verschiebung korrigiert das Morgenlicht."
+    },
+    {
+      "tokens": [
+        {"t": "起きて", "r": "おきて", "ruby": [["起", "お"], ["きて", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "太陽", "r": "たいよう", "g": "Sonne", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "浴びる", "r": "あびる", "ruby": [["浴", "あ"], ["びる", ""]], "g": "(Licht) abbekommen, baden in", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "始まり", "r": "はじまり", "ruby": [["始", "はじ"], ["まり", ""]], "g": "Beginn", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "ねむく", "b": "ねむい", "g": "müde, schläfrig", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "特別な", "r": "とくべつな", "ruby": [["特別", "とくべつ"], ["な", ""]], "b": "特別", "g": "besonders", "j": 4},
+        {"t": "道具", "r": "どうぐ", "g": "Gerät, Hilfsmittel", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Besondere Hilfsmittel sind nicht nötig."
+    },
+    {
+      "tokens": [
+        {"t": "カーテン", "g": "Vorhang", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "一", "r": "ひと", "g": "eins", "j": 2},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "分", "r": "ぶん", "g": "Anteil, Menge", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "歩い", "r": "あるい", "ruby": [["歩", "ある"], ["い", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es genügt, die Vorhänge zu öffnen und am Fenster zu essen oder eine Station zu Fuß zu gehen."
+    },
+    {
+      "tokens": [
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対に = umgekehrt", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "おそく", "b": "おそい", "g": "spät", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "昼", "r": "ひる", "g": "Tag, Mittag", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思いこんで", "r": "おもいこんで", "ruby": [["思", "おも"], ["いこんで", ""]], "b": "思いこむ", "g": "fest glauben"},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Schaut man dagegen bis spät in die Nacht in das starke Licht des Smartphones, glaubt der Körper, es sei Tag."
+    },
+    {
+      "tokens": [
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "ねむれない", "b": "ねむれる", "g": "schlafen können"},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Gebrauch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見直して", "r": "みなおして", "ruby": [["見直", "みなお"], ["して", ""]], "b": "見直す", "g": "überdenken", "j": 2, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g3"},
+        {"t": "だろう", "b": "だ", "g": "wohl", "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wer das Gefühl hat, schlecht zu schlafen, sollte vielleicht überdenken, wie er morgens und abends mit Licht umgeht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜といわれている",
+      "j": 3,
+      "de": "といわれている: man sagt, dass …",
+      "ex": "この{寺|てら}は{日本|にほん}で{一番|いちばん}{古|ふる}いといわれている。",
+      "exDe": "Dieser Tempel gilt als der älteste Japans."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なければ",
+      "j": 4,
+      "de": "なければ: wenn man nicht …",
+      "ex": "{急|いそ}がなければ、{間|ま}に{合|あ}わない。",
+      "exDe": "Wenn wir uns nicht beeilen, schaffen wir es nicht."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てはどうだろうか",
+      "j": 3,
+      "de": "てはどうだろうか: wie wäre es, wenn …?",
+      "ex": "{一度|いちど}{相談|そうだん}してはどうだろうか。",
+      "exDe": "Wie wäre es, sich einmal zu beraten?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "そのまま何もしなければとあるが、どうなるのか。",
+      "qDe": "Was passiert, wenn man nichts tut?",
+      "options": ["一日が二十四時間よりみじかく感じられる", "朝の光が体に合わなくなる", "夜、早い時間にねむくなりすぎる", "{就寝|しゅうしん}と{起床|きしょう}の時刻が、少しずつ後ろへずれる"],
+      "answer": 3,
+      "explain": "Satz 3: Die Schlafenszeiten verschieben sich nach hinten.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Die innere Uhr ist länger, nicht kürzer.",
+          "ja": "体の時計は少し長いです。",
+          "stellen": [[1, "少し長い"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es wird später, nicht früher.",
+          "ja": "早くではなく、おそくなります。",
+          "stellen": [[2, "おそくなって"]]
+        },
+        {
+          "de": "Umschreibt ねる時間と起きる時間がだんだんおそくなる.",
+          "ja": "ねる時間がおそくなります。",
+          "stellen": [[2, "だんだんおそくなってしまう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "朝の光を{浴|あ}びる方法として、本文で{挙|あ}げられているのはどれか。",
+      "qDe": "Welche Art, Morgenlicht zu tanken, wird genannt?",
+      "options": ["{専用|せんよう}の{機械|きかい}を買って使う", "昼まで外で長く運動する", "窓のそばで朝食をとる", "起きたらすぐスマホの画面を見る"],
+      "answer": 2,
+      "explain": "Satz 8: am Fenster essen oder eine Station zu Fuß gehen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Es braucht gerade keine Geräte.",
+          "ja": "道具はいりません。",
+          "stellen": [[6, "特別な道具は必要ない"]]
+        },
+        {
+          "de": "Von langem Sport ist nicht die Rede.",
+          "ja": "長い運動とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 窓の近くで食事をする.",
+          "ja": "窓の近くで食べます。",
+          "stellen": [[7, "窓の近くで食事をしたり"]]
+        },
+        {
+          "de": "Das Smartphone wird nur als Störung am Abend genannt.",
+          "ja": "スマホは夜のよくない例です。",
+          "stellen": [[8, "スマホの強い光"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "夜おそくにスマホを見るのがよくないのは、なぜか。",
+      "qDe": "Warum ist spätes Smartphone-Schauen schlecht?",
+      "options": ["目がつかれて、朝の光が見えなくなるから", "体がまだ昼間だとかんちがいするから", "食事の時間を忘れてしまうから", "部屋が{暑|あつ}くなって、ねにくいから"],
+      "answer": 1,
+      "explain": "Satz 9: Der Körper hält es für Tag.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Von müden Augen ist nicht die Rede.",
+          "ja": "目の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 体は昼だと思いこんでしまう.",
+          "ja": "体が昼だと思うからです。",
+          "stellen": [[8, "体は昼だと思いこんでしまう"]]
+        },
+        {
+          "de": "Mahlzeiten haben damit nichts zu tun.",
+          "ja": "食事は関係ありません。",
+          "stellen": []
+        },
+        {
+          "de": "Hitze kommt nicht vor.",
+          "ja": "{暑|あつ}さの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめていることは何か。",
+      "qDe": "Was empfiehlt die Person?",
+      "options": ["眠りになやむ人は、光との付き合い方を考え直すこと", "ねむれない人は、すぐに高い道具を買うこと", "体の時計に合わせて、毎日おそくねること", "昼の間は、なるべく光をさけること"],
+      "answer": 0,
+      "explain": "Satz 10: den Umgang mit Licht morgens und abends prüfen.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Umschreibt 朝と夜の光の使い方を見直す.",
+          "ja": "光の使い方を考えることです。",
+          "stellen": [[9, "光の使い方を見直して"]]
+        },
+        {
+          "de": "Der Text sagt, Geräte seien unnötig.",
+          "ja": "道具は必要ありません。",
+          "stellen": [[6, "必要ない"]]
+        },
+        {
+          "de": "Die Verschiebung soll gerade korrigiert werden.",
+          "ja": "ずれは直したほうがいいです。",
+          "stellen": [[3, "ずれを直して"]]
+        },
+        {
+          "de": "Licht wird nicht gemieden.",
+          "ja": "光をさけるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

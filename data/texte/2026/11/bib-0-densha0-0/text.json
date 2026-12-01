@@ -1,0 +1,128 @@
+{
+  "id": "bib-0-densha0-0",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "In der Bahn",
+  "title": [
+    {"t": "でんしゃ", "g": "Zug", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "なか", "g": "innen, in", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "こんでいます", "b": "こむ", "g": "voll sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Der Zug am Morgen ist voll."
+    },
+    {
+      "tokens": [
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ちかく", "b": "ちかい", "g": "Nähe; 〜のちかく = in der Nähe von …", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "たっています", "b": "たつ", "g": "stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "うみ", "g": "Meer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "みえます", "b": "みえる", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Durch das Fenster sieht man das Meer."
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "みなと", "g": "Minato (Name)", "j": 4},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "まどからなにがみえますか。",
+      "qDe": "Was sieht man aus dem Fenster?",
+      "options": ["やま", "かわ", "まち", "うみ"],
+      "answer": 3,
+      "explain": "Satz 3: das Meer.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Berge werden nicht genannt.",
+          "ja": "やまではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Fluss wird nicht genannt.",
+          "ja": "かわではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Stadt wird nicht genannt.",
+          "ja": "まちではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Man sieht das Meer.",
+          "ja": "うみがみえます。",
+          "stellen": [[2, "うみ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あさのでんしゃはどうですか。",
+      "qDe": "Wie ist die Bahn morgens?",
+      "options": ["すいている", "こんでいる", "とまっている", "くらい"],
+      "answer": 1,
+      "explain": "Satz 1: voll.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Leer ist sie nicht.",
+          "ja": "すいていません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Sie ist voll.",
+          "ja": "こんでいます。",
+          "stellen": [[0, "こんでいます"]]
+        },
+        {
+          "de": "Stehen bleibt sie nicht.",
+          "ja": "とまっていません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Dunkelheit ist keine Rede.",
+          "ja": "くらいとはかいてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

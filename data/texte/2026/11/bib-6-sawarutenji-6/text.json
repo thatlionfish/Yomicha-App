@@ -1,0 +1,426 @@
+{
+  "id": "bib-6-sawarutenji-6",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Ausstellungen zum Anfassen",
+  "title": [
+    {"t": "さわれる", "g": "anfassbar"},
+    {"t": "展示", "r": "てんじ", "g": "Ausstellung", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ミュージアム", "g": "Museum"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "展示品", "r": "てんじひん", "g": "Ausstellungsstück"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "触れて", "r": "ふれて", "ruby": [["触", "ふ"], ["れて", ""]], "b": "触れる", "g": "berühren", "j": 3, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "gr": "g1", "bg": "werden"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長年", "r": "ながねん", "g": "lange Jahre"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "常識", "r": "じょうしき", "g": "Selbstverständlichkeit", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Museum galt lange als selbstverständlich, dass man Ausstellungsstücke nicht berühren darf."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時代", "r": "じだい", "g": "Zeit(alter)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "当然", "r": "とうぜん", "g": "selbstverständlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "g": "Regel", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言える", "r": "いえる", "ruby": [["言", "い"], ["える", ""]], "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Um wertvolle Zeugnisse für spätere Zeiten zu bewahren, ist das eine natürliche Regel."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "近年", "r": "きんねん", "g": "in den letzten Jahren"},
+        {"t": "、"},
+        {"t": "本物", "r": "ほんもの", "g": "Original", "j": 3},
+        {"t": "そっくり", "g": "täuschend ähnlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "レプリカ", "g": "Nachbildung"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "、"},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "触れられる", "r": "ふれられる", "ruby": [["触", "ふ"], ["れられる", ""]], "b": "触れる", "g": "berühren", "j": 3},
+        {"t": "コーナー", "g": "Ecke, Bereich", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "設ける", "r": "もうける", "ruby": [["設", "もう"], ["ける", ""]], "g": "einrichten", "j": 1},
+        {"t": "館", "r": "やかた", "g": "Haus (Museum)", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In letzter Zeit richten jedoch immer mehr Häuser Ecken ein, in denen man etwa täuschend echte Nachbildungen frei anfassen kann."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もともと", "g": "ursprünglich", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不自由", "r": "ふじゆう", "g": "eingeschränkt", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "始められた", "r": "はじめられた", "ruby": [["始", "はじ"], ["められた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "取り組み", "r": "とりくみ", "ruby": [["取", "と"], ["り", ""], ["組", "く"], ["み", ""]], "g": "Initiative"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "好評", "r": "こうひょう", "g": "beliebt", "j": 1},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ursprünglich wurde das für Menschen mit Sehbehinderung begonnen, kommt aber auch bei Kindern und Erwachsenen gut an."
+    },
+    {
+      "tokens": [
+        {"t": "土器", "r": "どき", "g": "Tongefäß"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "重さ", "r": "おもさ", "ruby": [["重", "おも"], ["さ", ""]], "g": "Schwere"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "表面", "r": "ひょうめん", "g": "Oberfläche", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ざらつき", "g": "Rauheit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ガラス", "g": "Glas", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "向こう", "r": "むこう", "ruby": [["向", "む"], ["こう", ""]], "g": "jenseits", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das Gewicht eines Tongefäßes und die Rauheit seiner Oberfläche erfährt man nicht, wenn man nur durch Glas schaut."
+    },
+    {
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使っていた", "r": "つかっていた", "ruby": [["使", "つか"], ["っていた", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "身近に", "r": "みじかに", "ruby": [["身近", "みじか"], ["に", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+        {"t": "感じられるように", "r": "かんじられるように", "ruby": [["感", "かん"], ["じられるように", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Durch Befühlen rückt das Leben derer, die es benutzten, plötzlich nahe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "学芸員", "r": "がくげいいん", "g": "Museumsfachkraft"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "展示", "r": "てんじ", "g": "Ausstellung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "立ち止まる", "r": "たちどまる", "ruby": [["立", "た"], ["ち", ""], ["止", "ど"], ["まる", ""]], "g": "innehalten", "j": 2},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "明らかに", "r": "あきらかに", "ruby": [["明", "あき"], ["らかに", ""]], "b": "明らか", "g": "klar", "j": 3},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "話している", "r": "はなしている", "ruby": [["話", "はな"], ["している", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Kuratorin oder ein Kurator berichtet, die Verweildauer vor den Stücken sei deutlich länger geworden."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "レプリカ", "g": "Nachbildung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかり", "b": "かかる", "g": "zuständige Person", "j": 5},
+        {"t": "、"},
+        {"t": "こわれた", "b": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "reparieren", "j": 4},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Natürlich kosten Nachbildungen Geld, und auch die Reparatur beschädigter Teile gehört dazu."
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4, "gr": "g2"},
+        {"t": "へ", "g": "an", "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4, "gr": "g2"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Gleichwohl hat es große Bedeutung, dass ein Ort, an dem man Wissen nur mit den Augen aufnahm, zu einem Ort wird, an dem man mit dem Körper denkt."
+    },
+    {
+      "tokens": [
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "寄って", "r": "よって", "ruby": [["寄", "よ"], ["って", ""]], "b": "寄る", "g": "sich neigen zu", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "楽しみ方", "r": "たのしみかた", "ruby": [["楽", "たの"], ["しみ", ""], ["方", "かた"]], "g": "Art zu genießen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "問い直す", "r": "といなおす", "ruby": [["問", "と"], ["い", ""], ["直", "なお"], ["す", ""]], "g": "neu hinterfragen"},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来ている", "r": "きている", "ruby": [["来", "き"], ["ている", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist nicht die Zeit gekommen, eine aufs Sehen verengte Art des Genießens zu hinterfragen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てはならない",
+      "j": 3,
+      "de": "„man darf nicht“.",
+      "ex": "{秘密|ひみつ}を{話|はな}してはならない。",
+      "exDe": "Man darf das Geheimnis nicht verraten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜へと",
+      "j": 2,
+      "de": "„hin zu“ (Wandel).",
+      "ex": "{村|むら}は{町|まち}へと{変|か}わった。",
+      "exDe": "Das Dorf wandelte sich zur Stadt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{展示品|てんじひん}に触れないという決まりがあったのは、何のためか。",
+      "qDe": "Wozu das Berührverbot?",
+      "options": ["見学者が、けがをしないようにするため。", "{展示|てんじ}を見る時間を、短くしてもらうため。", "レプリカと本物を、区別できないようにするため。", "大事な品を、将来まで{保存|ほぞん}するため。"],
+      "answer": 3,
+      "explain": "Satz 2: um wertvolle Stücke zu bewahren.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Verletzungen werden nicht erwähnt.",
+          "ja": "けがの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Verweildauer ist nicht der Grund.",
+          "ja": "時間の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Verwechslung ist nicht gemeint.",
+          "ja": "区別の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Bewahren für spätere Zeiten.",
+          "ja": "{貴重|きちょう}な資料を残すためです。",
+          "stellen": [[1, "後の時代に残すため"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "触れられる{展示|てんじ}で{分|わ}かることとして、{挙|あ}げられているのはどれか。",
+      "qDe": "Was erfährt man durch Anfassen?",
+      "options": ["{器|うつわ}がどれほど重く、表面がどんな手ざわりかということ。", "{土器|かわらけ}が、いつ、だれによって作られたかということ。", "本物の資料が、どこに{保管|ほかん}されているかということ。", "レプリカを作るのに、いくらかかったかということ。"],
+      "answer": 0,
+      "explain": "Satz 5: Gewicht und Rauheit.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das umschreibt Gewicht und raue Oberfläche.",
+          "ja": "重さや表面の感じが{分|わ}かります。",
+          "stellen": [[4, "重さや表面のざらつき"]]
+        },
+        {
+          "de": "Datierung erfährt man so nicht.",
+          "ja": "いつ作られたかは{分|わ}かりません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Lagerort ist kein Thema.",
+          "ja": "{保管|ほかん}の場所の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Kosten fühlt man nicht.",
+          "ja": "費用は手では{分|わ}かりません。",
+          "stellen": [[7, "費用がかかり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "学芸員の話から{分|わ}かる変化は何か。",
+      "qDe": "Welche Veränderung berichtet die Museumsfachkraft?",
+      "options": ["{展示品|てんじひん}がこわされることが、急に多くなった。", "目の不自由な人が、来なくなった。", "来館者が{展示|てんじ}にとどまる時間が、のびた。", "{模型|もけい}を作る費用が、ほとんどかからなくなった。"],
+      "answer": 2,
+      "explain": "Satz 7: Man verweilt deutlich länger.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Von mehr Beschädigungen berichtet die Fachkraft nicht.",
+          "ja": "こわれる話はこの発言にはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "来なくなったとは書いてありません。",
+          "stellen": [[3, "目の不自由な人のために"]]
+        },
+        {
+          "de": "Das umschreibt die längere Verweildauer.",
+          "ja": "立ち止まる時間が長くなりました。",
+          "stellen": [[6, "立ち止まる時間が明らかに長くなった"]]
+        },
+        {
+          "de": "Modelle bleiben teuer.",
+          "ja": "費用はかかります。",
+          "stellen": [[7, "費用がかかり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["費用と手間がかかるので、この試みは続けるべきではない。", "目で見る以外の学び方を取り入れる{価値|かち}は大きい。", "本物の資料も、すべて自由に触れられるようにすべきだ。", "{博物館|はくぶつかん}は、知識を伝える場所であることをやめるべきだ。"],
+      "answer": 1,
+      "explain": "Sätze 9 und 10: Körperliches Erleben ist bedeutsam; das reine Schauen hinterfragen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Trotz Aufwand wird der Versuch begrüßt.",
+          "ja": "それでも意味があると言っています。",
+          "stellen": [[8, "意味は大きい"]]
+        },
+        {
+          "de": "Das umschreibt: Lernen mit dem Körper lohnt sich.",
+          "ja": "体で考える場所になることは大切です。",
+          "stellen": [[8, "体で考える場所へと変わる"]]
+        },
+        {
+          "de": "Es geht um Nachbildungen, nicht um Originale.",
+          "ja": "{模型|もけい}を使っています。",
+          "stellen": [[2, "レプリカなどを使い"]]
+        },
+        {
+          "de": "Wissensvermittlung wird nicht abgelehnt.",
+          "ja": "知識をやめるとは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,141 @@
+{
+ "titel": "My father's lunch box",
+ "woerter": {
+  "Vater": "father",
+  "Lunchbox": "lunch box",
+  "Oberschüler": "high school student",
+  "Zeit": "time",
+  "Mutter": "mother",
+  "Krankheit": "illness",
+  "ein Monat": "one month",
+  "Krankenhausaufenthalt": "hospital stay",
+  "tat, machte": "did",
+  "jener, dieser": "that",
+  "Essen, Gericht": "cooking, dish",
+  "so etwas wie": "such a thing as",
+  "Sache; das, was …": "thing; the act of …",
+  "nicht; es gibt nicht": "not; there is not",
+  "jeden Morgen": "every morning",
+  "machen, kochen": "to make",
+  "(für mich) tun": "to do (for me)",
+  "erste": "first",
+  "Tag": "day",
+  "Reis": "rice",
+  "oben; より上 = darüber": "above",
+  "braten": "to fry",
+  "Ei": "egg",
+  "obenauf liegen": "to be on top",
+  "Freund, Freundin": "friend",
+  "sehen": "to see",
+  "peinlich": "embarrassed",
+  "ich": "I",
+  "Deckel": "lid",
+  "aufstellen": "to stand up",
+  "Mensch, Person": "person",
+  "zu sehen sein": "to be seen",
+  "essen": "to eat",
+  "Nacht": "night",
+  "Tisch": "table",
+  "Buch": "book",
+  "aufschlagen": "to open",
+  "etwas": "something",
+  "Heft": "notebook",
+  "schreiben": "to write",
+  "zweite Woche": "second week",
+  "werden": "to become",
+  "Gemüse": "vegetables",
+  "mehr werden": "to increase",
+  "Farbe": "colour",
+  "hübsch": "pretty",
+  "Entlassung": "discharge",
+  "tun, machen": "to do",
+  "Vortag": "the day before",
+  "öffnen": "to open",
+  "klein": "small",
+  "Zettel": "paper",
+  "morgen": "tomorrow",
+  "Mama": "mum",
+  "Geschmack": "taste",
+  "es gibt, sein": "there is, to be",
+  "froh": "glad",
+  "müsste eigentlich": "should be",
+  "um zu; obwohl": "for doing; although",
+  "warum": "why",
+  "ein wenig": "a little",
+  "wehmütig": "sad",
+  "Erwachsene": "adult",
+  "jetzt": "now",
+  "jener (damals)": "that",
+  "unbeholfen aussehend": "clumsy-looking",
+  "unvergesslich": "unforgettable",
+  "denken": "to think",
+  "Schritt für Schritt, geduldig": "steadily, patiently",
+  "(Partikel: auf diese Weise)": "(particle: in this way)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the father make the lunch boxes?",
+   "erklaerung": "Sentence 1: the mother was in hospital.",
+   "gruende": [
+    "The father had never cooked.",
+    "It restates being ill and in hospital.",
+    "No canteen appears.",
+    "No request is mentioned."
+   ]
+  },
+  {
+   "frage": "Why did the writer hide the food with the lid?",
+   "erklaerung": "Sentences 3 and 4: the plain food was embarrassing.",
+   "gruende": [
+    "Sharing is not the issue.",
+    "Temperature plays no part.",
+    "Not mentioned.",
+    "Only rice and egg, which was embarrassing."
+   ]
+  },
+  {
+   "frage": "What does the father's behaviour show?",
+   "erklaerung": "Sentences 5 and 6: he studied and improved.",
+   "gruende": [
+    "Cookbook and notes, then better boxes.",
+    "More vegetables were added.",
+    "Nothing was bought.",
+    "The mother was in hospital."
+   ]
+  },
+  {
+   "frage": "How does the writer feel about them now?",
+   "erklaerung": "Sentence 9: clumsy but unforgettable.",
+   "gruende": [
+    "Quite the opposite.",
+    "No such comparison is made.",
+    "It restates clumsy yet unforgettable.",
+    "It is not forgotten."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + ことのない: who has never …",
+   "beispiel": "A child who has never seen the sea."
+  },
+  "g2": {
+   "bedeutung": "Clause + はずなのに: should be …, and yet …",
+   "beispiel": "I should be happy to have won, yet I'm not."
+  },
+  "g3": {
+   "bedeutung": "Noun + こそ: precisely …",
+   "beispiel": "Now is precisely the time to start."
+  }
+ },
+ "saetze": {
+  "0": "When I was in high school, my mother was hospitalized for a month with an illness.",
+  "1": "During that time, my father, who had never cooked, made me a boxed lunch every morning.",
+  "2": "On the first day, there was just a fried egg on top of rice.",
+  "3": "Embarrassed to let my friends see it, I propped up the lid and ate so no one could look.",
+  "4": "That night, my father sat at the table with a cookbook open, diligently writing something in a notebook.",
+  "5": "By the second week there were more vegetables, and it became colorful.",
+  "6": "The day before my mother came home, I opened the lid and found a small note: \"From tomorrow it's your mom's cooking again.\"",
+  "8": "Now that I'm grown, I think those clumsy lunches were the taste I'll never forget."
+ }
+}

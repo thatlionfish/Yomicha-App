@@ -1,0 +1,114 @@
+{
+ "titel": "Pengumuman perbaikan lift",
+ "woerter": {
+  "Aufzug": "lift",
+  "Bauarbeiten": "pekerjaan",
+  "(Zugehörigkeit)": "(dari)",
+  "Mitteilung": "pemberitahuan",
+  "Sie alle": "Bapak/Ibu",
+  "an": "untuk",
+  "ist": "adalah",
+  "nächsten Monat": "bulan depan",
+  "der 5.": "tanggal 5",
+  "und": "dan",
+  "der 6.": "tanggal 6",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Objekt)": "(objek)",
+  "tun, machen": "melakukan",
+  "Zeit": "waktu",
+  "(Thema)": "(topik)",
+  "Vormittag": "pagi",
+  "neun Uhr": "jam sembilan",
+  "aus": "dari",
+  "Nachmittag": "sore",
+  "fünf Uhr": "pukul lima",
+  "bis": "sampai",
+  "jener, dieser": "itu",
+  "Zeitraum, Zwischenraum": "selama",
+  "benutzbar sein": "bisa dipakai",
+  "weil": "karena",
+  "Treppe": "tangga",
+  "benutzen": "memakai",
+  "bitte": "tolong",
+  "schwer": "berat",
+  "Paket": "paket",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "Person (höflich)": "orang (sopan)",
+  "der Tag davor": "hari sebelumnya",
+  "tragen, transportieren": "mengangkut",
+  "hinlegen, stellen": "meletakkan",
+  "Fuß": "kaki",
+  "schlecht": "buruk",
+  "Erdgeschoss": "lantai satu",
+  "Zimmer": "ruangan",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "ruhen": "beristirahat",
+  "Sache; das, was …": "hal",
+  "können": "bisa",
+  "Unannehmlichkeit": "ketidaknyamanan",
+  "bereiten (höflich)": "menimbulkan",
+  "(Grußformel) mit freundlicher Bitte": "(salam penutup)",
+  "Bitte": "permohonan",
+  "Wohnhaus (Eigentumswohnungen)": "apartemen",
+  "Vermieter": "pemilik gedung",
+  "als (Vergleich)": "daripada"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan perbaikannya?",
+   "erklaerung": "Kalimat 2: tanggal 5 dan 6 bulan depan.",
+   "gruende": [
+    "Dua hari bulan depan.",
+    "Sembilan adalah jam.",
+    "Benar: tanggal 5 dan 6 bulan depan.",
+    "Bukan tiap minggu."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan barang berat?",
+   "erklaerung": "Kalimat 5: dipindahkan sebelumnya.",
+   "gruende": [
+    "Benar: dipindahkan sebelumnya.",
+    "Tidak minta pekerja.",
+    "Saat itu lift mati.",
+    "Ruangan untuk istirahat."
+   ]
+  },
+  {
+   "frage": "Apa yang ditawarkan bagi yang sakit kaki?",
+   "erklaerung": "Kalimat 6: bisa beristirahat di lantai satu.",
+   "gruende": [
+    "Lift tidak bisa dipakai.",
+    "Tidak ada menginap.",
+    "Tidak ada uang kembali.",
+    "Benar: bisa beristirahat di lantai satu."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 工事?",
+   "erklaerung": "工事 dibaca こうじ.",
+   "gruende": [
+    "こうば ditulis 工場.",
+    "Benar: 工事 dibaca こうじ.",
+    "こうつう ditulis 交通.",
+    "ようじ ditulis 用事."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + おく: melakukan lebih dulu",
+   "beispiel": "Saya pesan hotel lebih dulu."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ことができる: bisa …",
+   "beispiel": "Di sini bisa beristirahat."
+  }
+ },
+ "saetze": {
+  "1": "Pada tanggal 5 dan 6 bulan depan akan ada perbaikan lift.",
+  "4": "Bagi yang punya barang berat, harap dipindahkan paling lambat sehari sebelumnya.",
+  "5": "Bagi yang sulit berjalan, bisa beristirahat di ruangan di lantai satu."
+ }
+}

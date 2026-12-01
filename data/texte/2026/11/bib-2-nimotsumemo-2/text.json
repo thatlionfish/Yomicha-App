@@ -1,0 +1,289 @@
+{
+  "id": "bib-2-nimotsumemo-2",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Zettel wegen eines Pakets",
+  "title": [
+    {"t": "にもつ", "g": "Paket", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "メモ", "g": "Notiz", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ゆきさん", "g": "Yuki (Name)"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "ごろ", "g": "etwa um", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "にもつ", "g": "Paket", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "とどく", "g": "ankommen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "なかみ", "g": "Inhalt", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Drin sind die bestellten Bücher und Tee, den meine Mutter geschickt hat."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "うけとって", "b": "うけとる", "g": "entgegennehmen", "j": 3, "gr": "g1"},
+        {"t": "もらえません", "b": "もらえる", "g": "bekommen können", "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich bin bis fünf Uhr in der Uni. Könntest du es für mich annehmen?"
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "はらって", "b": "はらう", "g": "bezahlen", "j": 4, "gr": "g2"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "うけとったら", "b": "うけとる", "g": "entgegennehmen", "j": 3},
+        {"t": "、"},
+        {"t": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn du es angenommen hast, stell es bitte auf den Küchentisch."
+    },
+    {
+      "tokens": [
+        {"t": "おれい", "g": "Dank, Dankeschön", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Heimkehr", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "きます", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ナオ", "g": "Nao (Name)"},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらえませんか",
+      "j": 4,
+      "de": "Verb (て-Form) + もらえませんか: höfliche Bitte.",
+      "ex": "{手|て}つだってもらえませんか。",
+      "exDe": "Könnten Sie mir bitte helfen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てある",
+      "j": 4,
+      "de": "Verb (て-Form) + ある: Ergebnis einer Handlung liegt vor.",
+      "ex": "ドアに{名前|なまえ}が{書|か}いてあります。",
+      "exDe": "An der Tür steht ein Name."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ナオさんがお{願|ねが}いしていることは何ですか。",
+      "qDe": "Worum bittet Nao?",
+      "options": ["いない間ににもつをもらってほしい。", "大学までにもつを持ってきてほしい。", "にもつのお金をはらってほしい。", "ケーキを買ってきてほしい。"],
+      "answer": 0,
+      "explain": "Satz 4: das Paket stellvertretend annehmen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: das Paket stellvertretend annehmen.",
+          "ja": "代わりにうけとってほしいです。",
+          "stellen": [[3, "代わりにうけとってもらえませんか"]]
+        },
+        {
+          "de": "Zur Uni soll nichts gebracht werden.",
+          "ja": "大学へは持って行きません。",
+          "stellen": []
+        },
+        {
+          "de": "Bezahlt ist schon.",
+          "ja": "もうはらってあります。",
+          "stellen": []
+        },
+        {
+          "de": "Den Kuchen kauft Nao selbst.",
+          "ja": "ケーキはナオさんが買います。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "にもつのなかみは何ですか。",
+      "qDe": "Was ist im Paket?",
+      "options": ["ケーキとお茶", "服と本", "本とお茶", "母の手紙だけ"],
+      "answer": 2,
+      "explain": "Satz 3: bestellte Bücher und Tee von der Mutter.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Kuchen ist nicht im Paket.",
+          "ja": "ケーキは入っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Kleidung kommt nicht vor.",
+          "ja": "服はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: bestellte Bücher und Tee von der Mutter.",
+          "ja": "本とお茶です。",
+          "stellen": [[2, "注文した本と"]]
+        },
+        {
+          "de": "Ein Brief wird nicht erwähnt.",
+          "ja": "手紙は書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{受|う}け{取|と}ったにもつはどこに{置|お}きますか。",
+      "qDe": "Wohin soll das Paket?",
+      "options": ["ナオさんのベッドの上", "だいどころのテーブルの上", "げんかんの外", "大学のつくえの上"],
+      "answer": 1,
+      "explain": "Satz 6: auf den Küchentisch.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das Bett kommt nicht vor.",
+          "ja": "ベッドではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: auf den Küchentisch.",
+          "ja": "だいどころのテーブルです。",
+          "stellen": [[5, "だいどころのテーブルにおいて"]]
+        },
+        {
+          "de": "Draußen soll es nicht stehen.",
+          "ja": "外には{置|お}きません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Uni ist nicht der Ort.",
+          "ja": "大学ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「注文」の読み方はどれですか。",
+      "qDe": "Wie liest man 注文?",
+      "options": ["ちゅうい", "さくぶん", "しつもん", "ちゅうもん"],
+      "answer": 3,
+      "explain": "注文 liest man ちゅうもん.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "ちゅうい schreibt man 注意.",
+          "ja": "ちゅういは注意です。",
+          "stellen": []
+        },
+        {
+          "de": "さくぶん schreibt man 作文.",
+          "ja": "さくぶんは作文です。",
+          "stellen": []
+        },
+        {
+          "de": "しつもん schreibt man 質問.",
+          "ja": "しつもんは質問です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 注文 liest man ちゅうもん.",
+          "ja": "注文（ちゅうもん）です。",
+          "stellen": [[2, "注文"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

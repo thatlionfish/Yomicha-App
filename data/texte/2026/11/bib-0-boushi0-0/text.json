@@ -1,0 +1,126 @@
+{
+  "id": "bib-0-boushi0-0",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Ein neuer Hut",
+  "title": [
+    {"t": "あたらしい", "g": "neu", "j": 5},
+    {"t": "ぼうし", "g": "Mütze", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "デパート", "g": "Kaufhaus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ぼうし", "g": "Mütze", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いろ", "g": "Farbe", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あお", "g": "Blau", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Farbe ist Blau."
+    },
+    {
+      "tokens": [
+        {"t": "かるくて", "b": "かるい", "g": "leicht", "j": 5},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ピクニック", "g": "Picknick", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "かぶります", "b": "かぶる", "g": "aufsetzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Morgen setze ich ihn beim Picknick auf."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ぼうしはなにいろですか。",
+      "qDe": "Welche Farbe hat der Hut?",
+      "options": ["あお", "あか", "しろ", "くろ"],
+      "answer": 0,
+      "explain": "Satz 2: blau.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: Er ist blau.",
+          "ja": "あおです。",
+          "stellen": [[1, "あお"]]
+        },
+        {
+          "de": "Rot ist er nicht.",
+          "ja": "あかではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Weiß ist er nicht.",
+          "ja": "しろではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schwarz ist er nicht.",
+          "ja": "くろではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "いつかぶりますか。",
+      "qDe": "Wann wird er getragen?",
+      "options": ["きょうのよる", "らいねんのなつ", "あしたのピクニック", "きのうのあさ"],
+      "answer": 2,
+      "explain": "Satz 4: morgen beim Picknick.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Heute Abend steht nicht da.",
+          "ja": "きょうのよるではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nächsten Sommer steht nicht da.",
+          "ja": "らいねんではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Morgen beim Picknick.",
+          "ja": "あしたかぶります。",
+          "stellen": [[3, "あしたのピクニック"]]
+        },
+        {
+          "de": "Gestern ist schon vorbei.",
+          "ja": "きのうではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

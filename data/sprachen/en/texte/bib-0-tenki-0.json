@@ -1,0 +1,47 @@
+{
+ "titel": "The weather",
+ "woerter": {
+  "Wetter": "weather",
+  "heute": "today",
+  "Regen": "rain",
+  "draußen": "outside",
+  "ein bisschen": "a little",
+  "kalt": "cold",
+  "ich": "I",
+  "Regenschirm": "umbrella",
+  "halten, tragen": "to hold, to carry",
+  "gehen": "to go",
+  "morgen": "tomorrow",
+  "sonnig, schönes Wetter": "sunny",
+  "Freund, Freundin": "friend",
+  "mit": "with",
+  "Park": "park"
+ },
+ "fragen": [
+  {
+   "frage": "What is the weather like today?",
+   "erklaerung": "Sentence 1: きょうはあめです – it is raining.",
+   "gruende": [
+    "Wrong day: it will only be sunny (はれ) tomorrow.",
+    "きょうはあめです – it is raining today.",
+    "It is a bit cold, but nothing is said about snow.",
+    "Cloudy is not mentioned – it is raining."
+   ]
+  },
+  {
+   "frage": "Who is “I” going to the park with tomorrow?",
+   "erklaerung": "Sentence 5: ともだちとこうえんにいきます – with a friend.",
+   "gruende": [
+    "The family is not mentioned.",
+    "Not alone: ともだちと means “with a friend”.",
+    "ともだちとこうえんにいきます – with a friend.",
+    "No teacher appears in the text."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "It's rainy today.",
+  "3": "Tomorrow will be sunny.",
+  "4": "Tomorrow I'm going to the park with friends."
+ }
+}

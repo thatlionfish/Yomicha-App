@@ -1,0 +1,355 @@
+{
+  "id": "bib-4-yadomail-4",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 4,
+  "titleDe": "Mail vom Gasthaus: Buchung bestätigen",
+  "title": [
+    {"t": "ご予約", "r": "ごよやく", "ruby": [["ご", ""], ["予約", "よやく"]], "g": "Ihre Reservierung"},
+    {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "確認", "r": "かくにん", "g": "Prüfung", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "青木様", "r": "あおきさま", "g": "Herr/Frau Aoki"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当館", "r": "とうかん", "g": "unser Haus"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご予約", "r": "ごよやく", "ruby": [["ご", ""], ["予約", "よやく"]], "g": "Ihre Reservierung"},
+        {"t": "くださり", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "、"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ご予約", "r": "ごよやく", "ruby": [["ご", ""], ["予約", "よやく"]], "g": "Ihre Reservierung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "五月", "r": "ごがつ", "g": "Mai"},
+        {"t": "三日", "r": "みっか", "g": "der 3.", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "一泊", "r": "いっぱく", "g": "eine Übernachtung"},
+        {"t": "、"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "二名様", "r": "にめいさま", "g": "zwei Personen (höflich)"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お受け", "r": "おうけ", "ruby": [["お", ""], ["受", "う"], ["け", ""]], "g": "annehmen (bescheiden)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wir haben Ihre Reservierung für eine Nacht ab dem 3. Mai für zwei Erwachsene vorgemerkt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "と", "g": "und"},
+        {"t": "七時半", "r": "しちじはん", "g": "halb acht"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "お選び", "r": "おえらび", "ruby": [["お", ""], ["選", "えら"], ["び", ""]], "g": "auswählen", "gr": "g1"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Beim Abendessen können Sie zwischen zwei Zeiten wählen, sechs Uhr und halb acht."
+    },
+    {
+      "tokens": [
+        {"t": "お手数", "r": "おてすう", "ruby": [["お", ""], ["手数", "てすう"]], "g": "Ihre Mühe"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ご都合", "r": "ごつごう", "ruby": [["ご", ""], ["都合", "つごう"]], "g": "(ご都合のよい = Ihnen passend)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "二十五日", "r": "にじゅうごにち", "g": "der 25."},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返信", "r": "へんしん", "g": "Antwort"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte teilen Sie uns die gewünschte Zeit bis zum 25. April als Antwort auf diese E-Mail mit."
+    },
+    {
+      "tokens": [
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "七時半", "r": "しちじはん", "g": "halb acht"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご用意", "r": "ごようい", "ruby": [["ご", ""], ["用意", "ようい"]], "g": "Bereitstellung"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Erhalten wir keine Antwort, bereiten wir es für halb acht vor."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "連休", "r": "れんきゅう", "g": "mehrere freie Tage am Stück", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大変", "r": "たいへん", "g": "sehr", "j": 5},
+        {"t": "こみ合います", "r": "こみあいます", "ruby": [["こみ", ""], ["合", "あ"], ["います", ""]], "b": "こみ合う", "g": "sich drängen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Während der Feiertage ist die Straße vor dem Bahnhof übrigens sehr voll."
+    },
+    {
+      "tokens": [
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "いらっしゃる", "g": "kommen, gehen (ehrerbietig)", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "早め", "r": "はやめ", "ruby": [["早", "はや"], ["め", ""]], "g": "etwas früher"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご出発", "r": "ごしゅっぱつ", "ruby": [["ご", ""], ["出発", "しゅっぱつ"]], "g": "Abfahrt"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おすすめ", "g": "empfehlen (höflich)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn Sie mit dem Auto kommen, empfehlen wir eine frühe Abfahrt."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かからない", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Vom Bahnhof fährt auch ein kostenloser Bus; wenn Sie ihn nutzen möchten, nennen Sie uns bitte Ihre Ankunftszeit."
+    },
+    {
+      "tokens": [
+        {"t": "お会い", "r": "おあい", "ruby": [["お", ""], ["会", "あ"], ["い", ""]], "g": "Treffen (höflich)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "お〜いただけます",
+      "j": 3,
+      "de": "höflich: „Sie können …“.",
+      "ex": "{当日|とうじつ}でもお{申|もう}し{込|こ}みいただけます。",
+      "exDe": "Sie können sich auch am selben Tag anmelden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜際は",
+      "j": 2,
+      "de": "höflich für „wenn …, bei …“.",
+      "ex": "お{帰|かえ}りの{際|さい}は、{足元|あしもと}にご{注意|ちゅうい}ください。",
+      "exDe": "Achten Sie beim Gehen bitte auf Ihre Schritte."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "青木さんが返信で知らせるように頼まれているのは、何か。",
+      "qDe": "Was soll Herr/Frau Aoki zurückmelden?",
+      "options": ["部屋に、全部で何人が{泊|と}まるかということ。", "夜の食事を、何時に始めたいかということ。", "当日、駅まで車で来るかどうかということ。", "部屋を、全部で何日間使うかということ。"],
+      "answer": 1,
+      "explain": "Satz 4: die gewünschte Essenszeit.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Die Personenzahl steht schon fest.",
+          "ja": "人数は二人と決まっています。",
+          "stellen": [[1, "大人二名様"]]
+        },
+        {
+          "de": "Gefragt ist nach der gewünschten Zeit fürs Abendessen.",
+          "ja": "夕食の時間を知らせます。",
+          "stellen": [[3, "ご都合のよい時間"]]
+        },
+        {
+          "de": "Ob man mit dem Auto kommt, wird nicht erfragt.",
+          "ja": "車かどうかは聞かれていません。",
+          "stellen": [[6, "車でいらっしゃる場合"]]
+        },
+        {
+          "de": "Die Dauer ist bereits bestätigt.",
+          "ja": "{一泊|いちはく}だと決まっています。",
+          "stellen": [[1, "一泊"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "四月二十五日までに返事をしないと、どうなるか。",
+      "qDe": "Was passiert ohne Antwort bis 25. April?",
+      "options": ["おそいほうの時間に、食事が{準備|じゅんび}される。", "予約が、すべて取り消されることになる。", "早いほうの時間に、食事が出されることになる。", "夕食のつかない予約に、変えられてしまう。"],
+      "answer": 0,
+      "explain": "Satz 5: Dann wird um halb acht serviert.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Halb acht ist die spätere der beiden Zeiten.",
+          "ja": "七時半は、おそいほうの時間です。",
+          "stellen": [[4, "七時半にご用意"]]
+        },
+        {
+          "de": "Von Stornierung ist keine Rede.",
+          "ja": "予約がなくなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es wird die spätere, nicht die frühere Zeit.",
+          "ja": "六時ではなく七時半です。",
+          "stellen": [[4, "七時半"]]
+        },
+        {
+          "de": "Das Abendessen bleibt Teil der Buchung.",
+          "ja": "夕食は用意されます。",
+          "stellen": [[4, "ご用意いたします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "車で来る人に{勧|すす}められていることは、何か。",
+      "qDe": "Was wird Autofahrern geraten?",
+      "options": ["駅の近くに車を止めて、そこからバスに乗ること。", "宿に着く時間を、前もってメールで知らせること。", "道がこむので、時間に{余裕|よゆう}を持って家を出ること。", "連休が終わってからに、予定を変えること。"],
+      "answer": 2,
+      "explain": "Sätze 6 und 7: wegen Staus früh losfahren.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Ein Umsteigen auf den Bus wird Autofahrern nicht geraten.",
+          "ja": "車を止める話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Ankunftszeit sollen die Bus-Nutzer melden.",
+          "ja": "時間を知らせるのはバスの利用者です。",
+          "stellen": [[7, "ご利用の際は"]]
+        },
+        {
+          "de": "„Mit Zeitpuffer losfahren“ sagt dasselbe wie früh aufbrechen.",
+          "ja": "早く出発するようにすすめています。",
+          "stellen": [[6, "早めのご出発"]]
+        },
+        {
+          "de": "Eine Verschiebung wird nicht vorgeschlagen.",
+          "ja": "予定を変える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合っているものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["予約は、五月三日から{二泊|にはく}することになっている。", "夕食の時間は、一つだけに決められている。", "返事は、電話でしなければならないことになっている。", "駅から出るバスは、お金をはらわずに乗れる。"],
+      "answer": 3,
+      "explain": "Satz 8: Der Bus ist kostenlos.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Gebucht ist nur eine Nacht.",
+          "ja": "予約は{一泊|いちはく}です。",
+          "stellen": [[1, "一泊"]]
+        },
+        {
+          "de": "Es stehen zwei Zeiten zur Wahl.",
+          "ja": "時間は二つあります。",
+          "stellen": [[2, "二つの時間"]]
+        },
+        {
+          "de": "Geantwortet wird per Mail.",
+          "ja": "メールで返事をします。",
+          "stellen": [[3, "メールへの返信"]]
+        },
+        {
+          "de": "„Ohne zu bezahlen“ umschreibt „kostenlos“.",
+          "ja": "バスは{無料|むりょう}です。",
+          "stellen": [[7, "料金のかからないバス"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,345 @@
+{
+  "id": "bib-2-ryouri-2",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Im Kochkurs",
+  "title": [
+    {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+    {"t": "教室", "r": "きょうしつ", "g": "Kurs, Klassenraum", "j": 5},
+    {"t": "に"},
+    {"t": "通っています", "r": "かよっています", "ruby": [["通", "かよ"], ["っています", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzter Monat", "j": 5},
+        {"t": "から", "g": "seit"},
+        {"t": "、"},
+        {"t": "月", "r": "つき", "g": "Monat", "j": 4},
+        {"t": "に"},
+        {"t": "二回", "r": "にかい", "g": "zweimal"},
+        {"t": "、"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs, Klassenraum", "j": 5},
+        {"t": "に"},
+        {"t": "通っています", "r": "かよっています", "ruby": [["通", "かよ"], ["っています", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit letztem Monat besuche ich zweimal im Monat einen Kochkurs."
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "in der Nähe", "j": 5},
+        {"t": "で"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "を"},
+        {"t": "している", "b": "する", "g": "machen; (ein Lokal) führen", "j": 5},
+        {"t": "女", "r": "おんな", "g": "Frau", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Person", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Lehrerin ist eine Frau, die in der Nähe ein kleines Restaurant führt."
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "を"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "verwenden", "j": 5},
+        {"t": "イタリア", "g": "Italien"},
+        {"t": "の"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+        {"t": "を"},
+        {"t": "習いました", "r": "ならいました", "ruby": [["習", "なら"], ["いました", ""]], "b": "習う", "g": "lernen (bei jemandem)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "を"},
+        {"t": "切る", "r": "きる", "ruby": [["切", "き"], ["る", ""]], "g": "schneiden", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "下手", "r": "へた", "g": "ungeschickt", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang; はじめは = anfangs", "j": 5},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が"},
+        {"t": "かかりました", "b": "かかる", "g": "(Zeit) brauchen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich bin ungeschickt beim Fischschneiden, deshalb brauchte ich am Anfang sehr lange."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "の"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art, etwas zu benutzen", "gr": "g1"},
+        {"t": "を"},
+        {"t": "もう", "g": "noch", "j": 5},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, beibringen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als die Lehrerin das sah, zeigte sie mir noch einmal sorgfältig die Handhaltung."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "とおり", "g": "so wie", "j": 4},
+        {"t": "に"},
+        {"t": "する", "g": "machen; (ein Lokal) führen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vorher", "j": 5},
+        {"t": "より", "g": "als; mehr als"},
+        {"t": "上手に", "r": "じょうずに", "ruby": [["上手", "じょうず"], ["に", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "切れるように", "r": "きれるように", "ruby": [["切", "き"], ["れるように", ""]], "b": "切れる", "g": "schneiden können", "j": 3, "gr": "g2"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich es genau so machte, konnte ich besser schneiden als vorher."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "できた", "b": "できる", "g": "fertig werden", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Kochen", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "selbst", "j": 5},
+        {"t": "で"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "いつも", "g": "sonst, immer", "j": 5},
+        {"t": "より", "g": "als; mehr als"},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "でも", "g": "auch (zu Hause)", "j": 5},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g3"},
+        {"t": "もらう", "g": "bekommen; 〜てもらう = jemanden etwas tun lassen", "j": 4, "gr": "g3"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g4"},
+        {"t": "です", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Demnächst will ich es auch zu Hause kochen und meine Mutter probieren lassen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜方",
+      "j": 4,
+      "de": "Verbstamm + 方（かた）: „die Art, wie man … macht“.",
+      "ex": "この{漢字|かんじ}の{読|よ}み{方|かた}を{教|おし}えてください。",
+      "exDe": "Bitte sagen Sie mir, wie man dieses Kanji liest."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "j": 4,
+      "de": "Möglichkeitsform + ようになる: etwas nach und nach können.",
+      "ex": "{日本語|にほんご}が{少|すこ}し{話|はな}せるようになりました。",
+      "exDe": "Ich kann inzwischen ein wenig Japanisch sprechen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "て-Form + もらう: jemand tut etwas, und ich habe etwas davon.",
+      "ex": "{兄|あに}に{写真|しゃしん}をとってもらいました。",
+      "exDe": "Ich habe meinen Bruder ein Foto machen lassen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜つもりです",
+      "j": 4,
+      "de": "Grundform + つもり: „ich habe vor, … zu …“.",
+      "ex": "{来年|らいねん}、{日本|にほん}へ{行|い}くつもりです。",
+      "exDe": "Nächstes Jahr habe ich vor, nach Japan zu fahren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は料理教室に、どのぐらい行っていますか。",
+      "qDe": "Wie oft geht „ich“ zum Kochkurs?",
+      "options": ["一週間に二度", "ひと月に二度", "ふた月に一度", "毎日"],
+      "answer": 1,
+      "explain": "Satz 1: 月に二回 – zweimal im Monat.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Nicht pro Woche: 月に heißt „im Monat“.",
+          "ja": "一週間ではなくて、一か月に{二回|にかい}です。",
+          "stellen": [[0, "月に二回"]]
+        },
+        {
+          "de": "ひと月に二度 sagt dasselbe wie 月に二回: zweimal im Monat.",
+          "ja": "月に{二回|にかい}行っています。",
+          "stellen": [[0, "月に二回"]]
+        },
+        {
+          "de": "Zahlen vertauscht: zweimal in einem Monat, nicht einmal in zwei.",
+          "ja": "ひと月に{二回|にかい}です。",
+          "stellen": [[0, "月に二回"]]
+        },
+        {
+          "de": "Täglich geht „ich“ nicht hin.",
+          "ja": "毎日ではありません。",
+          "stellen": [[0, "月に二回"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめ、時間がかかったのはどうしてですか。",
+      "qDe": "Warum hat es anfangs so lange gedauert?",
+      "options": ["先生の話が{分|わ}からなかったから", "ナイフがなかったから", "魚をうまく切れなかったから", "教室に人が多かったから"],
+      "answer": 2,
+      "explain": "Satz 4: 魚を切るのが下手なので – weil „ich“ Fisch schlecht schneiden kann.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Von Verständnisproblemen steht nichts im Text.",
+          "ja": "先生の話は、りゆうではありません。",
+          "stellen": [[3, "下手なので"]]
+        },
+        {
+          "de": "Von einem fehlenden Messer steht nichts da – die Lehrerin erklärt die Handhaltung.",
+          "ja": "ナイフがないとは書いてありません。",
+          "stellen": [[4, "手の使い方"]]
+        },
+        {
+          "de": "うまく切れない sagt mit anderen Worten, was 下手 meint.",
+          "ja": "魚を切るのが下手だからです。",
+          "stellen": [[3, "魚を切るのが下手なので"]]
+        },
+        {
+          "de": "Wie viele Leute im Kurs sind, wird nicht gesagt.",
+          "ja": "人の{数|かず}は書いてありません。",
+          "stellen": [[3, "はじめは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt überein?",
+      "options": ["先生は大きいホテルではたらいている男の人だ", "「わたし」はもう家で母にこの料理を作った", "先生は、魚を切るのが上手ではない", "「わたし」は先生のおかげで、まえよりうまくなった"],
+      "answer": 3,
+      "explain": "Satz 5 und 6: Nach der Erklärung der Lehrerin schneidet „ich“ besser als vorher.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Lehrerin ist eine Frau mit einem kleinen Restaurant.",
+          "ja": "先生は女の人です。",
+          "stellen": [[1, "小さいレストランをしている女の人"]]
+        },
+        {
+          "de": "Zu Hause kochen ist erst ein Vorhaben.",
+          "ja": "家で作るのは、これからです。",
+          "stellen": [[8, "食べてもらうつもりです"]]
+        },
+        {
+          "de": "Ungeschickt war „ich“, nicht die Lehrerin.",
+          "ja": "下手なのは「わたし」でした。",
+          "stellen": [[3, "わたしは魚を切るのが下手なので"]]
+        },
+        {
+          "de": "Die Lehrerin zeigt, wie man die Hände benutzt, danach klappt es besser – genau das sagt diese Antwort.",
+          "ja": "先生に教えてもらって、上手になりました。",
+          "stellen": [[4, "ていねいに教えてくれました"], [5, "前より上手に切れるようになりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「下手」の読み方はどれですか。",
+      "qDe": "Wie liest man 下手?",
+      "options": ["へた", "したて", "げて", "しもて"],
+      "answer": 0,
+      "explain": "下手 in der Bedeutung „ungeschickt“ liest man へた.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "へた ist die besondere Lesung für „ungeschickt“.",
+          "ja": "「下手」は「へた」と読みます。",
+          "stellen": [[3, "下手"]]
+        },
+        {
+          "de": "したて hat eine andere Bedeutung und passt hier nicht.",
+          "ja": "この文では「したて」と読みません。",
+          "stellen": [[3, "下手"]]
+        },
+        {
+          "de": "げて passt hier nicht.",
+          "ja": "「げて」ではありません。",
+          "stellen": [[3, "下手"]]
+        },
+        {
+          "de": "しもて ist ein Wort aus dem Theater (Bühnenseite).",
+          "ja": "「しもて」はべつのことばです。",
+          "stellen": [[3, "下手"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

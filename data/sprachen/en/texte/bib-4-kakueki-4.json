@@ -1,0 +1,149 @@
+{
+ "titel": "The pleasure of the local train",
+ "woerter": {
+  "Bummelzug (hält überall)": "local train",
+  "(Zugehörigkeit)": "(of)",
+  "Freude": "pleasure",
+  "Reise": "journey",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "hinausgehen, aufbrechen": "to set out",
+  "Zeit, wenn": "time, when",
+  "vorher, früher": "before",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Expresszug": "limited express",
+  "nur, nichts als": "only",
+  "wählen": "to choose",
+  "gehen, fahren": "to go",
+  "Ort": "place",
+  "ein wenig": "a little",
+  "auch, selbst": "even",
+  "schnell": "fast",
+  "ankommen": "to arrive",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "wichtig": "important",
+  "und": "and",
+  "überlegen": "to think",
+  "aus": "from",
+  "Punkt, Stelle": "point, place",
+  "es gibt, sein": "there is, to be",
+  "Tag": "day",
+  "sich irren, Fehler machen": "to make a mistake",
+  "einsteigen, fahren mit": "to ride",
+  "(ganz, leider) tun": "to end up doing",
+  "Zug": "train",
+  "klein": "small",
+  "Bahnhof": "station",
+  "ein(es)": "one",
+  "jeweils": "each",
+  "halten": "to stop",
+  "jener, dieser": "that",
+  "jedes Mal wenn": "every time",
+  "Tür": "door",
+  "draußen": "outside",
+  "Luft": "air",
+  "hineingehen, eintreten": "to enter",
+  "kommen": "to come",
+  "Umgebung": "surroundings",
+  "Feld, Acker": "field",
+  "(Partikel: und)": "(particle: and)",
+  "Bahnsteig": "platform",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "fröhlich wirkend": "cheerfully",
+  "sprechen": "to speak",
+  "Oberschüler": "high school student",
+  "Stimme": "voice",
+  "auch": "also",
+  "wissen, kennen": "to know",
+  "können": "can, to be able",
+  "Sache, Ding": "thing",
+  "Plan, Vorhaben": "plan",
+  "von (Absender)": "from",
+  "eine Stunde": "one hour",
+  "mehr als": "or more",
+  "spät, langsam": "late, slow",
+  "warum": "why",
+  "Verlust; そんをする = zu kurz kommen": "loss; そんをする = to lose out",
+  "(Objekt)": "(object)",
+  "tat, machte": "did",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "tun, machen": "to do",
+  "Zeit": "time",
+  "Teil": "part",
+  "bemerken": "to notice",
+  "のである = es ist nämlich so": "のである = the fact is",
+  "sich beeilen": "to hurry",
+  "nötig": "necessary",
+  "nicht; es gibt nicht": "not; there is not",
+  "bewusst, absichtlich": "deliberately",
+  "langsam, gemütlich": "slowly",
+  "vorankommen": "to move on",
+  "Route": "route",
+  "nicht schlecht": "not bad",
+  "schlecht": "bad",
+  "fröhlich durcheinander (Stimmen)": "noisily and cheerfully"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer choose express trains before?",
+   "erklaerung": "Sentence 2: arriving quickly seemed important.",
+   "gruende": [
+    "No dislike of small stations is mentioned.",
+    "Prices are not mentioned.",
+    "It restates thinking that arriving early mattered.",
+    "This is not stated."
+   ]
+  },
+  {
+   "frage": "What does “each time” refer to?",
+   "erklaerung": "Sentence 4: every stop at a small station.",
+   "gruende": [
+    "It restates stopping at each small station.",
+    "Noticing the mistake is not repeated.",
+    "Students getting off is not mentioned.",
+    "No passing express appears."
+   ]
+  },
+  {
+   "frage": "How did the writer feel about arriving late?",
+   "erklaerung": "Sentences 6 and 7: no sense of loss.",
+   "gruende": [
+    "The opposite: the ride was seen positively.",
+    "No complaint appears.",
+    "Nothing is said about the destination.",
+    "It restates not feeling a loss."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentences 7 and 8: the way is part of the trip.",
+   "gruende": [
+    "Only on days without hurry.",
+    "It restates choosing a slow route when there is no hurry.",
+    "The text says the journey itself counts.",
+    "The late trip is not seen as a failure."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ばかり: nothing but …",
+   "beispiel": "My brother eats nothing but meat."
+  },
+  "g2": {
+   "bedeutung": "そのたびに: each time.",
+   "beispiel": "Every time we meet, we talk longer."
+  }
+ },
+ "saetze": {
+  "0": "In the past, I always chose express trains when traveling.",
+  "1": "That was because I thought it important to reach my destination even slightly sooner.",
+  "2": "But one day I got on a local train by mistake.",
+  "3": "The train stopped at every small station, and each time outside air came in through the doors.",
+  "4": "The fields around the stations and the voices of high school students chattering happily on the platforms were things I'd never have known on an express.",
+  "5": "I arrived more than an hour late, yet somehow I didn't feel I'd lost out.",
+  "6": "I realized that time on board is part of the journey too.",
+  "7": "On days with no need to hurry, deliberately picking a slow route isn't a bad idea."
+ }
+}

@@ -1,0 +1,351 @@
+{
+  "id": "bib-3-hirune-3",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Plädoyer für das kurze Nickerchen",
+  "title": [
+    {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+    {"t": "昼寝", "r": "ひるね", "g": "Nickerchen", "j": 2},
+    {"t": "の"},
+    {"t": "すすめ", "b": "すすめる", "g": "Empfehlung", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "昼ご飯", "r": "ひるごはん", "ruby": [["昼", "ひる"], ["ご", ""], ["飯", "はん"]], "g": "Mittagessen", "j": 5},
+        {"t": "の"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "うとうと", "g": "am Einnicken"},
+        {"t": "して", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "、"},
+        {"t": "仕事中", "r": "しごとちゅう", "g": "während der Arbeit"},
+        {"t": "に"},
+        {"t": "まぶた", "g": "Augenlider", "j": 2},
+        {"t": "が"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Dass man nach dem Mittagessen eindöst und bei der Arbeit schwere Lider bekommt, erleben viele."
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を"},
+        {"t": "何杯", "r": "なんばい", "g": "wie viele Tassen auch"},
+        {"t": "も"},
+        {"t": "飲んで", "r": "のんで", "ruby": [["飲", "の"], ["んで", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "がまん", "g": "Durchhalten", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "昼寝", "r": "ひるね", "g": "Nickerchen", "j": 2},
+        {"t": "を"},
+        {"t": "すすめたい", "b": "すすめる", "g": "empfehlen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Manche halten mit mehreren Tassen Kaffee durch, ich aber empfehle ein kurzes Nickerchen."
+    },
+    {
+      "tokens": [
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "ほど"},
+        {"t": "目", "r": "め", "g": "Auge", "j": 5},
+        {"t": "を"},
+        {"t": "閉じる", "r": "とじる", "ruby": [["閉", "と"], ["じる", ""]], "g": "schließen", "j": 3},
+        {"t": "だけ"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "が"},
+        {"t": "すっきり", "g": "klar, erfrischt", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "いわれている", "b": "いう", "g": "man sagt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Schon fünfzehn Minuten mit geschlossenen Augen sollen den Kopf klar machen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "寝", "r": "ね", "b": "寝る", "g": "schlafen", "j": 5, "gr": "g1"},
+        {"t": "すぎない", "b": "すぎる", "g": "zu sehr tun", "j": 4, "gr": "g1", "bg": "zu viel sein"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wichtig ist, nicht zu lange zu schlafen."
+    },
+    {
+      "tokens": [
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "も"},
+        {"t": "寝て", "r": "ねて", "ruby": [["寝", "ね"], ["て", ""]], "b": "寝る", "g": "schlafen", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2, "gr": "g2"},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "つらく", "b": "つらい", "g": "mühsam", "j": 3},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "眠れなく", "r": "ねむれなく", "ruby": [["眠", "ねむ"], ["れなく", ""]], "b": "眠れる", "g": "schlafen können"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Schläft man gleich eine Stunde, fällt das Aufwachen umso schwerer, und man kann auch nachts nicht schlafen."
+    },
+    {
+      "tokens": [
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なく", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "、"},
+        {"t": "いす", "g": "Stuhl", "j": 5},
+        {"t": "に"},
+        {"t": "座った", "r": "すわった", "ruby": [["座", "すわ"], ["った", ""]], "b": "座る", "g": "sitzen", "j": 5, "gr": "g3"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g3"},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "ruhen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Besser soll es sein, im Sitzen auf dem Stuhl zu ruhen statt im Bett."
+    },
+    {
+      "tokens": [
+        {"t": "昼寝", "r": "ひるね", "g": "Nickerchen", "j": 2},
+        {"t": "は"},
+        {"t": "なまける", "g": "faulenzen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ein Mittagsschlaf ist kein Faulenzen."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "を"},
+        {"t": "しっかり", "g": "ordentlich", "j": 4},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の"},
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "の"},
+        {"t": "見方", "r": "みかた", "g": "Sichtweise", "j": 3},
+        {"t": "も"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich ändern", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "は"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn man ihn als Vorbereitung auf einen konzentrierten Nachmittag versteht, ändert sich vielleicht auch der Blick am Arbeitsplatz."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜すぎない",
+      "j": 4,
+      "de": "Verbstamm + すぎない: nicht zu viel …",
+      "ex": "{食|た}べすぎないようにする。",
+      "exDe": "Ich esse nicht zu viel."
+    },
+    {
+      "id": "g2",
+      "pattern": "かえって",
+      "j": 3,
+      "de": "かえって: im Gegenteil, erst recht.",
+      "ex": "{急|いそ}ぐと、かえって{時間|じかん}がかかる。",
+      "exDe": "Wer eilt, braucht erst recht länger."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たまま",
+      "j": 3,
+      "de": "た-Form + まま: in diesem Zustand.",
+      "ex": "{立|た}ったまま{食|た}べる。",
+      "exDe": "Ich esse im Stehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "午後の眠さに対して、{筆者|ひっしゃ}がすすめているのは何か。",
+      "qDe": "Was wird gegen die Müdigkeit empfohlen?",
+      "options": ["少しの時間だけ眠ること", "コーヒーをたくさん飲むこと", "仕事を早く終わらせて帰ること", "昼ご飯を食べないこと"],
+      "answer": 0,
+      "explain": "Satz 2: ein kurzes Nickerchen.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Umschreibt 短い昼寝.",
+          "ja": "{短|みじか}い昼寝です。",
+          "stellen": [[1, "短い昼寝をすすめたい"]]
+        },
+        {
+          "de": "Das ist die Methode, der etwas anderes vorgezogen wird.",
+          "ja": "コーヒーではなく昼寝です。",
+          "stellen": [[1, "コーヒーを何杯も飲んでがまんする人もいるが"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "帰る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Essen wird nicht gestrichen.",
+          "ja": "昼ご飯をやめる話ではありません。",
+          "stellen": [[0, "昼ご飯の後"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "長く寝すぎると、どうなるか。",
+      "qDe": "Was passiert bei zu langem Schlaf?",
+      "options": ["午後の仕事がいつもより早く終わる", "次の日の昼は眠くならない", "目が覚めにくく、夜の眠りにも悪いえいきょうが出る", "頭がもっとすっきりする"],
+      "answer": 2,
+      "explain": "Satz 5: schwer aufstehen, nachts wach.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das behauptet niemand.",
+          "ja": "次の日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 起きるのがつらくなり、夜にも眠れなくなる.",
+          "ja": "起きるのがつらくなり、夜も眠れません。",
+          "stellen": [[4, "起きるのがつらくなり、夜にも眠れなくなる"]]
+        },
+        {
+          "de": "Gerade das Gegenteil: かえって.",
+          "ja": "{逆|ぎゃく}です。",
+          "stellen": [[4, "かえって"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文でよいとされている休み方はどれか。",
+      "qDe": "Welche Art zu ruhen gilt als gut?",
+      "options": ["ベッドで一時間ぐっすり眠る", "いすにこしかけて、そのまま{短|みじか}く休む", "立ったまま目を閉じる", "夜早く寝て、昼は休まない"],
+      "answer": 1,
+      "explain": "Satz 6: im Sitzen.",
+      "evidence": [3, 5],
+      "why": [
+        {
+          "de": "Beides wird abgeraten.",
+          "ja": "ベッドと一時間はよくないです。",
+          "stellen": [[5, "ベッドではなく"]]
+        },
+        {
+          "de": "Umschreibt いすに座ったまま.",
+          "ja": "座ったまま休みます。",
+          "stellen": [[5, "いすに座ったまま休むほうがよい"]]
+        },
+        {
+          "de": "Stehen kommt nicht vor.",
+          "ja": "立つとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Text wirbt fürs Mittagsschläfchen.",
+          "ja": "昼寝をすすめています。",
+          "stellen": [[1, "昼寝をすすめたい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["会社は昼休みを{短|みじか}くするべきだ", "眠いときはがまんして働くのが{立派|りっぱ}だ", "夜よく眠れば、仕事の{効率|こうりつ}は変わらない", "昼に少し眠ることは、仕事のためになる行いとして見直すべきだ"],
+      "answer": 3,
+      "explain": "Sätze 7 und 8: Das Nickerchen dient der Arbeit.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Von kürzeren Pausen steht nichts da.",
+          "ja": "{短|みじか}くしてとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon wird gerade abgeraten.",
+          "ja": "昼寝をすすめています。",
+          "stellen": [[1, "がまんする人もいるが"]]
+        },
+        {
+          "de": "Die Nacht ist nicht das Thema.",
+          "ja": "夜の話が中心ではありません。",
+          "stellen": [[4, "夜にも眠れなくなる"]]
+        },
+        {
+          "de": "Umschreibt なまけることではなく準備.",
+          "ja": "昼寝は午後の仕事の{準備|じゅんび}だという意見です。",
+          "stellen": [[6, "なまけることではない"], [7, "午後をしっかり働くための準備"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

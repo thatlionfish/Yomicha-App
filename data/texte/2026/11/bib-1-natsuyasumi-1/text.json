@@ -1,0 +1,273 @@
+{
+  "id": "bib-1-natsuyasumi-1",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Pläne für die Sommerferien",
+  "title": [
+    {"t": "なつ休み", "r": "なつやすみ", "ruby": [["なつ", ""], ["休", "やす"], ["み", ""]], "g": "Sommerferien", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "よてい", "g": "Plan", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "すぐ", "g": "sofort, bald"},
+        {"t": "、"},
+        {"t": "なつ休み", "r": "なつやすみ", "ruby": [["なつ", ""], ["休", "やす"], ["み", ""]], "g": "Sommerferien", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Bald sind Sommerferien."
+    },
+    {
+      "tokens": [
+        {"t": "七月", "r": "しちがつ", "say": "しちがつ", "g": "Juli"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おわり", "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "国", "r": "くに", "g": "Heimat, Land", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来ます", "r": "きます", "ruby": [["来", "き"], ["ます", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ende Juli kommt ein Freund aus meiner Heimat nach Japan."
+    },
+    {
+      "tokens": [
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "うみ", "g": "Meer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g1"},
+        {"t": "です", "g": "ist", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wir wollen zusammen ans Meer fahren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "八月", "r": "はちがつ", "g": "August"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "おまつり", "g": "Fest", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ゆかた", "g": "Sommerkimono", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "みたい", "b": "みる", "g": "ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Im August möchte ich beim Fest einen Yukata anziehen."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Und ich rufe meine Mutter an."
+    },
+    {
+      "tokens": [
+        {"t": "たのしい", "g": "schön", "j": 5},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "Ferien", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "ね", "g": "(Zustimmung)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "たのしみ", "g": "Vorfreude", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ゆかた", "g": "Sommerkimono", "j": 2},
+        {"t": "も", "g": "auch"},
+        {"t": "かい", "g": "(in かいに行く) kaufen gehen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つもり",
+      "j": 4,
+      "de": "Wörterbuchform + つもり: vorhaben.",
+      "ex": "{来年|らいねん}、{日本|にほん}へ{行|い}くつもりです。",
+      "exDe": "Nächstes Jahr will ich nach Japan."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみたい",
+      "j": 4,
+      "de": "て-Form + みたい: einmal ausprobieren wollen.",
+      "ex": "すしを{食|た}べてみたいです。",
+      "exDe": "Ich möchte Sushi probieren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "七月のおわりに、だれが来ますか。",
+      "qDe": "Wer kommt Ende Juli?",
+      "options": ["日本の先生", "とうきょうの人", "国の友だち", "日本の友だち"],
+      "answer": 2,
+      "explain": "Satz 2: Freunde aus der Heimat.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "„日本の先生“ steht nicht im Text.",
+          "ja": "「日本の先生」とは書いていません。",
+          "stellen": [[1, "国の友だちが日本に来ます"]]
+        },
+        {
+          "de": "„とうきょうの人“ steht nicht im Text.",
+          "ja": "「とうきょうの人」とは書いていません。",
+          "stellen": [[1, "国の友だちが日本に来ます"]]
+        },
+        {
+          "de": "Satz 2: Freunde aus der Heimat.",
+          "ja": "国の友だちが来ます。",
+          "stellen": [[1, "国の友だちが日本に来ます"]]
+        },
+        {
+          "de": "„日本の友だち“ steht nicht im Text.",
+          "ja": "「日本の友だち」とは書いていません。",
+          "stellen": [[1, "国の友だちが日本に来ます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "いっしょにどこへ行くつもりですか。",
+      "qDe": "Wohin wollen sie zusammen?",
+      "options": ["うみ", "山", "こうえん", "ゆうえんち"],
+      "answer": 0,
+      "explain": "Satz 3: ans Meer.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: うみに行く.",
+          "ja": "うみに行きます。",
+          "stellen": [[2, "うみに行くつもりです"]]
+        },
+        {
+          "de": "„山“ steht nicht im Text.",
+          "ja": "「山」とは書いていません。",
+          "stellen": [[2, "うみに行くつもりです"]]
+        },
+        {
+          "de": "„こうえん“ steht nicht im Text.",
+          "ja": "「こうえん」とは書いていません。",
+          "stellen": [[2, "うみに行くつもりです"]]
+        },
+        {
+          "de": "„ゆうえんち“ steht nicht im Text.",
+          "ja": "「ゆうえんち」とは書いていません。",
+          "stellen": [[2, "うみに行くつもりです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "八月に何をしてみたいですか。",
+      "qDe": "Was möchte „ich“ im August ausprobieren?",
+      "options": ["うみでおよぐこと", "母に{手紙|てがみ}を書くこと", "山にのぼること", "まつりでゆかたをきること"],
+      "answer": 3,
+      "explain": "Satz 4: beim Fest einen Yukata tragen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das Meer ist für Juli geplant.",
+          "ja": "うみは七月の話です。",
+          "stellen": [[2, "うみに行く"]]
+        },
+        {
+          "de": "Angerufen wird, nicht geschrieben.",
+          "ja": "でんわをします。",
+          "stellen": [[4, "でんわをします"]]
+        },
+        {
+          "de": "Berge kommen nicht vor.",
+          "ja": "山はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 4 nennt genau das.",
+          "ja": "ゆかたをきたいです。",
+          "stellen": [[3, "ゆかたをきてみたい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「もうすぐ」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „もうすぐ“?",
+      "options": ["ずっと前に", "あまり時間がたたないうちに", "毎日", "ぜんぜん"],
+      "answer": 1,
+      "explain": "もうすぐ = bald.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Das wäre „lange her“.",
+          "ja": "昔の意味ではありません。",
+          "stellen": [[0, "もうすぐ"]]
+        },
+        {
+          "de": "もうすぐ: in kurzer Zeit.",
+          "ja": "すぐに、という意味です。",
+          "stellen": [[0, "もうすぐ"]]
+        },
+        {
+          "de": "Das wäre „täglich“.",
+          "ja": "毎日の意味ではありません。",
+          "stellen": [[0, "もうすぐ"]]
+        },
+        {
+          "de": "Das wäre „überhaupt nicht“.",
+          "ja": "「ない」の意味ではありません。",
+          "stellen": [[0, "もうすぐ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

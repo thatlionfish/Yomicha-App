@@ -1,0 +1,60 @@
+{
+  "id": "bib-0-cake-0",
+  "date": "2026-11-27",
+  "topic": "essen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Konditorei",
+  "title": [
+    {"t": "ケーキ", "g": "Kuchen", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "みせ", "b": "みせる", "g": "Laden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ショートケーキ", "g": "Erdbeer-Sahne-Torte"},
+        {"t": "、"},
+        {"t": "チーズケーキ", "g": "Käsekuchen"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "チョコレート", "g": "Schokolade"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "、"},
+        {"t": "モンブラン", "g": "Maronentörtchen"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "プリン", "g": "Pudding (Karamellpudding)"},
+        {"t": "、"},
+        {"t": "シュー", "g": "(シュークリーム = Windbeutel)"},
+        {"t": "クリーム", "g": "Creme", "j": 3},
+        {"t": "、"},
+        {"t": "クッキー", "g": "Keks"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

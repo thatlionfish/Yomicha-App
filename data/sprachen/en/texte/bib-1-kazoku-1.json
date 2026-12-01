@@ -1,0 +1,91 @@
+{
+ "titel": "My family",
+ "woerter": {
+  "ich": "I",
+  "Familie": "family",
+  "vier Personen": "four people",
+  "(mein) Vater": "(my) father",
+  "(meine) Mutter": "(my) mother",
+  "jüngere Schwester": "younger sister",
+  "eine Person": "one person",
+  "da sein, haben": "to be there, to have",
+  "Bank (Geldinstitut)": "bank",
+  "in, bei; zusammen (みんなで)": "at, in; (みんなで) all together",
+  "arbeiten": "to work",
+  "morgens": "in the morning",
+  "Brot": "bread",
+  "backen": "to bake",
+  "Grundschüler, Grundschülerin": "primary school pupil",
+  "freier Tag": "day off",
+  "Tag": "day",
+  "alle": "everyone",
+  "Fernseher": "television",
+  "sehen, schauen": "to watch",
+  "manchmal": "sometimes",
+  "Restaurant": "restaurant",
+  "gehen": "to go",
+  "sehr": "very",
+  "sehr mögen, lieben": "to love"
+ },
+ "fragen": [
+  {
+   "frage": "How many people are in the family?",
+   "erklaerung": "Sentence 1: かぞくは四人です – four people.",
+   "gruende": [
+    "There are four: father, mother, younger sister and “I”.",
+    "かぞくは四人です – four people, including the narrator.",
+    "Only father, mother and one sister are named – with “me” that makes four.",
+    "Six appears nowhere; the text says four."
+   ]
+  },
+  {
+   "frage": "Where does the father work?",
+   "erklaerung": "Sentence 3: 父はぎんこうではたらいています – at a bank.",
+   "gruende": [
+    "父はぎんこうではたらいています – the father works at a bank.",
+    "School goes with the sister, a primary school pupil – not with the father.",
+    "The whole family sometimes goes to a restaurant; nobody works there.",
+    "No station appears in the text."
+   ]
+  },
+  {
+   "frage": "What does the family do on days off?",
+   "erklaerung": "Sentence 6: みんなでテレビを見ます. The mother bakes bread in the morning (sentence 4).",
+   "gruende": [
+    "休みの日には、みんなでテレビを見ます – on days off they all watch TV together.",
+    "Only the mother bakes bread, in the morning – not the whole family on days off.",
+    "Nothing says they go to school on days off.",
+    "The bank is where the father works, not where the family spends days off."
+   ]
+  },
+  {
+   "frage": "How do you read 小学生?",
+   "erklaerung": "小学生 is read しょうがくせい (primary school pupil).",
+   "gruende": [
+    "小 = しょう, 学 = がく, 生 = せい: しょうがくせい.",
+    "Nothing is contracted here: がく stays before せい (unlike 学校 がっこう).",
+    "In this word 小 is read しょう, not こ.",
+    "The last character 生 is read せい, not しょう."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + います: something is ongoing or is a state, for example a job.",
+   "beispiel": "My older brother lives in Tokyo."
+  },
+  "g2": {
+   "bedeutung": "Place + で: where something is done.",
+   "beispiel": "I read a book in the library."
+  }
+ },
+ "saetze": {
+  "0": "There are four people in my family.",
+  "1": "There's my father, my mother, and one younger sister.",
+  "2": "My father works at a bank.",
+  "3": "My mother bakes bread in the morning.",
+  "4": "My little sister is in elementary school.",
+  "5": "On our days off, we all watch TV together.",
+  "6": "Sometimes we all go to a restaurant."
+ }
+}

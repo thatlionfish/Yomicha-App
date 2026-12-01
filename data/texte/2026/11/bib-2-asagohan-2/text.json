@@ -1,0 +1,273 @@
+{
+  "id": "bib-2-asagohan-2",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ich frühstücke jetzt",
+  "title": [
+    {"t": "朝ごはん", "r": "あさごはん", "ruby": [["朝", "あさ"], ["ごはん", ""]], "g": "Frühstück", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "食べるように", "r": "たべるように", "ruby": [["食", "た"], ["べるように", ""]], "b": "食べる", "g": "essen", "j": 5},
+    {"t": "なりました", "b": "なる", "g": "werden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝ごはん", "r": "あさごはん", "ruby": [["朝", "あさ"], ["ごはん", ""]], "g": "Frühstück", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "食べません", "r": "たべません", "ruby": [["食", "た"], ["べません", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ぎりぎり", "g": "bis zur letzten Minute"},
+        {"t": "まで", "g": "bis"},
+        {"t": "寝ていた", "r": "ねていた", "ruby": [["寝", "ね"], ["ていた", ""]], "b": "寝る", "g": "schlafen", "j": 5},
+        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "です", "g": "ist", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich bis zur letzten Minute geschlafen habe."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "じゅぎょう中", "r": "じゅぎょうちゅう", "ruby": [["じゅぎょう", ""], ["中", "ちゅう"]], "say": "じゅぎょうちゅう", "g": "während des Unterrichts"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すいて", "b": "すく", "g": "(おなかがすく = Hunger bekommen)", "j": 4},
+        {"t": "、"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aber während des Unterrichts bekam ich Hunger und konnte mich nicht aufs Lernen konzentrieren."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "j": 5},
+        {"t": "起きる", "r": "おきる", "ruby": [["起", "お"], ["きる", ""]], "g": "aufstehen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "バナナ", "g": "Banane"},
+        {"t": "と", "g": "und"},
+        {"t": "ヨーグルト", "g": "Joghurt"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かんたん", "g": "einfach", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "昼ごはん", "r": "ひるごはん", "ruby": [["昼", "ひる"], ["ごはん", ""]], "g": "Mittagessen", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "元気", "r": "げんき", "g": "munter, fit", "j": 5},
+        {"t": "でい", "b": "いる", "g": "(つもりでいる = glauben zu)", "j": 5},
+        {"t": "られ", "b": "られる", "g": "(können)"},
+        {"t": "ます", "g": "(höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es ist einfach, aber ich bleibe damit bis zum Mittagessen fit."
+    },
+    {
+      "tokens": [
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "飲みます", "r": "のみます", "ruby": [["飲", "の"], ["みます", ""]], "b": "飲む", "g": "(Medizin) einnehmen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜からです",
+      "j": 4,
+      "de": "Satz + からです: Das liegt daran, dass …",
+      "ex": "ねむいです。ゆうべおそくまで{起|お}きていたからです。",
+      "exDe": "Ich bin müde. Ich war nämlich lange auf."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + ことにする: sich entschließen zu …",
+      "ex": "{毎日|まいにち}{歩|ある}くことにしました。",
+      "exDe": "Ich habe beschlossen, jeden Tag zu gehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "前はなぜ朝ごはんを食べませんでしたか。",
+      "qDe": "Warum frühstückte die Person früher nicht?",
+      "options": ["朝ごはんがきらいだったから", "起きる時間がおそかったから", "作る人がいなかったから", "お金が足りなかったから"],
+      "answer": 1,
+      "explain": "Satz 2: Sie schlief bis zur letzten Minute.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Eine Abneigung wird nicht genannt.",
+          "ja": "きらいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Sie schlief bis zur letzten Minute.",
+          "ja": "ぎりぎりまで{寝|ね}ていました。",
+          "stellen": [[1, "ぎりぎりまで寝ていた"]]
+        },
+        {
+          "de": "Ums Zubereiten geht es nicht.",
+          "ja": "作る人の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geld kommt nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "食べないと、どんなことがありましたか。",
+      "qDe": "Was passierte ohne Frühstück?",
+      "options": ["じゅぎょうにいつもおくれた", "友だちと話せなくなった", "先生によくおこられた", "べんきょうがうまくできなかった"],
+      "answer": 3,
+      "explain": "Satz 3: Die Konzentration fehlte.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Verspätung kommt nicht vor.",
+          "ja": "おくれたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mit Freunden hat es nichts zu tun.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Tadel kommt nicht vor.",
+          "ja": "先生の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Konzentration fehlte.",
+          "ja": "集中できませんでした。",
+          "stellen": [[2, "集中できません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今の朝ごはんについて正しいのはどれですか。",
+      "qDe": "Was stimmt über das heutige Frühstück?",
+      "options": ["手がかからないものだ", "ごはんとみそしるが中心だ", "いつも店で買って食べる", "作るのに一時間かかる"],
+      "answer": 0,
+      "explain": "Satz 6: Es ist einfach.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: Es ist einfach.",
+          "ja": "かんたんです。",
+          "stellen": [[5, "かんたんです"]]
+        },
+        {
+          "de": "Es gibt Brot, Banane und Joghurt.",
+          "ja": "パンを食べています。",
+          "stellen": []
+        },
+        {
+          "de": "Gekauft und auswärts gegessen wird nicht.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es geht schnell.",
+          "ja": "かんたんなメニューです。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「勉強」の読み方はどれですか。",
+      "qDe": "Wie liest man 勉強?",
+      "options": ["けんきゅう", "べんり", "べんきょう", "りょこう"],
+      "answer": 2,
+      "explain": "勉強 liest man べんきょう.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "けんきゅう schreibt man 研究.",
+          "ja": "けんきゅうは研究です。",
+          "stellen": []
+        },
+        {
+          "de": "べんり schreibt man 便利.",
+          "ja": "べんりは便利です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 勉強 liest man べんきょう.",
+          "ja": "勉強（べんきょう）です。",
+          "stellen": [[2, "勉強"]]
+        },
+        {
+          "de": "りょこう schreibt man 旅行.",
+          "ja": "りょこうは旅行です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

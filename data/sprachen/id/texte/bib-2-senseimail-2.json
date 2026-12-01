@@ -1,0 +1,105 @@
+{
+ "titel": "Surel kepada guru",
+ "woerter": {
+  "Bericht": "laporan",
+  "(Zugehörigkeit)": "(dari)",
+  "Abgabe": "cara menyerahkan",
+  "über, zu": "tentang",
+  "Nakamura (Name)": "Nakamura (nama)",
+  "Lehrkraft": "guru",
+  "Japanisch": "bahasa Jepang",
+  "Klasse": "kelas",
+  "Ali (Name)": "Ali (nama)",
+  "ist": "adalah",
+  "nächste Woche": "minggu depan",
+  "Montag": "hari Senin",
+  "(Subjekt)": "(subjek)",
+  "Frist": "tenggat",
+  "Frage": "pertanyaan",
+  "da sein, haben": "ada",
+  "Erkältung": "flu",
+  "(Objekt)": "(objek)",
+  "かぜをひく = sich erkälten": "かぜをひく = terkena flu",
+  "drei Tage lang": "selama tiga hari",
+  "Schule": "sekolah",
+  "fehlen": "absen",
+  "(leider) tun": "terpaksa",
+  "(Thema)": "(topik)",
+  "die Hälfte": "setengah",
+  "bis": "sampai",
+  "schreiben": "menulis",
+  "noch nicht": "belum",
+  "fertig sein": "selesai",
+  "Mittwoch": "hari Rabu",
+  "warten": "menunggu",
+  "bekommen (höflich)": "menerima (sopan)",
+  "(Nominalisierung)": "(pembenda)",
+  "möglich sein": "bisa",
+  "beschäftigt (höflich)": "sibuk (sopan)",
+  "Zeitpunkt": "saat",
+  "Entschuldigung": "maaf",
+  "(Grußformel)": "(salam)",
+  "Bitte": "permohonan",
+  "tun (bescheiden)": "melakukan (sopan)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)"
+ },
+ "fragen": [
+  {
+   "frage": "Untuk apa Ali menulis?",
+   "erklaerung": "Kalimat 6: minta tambahan waktu.",
+   "gruende": [
+    "Bukan soal isi.",
+    "Minta ditunggu sampai Rabu.",
+    "Tidak berhenti.",
+    "Bukan soal jam."
+   ]
+  },
+  {
+   "frage": "Mengapa laporan belum selesai?",
+   "erklaerung": "Kalimat 4 dan 5: sakit.",
+   "gruende": [
+    "Tidak disebut.",
+    "Tidak pulang.",
+    "Yang sibuk itu guru.",
+    "Karena flu."
+   ]
+  },
+  {
+   "frage": "Sudah sejauh mana laporannya?",
+   "erklaerung": "Kalimat 5: setengah.",
+   "gruende": [
+    "Sudah setengah.",
+    "Belum selesai.",
+    "Sudah menulis.",
+    "Tiga hari itu absen."
+   ]
+  },
+  {
+   "frage": "Apa arti しめきり?",
+   "erklaerung": "しめきり = tenggat.",
+   "gruende": [
+    "Bukan hari mulai.",
+    "Bukan hari libur.",
+    "Batas akhir penyerahan.",
+    "Bukan hari bertemu."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + について: tentang …",
+   "beispiel": "Saya bicara tentang budaya Jepang."
+  },
+  "g2": {
+   "bedeutung": "Permintaan sangat sopan.",
+   "beispiel": "Bisakah dijelaskan sekali lagi?"
+  }
+ },
+ "saetze": {
+  "2": "Saya ingin bertanya tentang laporan yang tenggatnya Senin depan.",
+  "3": "Saya terkena flu dan tidak masuk sekolah tiga hari.",
+  "4": "Laporannya sudah saya tulis setengah, tetapi belum selesai.",
+  "5": "Apakah Bapak/Ibu bisa menunggu sampai hari Rabu?",
+  "6": "Maaf mengganggu di tengah kesibukan, dan terima kasih atas perhatiannya."
+ }
+}

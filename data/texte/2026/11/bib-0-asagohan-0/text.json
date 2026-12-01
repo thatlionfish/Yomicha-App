@@ -1,0 +1,139 @@
+{
+  "id": "bib-0-asagohan-0",
+  "date": "2026-11-24",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Frühstück",
+  "title": [{"t": "あさごはん", "g": "Frühstück", "j": 5}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "まい", "g": "jeder, jede", "j": 1},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "あさごはん", "g": "Frühstück", "j": 5},
+        {"t": "を"},
+        {"t": "たべます", "b": "たべる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "たまご", "g": "Ei", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Heute gibt es Brot und Ei."
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "すこし", "g": "ein bisschen", "j": 5},
+        {"t": "のみ"},
+        {"t": "ます"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あさごはん", "g": "Frühstück", "j": 5},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "がっこう", "g": "Schule", "j": 5},
+        {"t": "に"},
+        {"t": "いきます", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Danach gehe ich zur Schule."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "きょうのあさごはんはなんですか。",
+      "qDe": "Was gibt es heute zum Frühstück?",
+      "options": ["パンとたまご", "ごはんとさかな", "パンとチーズ", "おにぎりとたまご"],
+      "answer": 0,
+      "explain": "Satz 2: きょうはパンとたまごです – heute Brot und Ei.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Genau das steht im Text: Heute gibt es Brot und Ei (パンとたまご).",
+          "ja": "ほんぶんに「きょうはパンとたまごです」とあります。",
+          "stellen": [[1, "パンとたまご"]]
+        },
+        {
+          "de": "Reis und Fisch kommen im Text nicht vor. Heute gibt es Brot und Ei.",
+          "ja": "ごはんとさかなはでてきません。パンとたまごです。",
+          "stellen": [[1, "パンとたまご"]]
+        },
+        {
+          "de": "Nur halb richtig: Brot stimmt, aber dazu gibt es Ei (たまご), keinen Käse.",
+          "ja": "パンはあっています。でも、チーズではなくて、たまごです。",
+          "stellen": [[1, "パンとたまご"]]
+        },
+        {
+          "de": "Nur halb richtig: Ei stimmt, aber es gibt Brot (パン), keine Reisbällchen.",
+          "ja": "たまごはあっています。でも、おにぎりではなくて、パンです。",
+          "stellen": [[1, "パンとたまご"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あさごはんのあと、どこにいきますか。",
+      "qDe": "Wohin geht „ich“ nach dem Frühstück?",
+      "options": ["かいしゃ", "がっこう", "えき", "コンビニ"],
+      "answer": 1,
+      "explain": "Satz 5: それから、がっこうにいきます – danach in die Schule.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Von einer Firma steht nichts im Text. Es geht in die Schule (がっこう).",
+          "ja": "かいしゃはでてきません。がっこうにいきます。",
+          "stellen": [[4, "がっこうにいきます"]]
+        },
+        {
+          "de": "Nach dem Frühstück (それから) geht es in die Schule.",
+          "ja": "あさごはんのあと、がっこうにいきます。",
+          "stellen": [[4, "それから、がっこうにいきます"]]
+        },
+        {
+          "de": "Ein Bahnhof kommt im Text nicht vor.",
+          "ja": "えきはでてきません。がっこうです。",
+          "stellen": [[4, "がっこうにいきます"]]
+        },
+        {
+          "de": "Der Konbini kommt nicht vor – das Frühstück führt direkt zum Schulweg.",
+          "ja": "コンビニはでてきません。がっこうにいきます。",
+          "stellen": [[4, "がっこうにいきます"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

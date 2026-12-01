@@ -1,0 +1,103 @@
+{
+ "titel": "At the dentist",
+ "woerter": {
+  "Zahn; (Thema)": "tooth; (topic)",
+  "Arzt, Ärztin": "doctor",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "gestern": "yesterday",
+  "Abend, Nacht": "evening, night",
+  "(Subjekt)": "(subject)",
+  "weh": "painful",
+  "werden": "to become",
+  "deshalb": "because of that",
+  "heute": "today",
+  "gehen": "to go",
+  "Lehrerin, Lehrer": "teacher",
+  "freundlich, lieb": "kind, friendly",
+  "weiblich, Frau": "female, woman",
+  "Mensch": "person",
+  "ist": "is",
+  "süß": "sweet",
+  "Süßigkeiten": "sweets",
+  "(Objekt)": "(object)",
+  "sagen": "to say",
+  "ab jetzt": "from now on",
+  "jeden Tag": "every day",
+  "gründlich": "well",
+  "putzen": "to brush",
+  "Schokolade": "chocolate",
+  "auch": "also",
+  "ein bisschen": "a little",
+  "pausieren": "to take a break",
+  "Milchtee": "milk tea",
+  "Zucker": "sugar",
+  "ohne": "without",
+  "machen": "to make",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "zu viel essen": "to eat too much",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "pochend (Schmerz)": "throbbing (pain)",
+  "tun; sein": "to do; to feel"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” go to the dentist?",
+   "erklaerung": "Sentence 1: toothache.",
+   "gruende": [
+    "No stomach ache is mentioned.",
+    "Sentences 1 and 2: pain, so the visit.",
+    "That is not the reason.",
+    "“I” want to give up chocolate."
+   ]
+  },
+  {
+   "frage": "What did the dentist say?",
+   "erklaerung": "Sentence 4: too many sweets.",
+   "gruende": [
+    "Sleep is not mentioned.",
+    "Water is not mentioned.",
+    "There was no praise.",
+    "It restates eating too many sweets."
+   ]
+  },
+  {
+   "frage": "What will “I” do from now on?",
+   "erklaerung": "Sentence 5: brush well.",
+   "gruende": [
+    "Sentence 5: brush the teeth well.",
+    "Daily visits are not mentioned.",
+    "The opposite: no sugar.",
+    "Chocolate is reduced."
+   ]
+  },
+  {
+   "frage": "What does さとうなし mean?",
+   "erklaerung": "なし = without.",
+   "gruende": [
+    "The opposite.",
+    "It does not mean buying.",
+    "なし: no sugar.",
+    "It says nothing about liking."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + すぎ: too much …",
+   "beispiel": "That's too much drinking."
+  },
+  "g2": {
+   "bedeutung": "Noun + なし: without …",
+   "beispiel": "I left without breakfast."
+  }
+ },
+ "saetze": {
+  "0": "Last night my tooth started throbbing with pain.",
+  "1": "So today I went to the dentist.",
+  "3": "I was told, \"You eat too many sweets.\"",
+  "4": "From now on, I'll brush my teeth well every day.",
+  "5": "I'll take a break from chocolate for a while too.",
+  "6": "I'll have my milk tea without sugar too."
+ }
+}

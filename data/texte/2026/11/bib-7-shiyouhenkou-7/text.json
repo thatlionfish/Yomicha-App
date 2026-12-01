@@ -1,0 +1,441 @@
+{
+  "id": "bib-7-shiyouhenkou-7",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 7,
+  "titleDe": "Mail: Änderungen beim Abo-Versand",
+  "title": [
+    {"t": "定期", "r": "ていき", "g": "regelmäßig", "j": 3},
+    {"t": "配送", "r": "はいそう", "g": "Lieferung"},
+    {"t": "サービス", "g": "Versorgung", "j": 3},
+    {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+    {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "定期", "r": "ていき", "g": "regelmäßig", "j": 3},
+        {"t": "配送", "r": "はいそう", "g": "Lieferung"},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お客様", "r": "おきゃくさま", "ruby": [["お", ""], ["客様", "きゃくさま"]], "g": "Sie (als Gast)"},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "、"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "便", "r": "びん", "g": "Verbindung (Bus)", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "厚く", "r": "あつく", "ruby": [["厚", "あつ"], ["く", ""]], "b": "厚い", "g": "herzlich", "j": 5},
+        {"t": "御礼", "r": "おんれい", "g": "Dank"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "jedes Mal wenn", "j": 3},
+        {"t": "、"},
+        {"t": "配送", "r": "はいそう", "g": "Lieferung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "関わる", "r": "かかわる", "ruby": [["関", "かか"], ["わる", ""]], "g": "betreffen", "j": 2},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上昇", "r": "じょうしょう", "g": "Anstieg", "j": 1, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "伴い", "r": "ともない", "ruby": [["伴", "ともな"], ["い", ""]], "b": "伴う", "g": "(に伴い = im Zuge von)", "j": 1, "gr": "g1"},
+        {"t": "、"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "一日", "r": "ついたち", "g": "ein Tag", "j": 5},
+        {"t": "お届け", "r": "おとどけ", "ruby": [["お", ""], ["届", "とど"], ["け", ""]], "g": "abgeben, melden"},
+        {"t": "分", "r": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "下記", "r": "かき", "g": "unten genannt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Angesichts gestiegener Lieferkosten werden wir den Service ab den Lieferungen vom 1. April wie folgt ändern."
+    },
+    {
+      "tokens": [
+        {"t": "第一", "r": "だいいち", "g": "erstens", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "送料", "r": "そうりょう", "g": "Versandkosten", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一回あたり", "r": "いちかいあたり", "ruby": [["一回", "いちかい"], ["あたり", ""]], "g": "pro Mal"},
+        {"t": "五百円", "r": "ごひゃくえん", "g": "500 Yen"},
+        {"t": "から", "g": "aus"},
+        {"t": "六百五十円", "r": "ろっぴゃくごじゅうえん", "g": "650 Yen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "改定", "r": "かいてい", "g": "Änderung", "j": 1},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Erstens wird die Liefergebühr von 500 auf 650 Yen pro Lieferung angehoben."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "五千円", "r": "ごせんえん", "g": "5000 Yen"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "送料", "r": "そうりょう", "g": "Versandkosten", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bei einer Einzelbestellung ab 5000 Yen bleibt die Lieferung jedoch wie bisher kostenlos."
+    },
+    {
+      "tokens": [
+        {"t": "第二", "r": "だいに", "g": "zweite(r)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "お届け", "r": "おとどけ", "ruby": [["お", ""], ["届", "とど"], ["け", ""]], "g": "abgeben, melden"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "お届け", "r": "おとどけ", "ruby": [["お", ""], ["届", "とど"], ["け", ""]], "g": "abgeben, melden"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "新たに", "r": "あらたに", "ruby": [["新", "あら"], ["たに", ""]], "b": "新た", "g": "neu", "j": 3},
+        {"t": "設けます", "r": "もうけます", "ruby": [["設", "もう"], ["けます", ""]], "b": "設ける", "g": "einrichten", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zweitens bieten wir neben der wöchentlichen neu eine Lieferung alle zwei Wochen an."
+    },
+    {
+      "tokens": [
+        {"t": "第三", "r": "だいさん", "g": "drittens"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "注文書", "r": "ちゅうもんしょ", "g": "Bestellformular"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "配布", "r": "はいふ", "g": "Verteilung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五月末", "r": "ごがつまつ", "g": "Ende Mai"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "終了", "r": "しゅうりょう", "g": "Ende", "j": 2},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "六月", "r": "ろくがつ", "g": "Juni"},
+        {"t": "以降", "r": "いこう", "g": "ab", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Drittens wird die Ausgabe der Papierbestellscheine Ende Mai eingestellt; ab Juni bestellen Sie über die Website oder telefonisch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お届け", "r": "おとどけ", "ruby": [["お", ""], ["届", "とど"], ["け", ""]], "g": "abgeben, melden"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "回数", "r": "かいすう", "g": "Anzahl", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お手続き", "r": "おてつづき", "ruby": [["お", ""], ["手続", "てつづ"], ["き", ""]], "g": "Verfahren (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer die Lieferhäufigkeit ändern möchte, erledigt das bitte bis zum 20. März."
+    },
+    {
+      "tokens": [
+        {"t": "期日", "r": "きじつ", "g": "Termin", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お申し出", "r": "おもうしで", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["出", "で"]], "g": "sich melden"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "お届け", "r": "おとどけ", "ruby": [["お", ""], ["届", "とど"], ["け", ""]], "g": "abgeben, melden"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "続きます", "r": "つづきます", "ruby": [["続", "つづ"], ["きます", ""]], "b": "続く", "g": "anhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Melden Sie sich nicht bis zum Stichtag, läuft die jetzige wöchentliche Lieferung weiter."
+    },
+    {
+      "tokens": [
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "改定", "r": "かいてい", "g": "Änderung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おやめ", "g": "(おやめになる = aufhören, höflich)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "手数料", "r": "てすうりょう", "g": "Gebühr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いただきません", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Auch wenn Sie wegen dieser Änderung kündigen möchten, erheben wir keine Gebühr."
+    },
+    {
+      "tokens": [
+        {"t": "ご負担", "r": "ごふたん", "ruby": [["ご", ""], ["負担", "ふたん"]], "g": "von Ihnen zu tragen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "心苦しい", "r": "こころぐるしい", "ruby": [["心苦", "こころぐる"], ["しい", ""]], "g": "unangenehm (jemandem gegenüber)"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "g": "äußerst", "j": 2},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "品質", "r": "ひんしつ", "g": "Qualität", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "保つよう", "r": "たもつよう", "ruby": [["保", "たも"], ["つよう", ""]], "b": "保つ", "g": "erhalten wollen", "j": 1},
+        {"t": "一層", "r": "いっそう", "g": "noch mehr", "j": 3},
+        {"t": "努めて", "r": "つとめて", "ruby": [["努", "つと"], ["めて", ""]], "b": "努める", "g": "sich bemühen", "j": 2},
+        {"t": "まいります", "b": "まいる", "g": "(bescheiden) tun, gehen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "何とぞ", "r": "なにとぞ", "ruby": [["何", "なに"], ["とぞ", ""]], "g": "bitte (förmlich)", "j": 1},
+        {"t": "ご理解", "r": "ごりかい", "ruby": [["ご", ""], ["理解", "りかい"]], "g": "Verständnis (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "賜りますよう", "r": "たまわりますよう", "ruby": [["賜", "たまわ"], ["りますよう", ""]], "b": "賜る", "g": "erhalten (sehr höflich)", "j": 1, "gr": "g2"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Es ist uns äußerst unangenehm, Sie zu belasten, doch wir werden uns noch mehr um gleichbleibende Qualität bemühen und bitten herzlich um Ihr Verständnis."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に伴い",
+      "j": 2,
+      "de": "„einhergehend mit“.",
+      "ex": "{工事|こうじ}に{伴|ともな}い、{道|みち}が{閉鎖|へいさ}される。",
+      "exDe": "Wegen der Bauarbeiten wird die Straße gesperrt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜賜りますよう",
+      "j": 2,
+      "de": "höchst förmliche Bitte.",
+      "ex": "ご{支援|しえん}を{賜|たまわ}りますようお{願|ねが}いいたします。",
+      "exDe": "Wir bitten um Ihre Unterstützung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "サービス内容が変更されることになった理由は何か。",
+      "qDe": "Warum wird geändert?",
+      "options": ["品物を運ぶ費用が高くなってきたから。", "利用する客の数が、急に増えすぎたから。", "紙の注文書が、手に入らなくなったから。", "野菜の品質が、下がってしまったから。"],
+      "answer": 0,
+      "explain": "Satz 3: gestiegene Versandkosten.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt gestiegene Lieferkosten.",
+          "ja": "配送の費用が上がったからです。",
+          "stellen": [[2, "配送に関わる費用の上昇"]]
+        },
+        {
+          "de": "Kundenzahlen werden nicht genannt.",
+          "ja": "客の数の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Ende der Formulare ist eine Folge.",
+          "ja": "注文書の終了は変更の一つです。",
+          "stellen": [[6, "注文書の配布は"]]
+        },
+        {
+          "de": "Die Qualität soll gehalten werden.",
+          "ja": "品質を{保|たも}つと言っています。",
+          "stellen": [[10, "品質を保つ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "四月以降に四千円{分|ぶん}を一回注文した場合、送料はいくらか。",
+      "qDe": "Versandkosten bei 4.000 Yen ab April?",
+      "options": ["{無料|むりょう}", "五百円", "六百五十円", "千百五十円"],
+      "answer": 2,
+      "explain": "Sätze 4 und 5: unter 5.000 Yen gilt 650 Yen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Kostenlos erst ab 5.000 Yen.",
+          "ja": "五千円以上でないと{無料|むりょう}になりません。",
+          "stellen": [[4, "五千円以上"]]
+        },
+        {
+          "de": "Das ist der alte Preis.",
+          "ja": "これは変更前の料金です。",
+          "stellen": [[3, "五百円から"]]
+        },
+        {
+          "de": "Unter der Grenze gilt der neue Satz.",
+          "ja": "新しい送料がかかります。",
+          "stellen": [[3, "六百五十円に改定"]]
+        },
+        {
+          "de": "Addiert wird nichts.",
+          "ja": "二つを足しません。",
+          "stellen": [[3, "改定"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "三月二十日までに何も連絡しなかった場合、どうなるか。",
+      "qDe": "Was gilt ohne Meldung?",
+      "options": ["サービスが、{自動的|じどうてき}に解約される。", "引き続き、毎週品物が届けられる。", "二週間に一度の配送に切り替わる。", "電話で確認があるまで、配送が止まる。"],
+      "answer": 1,
+      "explain": "Satz 9: wöchentliche Lieferung bleibt.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Gekündigt wird nicht automatisch.",
+          "ja": "解約にはなりません。",
+          "stellen": [[8, "お届けが続きます"]]
+        },
+        {
+          "de": "Das umschreibt die Fortsetzung des Wochenrhythmus.",
+          "ja": "今の毎週のお届けが続きます。",
+          "stellen": [[8, "毎週お届けが続きます"]]
+        },
+        {
+          "de": "Umgestellt wird nur auf Antrag.",
+          "ja": "手続きしなければ変わりません。",
+          "stellen": [[7, "希望される方は"]]
+        },
+        {
+          "de": "Eine Unterbrechung gibt es nicht.",
+          "ja": "止まるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["六月からは、紙の注文書だけが使える。", "二週間に一回の方法は、{廃止|はいし}される。", "解約する人は、決まった料金を払う必要がある。", "この変更を機にやめる場合も、追加の支払いはない。"],
+      "answer": 3,
+      "explain": "Satz 10: Kündigung ist gebührenfrei.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Genau die Papierformulare enden.",
+          "ja": "紙の注文書は終わります。",
+          "stellen": [[6, "五月末で終了"]]
+        },
+        {
+          "de": "Diese Option wird neu eingeführt.",
+          "ja": "新しくできる方法です。",
+          "stellen": [[5, "新たに設けます"]]
+        },
+        {
+          "de": "Eine Gebühr fällt nicht an.",
+          "ja": "手数料はいりません。",
+          "stellen": [[9, "手数料はいただきません"]]
+        },
+        {
+          "de": "Das umschreibt die gebührenfreie Kündigung.",
+          "ja": "解約の手数料はかかりません。",
+          "stellen": [[9, "おやめになることを考える場合も"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

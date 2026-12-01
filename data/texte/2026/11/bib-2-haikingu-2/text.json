@@ -1,0 +1,303 @@
+{
+  "id": "bib-2-haikingu-2",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Einladung zum Wandern",
+  "title": [
+    {"t": "ハイキング", "g": "Wandern", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "おさそい", "g": "Einladung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "アンナさん", "g": "Anna (Name)"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ひま", "g": "freie Zeit haben", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Mensch, Person"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "ハイキング", "g": "Wandern", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Es hat sich ergeben, dass ich mit Leuten aus der Firma auf dem Midori-Berg wandern gehe."
+    },
+    {
+      "tokens": [
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いって", "b": "いう", "g": "(といっても = auch wenn man sagt)", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "高くない", "r": "たかくない", "ruby": [["高", "たか"], ["くない", ""]], "b": "高い", "g": "hoch", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "八時半", "r": "はちじはん", "g": "halb neun"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "北口", "r": "きたぐち", "g": "Nordausgang"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集まります", "r": "あつまります", "ruby": [["集", "あつ"], ["まります", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wir treffen uns um halb neun morgens am Nordausgang des Bahnhofs."
+    },
+    {
+      "tokens": [
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふったら", "b": "ふる", "g": "fallen", "j": 5},
+        {"t": "中止", "r": "ちゅうし", "g": "Absage", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "知らせます", "r": "しらせます", "ruby": [["知", "し"], ["らせます", ""]], "b": "知る", "g": "benachrichtigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei Regen fällt es aus, und ich sage dir bis sieben Uhr per E-Mail Bescheid."
+    },
+    {
+      "tokens": [
+        {"t": "行ける", "r": "いける", "ruby": [["行", "い"], ["ける", ""]], "g": "hingehen können", "j": 1, "gr": "g3"},
+        {"t": "か", "g": "oder", "gr": "g3"},
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g3"},
+        {"t": "か", "g": "oder", "gr": "g3"},
+        {"t": "、"},
+        {"t": "木曜日", "r": "もくようび", "g": "Donnerstag", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おへんじ", "g": "Antwort"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bitte antworte bis Donnerstag, ob du mitkommen kannst."
+    },
+    {
+      "tokens": [
+        {"t": "マイ", "g": "Mai (Name)", "j": 1},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになる",
+      "j": 4,
+      "de": "Verb + ことになる: es hat sich ergeben, dass …",
+      "ex": "{来月|らいげつ}、ひっこすことになりました。",
+      "exDe": "Es steht fest, dass ich nächsten Monat umziehe."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜といっても",
+      "j": 3,
+      "de": "… といっても: auch wenn man … sagt (Einschränkung).",
+      "ex": "{料理|りょうり}といっても、サラダだけです。",
+      "exDe": "Kochen ist zu viel gesagt – es ist nur Salat."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かどうか",
+      "j": 4,
+      "de": "Satz + かどうか: ob … (oder nicht).",
+      "ex": "{行|い}くかどうか、まだ{分|わ}かりません。",
+      "exDe": "Ob ich gehe, weiß ich noch nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールは何のためですか。",
+      "qDe": "Wozu dient die Mail?",
+      "options": ["仕事の時間をかえるため", "おべんとうを注文するため", "山歩きに来ないか聞くため", "{引|ひ}っこしの手つだいをたのむため"],
+      "answer": 2,
+      "explain": "Satz 3: eine Einladung zur Wanderung.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Um Arbeitszeiten geht es nicht.",
+          "ja": "仕事の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Essen bringt jeder selbst mit.",
+          "ja": "{自分|じぶん}で持ってきます。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: eine Einladung zur Wanderung.",
+          "ja": "ハイキングのさそいです。",
+          "stellen": [[2, "ハイキングに行く"]]
+        },
+        {
+          "de": "Ein Umzug kommt nicht vor.",
+          "ja": "{引|ひ}っこしはありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の日はどうなりますか。",
+      "qDe": "Was passiert bei Regen?",
+      "options": ["ほかの山に行く", "出かけるのをやめる", "時間をおそくする", "車で行くことにする"],
+      "answer": 1,
+      "explain": "Satz 7: Die Tour fällt aus.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Ein Ersatzziel gibt es nicht.",
+          "ja": "ほかの山は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Tour fällt aus.",
+          "ja": "中止です。",
+          "stellen": [[6, "中止"]]
+        },
+        {
+          "de": "Verschoben wird nicht.",
+          "ja": "中止と書いてあります。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Auto kommt nicht vor.",
+          "ja": "車の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "アンナさんは何をしなければなりませんか。",
+      "qDe": "Was soll Anna tun?",
+      "options": ["日よう日までにお金をはらう", "七時までにべんとうを作る", "土よう日に駅で友だちを待つ", "木よう日までに{返事|へんじ}をする"],
+      "answer": 3,
+      "explain": "Satz 8: bis Donnerstag antworten.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Geld wird nicht verlangt.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sieben Uhr betrifft die Absage-Mail.",
+          "ja": "七時は知らせの時間です。",
+          "stellen": []
+        },
+        {
+          "de": "Samstag kommt nicht vor.",
+          "ja": "土曜日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: bis Donnerstag antworten.",
+          "ja": "木曜日までにへんじをします。",
+          "stellen": [[7, "木曜日までに"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「北口」の読み方はどれですか。",
+      "qDe": "Wie liest man 北口?",
+      "options": ["きたぐち", "にしぐち", "ひがしぐち", "みなみぐち"],
+      "answer": 0,
+      "explain": "北口 liest man きたぐち.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: 北口 liest man きたぐち.",
+          "ja": "北口（きたぐち）です。",
+          "stellen": [[4, "北口"]]
+        },
+        {
+          "de": "にしぐち schreibt man 西口.",
+          "ja": "にしぐちは西口です。",
+          "stellen": []
+        },
+        {
+          "de": "ひがしぐち schreibt man 東口.",
+          "ja": "ひがしぐちは東口です。",
+          "stellen": []
+        },
+        {
+          "de": "みなみぐち schreibt man 南口.",
+          "ja": "みなみぐちは南口です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

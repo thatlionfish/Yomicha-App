@@ -1,0 +1,118 @@
+{
+ "titel": "My first karaoke",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "(Zugehörigkeit)": "(of)",
+  "Karaoke": "karaoke",
+  "Japan": "Japan",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "kommen": "to come",
+  "aus": "from",
+  "gehen": "to go",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Lied": "song",
+  "(Subjekt)": "(subject)",
+  "ungeschickt": "clumsy, bad at",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "weil": "because",
+  "Anfang": "beginning",
+  "zuhören": "to listen",
+  "nur": "only",
+  "Absicht": "intention",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "(ところが = jedoch)": "(ところが = however)",
+  "Freund, Freundin": "friend",
+  "Land": "country",
+  "(Objekt)": "(object)",
+  "entdecken": "to discover",
+  "hineintun": "to put in",
+  "(ungewollt) tun": "to end up",
+  "Herzklopfen haben": "to be nervous",
+  "tun, machen": "to do",
+  "während (gleichzeitig)": "while",
+  "Mikrofon": "microphone",
+  "halten": "to hold",
+  "und": "and",
+  "alle": "everyone",
+  "Hand": "hand",
+  "klopfen": "to beat",
+  "(für mich) tun": "to do (for me)",
+  "singen": "to sing",
+  "während": "while",
+  "allmählich": "gradually",
+  "schön": "fun",
+  "werden": "to become",
+  "enden, fertig sein": "to finish",
+  "Zeit, wenn": "time, when",
+  "noch (ein)": "one more",
+  "ein Mal": "one time",
+  "sagen": "to say",
+  "Überraschung": "surprise",
+  "machen": "to make",
+  "am Ende": "in the end",
+  "Kehle": "throat",
+  "weh": "painful",
+  "bis": "until",
+  "drei Stunden": "three hours",
+  "auch": "also"
+ },
+ "fragen": [
+  {
+   "frage": "What was the plan at first?",
+   "erklaerung": "Sentence 2: only to listen.",
+   "gruende": [
+    "Correct: only to listen.",
+    "They had no plan to sing.",
+    "Leaving early is not mentioned.",
+    "Choosing songs is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why did they end up singing?",
+   "erklaerung": "Sentence 3: a friend entered a song.",
+   "gruende": [
+    "They say they are bad at singing.",
+    "No staff appears.",
+    "No game was played.",
+    "Correct: a friend entered a song."
+   ]
+  },
+  {
+   "frage": "How did the feeling change?",
+   "erklaerung": "Sentence 5: it gradually became fun.",
+   "gruende": [
+    "It became fun instead.",
+    "Sleepiness is not mentioned.",
+    "Correct: it gradually became fun.",
+    "No homesickness."
+   ]
+  },
+  {
+   "frage": "How is 下手 read?",
+   "erklaerung": "下手 is read へた.",
+   "gruende": [
+    "じょうず is written 上手.",
+    "Correct: 下手 is read へた.",
+    "きらい is written 嫌い.",
+    "にがて is written 苦手."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + つもりだ: to intend to …",
+   "beispiel": "I plan to go home in summer."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + しまう: completely / unfortunately",
+   "beispiel": "I ended up forgetting my wallet."
+  }
+ },
+ "saetze": {
+  "1": "I'm bad at singing, so at first I only meant to listen.",
+  "2": "But my friend found a song from my country and went ahead and put it on.",
+  "4": "As I sang, it gradually became fun."
+ }
+}

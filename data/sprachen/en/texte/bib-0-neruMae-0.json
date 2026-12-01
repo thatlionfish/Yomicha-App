@@ -1,0 +1,49 @@
+{
+ "titel": "Before bed",
+ "woerter": {
+  "schlafen gehen": "to go to bed",
+  "vor": "before",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Abend, Nacht": "evening, night",
+  "warm": "warm",
+  "Bad": "bath",
+  "hineingehen, enthalten sein": "to go in, be inside",
+  "danach": "after",
+  "Milch": "milk",
+  "(Objekt)": "(object)",
+  "trinken": "to drink",
+  "Smartphone": "smartphone",
+  "(Thema)": "(topic)",
+  "Schreibtisch": "desk",
+  "(vorsorglich) tun": "to do (in advance)",
+  "und dann": "and then",
+  "bald": "soon",
+  "schlafen": "to sleep"
+ },
+ "fragen": [
+  {
+   "frage": "What is drunk after the bath?",
+   "erklaerung": "Sentence 2: milk.",
+   "gruende": [
+    "No coffee.",
+    "Correct: milk.",
+    "No beer.",
+    "No black tea."
+   ]
+  },
+  {
+   "frage": "Where is the phone?",
+   "erklaerung": "Sentence 3: on the desk.",
+   "gruende": [
+    "Not on the bed.",
+    "No bag.",
+    "Not in the bath.",
+    "Correct: on the desk."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "After that, I drink milk.",
+  "2": "I put my smartphone on the desk."
+ }
+}

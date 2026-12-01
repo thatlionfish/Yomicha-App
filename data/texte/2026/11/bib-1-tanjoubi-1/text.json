@@ -1,0 +1,289 @@
+{
+  "id": "bib-1-tanjoubi-1",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 1,
+  "titleDe": "Zettel zur Geburtstagsfeier",
+  "title": [
+    {"t": "パーティー", "g": "Party, Feier", "j": 5},
+    {"t": "の"},
+    {"t": "メモ", "g": "Notiz, Zettel", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "アンさん", "g": "Ann (Name)"}, {"t": "へ"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächste(r)", "j": 4},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ケンさん", "g": "Ken (Name)"},
+        {"t": "の"},
+        {"t": "たんじょう", "g": "Geburt (たんじょうび = Geburtstag)", "j": 3},
+        {"t": "び", "g": "Tag (in たんじょうび)", "j": 1},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Diesen Samstag hat Ken Geburtstag."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "で"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "パーティー", "g": "Party, Feier", "j": 5},
+        {"t": "を"},
+        {"t": "します", "b": "する", "g": "machen, veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ab sechs Uhr abends mache ich in meinem Zimmer eine kleine Party."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ケンさん", "g": "Ken (Name)"},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch (nicht)", "j": 5},
+        {"t": "いわないで", "b": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sag Ken bitte noch nichts."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "ピザ", "g": "Pizza"},
+        {"t": "と"},
+        {"t": "サラダ", "g": "Salat", "j": 4},
+        {"t": "を"},
+        {"t": "つくります", "b": "つくる", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich mache Pizza und Salat."
+    },
+    {
+      "tokens": [
+        {"t": "アンさん", "g": "Ann (Name)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "を"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "くれません", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Anne, könntest du Saft mitbringen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "うち", "g": "Wohnung, Haus", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "から"},
+        {"t": "北", "r": "きた", "g": "Norden", "j": 5},
+        {"t": "へ"},
+        {"t": "あるいて", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
+        {"t": "五", "r": "ご", "j": 5},
+        {"t": "ふん", "g": "Minuten", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Mein Haus ist fünf Minuten zu Fuß nördlich vom Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "の"},
+        {"t": "うち", "g": "Wohnung, Haus", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "リナ", "g": "Rina (Name)"}, {"t": "より", "gr": "g3"}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないでください",
+      "j": 5,
+      "de": "ない-Form + でください: „bitte nicht …“.",
+      "ex": "ここでたばこをすわないでください。",
+      "exDe": "Bitte rauchen Sie hier nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれませんか",
+      "j": 4,
+      "de": "て-Form + くれませんか: Bitte unter Freunden („könntest du …?“).",
+      "ex": "{手|て}つだってくれませんか。",
+      "exDe": "Könntest du mir helfen?"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜より",
+      "j": 5,
+      "de": "Am Briefende: „von …“.",
+      "ex": "{母|はは}より",
+      "exDe": "Von Mama"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメモで、いちばんつたえたいことは何ですか。",
+      "qDe": "Was möchte die Notiz vor allem mitteilen?",
+      "options": ["パーティーに来てほしい", "ケーキをつくってほしい", "ひっこしをてつだってほしい", "えきまでむかえに来てほしい"],
+      "answer": 0,
+      "explain": "Satz 3 und 6: Es gibt eine Geburtstagsfeier, und Ann soll etwas mitbringen – also kommen.",
+      "evidence": [2, 5],
+      "why": [
+        {
+          "de": "Die Einladung zur Feier ist der Kern – Ann soll kommen und Getränke mitbringen.",
+          "ja": "アンさんにパーティーに来てほしいです。",
+          "stellen": [[2, "パーティーをします"], [5, "もって来てくれませんか"]]
+        },
+        {
+          "de": "Von Kuchen ist nicht die Rede; Rina macht Pizza und Salat selbst.",
+          "ja": "ケーキは出てきません。",
+          "stellen": [[4, "ピザとサラダをつくります"]]
+        },
+        {
+          "de": "Ein Umzug kommt nicht vor.",
+          "ja": "ひっこしは出てきません。",
+          "stellen": [[2, "パーティー"]]
+        },
+        {
+          "de": "Um Abholen bittet Rina nicht – sie erklärt den Weg.",
+          "ja": "むかえに来るとは書いてありません。",
+          "stellen": [[6, "えきから北へ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "アンさんがもって行くものは何ですか。",
+      "qDe": "Was soll Ann mitbringen?",
+      "options": ["ピザ", "サラダ", "{飲|の}みもの", "ケンさんへのプレゼント"],
+      "answer": 2,
+      "explain": "Satz 6: ジュースをもって来てくれませんか – Saft ist ein Getränk.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Pizza macht Rina selbst.",
+          "ja": "ピザはリナさんがつくります。",
+          "stellen": [[4, "わたしはピザ"]]
+        },
+        {
+          "de": "Auch den Salat macht Rina.",
+          "ja": "サラダもリナさんがつくります。",
+          "stellen": [[4, "サラダをつくります"]]
+        },
+        {
+          "de": "ジュース ist ein Getränk – genau darum bittet Rina.",
+          "ja": "ジュースは「{飲|の}みもの」です。",
+          "stellen": [[5, "ジュースをもって来て"]]
+        },
+        {
+          "de": "Ein Geschenk wird nicht erwähnt.",
+          "ja": "プレゼントのことは書いてありません。",
+          "stellen": [[5, "ジュース"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ケンさんについて、{正|ただ}しいものはどれですか。",
+      "qDe": "Was stimmt über Ken?",
+      "options": ["パーティーのじゅんびをしている", "パーティーのことを、まだしらない", "{土曜日|どようび}はしごとがある", "ピザをつくってくる"],
+      "answer": 1,
+      "explain": "Satz 4: まだいわないでください – er soll noch nichts erfahren.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Vorbereitet wird die Feier von Rina; Ken soll nichts davon hören.",
+          "ja": "じゅんびをするのはリナさんです。",
+          "stellen": [[3, "まだいわないでください"]]
+        },
+        {
+          "de": "Wenn man ihm noch nichts sagen soll, weiß er noch nichts davon.",
+          "ja": "ケンさんはまだしりません。",
+          "stellen": [[3, "ケンさんには、まだいわないでください"]]
+        },
+        {
+          "de": "Von Kens Arbeit steht nichts da.",
+          "ja": "ケンさんのしごとは出てきません。",
+          "stellen": [[1, "ケンさんのたんじょうび"]]
+        },
+        {
+          "de": "Die Pizza macht Rina, nicht Ken.",
+          "ja": "ピザはリナさんがつくります。",
+          "stellen": [[4, "ピザとサラダをつくります"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「北」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 北?",
+      "options": ["みなみ", "ひがし", "にし", "きた"],
+      "answer": 3,
+      "explain": "北 liest man きた (Norden).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "みなみ ist der Süden (南).",
+          "ja": "「みなみ」は「南」です。",
+          "stellen": [[6, "北"]]
+        },
+        {
+          "de": "ひがし ist der Osten (東).",
+          "ja": "「ひがし」は「東」です。",
+          "stellen": [[6, "北"]]
+        },
+        {
+          "de": "にし ist der Westen (西).",
+          "ja": "「にし」は「西」です。",
+          "stellen": [[6, "北"]]
+        },
+        {
+          "de": "北 liest man きた: Norden.",
+          "ja": "「北」は「きた」と読みます。",
+          "stellen": [[6, "北"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,335 @@
+{
+  "id": "bib-3-tokei-3",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "E-Mail ans Hotel: vergessene Uhr",
+  "title": [
+    {"t": "忘れ物", "r": "わすれもの", "ruby": [["忘", "わす"], ["れ", ""], ["物", "もの"]], "g": "liegen gelassener Gegenstand", "j": 4},
+    {"t": "に"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+    {"t": "の"},
+    {"t": "おたずね", "g": "Anfrage"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "青空", "r": "あおぞら", "g": "blauer Himmel (hier: Name)"},
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "の"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An das Team des Hotels Aozora."
+    },
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "に"},
+        {"t": "そちら", "g": "bei Ihnen", "j": 5},
+        {"t": "に"},
+        {"t": "とまった", "b": "とまる", "g": "übernachten", "j": 5},
+        {"t": "山下", "r": "やました", "g": "Yamashita (Name)"},
+        {"t": "と"},
+        {"t": "申します", "r": "もうします", "ruby": [["申", "もう"], ["します", ""]], "b": "申す", "g": "heißen (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Mein Name ist Yamashita, ich habe am 20. November bei Ihnen übernachtet."
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "heimkehren", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "を"},
+        {"t": "忘れた", "r": "わすれた", "ruby": [["忘", "わす"], ["れた", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が"},
+        {"t": "つきました", "b": "つく", "g": "気がつく = bemerken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Nach meiner Heimkehr habe ich bemerkt, dass ich meine Uhr im Zimmer vergessen habe."
+    },
+    {
+      "tokens": [
+        {"t": "おそらく", "g": "wahrscheinlich", "j": 3},
+        {"t": "、"},
+        {"t": "まくら", "g": "Kopfkissen", "j": 2},
+        {"t": "の"},
+        {"t": "そば", "g": "neben, Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "に"},
+        {"t": "置いた", "r": "おいた", "ruby": [["置", "お"], ["いた", ""]], "b": "置く", "g": "legen, stellen", "j": 5, "gr": "g1"},
+        {"t": "まま", "g": "so, wie es ist", "j": 4, "gr": "g1"},
+        {"t": "だ", "gr": "g1"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wahrscheinlich liegt sie noch auf dem kleinen Tisch neben dem Kopfkissen."
+    },
+    {
+      "tokens": [
+        {"t": "黒い", "r": "くろい", "ruby": [["黒", "くろ"], ["い", ""]], "g": "schwarz", "j": 5},
+        {"t": "ベルト", "g": "Armband, Gurt", "j": 3},
+        {"t": "の"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "裏", "r": "うら", "g": "Rückseite", "j": 4},
+        {"t": "に"},
+        {"t": "アルファベット", "g": "lateinische Buchstaben"},
+        {"t": "で"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "が"},
+        {"t": "入っています", "r": "はいっています", "ruby": [["入", "はい"], ["っています", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es ist eine Uhr mit schwarzem Armband, auf der Rückseite steht mein Name in lateinischen Buchstaben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "に"},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "から"},
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig, kostbar", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sie ist ein wertvolles Geschenk meines Vaters zum Studienbeginn, deshalb mache ich mir große Sorgen."
+    },
+    {
+      "tokens": [
+        {"t": "もし", "g": "falls", "j": 4},
+        {"t": "見つかりましたら", "r": "みつかりましたら", "ruby": [["見", "み"], ["つかりましたら", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "、"},
+        {"t": "着払い", "r": "ちゃくばらい", "ruby": [["着払", "ちゃくばら"], ["い", ""]], "g": "Nachnahme (Empfänger zahlt)"},
+        {"t": "で"},
+        {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4, "gr": "g2"},
+        {"t": "いただけない", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g2"},
+        {"t": "でしょう", "b": "です", "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Falls sie gefunden wird, könnten Sie sie mir unfrei zusenden, also mit Porto zu meinen Lasten?"
+    },
+    {
+      "tokens": [
+        {"t": "お手数", "r": "おてすう", "ruby": [["お", ""], ["手数", "てすう"]], "g": "Ihre Mühe"},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か"},
+        {"t": "だけ"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)"},
+        {"t": "を"},
+        {"t": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g3"},
+        {"t": "と", "gr": "g3"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3, "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Entschuldigen Sie die Mühe; ich wäre dankbar für eine Antwort, ob sie da ist oder nicht."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たまま",
+      "j": 3,
+      "de": "た-Form + まま: etwas bleibt in diesem Zustand.",
+      "ex": "{電気|でんき}をつけたまま{寝|ね}てしまった。",
+      "exDe": "Ich bin eingeschlafen, während das Licht noch an war."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただけないでしょうか",
+      "j": 3,
+      "de": "て-Form + いただけないでしょうか: sehr höfliche Bitte.",
+      "ex": "もう{一度|いちど}{説明|せつめい}していただけないでしょうか。",
+      "exDe": "Könnten Sie es bitte noch einmal erklären?"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜と幸いです",
+      "j": 3,
+      "de": "… いただけると幸いです: Ich würde mich freuen, wenn … (förmlich).",
+      "ex": "{早|はや}めにご{返事|へんじ}をいただけると{幸|さいわ}いです。",
+      "exDe": "Ich wäre für eine baldige Antwort dankbar."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールを書いた一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der wichtigste Zweck dieser E-Mail?",
+      "options": ["ホテルの部屋を予約するため", "部屋のサービスにお礼を言うため", "こわれた時計の代金を払ってもらうため", "部屋に残してきた物をさがしてもらうため"],
+      "answer": 3,
+      "explain": "Sätze 3 und 7: Die Uhr soll gesucht und geschickt werden.",
+      "evidence": [2, 6],
+      "why": [
+        {
+          "de": "Reserviert wird nichts; der Aufenthalt ist vorbei.",
+          "ja": "もうとまった後です。",
+          "stellen": [[1, "そちらにとまった"]]
+        },
+        {
+          "de": "Gedankt wird für nichts.",
+          "ja": "お礼のメールではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Uhr ist nicht kaputt, sondern vergessen.",
+          "ja": "時計は忘れ物です。",
+          "stellen": [[2, "時計を忘れた"]]
+        },
+        {
+          "de": "Umschreibt 部屋に時計を忘れた und die Bitte um Antwort.",
+          "ja": "忘れた時計をさがしてほしいのです。",
+          "stellen": [[2, "部屋に時計を忘れた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山下さんは、時計がどこにあると考えているか。",
+      "qDe": "Wo vermutet Yamashita die Uhr?",
+      "options": ["受付のカウンターの上", "ねる場所の近くの台の上", "ふろ場の中", "{自分|じぶん}のかばんの中"],
+      "answer": 1,
+      "explain": "Satz 4: auf dem Tischchen neben dem Kopfkissen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "An der Rezeption war die Uhr nicht.",
+          "ja": "受付だとは書いてありません。",
+          "stellen": [[0, "青空ホテル"]]
+        },
+        {
+          "de": "まくらのそばのテーブル heißt: nahe beim Bett.",
+          "ja": "まくらのそばのテーブルです。",
+          "stellen": [[3, "まくらのそばの小さいテーブル"]]
+        },
+        {
+          "de": "Das Bad kommt nicht vor.",
+          "ja": "ふろ場の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Dann wäre sie nicht im Zimmer vergessen.",
+          "ja": "部屋に忘れたと書いてあります。",
+          "stellen": [[2, "部屋に時計を忘れた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この時計が山下さんにとって大切なのは、なぜか。",
+      "qDe": "Warum ist die Uhr für Yamashita wichtig?",
+      "options": ["とても高いお金を出して買ったから", "{自分|じぶん}で名前を書き入れたから", "家族からのおくり物だから", "毎日の仕事で必ず使うから"],
+      "answer": 2,
+      "explain": "Satz 6: ein Geschenk vom Vater zum Studienbeginn.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Gekauft hat Yamashita sie nicht.",
+          "ja": "お父さんからもらいました。",
+          "stellen": [[5, "父からもらった"]]
+        },
+        {
+          "de": "Wer den Namen eingravierte, steht nicht da.",
+          "ja": "名前はありますが、理由ではありません。",
+          "stellen": [[4, "私の名前が入っています"]]
+        },
+        {
+          "de": "Umschreibt 父からもらった.",
+          "ja": "お父さんがくれた物だからです。",
+          "stellen": [[5, "父からもらった大切な物"]]
+        },
+        {
+          "de": "Von der Arbeit ist nicht die Rede.",
+          "ja": "仕事の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "時計が見つかった場合、山下さんはどうしてほしいと考えているか。",
+      "qDe": "Was soll geschehen, wenn die Uhr gefunden wird?",
+      "options": ["送料は受け取る山下さんが払う形で、送ってほしい", "山下さんが取りに行くまで、{預|あず}かってほしい", "ホテルが送料を出して、送ってほしい", "電話で知らせるだけにしてほしい"],
+      "answer": 0,
+      "explain": "Satz 7: 着払い – bezahlt wird beim Empfang.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Umschreibt 着払いで送って.",
+          "ja": "着払いは、受け取る人がお金を払います。",
+          "stellen": [[6, "着払いで送って"]]
+        },
+        {
+          "de": "Yamashita will nicht selbst kommen, sondern bittet um Versand.",
+          "ja": "送ってほしいと書いています。",
+          "stellen": [[6, "送っていただけないでしょうか"]]
+        },
+        {
+          "de": "Beim 着払い zahlt nicht der Absender.",
+          "ja": "ホテルは送料を払いません。",
+          "stellen": [[6, "着払い"]]
+        },
+        {
+          "de": "Ein Anruf wird nicht verlangt.",
+          "ja": "電話の話はありません。",
+          "stellen": [[7, "お返事"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

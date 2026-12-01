@@ -1,0 +1,256 @@
+{
+  "id": "bib-1-tomoie-1",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Bei einem Freund zu Besuch",
+  "title": [
+    {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "うち", "g": "Zuhause", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ケンさん", "g": "Ken (Name)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ケンさん", "g": "Ken (Name)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ちかく", "b": "ちかい", "g": "Nähe; 〜のちかく = in der Nähe von …", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Kens Haus liegt in der Nähe des Flusses."
+    },
+    {
+      "tokens": [
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくって", "b": "つくる", "g": "machen, zubereiten", "j": 5, "gr": "g1"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "からくない", "b": "からい", "g": "nicht scharf", "j": 5, "bg": "scharf"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es war ein mildes Curry und sehr lecker."
+    },
+    {
+      "tokens": [
+        {"t": "食べた", "r": "たべた", "ruby": [["食", "た"], ["べた", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ゲーム", "g": "Spiel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かえる", "g": "heimgehen", "j": 5},
+        {"t": "時", "r": "とき", "g": "(時には = manchmal)", "j": 5},
+        {"t": "、"},
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "りんご", "g": "Apfel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich ging, hat mir seine Mutter Äpfel mitgegeben."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "Verb (て-Form) + くれる: jemand tut mir einen Gefallen.",
+      "ex": "{兄|あに}がしゃしんをとってくれました。",
+      "exDe": "Mein Bruder hat ein Foto für mich gemacht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜た後",
+      "j": 5,
+      "de": "Verb (た-Form) + 後(で): nachdem …",
+      "ex": "{食|た}べた{後|あと}で、{歩|ある}きます。",
+      "exDe": "Nach dem Essen gehe ich spazieren."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ケンさんのうちはどこですか。",
+      "qDe": "Wo wohnt Ken?",
+      "options": ["{駅|えき}の中", "川のそば", "山の上", "学校の前"],
+      "answer": 1,
+      "explain": "Satz 2: nahe am Fluss.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Bahnhof kommt nicht vor.",
+          "ja": "{駅|えき}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: nahe am Fluss.",
+          "ja": "川のちかくです。",
+          "stellen": [[1, "川のちかく"]]
+        },
+        {
+          "de": "Ein Berg kommt nicht vor.",
+          "ja": "山ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "学校ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "カレーはどうでしたか。",
+      "qDe": "Wie war das Curry?",
+      "options": ["とてもからかった", "つめたくなっていた", "からくなくて、おいしかった", "{少|すく}なくて{足|た}りなかった"],
+      "answer": 2,
+      "explain": "Satz 4: mild und lecker.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Es war gerade nicht scharf.",
+          "ja": "からくないです。",
+          "stellen": []
+        },
+        {
+          "de": "Kalt war es nicht.",
+          "ja": "つめたいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: mild und lecker.",
+          "ja": "からくなくて、おいしいです。",
+          "stellen": [[3, "からくないカレー"]]
+        },
+        {
+          "de": "Zu wenig steht nicht da.",
+          "ja": "{少|すく}ないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かえる時、何をもらいましたか。",
+      "qDe": "Was bekam die Person zum Abschied?",
+      "options": ["くだもの", "ゲーム", "カレーのなべ", "てがみ"],
+      "answer": 0,
+      "explain": "Satz 6: Äpfel, also Obst.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: Äpfel, also Obst.",
+          "ja": "りんごをもらいました。",
+          "stellen": [[5, "りんごをくれました"]]
+        },
+        {
+          "de": "Gespielt wurde nur.",
+          "ja": "ゲームはしただけです。",
+          "stellen": []
+        },
+        {
+          "de": "Der Topf bleibt dort.",
+          "ja": "なべはもらっていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Brief kommt nicht vor.",
+          "ja": "てがみはありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「川」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 川?",
+      "options": ["やま", "うみ", "そら", "かわ"],
+      "answer": 3,
+      "explain": "川 liest man かわ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "やま schreibt man 山.",
+          "ja": "やまは山です。",
+          "stellen": []
+        },
+        {
+          "de": "うみ schreibt man 海.",
+          "ja": "うみは海です。",
+          "stellen": []
+        },
+        {
+          "de": "そら schreibt man 空.",
+          "ja": "そらは空です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 川 liest man かわ.",
+          "ja": "川（かわ）です。",
+          "stellen": [[1, "川"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

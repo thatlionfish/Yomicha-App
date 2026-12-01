@@ -1,0 +1,103 @@
+{
+ "titel": "Cycling to school",
+ "woerter": {
+  "Fahrrad": "bicycle",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Schule": "school",
+  "an": "to",
+  "diesen Monat": "this month",
+  "aus": "from",
+  "gehen": "to go",
+  "vor; vorher": "before; in front",
+  "(Thema)": "(topic)",
+  "Bus": "bus",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "einsteigen": "to ride",
+  "und": "and",
+  "15 Minuten": "15 minutes",
+  "ungefähr": "about",
+  "ist": "is",
+  "Fluss": "river",
+  "(Zugehörigkeit)": "(of)",
+  "Weg": "road",
+  "(Objekt)": "(object)",
+  "rennen": "to run",
+  "sehr": "very",
+  "Gefühl": "feeling",
+  "(Subjekt)": "(subject)",
+  "gut": "good",
+  "Regen": "rain",
+  "Tag": "day",
+  "gefährlich": "dangerous",
+  "weil": "because",
+  "tun, machen": "to do",
+  "Helm": "helmet",
+  "auch": "also",
+  "vergessen": "to forget",
+  "Rückweg": "way back",
+  "ein wenig": "a little",
+  "anstrengend": "tough",
+  "Bewegung, Sport": "exercise",
+  "werden": "to become",
+  "von nun an": "from now on",
+  "weitermachen": "to continue"
+ },
+ "fragen": [
+  {
+   "frage": "How did the writer go before?",
+   "erklaerung": "Sentence 2: by bus.",
+   "gruende": [
+    "No train.",
+    "No car.",
+    "Correct: by bus.",
+    "The bike is new this month."
+   ]
+  },
+  {
+   "frage": "How long does cycling take?",
+   "erklaerung": "Sentence 3: about 15 minutes.",
+   "gruende": [
+    "Not five minutes.",
+    "Correct: about 15 minutes.",
+    "Not 30 minutes.",
+    "Not an hour."
+   ]
+  },
+  {
+   "frage": "What happens on rainy days?",
+   "erklaerung": "Sentence 5: no cycling, the bus instead.",
+   "gruende": [
+    "They take the bus in rain.",
+    "School is not skipped.",
+    "Walking is not mentioned.",
+    "Correct: no cycling, the bus instead."
+   ]
+  },
+  {
+   "frage": "How is 川 read?",
+   "erklaerung": "川 is read かわ.",
+   "gruende": [
+    "Correct: 川 is read かわ.",
+    "やま is written 山.",
+    "そら is written 空.",
+    "いけ is written 池."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + だと: if it is …; by …",
+   "beispiel": "By train it takes ten minutes."
+  },
+  "g2": {
+   "bedeutung": "Verb + の: turns a clause into a noun",
+   "beispiel": "Singing is fun."
+  }
+ },
+ "saetze": {
+  "1": "Before, I took the bus.",
+  "2": "By bicycle it takes about fifteen minutes.",
+  "3": "Riding along the river road feels really good.",
+  "4": "Rainy days are dangerous, so I take the bus."
+ }
+}

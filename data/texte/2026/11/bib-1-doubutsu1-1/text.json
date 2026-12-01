@@ -1,0 +1,271 @@
+{
+  "id": "bib-1-doubutsu1-1",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ein Tag im Zoo",
+  "title": [
+    {"t": "どうぶつえん", "g": "Zoo", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "金よう", "r": "きんよう", "ruby": [["金", "きん"], ["よう", ""]], "g": "(金よう日 = Freitag)"},
+        {"t": "日", "r": "び", "g": "Tag", "j": 5},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "どうぶつえん", "g": "Zoo", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Freitag sind wir mit der ganzen Schule in den Zoo gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "パンダ", "g": "Panda"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ならんでいました", "b": "ならぶ", "g": "aufgereiht sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "ゾウ", "g": "Elefant", "gr": "g1"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g1"},
+        {"t": "好き", "r": "すき", "ruby": [["好", "す"], ["き", ""]], "g": "gern haben", "j": 5, "gr": "g1"},
+        {"t": "です", "g": "ist", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich mag die großen Elefanten."
+    },
+    {
+      "tokens": [
+        {"t": "ゾウ", "g": "Elefant"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "はな", "g": "Nase, Rüssel", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ごくごく", "g": "in großen Schlucken"},
+        {"t": "のんでいました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "下", "r": "もと", "g": "unten", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mittags haben wir unter einem Baum unser Bento gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "かえる", "g": "heimgehen", "j": 5, "gr": "g2"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とりました", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜が好きです",
+      "j": 5,
+      "de": "Nomen + が好き: etwas gern mögen.",
+      "ex": "わたしはねこが{好|す}きです。",
+      "exDe": "Ich mag Katzen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜前に",
+      "j": 5,
+      "de": "Verb (Wörterbuchform) + 前に: bevor …",
+      "ex": "ねる{前|まえ}に{本|ほん}を{読|よ}みます。",
+      "exDe": "Vor dem Schlafen lese ich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "だれと行きましたか。",
+      "qDe": "Mit wem ging die Person hin?",
+      "options": ["かいしゃの人", "{家族|かぞく}だけ", "学校の人たち", "一人"],
+      "answer": 2,
+      "explain": "Satz 1: mit allen aus der Schule.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Eine Firma kommt nicht vor.",
+          "ja": "かいしゃではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Familie kommt nicht vor.",
+          "ja": "{家族|かぞく}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: mit allen aus der Schule.",
+          "ja": "学校のみんなです。",
+          "stellen": [[0, "学校のみんな"]]
+        },
+        {
+          "de": "Allein war die Person nicht.",
+          "ja": "一人ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人が{好|す}きなどうぶつは何ですか。",
+      "qDe": "Welches Tier mag die Person?",
+      "options": ["ゾウ", "パンダ", "ライオン", "さる"],
+      "answer": 0,
+      "explain": "Satz 4: den großen Elefanten.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: den großen Elefanten.",
+          "ja": "ゾウが{好|す}きです。",
+          "stellen": [[3, "ゾウが好き"]]
+        },
+        {
+          "de": "Der Panda ist am beliebtesten, aber nicht der Liebling.",
+          "ja": "パンダは人気があります。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Löwe kommt nicht vor.",
+          "ja": "ライオンはいません。",
+          "stellen": []
+        },
+        {
+          "de": "Affen kommen nicht vor.",
+          "ja": "さるはいません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おべんとうはどこで食べましたか。",
+      "qDe": "Wo wurde gegessen?",
+      "options": ["レストラン", "バスの中", "学校", "木の下"],
+      "answer": 3,
+      "explain": "Satz 6: unter einem Baum.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Ein Restaurant kommt nicht vor.",
+          "ja": "レストランではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Bus kommt nicht vor.",
+          "ja": "バスではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gegessen wurde im Zoo.",
+          "ja": "どうぶつえんで食べました。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: unter einem Baum.",
+          "ja": "木の下です。",
+          "stellen": [[5, "木の下"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「木」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 木?",
+      "options": ["みず", "き", "ひ", "つち"],
+      "answer": 1,
+      "explain": "木 liest man き.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "みず schreibt man 水.",
+          "ja": "みずは水です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 木 liest man き.",
+          "ja": "木（き）です。",
+          "stellen": [[5, "木"]]
+        },
+        {
+          "de": "ひ schreibt man 火.",
+          "ja": "ひは火です。",
+          "stellen": []
+        },
+        {
+          "de": "つち schreibt man 土.",
+          "ja": "つちは土です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

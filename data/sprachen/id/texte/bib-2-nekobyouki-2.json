@@ -1,0 +1,114 @@
+{
+ "titel": "Hari ketika kucingku sakit",
+ "woerter": {
+  "Katze": "kucing",
+  "(Subjekt)": "(subjek)",
+  "Krankheit": "sakit",
+  "werden": "menjadi",
+  "Tag": "hari",
+  "Zuhause": "rumah (sendiri)",
+  "(Zugehörigkeit)": "(dari)",
+  "Mimi (Name)": "Mimi (nama)",
+  "(Thema)": "(topik)",
+  "sonst": "biasanya",
+  "oft": "sering",
+  "essen": "makan",
+  "gestern": "kemarin",
+  "Morgen": "pagi",
+  "was": "apa",
+  "auch": "juga",
+  "ist": "adalah",
+  "Sorge": "khawatir",
+  "Nähe": "dekat",
+  "Tierklinik": "klinik hewan",
+  "an": "untuk",
+  "mitnehmen": "membawa",
+  "gehen": "pergi",
+  "Ärztin, Arzt": "dokter",
+  "Bauch": "perut",
+  "(Objekt)": "(objek)",
+  "untersuchen": "memeriksa",
+  "Erkältung": "flu",
+  "offenbar": "tampaknya",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "sagen": "berkata",
+  "Medizin": "obat",
+  "bekommen": "menerima",
+  "Haus": "rumah",
+  "warm": "hangat",
+  "machen": "membuat",
+  "schlafen legen": "menidurkan",
+  "heute früh": "tadi pagi",
+  "Futter; Mahlzeit": "makanan",
+  "Hälfte": "setengah",
+  "bald": "cepat",
+  "gesund": "sehat",
+  "てほしい = ich wünsche": "ingin",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "ところが = doch, aber": "ところが = tetapi",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa pergi ke klinik?",
+   "erklaerung": "Kalimat 2 dan 3: kucing tidak makan.",
+   "gruende": [
+    "Bukan luka.",
+    "Karena tidak makan apa pun.",
+    "Obat didapat kemudian.",
+    "Justru tidak makan."
+   ]
+  },
+  {
+   "frage": "Apa kata dokter?",
+   "erklaerung": "Kalimat 4: tampaknya flu.",
+   "gruende": [
+    "Belum sehat.",
+    "Hanya flu.",
+    "Tidak cocok.",
+    "Tampaknya flu."
+   ]
+  },
+  {
+   "frage": "Bagaimana Mimi tadi pagi?",
+   "erklaerung": "Kalimat 6: makan setengah.",
+   "gruende": [
+    "Makan setengah.",
+    "Hanya setengah.",
+    "Sudah makan.",
+    "Tidak ke klinik lagi."
+   ]
+  },
+  {
+   "frage": "Mana yang memakai ところが dengan benar?",
+   "erklaerung": "ところが: hal tak terduga.",
+   "gruende": [
+    "Itu hasil yang wajar.",
+    "Lebih cocok だから.",
+    "Perubahan tak terduga.",
+    "Urutan biasa."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + から: setelah …",
+   "beispiel": "Saya makan setelah cuci tangan."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + ほしい: ingin …",
+   "beispiel": "Saya ingin musim semi segera tiba."
+  }
+ },
+ "saetze": {
+  "0": "Kucing kami, Mimi, biasanya makan dengan lahap.",
+  "1": "Namun, kemarin sejak pagi dia tidak makan apa pun.",
+  "2": "Saya khawatir dan membawanya ke klinik hewan terdekat.",
+  "3": "Dokter memeriksa perutnya lalu berkata, “Sepertinya flu.”",
+  "4": "Setelah mendapat obat, saya membiarkannya tidur dengan hangat di rumah.",
+  "5": "Tadi pagi Mimi memakan separuh makanannya.",
+  "6": "Semoga dia cepat sehat."
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "titel": "Questions on slips of paper",
+ "woerter": {
+  "Frage": "question",
+  "(Objekt)": "(object)",
+  "Papier": "paper",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "schreiben": "to write",
+  "Unterricht": "class",
+  "(Zugehörigkeit)": "(of)",
+  "Ende": "end",
+  "etwas": "something",
+  "(Thema)": "(topic)",
+  "es gibt, sein": "there is, to be",
+  "und": "and",
+  "fragen, hören": "to ask, hear",
+  "auch": "also",
+  "Hand": "hand",
+  "heben": "to raise",
+  "Studierende": "student",
+  "wenig": "few",
+  "Inhalt": "content",
+  "alles": "all of it",
+  "Verständnis": "understanding",
+  "tat, machte": "did",
+  "weil": "because",
+  "sagen": "to say",
+  "(というより = eher)": "(というより = rather than)",
+  "Umgebung": "surroundings",
+  "Augen": "eyes",
+  "(Subjekt)": "(subject)",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "werden": "to become",
+  "nicht fragen können": "cannot ask",
+  "wohl": "probably",
+  "so ein": "such, like this",
+  "Sache; das, was …": "thing; the act of …",
+  "lachen": "to laugh",
+  "nicht; es gibt nicht": "not; there is not",
+  "unschlüssig sein": "to be unsure",
+  "während": "while",
+  "Zeit": "time",
+  "vorbeigehen": "to walk past",
+  "(ganz, leider) tun": "to end up doing",
+  "Universität": "university",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Seminar": "seminar",
+  "zuständig": "in charge",
+  "tun, machen": "to do",
+  "ich": "I",
+  "Bekannte(r)": "acquaintance",
+  "dieser": "this",
+  "Problem": "problem",
+  "Lösung": "solution",
+  "für, zum Zweck": "for, in order to",
+  "Regeln": "rules",
+  "machen, kochen": "to make",
+  "Vortrag, Referat": "presentation",
+  "danach": "after",
+  "alle": "everyone",
+  "klein": "small",
+  "ein(es)": "one",
+  "Abgabe": "submission",
+  "Sache, Ding": "thing",
+  "Name": "name",
+  "gut": "good",
+  "anfangen": "to start",
+  "anfangs": "at first",
+  "kurz": "short",
+  "Eindruck": "impression",
+  "ähnlich wie": "like",
+  "Worte": "words",
+  "viel, zahlreich": "many",
+  "Mal": "time, round",
+  "wiederholen; 回を重ねる = Mal um Mal": "to repeat",
+  "(につれて = je mehr …)": "(につれて = as …)",
+  "dicht; 中身の濃い = gehaltvoll": "rich, dense",
+  "zunehmen": "to increase",
+  "(〜ていく: Entwicklung)": "(〜ていく: gradual change)",
+  "(によれば = laut)": "(によれば = according to)",
+  "Zweifel, Frage": "doubt, question",
+  "viele": "many",
+  "wie viele; 何人もの = viele": "how many; 何人もの = many",
+  "gemeinsam": "common",
+  "verstehen; wissen": "to understand",
+  "man selbst, eigen": "oneself, own",
+  "nur": "only",
+  "bemerken": "to notice",
+  "Stimme": "voice",
+  "hinausstellen, herausgeben": "to put out",
+  "an": "to",
+  "Sorge, Angst": "anxiety",
+  "genügen": "to be enough",
+  "zeigen": "to indicate",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "Lernen": "learning",
+  "vertiefen": "to deepen",
+  "Eingang": "entrance",
+  "(にほかならない = nichts anderes als)": "(にほかならない = nothing but)",
+  "fragen können, hören können": "to be able to ask or hear",
+  "verstehen": "to understand",
+  "reichen": "to be enough"
+ },
+ "fragen": [
+  {
+   "frage": "Why does the writer think few students raise their hands?",
+   "erklaerung": "Sentences 2 and 3: they worry about what others think.",
+   "gruende": [
+    "Sentence 2 says this is not really the reason.",
+    "Time runs out because they hesitate.",
+    "It restates worrying about others' eyes and being laughed at.",
+    "Not being taught how to ask is not mentioned."
+   ]
+  },
+  {
+   "frage": "What rule did the acquaintance make?",
+   "erklaerung": "Sentences 5 and 6: everyone submits one question on paper, without a name.",
+   "gruende": [
+    "The listeners write, not the presenter.",
+    "Everyone submits, and no name is needed.",
+    "Questions are written, not spoken.",
+    "It combines everyone, in writing, without names."
+   ]
+  },
+  {
+   "frage": "Why does the fear of asking aloud shrink?",
+   "erklaerung": "Sentences 8 and 9: they realise others share the same doubts.",
+   "gruende": [
+    "The text does not say asking becomes unnecessary.",
+    "It restates not being the only one who does not understand.",
+    "Praise is not mentioned.",
+    "The lessons do not become easier."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentence 10: questions are a way into deeper learning.",
+   "gruende": [
+    "It restates the entrance to deeper learning.",
+    "The writer does not blame the teaching.",
+    "Looking things up first is not mentioned.",
+    "Paper is one example; the point is about asking itself."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "というより: rather than.",
+   "beispiel": "It is cold rather than just cool."
+  },
+  "g2": {
+   "bedeutung": "につれて: as … (so gradually).",
+   "beispiel": "As it gets darker, more stars appear."
+  },
+  "g3": {
+   "bedeutung": "にほかならない: is nothing but.",
+   "beispiel": "Success is nothing but the result of effort."
+  }
+ },
+ "saetze": {
+  "1": "It's probably less that they understood everything than that they're too conscious of others to ask.",
+  "2": "While they hesitate, wondering if they'll be laughed at for asking such a thing, time runs out.",
+  "4": "After hearing a presentation, everyone writes one question on a small slip and hands it in.",
+  "5": "Names aren't required.",
+  "6": "At first there were many short remarks like impressions, but with each session the questions reportedly grew more substantial.",
+  "7": "According to my acquaintance, many of the doubts written on the slips were shared by several students.",
+  "8": "Realizing you're not the only one who doesn't understand makes speaking up less daunting.",
+  "9": "A question doesn't reveal a lack of understanding; it is nothing less than a doorway to deeper learning."
+ }
+}

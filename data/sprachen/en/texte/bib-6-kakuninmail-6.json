@@ -1,0 +1,159 @@
+{
+ "titel": "Email: confirming what was agreed",
+ "woerter": {
+  "Besprechung": "meeting",
+  "Inhalt": "content",
+  "(Zugehörigkeit)": "(of)",
+  "Prüfung": "check",
+  "Aoba (Firmenname)": "Aoba (company name)",
+  "Verlag": "publishing",
+  "Herr/Frau Nakamura": "Mr/Ms Nakamura",
+  "immer": "always",
+  "sehr": "very",
+  "(お世話になっております = Grußformel)": "(お世話になっております = standard greeting)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "sein (bescheiden)": "to be (humble)",
+  "heute (förmlich)": "today (formal)",
+  "(Thema)": "(topic)",
+  "Beschäftigtsein (höflich)": "busy schedule (polite)",
+  "Mitte, Inneres": "inside, middle",
+  "für, zum Zweck": "for, in order to",
+  "lang": "long",
+  "Zeit": "time",
+  "(Objekt)": "(object)",
+  "bekommen (höflich)": "to receive (humble)",
+  "wirklich, aufrichtig": "truly",
+  "danke": "thank you",
+  "(höflich) sein": "(polite) to be",
+  "sprechen (bescheiden)": "to speak (humble)",
+  "tat, machte": "did",
+  "(念のため = sicherheitshalber)": "(念のため = just to be sure)",
+  "und darunter": "and under",
+  "Straße": "street",
+  "tun, machen": "to do",
+  "zuerst": "first",
+  "Ware": "product",
+  "Führung, Hinweis": "guidance",
+  "Broschüre": "brochure",
+  "5000 Exemplare": "5,000 copies",
+  "und": "and",
+  "Größe": "size",
+  "dies": "this",
+  "bis": "until",
+  "gleich": "same",
+  "Liefertag": "delivery date",
+  "März": "March",
+  "der zehnte": "the tenth",
+  "tun (bescheiden)": "to do (humble)",
+  "nächste": "next",
+  "Einband": "cover",
+  "Foto": "photo",
+  "unsere Firma": "our company",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "drei": "three",
+  "Einfall, Vorschlag": "idea, plan",
+  "Bereitstellung": "preparation",
+  "diese Woche": "this week",
+  "Freitag": "Friday",
+  "E-Mail": "email",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "weil": "because",
+  "Ihr Wunsch": "your wish",
+  "mitteilen": "to inform",
+  "(お知らせ = mitteilen)": "(お知らせ = to inform)",
+  "bitte": "please",
+  "Kosten": "cost",
+  "(つきましては = deshalb)": "(つきましては = therefore)",
+  "(につきましては = was … betrifft)": "(につきましては = regarding)",
+  "Papier": "paper",
+  "Art": "manner",
+  "Änderung": "revision",
+  "Fall": "case",
+  "Kostenvoranschlag": "estimate",
+  "noch einmal gesondert": "again, separately",
+  "Erstellen": "preparation",
+  "(あわせて = zugleich)": "(あわせて = also)",
+  "Nachricht (höflich)": "message (polite)",
+  "Abweichung": "discrepancy",
+  "(Subjekt)": "(subject)",
+  "sein (höflich)": "to be (polite)",
+  "Ihre Mühe": "your trouble",
+  "ist": "is",
+  "Mittwoch": "Wednesday",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "oder": "or",
+  "Anruf (höflich)": "phone call (polite)",
+  "besonders": "special",
+  "nicht; es gibt nicht": "not; there is not",
+  "dieser": "this",
+  "Arbeit": "work",
+  "vorangetrieben werden": "to be promoted",
+  "auch künftig": "from now on too",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose?",
+   "erklaerung": "Sentence 4: to confirm what was discussed.",
+   "gruende": [
+    "No next meeting is arranged.",
+    "It restates confirming the agreed points.",
+    "No late payment is mentioned.",
+    "No other company is involved."
+   ]
+  },
+  {
+   "frage": "What will the sender's company do this week?",
+   "erklaerung": "Sentence 6: send three cover photo options by Friday.",
+   "gruende": [
+    "Delivery is in March.",
+    "No visit is announced.",
+    "Only a new estimate is prepared.",
+    "It restates sending three cover options."
+   ]
+  },
+  {
+   "frage": "What if everything is correct?",
+   "erklaerung": "Sentence 9: with no reply, work proceeds as stated.",
+   "gruende": [
+    "It restates that silence means proceed.",
+    "No posted documents are needed.",
+    "No phone call is required.",
+    "No pause is mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the email?",
+   "erklaerung": "Sentence 7: a new estimate for a changed paper type.",
+   "gruende": [
+    "The date is fixed.",
+    "The sender's company provides them.",
+    "It restates a fresh estimate for different paper.",
+    "The print run is already set."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "につきましては: regarding.",
+   "beispiel": "We will inform you about the schedule later."
+  },
+  "g2": {
+   "bedeutung": "させていただきます: humble 'I will'.",
+   "beispiel": "We are closed today."
+  }
+ },
+ "saetze": {
+  "2": "Thank you very much for giving us so much of your valuable time for today's meeting despite your busy schedule.",
+  "3": "To make sure, I would like to confirm what we discussed as follows.",
+  "4": "First, there will be 5,000 copies of the product brochure, in the same size as before, delivered on March 10th.",
+  "5": "Next, we will prepare three cover photo options and email them by this Friday, so please tell us which you prefer.",
+  "6": "As for costs, we will prepare a new estimate in case the paper type is changed and send it along.",
+  "7": "If anything differs from your understanding, please let us know by email or phone by 5 p.m. on Wednesday.",
+  "8": "If we hear nothing, we will proceed on this basis."
+ }
+}

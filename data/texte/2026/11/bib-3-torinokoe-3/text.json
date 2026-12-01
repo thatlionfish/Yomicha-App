@@ -1,0 +1,336 @@
+{
+  "id": "bib-3-torinokoe-3",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Vogelstimmen am Morgen",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "声", "r": "こえ", "g": "Stimme", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩いている", "r": "あるいている", "ruby": [["歩", "ある"], ["いている", ""]], "b": "歩く", "g": "zu Fuß gehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5, "gr": "g1"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn man jeden Morgen durch denselben Park geht, merkt man, dass sich die Vogelstimmen mit der Jahreszeit ändern."
+    },
+    {
+      "tokens": [
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "鳴く", "r": "なく", "ruby": [["鳴", "な"], ["く", ""]], "g": "zirpen, rufen", "j": 5},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "聞こえる", "r": "きこえる", "ruby": [["聞", "き"], ["こえる", ""]], "g": "klingen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Frühling hört man oft lange Rufe von hohen Bäumen."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らせている", "r": "しらせている", "ruby": [["知", "し"], ["らせている", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Damit sollen sie anderen Vögeln mitteilen, wo sie sind."
+    },
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gegen Ende des Sommers werden die Stimmen plötzlich weniger."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いなく", "b": "いる", "g": "いなくなる = verschwinden", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Vögel sind aber nicht verschwunden."
+    },
+    {
+      "tokens": [
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "はね", "g": "Feder", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "新しく", "r": "あたらしく", "ruby": [["新", "あたら"], ["しく", ""]], "b": "新しい", "g": "neu", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es ist die Zeit, in der die alten Federn durch neue ersetzt werden, deshalb sind sie angeblich still."
+    },
+    {
+      "tokens": [
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知らなくて", "r": "しらなくて", "ruby": [["知", "し"], ["らなくて", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すませば", "b": "すます", "g": "(耳をすます = lauschen)", "j": 1},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かって", "r": "わかって", "ruby": [["分", "わ"], ["かって", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch ohne die Namen der Vögel zu kennen, nimmt man kleine Unterschiede wahr, wenn man genau hinhört."
+    },
+    {
+      "tokens": [
+        {"t": "イヤホン", "g": "Kopfhörer"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "外して", "r": "はずして", "ruby": [["外", "はず"], ["して", ""]], "b": "外す", "g": "abnehmen", "j": 3},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コース", "g": "Strecke", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "広く", "r": "ひろく", "ruby": [["広", "ひろ"], ["く", ""]], "b": "広い", "g": "weit", "j": 5},
+        {"t": "感じられる", "r": "かんじられる", "ruby": [["感", "かん"], ["じられる", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "An Morgen, an denen ich ohne Kopfhörer gehe, kommt mir die gewohnte Strecke etwas weiter vor."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "„je nach …“.",
+      "ex": "{町|まち}によって{習慣|しゅうかん}が{違|ちが}う。",
+      "exDe": "Je nach Ort sind die Bräuche anders."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜わけではない",
+      "j": 3,
+      "de": "„es ist nicht so, dass …“.",
+      "ex": "{嫌|きら}いなわけではない。",
+      "exDe": "Es ist nicht so, dass ich es nicht mag."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "春に聞こえる長い鳥の声は、何のためだと言われているか。",
+      "qDe": "Wozu dient der lange Frühlingsgesang?",
+      "options": ["食べ物がある場所を、人に見つけてもらうため。", "雨が降りそうなことを、{仲間|なかま}に教えるため。", "公園を歩く人に、朝が来たことを知らせるため。", "{自分|じぶん}がいる場所を、ほかの鳥に伝えるため。"],
+      "answer": 3,
+      "explain": "Satz 3: Andere Vögel erfahren, wo der Vogel ist.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Futter wird nicht erwähnt.",
+          "ja": "食べ物の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Regen wird nicht erwähnt.",
+          "ja": "雨の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Nachricht gilt Vögeln, nicht Menschen.",
+          "ja": "人に知らせるのではありません。",
+          "stellen": [[2, "ほかの鳥に"]]
+        },
+        {
+          "de": "„Wissen lassen“ wird zu „mitteilen“.",
+          "ja": "ほかの鳥に{自分|じぶん}の場所を知らせます。",
+          "stellen": [[2, "ほかの鳥に自分の場所を知らせている"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "夏の終わりに声が少なくなるのは、なぜか。",
+      "qDe": "Warum wird es Ende des Sommers still?",
+      "options": ["鳥がみんな、遠い国へ行ってしまうから。", "歩く人が増えて、声が聞こえなくなるから。", "はねが生えかわる時期で、鳥が静かにしているから。", "{暑|あつ}さのため、公園の木が少なくなるから。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Die Federn werden erneuert.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Die Vögel sind laut Text noch da.",
+          "ja": "鳥はいなくなっていません。",
+          "stellen": [[4, "いなくなったわけではない"]]
+        },
+        {
+          "de": "Menschen sind nicht der Grund.",
+          "ja": "人の数は理由ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Federn werden neu“ ist umschrieben.",
+          "ja": "はねが新しくなるので、静かです。",
+          "stellen": [[5, "古いはねが新しくなる時期"]]
+        },
+        {
+          "de": "Von weniger Bäumen steht nichts da.",
+          "ja": "木の数の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「鳥がいなくなったわけではない」とは、どういうことか。",
+      "qDe": "Was bedeutet der Satz?",
+      "options": ["声はあまり聞こえなくても、鳥は近くにいる。", "鳥は{一羽|ひとわ}もいなくなってしまった。", "鳥は夏の間だけ、公園にやって来る。", "夏の終わりには、鳥の数が{二倍|にばい}になる。"],
+      "answer": 0,
+      "explain": "Sätze 4 bis 6: Es wird stiller, aber die Vögel bleiben.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Still sein heißt nicht weg sein.",
+          "ja": "静かですが、鳥はいます。",
+          "stellen": [[4, "いなくなったわけではない"], [5, "静かにしている"]]
+        },
+        {
+          "de": "Der Satz sagt das Gegenteil.",
+          "ja": "いなくなっていません。",
+          "stellen": [[4, "わけではない"]]
+        },
+        {
+          "de": "Der Text hört Vögel auch im Frühling.",
+          "ja": "春にも鳥の声がします。",
+          "stellen": [[1, "春には"]]
+        },
+        {
+          "de": "Eine Zunahme steht nicht da.",
+          "ja": "数の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["朝は音楽を聞きながら歩くのが一番よい。", "よく聞きながら歩くと、{身近|みじか}な場所でも新しい発見がある。", "鳥の声を楽しむには、まず名前を覚えるべきだ。", "あきないように、毎日違う公園を歩くべきだ。"],
+      "answer": 1,
+      "explain": "Sätze 7 und 8: Wer lauscht, erlebt den gewohnten Weg weiter.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Die Kopfhörer werden abgenommen.",
+          "ja": "イヤホンを外して歩きます。",
+          "stellen": [[7, "イヤホンを外して"]]
+        },
+        {
+          "de": "„Weg wirkt weiter“ wird zu „neue Entdeckungen“.",
+          "ja": "耳をすませば、違いが{分|わ}かります。",
+          "stellen": [[6, "小さな違いが分かってくる"], [7, "少し広く感じられる"]]
+        },
+        {
+          "de": "Namen braucht man laut Text nicht.",
+          "ja": "名前を知らなくても楽しめます。",
+          "stellen": [[6, "名前を知らなくても"]]
+        },
+        {
+          "de": "Es ist immer derselbe Park.",
+          "ja": "同じ公園を歩いています。",
+          "stellen": [[0, "同じ公園"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

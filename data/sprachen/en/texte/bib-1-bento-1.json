@@ -1,0 +1,99 @@
+{
+ "titel": "My lunchbox",
+ "woerter": {
+  "ich": "I",
+  "Lunchbox (mitgebrachtes Essen)": "lunchbox (food brought from home)",
+  "jeden Tag": "every day",
+  "selbst": "oneself",
+  "machen, zubereiten": "to make, to prepare",
+  "Schule": "school",
+  "tragen; もっていく = mitnehmen": "to carry; もっていく = to take along",
+  "gehen": "to go",
+  "Mittag": "noon",
+  "Freund, Freundin": "friend",
+  "essen": "to eat",
+  "heute": "today",
+  "Reis, Essen": "rice, meal",
+  "Ei": "egg",
+  "Tomate": "tomato",
+  "Fleisch": "meat",
+  "klein": "small",
+  "schneiden": "to cut",
+  "hineintun": "to put in",
+  "Lisa (mit höflichem さん)": "Lisa (with polite さん)",
+  "sehen": "to see",
+  "sieht lecker aus": "looks tasty",
+  "sagen": "to say",
+  "ein Stück": "one (piece)",
+  "geben (an andere)": "to give (to others)",
+  "Apfel": "apple",
+  "(mir) geben": "to give (to me)",
+  "morgen": "tomorrow",
+  "Sandwich": "sandwich",
+  "machen; …にする = … nehmen": "to do; …にする = to have, to choose …"
+ },
+ "fragen": [
+  {
+   "frage": "Who makes “my” lunchbox?",
+   "erklaerung": "Sentence 1: じぶんでおべんとうをつくります – “I” make it myself.",
+   "gruende": [
+    "Nothing in the text is about the mother – “I” make the lunchbox myself.",
+    "じぶんで means “myself”: “I” prepare the food alone.",
+    "Lisa only gets an egg from it and gives an apple – she does not make the lunchbox.",
+    "The father does not appear in the text."
+   ]
+  },
+  {
+   "frage": "What was not in today’s lunchbox from the start?",
+   "erklaerung": "Sentences 3 and 4 name rice, egg, tomato and meat. The apple only comes from Lisa (sentence 7).",
+   "gruende": [
+    "The egg is part of today’s lunchbox.",
+    "The tomato is listed with the lunchbox.",
+    "“I” cut the meat small and put it in.",
+    "“I” only get the apple from Lisa at lunchtime."
+   ]
+  },
+  {
+   "frage": "What did Lisa do?",
+   "erklaerung": "Sentences 6 and 7: she gets an egg and gives an apple – that is, a fruit.",
+   "gruende": [
+    "The sandwich is what “I” plan for tomorrow.",
+    "An egg and an apple changed hands, not a tomato and meat.",
+    "She gets an egg, and りんご is a fruit (くだもの).",
+    "She only got one egg, not everything."
+   ]
+  },
+  {
+   "frage": "How do you read 毎日?",
+   "erklaerung": "毎日 is read まいにち (every day).",
+   "gruende": [
+    "毎 = まい, 日 = にち: まいにち (every day).",
+    "日 does not sound like び in 毎日.",
+    "じつ is not the reading of 日 here.",
+    "ひ is 日 on its own (sun, day); in 毎日 it is にち."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form: links two actions (“… and …”).",
+   "beispiel": "I buy bread and go home."
+  },
+  "g2": {
+   "bedeutung": "い-adjective without い + そう: “looks …”.",
+   "beispiel": "This cake looks tasty."
+  },
+  "g3": {
+   "bedeutung": "Noun + にします: deciding on something (“I’ll have …”).",
+   "beispiel": "I’ll have coffee."
+  }
+ },
+ "saetze": {
+  "0": "I make my own lunch box every day.",
+  "2": "Today's lunch box is rice, egg and tomato.",
+  "3": "I also cut some meat into small pieces and put it in.",
+  "5": "I gave her one egg.",
+  "6": "Lisa gave me an apple.",
+  "7": "Tomorrow I'll make sandwiches."
+ }
+}

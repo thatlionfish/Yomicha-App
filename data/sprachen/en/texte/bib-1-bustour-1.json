@@ -1,0 +1,110 @@
+{
+ "titel": "A short bus trip",
+ "woerter": {
+  "Bus": "bus",
+  "(Zugehörigkeit)": "(of)",
+  "klein": "small",
+  "Reise": "trip",
+  "(土よう日 = Samstag)": "(土よう日 = Saturday)",
+  "Tag": "day",
+  "Freund, Freundin": "friend",
+  "und": "and",
+  "Busausflug": "bus tour",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen": "to go",
+  "Morgen": "morning",
+  "acht Uhr": "eight o'clock",
+  "Bahnhof": "station",
+  "vor; vorher": "before; in front",
+  "(Objekt)": "(object)",
+  "hinausgehen": "to go out",
+  "Mitte, Inneres": "inside, middle",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Süßigkeiten": "sweets",
+  "essen": "to eat",
+  "während (gleichzeitig)": "while",
+  "erzählen, sprechen": "to tell, to talk",
+  "Anfang": "beginning",
+  "groß": "big",
+  "Fluss": "river",
+  "sehen": "to see",
+  "danach": "after",
+  "alt (Dinge)": "old (things)",
+  "Tempel": "temple",
+  "an": "to",
+  "Mittag": "midday",
+  "Reis, Essen": "rice, meal",
+  "(Thema)": "(topic)",
+  "lecker": "tasty",
+  "Udon-Nudeln": "udon noodles",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "Rückweg": "way back",
+  "zwei Personen; 二人とも = alle beide": "two people; 二人とも = both of them",
+  "oft; gut": "often; well",
+  "schlafen": "to sleep",
+  "außerdem; wieder": "also; again",
+  "zwei Personen": "two people",
+  "gehen, fahren": "to go",
+  "völlig erschöpft": "exhausted"
+ },
+ "fragen": [
+  {
+   "frage": "What time did the bus leave?",
+   "erklaerung": "Sentence 2: at eight.",
+   "gruende": [
+    "Correct: eight in the morning.",
+    "Not seven.",
+    "Not nine.",
+    "It was the morning."
+   ]
+  },
+  {
+   "frage": "What did they see before the temple?",
+   "erklaerung": "Sentence 4: first the big river.",
+   "gruende": [
+    "No mountain.",
+    "No sea.",
+    "Correct: the river came first.",
+    "It is the temple that is old."
+   ]
+  },
+  {
+   "frage": "What did they do on the way back?",
+   "erklaerung": "Sentence 6: both fell asleep.",
+   "gruende": [
+    "The udon was lunch.",
+    "Correct: both slept.",
+    "They chatted on the way out.",
+    "No photos."
+   ]
+  },
+  {
+   "frage": "Which is the correct 'while eating' form?",
+   "erklaerung": "ながら attaches to the masu stem: 食べながら.",
+   "gruende": [
+    "The dictionary form does not take ながら.",
+    "The te-form does not work.",
+    "The ta-form does not work.",
+    "Correct: masu stem + ながら."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + ながら: while …ing",
+   "beispiel": "I walk while listening to music."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + たい: want to …",
+   "beispiel": "I want to go to Japan."
+  }
+ },
+ "saetze": {
+  "1": "We left from in front of the station at eight in the morning.",
+  "2": "On the bus we chatted while eating snacks.",
+  "3": "First we saw a big river, and then we went to an old temple.",
+  "4": "Lunch was delicious udon.",
+  "5": "On the bus home, we were both exhausted and slept soundly."
+ }
+}

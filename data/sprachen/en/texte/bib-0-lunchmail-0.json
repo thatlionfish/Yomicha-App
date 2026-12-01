@@ -1,0 +1,55 @@
+{
+ "titel": "A message to Mika",
+ "woerter": {
+  "Mika (Name)": "Mika (name)",
+  "an": "to",
+  "morgen": "tomorrow",
+  "zusammen": "together",
+  "(Richtung, Art)": "(particle)",
+  "Mittagessen": "lunch",
+  "(Thema)": "(topic)",
+  "wie": "how",
+  "Bahnhof": "station",
+  "(Zugehörigkeit)": "(of)",
+  "vor": "in front of",
+  "Café": "café",
+  "in, bei": "at",
+  "treffen": "to meet",
+  "Uhrzeit": "time",
+  "ein Uhr": "one o'clock",
+  "lecker": "tasty",
+  "Nudeln": "pasta",
+  "(Subjekt)": "(subject)",
+  "es gibt": "there is",
+  "(Nachdruck)": "(emphasis)",
+  "Emma (Name)": "Emma (name)",
+  "von (Absender)": "from"
+ },
+ "fragen": [
+  {
+   "frage": "Where will they meet?",
+   "erklaerung": "Sentence 2: at the café in front of the station.",
+   "gruende": [
+    "The café is in front of the station, not inside.",
+    "Emma's home is not mentioned.",
+    "Sentence 2 names exactly this place.",
+    "No school is mentioned."
+   ]
+  },
+  {
+   "frage": "What time?",
+   "erklaerung": "Sentence 3: one o'clock.",
+   "gruende": [
+    "Sentence 3: one o'clock.",
+    "Ten o'clock is not mentioned.",
+    "Three o'clock is not mentioned.",
+    "Seven o'clock is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {},
+ "saetze": {
+  "1": "Let's meet at the café in front of the station.",
+  "2": "The time is one o'clock."
+ }
+}

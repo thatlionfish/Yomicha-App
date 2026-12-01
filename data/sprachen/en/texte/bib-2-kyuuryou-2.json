@@ -1,0 +1,117 @@
+{
+ "titel": "My first pay",
+ "woerter": {
+  "zum ersten Mal": "first",
+  "(Zugehörigkeit)": "(of)",
+  "Gehalt": "pay",
+  "letzten Monat": "last month",
+  "Nebenjob": "part-time job",
+  "(Objekt)": "(object)",
+  "gestern": "yesterday",
+  "bekommen": "to receive",
+  "viel": "much",
+  "(Thema)": "(topic)",
+  "da sein, haben": "to have",
+  "(Subjekt)": "(subject)",
+  "selbst": "oneself",
+  "arbeiten": "to work",
+  "Geld": "money",
+  "weil": "because",
+  "besonders": "special",
+  "Gefühl": "feeling",
+  "ist": "is",
+  "was": "what",
+  "ausgeben": "to spend",
+  "eine Nacht": "one night",
+  "überlegen": "to think",
+  "neu": "new",
+  "Schuhe": "shoes",
+  "auch": "also",
+  "haben wollen": "to want",
+  "Reise": "trip",
+  "gehen": "to walk",
+  "aber": "however",
+  "zuerst": "first",
+  "Heimatland": "home country",
+  "Vater": "father",
+  "Mutter": "mother",
+  "etwas": "something",
+  "schicken": "to send",
+  "(macht aus Verb ein Nomen)": "(turns a verb into a noun)",
+  "machen": "to make",
+  "Kaufhaus": "department store",
+  "warm": "warm",
+  "Socken": "socks",
+  "zwei Paar": "two pairs",
+  "auswählen": "to choose",
+  "Telefon": "telephone",
+  "erzählen, sprechen": "to tell, to talk",
+  "sehr": "very",
+  "sich freuen": "to be glad",
+  "(für mich) tun": "to do (for me)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)"
+ },
+ "fragen": [
+  {
+   "frage": "What happened yesterday?",
+   "erklaerung": "Sentence 1: first pay.",
+   "gruende": [
+    "That was last month.",
+    "No trip home.",
+    "It restates receiving first pay.",
+    "It stayed a wish."
+   ]
+  },
+  {
+   "frage": "Why did the money feel special?",
+   "erklaerung": "Sentence 2: earned by own work.",
+   "gruende": [
+    "It restates earning it oneself.",
+    "It was not much.",
+    "The parents receive something.",
+    "Not stated."
+   ]
+  },
+  {
+   "frage": "What did “I” do first with the pay?",
+   "erklaerung": "Sentences 5 and 6: socks for the parents.",
+   "gruende": [
+    "Only a wish.",
+    "Something was sent.",
+    "No phone bill.",
+    "Two pairs of socks for the parents."
+   ]
+  },
+  {
+   "frage": "What does ひとばん考えました mean?",
+   "erklaerung": "ひとばん = through one night.",
+   "gruende": [
+    "It is a time span, not a count.",
+    "Over a whole night.",
+    "Not a week.",
+    "Thinking did happen."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + し: listing points.",
+   "beispiel": "It's cheap, and tasty too."
+  },
+  "g2": {
+   "bedeutung": "けれども: however.",
+   "beispiel": "I want to go. However, I have no time."
+  }
+ },
+ "saetze": {
+  "0": "I started a part-time job last month, and yesterday I got my first pay.",
+  "1": "It wasn't much, but since it was money I had earned myself, it felt special.",
+  "2": "I spent a whole night thinking about what to use it for.",
+  "3": "I want new shoes, and I want to go on a trip too.",
+  "4": "However, I decided to first send something to my father and mother back home.",
+  "5": "At a department store, I chose two pairs of warm socks.",
+  "6": "When I talked to my mother on the phone, she was very happy."
+ }
+}

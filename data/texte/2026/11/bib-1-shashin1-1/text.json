@@ -1,0 +1,260 @@
+{
+  "id": "bib-1-shashin1-1",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mein Hobby",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "しゅみ", "g": "Hobby", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しゅみ", "g": "Hobby", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もって", "b": "もつ", "g": "mitnehmen", "j": 5},
+        {"t": "まち", "g": "Stadt, Ort", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あるきます", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "An freien Tagen gehe ich mit einer kleinen Kamera durch die Stadt."
+    },
+    {
+      "tokens": [
+        {"t": "はな", "g": "Blume", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ふるい", "g": "alt (Dinge)", "j": 5},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "とります", "b": "とる", "g": "(しゃしんをとる = fotografieren)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Oft fotografiere ich Blumen und alte Türen."
+    },
+    {
+      "tokens": [
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "見せます", "r": "みせます", "ruby": [["見", "み"], ["せます", ""]], "b": "見せる", "g": "zeigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "前", "r": "ぜん", "g": "vor; vorher", "j": 2},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かざって", "b": "かざる", "g": "aufstellen", "j": 4, "gr": "g1"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Neulich wurde ein Foto meiner Katze in einem Café ausgestellt."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "うれしかった", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe mich sehr gefreut."
+    },
+    {
+      "tokens": [
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "とりたい", "b": "とる", "g": "(ein Foto) machen", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "Verb (て-Form) + もらう: jemand tut etwas für mich.",
+      "ex": "{友|とも}だちに{手|て}つだってもらいました。",
+      "exDe": "Ein Freund hat mir geholfen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たい",
+      "j": 5,
+      "de": "Verb-Stamm + たい: etwas tun wollen.",
+      "ex": "{日本|にほん}へ{行|い}きたいです。",
+      "exDe": "Ich möchte nach Japan."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "休みの日、この人は何をしますか。",
+      "qDe": "Was macht die Person an freien Tagen?",
+      "options": ["カフェではたらきます。", "カメラをもってさんぽします。", "友だちに日本語を{教|おし}えます。", "いえでドアを{作|つく}ります。"],
+      "answer": 1,
+      "explain": "Satz 2: mit der Kamera durch die Stadt gehen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Im Café wird nur das Foto gezeigt.",
+          "ja": "カフェではしゃしんをかざりました。",
+          "stellen": [[4, "カフェにかざって"]]
+        },
+        {
+          "de": "Richtig: Mit der Kamera spazieren.",
+          "ja": "カメラをもってあるきます。",
+          "stellen": [[1, "まちをあるきます"]]
+        },
+        {
+          "de": "Unterrichten kommt nicht vor.",
+          "ja": "{教|おし}える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Türen werden fotografiert, nicht gebaut.",
+          "ja": "ドアはしゃしんにとります。",
+          "stellen": [[2, "ふるいドアをよくとります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人がよくとるものはどれですか。",
+      "qDe": "Was fotografiert die Person oft?",
+      "options": ["{新|あたら}しい車とビル", "山と川", "りょうりとおかし", "はなとふるいドア"],
+      "answer": 3,
+      "explain": "Satz 3: Blumen und alte Türen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Neue Autos kommen nicht vor.",
+          "ja": "車は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Berge und Flüsse kommen nicht vor.",
+          "ja": "山や川は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Essen kommt nicht vor.",
+          "ja": "りょうりは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Blumen und alte Türen.",
+          "ja": "はなとふるいドアです。",
+          "stellen": [[2, "はなやふるいドア"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人は何がうれしかったですか。",
+      "qDe": "Worüber freute sich die Person?",
+      "options": ["{自分|じぶん}のしゃしんがみせにかざられたこと", "{新|あたら}しいカメラをもらったこと", "ねこをもらったこと", "カフェのコーヒーがおいしかったこと"],
+      "answer": 0,
+      "explain": "Satz 5: Das Katzenfoto hängt im Café.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Richtig: Das eigene Foto hängt im Café.",
+          "ja": "しゃしんがみせにあります。",
+          "stellen": [[4, "かざってもらいました"]]
+        },
+        {
+          "de": "Eine neue Kamera gab es nicht.",
+          "ja": "カメラはもらっていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Katze ist nur auf dem Foto.",
+          "ja": "もらったのはねこではありません。",
+          "stellen": [[4, "ねこのしゃしん"]]
+        },
+        {
+          "de": "Über Kaffee steht nichts da.",
+          "ja": "コーヒーの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「休み」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 休み?",
+      "options": ["あそび", "のみ", "やすみ", "よみ"],
+      "answer": 2,
+      "explain": "休み liest man やすみ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "あそび schreibt man 遊び.",
+          "ja": "あそびは遊びです。",
+          "stellen": []
+        },
+        {
+          "de": "のみ kommt von 飲み, trinken.",
+          "ja": "のみは飲みです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: やすみ heißt freie Zeit, Ruhetag.",
+          "ja": "休み（やすみ）です。",
+          "stellen": [[1, "休み"]]
+        },
+        {
+          "de": "よみ kommt von 読み, lesen.",
+          "ja": "よみは読みです。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

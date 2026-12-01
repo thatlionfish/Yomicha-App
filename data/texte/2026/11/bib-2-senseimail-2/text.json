@@ -1,0 +1,264 @@
+{
+  "id": "bib-2-senseimail-2",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "E-Mail an die Lehrkraft",
+  "title": [
+    {"t": "レポート", "g": "Bericht", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "出し方", "r": "だしかた", "ruby": [["出", "だ"], ["し", ""], ["方", "かた"]], "g": "Abgabe"},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, zu", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "なかむら", "g": "Nakamura (Name)"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrkraft", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アリ", "g": "Ali (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "しめきり", "b": "しめきる", "g": "Frist", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "レポート", "g": "Bericht", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "ついて", "b": "つく", "g": "über, zu", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe eine Frage zum Bericht, der nächsten Montag fällig ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ひいて", "b": "ひく", "g": "かぜをひく = sich erkälten", "j": 5},
+        {"t": "、"},
+        {"t": "三日間", "r": "みっかかん", "g": "drei Tage lang"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "休んで", "r": "やすんで", "ruby": [["休", "やす"], ["んで", ""]], "b": "休む", "g": "fehlen", "j": 5},
+        {"t": "しまいました", "b": "しまう", "g": "(leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich habe mich erkältet und drei Tage in der Schule gefehlt."
+    },
+    {
+      "tokens": [
+        {"t": "レポート", "g": "Bericht", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "半分", "r": "はんぶん", "g": "die Hälfte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch nicht", "j": 5},
+        {"t": "終わっていません", "r": "おわっていません", "ruby": [["終", "お"], ["わっていません", ""]], "b": "終わる", "g": "fertig sein"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Den Bericht habe ich zur Hälfte geschrieben, aber er ist noch nicht fertig."
+    },
+    {
+      "tokens": [
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "待って", "r": "まって", "ruby": [["待", "ま"], ["って", ""]], "b": "待つ", "g": "warten", "j": 5, "gr": "g2"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "こと", "g": "(Nominalisierung)", "j": 4, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "できない", "b": "できる", "g": "möglich sein", "j": 5, "gr": "g2"},
+        {"t": "でしょう", "b": "です", "g": "ist", "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Könnten Sie vielleicht bis Mittwoch warten?"
+    },
+    {
+      "tokens": [
+        {"t": "おいそがしい", "g": "beschäftigt (höflich)"},
+        {"t": "ところ", "g": "Zeitpunkt", "j": 5},
+        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "よろしく", "g": "(Grußformel)", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Entschuldigen Sie die Mühe, obwohl Sie viel zu tun haben; vielen Dank im Voraus."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜について",
+      "j": 4,
+      "de": "Nomen + について: über …",
+      "ex": "{日本|にほん}の{文化|ぶんか}について{話|はな}します。",
+      "exDe": "Ich spreche über japanische Kultur."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただくことはできないでしょうか",
+      "j": 4,
+      "de": "sehr höfliche Bitte.",
+      "ex": "もう{一度|いちど}{教|おし}えていただくことはできないでしょうか。",
+      "exDe": "Könnten Sie es bitte noch einmal erklären?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "アリさんがメールを書いたのは、何のためですか。",
+      "qDe": "Wozu schreibt Ali?",
+      "options": ["レポートの{内容|ないよう}を教えてもらうため", "しめきりをのばしてもらうため", "クラスをやめると知らせるため", "{授業|じゅぎょう}の時間を聞くため"],
+      "answer": 1,
+      "explain": "Satz 6: Bitte um Aufschub.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Nach dem Inhalt wird nicht gefragt.",
+          "ja": "{中身|なかみ}の質問ではありません。",
+          "stellen": [[2, "質問があります"]]
+        },
+        {
+          "de": "Um Aufschub bitten.",
+          "ja": "水曜日まで待ってほしいからです。",
+          "stellen": [[5, "水曜日まで待っていただく"]]
+        },
+        {
+          "de": "Aufhören will Ali nicht.",
+          "ja": "やめません。",
+          "stellen": [[3, "学校を休んで"]]
+        },
+        {
+          "de": "Die Stundenzeit ist kein Thema.",
+          "ja": "時間の話ではありません。",
+          "stellen": [[2, "レポートについて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "レポートがまだ終わっていないのは、なぜですか。",
+      "qDe": "Warum ist der Bericht nicht fertig?",
+      "options": ["書き方が{分|わ}からないから", "国へ帰っていたから", "アルバイトがいそがしかったから", "体の{具合|ぐあい}が悪くて、休んでいたから"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: krank gewesen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das steht nicht da.",
+          "ja": "{分|わ}からないとは書いていません。",
+          "stellen": [[2, "質問があります"]]
+        },
+        {
+          "de": "Eine Heimreise kommt nicht vor.",
+          "ja": "帰っていません。",
+          "stellen": [[3, "学校を休んで"]]
+        },
+        {
+          "de": "„Beschäftigt“ meint die Lehrkraft.",
+          "ja": "{忙|いそが}しいのは先生のことです。",
+          "stellen": [[6, "おいそがしいところ"]]
+        },
+        {
+          "de": "Umschreibt かぜをひいて休んだ.",
+          "ja": "かぜをひいて休んだからです。",
+          "stellen": [[3, "かぜをひいて、三日間学校を休んでしまいました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、レポートはどのくらいできていますか。",
+      "qDe": "Wie weit ist der Bericht?",
+      "options": ["{半分|はんぶん}ぐらい", "{全部|ぜんぶ}", "何も書いていない", "三日{分|ぶん}だけ"],
+      "answer": 0,
+      "explain": "Satz 5: zur Hälfte.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Satz 5.",
+          "ja": "{半分|はんぶん}まで書きました。",
+          "stellen": [[4, "半分まで書きました"]]
+        },
+        {
+          "de": "Noch nicht fertig.",
+          "ja": "終わっていません。",
+          "stellen": [[4, "まだ終わっていません"]]
+        },
+        {
+          "de": "Ali hat schon geschrieben.",
+          "ja": "書きました。",
+          "stellen": [[4, "書きました"]]
+        },
+        {
+          "de": "Drei Tage beziehen sich auf das Fehlen.",
+          "ja": "三日は休んだ日です。",
+          "stellen": [[3, "三日間"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「しめきり」の意味はどれですか。",
+      "qDe": "Was heißt „しめきり“?",
+      "options": ["レポートを書き始める日", "{授業|じゅぎょう}がない日", "出さなければならない{最後|さいご}の日", "先生に会う日"],
+      "answer": 2,
+      "explain": "しめきり = Frist.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Nicht der Beginn.",
+          "ja": "始める日ではありません。",
+          "stellen": [[2, "しめきり"]]
+        },
+        {
+          "de": "Kein freier Tag.",
+          "ja": "休みの日ではありません。",
+          "stellen": [[2, "しめきり"]]
+        },
+        {
+          "de": "Der letzte Abgabetag.",
+          "ja": "しめきりのことです。",
+          "stellen": [[2, "しめきり"]]
+        },
+        {
+          "de": "Kein Treffen.",
+          "ja": "会う日ではありません。",
+          "stellen": [[2, "しめきり"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

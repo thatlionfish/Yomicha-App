@@ -1,0 +1,377 @@
+{
+  "id": "bib-3-karasu-3",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Die kluge Krähe",
+  "title": [
+    {"t": "カラス", "g": "Krähe"},
+    {"t": "は"},
+    {"t": "かしこい", "g": "klug", "j": 3},
+    {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "を"},
+        {"t": "ちらかす", "g": "verstreuen", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "きらわれる", "b": "きらう", "g": "nicht mögen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Die Krähen, die man in der Stadt oft sieht, sind häufig unbeliebt, weil sie Müll verstreuen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "実", "r": "じつ", "g": "実は = in Wahrheit", "j": 1},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "の"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "だ"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch in Wirklichkeit sollen sie sehr kluge Vögel sein."
+    },
+    {
+      "tokens": [
+        {"t": "例えば", "r": "たとえば", "ruby": [["例", "たと"], ["えば", ""]], "g": "zum Beispiel", "j": 4},
+        {"t": "、"},
+        {"t": "かたい", "g": "hart", "j": 4},
+        {"t": "クルミ", "g": "Walnuss"},
+        {"t": "を"},
+        {"t": "道路", "r": "どうろ", "g": "Straße", "j": 3},
+        {"t": "に"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "、"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "に"},
+        {"t": "ひかせて", "b": "ひく", "g": "überfahren", "j": 5},
+        {"t": "割る", "r": "わる", "ruby": [["割", "わ"], ["る", ""]], "g": "knacken, zerbrechen", "j": 3},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "が"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Manche Krähen legen zum Beispiel harte Walnüsse auf die Straße und lassen sie von Autos knacken."
+    },
+    {
+      "tokens": [
+        {"t": "信号", "r": "しんごう", "g": "Ampel", "j": 3},
+        {"t": "が"},
+        {"t": "赤", "r": "あか", "g": "Rot", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "に", "b": "だ"},
+        {"t": "実", "r": "み", "g": "実は = in Wahrheit", "j": 3},
+        {"t": "を"},
+        {"t": "取り", "r": "とり", "ruby": [["取", "と"], ["り", ""]], "b": "取る", "g": "holen, nehmen", "j": 5, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn die Ampel rot wird, holen sie sich angeblich gefahrlos den Kern."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "いやな", "b": "いや", "g": "unangenehm", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "覚えている", "r": "おぼえている", "ruby": [["覚", "おぼ"], ["えている", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "と"},
+        {"t": "も"},
+        {"t": "いわれる", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Sie sollen sich auch lange das Gesicht eines Menschen merken, der ihnen einmal etwas Unangenehmes angetan hat."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4, "gr": "g2"},
+        {"t": "が", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "から", "gr": "g2"},
+        {"t": "こそ", "gr": "g2"},
+        {"t": "、"},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "は"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "生きて", "r": "いきて", "ruby": [["生", "い"], ["きて", ""]], "b": "生きる", "g": "leben", "j": 4},
+        {"t": "いける", "g": "(weiter)leben können", "j": 1},
+        {"t": "の"},
+        {"t": "だろう", "b": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Gerade dank solcher Fähigkeiten können Krähen wohl auch in dicht bevölkerten Städten leben."
+    },
+    {
+      "tokens": [
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "の"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "カラス", "g": "Krähe"},
+        {"t": "を"},
+        {"t": "追い払う", "r": "おいはらう", "ruby": [["追", "お"], ["い", ""], ["払", "はら"], ["う", ""]], "g": "verjagen"},
+        {"t": "だけ"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なくならない", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Müllproblem verschwindet nicht allein dadurch, dass man Krähen verjagt."
+    },
+    {
+      "tokens": [
+        {"t": "ネット", "g": "Netz"},
+        {"t": "を"},
+        {"t": "かけ", "b": "かける", "g": "darüberlegen; (Zeit, Geld) aufwenden", "j": 5},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "から"},
+        {"t": "出し", "r": "だし", "ruby": [["出", "だ"], ["し", ""]], "b": "出す", "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "たり"},
+        {"t": "すれば", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ちらかされる", "b": "ちらかす", "g": "verstreuen", "j": 2},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "は"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Spannt man ein Netz darüber oder stellt den Müll erst morgens hinaus, muss man weniger befürchten, dass er verstreut wird."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "を"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
+        {"t": "付き合う", "r": "つきあう", "ruby": [["付", "つ"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "umgehen mit", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "の"},
+        {"t": "一歩", "r": "いっぽ", "g": "ein Schritt", "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ist nicht der erste Schritt zu einem guten Miteinander, das Gegenüber gut zu kennen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜という",
+      "j": 3,
+      "de": "Satz + という: man sagt, dass … (Gehörtes, schriftlich).",
+      "ex": "この{町|まち}の{水|みず}はおいしいという。",
+      "exDe": "Das Wasser in dieser Stadt soll gut schmecken."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜からこそ",
+      "j": 3,
+      "de": "Satz + からこそ: gerade weil …",
+      "ex": "{毎日|まいにち}{続|つづ}けたからこそ、{上手|じょうず}になった。",
+      "exDe": "Gerade weil ich täglich weitergemacht habe, bin ich gut geworden."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ではないだろうか",
+      "j": 3,
+      "de": "Vorsichtige Meinung: Ist es nicht so, dass …?",
+      "ex": "{一番|いちばん}{大切|たいせつ}なのは{健康|けんこう}ではないだろうか。",
+      "exDe": "Ist nicht die Gesundheit das Wichtigste?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "カラスがクルミを道路に置くのは、何のためか。",
+      "qDe": "Wozu legen Krähen Walnüsse auf die Straße?",
+      "options": ["ほかの鳥に取られないようにするため", "あとで食べるために、道にしまっておくため", "車にひいてもらって、中を食べられるようにするため", "車を止めて、安全に道をわたるため"],
+      "answer": 2,
+      "explain": "Satz 3: Autos sollen die harte Schale knacken.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Andere Vögel kommen nicht vor.",
+          "ja": "ほかの鳥は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Es geht ums Knacken, nicht ums Aufbewahren.",
+          "ja": "しまうためではありません。",
+          "stellen": [[2, "割る"]]
+        },
+        {
+          "de": "Umschreibt 車にひかせて割る.",
+          "ja": "車に割らせて、実を食べます。",
+          "stellen": [[2, "車にひかせて割る"]]
+        },
+        {
+          "de": "Die Autos sollen nicht anhalten; die Krähe wartet auf Rot.",
+          "ja": "車を止めるためではありません。",
+          "stellen": [[3, "信号が赤になると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こうした力」は、何を指しているか。",
+      "qDe": "Worauf bezieht sich „こうした力“?",
+      "options": ["工夫して食べ物を手に入れたり、人を覚えたりする力", "ごみを遠くまで運ぶ力", "車よりも速く飛ぶ力", "人の言葉をまねて話す力"],
+      "answer": 0,
+      "explain": "Sätze 3–5: Nüsse knacken und Gesichter merken.",
+      "evidence": [2, 4, 5],
+      "why": [
+        {
+          "de": "Fasst das Knacken der Nüsse und das Merken von Gesichtern zusammen.",
+          "ja": "クルミの話と、顔を覚える話です。",
+          "stellen": [[2, "車にひかせて割る"], [4, "長く覚えている"]]
+        },
+        {
+          "de": "Vom Wegtragen des Mülls steht nichts da.",
+          "ja": "ごみを運ぶ話はありません。",
+          "stellen": [[0, "ごみをちらかす"]]
+        },
+        {
+          "de": "Wie schnell Krähen fliegen, wird nicht gesagt.",
+          "ja": "飛ぶ速さは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nachsprechen kommt im Text nicht vor.",
+          "ja": "話す力は書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ごみの問題について、{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Welche Aussage zum Müllproblem entspricht der Meinung der Autorin oder des Autors?",
+      "options": ["カラスを町から追い出せば、すぐに解決する", "カラスはかしこいので、何をしてもむだだ", "ごみは前の日の夜に出すのがいちばんいい", "ごみを出す人が工夫すれば、ある程度ふせげる"],
+      "answer": 3,
+      "explain": "Satz 7 und 8: Verjagen reicht nicht, das Hinausstellen hilft.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Genau das reicht laut Satz 7 nicht.",
+          "ja": "追い払うだけではだめです。",
+          "stellen": [[6, "追い払うだけではなくならない"]]
+        },
+        {
+          "de": "Laut Text hilft ein Netz durchaus.",
+          "ja": "ネットなどで心配が少なくなります。",
+          "stellen": [[7, "心配は少なくなる"]]
+        },
+        {
+          "de": "Der Text empfiehlt den Morgen.",
+          "ja": "朝に出すのがいいです。",
+          "stellen": [[7, "朝になってから出したり"]]
+        },
+        {
+          "de": "Netz und Uhrzeit sind das, was die Menschen selbst tun können.",
+          "ja": "人の出し方でひがいは少なくなります。",
+          "stellen": [[7, "ネットをかけたり、朝になってから出したりすれば"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was möchte der Text vor allem sagen?",
+      "options": ["カラスはきけんなので、近づいてはいけない", "カラスを理解すれば、いっしょにくらす方法が見えてくる", "町のカラスは毎年ふえている", "カラスはほかの鳥よりも美しい"],
+      "answer": 1,
+      "explain": "Satz 9: Kennenlernen ist der erste Schritt zum Zusammenleben.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Vor Gefahr warnt der Text nicht.",
+          "ja": "きけんだとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 相手をよく知ることが、うまく付き合う最初の一歩.",
+          "ja": "よく知ることが大切だと言っています。",
+          "stellen": [[8, "相手をよく知ることが"]]
+        },
+        {
+          "de": "Zur Zahl der Krähen steht nichts da.",
+          "ja": "数の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Schönheit geht es nicht.",
+          "ja": "美しさの話ではありません。",
+          "stellen": [[1, "頭のいい鳥"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,145 @@
+{
+ "titel": "Taste changes with temperature",
+ "woerter": {
+  "Temperatur": "temperature",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "sich verändern": "to change",
+  "Geschmack": "taste",
+  "warm": "warm",
+  "Zeit, wenn": "time, when",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "lecker": "tasty",
+  "Suppe": "soup",
+  "(Subjekt)": "(subject)",
+  "abkühlen": "to cool down",
+  "und": "and",
+  "plötzlich": "sudden",
+  "salzig": "salty",
+  "empfinden": "to feel",
+  "Sache; das, was …": "thing; the act of …",
+  "es gibt, sein": "there is, to be",
+  "Mitte, Inneres": "inside, middle",
+  "hineintun": "to put in",
+  "Salz": "salt",
+  "ein wenig": "a little",
+  "auch": "also",
+  "zunehmen": "to increase",
+  "müsste eigentlich": "should",
+  "(Zugehörigkeit)": "(of)",
+  "(Objekt)": "(object)",
+  "entgegennehmen": "to receive",
+  "Mensch, Person": "person",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "normalerweise": "usually",
+  "Süße": "sweetness",
+  "Körpertemperatur": "body temperature",
+  "nah": "close",
+  "stark": "strong",
+  "kalt": "cold",
+  "werden": "to become",
+  "schwach": "weak",
+  "man sagt": "it is said",
+  "jener, dieser": "that",
+  "für, zum Zweck": "for, in order to",
+  "Eiscreme": "ice cream",
+  "Aussehen": "appearance",
+  "aus": "from",
+  "überlegen": "to think",
+  "als (Vergleich)": "than",
+  "viel (mehr); die ganze Zeit": "much (more); all along",
+  "viele": "many",
+  "Zucker": "sugar",
+  "benutzen": "to use",
+  "auftauen": "to thaw",
+  "Eis": "ice cream",
+  "lecken": "to lick",
+  "süß": "sweet",
+  "zu (sehr)": "too (much)",
+  "denken": "to think",
+  "dieser": "this",
+  "Zuhause": "home",
+  "Essen, Gericht": "cooking, dish",
+  "tun, machen": "to do",
+  "Beschaffenheit": "nature, property",
+  "wissen, kennen": "to know",
+  "役に立つ = nützlich sein": "役に立つ = to be of use",
+  "stehen": "to stand",
+  "kühlen": "to chill",
+  "essen": "to eat",
+  "Salat": "salad",
+  "(Partikel: und)": "(particle: and)",
+  "servieren": "to serve",
+  "nachprüfen": "to check",
+  "gut": "good",
+  "machen, kochen": "to make",
+  "unterwegs": "on the way",
+  "nur": "only",
+  "festlegen": "to decide",
+  "(ganz, leider) tun": "to end up doing",
+  "(nicht ganz) genügen": "to be (not quite) satisfying",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but"
+ },
+ "fragen": [
+  {
+   "frage": "Why does cooled soup seem saltier?",
+   "erklaerung": "Sentences 2 and 3: not the salt but our perception changes.",
+   "gruende": [
+    "No salt is added later.",
+    "It restates that perception is what changed.",
+    "The amount of salt does not change.",
+    "It is the same soup, not cold dishes in general."
+   ]
+  },
+  {
+   "frage": "Why does ice cream contain so much sugar?",
+   "erklaerung": "Sentences 4 and 5: sweetness feels weaker when cold.",
+   "gruende": [
+    "Looks are only a comparison.",
+    "Cooling the body is not mentioned.",
+    "It restates that cold weakens sweetness.",
+    "Melting is not given as a reason."
+   ]
+  },
+  {
+   "frage": "What does “この性質” refer to?",
+   "erklaerung": "It refers to temperature changing how strong a taste feels.",
+   "gruende": [
+    "It sums up the first part.",
+    "Spoiling is not discussed.",
+    "Dissolving salt is not mentioned.",
+    "No such effect is described."
+   ]
+  },
+  {
+   "frage": "What does the writer recommend?",
+   "erklaerung": "Sentence 8: check the taste at serving temperature.",
+   "gruende": [
+    "The last sentence warns against this.",
+    "The salad is eaten chilled.",
+    "Giving up salt is not suggested.",
+    "It restates tasting at serving temperature."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "はずだ: should (logically).",
+   "beispiel": "He should have arrived by now."
+  },
+  "g2": {
+   "bedeutung": "と言われている: it is said that.",
+   "beispiel": "This town is said to be old."
+  }
+ },
+ "saetze": {
+  "0": "Soup that tasted good warm can suddenly seem salty once it cools.",
+  "1": "The salt in it can't have increased at all.",
+  "2": "What changed is how the person tasting it perceives the flavor.",
+  "3": "It's said that sweetness is generally felt strongly near body temperature and weakens when cold.",
+  "4": "So ice cream contains far more sugar than you'd guess from looking at it.",
+  "6": "Knowing this property is useful when cooking at home too.",
+  "7": "For salads and soups eaten cold, check the flavor at serving temperature.",
+  "8": "If you judge only by the taste while cooking, it may end up lacking or too strong when eaten."
+ }
+}

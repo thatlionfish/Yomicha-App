@@ -1,0 +1,158 @@
+{
+  "id": "bib-0-neko-0",
+  "date": "2026-11-25",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Meine Katze",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の", "g": "von; (Zugehörigkeit)"},
+    {"t": "ねこ", "g": "Katze", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "が"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "なまえ", "g": "Name", "j": 5},
+        {"t": "は"},
+        {"t": "モモ", "g": "Momo (Name der Katze)"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "モモ", "g": "Momo (Name der Katze)"},
+        {"t": "は"},
+        {"t": "しろくて", "b": "しろい", "g": "weiß", "j": 5},
+        {"t": "、"},
+        {"t": "ちいさい", "g": "klein", "j": 5},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Momo ist eine kleine weiße Katze."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ひる", "g": "Mittag; tagsüber", "j": 5},
+        {"t": "は"},
+        {"t": "ソファー", "g": "Sofa", "j": 3},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "で"},
+        {"t": "ねています", "b": "ねる", "g": "schlafen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Tagsüber schläft sie auf dem Sofa."
+    },
+    {
+      "tokens": [
+        {"t": "よく", "g": "oft", "j": 5},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "で"},
+        {"t": "あそびます", "b": "あそぶ", "g": "spielen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "モモ", "g": "Momo (Name der Katze)"},
+        {"t": "は"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "に"},
+        {"t": "きます", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nachts kommt Momo in mein Bett."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "モモはどんなねこですか。",
+      "qDe": "Wie sieht Momo aus?",
+      "options": ["くろくて、おおきい", "しろくて、ちいさい", "しろくて、おおきい", "くろくて、ちいさい"],
+      "answer": 1,
+      "explain": "Satz 3: モモはしろくて、ちいさいねこです – weiß und klein.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Beides ist vertauscht: Momo ist weiß statt schwarz und klein statt groß.",
+          "ja": "モモはくろくないです。おおきくもないです。しろくて、ちいさいねこです。",
+          "stellen": [[2, "しろくて、ちいさい"]]
+        },
+        {
+          "de": "Genau das steht im Text: しろくて、ちいさい – weiß und klein.",
+          "ja": "ほんぶんに「しろくて、ちいさいねこです」とあります。",
+          "stellen": [[2, "しろくて、ちいさいねこです"]]
+        },
+        {
+          "de": "Nur halb richtig: Weiß stimmt, aber Momo ist klein (ちいさい), nicht groß (おおきい).",
+          "ja": "しろいのはただしいです。でも、モモはおおきくないです。ちいさいです。",
+          "stellen": [[2, "ちいさい"]]
+        },
+        {
+          "de": "Nur halb richtig: Klein stimmt, aber Momo ist weiß (しろい), nicht schwarz (くろい).",
+          "ja": "ちいさいのはただしいです。でも、モモはくろくないです。しろいです。",
+          "stellen": [[2, "しろくて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ひる、モモはどこでねていますか。",
+      "qDe": "Wo schläft Momo tagsüber?",
+      "options": ["ベッドのうえ", "つくえのした", "ソファーのうえ", "そと"],
+      "answer": 2,
+      "explain": "Satz 4: ひるはソファーのうえでねています – auf dem Sofa.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Ins Bett kommt Momo erst abends (よる). Tagsüber (ひる) schläft sie auf dem Sofa.",
+          "ja": "ベッドにくるのは、よるです。ひるはソファーのうえです。",
+          "stellen": [[5, "よる、モモはわたしのベッドにきます"], [3, "ひるはソファーのうえ"]]
+        },
+        {
+          "de": "Ein Tisch kommt im Text gar nicht vor.",
+          "ja": "つくえのはなしは、ほんぶんにありません。",
+          "stellen": [[3, "ソファーのうえ"]]
+        },
+        {
+          "de": "ひるはソファーのうえでねています – tagsüber schläft sie auf dem Sofa.",
+          "ja": "ほんぶんに「ひるはソファーのうえでねています」とあります。",
+          "stellen": [[3, "ひるはソファーのうえでねています"]]
+        },
+        {
+          "de": "Draußen schläft Momo nicht – sie liegt zu Hause auf dem Sofa.",
+          "ja": "モモはそとではなく、ソファーのうえでねています。",
+          "stellen": [[3, "ソファーのうえ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

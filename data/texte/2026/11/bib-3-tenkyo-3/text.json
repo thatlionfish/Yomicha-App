@@ -1,0 +1,323 @@
+{
+  "id": "bib-3-tenkyo-3",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "Ich bin umgezogen",
+  "title": [
+    {"t": "引っ越し", "r": "ひっこし", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["し", ""]], "g": "Umzug", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ゆみさん", "g": "Yumi (Name)"},
+        {"t": "、"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "寒く", "r": "さむく", "ruby": [["寒", "さむ"], ["く", ""]], "b": "寒い", "g": "kalt", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "ひいていません", "b": "ひく", "g": "(ein Instrument) spielen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es ist plötzlich kalt geworden; hast du dich auch nicht erkältet?"
+    },
+    {
+      "tokens": [
+        {"t": "実", "r": "じつ", "g": "実は = in Wahrheit", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "北側", "r": "きたがわ", "g": "Nordseite"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "アパート", "g": "Wohnung (im Mietshaus)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "引っ越しました", "r": "ひっこしました", "ruby": [["引", "ひ"], ["っ", ""], ["越", "こ"], ["しました", ""]], "b": "引っ越す", "g": "umziehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich bin nämlich letzten Monat in eine Wohnung nördlich vom Bahnhof gezogen."
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "せまい", "g": "eng, klein", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "南向き", "r": "みなみむき", "ruby": [["南向", "みなみむ"], ["き", ""]], "g": "nach Süden gelegen"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "昼間", "r": "ひるま", "g": "tagsüber", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "明るい", "r": "あかるい", "ruby": [["明", "あか"], ["るい", ""]], "g": "hell", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie ist etwas kleiner als die alte, liegt aber nach Süden und ist tagsüber sehr hell."
+    },
+    {
+      "tokens": [
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "三分", "r": "さんぷん", "g": "drei Minuten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "所", "r": "ところ", "g": "Ort, Stelle", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "気に入っています", "r": "きにいっています", "ruby": [["気", "き"], ["に", ""], ["入", "い"], ["っています", ""]], "b": "気に入る", "g": "gefallen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Mir gefällt auch, dass drei Gehminuten entfernt eine Bibliothek ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "荷物", "r": "にもつ", "g": "Gepäck", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "やっと", "g": "endlich", "j": 4},
+        {"t": "かたづいた", "b": "かたづく", "g": "aufgeräumt sein", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ぜひ", "g": "unbedingt", "j": 4},
+        {"t": "遊び", "r": "あそび", "ruby": [["遊", "あそ"], ["び", ""]], "b": "遊ぶ", "g": "zu Besuch kommen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Das Gepäck ist endlich verräumt, also komm unbedingt vorbei."
+    },
+    {
+      "tokens": [
+        {"t": "今月", "r": "こんげつ", "g": "diesen Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "週末", "r": "しゅうまつ", "g": "Wochenende", "gr": "g1"},
+        {"t": "なら", "b": "だ", "g": "wenn es um … geht", "gr": "g1"},
+        {"t": "、"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "以外", "r": "いがい", "g": "außer", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "だいじょうぶ", "g": "in Ordnung", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "An den Wochenenden dieses Monats passt es immer, außer am Zwanzigsten."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5, "gr": "g2"},
+        {"t": "くれれば", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出口", "r": "でぐち", "g": "Ausgang", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "むかえ", "b": "むかえる", "g": "empfangen, begrüßen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn du mir sagst, wann du am Bahnhof ankommst, hole ich dich am Ausgang ab."
+    },
+    {
+      "tokens": [
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返事", "r": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜なら",
+      "j": 4,
+      "de": "„wenn es um … geht“.",
+      "ex": "{午後|ごご}なら{空|あ}いている。",
+      "exDe": "Nachmittags habe ich Zeit."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれれば",
+      "j": 3,
+      "de": "„wenn du mir … (tust)“.",
+      "ex": "{早|はや}く{言|い}ってくれれば、{手伝|てつだ}う。",
+      "exDe": "Wenn du es früh sagst, helfe ich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで一番伝えたいことは何か。",
+      "qDe": "Was ist das Hauptanliegen?",
+      "options": ["かぜをひいたので、会うのをやめたい。", "引っ越しの{荷物|にもつ}を運ぶのを手伝ってほしい。", "図書館で借りた本を返してほしい。", "新しい住まいに引っ越したので、来てほしい。"],
+      "answer": 3,
+      "explain": "Sätze 3 und 6: Umzug und Einladung.",
+      "evidence": [2, 5],
+      "why": [
+        {
+          "de": "Nur nach dem Befinden wird gefragt.",
+          "ja": "かぜは相手への質問です。",
+          "stellen": [[1, "かぜなどひいていませんか"]]
+        },
+        {
+          "de": "Das Gepäck ist schon eingeräumt.",
+          "ja": "{荷物|にもつ}はもうかたづきました。",
+          "stellen": [[5, "荷物もやっとかたづいた"]]
+        },
+        {
+          "de": "Ein Buch kommt nicht vor.",
+          "ja": "本の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umzug und Einladung sind zusammengefasst.",
+          "ja": "引っ越して、遊びに来てほしいのです。",
+          "stellen": [[2, "引っ越しました"], [5, "遊びに来てください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "新しい部屋は、どんな部屋か。",
+      "qDe": "Wie ist die neue Wohnung?",
+      "options": ["図書館の上の{階|きざはし}にある。", "駅の南側にあって、とても静かだ。", "前より小さいが、日がよく入る。", "前より広くて、少し暗い。"],
+      "answer": 2,
+      "explain": "Satz 4: etwas enger, aber hell.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Die Bibliothek ist drei Gehminuten entfernt.",
+          "ja": "図書館は歩いて{三分|さんふん}です。",
+          "stellen": [[4, "歩いて三分"]]
+        },
+        {
+          "de": "Sie liegt nördlich vom Bahnhof.",
+          "ja": "駅の北側です。",
+          "stellen": [[2, "駅の北側"]]
+        },
+        {
+          "de": "„Südlage, hell“ wird zu „viel Sonne“.",
+          "ja": "少しせまいですが、明るいです。",
+          "stellen": [[3, "少しせまいですが、南向きで"], [3, "とても明るい"]]
+        },
+        {
+          "de": "Größe und Licht sind vertauscht.",
+          "ja": "せまくて、明るいです。",
+          "stellen": [[3, "せまいですが"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆみさんが遊びに行くのに都合がよくないのは、いつか。",
+      "qDe": "Wann passt es nicht?",
+      "options": ["今月の二十日。", "毎週の昼間。", "来月のすべての週末。", "今月の、二十日ではない週末。"],
+      "answer": 0,
+      "explain": "Satz 7: Außer am Zwanzigsten geht jedes Wochenende.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Genau dieser Tag ist ausgenommen.",
+          "ja": "二十日はだいじょうぶではありません。",
+          "stellen": [[6, "二十日以外は"]]
+        },
+        {
+          "de": "Tagsüber ist kein Ausschluss.",
+          "ja": "昼間は部屋が明るいという話です。",
+          "stellen": [[3, "昼間はとても明るい"]]
+        },
+        {
+          "de": "Vom nächsten Monat steht nichts da.",
+          "ja": "来月の話はありません。",
+          "stellen": [[6, "今月の週末"]]
+        },
+        {
+          "de": "Diese Wochenenden passen.",
+          "ja": "その日はだいじょうぶです。",
+          "stellen": [[6, "いつでもだいじょうぶ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆみさんが着く時間を知らせたら、このメールを書いた人は何をするか。",
+      "qDe": "Was passiert, wenn Yumi die Ankunftszeit nennt?",
+      "options": ["家で料理をして待っている。", "駅の出口の所まで、会いに行く。", "図書館の前で待つ。", "車で北側のアパートから空港へ行く。"],
+      "answer": 1,
+      "explain": "Satz 8: Abholen an der Sperre.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Vom Kochen steht nichts da.",
+          "ja": "料理の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„An der Sperre abholen“ ist umschrieben.",
+          "ja": "駅の出口までむかえに行きます。",
+          "stellen": [[7, "駅の出口までむかえに行きます"]]
+        },
+        {
+          "de": "Treffpunkt ist der Bahnhof.",
+          "ja": "待つ場所は駅です。",
+          "stellen": [[7, "駅の出口"]]
+        },
+        {
+          "de": "Ein Flughafen kommt nicht vor.",
+          "ja": "空港の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

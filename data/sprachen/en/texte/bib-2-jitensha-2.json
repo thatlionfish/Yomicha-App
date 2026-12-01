@@ -1,0 +1,125 @@
+{
+ "titel": "A second-hand bicycle",
+ "woerter": {
+  "alt, gebraucht": "old, second-hand",
+  "Fahrrad": "bicycle",
+  "kaufen": "to buy",
+  "Schule": "school",
+  "bis": "until",
+  "zu Fuß gehen": "to walk",
+  "eine Stunde": "one hour",
+  "(Zeit) brauchen": "to take (time)",
+  "weil, da": "because, since",
+  "Sache; 〜ことにする = sich entschließen": "thing; 〜ことにする = to decide to",
+  "machen; 〜ことにする = sich entschließen": "to do; 〜ことにする = to decide to",
+  "neu": "new",
+  "teuer": "expensive",
+  "Bahnhof": "station",
+  "in der Nähe": "nearby",
+  "Laden": "shop",
+  "ansehen": "to look at",
+  "blau": "blue",
+  "schwarz": "black",
+  "(vorhanden) sein": "to be (there)",
+  "von zweien: der/die …e": "of two: the … one",
+  "Farbe": "colour",
+  "schön": "pretty",
+  "ich": "I",
+  "ein wenig": "a little",
+  "groß": "big",
+  "zu sehr sein": "to be too much",
+  "Körper": "body",
+  "genau": "exactly, just",
+  "gut passend": "good, fitting",
+  "Preis": "price",
+  "2000 Yen": "2000 yen",
+  "günstig": "cheap",
+  "Mensch; 店の人 = Verkäufer": "person; 店の人 = shop assistant",
+  "Licht, Lampe": "light, lamp",
+  "weil": "because, so",
+  "austauschen": "to replace",
+  "(vorsorglich) tun": "to do (in advance)",
+  "sagen": "to say",
+  "nächster": "next",
+  "Tag": "day",
+  "abholen": "to pick up",
+  "gehen": "to go",
+  "Klingel": "bell",
+  "werden": "to become",
+  "jetzt": "now",
+  "fünfzehn Minuten": "fifteen minutes",
+  "ankommen": "to arrive",
+  "morgens": "in the morning",
+  "früher": "earlier, before",
+  "als; mehr als": "than; more than",
+  "in Ruhe": "leisurely",
+  "können; ゆっくりできる = sich Zeit lassen können": "can; ゆっくりできる = to have time to relax"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” choose the black bicycle?",
+   "erklaerung": "Sentences 4 and 5: the blue one was too big; the black one fitted and was 2000 yen cheaper.",
+   "gruende": [
+    "“I” found the colour of the blue bike pretty.",
+    "The right size and a lower price – that is in the two sentences about the bikes.",
+    "The blue one was still in the shop.",
+    "Both bikes were second-hand."
+   ]
+  },
+  {
+   "frage": "What was the bicycle like the next day?",
+   "erklaerung": "Sentences 6 and 7: the light had been promised, and the bell was new as well.",
+   "gruende": [
+    "ベルも: besides the promised light, the bell was new too.",
+    "Nothing is said about a new colour.",
+    "Tyres do not appear in the text.",
+    "The shop assistant was going to replace the light."
+   ]
+  },
+  {
+   "frage": "What changed after buying the bicycle?",
+   "erklaerung": "Sentences 1 and 8: before, an hour on foot; now 15 minutes.",
+   "gruende": [
+    "On the contrary: the mornings are more relaxed now.",
+    "Walking was what “I” did before.",
+    "From one hour to fifteen minutes – the way to school is much shorter.",
+    "It took an hour before, on foot."
+   ]
+  },
+  {
+   "frage": "How do you read 歩く?",
+   "erklaerung": "歩く is read あるく (to walk).",
+   "gruende": [
+    "There is no word はしく here; to run would be 走る（はしる）.",
+    "歩く = あるく.",
+    "The middle sound is る, not ら.",
+    "ほ is an on reading (as in 散歩); the verb is read あるく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + ことにする: to decide to do something.",
+   "beispiel": "I decided to run every morning."
+  },
+  "g2": {
+   "bedeutung": "Stem + すぎる: “too …”.",
+   "beispiel": "I ate too much yesterday."
+  },
+  "g3": {
+   "bedeutung": "て-form + おく: to do something in advance.",
+   "beispiel": "I will buy drinks before the party."
+  }
+ },
+ "saetze": {
+  "0": "It takes an hour to walk to school, so I decided to buy a bicycle.",
+  "1": "New ones are expensive, so I looked at used ones at a shop near the station.",
+  "2": "The shop had a blue one and a black one.",
+  "3": "The blue one was a pretty color, but a bit too big for me.",
+  "4": "The black one fit me just right and was also 2,000 yen cheaper.",
+  "5": "The shop worker said, \"The light is old, so I'll replace it with a new one.\"",
+  "6": "When I went to pick it up the next day, the bell was new too.",
+  "7": "Now I get to school in fifteen minutes.",
+  "8": "Now I can take it easier in the morning than before."
+ }
+}

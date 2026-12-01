@@ -1,0 +1,151 @@
+{
+ "titel": "Hotel e-mail: a camera left behind",
+ "woerter": {
+  "liegen gelassener Gegenstand": "lost item",
+  "(Zugehörigkeit)": "(of)",
+  "Nachricht (höflich)": "message (polite)",
+  "Yamada (Name)": "Yamada (name)",
+  "dieser": "this",
+  "Mal; このたび = diesmal": "time; このたび = this time",
+  "(Thema)": "(topic)",
+  "Minato (Name)": "Minato (name)",
+  "Hotel": "hotel",
+  "(Objekt)": "(object)",
+  "Benutzung (höflich)": "use (polite)",
+  "bekommen (höflich)": "to receive (humble)",
+  "wirklich, aufrichtig": "truly",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "danke": "thank you",
+  "(höflich) sein": "(polite) to be",
+  "Abfahrt": "departure",
+  "danach": "after",
+  "Zimmer": "room",
+  "Reinigung": "cleaning",
+  "tun, machen": "to do",
+  "sein (bescheiden)": "to be (humble)",
+  "Moment, Lage": "moment, situation",
+  "Tisch": "desk",
+  "Schublade": "drawer",
+  "Kamera": "camera",
+  "(Subjekt)": "(subject)",
+  "ein (Gerät)": "one (device)",
+  "bewahren": "to keep",
+  "Farbe": "colour",
+  "Schwarz": "black",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Behälter, Hülle": "case",
+  "Mitte, Inneres": "inside, middle",
+  "Bus": "bus",
+  "Mehrfahrtenkarte": "coupon tickets",
+  "hineingehen, eintreten": "to enter",
+  "Sie (als Gast)": "you (the guest)",
+  "Sache, Ding": "thing",
+  "ist": "is",
+  "Ihre Mühe": "your trouble",
+  "diesen Monat": "this month",
+  "der Fünfzehnte": "the fifteenth",
+  "bis": "until",
+  "Ihre Antwort": "your reply",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "Bitte": "request",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "Prüfung": "check",
+  "sobald": "as soon as",
+  "von Ihnen genannt": "as specified by you",
+  "Adresse": "address",
+  "an": "to",
+  "Paketdienst": "parcel delivery",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "tun (bescheiden)": "to do (humble)",
+  "außerdem": "additionally",
+  "Versandkosten": "shipping costs",
+  "von Ihnen zu tragen": "to be borne by you",
+  "und": "and",
+  "werden": "to become",
+  "weil": "because",
+  "Ihr Einverständnis": "your understanding",
+  "bitte": "please",
+  "direkt, persönlich": "directly, in person",
+  "Kommen (höflich)": "coming (honorific)",
+  "Fall": "case",
+  "Sie selbst": "you yourself",
+  "es gibt, sein": "there is, to be",
+  "Sache; das, was …": "thing; the act of …",
+  "verstehen; wissen": "to understand",
+  "Rezeption": "front desk",
+  "zeigen (höflich)": "to show (polite)",
+  "Frist": "deadline",
+  "vorbeigehen": "to walk past",
+  "auch": "also",
+  "nicht; es gibt nicht": "not; there is not",
+  "Polizei": "police",
+  "abgeben, melden": "to hand in",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Nakamura (Name)": "Nakamura (name)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose of this e-mail?",
+   "erklaerung": "Sentences 3–6: to ask whether the camera is the guest's and how to return it.",
+   "gruende": [
+    "It sums up the find, the question and the return method.",
+    "The room charge is not the subject.",
+    "No new booking is suggested.",
+    "Cleaning only explains how it was found."
+   ]
+  },
+  {
+   "frage": "What should Yamada do first to have the camera sent?",
+   "erklaerung": "Sentences 5 and 6: reply by the 15th; it is sent after that.",
+   "gruende": [
+    "Paying in advance is not mentioned.",
+    "Sentence 5 asks for a reply by the 15th.",
+    "The police only come in if there is no reply.",
+    "That applies only to collecting in person."
+   ]
+  },
+  {
+   "frage": "What is needed to collect it in person?",
+   "erklaerung": "Sentence 8: something that proves your identity.",
+   "gruende": [
+    "The tickets are in the camera case at the hotel.",
+    "No postage is needed when collecting.",
+    "It restates something showing it is really you.",
+    "A receipt is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the e-mail?",
+   "erklaerung": "Sentence 9: without a reply it goes to the police.",
+   "gruende": [
+    "The guest pays the postage.",
+    "It was found in the desk drawer.",
+    "It is not kept indefinitely.",
+    "After the deadline it is handed to the police."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ておりましたところ: when we were … (humble).",
+   "beispiel": "While checking, we found an error."
+  },
+  "g2": {
+   "bedeutung": "次第: as soon as.",
+   "beispiel": "We will contact you as soon as it arrives."
+  },
+  "g3": {
+   "bedeutung": "くださいますよう: very polite request.",
+   "beispiel": "We kindly ask you to confirm."
+  }
+ },
+ "saetze": {
+  "2": "While cleaning your room after your departure, we found a camera left in the desk drawer.",
+  "3": "It is black, and the case contains a book of bus tickets.",
+  "4": "If it is yours, we would kindly ask you to reply by the 15th of this month.",
+  "5": "Upon receiving your reply, we will send it by courier to the address you specify.",
+  "6": "Please note that the shipping fee will be at your expense.",
+  "7": "If you come in person, please show identification at the front desk.",
+  "8": "If we do not hear from you by the deadline, it will be handed over to the police."
+ }
+}

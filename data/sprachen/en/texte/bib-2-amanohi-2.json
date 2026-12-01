@@ -1,0 +1,116 @@
+{
+ "titel": "A rainy day at the cinema",
+ "woerter": {
+  "Regen": "rain",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "Kino": "cinema",
+  "Morgen": "morning",
+  "stark": "heavy",
+  "(Subjekt)": "(subject)",
+  "fallen": "to fall",
+  "weil": "because",
+  "Berg": "mountain",
+  "an": "to",
+  "gehen": "to go",
+  "Plan": "plan",
+  "(Objekt)": "(object)",
+  "aufgeben": "to cancel",
+  "diese, jene": "that",
+  "stattdessen": "instead",
+  "Freund, Freundin": "friend",
+  "vor dem Bahnhof": "in front of the station",
+  "alt": "old",
+  "Gäste": "customers",
+  "(Thema)": "(topic)",
+  "fünf Personen": "five people",
+  "nur (mit Verneinung)": "only (with negative)",
+  "da sein (Menschen, Tiere)": "to be there (people, animals)",
+  "ist": "is",
+  "Film": "film",
+  "klein": "small",
+  "Stadt": "town",
+  "Brot": "bread",
+  "Laden": "shop",
+  "Geschichte": "story",
+  "sehr": "very",
+  "ruhig": "quiet",
+  "Ende": "end",
+  "ein wenig": "a little",
+  "(ungewollt) tun": "to end up",
+  "draußen": "outside",
+  "hinausgehen": "to go out",
+  "schon": "already",
+  "aufhören": "to stop",
+  "auch": "also",
+  "schlecht": "bad",
+  "denken": "to think",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "weinen": "to cry",
+  "in Strömen (Regen)": "pouring (rain)",
+  "(Partikel: auf diese Weise)": "(particle: in this way)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” go to the cinema?",
+   "erklaerung": "Sentences 1 and 2: rain cancelled the mountain trip.",
+   "gruende": [
+    "The outing was cancelled.",
+    "The film was not planned.",
+    "No job.",
+    "Location is not the reason."
+   ]
+  },
+  {
+   "frage": "What was the cinema like?",
+   "erklaerung": "Sentence 3: only five customers.",
+   "gruende": [
+    "The opposite.",
+    "No children.",
+    "Only five people.",
+    "It was old."
+   ]
+  },
+  {
+   "frage": "What did “I” think afterwards?",
+   "erklaerung": "Sentence 7: rainy days aren't bad.",
+   "gruende": [
+    "No regret.",
+    "The film moved the writer.",
+    "Not stated.",
+    "It restates not bad."
+   ]
+  },
+  {
+   "frage": "What does やんでいました mean?",
+   "erklaerung": "やむ = (rain) stops.",
+   "gruende": [
+    "The opposite.",
+    "The rain had stopped.",
+    "It did not start.",
+    "No snow."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "その代わりに: instead.",
+   "beispiel": "I can't go. I'll call instead."
+  },
+  "g2": {
+   "bedeutung": "Noun + しか + negative: only …",
+   "beispiel": "I only have 100 yen."
+  }
+ },
+ "saetze": {
+  "0": "It had been pouring since morning, so I gave up my plan to go to the mountains.",
+  "1": "Instead, I went with a friend to an old cinema near the station.",
+  "2": "There were only five people in the audience.",
+  "3": "The movie was about a baker in a small town.",
+  "4": "It was a very quiet movie, but at the end I ended up crying a little.",
+  "5": "When we went outside, the rain had already stopped.",
+  "6": "I thought rainy days aren't so bad after all."
+ }
+}

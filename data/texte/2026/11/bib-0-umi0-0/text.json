@@ -1,0 +1,130 @@
+{
+  "id": "bib-0-umi0-0",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Fotos vom Meer",
+  "title": [
+    {"t": "うみ", "g": "Meer", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "しゃしん", "g": "Foto", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "なつやすみ", "g": "Sommerferien", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "うみ", "g": "Meer", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "いきました", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In den Sommerferien bin ich ans Meer gefahren."
+    },
+    {
+      "tokens": [
+        {"t": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あおくて", "b": "あおい", "g": "blau", "j": 5},
+        {"t": "、"},
+        {"t": "きれい", "g": "schön", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ともだち", "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "アイス", "g": "Eis"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たべました", "b": "たべる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe mit Freunden Eis gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とりました", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "どこへいきましたか。",
+      "qDe": "Wohin ging die Reise?",
+      "options": ["やま", "うみ", "まち", "かわ"],
+      "answer": 1,
+      "explain": "Satz 1: ans Meer.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "In die Berge ging es nicht.",
+          "ja": "やまではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es ging ans Meer.",
+          "ja": "うみへいきました。",
+          "stellen": [[0, "うみへ"]]
+        },
+        {
+          "de": "In die Stadt ging es nicht.",
+          "ja": "まちではありません。",
+          "stellen": []
+        },
+        {
+          "de": "An den Fluss ging es nicht.",
+          "ja": "かわではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ともだちとなにをたべましたか。",
+      "qDe": "Was aßen sie?",
+      "options": ["ラーメン", "ピザ", "おにぎり", "アイス"],
+      "answer": 3,
+      "explain": "Satz 3: Eis.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Ramen kommen nicht vor.",
+          "ja": "ラーメンではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Pizza kommt nicht vor.",
+          "ja": "ピザではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Reisbällchen kommen nicht vor.",
+          "ja": "おにぎりではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es gab Eis.",
+          "ja": "アイスをたべました。",
+          "stellen": [[2, "アイス"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

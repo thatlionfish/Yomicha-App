@@ -1,0 +1,314 @@
+{
+ "teile": {
+  "allgemein": "Instructions",
+  "wortschatz": "Kanji and vocabulary (文字・語彙)",
+  "grammatik": "Grammar (文法)",
+  "lesen": "Reading (読解)",
+  "hoeren": "Listening (聴解)"
+ },
+ "formeln": {
+  "anweisung-lesen": {
+   "bedeutung": "Read the following text and answer the questions after it.",
+   "tipp": "-なさい is the command form used in instructions: “Do …!”",
+   "woerter": {
+    "次": "following, next",
+    "文章": "text",
+    "質問": "question",
+    "答えなさい": "answer! (command)"
+   }
+  },
+  "anweisung-waehlen": {
+   "bedeutung": "Choose the best answer from 1, 2, 3 and 4.",
+   "tipp": "最もよいもの doesn’t mean “the only correct one” but “the best one” – sometimes two half fit and one fits fully.",
+   "woerter": {
+    "最も": "most, best",
+    "一つ": "one",
+    "選びなさい": "choose! (command)"
+   }
+  },
+  "kanji-lesung": {
+   "bedeutung": "Choose the best reading for the underlined word.",
+   "tipp": "Watch for traps: voiced or not (か/が), long vowel (こう/こ), small っ.",
+   "woerter": {
+    "言葉": "word",
+    "読み方": "way of reading",
+    "として": "as"
+   }
+  },
+  "kanji-schreibung": {
+   "bedeutung": "Choose how the underlined word is best written in kanji.",
+   "tipp": "Wrong answers often have a kanji that sounds the same or looks similar.",
+   "woerter": {
+    "漢字": "kanji",
+    "書くとき": "when writing"
+   }
+  },
+  "luecke": {
+   "bedeutung": "Choose what fits best in the brackets.",
+   "tipp": "Read the whole sentence first, then fill in – often the word right before or after the gap decides it.",
+   "woerter": {
+    "入れる": "to put in",
+    "のに": "for (here: for putting in)"
+   }
+  },
+  "bedeutung-nah": {
+   "bedeutung": "Choose the word closest in meaning to the underlined one.",
+   "tipp": "You are looking for a synonym (言い換え): put each answer in place of the underlined word.",
+   "woerter": {
+    "意味": "meaning",
+    "近い": "near, similar"
+   }
+  },
+  "gebrauch": {
+   "bedeutung": "Choose the sentence in which the word is used best (correctly).",
+   "tipp": "All four sentences contain the word – only one uses it naturally.",
+   "woerter": {
+    "使い方": "usage"
+   }
+  },
+  "stern": {
+   "bedeutung": "Choose what goes in the place of ★ in the sentence.",
+   "tipp": "First put the four parts in the right order, then see which one stands at the ★.",
+   "woerter": {
+    "文": "sentence",
+    "入る": "to go in, to fit"
+   }
+  },
+  "textgrammatik": {
+   "bedeutung": "Read the text and, thinking of the whole text, choose what fits in the gap.",
+   "tipp": "Context counts here: linking words (しかし, つまり …) and what これ/その refer to.",
+   "woerter": {
+    "全体": "the whole",
+    "内容": "content",
+    "考えて": "considering"
+   }
+  },
+  "inhalt-passt": {
+   "bedeutung": "Which agrees with the content of the text?",
+   "tipp": "The right answer says the same as the text in other words (言い換え). Answers copied word for word are often traps.",
+   "woerter": {
+    "本文": "the text (of the task)",
+    "内容": "content",
+    "合っている": "to agree, to match",
+    "どれか": "which one? (question form)"
+   }
+  },
+  "inhalt-passt-nicht": {
+   "bedeutung": "Which does NOT agree with the content of the text?",
+   "tipp": "Mind the negative: ないもの = the one that does NOT fit. Three answers are in the text, one isn’t.",
+   "woerter": {
+    "合っていない": "not agreeing",
+    "もの": "the one that …"
+   }
+  },
+  "nicht-geschrieben": {
+   "bedeutung": "What is NOT written in the text?",
+   "tipp": "Mind the negative: 書かれていない = not written.",
+   "woerter": {
+    "書かれていない": "not written (passive, negative)"
+   }
+  },
+  "autor-meinung": {
+   "bedeutung": "Which matches the author’s opinion?",
+   "tipp": "筆者 is the writer of the text. The opinion is usually near the end.",
+   "woerter": {
+    "筆者": "author, writer (of the text)",
+    "考え": "opinion, thought",
+    "合う": "to match"
+   }
+  },
+  "autor-hauptsache": {
+   "bedeutung": "What does the author mainly want to say?",
+   "tipp": "Look for the main point – not a detail that merely appears in the text.",
+   "woerter": {
+    "筆者": "author, writer",
+    "最も": "most",
+    "言いたいこと": "what one wants to say"
+   }
+  },
+  "autor-wie-denkt": {
+   "bedeutung": "How does the author think about it?",
+   "tipp": "どのように = how, in what way. Look for words like と思う, べきだ, のではないか.",
+   "woerter": {
+    "について": "about, concerning",
+    "どのように": "how, in what way"
+   }
+  },
+  "laut-autor": {
+   "bedeutung": "According to the author, what is important?",
+   "tipp": "によると = according to. Not your opinion counts, but the one in the text.",
+   "woerter": {
+    "によると": "according to",
+    "大切": "important"
+   }
+  },
+  "autor-sagt": {
+   "bedeutung": "What does the author state in this text?",
+   "tipp": "述べる = to state (written style). Common in questions about longer texts.",
+   "woerter": {
+    "述べている": "to state, to express"
+   }
+  },
+  "toaruga-bedeutung": {
+   "bedeutung": "The text says “…” – what is meant by this?",
+   "tipp": "とあるが = “it says …, and”. The answer is almost always just before or after the underlined part.",
+   "woerter": {
+    "とあるが": "the text says “…” (and)",
+    "どういうことか": "what does that mean?"
+   }
+  },
+  "toaruga-warum": {
+   "bedeutung": "The text says “…” – why is that?",
+   "tipp": "Look for reasons: から, ので, ため, のだ near that part.",
+   "woerter": {
+    "とあるが": "the text says “…” (and)",
+    "なぜ": "why"
+   }
+  },
+  "verweis": {
+   "bedeutung": "What does “…” refer to?",
+   "tipp": "With これ, それ, この〜 the thing meant is usually in the sentence before.",
+   "woerter": {
+    "指している": "to refer to, to point at"
+   }
+  },
+  "grund": {
+   "bedeutung": "What is the most fitting reason for “…”?",
+   "tipp": "In exam questions 適当 means “fitting” – not “careless” as in everyday speech.",
+   "woerter": {
+    "理由": "reason",
+    "適当": "fitting"
+   }
+  },
+  "warum-leicht": {
+   "bedeutung": "Why is that?",
+   "tipp": "A simple, polite why-question (levels 1–2). どうして = why.",
+   "woerter": {
+    "どうして": "why"
+   }
+  },
+  "was-fuer": {
+   "bedeutung": "What is meant by “second-hand clothes” – what kind of thing is it?",
+   "tipp": "〜とは asks for an explanation or definition: “What is …?”",
+   "woerter": {
+    "とは": "what is … (definition)",
+    "どんな": "what kind of"
+   }
+  },
+  "richtig": {
+   "bedeutung": "What is correct about it?",
+   "tipp": "正しい = correct. In trick questions: 正しくないもの = what is wrong.",
+   "woerter": {
+    "正しい": "correct"
+   }
+  },
+  "a-und-b": {
+   "bedeutung": "What do the authors of text A and text B say about it?",
+   "tipp": "Two texts on the same topic (統合理解): find where they agree and where they don’t.",
+   "woerter": {
+    "AとB": "text A and text B",
+    "述べている": "to state, to express"
+   }
+  },
+  "beide-texte": {
+   "bedeutung": "Which point is mentioned in both texts (A and B)?",
+   "tipp": "どちらにも = in both. Answers found in only one text are wrong.",
+   "woerter": {
+    "どちら": "which (of two)",
+    "触れられている": "is mentioned",
+    "点": "point"
+   }
+  },
+  "aushang": {
+   "bedeutung": "The page on the right is a notice about the city swimming pool.",
+   "tipp": "Information search (情報検索): read the question first, then look only for the relevant conditions in the notice.",
+   "woerter": {
+    "右": "right",
+    "案内": "information, notice, guidance"
+   }
+  },
+  "anmelden": {
+   "bedeutung": "What can Mr Tanaka sign up for?",
+   "tipp": "Tick off the conditions: age, day, time, price – one answer meets them all.",
+   "woerter": {
+    "申し込める": "can sign up"
+   }
+  },
+  "muss-tun": {
+   "bedeutung": "What must Mr Tanaka do?",
+   "tipp": "しなければならない = must do. In the notice look for 必ず (without fail) and 〜こと (obligation).",
+   "woerter": {
+    "しなければならない": "must do"
+   }
+  },
+  "im-fall": {
+   "bedeutung": "What should one do if it rains?",
+   "tipp": "場合 = case. In notices exceptions are often in small print at the end.",
+   "woerter": {
+    "場合": "case, in the event of",
+    "どうすればよいか": "what should one do?"
+   }
+  },
+  "hoeren-als-naechstes": {
+   "bedeutung": "What will the man do next?",
+   "tipp": "Task comprehension (課題理解): plans often change during the talk – what counts is the final decision.",
+   "woerter": {
+    "男の人": "the man",
+    "このあと": "after this, next"
+   }
+  },
+  "hoeren-zuerst": {
+   "bedeutung": "What does the woman have to do first?",
+   "tipp": "まず = first. Remember the order mentioned in the conversation.",
+   "woerter": {
+    "女の人": "the woman",
+    "まず": "first"
+   }
+  },
+  "hoeren-grund": {
+   "bedeutung": "Why does the woman say she is moving?",
+   "tipp": "Point comprehension (ポイント理解): the question says exactly what to listen for – here the reason.",
+   "woerter": {
+    "と言っていますか": "does she/he say (that …)?"
+   }
+  },
+  "hoeren-worueber": {
+   "bedeutung": "What are the two talking about?",
+   "tipp": "Overview (概要理解): don’t cling to details – what is it about as a whole?",
+   "woerter": {
+    "二人": "the two people",
+    "何について": "about what"
+   }
+  },
+  "hoeren-meinung": {
+   "bedeutung": "What does the man think of the new system?",
+   "tipp": "どう思っていますか = what does he think. Listen for phrases like けど, ただ, とはいえ.",
+   "woerter": {
+    "どう思っていますか": "what does he/she think?"
+   }
+  },
+  "hoeren-nichts-gedruckt": {
+   "bedeutung": "Nothing is printed on the question sheet.",
+   "tipp": "In this listening part there are no pictures and no answers on the sheet – taking notes helps.",
+   "woerter": {
+    "問題用紙": "question sheet",
+    "印刷": "print"
+   }
+  },
+  "hoeren-reaktion": {
+   "bedeutung": "First listen to the sentence. Then listen to the replies and choose the most fitting one.",
+   "tipp": "Quick response (即時応答): short everyday sentences – watch politeness and who wants to do what.",
+   "woerter": {
+    "それに対する": "to that",
+    "返事": "reply, answer"
+   }
+  },
+  "hoeren-beide-waehlen": {
+   "bedeutung": "Which did the two choose?",
+   "tipp": "Integrated comprehension (統合理解): several options are mentioned – listen to the end to hear which is chosen.",
+   "woerter": {
+    "選びました": "chose"
+   }
+  }
+ }
+}

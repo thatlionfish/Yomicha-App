@@ -1,0 +1,320 @@
+{
+  "id": "bib-1-densha-1",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Im Zug vergessen",
+  "title": [
+    {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
+    {"t": "の"},
+    {"t": "わすれもの", "g": "vergessene Sache", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "に"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "を"},
+        {"t": "わすれました", "b": "わすれる", "g": "vergessen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Gestern habe ich meine Tasche im Zug vergessen."
+    },
+    {
+      "tokens": [
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "と"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "が"},
+        {"t": "入っていました", "r": "はいっていました", "ruby": [["入", "はい"], ["っていました", ""]], "b": "入る", "g": "darin sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "に"},
+        {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "どんな", "g": "was für ein", "j": 5, "gr": "g1"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "くろくて", "b": "くろい", "g": "schwarz", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "です"},
+        {"t": "。"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "ネコ", "g": "Katze"},
+        {"t": "の"},
+        {"t": "キーホルダー", "g": "Schlüsselanhänger"},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "„Es ist eine kleine schwarze Tasche. Daran hängt ein Schlüsselanhänger mit einer weißen Katze“, sagte ich."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "を"},
+        {"t": "かけました", "b": "かける", "g": "電話をかける = anrufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Der Bahnangestellte hat telefoniert."
+    },
+    {
+      "tokens": [
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "あと", "g": "danach", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "は"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei (Stück)", "j": 5},
+        {"t": "先", "r": "さき", "g": "weiter vorn; 三つ先 = drei (Halte) weiter", "j": 5},
+        {"t": "の"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "に"},
+        {"t": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
+        {"t": "と"},
+        {"t": "わかりました", "b": "わかる", "g": "herausfinden, verstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Kurz darauf stellte sich heraus, dass die Tasche drei Stationen weiter war."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
+        {"t": "に"},
+        {"t": "のって", "b": "のる", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "、"},
+        {"t": "取り", "r": "とり", "ruby": [["取", "と"], ["り", ""]], "g": "holen", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich bin in den Zug gestiegen und habe sie abgeholt."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "の"},
+        {"t": "もの", "g": "Sache", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ぜんぶ", "g": "alles", "j": 5},
+        {"t": "ありました", "b": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "どんな",
+      "j": 5,
+      "de": "Fragewort vor Nomen: „was für ein …?“",
+      "ex": "どんな{音楽|おんがく}がすきですか。",
+      "exDe": "Was für Musik magst du?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜くて",
+      "j": 5,
+      "de": "い-Adjektiv ohne い + くて: verbindet zwei Eigenschaften.",
+      "ex": "この{店|みせ}は{安|やす}くて、おいしいです。",
+      "exDe": "Dieses Lokal ist günstig und lecker."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜に行く",
+      "j": 5,
+      "de": "Verbstamm + に行く: hingehen, um etwas zu tun.",
+      "ex": "{本|ほん}を{返|かえ}しに{行|い}きます。",
+      "exDe": "Ich gehe das Buch zurückgeben."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」のかばんはどれですか。",
+      "qDe": "Welche ist die Tasche von „ich“?",
+      "options": ["くろくて大きい。白いネコがついている", "白くて小さい。くろいネコがついている", "くろくて小さい。白いネコがついている", "白くて大きい。何もついていない"],
+      "answer": 2,
+      "explain": "Satz 5: schwarz und klein, mit einem weißen Katzen-Anhänger.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Tasche ist nicht groß, sondern klein.",
+          "ja": "かばんは大きくありません。小さいです。",
+          "stellen": [[4, "小さい"]]
+        },
+        {
+          "de": "Farben vertauscht: Die Tasche ist schwarz, die Katze weiß.",
+          "ja": "かばんがくろくて、ネコが白いです。",
+          "stellen": [[4, "くろくて"], [4, "白いネコ"]]
+        },
+        {
+          "de": "Schwarz, klein und ein weißer Katzen-Anhänger – genau so beschreibt „ich“ sie.",
+          "ja": "くろくて小さいかばんです。",
+          "stellen": [[4, "くろくて、小さいかばんです。白いネコのキーホルダーがあります"]]
+        },
+        {
+          "de": "Weder die Farbe noch die Größe stimmt, und ein Anhänger ist dran.",
+          "ja": "キーホルダーがついています。",
+          "stellen": [[4, "キーホルダーがあります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かばんはどこにありましたか。",
+      "qDe": "Wo war die Tasche?",
+      "options": ["「わたし」が電車をおりたえき", "「わたし」のうち", "三つはなれたえき", "えきの前の{店|みせ}"],
+      "answer": 2,
+      "explain": "Satz 7: 三つ先のえき – drei Bahnhöfe weiter.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Dort hat „ich“ nur nachgefragt – die Tasche war woanders.",
+          "ja": "べつのえきにありました。",
+          "stellen": [[6, "三つ先のえき"]]
+        },
+        {
+          "de": "„Ich“ hatte die Tasche im Zug vergessen, nicht zu Hause.",
+          "ja": "電車の中にわすれました。",
+          "stellen": [[0, "電車の中にかばんをわすれました"]]
+        },
+        {
+          "de": "三つ先のえき heißt: ein Bahnhof drei Halte weiter.",
+          "ja": "三つ先のえきにありました。",
+          "stellen": [[6, "三つ先のえきにある"]]
+        },
+        {
+          "de": "Ein Laden kommt im Text nicht vor.",
+          "ja": "{店|みせ}のことは書いてありません。",
+          "stellen": [[6, "えき"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かばんは、どうやって「わたし」のところにもどりましたか。",
+      "qDe": "Wie hat „ich“ die Tasche zurückbekommen?",
+      "options": ["えきの人がうちまでもってきた", "友だちがかわりに{取|と}りに行った", "つぎの日、うちにとどいた", "じぶんで、そのえきまで{取|と}りに行った"],
+      "answer": 3,
+      "explain": "Satz 8: Ich bin mit dem Zug hingefahren und habe sie geholt.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das Bahnpersonal hat nur angerufen, gebracht hat es nichts.",
+          "ja": "えきの人は電話をしました。",
+          "stellen": [[5, "電話をかけました"]]
+        },
+        {
+          "de": "Von Freunden ist nicht die Rede.",
+          "ja": "{取|と}りに行ったのは「わたし」です。",
+          "stellen": [[7, "わたしは電車にのって、取りに行きました"]]
+        },
+        {
+          "de": "Die Tasche kam nicht per Post – „ich“ hat sie noch selbst abgeholt.",
+          "ja": "うちにとどいたのではありません。",
+          "stellen": [[7, "取りに行きました"]]
+        },
+        {
+          "de": "„Ich“ ist selbst mit dem Zug hingefahren und hat sie geholt.",
+          "ja": "「わたし」が{取|と}りに行きました。",
+          "stellen": [[7, "わたしは電車にのって、取りに行きました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「電車」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 電車?",
+      "options": ["でんしゃ", "てんしゃ", "でんじゃ", "でんくるま"],
+      "answer": 0,
+      "explain": "電車 liest man でんしゃ (Zug).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "電 = でん, 車 = しゃ: でんしゃ.",
+          "ja": "「電車」は「でんしゃ」と読みます。",
+          "stellen": [[0, "電車"]]
+        },
+        {
+          "de": "Die erste Silbe ist stimmhaft: でん, nicht てん.",
+          "ja": "はじめは「でん」です。",
+          "stellen": [[0, "電車"]]
+        },
+        {
+          "de": "車 wird hier しゃ ohne Trübung gelesen.",
+          "ja": "「じゃ」ではなくて「しゃ」です。",
+          "stellen": [[0, "電車"]]
+        },
+        {
+          "de": "くるま ist 車 allein (Auto); in 電車 liest man しゃ.",
+          "ja": "「くるま」は「車」だけのときの読み方です。",
+          "stellen": [[0, "電車"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

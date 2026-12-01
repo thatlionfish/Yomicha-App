@@ -1,0 +1,134 @@
+{
+  "id": "bib-0-omelette-0",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Omelett",
+  "title": [{"t": "オムレツ", "g": "Omelett"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "オムレツ", "g": "Omelett"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つくります", "b": "つくる", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "たまご", "g": "Eier", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ふたつ", "g": "zwei", "j": 5},
+        {"t": "つかいます", "b": "つかう", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich nehme zwei Eier."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "バター", "g": "Butter", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いれます", "b": "いれる", "g": "hineingeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich gebe auch Milch und Butter dazu."
+    },
+    {
+      "tokens": [
+        {"t": "フライパン", "g": "Pfanne", "j": 2},
+        {"t": "で", "g": "mit, in"},
+        {"t": "やきます", "b": "やく", "g": "braten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich brate es in der Pfanne."
+    },
+    {
+      "tokens": [
+        {"t": "ケチャップ", "g": "Ketchup"},
+        {"t": "で", "g": "mit, in"},
+        {"t": "ハート", "g": "Herz"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かきました", "b": "かく", "g": "zeichnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Mit Ketchup habe ich ein Herz gemalt."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "たまごはいくつつかいますか。",
+      "qDe": "Wie viele Eier werden benutzt?",
+      "options": ["ひとつ", "ふたつ", "みっつ", "いつつ"],
+      "answer": 1,
+      "explain": "Satz 2: ふたつ。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Eins steht nicht da.",
+          "ja": "ひとつではありません。",
+          "stellen": [[1, "ふたつ"]]
+        },
+        {
+          "de": "Satz 2: ふたつ.",
+          "ja": "「たまごをふたつつかいます」とあります。",
+          "stellen": [[1, "ふたつつかいます"]]
+        },
+        {
+          "de": "Drei steht nicht da.",
+          "ja": "みっつではありません。",
+          "stellen": [[1, "ふたつ"]]
+        },
+        {
+          "de": "Fünf steht nicht da.",
+          "ja": "いつつではありません。",
+          "stellen": [[1, "ふたつ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "なにでハートをかきましたか。",
+      "qDe": "Womit wurde das Herz gemalt?",
+      "options": ["ミルク", "バター", "フライパン", "ケチャップ"],
+      "answer": 3,
+      "explain": "Satz 5: ケチャップで。",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Milch kommt in den Teig.",
+          "ja": "ミルクはなかにいれます。",
+          "stellen": [[2, "ミルクとバターもいれます"]]
+        },
+        {
+          "de": "Butter kommt in die Masse.",
+          "ja": "バターはいれます。",
+          "stellen": [[2, "バター"]]
+        },
+        {
+          "de": "In der Pfanne wird gebraten.",
+          "ja": "フライパンはやくときつかいます。",
+          "stellen": [[3, "フライパンでやきます"]]
+        },
+        {
+          "de": "Satz 5: ケチャップでハート.",
+          "ja": "「ケチャップでハートをかきました」とあります。",
+          "stellen": [[4, "ケチャップでハート"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

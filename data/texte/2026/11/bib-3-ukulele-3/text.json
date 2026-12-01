@@ -1,0 +1,313 @@
+{
+  "id": "bib-3-ukulele-3",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Ukulele mit vierzig",
+  "title": [
+    {"t": "四十歳", "r": "よんじゅっさい", "g": "vierzig Jahre alt"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ウクレレ", "g": "Ukulele"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "四十歳", "r": "よんじゅっさい", "g": "vierzig Jahre alt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "兄", "r": "あに", "g": "älterer Bruder", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "ウクレレ", "g": "Ukulele"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich vierzig wurde, bekam ich von meinem älteren Bruder eine Ukulele."
+    },
+    {
+      "tokens": [
+        {"t": "音楽", "r": "おんがく", "g": "Musik", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まったく", "g": "ganz und gar", "j": 3},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "すみ", "g": "Ecke", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich hatte keinerlei Musikerfahrung und stellte sie gleich in eine Zimmerecke."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ひき方", "r": "ひきかた", "ruby": [["ひき", ""], ["方", "かた"]], "g": "Spielweise", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べて", "r": "しらべて", "ruby": [["調", "しら"], ["べて", ""]], "b": "調べる", "g": "nachschlagen", "j": 4},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "An einem Regentag hatte ich Zeit und sah im Internet nach, wie man sie spielt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "指", "r": "ゆび", "g": "Finger", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "思うように", "r": "おもうように", "ruby": [["思", "おも"], ["うように", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "動かず", "r": "うごかず", "ruby": [["動", "うご"], ["かず", ""]], "b": "動く", "g": "sich bewegen", "j": 4},
+        {"t": "、"},
+        {"t": "一", "r": "いっ", "g": "ein (一曲 = ein Stück)", "j": 5},
+        {"t": "曲", "r": "きょく", "g": "Musikstück", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "ひく", "g": "(Instrument) spielen", "j": 5, "gr": "g1"},
+        {"t": "のに", "g": "um zu; obwohl", "gr": "g1"},
+        {"t": "三か月", "r": "さんかげつ", "ruby": [["三", "さん"], ["か", ""], ["月", "げつ"]], "g": "drei Monate", "j": 5},
+        {"t": "かかった", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Finger bewegten sich nicht wie gewünscht, und ich brauchte drei Monate, um ein Lied bis zum Ende zu spielen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "昨日", "r": "きのう", "g": "gestern", "j": 5},
+        {"t": "できなかった", "b": "できる", "g": "können", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Trotzdem freue ich mich sehr, wenn ich heute ein wenig schaffe, was gestern nicht ging."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Inzwischen ist es meine tägliche Freude, nach dem Abendessen nur zehn Minuten zu üben."
+    },
+    {
+      "tokens": [
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "おそ", "b": "おそい", "g": "spät", "j": 5},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich glaube, es ist nie zu spät, etwas anzufangen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のに（目的）",
+      "j": 3,
+      "de": "„um … zu“ (Aufwand).",
+      "ex": "{直|なお}すのに{一時間|いちじかん}かかった。",
+      "exDe": "Das Reparieren dauerte eine Stunde."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ということはない",
+      "j": 3,
+      "de": "„so etwas wie … gibt es nicht“.",
+      "ex": "{勉強|べんきょう}が{無駄|むだ}になるということはない。",
+      "exDe": "Lernen ist nie umsonst."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "もらったウクレレを、{筆者|ひっしゃ}は最初どうしたか。",
+      "qDe": "Was geschah zuerst mit der Ukulele?",
+      "options": ["兄に返してしまった。", "友だちにプレゼントした。", "部屋のはしに置いたままにした。", "すぐに教室へ通って{練習|れんしゅう}した。"],
+      "answer": 2,
+      "explain": "Satz 2: Sie landete sofort in der Zimmerecke.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Zurückgegeben wurde sie nicht.",
+          "ja": "返していません。",
+          "stellen": [[1, "部屋のすみに"]]
+        },
+        {
+          "de": "Verschenkt wurde sie nicht.",
+          "ja": "人にあげた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Ecke des Zimmers“ ist umschrieben.",
+          "ja": "部屋のすみに置きました。",
+          "stellen": [[1, "部屋のすみに置いてしまった"]]
+        },
+        {
+          "de": "Ein Kurs wird nicht erwähnt.",
+          "ja": "教室の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{練習|れんしゅう}を始めたきっかけは何か。",
+      "qDe": "Was war der Anlass zum Üben?",
+      "options": ["会社で発表することになったこと。", "兄が毎週、ひき方を教えに来たこと。", "インターネットで高い{楽器|がっき}を見たこと。", "雨の日にひまがあり、ひき方を調べたこと。"],
+      "answer": 3,
+      "explain": "Satz 3: An einem Regentag war Zeit zum Nachsehen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Ein Auftritt kommt nicht vor.",
+          "ja": "発表の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Bruder schenkte sie nur.",
+          "ja": "兄は教えていません。",
+          "stellen": [[0, "兄からウクレレをもらった"]]
+        },
+        {
+          "de": "Um ein teures Instrument geht es nicht.",
+          "ja": "高い{楽器|がっき}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zeit am Regentag und Suchen passen.",
+          "ja": "雨の日に時間があって、調べました。",
+          "stellen": [[2, "ある雨の日、時間があったので"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「それでも」とあるが、何があってもうれしいのか。",
+      "qDe": "Trotz wovon ist die Freude da?",
+      "options": ["指がうまく動かず、上達に時間がかかっても。", "兄にほめてもらえなくても。", "夕食を作る時間がなくなっても。", "雨の日が何日も続いても。"],
+      "answer": 0,
+      "explain": "Sätze 4 und 5: Trotz steifer Finger und langer Dauer.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das fasst Satz 4 zusammen.",
+          "ja": "指が動かず、時間がかかってもうれしいです。",
+          "stellen": [[3, "指は思うように動かず"], [3, "三か月かかった"]]
+        },
+        {
+          "de": "Lob kommt nicht vor.",
+          "ja": "ほめる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Abendessen stört nicht.",
+          "ja": "夕食の後に{練習|れんしゅう}します。",
+          "stellen": [[5, "夕食の後に"]]
+        },
+        {
+          "de": "Der Regen war nur der Anfang.",
+          "ja": "雨は始めた日の話です。",
+          "stellen": [[2, "ある雨の日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこの経験から考えていることはどれか。",
+      "qDe": "Was denkt die Person nun?",
+      "options": ["もらった物は、使わなくても大切にすればよい。", "年を取ってからでも、新しいことに{挑戦|ちょうせん}できる。", "{練習|れんしゅう}は、長い時間しなければ意味がない。", "{楽器|がっき}は、子どもの時に始めなければ上手にならない。"],
+      "answer": 1,
+      "explain": "Satz 7: Zum Anfangen ist es nie zu spät.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Sie benutzt das Geschenk jetzt.",
+          "ja": "今は毎日使っています。",
+          "stellen": [[5, "毎日の楽しみ"]]
+        },
+        {
+          "de": "„Nie zu spät“ wird umschrieben.",
+          "ja": "いつ始めても、おそくないという考えです。",
+          "stellen": [[6, "おそすぎるということはない"]]
+        },
+        {
+          "de": "Zehn Minuten reichen ihr.",
+          "ja": "{短|みじか}い{練習|れんしゅう}でも楽しみです。",
+          "stellen": [[5, "十分だけ練習する"]]
+        },
+        {
+          "de": "Die Person begann mit vierzig.",
+          "ja": "四十歳で始めても楽しんでいます。",
+          "stellen": [[0, "四十歳"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

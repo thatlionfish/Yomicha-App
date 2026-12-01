@@ -1,0 +1,424 @@
+{
+  "id": "bib-5-satoyama-5",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Natur, die Pflege braucht",
+  "title": [
+    {"t": "手", "r": "て", "g": "Hand", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+    {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+    {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一番", "r": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "だ"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "(自然 = Natur)", "j": 3},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "当てはまる", "r": "あてはまる", "ruby": [["当", "あ"], ["てはまる", ""]], "g": "zutreffen", "j": 2},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch das gilt nicht für jede Natur."
+    },
+    {
+      "tokens": [
+        {"t": "村", "r": "むら", "g": "Dorf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "森", "r": "もり", "g": "Wald", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "人びと", "r": "ひとびと", "ruby": [["人", "ひと"], ["びと", ""]], "g": "Menschen"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "エネルギー", "g": "Energie", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "畑", "r": "はたけ", "g": "Feld", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "栄養", "r": "えいよう", "g": "Nährstoffe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "得る", "r": "える", "ruby": [["得", "え"], ["る", ""]], "g": "erhalten", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "切っ", "r": "きっ", "ruby": [["切", "き"], ["っ", ""]], "b": "切る", "g": "schneiden", "j": 5},
+        {"t": "たり"},
+        {"t": "落ち葉", "r": "おちば", "ruby": [["落", "お"], ["ち", ""], ["葉", "ば"]], "g": "Herbstlaub", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "集め", "r": "あつめ", "ruby": [["集", "あつ"], ["め", ""]], "b": "集める", "g": "sammeln", "j": 4},
+        {"t": "たり"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Wälder bei den Dörfern waren einst Orte, an denen Menschen Holz schlugen und Laub sammelten, um Energie und Nährstoffe für die Felder zu gewinnen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "定期的", "r": "ていきてき", "g": "regelmäßig"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "木", "r": "き", "g": "Baum", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "切る", "r": "きる", "ruby": [["切", "き"], ["る", ""]], "g": "schneiden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "地面", "r": "じめん", "g": "Boden", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "日光", "r": "にっこう", "g": "Sonnenlicht", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "届き", "r": "とどき", "ruby": [["届", "とど"], ["き", ""]], "b": "届く", "g": "ankommen", "j": 3},
+        {"t": "、"},
+        {"t": "さまざまな", "b": "さまざま", "g": "vielfältig", "j": 3},
+        {"t": "植物", "r": "しょくぶつ", "g": "Pflanze", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生きられる", "r": "いきられる", "ruby": [["生", "い"], ["きられる", ""]], "b": "生きる", "g": "leben", "j": 4},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "整っていた", "r": "ととのっていた", "ruby": [["整", "ととの"], ["っていた", ""]], "b": "整う", "g": "gegeben sein", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Weil regelmäßig Bäume gefällt wurden, drang Sonnenlicht bis zum Boden, und es herrschten Bedingungen, unter denen verschiedene Pflanzen und Insekten leben konnten."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "とも", "g": "(とともに = zusammen mit)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "森", "r": "もり", "g": "Wald", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "使われなく", "r": "つかわれなく", "ruby": [["使", "つか"], ["われなく", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "植物", "r": "しょくぶつ", "g": "Pflanze", "j": 3},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がり", "r": "ひろがり", "ruby": [["広", "ひろ"], ["がり", ""]], "b": "広がる", "g": "sich ausbreiten", "j": 3},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "暗く", "r": "くらく", "ruby": [["暗", "くら"], ["く", ""]], "b": "暗い", "g": "dunkel", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als sich jedoch das Leben änderte und die Wälder nicht mehr genutzt wurden, breiteten sich nur noch einige Pflanzen aus, und innen wurde es dunkel."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2, "gr": "g1"},
+        {"t": "見られなく", "r": "みられなく", "ruby": [["見", "み"], ["られなく", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Infolgedessen soll es sogar Lebewesen geben, die man gerade deshalb nicht mehr sieht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "、"},
+        {"t": "各地", "r": "かくち", "g": "vielerorts", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ボランティア", "g": "Freiwillige"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "森", "r": "もり", "g": "Wald", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "手入れ", "r": "ていれ", "ruby": [["手入", "てい"], ["れ", ""]], "g": "Pflege", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行っている", "r": "おこなっている", "ruby": [["行", "おこな"], ["っている", ""]], "b": "行う", "g": "durchführen, tun", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "なつかしむ", "g": "wehmütig zurückdenken"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Dass heute vielerorts Freiwillige die Wälder pflegen, geschieht nicht nur aus Sehnsucht nach alten Landschaften."
+    },
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "働きかけ", "r": "はたらきかけ", "ruby": [["働", "はたら"], ["きかけ", ""]], "g": "Zutun, Eingreifen"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "あって", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "こそ", "gr": "g2"},
+        {"t": "成り立って", "r": "なりたって", "ruby": [["成", "な"], ["り", ""], ["立", "た"], ["って", ""]], "b": "成り立つ", "g": "bestehen", "j": 1},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "放って", "r": "ほうって", "ruby": [["放", "ほう"], ["って", ""]], "b": "放る", "g": "sich selbst überlassen", "j": 2},
+        {"t": "おけば", "b": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "と", "g": "und"},
+        {"t": "変わって", "r": "かわって", "ruby": [["変", "か"], ["わって", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Eine Natur, die erst durch menschliches Zutun entstanden ist, verwandelt sich, sich selbst überlassen, in etwas anderes."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4, "gr": "g3"},
+        {"t": "しも", "gr": "g3"},
+        {"t": "同じで", "r": "おなじで", "ruby": [["同", "おな"], ["じで", ""]], "b": "同じ", "g": "gleich", "j": 5, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Nichts zu tun und etwas zu bewahren ist nicht unbedingt dasselbe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "かえって",
+      "j": 2,
+      "de": "„im Gegenteil, gerade dadurch“ – entgegen der Erwartung.",
+      "ex": "{薬|くすり}を{飲|の}んだら、かえって{眠|ねむ}れなくなった。",
+      "exDe": "Nach der Arznei konnte ich erst recht nicht schlafen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜があってこそ",
+      "j": 2,
+      "de": "„erst durch …, nur dank …“ – betont die Bedingung.",
+      "ex": "{家族|かぞく}の{助|たす}けがあってこそ、{続|つづ}けられた。",
+      "exDe": "Nur dank der Hilfe meiner Familie konnte ich weitermachen."
+    },
+    {
+      "id": "g3",
+      "pattern": "必ずしも〜ない",
+      "j": 2,
+      "de": "„nicht unbedingt“.",
+      "ex": "{高|たか}い{物|もの}が{必|かなら}ずしもよいとは{言|い}えない。",
+      "exDe": "Teures ist nicht unbedingt gut."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "村の近くの森は、昔どのように使われていたか。",
+      "qDe": "Wie wurde der Wald beim Dorf früher genutzt?",
+      "options": ["暮らしに必要な材料を手に入れる場所だった。", "人が中に入ることが禁じられた場所だった。", "牛や馬を{飼|か}うための、広い場所だった。", "遠くから見物の客が訪れる場所だった。"],
+      "answer": 0,
+      "explain": "Satz 3: für Energie und Dünger.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Energie und Dünger sind Dinge, die man zum Leben braucht.",
+          "ja": "燃料や{肥料|ひりょう}を取る所でした。",
+          "stellen": [[2, "エネルギーや畑の栄養を得るため"]]
+        },
+        {
+          "de": "Die Menschen arbeiteten dort regelmäßig.",
+          "ja": "人はよく森に入っていました。",
+          "stellen": [[2, "木を切ったり落ち葉を集めたり"]]
+        },
+        {
+          "de": "Tierhaltung wird nicht erwähnt.",
+          "ja": "動物を{飼|か}う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Ausflüglern ist nicht die Rede.",
+          "ja": "観光の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かえって見られなくなった生き物もいる、とあるが、なぜか。",
+      "qDe": "Warum sind manche Lebewesen gerade dadurch verschwunden?",
+      "options": ["人が木を切りすぎて、森が小さくなったから。", "森が利用されなくなり、日が差し込まなくなったから。", "ボランティアが、落ち葉を取りすぎたから。", "気温が上がって、植物が育たなくなったから。"],
+      "answer": 1,
+      "explain": "Sätze 5 und 6: Der ungenutzte Wald wuchs zu und wurde dunkel.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das Problem entstand, als nicht mehr geschnitten wurde.",
+          "ja": "切りすぎではありません。",
+          "stellen": [[3, "定期的に木を切ること"]]
+        },
+        {
+          "de": "Ungenutzt wuchs der Wald zu, innen wurde es dunkel.",
+          "ja": "人が使わなくなって、中が暗くなったからです。",
+          "stellen": [[4, "森が使われなくなると"], [4, "中は暗くなった"]]
+        },
+        {
+          "de": "Die Freiwilligen pflegen den Wald; sie sind nicht die Ursache.",
+          "ja": "手入れは問題の原因ではありません。",
+          "stellen": [[6, "ボランティアが森の手入れ"]]
+        },
+        {
+          "de": "Manche Pflanzen breiten sich laut Satz 5 sogar aus.",
+          "ja": "一部の植物はよく増えました。",
+          "stellen": [[4, "植物ばかりが広がり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ボランティアが森の手入れをする理由について、筆者はどう考えているか。",
+      "qDe": "Warum pflegen laut Verfasser Freiwillige den Wald?",
+      "options": ["昔の景色を思い出して楽しむことが、{唯一|ゆいいつ}の{目的|もくてき}だから。", "燃料を{自分|じぶん}たちの手で作る必要が出てきたから。", "人の手が入らない森を、新しく作りたいから。", "人の関わりがなくなると、その自然は今の{姿|すがた}を{保|たも}てないから。"],
+      "answer": 3,
+      "explain": "Satz 8: Ohne menschliches Zutun wird aus dieser Natur etwas anderes.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Satz 7 sagt „nicht nur“ deswegen.",
+          "ja": "なつかしむためだけではありません。",
+          "stellen": [[6, "なつかしむためだけではない"]]
+        },
+        {
+          "de": "Heute geht es laut Text nicht um Brennstoff.",
+          "ja": "今の{目的|もくてき}は燃料ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie bringen gerade menschliche Hände in den Wald.",
+          "ja": "筆者の説明と反対です。",
+          "stellen": [[6, "手入れを行っている"]]
+        },
+        {
+          "de": "Das umschreibt „sich selbst überlassen wird sie zu etwas anderem“.",
+          "ja": "放っておくと自然が変わってしまうからです。",
+          "stellen": [[7, "放っておけば別のものへと変わってしまう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["どんな自然であっても、人は手を加えないほうがよい。", "村の人びとの生活を、昔の形に戻すべきである。", "自然の中には、人が関わることで守られるものもある。", "生き物を守るには、森の木を決して切ってはならない。"],
+      "answer": 2,
+      "explain": "Sätze 2 und 9: Manche Natur schützt man gerade durch Eingreifen.",
+      "evidence": [1, 8],
+      "why": [
+        {
+          "de": "Genau diese Annahme widerlegt der Text.",
+          "ja": "筆者はその考えに反対です。",
+          "stellen": [[1, "すべての自然にそれが当てはまるわけではない"]]
+        },
+        {
+          "de": "Eine Rückkehr zum alten Leben wird nicht gefordert.",
+          "ja": "昔の生活に戻れとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst Satz 2 und 9 zusammen.",
+          "ja": "手を入れることが{保護|ほご}になる自然もあります。",
+          "stellen": [[1, "当てはまるわけではない"], [8, "必ずしも同じではない"]]
+        },
+        {
+          "de": "Das Schneiden schuf laut Satz 4 gute Lebensbedingungen.",
+          "ja": "木を切ることは生き物の助けになりました。",
+          "stellen": [[3, "定期的に木を切ることで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

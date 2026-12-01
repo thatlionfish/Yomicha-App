@@ -1,0 +1,324 @@
+{
+  "id": "bib-2-souji-2",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Großputz zum Jahresende",
+  "title": [
+    {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+    {"t": "の"},
+    {"t": "おわり", "g": "Ende", "j": 4},
+    {"t": "の"},
+    {"t": "大そうじ", "r": "おおそうじ", "ruby": [["大", "おお"], ["そうじ", ""]], "say": "おおそうじ", "g": "Großputz"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "の"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "うち", "g": "bei uns zu Hause", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で"},
+        {"t": "大そうじ", "r": "おおそうじ", "ruby": [["大", "おお"], ["そうじ", ""]], "say": "おおそうじ", "g": "Großputz"},
+        {"t": "を"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "が"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "と"},
+        {"t": "カーテン", "g": "Vorhang", "j": 4},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
+        {"t": "が"},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "と"},
+        {"t": "妹", "r": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "が"},
+        {"t": "自分たち", "r": "じぶんたち", "ruby": [["自分", "じぶん"], ["たち", ""]], "g": "wir selbst; unsere eigenen"},
+        {"t": "の"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; 〜ことになる = es ergibt sich, dass", "j": 4, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dieses Jahr sollte meine Mutter Fenster und Vorhänge, mein Vater die Klimaanlage und meine Schwester und ich unsere Zimmer putzen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "妹", "r": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "まんが", "g": "Manga", "j": 4},
+        {"t": "を"},
+        {"t": "見つける", "r": "みつける", "ruby": [["見", "み"], ["つける", ""]], "g": "finden", "j": 4},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に"},
+        {"t": "読み", "r": "よみ", "ruby": [["読", "よ"], ["み", ""]], "b": "読む", "g": "lesen", "j": 5, "gr": "g1"},
+        {"t": "はじめて", "b": "はじめる", "g": "anfangen", "j": 4, "gr": "g1"},
+        {"t": "しまいます", "b": "しまう", "g": "(leider) …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn meine kleine Schwester alte Mangas findet, fängt sie sofort an zu lesen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "Mal; 〜たびに = jedes Mal wenn", "j": 3},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "ちゅうい", "g": "Ermahnung, Hinweis", "j": 4},
+        {"t": "しなければ", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なりません", "b": "なる", "g": "werden", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Jedes Mal musste ich sie ermahnen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "は"},
+        {"t": "料理", "r": "りょうり", "g": "Kochen, Gericht", "j": 5},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が"},
+        {"t": "ない", "g": "nicht (vorhanden)", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "Mutter", "j": 5},
+        {"t": "が"},
+        {"t": "ピザ", "g": "Pizza"},
+        {"t": "を"},
+        {"t": "たのんで", "b": "たのむ", "g": "bestellen, bitten", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für uns) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Mittags hatten wir keine Zeit zu kochen, deshalb hat meine Mutter Pizza bestellt."
+    },
+    {
+      "tokens": [
+        {"t": "夕方", "r": "ゆうがた", "g": "früher Abend", "j": 5},
+        {"t": "、"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, schön", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl; 気持ちがいい = angenehm", "j": 4},
+        {"t": "が"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "気分", "r": "きぶん", "g": "Stimmung", "j": 4},
+        {"t": "で"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "を"},
+        {"t": "むかえられそう", "b": "むかえる", "g": "empfangen, begrüßen", "j": 4, "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜はじめる",
+      "j": 4,
+      "de": "Verbstamm + はじめる: mit etwas anfangen.",
+      "ex": "{雨|あめ}がふりはじめました。",
+      "exDe": "Es hat angefangen zu regnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことになる",
+      "j": 4,
+      "de": "Wörterbuchform + ことになる: es wurde so entschieden.",
+      "ex": "{来月|らいげつ}、{京都|きょうと}へ{行|い}くことになりました。",
+      "exDe": "Es steht fest, dass ich nächsten Monat nach Kyoto fahre."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜そうだ（様態）",
+      "j": 4,
+      "de": "Verbstamm + そうだ: „es sieht so aus, als ob …“.",
+      "ex": "この{仕事|しごと}は{今日中|きょうじゅう}に{終|お}わりそうです。",
+      "exDe": "Diese Arbeit wird wohl heute noch fertig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "今年、父は何をすることになりましたか。",
+      "qDe": "Was war dieses Jahr die Aufgabe des Vaters?",
+      "options": ["まどをあらうこと", "エアコンをきれいにすること", "妹のへやをかたづけること", "昼ご飯を作ること"],
+      "answer": 1,
+      "explain": "Satz 2: Der Vater übernimmt die Klimaanlage.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Die Fenster sind Sache der Mutter.",
+          "ja": "まどは母です。",
+          "stellen": [[1, "母がまどとカーテン"]]
+        },
+        {
+          "de": "父がエアコン – dazu gehört das gemeinsame きれいにする am Satzende.",
+          "ja": "父はエアコンをそうじします。",
+          "stellen": [[1, "父がエアコン"]]
+        },
+        {
+          "de": "Die Zimmer räumen die beiden Schwestern selbst auf.",
+          "ja": "へやは妹と「わたし」です。",
+          "stellen": [[1, "わたしと妹が自分たちのへや"]]
+        },
+        {
+          "de": "Gekocht wird gar nicht; es gibt Pizza.",
+          "ja": "昼はピザをたのみました。",
+          "stellen": [[4, "料理をする時間がない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「そのたびに」とあるが、どんなときですか。",
+      "qDe": "Worauf bezieht sich „そのたびに“?",
+      "options": ["妹がそうじをやめて本を読み出すとき", "母がカーテンをあらうとき", "「わたし」がまんがを読むとき", "父がへやに入って来るとき"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: jedes Mal, wenn die Schwester zu lesen beginnt.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "読み出す sagt dasselbe wie 読みはじめる.",
+          "ja": "妹がまんがを読みはじめるときです。",
+          "stellen": [[2, "すぐに読みはじめてしまいます"]]
+        },
+        {
+          "de": "Die Mutter kommt in diesem Absatz nicht vor.",
+          "ja": "母の話ではありません。",
+          "stellen": [[3, "そのたびに"]]
+        },
+        {
+          "de": "Nicht „ich“ liest, sondern die Schwester; „ich“ ermahnt sie.",
+          "ja": "読むのは妹です。",
+          "stellen": [[3, "わたしがちゅうい"]]
+        },
+        {
+          "de": "Vom Hereinkommen des Vaters steht nichts da.",
+          "ja": "父は出てきません。",
+          "stellen": [[3, "そのたびに"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その日の昼ご飯は、どうしましたか。",
+      "qDe": "Wie war das Mittagessen geregelt?",
+      "options": ["母が時間をかけて料理した", "家族で外の店へ食べに行った", "店にたのんで、持って来てもらった", "時間がないので、何も食べなかった"],
+      "answer": 2,
+      "explain": "Satz 5: Die Mutter hat Pizza bestellt.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Zum Kochen fehlte gerade die Zeit.",
+          "ja": "料理する時間はありませんでした。",
+          "stellen": [[4, "料理をする時間がないので"]]
+        },
+        {
+          "de": "Außer Haus gegessen wurde nicht.",
+          "ja": "外へは行っていません。",
+          "stellen": [[4, "ピザをたのんで"]]
+        },
+        {
+          "de": "店にたのんで umschreibt ピザをたのんで.",
+          "ja": "母がピザをたのみました。",
+          "stellen": [[4, "母がピザをたのんでくれました"]]
+        },
+        {
+          "de": "Gegessen wurde Pizza.",
+          "ja": "ピザがありました。",
+          "stellen": [[4, "ピザ"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「読みはじめて」と同じ意味の{言葉|ことば}はどれですか。",
+      "qDe": "Welcher Ausdruck bedeutet dasselbe wie „読みはじめて“?",
+      "options": ["読み終わって", "読みつづけて", "読み出して", "読みなおして"],
+      "answer": 2,
+      "explain": "〜はじめる und 〜出す bedeuten beide „anfangen zu“.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "〜終わる heißt „fertig werden mit“.",
+          "ja": "「終わる」は反対の意味です。",
+          "stellen": [[2, "読みはじめて"]]
+        },
+        {
+          "de": "〜つづける heißt „weiter tun“.",
+          "ja": "「つづける」は、やめないことです。",
+          "stellen": [[2, "読みはじめて"]]
+        },
+        {
+          "de": "〜出す: plötzlich mit etwas anfangen.",
+          "ja": "「読み出す」は読みはじめることです。",
+          "stellen": [[2, "読みはじめて"]]
+        },
+        {
+          "de": "〜なおす heißt „noch einmal tun“.",
+          "ja": "「なおす」は、もう一度することです。",
+          "stellen": [[2, "読みはじめて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,135 @@
+{
+ "titel": "The handover notebook",
+ "woerter": {
+  "Übergabe": "handover",
+  "(Zugehörigkeit)": "(of)",
+  "Heft": "notebook",
+  "ich": "I",
+  "(Subjekt)": "(subject)",
+  "Nebenjob": "part-time job",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Laden": "shop",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "für, zum Zweck": "for, in order to",
+  "es gibt, sein": "there is, to be",
+  "vorn": "forward",
+  "Zeit": "time",
+  "arbeiten": "to work",
+  "Mensch, Person": "person",
+  "nächste": "next",
+  "weitergeben, mitteilen": "to pass on",
+  "Sache; das, was …": "thing; the act of …",
+  "schreiben": "to write",
+  "Sache, Ding": "thing",
+  "Anfang": "beginning",
+  "Zeit (damals)": "time (back then)",
+  "Kasse": "register",
+  "Befinden": "condition",
+  "schlecht": "bad",
+  "wie": "how",
+  "kurz": "short",
+  "und": "and",
+  "aus": "from",
+  "was": "what",
+  "nicht in Ordnung": "wrong, odd",
+  "verstehen; wissen": "to understand",
+  "sagen": "to say",
+  "seitdem, danach": "after that",
+  "wann": "when",
+  "aufstehen": "to get up",
+  "man selbst, eigen": "oneself, own",
+  "tat, machte": "did",
+  "Reihenfolge": "order",
+  "ein wenig": "somewhat",
+  "länger": "longer",
+  "werden": "to become",
+  "lesen": "to read",
+  "Anruf": "phone call",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "nachfragen": "to ask again",
+  "(なくてすむ = nicht müssen)": "(なくてすむ = not have to)",
+  "Gegenüber": "the other person",
+  "jener, dieser": "that",
+  "Platz": "seat",
+  "sehen": "to see",
+  "deshalb; だからこそ = gerade deshalb": "so; だからこそ = precisely because of that",
+  "Absicht": "intention",
+  "darf nicht": "must not",
+  "dieser": "this",
+  "Gewohnheit": "habit",
+  "Schule": "school",
+  "Bericht": "report",
+  "Zeit, wenn": "time, when",
+  "auch": "also",
+  "役に立つ = nützlich sein": "役に立つ = to be of use",
+  "(役に立つ = nützen)": "(役に立つ = to be useful)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the handover notebook for?",
+   "erklaerung": "Sentence 2: to pass information to the next worker.",
+   "gruende": [
+    "Work hours are not the purpose.",
+    "Orders are not mentioned.",
+    "It restates informing the next person.",
+    "Sales counts are not mentioned."
+   ]
+  },
+  {
+   "frage": "What was wrong with the writer's early notes?",
+   "erklaerung": "Sentences 3 and 4: too short to understand the problem.",
+   "gruende": [
+    "It restates the lack of detail.",
+    "Handwriting is not the issue.",
+    "The notes were short.",
+    "The writer did write."
+   ]
+  },
+  {
+   "frage": "What is the benefit of the current way of writing?",
+   "erklaerung": "Sentence 6: the reader needn't phone to ask.",
+   "gruende": [
+    "It takes a bit longer.",
+    "It restates no need to call back.",
+    "The notes are meant to be read.",
+    "The machine is not affected."
+   ]
+  },
+  {
+   "frage": "What did the writer realise?",
+   "erklaerung": "Sentence 7: the reader hasn't seen the scene, so don't assume.",
+   "gruende": [
+    "The goal is to avoid calls.",
+    "Sentence 7 warns against this.",
+    "It also helps at school.",
+    "It restates sentence 7."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ようにしている: make a point of.",
+   "beispiel": "I make sure to take notes."
+  },
+  "g2": {
+   "bedeutung": "なくてすむ: not have to.",
+   "beispiel": "The train came, so I didn't have to run."
+  },
+  "g3": {
+   "bedeutung": "つもりで: thinking that.",
+   "beispiel": "I thought I had understood."
+  }
+ },
+ "saetze": {
+  "0": "At the shop where I work part-time, there's a handover notebook.",
+  "1": "People on the earlier shift write in it what they want to pass on to the next person.",
+  "2": "At first I wrote briefly, like \"The register is acting up.\"",
+  "3": "Then the next person told me they couldn't tell what was wrong or how.",
+  "4": "Since then, I write down in order when it happened, what happened and what I did.",
+  "5": "It gets a bit longer, but the reader doesn't have to phone me to ask.",
+  "6": "Since the other person didn't see the scene, you mustn't write as if they already understand.",
+  "7": "This habit also helps when I write reports for school."
+ }
+}

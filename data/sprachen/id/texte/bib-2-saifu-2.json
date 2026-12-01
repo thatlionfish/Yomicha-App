@@ -1,0 +1,128 @@
+{
+ "titel": "Dompet yang hilang",
+ "woerter": {
+  "verlieren": "menghilangkan",
+  "Portemonnaie": "dompet",
+  "Sonntag": "hari Minggu",
+  "Einkauf": "belanja",
+  "von": "dari",
+  "zurückkommen": "pulang",
+  "Tasche": "tas",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "(vorhanden) sein": "ada",
+  "Geld": "uang",
+  "nur": "hanya",
+  "nicht": "tidak",
+  "wichtig": "penting",
+  "Karte": "kartu",
+  "darin sein": "ada di dalam",
+  "weil, da": "karena",
+  "sehr": "sangat",
+  "Sorge; 心配する = sich Sorgen machen": "rasa cemas; 心配する = khawatir",
+  "machen, tun": "melakukan",
+  "gehen": "pergi",
+  "Laden": "toko",
+  "eins": "satu",
+  "jeweils; 一つずつ = einen nach dem anderen": "masing-masing; 一つずつ = satu per satu",
+  "reihum abgehen": "berkeliling",
+  "gefunden werden": "ditemukan",
+  "Abend, Nacht": "malam",
+  "werden": "menjadi",
+  "Brot": "roti",
+  "Telefon, Anruf": "telepon",
+  "Kasse": "kasir",
+  "vor": "depan",
+  "herunterfallen, liegen": "jatuh, tergeletak",
+  "sagen": "berkata",
+  "es ist nämlich so, dass …": "soalnya …",
+  "sofort": "segera",
+  "Mensch; 店の人 = Verkäufer": "orang; 店の人 = penjaga toko",
+  "klein": "kecil",
+  "Junge": "anak laki-laki",
+  "abgeben, bringen": "menyerahkan, mengantarkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "mitteilen": "memberi tahu",
+  "dieses, dieser": "itu",
+  "Kind": "anak",
+  "Name": "nama",
+  "wissen, erfahren": "tahu",
+  "Dank": "ucapan terima kasih",
+  "sagen können": "bisa mengatakan",
+  "schade": "sayang sekali",
+  "irgendwann": "suatu hari nanti",
+  "ich": "aku",
+  "in Not sein": "sedang kesulitan",
+  "gleich, dasselbe": "sama",
+  "Sache": "barang",
+  "denken": "berpikir"
+ },
+ "fragen": [
+  {
+   "frage": "Dompet itu ada di mana?",
+   "erklaerung": "Kalimat 4 dan 5: toko roti menelepon – dompetnya tergeletak di depan kasir.",
+   "gruende": [
+    "Justru di dalam tas dompetnya tidak ada.",
+    "パンの店 adalah toko yang menjual roti – dompet itu ada di depan kasirnya.",
+    "Sekolah tidak muncul.",
+    "Hanya ada telepon; stasiun tidak disebut."
+   ]
+  },
+  {
+   "frage": "Siapa yang menemukan dan menyerahkan dompet itu?",
+   "erklaerung": "Kalimat 6 dan 7: seorang anak laki-laki kecil yang namanya tidak diketahui.",
+   "gruende": [
+    "Penjaga toko hanya menceritakannya.",
+    "Bukan teman “aku”.",
+    "Polisi tidak muncul dalam teks.",
+    "Anak laki-laki kecil yang tidak “aku” kenal – namanya pun tidak diketahui."
+   ]
+  },
+  {
+   "frage": "Mengapa “aku” merasa sayang?",
+   "erklaerung": "Kalimat 8: おれいが言えなくて – “aku” tidak bisa mengucapkan terima kasih.",
+   "gruende": [
+    "Teks tidak mengatakan uangnya berkurang.",
+    "おれいが言えない artinya ucapan terima kasih tidak tersampaikan kepada anak itu.",
+    "Tokonya masih buka: “aku” langsung ke sana.",
+    "Setelah ditemukan, tidak disebut ada kartu yang hilang."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 大切?",
+   "erklaerung": "大切 dibaca たいせつ (penting, berharga).",
+   "gruende": [
+    "大 = たい, 切 = せつ: たいせつ.",
+    "大 sering dibaca だい, tetapi di sini たい.",
+    "Itu bacaan kun tiap huruf; kata ini dibaca lain.",
+    "切 di sini dibaca せつ, bukan きり."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "“bukan hanya …, tetapi juga …”.",
+   "beispiel": "Toko ini bukan hanya menjual roti, tetapi juga kue."
+  },
+  "g2": {
+   "bedeutung": "Jumlah + ずつ: “masing-masing”, “satu per satu”.",
+   "beispiel": "Tolong sebutkan nama satu per satu."
+  },
+  "g3": {
+   "bedeutung": "Bentuk て + くれる: seseorang melakukan sesuatu untukku.",
+   "beispiel": "Teman membantu saya."
+  },
+  "g4": {
+   "bedeutung": "Bentuk negatif + て: alasan suatu perasaan (“karena tidak …”).",
+   "beispiel": "Sayang sekali saya tidak bisa pergi ke pesta."
+  }
+ },
+ "saetze": {
+  "0": "Hari Minggu, sepulang belanja, dompet saya tidak ada di dalam tas.",
+  "1": "Isinya bukan hanya uang, tetapi juga kartu penting, jadi saya sangat cemas.",
+  "3": "Malam harinya ada telepon dari toko roti.",
+  "4": "Katanya, “Dompetnya jatuh di depan kasir.”",
+  "5": "Saya segera ke sana, dan pegawai toko memberi tahu, “Seorang anak laki-laki kecil yang menyerahkannya.”",
+  "6": "Nama anak itu tidak diketahui.",
+  "7": "Sayang sekali saya tidak bisa berterima kasih."
+ }
+}

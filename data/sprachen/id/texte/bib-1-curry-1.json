@@ -1,0 +1,99 @@
+{
+ "titel": "Kari hari Minggu",
+ "woerter": {
+  "Sonntag": "hari Minggu",
+  "Curry": "kari",
+  "Zuhause": "rumah (sendiri)",
+  "(mein) Vater": "ayah(ku)",
+  "Essen, Mahlzeit": "makanan, masakan",
+  "machen, kochen": "memasak, membuat",
+  "Tag": "hari",
+  "letzte Woche": "minggu lalu",
+  "ich": "aku",
+  "helfen": "membantu",
+  "Gemüse": "sayur",
+  "klein": "kecil",
+  "schneiden": "memotong",
+  "Fleisch": "daging",
+  "braten": "menggoreng, memanggang",
+  "danach": "lalu",
+  "Wasser": "air",
+  "hineingeben": "memasukkan",
+  "fertig werden": "selesai, matang",
+  "ein wenig": "sedikit",
+  "scharf": "pedas",
+  "Geschmack": "rasa",
+  "aber": "tetapi",
+  "(meine) Mutter": "ibu(ku)",
+  "lecker": "enak",
+  "sagen": "berkata",
+  "zwei Teller (voll)": "dua piring",
+  "essen": "makan",
+  "nächste Woche": "minggu depan",
+  "Salat": "salad"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dilakukan “aku” saat membuat kari?",
+   "erklaerung": "Kalimat 3: わたしがやさいを小さくきって – “aku” memotong sayur.",
+   "gruende": [
+    "Orangnya tertukar: yang menggoreng daging adalah ayah.",
+    "Teks tidak menyebut cuci piring.",
+    "わたしがやさいを小さくきって – memotong sayur adalah tugas “aku”.",
+    "Salad belum dibuat – “aku” baru ingin membuatnya minggu depan."
+   ]
+  },
+  {
+   "frage": "Bagaimana pendapat ibu tentang kari itu?",
+   "erklaerung": "Kalimat 6: ibu bilang おいしい dan makan sampai dua piring – ibu sangat suka.",
+   "gruende": [
+    "Ibu bilang enak dan sampai makan dua piring.",
+    "Karinya memang agak pedas, tetapi ibu makan dua piring.",
+    "Bukan manis, melainkan agak pedas – dan ibu menyukainya.",
+    "Tidak disebut makanannya sudah dingin."
+   ]
+  },
+  {
+   "frage": "Di rumah ini, siapa yang memasak pada hari Minggu?",
+   "erklaerung": "Kalimat 1: 日曜日は父がごはんをつくる日です – hari Minggu ayah yang memasak.",
+   "gruende": [
+    "Ibu tidak memasak di sini – ibu makan dan memuji karinya.",
+    "“Aku” hanya membantu minggu lalu.",
+    "日曜日は父がごはんをつくる日です – Minggu adalah hari ayah memasak.",
+    "Ibu sama sekali tidak disebut ikut memasak."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 父?",
+   "erklaerung": "父 dibaca ちち (ayah sendiri).",
+   "gruende": [
+    "はは adalah ibu (母).",
+    "父 dibaca ちち saat membicarakan ayah sendiri.",
+    "あに adalah kakak laki-laki.",
+    "あね adalah kakak perempuan."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て: menghubungkan dua kegiatan (“… lalu …”).",
+   "beispiel": "Pagi hari saya bangun lalu mencuci muka."
+  },
+  "g2": {
+   "bedeutung": "Angka + も: menekankan bahwa jumlahnya banyak (“sampai dua”).",
+   "beispiel": "Saya minum kopi sampai tiga cangkir."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + たい: “ingin …”.",
+   "beispiel": "Saya ingin pergi ke Jepang."
+  }
+ },
+ "saetze": {
+  "0": "Di rumah kami, hari Minggu adalah hari ayah memasak.",
+  "1": "Minggu lalu saya juga membantu.",
+  "2": "Saya memotong sayur kecil-kecil, dan ayah menumis daging.",
+  "4": "Kari yang sudah jadi rasanya agak pedas.",
+  "5": "Tetapi ibu bilang “enak” dan makan sampai dua piring.",
+  "6": "Minggu depan saya ingin membuat salad juga."
+ }
+}

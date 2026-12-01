@@ -1,0 +1,322 @@
+{
+  "id": "bib-3-eigakai-3",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 3,
+  "titleDe": "Einladung zum Filmabend",
+  "title": [
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+    {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "九月", "r": "くがつ", "say": "くがつ", "g": "September"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "みなみ", "g": "Minami (Name der Schule)", "j": 5},
+        {"t": "小学校", "r": "しょうがっこう", "g": "Grundschule", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "校庭", "r": "こうてい", "say": "こうてい", "g": "Schulhof", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Samstag, dem 20. September, veranstalten wir auf dem Schulhof der Minami-Grundschule einen Kinoabend."
+    },
+    {
+      "tokens": [
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "スクリーン", "g": "Leinwand", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "家族向け", "r": "かぞくむけ", "ruby": [["家族向", "かぞくむ"], ["け", ""]], "g": "für Familien", "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見ます", "r": "みます", "ruby": [["見", "み"], ["ます", ""]], "b": "見る", "g": "ansehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auf einer großen Leinwand sehen wir einen Familienfilm, in dem Tiere vorkommen."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "六時半", "r": "ろくじはん", "g": "halb sieben"},
+        {"t": "から", "g": "aus"},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "いりません", "b": "いる", "g": "nötig sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig."
+    },
+    {
+      "tokens": [
+        {"t": "座る", "r": "すわる", "ruby": [["座", "すわ"], ["る", ""]], "g": "sitzen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "シート", "g": "Unterlage", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "各自", "r": "かくじ", "g": "jeder selbst", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bitte bringen Sie selbst eine Unterlage zum Sitzen mit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "校内", "r": "こうない", "g": "auf dem Schulgelände"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "止める", "r": "とめる", "ruby": [["止", "と"], ["める", ""]], "g": "anhalten", "j": 4},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "おいで", "g": "kommen (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auf dem Schulgelände gibt es keine Parkplätze, kommen Sie deshalb bitte zu Fuß."
+    },
+    {
+      "tokens": [
+        {"t": "小学生", "r": "しょうがくせい", "g": "Grundschulkind", "j": 2},
+        {"t": "以下", "r": "いか", "g": "und darunter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お子さん", "r": "おこさん", "ruby": [["お", ""], ["子", "こ"], ["さん", ""]], "g": "Ihr Kind", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Kinder im Grundschulalter und jünger müssen unbedingt von einem Erwachsenen begleitet werden."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "体育館", "r": "たいいくかん", "g": "Turnhalle"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "変えて", "r": "かえて", "ruby": [["変", "か"], ["えて", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bei Regen findet die Veranstaltung stattdessen in der Turnhalle statt."
+    },
+    {
+      "tokens": [
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "持ち帰るよう", "r": "もちかえるよう", "ruby": [["持", "も"], ["ち", ""], ["帰", "かえ"], ["るよう", ""]], "b": "持ち帰る", "g": "mit nach Hause nehmen", "gr": "g2"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "gr": "g2"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜向け",
+      "j": 3,
+      "de": "„für (Zielgruppe)“.",
+      "ex": "これは{子|こ}ども{向|む}けの{本|ほん}だ。",
+      "exDe": "Das ist ein Kinderbuch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようお願いする",
+      "j": 3,
+      "de": "höfliche Bitte: „wir bitten, … zu tun“.",
+      "ex": "{静|しず}かにするようお{願|ねが}いします。",
+      "exDe": "Wir bitten um Ruhe."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この映画会について、正しいものはどれか。",
+      "qDe": "Was stimmt zum Filmabend?",
+      "options": ["お金をはらわず、申し込みもしないで参加できる。", "大人だけが、予約をして参加できる。", "会場には、座るためのいすが用意されている。", "昼間に、学校の教室で行われる。"],
+      "answer": 0,
+      "explain": "Satz 4: kostenlos und ohne Anmeldung.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Beide Punkte sind umschrieben.",
+          "ja": "{無料|むりょう}で、予約もいりません。",
+          "stellen": [[3, "無料で、予約もいりません"]]
+        },
+        {
+          "de": "Kinder dürfen auch kommen.",
+          "ja": "子どもも参加できます。",
+          "stellen": [[6, "お子さん"]]
+        },
+        {
+          "de": "Sitzunterlagen bringt man selbst.",
+          "ja": "シートは{自分|じぶん}で持って行きます。",
+          "stellen": [[4, "各自でお持ちください"]]
+        },
+        {
+          "de": "Es findet abends im Schulhof statt.",
+          "ja": "夜の校庭で行います。",
+          "stellen": [[0, "校庭で夜の映画会"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "参加する人が持って行くように書かれているものは何か。",
+      "qDe": "Was soll man mitbringen?",
+      "options": ["夕食と飲み物。", "予約をしたことを示すカード。", "映画を見るためのスクリーン。", "地面に座るときに使うもの。"],
+      "answer": 3,
+      "explain": "Satz 5: eine Unterlage zum Sitzen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Essen wird nicht genannt.",
+          "ja": "食事の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Anmeldung gibt es nicht.",
+          "ja": "予約はいりません。",
+          "stellen": [[3, "予約もいりません"]]
+        },
+        {
+          "de": "Die Leinwand ist vorhanden.",
+          "ja": "スクリーンは会場にあります。",
+          "stellen": [[1, "大きなスクリーンで"]]
+        },
+        {
+          "de": "Die Sitzunterlage ist umschrieben.",
+          "ja": "座るためのシートです。",
+          "stellen": [[4, "座るためのシート"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "小学二年生の子どもが参加したい場合は、どうしなければならないか。",
+      "qDe": "Was gilt für ein Grundschulkind?",
+      "options": ["前の日までに予約をする。", "学校に車で送ってもらい、車で待つ。", "大人に付いて来てもらう。", "一人で早めに会場へ行く。"],
+      "answer": 2,
+      "explain": "Satz 7: nur zusammen mit Erwachsenen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Anmelden muss niemand.",
+          "ja": "予約はいりません。",
+          "stellen": [[3, "予約もいりません"]]
+        },
+        {
+          "de": "Parkplätze gibt es nicht.",
+          "ja": "車を止める場所はありません。",
+          "stellen": [[5, "車を止める場所はありません"]]
+        },
+        {
+          "de": "„Mit Erwachsenen“ ist umschrieben.",
+          "ja": "大人といっしょに来ます。",
+          "stellen": [[6, "必ず大人といっしょに"]]
+        },
+        {
+          "de": "Allein ist es nicht erlaubt.",
+          "ja": "一人では参加できません。",
+          "stellen": [[6, "大人といっしょに"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨が降ったら、映画会はどうなるか。",
+      "qDe": "Was passiert bei Regen?",
+      "options": ["時間が一時間おそくなる。", "{屋根|やね}のある体育館で行われる。", "中止になる。", "次の週の土曜日に変わる。"],
+      "answer": 1,
+      "explain": "Satz 8: Verlegung in die Turnhalle.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Zeit ändert sich nicht.",
+          "ja": "時間の変更は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Turnhalle“ ist ein Ort mit Dach.",
+          "ja": "体育館に場所を変えます。",
+          "stellen": [[7, "場所を体育館に変えて行います"]]
+        },
+        {
+          "de": "Es fällt nicht aus.",
+          "ja": "中止ではありません。",
+          "stellen": [[7, "行います"]]
+        },
+        {
+          "de": "Der Termin bleibt.",
+          "ja": "日は変わりません。",
+          "stellen": [[7, "場所を"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

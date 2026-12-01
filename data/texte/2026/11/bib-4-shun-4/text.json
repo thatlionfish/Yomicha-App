@@ -1,0 +1,378 @@
+{
+  "id": "bib-4-shun-4",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Einkaufen nach der Saison",
+  "title": [
+    {"t": "旬", "r": "しゅん", "g": "Hauptsaison eines Lebensmittels"},
+    {"t": "を"},
+    {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+    {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一年中", "r": "いちねんちゅう", "g": "das ganze Jahr"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "の"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "が"},
+        {"t": "置かれている", "r": "おかれている", "ruby": [["置", "お"], ["かれている", ""]], "b": "置く", "g": "hinlegen; 置かれる = ausliegen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In den heutigen Läden liegt fast jedes Gemüse das ganze Jahr über aus."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "が"},
+        {"t": "旬", "r": "しゅん", "g": "Hauptsaison eines Lebensmittels"},
+        {"t": "な", "b": "だ"},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も"},
+        {"t": "増えているようだ", "r": "ふえているようだ", "ruby": [["増", "ふ"], ["えているようだ", ""]], "b": "増える", "g": "zunehmen", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "旬", "r": "しゅん", "g": "Hauptsaison eines Lebensmittels", "gr": "g1"},
+        {"t": "とは", "g": "was … betrifft: bedeutet", "gr": "g1"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "が"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von Natur aus", "j": 3},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "とれて", "b": "とれる", "g": "geerntet werden", "j": 3},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が"},
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "時期", "r": "じき", "g": "Zeit", "j": 3},
+        {"t": "の"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "„Shun“ ist die Zeit, in der ein Lebensmittel natürlicherweise reichlich geerntet wird und am besten schmeckt."
+    },
+    {
+      "tokens": [
+        {"t": "例えば", "r": "たとえば", "ruby": [["例", "たと"], ["えば", ""]], "g": "zum Beispiel", "j": 4},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "や"},
+        {"t": "きゅうり", "g": "Gurke"},
+        {"t": "は"},
+        {"t": "水分", "r": "すいぶん", "g": "Wasser(gehalt)", "j": 2},
+        {"t": "が"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "、"},
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "で"},
+        {"t": "疲れた", "r": "つかれた", "ruby": [["疲", "つか"], ["れた", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を"},
+        {"t": "楽", "r": "らく", "g": "leicht, erholt", "j": 3},
+        {"t": "に", "b": "だ"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sommertomaten und -gurken etwa sind wasserreich und tun dem von der Hitze ermüdeten Körper gut."
+    },
+    {
+      "tokens": [
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の"},
+        {"t": "だいこん", "g": "Rettich"},
+        {"t": "は"},
+        {"t": "あまみ", "g": "Süße"},
+        {"t": "が"},
+        {"t": "増し", "r": "まし", "ruby": [["増", "ま"], ["し", ""]], "b": "増す", "g": "zunehmen", "j": 3},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "なべ", "g": "Eintopf", "j": 3},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "に"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "合う", "r": "あう", "ruby": [["合", "あ"], ["う", ""]], "g": "passen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Winterrettich wird süßer und passt gut zu warmen Eintöpfen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "旬", "r": "しゅん", "g": "Hauptsaison eines Lebensmittels"},
+        {"t": "の"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は"},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "出回る", "r": "でまわる", "ruby": [["出回", "でまわ"], ["る", ""]], "g": "in den Handel kommen"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "ねだん", "g": "Preis", "j": 4},
+        {"t": "が"},
+        {"t": "安く", "r": "やすく", "ruby": [["安", "やす"], ["く", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Saisonware kommt in großen Mengen auf den Markt, deshalb wird sie oft auch billiger."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "の"},
+        {"t": "売り場", "r": "うりば", "ruby": [["売", "う"], ["り", ""], ["場", "ば"]], "g": "Verkaufsfläche", "j": 4},
+        {"t": "を"},
+        {"t": "見れば", "r": "みれば", "ruby": [["見", "み"], ["れば", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "が"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "時期", "r": "じき", "g": "Zeit", "j": 3},
+        {"t": "か"},
+        {"t": "わかる", "g": "verstehen, erkennen", "j": 5},
+        {"t": "と"},
+        {"t": "言っていた", "r": "いっていた", "ruby": [["言", "い"], ["っていた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Meine Großmutter sagte, ein Blick in die Gemüseabteilung verrate ihr, welche Jahreszeit gerade ist."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を"},
+        {"t": "思い出して", "r": "おもいだして", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["して", ""]], "b": "思い出す", "g": "sich erinnern", "j": 4},
+        {"t": "、"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は"},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "置かれて", "r": "おかれて", "ruby": [["置", "お"], ["かれて", ""]], "b": "置く", "g": "hinlegen; 置かれる = ausliegen", "j": 5},
+        {"t": "安く", "r": "やすく", "ruby": [["安", "やす"], ["く", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "取るように", "r": "とるように", "ruby": [["取", "と"], ["るように", ""]], "b": "取る", "g": "nehmen", "j": 5, "gr": "g3"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "In Erinnerung daran greife ich neuerdings zu Gemüse, das reichlich ausliegt und günstig geworden ist."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "の"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "が"},
+        {"t": "戻って", "r": "もどって", "ruby": [["戻", "もど"], ["って", ""]], "b": "戻る", "g": "zurückkehren", "j": 4},
+        {"t": "きたように", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Es ist nur eine Kleinigkeit, aber mir ist, als sei der Wechsel des Jahres in die Mahlzeiten zurückgekehrt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とは",
+      "j": 3,
+      "de": "Nomen + とは: Definition („… ist …“).",
+      "ex": "{節約|せつやく}とは、むだをなくすことである。",
+      "exDe": "Sparen heißt, Verschwendung zu beseitigen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようだ",
+      "j": 4,
+      "de": "Satz + ようだ: es scheint, dass …",
+      "ex": "{外|そと}は{寒|さむ}いようだ。",
+      "exDe": "Draußen scheint es kalt zu sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようにしている",
+      "j": 3,
+      "de": "Wörterbuchform + ようにしている: sich angewöhnt haben.",
+      "ex": "{毎朝|まいあさ}、{水|みず}を{飲|の}むようにしている。",
+      "exDe": "Ich trinke jeden Morgen bewusst Wasser."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本文でいう「{旬|しゅん}」とは、どんなときか。",
+      "qDe": "Was ist laut Text die „Saison“?",
+      "options": ["店でその食べ物が一年中売られている期間", "食べ物がたくさん{収穫|しゅうかく}でき、おいしさも一番になるころ", "ねだんがいちばん高くなる時期", "店が新しい商品を売り始める日"],
+      "answer": 1,
+      "explain": "Satz 3: wenn es von Natur aus viel gibt und am besten schmeckt.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das ganze Jahr im Laden ist gerade nicht die Saison.",
+          "ja": "一年中はちがいます。",
+          "stellen": [[0, "一年中ほとんどの野菜が置かれている"]]
+        },
+        {
+          "de": "Umschreibt 自然に多くとれて、味がいちばんよい時期.",
+          "ja": "たくさんとれて、おいしい時期です。",
+          "stellen": [[2, "自然に多くとれて、味がいちばんよい時期"]]
+        },
+        {
+          "de": "In der Saison wird es eher billiger.",
+          "ja": "安くなることが多いです。",
+          "stellen": [[5, "ねだんが安くなる"]]
+        },
+        {
+          "de": "Um neue Produkte geht es nicht.",
+          "ja": "新しい商品の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "夏の{野菜|やさい}のよい点として、{述|の}べられているのはどれか。",
+      "qDe": "Welcher Vorzug des Sommergemüses wird genannt?",
+      "options": ["水をたっぷりふくみ、夏に{弱|よわ}った体を助ける", "長い間、悪くならずに置いておける", "あたたかいなべ料理に使うと合う", "あまくなって、子どもに喜ばれる"],
+      "answer": 0,
+      "explain": "Satz 4: viel Wasser, gut gegen Hitzemüdigkeit.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 水分が多く、疲れた体を楽にする.",
+          "ja": "水が多くて、体が楽になります。",
+          "stellen": [[3, "水分が多く、暑さで疲れた体を楽にしてくれる"]]
+        },
+        {
+          "de": "Haltbarkeit kommt nicht vor.",
+          "ja": "長持ちの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das gilt für den Winterrettich.",
+          "ja": "なべは冬の話です。",
+          "stellen": [[4, "なべ料理によく合う"]]
+        },
+        {
+          "de": "Süßer wird der Rettich, Kinder kommen nicht vor.",
+          "ja": "子どもの話はありません。",
+          "stellen": [[4, "あまみが増し"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "祖母の言葉は、どういうことを意味しているか。",
+      "qDe": "Was meint die Großmutter?",
+      "options": ["店にあるカレンダーを見れば、日にちが{分|わ}かる", "安い店ほど、客の数が少ない", "店の人は、天気にとてもくわしい", "多く出ている品物を見ると、いまの{季節|きせつ}が{分|わ}かる"],
+      "answer": 3,
+      "explain": "Sätze 6 und 7: Das Angebot zeigt die Jahreszeit.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Ein Kalender kommt nicht vor.",
+          "ja": "カレンダーの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Dazu sagt der Text nichts.",
+          "ja": "客の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Wissen des Personals ist nicht die Rede.",
+          "ja": "店の人の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Reichlich angebotene Ware verrät die Saison.",
+          "ja": "たくさんある物で{季節|きせつ}が{分|わ}かります。",
+          "stellen": [[6, "売り場を見れば、今がどんな時期かわかる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が最近していることは何か。",
+      "qDe": "Was tut die schreibende Person neuerdings?",
+      "options": ["一年中、同じ{野菜|やさい}ばかり買う", "祖母から料理を習う", "{量|りょう}が多く値段の{低|ひく}い{野菜|やさい}を選んで買う", "庭で{野菜|やさい}を{自分|じぶん}で育てる"],
+      "answer": 2,
+      "explain": "Satz 8: greift zu reichlich vorhandenem, günstigem Gemüse.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es geht gerade um Wechsel.",
+          "ja": "変化を楽しんでいます。",
+          "stellen": [[8, "一年の変化"]]
+        },
+        {
+          "de": "Kochunterricht kommt nicht vor.",
+          "ja": "料理を習う話はありません。",
+          "stellen": [[6, "祖母は"]]
+        },
+        {
+          "de": "Umschreibt たくさん置かれて安くなった野菜を手に取る.",
+          "ja": "多くて安い{野菜|やさい}を選びます。",
+          "stellen": [[7, "たくさん置かれて安くなった野菜を手に取る"]]
+        },
+        {
+          "de": "Selbst angebaut wird nicht.",
+          "ja": "育てる話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

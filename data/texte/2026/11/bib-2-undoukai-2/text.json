@@ -1,0 +1,291 @@
+{
+  "id": "bib-2-undoukai-2",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Das Sportfest im Viertel",
+  "title": [
+    {"t": "町", "r": "まち", "g": "Viertel", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "運動会", "r": "うんどうかい", "g": "Sportfest"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Viertel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "運動会", "r": "うんどうかい", "g": "Sportfest"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An einem Sonntag im Oktober gab es das Sportfest der Stadt."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "この", "g": "dieser, diese", "j": 5},
+        {"t": "町", "r": "まち", "g": "Viertel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来た", "r": "きた", "ruby": [["来", "き"], ["た", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich bin erst letztes Jahr hergezogen, deshalb nahm ich zum ersten Mal teil."
+    },
+    {
+      "tokens": [
+        {"t": "走る", "r": "はしる", "ruby": [["走", "はし"], ["る", ""]], "g": "laufen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "にがて", "g": "nicht gut darin", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "となり", "g": "neben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "さそわれて", "b": "さそう", "g": "einladen", "j": 3, "gr": "g1"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "mitmachen", "j": 5},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich laufe nicht gern, aber mein Nachbar hat mich eingeladen, also habe ich mitgemacht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "リレー", "g": "Staffellauf"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Beine", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おそくて", "b": "おそい", "g": "langsam", "j": 5},
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ぬかれました", "b": "ぬく", "g": "überholen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In der Staffel war ich langsam und wurde von zwei Leuten überholt."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おうえん", "g": "Anfeuern", "j": 3},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Trotzdem haben mich alle laut angefeuert."
+    },
+    {
+      "tokens": [
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "zu Ende sein"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おにぎり", "g": "Reisbällchen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "ながら", "g": "während", "gr": "g2"},
+        {"t": "、"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Danach haben wir zusammen Reisbällchen gegessen und viel geredet."
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "g": "Viertel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふえて", "b": "ふえる", "g": "mehr werden", "j": 4},
+        {"t": "、"},
+        {"t": "うれしかった", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich habe mich gefreut, dass ich jetzt mehr Leute in der Stadt kenne."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "受身（さそわれる）",
+      "j": 4,
+      "de": "Passiv: Die Person mit に tut etwas mit mir.",
+      "ex": "{先生|せんせい}にほめられました。",
+      "exDe": "Ich wurde von der Lehrkraft gelobt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "Verbstamm + ながら: während …",
+      "ex": "{音楽|おんがく}を{聞|き}きながら{歩|ある}きます。",
+      "exDe": "Ich gehe und höre Musik."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が運動会に出たのは、なぜですか。",
+      "qDe": "Warum machte „ich“ mit?",
+      "options": ["{近所|きんじょ}の人にこえをかけられたから", "走るのがとくいだから", "おにぎりがもらえるから", "学校の行事だから"],
+      "answer": 0,
+      "explain": "Satz 3: eingeladen von Nachbarn.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Umschreibt となりの人にさそわれた.",
+          "ja": "となりの人にさそわれたからです。",
+          "stellen": [[2, "となりの人にさそわれて"]]
+        },
+        {
+          "de": "Das Gegenteil.",
+          "ja": "にがてです。",
+          "stellen": [[2, "走るのはにがて"]]
+        },
+        {
+          "de": "Das Essen ist nicht der Grund.",
+          "ja": "りゆうではありません。",
+          "stellen": [[5, "おにぎり"]]
+        },
+        {
+          "de": "Es ist ein Fest des Viertels.",
+          "ja": "町の運動会です。",
+          "stellen": [[0, "町の運動会"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リレーはどうでしたか。",
+      "qDe": "Wie lief die Staffel?",
+      "options": ["{一番|いちばん}早くゴールした", "けがをして、走れなかった", "うまく走れなかったが、まわりに力をもらった", "だれも見ていなかった"],
+      "answer": 2,
+      "explain": "Satz 4: von zweien überholt.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Sie wurde überholt.",
+          "ja": "ぬかれました。",
+          "stellen": [[3, "二人にぬかれました"]]
+        },
+        {
+          "de": "Eine Verletzung kommt nicht vor.",
+          "ja": "けがはしていません。",
+          "stellen": [[3, "足がおそくて"]]
+        },
+        {
+          "de": "Fasst Überholtwerden und Anfeuern zusammen.",
+          "ja": "おそかったですが、おうえんされました。",
+          "stellen": [[4, "みんなが大きいこえでおうえんしてくれました"]]
+        },
+        {
+          "de": "Alle haben angefeuert.",
+          "ja": "みんながおうえんしました。",
+          "stellen": [[4, "みんなが"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "運動会で、「わたし」がうれしかったことは何ですか。",
+      "qDe": "Was freute „ich“?",
+      "options": ["{一等|いちとう}のしょうひんをもらったこと", "走るのがとくいになったこと", "町から{引|ひ}っこせること", "近くに{知|し}り{合|あ}いが多くなったこと"],
+      "answer": 3,
+      "explain": "Satz 7: mehr Bekannte im Viertel.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Ein Preis kommt nicht vor.",
+          "ja": "しょうひんはありません。",
+          "stellen": [[3, "ぬかれました"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[2, "にがて"]]
+        },
+        {
+          "de": "Von Wegzug ist keine Rede.",
+          "ja": "{引|ひ}っこしの話はありません。",
+          "stellen": [[1, "この町に来た"]]
+        },
+        {
+          "de": "Umschreibt 知っている人が増えた.",
+          "ja": "知っている人が多くなりました。",
+          "stellen": [[6, "町に知っている人がふえて"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「にがて」の{反対|はんたい}はどれですか。",
+      "qDe": "Was ist das Gegenteil von „にがて“?",
+      "options": ["きらい", "とくい", "{大変|たいへん}", "{必要|ひつよう}"],
+      "answer": 1,
+      "explain": "にがて ↔ とくい.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das ist fast gleich.",
+          "ja": "反対ではありません。",
+          "stellen": [[2, "にがて"]]
+        },
+        {
+          "de": "とくい heißt: darin gut sein.",
+          "ja": "上手にできる、という意味です。",
+          "stellen": [[2, "にがて"]]
+        },
+        {
+          "de": "大変 heißt mühsam.",
+          "ja": "反対ではありません。",
+          "stellen": [[2, "にがて"]]
+        },
+        {
+          "de": "必要 heißt nötig.",
+          "ja": "関係ありません。",
+          "stellen": [[2, "にがて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

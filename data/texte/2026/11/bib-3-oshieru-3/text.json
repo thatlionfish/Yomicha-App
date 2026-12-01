@@ -1,0 +1,349 @@
+{
+  "id": "bib-3-oshieru-3",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Beim Erklären lernen",
+  "title": [
+    {"t": "教え", "r": "おしえ", "ruby": [["教", "おし"], ["え", ""]], "b": "教える", "g": "erklären, lehren", "j": 5},
+    {"t": "ながら"},
+    {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "の"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "新しく", "r": "あたらしく", "ruby": [["新", "あたら"], ["しく", ""]], "b": "新しい", "g": "neu", "j": 5},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "dazukommen", "j": 5},
+        {"t": "マリアさん", "g": "Maria (Name)"},
+        {"t": "に"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji", "j": 5},
+        {"t": "の"},
+        {"t": "覚え方", "r": "おぼえかた", "ruby": [["覚", "おぼ"], ["え", ""], ["方", "かた"]], "g": "Merkmethode"},
+        {"t": "を"},
+        {"t": "聞かれた", "r": "きかれた", "ruby": [["聞", "き"], ["かれた", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Japanischkurs fragte mich Maria, die neu dazugekommen war, wie man sich Kanji merkt."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "半年", "r": "はんとし", "g": "ein halbes Jahr"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "schnell", "j": 5},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "を"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4, "gr": "g2"},
+        {"t": "だけ", "gr": "g2"},
+        {"t": "な", "b": "だ", "gr": "g2"},
+        {"t": "ので", "g": "weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "教える", "r": "おしえる", "ruby": [["教", "おし"], ["える", ""]], "g": "erklären, lehren", "j": 5},
+        {"t": "自信", "r": "じしん", "g": "Selbstvertrauen", "j": 4},
+        {"t": "は"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich hatte nur ein halbes Jahr früher angefangen zu lernen und traute mir das Erklären nicht zu."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "復習", "r": "ふくしゅう", "g": "Wiederholung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "分かっている", "r": "わかっている", "ruby": [["分", "わ"], ["かっている", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "gr": "g1"},
+        {"t": "つもり", "g": "Meinung (zu können)", "j": 4, "gr": "g1"},
+        {"t": "だっ", "b": "だ", "gr": "g1"},
+        {"t": "た", "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "意外に", "r": "いがいに", "ruby": [["意外", "いがい"], ["に", ""]], "b": "意外", "g": "unerwartet", "j": 3},
+        {"t": "あいまいだ", "b": "あいまい", "g": "vage", "j": 2},
+        {"t": "と"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Beim Erklären merkte ich, dass das, was ich zu verstehen glaubte, überraschend unklar war."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "「"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "」"},
+        {"t": "の"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "が"},
+        {"t": "なぜ", "g": "warum", "j": 5},
+        {"t": "似ている", "r": "にている", "ruby": [["似", "に"], ["ている", ""]], "b": "似る", "g": "ähneln", "j": 4},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "と"},
+        {"t": "聞かれ", "r": "きかれ", "ruby": [["聞", "き"], ["かれ", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "、"},
+        {"t": "二人", "r": "ふたり", "g": "zu zweit", "j": 5},
+        {"t": "で"},
+        {"t": "辞書", "r": "じしょ", "g": "Wörterbuch", "j": 5},
+        {"t": "を"},
+        {"t": "開いて", "r": "ひらいて", "ruby": [["開", "ひら"], ["いて", ""]], "b": "開く", "g": "aufschlagen", "j": 5},
+        {"t": "調べた", "r": "しらべた", "ruby": [["調", "しら"], ["べた", ""]], "b": "調べる", "g": "nachschlagen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als sie fragte, warum sich die Zeichen in „待つ“ und „持つ“ so ähneln, schlugen wir zu zweit im Wörterbuch nach."
+    },
+    {
+      "tokens": [
+        {"t": "左", "r": "ひだり", "g": "links", "j": 5},
+        {"t": "の"},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "が"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "と"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung", "j": 5},
+        {"t": "も"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich ändern", "j": 4},
+        {"t": "と"},
+        {"t": "知って", "r": "しって", "ruby": [["知", "し"], ["って", ""]], "b": "知る", "g": "erfahren", "j": 5},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が"},
+        {"t": "感心", "r": "かんしん", "g": "Staunen", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "しまった", "b": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich erfuhr, dass sich mit dem linken Teil auch die Bedeutung ändert, war am Ende ich diejenige, die beeindruckt war."
+    },
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "教える", "r": "おしえる", "ruby": [["教", "おし"], ["える", ""]], "g": "erklären, lehren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の"},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "の"},
+        {"t": "穴", "r": "あな", "g": "Lücke", "j": 3},
+        {"t": "を"},
+        {"t": "見つける", "r": "みつける", "ruby": [["見", "み"], ["つける", ""]], "g": "finden", "j": 4, "gr": "g3"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g3"},
+        {"t": "でも", "g": "auch, selbst", "j": 5, "gr": "g3"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Jemandem etwas beizubringen heißt auch, Lücken im eigenen Wissen zu entdecken."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "毎週", "r": "まいしゅう", "g": "wöchentlich", "j": 5},
+        {"t": "の"},
+        {"t": "勉強会", "r": "べんきょうかい", "g": "Lerntreffen"},
+        {"t": "が"},
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön", "j": 5},
+        {"t": "レッスン", "g": "Unterrichtsstunde", "j": 1},
+        {"t": "に"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Heute ist das wöchentliche Lerntreffen meine liebste Unterrichtsstunde."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つもりだった",
+      "j": 3,
+      "de": "た-Form/Verb + つもりだ: man meinte, es getan zu haben.",
+      "ex": "{分|わ}かったつもりだった。",
+      "exDe": "Ich dachte, ich hätte es verstanden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜だけなので",
+      "j": 3,
+      "de": "Satz + だけなので: weil … nur …",
+      "ex": "{三日|みっか}いただけなので、よく{知|し}らない。",
+      "exDe": "Ich war nur drei Tage da, also kenne ich es kaum."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜でもある",
+      "j": 3,
+      "de": "Nomen + でもある: ist auch …",
+      "ex": "{失敗|しっぱい}は{勉強|べんきょう}でもある。",
+      "exDe": "Ein Fehler ist auch Lernen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめ「私」に教える自信がなかったのは、なぜか。",
+      "qDe": "Warum fehlte anfangs das Selbstvertrauen?",
+      "options": ["漢字がきらいだったから", "マリアさんのほうが上手だったから", "相手より少し先に学び始めたにすぎないから", "人の前で話すのがにがてだから"],
+      "answer": 2,
+      "explain": "Satz 2: nur ein halbes Jahr Vorsprung.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Abneigung kommt nicht vor.",
+          "ja": "きらいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Maria ist neu.",
+          "ja": "マリアさんは新しく入りました。",
+          "stellen": [[0, "新しく入ったマリアさん"]]
+        },
+        {
+          "de": "Umschreibt 半年早く始めただけ.",
+          "ja": "半年早く始めただけだからです。",
+          "stellen": [[1, "半年早く勉強を始めただけなので"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "説明してみて、「私」は何に気づいたか。",
+      "qDe": "Was fiel beim Erklären auf?",
+      "options": ["よく理解していると思っていた点が、はっきりしていないこと", "マリアさんがもう漢字を全部知っていること", "辞書にはまちがいが多いこと", "漢字は覚えなくてもよいこと"],
+      "answer": 0,
+      "explain": "Satz 4: Vermeintlich Klares war vage.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 分かっているつもりのことがあいまい.",
+          "ja": "{分|わ}かっているつもりでも、あいまいでした。",
+          "stellen": [[3, "分かっているつもりだったことが意外にあいまい"]]
+        },
+        {
+          "de": "Das Gegenteil.",
+          "ja": "マリアさんは覚え方を聞きました。",
+          "stellen": [[0, "覚え方を聞かれた"]]
+        },
+        {
+          "de": "Fehler im Wörterbuch kommen nicht vor.",
+          "ja": "辞書は調べるのに使いました。",
+          "stellen": [[4, "辞書を開いて調べた"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「私のほうが感心してしまった」とあるが、何に感心したのか。",
+      "qDe": "Worüber staunte „ich“?",
+      "options": ["マリアさんが辞書を速く引けること", "日本語のクラスに人が多いこと", "二つの漢字がまったく同じ意味であること", "字の一部がかわるだけで、表す内容がかわること"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Der linke Teil ändert die Bedeutung.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Um Tempo geht es nicht.",
+          "ja": "速さの話ではありません。",
+          "stellen": [[4, "辞書を開いて"]]
+        },
+        {
+          "de": "Die Klassengröße ist kein Thema.",
+          "ja": "人の数ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie bedeuten Verschiedenes.",
+          "ja": "意味はちがいます。",
+          "stellen": [[5, "ちがうと意味も変わる"]]
+        },
+        {
+          "de": "Umschreibt 左の部分がちがうと意味も変わる.",
+          "ja": "左がちがうと意味が変わることです。",
+          "stellen": [[5, "左の部分がちがうと意味も変わる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["教えるのは、よく勉強した人だけがするべきだ", "人に説明すると、{自分|じぶん}に足りないところが{分|わ}かる", "勉強会は時間がかかるので、やめたい", "漢字は一人で覚えるほうが早い"],
+      "answer": 1,
+      "explain": "Satz 7: Lehren zeigt eigene Lücken.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Gerade die kurze Erfahrung half.",
+          "ja": "半年の経験でも役に立ちました。",
+          "stellen": [[1, "半年早く"]]
+        },
+        {
+          "de": "Umschreibt 知識の穴を見つける.",
+          "ja": "教えると、知らないところが{分|わ}かります。",
+          "stellen": [[6, "自分の知識の穴を見つけること"]]
+        },
+        {
+          "de": "Das Treffen ist inzwischen am schönsten.",
+          "ja": "いちばん楽しいと書いています。",
+          "stellen": [[7, "いちばん楽しいレッスン"]]
+        },
+        {
+          "de": "Gemeinsam war es lehrreich.",
+          "ja": "二人で調べました。",
+          "stellen": [[4, "二人で"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

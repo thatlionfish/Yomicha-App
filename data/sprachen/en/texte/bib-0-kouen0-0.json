@@ -1,0 +1,52 @@
+{
+ "titel": "Playing in the park",
+ "woerter": {
+  "Park": "park",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "spielen": "to play",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "groß": "big",
+  "Baum": "tree",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "Kind": "child",
+  "Ball": "ball",
+  "Vater": "father",
+  "(Thema)": "(topic)",
+  "Bank": "bench",
+  "Buch": "book",
+  "(Objekt)": "(object)",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Hund": "dog",
+  "auch": "also",
+  "rennen": "to run"
+ },
+ "fragen": [
+  {
+   "frage": "What is the father doing?",
+   "erklaerung": "Sentence 3: looking at a book.",
+   "gruende": [
+    "Correct: he looks at a book on the bench.",
+    "The children play with the ball.",
+    "It is the dog that runs.",
+    "Nobody is sleeping."
+   ]
+  },
+  {
+   "frage": "What is in the park?",
+   "erklaerung": "Sentence 1: a big tree.",
+   "gruende": [
+    "No pond is mentioned.",
+    "No car is mentioned.",
+    "No bridge is mentioned.",
+    "Correct: there is a big tree."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "There is a big tree in the park.",
+  "1": "A child is playing with a ball.",
+  "2": "The father is reading a book on the bench.",
+  "3": "A dog is running too."
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "titel": "My new room",
+ "woerter": {
+  "neu": "new",
+  "Zimmer": "room",
+  "letzte Woche": "last week",
+  "umziehen": "to move (house)",
+  "(Thema)": "(topic)",
+  "klein": "small",
+  "ist": "is",
+  "(Subjekt)": "(subject)",
+  "Fenster": "window",
+  "groß": "big",
+  "hell": "bright",
+  "Park": "park",
+  "(Zugehörigkeit)": "(of)",
+  "Baum": "tree",
+  "zu sehen sein": "to be visible",
+  "Bett": "bed",
+  "Schreibtisch": "desk",
+  "Bücherregal": "bookshelf",
+  "(Objekt)": "(object)",
+  "stellen": "to place",
+  "nebenan": "next door",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "sehr": "very",
+  "freundlich": "kind",
+  "gestern": "yesterday",
+  "Kuchen": "cake",
+  "bekommen": "to receive",
+  "nächstes Mal": "next time",
+  "ich": "I",
+  "auch": "also",
+  "Tee": "tea",
+  "mitbringen": "to take",
+  "gehen": "to go",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "von, aus, ab; weil": "from; because",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the new room like?",
+   "erklaerung": "Sentence 2: small but bright.",
+   "gruende": [
+    "Both wrong.",
+    "It is bright.",
+    "It restates small but bright.",
+    "The window is big."
+   ]
+  },
+  {
+   "frage": "What can you see from the window?",
+   "erklaerung": "Sentence 3: trees in the park.",
+   "gruende": [
+    "Sentence 3: park trees.",
+    "“うみ” is not in the text.",
+    "“大きいビル” is not in the text.",
+    "“えき” is not in the text."
+   ]
+  },
+  {
+   "frage": "What will “I” do next time?",
+   "erklaerung": "Sentence 7: bring tea.",
+   "gruende": [
+    "The cake was yesterday.",
+    "Nothing is bought.",
+    "No sleeping in the park.",
+    "It restates taking tea over."
+   ]
+  },
+  {
+   "frage": "What is closest to しんせつ?",
+   "erklaerung": "しんせつ = kind.",
+   "gruende": [
+    "That means noisy.",
+    "しんせつ means kind.",
+    "That means busy.",
+    "That means boring."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + が: …, but …",
+   "beispiel": "Expensive but good."
+  },
+  "g2": {
+   "bedeutung": "Noun + を もらう: to receive.",
+   "beispiel": "I got a book from a friend."
+  }
+ },
+ "saetze": {
+  "1": "The room is small, but it's bright with big windows.",
+  "2": "I can see the trees in the park from the window.",
+  "3": "I put in a bed, a desk and a bookshelf.",
+  "4": "My neighbor is very kind.",
+  "5": "Yesterday I got a cake from them.",
+  "6": "Next time I'll take over some tea."
+ }
+}

@@ -1,0 +1,340 @@
+{
+  "id": "bib-2-hokkaido-2",
+  "date": "2026-11-24",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Reise nach Hokkaidō",
+  "title": [
+    {"t": "北海道", "r": "ほっかいどう", "g": "Hokkaidō"},
+    {"t": "の"},
+    {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "夏休み", "r": "なつやすみ", "ruby": [["夏休", "なつやす"], ["み", ""]], "g": "Sommerferien", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "で", "g": "mit; als (家族で = als Familie)"},
+        {"t": "北海道", "r": "ほっかいどう", "g": "Hokkaidō"},
+        {"t": "へ", "g": "nach"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "fahren, gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In den Sommerferien bin ich mit meiner Familie nach Hokkaido gereist."
+    },
+    {
+      "tokens": [
+        {"t": "東京", "r": "とうきょう", "g": "Tokio"},
+        {"t": "から", "g": "von"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "飛行機", "r": "ひこうき", "g": "Flugzeug", "j": 5},
+        {"t": "で", "g": "mit; als (家族で = als Familie)"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "半", "r": "はん", "g": "halb", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "北海道", "r": "ほっかいどう", "g": "Hokkaidō"},
+        {"t": "は"},
+        {"t": "東京", "r": "とうきょう", "g": "Tokio"},
+        {"t": "より", "g": "als (Vergleich)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "ずっと", "g": "viel (mehr)", "j": 3},
+        {"t": "すずしかった", "b": "すずしい", "g": "kühl, angenehm frisch", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In Hokkaido war es viel kühler als in Tokio."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一日目", "r": "いちにちめ", "g": "erster Tag", "gr": "g2"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "牛", "r": "うし", "g": "Kuh, Rind", "j": 3},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "いる", "g": "da sein", "j": 5},
+        {"t": "ところ", "g": "Ort", "j": 5},
+        {"t": "で", "g": "mit; als (家族で = als Familie)"},
+        {"t": "、"},
+        {"t": "子牛", "r": "こうし", "g": "Kalb", "j": 2},
+        {"t": "に"},
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "を"},
+        {"t": "あげました", "b": "あげる", "g": "geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Am ersten Tag habe ich an einem Ort mit vielen Kühen einem Kälbchen Milch gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "二日目", "r": "ふつかめ", "g": "zweiter Tag"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden, Restaurant", "j": 5},
+        {"t": "で", "b": "だ", "g": "mit; als (家族で = als Familie)"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "frisch, neu", "j": 5},
+        {"t": "さかな", "g": "Fisch", "j": 5},
+        {"t": "を"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Am zweiten Tag habe ich in einem Laden am Meer frischen Fisch gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach, außerdem", "j": 5},
+        {"t": "、"},
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "の"},
+        {"t": "アイスクリーム", "g": "Eiscreme", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "は"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "しんせつ", "g": "freundlich, hilfsbereit", "j": 4},
+        {"t": "で", "b": "だ", "g": "mit; als (家族で = als Familie)"},
+        {"t": "、"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "が"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "wissen", "j": 5, "bg": "verstehen"},
+        {"t": "とき", "g": "wenn, als", "j": 5},
+        {"t": "、"},
+        {"t": "地図", "r": "ちず", "g": "Karte, Stadtplan", "j": 5},
+        {"t": "を"},
+        {"t": "かいて", "b": "かく", "g": "zeichnen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Alle Menschen in der Stadt waren freundlich, und als ich den Weg nicht wusste, haben sie mir eine Karte gezeichnet."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "東京", "r": "とうきょう", "g": "Tokio"},
+        {"t": "に"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "zurückkehren", "j": 5},
+        {"t": "から", "g": "von"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "あの", "g": "jenes", "j": 5},
+        {"t": "アイスクリーム", "g": "Eiscreme", "j": 3},
+        {"t": "の"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が"},
+        {"t": "わすれられません", "b": "わすれる", "g": "vergessen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "に"},
+        {"t": "も", "g": "auch"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "fahren, gehen", "j": 5, "gr": "g4"},
+        {"t": "みたい", "b": "みる", "g": "(versuchen)", "j": 5, "gr": "g4"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "AはBより〜",
+      "j": 4,
+      "de": "Vergleich: „A ist … als B“.",
+      "ex": "{電車|でんしゃ}はバスより{速|はや}いです。",
+      "exDe": "Der Zug ist schneller als der Bus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜目",
+      "j": 4,
+      "de": "Zahl + 目: Ordnungszahl, „der …-te“.",
+      "ex": "{二回目|にかいめ}は{上手|じょうず}にできました。",
+      "exDe": "Beim zweiten Mal hat es gut geklappt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜られない（可能）",
+      "j": 4,
+      "de": "Verneinte Möglichkeitsform: „kann nicht …“ (わすれる → わすれられない).",
+      "ex": "{辛|から}すぎて{食|た}べられません。",
+      "exDe": "Es ist zu scharf, ich kann es nicht essen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜てみたい",
+      "j": 4,
+      "de": "て-Form + みたい: „möchte (einmal) …“.",
+      "ex": "{富士山|ふじさん}にのぼってみたいです。",
+      "exDe": "Ich möchte einmal auf den Fuji steigen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "北海道の天気はどうでしたか。",
+      "qDe": "Wie war das Wetter in Hokkaidō?",
+      "options": ["東京より{暑|あつ}かった", "東京ほど{暑|あつ}くなかった", "雨ばかりだった", "東京と同じぐらいだった"],
+      "answer": 1,
+      "explain": "Satz 3: viel kühler als Tokio – also nicht so heiß wie Tokio.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Gegenteil: Hokkaidō war viel kühler als Tokio.",
+          "ja": "北海道は東京よりすずしかったです。",
+          "stellen": [[2, "東京より、ずっとすずしかった"]]
+        },
+        {
+          "de": "„Nicht so heiß wie Tokio“ sagt dasselbe wie 東京より、ずっとすずしかった.",
+          "ja": "東京ほど{暑|あつ}くないのは、すずしいということです。",
+          "stellen": [[2, "東京より、ずっとすずしかった"]]
+        },
+        {
+          "de": "Von Regen steht im Text nichts.",
+          "ja": "雨のことは書いてありません。",
+          "stellen": [[2, "すずしかったです"]]
+        },
+        {
+          "de": "ずっと zeigt einen großen Unterschied – also nicht gleich wie in Tokio.",
+          "ja": "「ずっと」すずしいので、同じではありません。",
+          "stellen": [[2, "ずっと"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一日目に何をしましたか。",
+      "qDe": "Was haben sie am ersten Tag gemacht?",
+      "options": ["小さい牛にミルクをのませた", "海でおよいだ", "さかなを食べた", "地図をかった"],
+      "answer": 0,
+      "explain": "Satz 4: 子牛にミルクをあげました – sie haben ein Kalb gefüttert. Fisch gab es am zweiten Tag.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "子牛にミルクをあげました heißt: Sie haben einem kleinen Rind Milch gegeben.",
+          "ja": "一日目は子牛にミルクをあげました。",
+          "stellen": [[3, "子牛にミルクをあげました"]]
+        },
+        {
+          "de": "Vom Schwimmen ist nicht die Rede; am Meer lag nur das Lokal des zweiten Tages.",
+          "ja": "海でおよいだとは書いてありません。",
+          "stellen": [[4, "海の近くの店"]]
+        },
+        {
+          "de": "Falscher Tag: Fisch gab es erst am zweiten Tag.",
+          "ja": "さかなを食べたのは二日目です。",
+          "stellen": [[4, "二日目は"]]
+        },
+        {
+          "de": "Eine Karte wurde nicht gekauft – die Leute haben eine gezeichnet.",
+          "ja": "地図はかっていません。かいてもらいました。",
+          "stellen": [[6, "地図をかいてくれました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "町の人について、本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt laut Text über die Leute in der Stadt?",
+      "options": ["地図で道を教えてくれた", "地図を売ってくれた", "いつもいそがしそうだった", "あまり話さなかった"],
+      "answer": 0,
+      "explain": "Satz 7: Als sie den Weg nicht wussten, haben die Leute ihnen eine Karte gezeichnet.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "道が分からないとき、地図をかいてくれました – sie haben den Weg mit einer Zeichnung erklärt.",
+          "ja": "道が{分|わ}からないとき、地図をかいてくれました。",
+          "stellen": [[6, "道が分からないとき、地図をかいてくれました"]]
+        },
+        {
+          "de": "かいて bedeutet hier gezeichnet, nicht verkauft.",
+          "ja": "地図を売ったのではありません。",
+          "stellen": [[6, "地図をかいてくれました"]]
+        },
+        {
+          "de": "Beschäftigt wirkten sie laut Text nicht; sie waren freundlich und halfen.",
+          "ja": "町の人はしんせつでした。",
+          "stellen": [[6, "しんせつで"]]
+        },
+        {
+          "de": "Wie viel sie sprachen, steht nicht da; betont wird ihre Hilfsbereitschaft.",
+          "ja": "あまり話さなかったとは書いてありません。",
+          "stellen": [[6, "町の人はみんなしんせつで"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「旅行」の読み方はどれですか。",
+      "qDe": "Wie liest man 旅行?",
+      "options": ["りょこう", "りょうこう", "たびこう", "りょぎょう"],
+      "answer": 0,
+      "explain": "旅行 liest man りょこう (Reise).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "旅 = りょ, 行 = こう: りょこう (Reise).",
+          "ja": "「旅行」は「りょこう」と読みます。",
+          "stellen": [[0, "旅行"]]
+        },
+        {
+          "de": "Der erste Teil ist kurz: りょ, nicht りょう.",
+          "ja": "「りょ」はみじかいです。",
+          "stellen": [[0, "旅行"]]
+        },
+        {
+          "de": "たび liest man 旅, wenn es allein steht; im Wort 旅行 heißt es りょ.",
+          "ja": "「たび」は「旅」だけのときの読み方です。",
+          "stellen": [[0, "旅行"]]
+        },
+        {
+          "de": "行 wird hier こう gelesen, nicht ぎょう.",
+          "ja": "ここの「行」は「こう」です。",
+          "stellen": [[0, "旅行"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

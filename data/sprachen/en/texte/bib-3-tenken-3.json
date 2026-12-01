@@ -1,0 +1,129 @@
+{
+ "titel": "Notice: lift inspection",
+ "woerter": {
+  "Aufzug": "lift",
+  "Wartung, Prüfung": "inspection",
+  "Mitteilung": "notice",
+  "Wohnhaus (Eigentumswohnungen)": "apartment building",
+  "wohnend (höflich)": "living (polite)",
+  "Sie alle (höflich)": "everyone (polite)",
+  "nächste": "next",
+  "Zeitplan": "schedule",
+  "durchführen": "to carry out",
+  "Datum und Uhrzeit": "date and time",
+  "Dezember": "December",
+  "der zehnte": "the tenth",
+  "Vormittag": "a.m.",
+  "neun Uhr": "nine o'clock",
+  "Nachmittag": "p.m.",
+  "drei Uhr": "three o'clock",
+  "dieser": "this",
+  "Zeitraum, Zwischenraum": "period, between",
+  "Benutzung": "use",
+  "tun, machen": "to do",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "Treppe": "stairs",
+  "Benutzung (höflich)": "use (polite)",
+  "geben (höflich); ください = bitte": "to give (polite); ください = please",
+  "schwer": "heavy",
+  "Sache, Ding": "thing",
+  "tragen, transportieren": "to carry",
+  "Plan, Vorhaben": "plan",
+  "es gibt, sein": "there is, to be",
+  "Person (höflich)": "person (polite)",
+  "Vortag": "the day before",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "(vorher) tun": "to do in advance",
+  "empfehlen (höflich)": "to recommend (humble)",
+  "außerdem; wieder": "also; again",
+  "Bein, Fuß": "leg, foot",
+  "eingeschränkt": "impaired",
+  "Grund": "reason",
+  "benutzen": "to use",
+  "schwierig": "difficult",
+  "Büro der Hausverwaltung": "caretaker's office",
+  "Rücksprache (höflich)": "consultation (polite)",
+  "am selben Tag": "on the day",
+  "Hausverwalter": "caretaker",
+  "Hilfe (höflich)": "help (polite)",
+  "Arbeit": "work",
+  "früh, schnell": "early, soon",
+  "enden, fertig sein": "to finish",
+  "Fall": "case",
+  "sofort, gleich": "right away",
+  "benutzbar sein": "to be usable",
+  "werden": "to become",
+  "Verständnis (höflich)": "understanding (polite)",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main thing this notice wants to tell people?",
+   "erklaerung": "Sentences 2 and 4: during the inspection the lift cannot be used.",
+   "gruende": [
+    "The caretaker's office is not moving.",
+    "The lift is inspected, not the stairs.",
+    "It restates that the lift cannot be used during this time.",
+    "Throwing things away is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why are people advised to move heavy things beforehand?",
+   "erklaerung": "Sentences 4 and 6: on the day you would have to use the stairs.",
+   "gruende": [
+    "The lift does not run from 9 to 3.",
+    "The caretaker even helps on that day.",
+    "People are asked to use the stairs.",
+    "Entry is not restricted."
+   ]
+  },
+  {
+   "frage": "Who should talk to the caretaker's office?",
+   "erklaerung": "Sentence 7: anyone who finds the stairs difficult.",
+   "gruende": [
+    "People who are away are not addressed.",
+    "How to use the lift is not the issue.",
+    "It is the caretaker who helps, not the residents.",
+    "It restates people who find the stairs difficult."
+   ]
+  },
+  {
+   "frage": "Which statement agrees with the text?",
+   "erklaerung": "Sentence 9: if the work ends early, the lift runs again at once.",
+   "gruende": [
+    "Only 10 December is given.",
+    "It restates that the lift can be used as soon as work ends early.",
+    "There is no ban on going out.",
+    "It is only inspected, not replaced."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ご + verbal noun + ください: a polite request.",
+   "beispiel": "Please fill it in here."
+  },
+  "g2": {
+   "bedeutung": "Clause + 場合は: in case …, if …",
+   "beispiel": "In case of rain, it will be cancelled."
+  },
+  "g3": {
+   "bedeutung": "お／ご + verb stem + いたします: humble polite form.",
+   "beispiel": "I will call you later."
+  }
+ },
+ "saetze": {
+  "1": "The elevator will be inspected on the following schedule.",
+  "2": "It will take place on December 10th from 9 a.m. to 3 p.m.",
+  "3": "The elevator cannot be used during this period.",
+  "4": "We apologize for the inconvenience; please use the stairs.",
+  "5": "If you plan to move heavy items, we recommend doing so by the previous day.",
+  "6": "If you have difficulty using the stairs, for example due to limited mobility, please consult the manager's office.",
+  "7": "The manager will help you on the day.",
+  "8": "If the work finishes early, the elevator will be available right away."
+ }
+}

@@ -1,0 +1,298 @@
+{
+  "id": "bib-1-inu-1",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Spaziergang mit Shiro",
+  "title": [
+    {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+    {"t": "と"},
+    {"t": "さんぽ", "g": "Spaziergang", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "うち", "g": "Haus", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+        {"t": "と", "gr": "g1"},
+        {"t": "いう", "g": "heißen", "j": 5, "gr": "g1"},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "が"},
+        {"t": "います", "b": "いる", "g": "da sein (Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "なまえ", "g": "Name", "j": 5},
+        {"t": "は"},
+        {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "いろ", "g": "Farbe", "j": 5},
+        {"t": "は"},
+        {"t": "ちゃいろ", "g": "braun", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Er heißt Shiro („Weiß“), aber seine Farbe ist braun."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "frei, Pause", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+        {"t": "と"},
+        {"t": "さんぽ", "g": "Spaziergang", "j": 5},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の"},
+        {"t": "そば", "g": "Nähe, neben", "j": 5},
+        {"t": "の"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "こうえん", "g": "Park", "j": 5},
+        {"t": "まで"},
+        {"t": "、"},
+        {"t": "あるいて", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wir gehen zu Fuß bis zu dem großen Park am Fluss."
+    },
+    {
+      "tokens": [
+        {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+        {"t": "は"},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "あそび", "g": "Spiel", "j": 4},
+        {"t": "が"},
+        {"t": "大すき", "r": "だいすき", "ruby": [["大", "だい"], ["すき", ""]], "g": "sehr gern mögen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "ボール", "g": "Ball", "j": 3},
+        {"t": "を"},
+        {"t": "なげる", "g": "werfen", "j": 4, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "、"},
+        {"t": "はしって", "b": "はしる", "g": "rennen", "j": 5},
+        {"t": "もって", "b": "もつ", "g": "tragen", "j": 5},
+        {"t": "来ます", "r": "きます", "ruby": [["来", "き"], ["ます", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn ich einen Ball werfe, rennt er los und bringt ihn zurück."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かえる", "g": "nach Hause gehen", "j": 5},
+        {"t": "とき", "g": "wenn", "j": 5},
+        {"t": "、"},
+        {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
+        {"t": "は"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "ゆっくり", "g": "langsam"},
+        {"t": "あるきます", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auf dem Heimweg geht Shiro immer langsam."
+    },
+    {
+      "tokens": [
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "あそびたい", "b": "あそぶ", "g": "spielen", "j": 5},
+        {"t": "から", "gr": "g3"},
+        {"t": "だ", "gr": "g3"},
+        {"t": "と", "gr": "g3"},
+        {"t": "おもいます", "b": "おもう", "g": "denken, glauben", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich glaube, das liegt daran, dass er noch spielen will."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜という",
+      "j": 4,
+      "de": "A という B: ein B namens A.",
+      "ex": "「さくら」というみせに{行|い}きました。",
+      "exDe": "Ich war in einem Laden namens „Sakura“."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と",
+      "j": 4,
+      "de": "Verb + と: „immer wenn …, dann …“.",
+      "ex": "このボタンをおすと、ドアがあきます。",
+      "exDe": "Drückt man diesen Knopf, geht die Tür auf."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜からだとおもう",
+      "j": 4,
+      "de": "„Ich glaube, es liegt daran, dass …“.",
+      "ex": "{来|こ}ないのは、いそがしいからだとおもいます。",
+      "exDe": "Ich glaube, er kommt nicht, weil er beschäftigt ist."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "シロは、どんないろの{犬|いぬ}ですか。",
+      "qDe": "Welche Farbe hat Shiro?",
+      "options": ["しろ", "くろ", "ちゃいろ", "あか"],
+      "answer": 2,
+      "explain": "Satz 2: Der Name ist Shiro („weiß“), aber die Farbe ist braun.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Falle durch den Namen: シロ klingt wie „weiß“, aber die Farbe ist braun.",
+          "ja": "なまえはシロですが、しろくありません。",
+          "stellen": [[1, "なまえはシロですが"]]
+        },
+        {
+          "de": "Schwarz kommt nicht vor.",
+          "ja": "くろいとは書いてありません。",
+          "stellen": [[1, "いろはちゃいろです"]]
+        },
+        {
+          "de": "いろはちゃいろです – der Hund ist braun.",
+          "ja": "シロのいろはちゃいろです。",
+          "stellen": [[1, "いろはちゃいろです"]]
+        },
+        {
+          "de": "Rot wird nicht genannt.",
+          "ja": "あかいとは書いてありません。",
+          "stellen": [[1, "ちゃいろ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "こうえんはどこにありますか。",
+      "qDe": "Wo liegt der Park?",
+      "options": ["学校の中", "川の{近|ちか}く", "山の上", "えきの前"],
+      "answer": 1,
+      "explain": "Satz 4: 川のそばの大きいこうえん – am Fluss.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "学校は出てきません。",
+          "stellen": [[3, "川のそばの"]]
+        },
+        {
+          "de": "そば heißt dasselbe wie 近く: in der Nähe des Flusses.",
+          "ja": "「そば」と「{近|ちか}く」は{同|おな}じ{意味|いみ}です。",
+          "stellen": [[3, "川のそばの"]]
+        },
+        {
+          "de": "Von einem Berg ist nicht die Rede.",
+          "ja": "山は出てきません。",
+          "stellen": [[3, "川のそばの"]]
+        },
+        {
+          "de": "Ein Bahnhof kommt in dem Text nicht vor.",
+          "ja": "えきは出てきません。",
+          "stellen": [[3, "川のそばの"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "シロがかえりにゆっくりあるくのは、どうしてだと「わたし」はおもっていますか。",
+      "qDe": "Warum geht Shiro nach Meinung von „ich“ auf dem Heimweg so langsam?",
+      "options": ["つかれてねむいから", "おなかがすいたから", "ボールをなくしたから", "こうえんからかえりたくないから"],
+      "answer": 3,
+      "explain": "Satz 8: まだあそびたいから – Shiro möchte noch bleiben und spielen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Von Müdigkeit steht nichts da; der Hund möchte noch spielen.",
+          "ja": "ねむいのではありません。あそびたいのです。",
+          "stellen": [[7, "まだあそびたいから"]]
+        },
+        {
+          "de": "Hunger kommt nicht vor.",
+          "ja": "おなかのことは書いてありません。",
+          "stellen": [[7, "まだあそびたいから"]]
+        },
+        {
+          "de": "Der Ball geht nicht verloren – Shiro bringt ihn immer zurück.",
+          "ja": "シロはボールをもって来ます。",
+          "stellen": [[5, "はしってもって来ます"]]
+        },
+        {
+          "de": "まだあそびたい heißt: Shiro will noch nicht weg aus dem Park.",
+          "ja": "まだあそびたいので、かえりたくないです。",
+          "stellen": [[7, "まだあそびたいから"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「川」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 川?",
+      "options": ["かわ", "やま", "もり", "いけ"],
+      "answer": 0,
+      "explain": "川 liest man かわ (Fluss).",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "川 liest man かわ: Fluss.",
+          "ja": "「川」は「かわ」と読みます。",
+          "stellen": [[3, "川"]]
+        },
+        {
+          "de": "やま ist der Berg (山).",
+          "ja": "「やま」は「山」です。",
+          "stellen": [[3, "川"]]
+        },
+        {
+          "de": "もり ist der Wald (森).",
+          "ja": "「もり」は木がたくさんあるところです。",
+          "stellen": [[3, "川"]]
+        },
+        {
+          "de": "いけ ist ein Teich (池).",
+          "ja": "「いけ」は小さいみずうみのようなところです。",
+          "stellen": [[3, "川"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

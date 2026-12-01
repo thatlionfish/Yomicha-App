@@ -1,0 +1,314 @@
+{
+ "teile": {
+  "allgemein": "Petunjuk soal",
+  "wortschatz": "Kanji dan kosakata (文字・語彙)",
+  "grammatik": "Tata bahasa (文法)",
+  "lesen": "Membaca (読解)",
+  "hoeren": "Menyimak (聴解)"
+ },
+ "formeln": {
+  "anweisung-lesen": {
+   "bedeutung": "Bacalah teks berikut dan jawablah pertanyaan sesudahnya.",
+   "tipp": "-なさい adalah bentuk perintah dalam petunjuk soal: “… lah!”",
+   "woerter": {
+    "次": "berikut",
+    "文章": "teks, bacaan",
+    "質問": "pertanyaan",
+    "答えなさい": "jawablah! (perintah)"
+   }
+  },
+  "anweisung-waehlen": {
+   "bedeutung": "Pilih jawaban yang paling tepat dari 1, 2, 3, dan 4.",
+   "tipp": "最もよいもの bukan berarti “satu-satunya yang benar”, melainkan “yang paling baik” – kadang dua pilihan setengah cocok, satu cocok sepenuhnya.",
+   "woerter": {
+    "最も": "paling",
+    "一つ": "satu",
+    "選びなさい": "pilihlah! (perintah)"
+   }
+  },
+  "kanji-lesung": {
+   "bedeutung": "Pilih cara baca yang paling tepat untuk kata yang digarisbawahi.",
+   "tipp": "Awas jebakan: bunyi bersuara atau tidak (か/が), vokal panjang (こう/こ), っ kecil.",
+   "woerter": {
+    "言葉": "kata",
+    "読み方": "cara baca",
+    "として": "sebagai"
+   }
+  },
+  "kanji-schreibung": {
+   "bedeutung": "Pilih penulisan kanji yang paling tepat untuk kata yang digarisbawahi.",
+   "tipp": "Pilihan yang salah sering memakai kanji yang bunyinya sama atau bentuknya mirip.",
+   "woerter": {
+    "漢字": "kanji",
+    "書くとき": "saat menulis"
+   }
+  },
+  "luecke": {
+   "bedeutung": "Pilih yang paling cocok untuk diisikan ke dalam kurung.",
+   "tipp": "Baca dulu seluruh kalimat, baru isi – sering kali kata tepat sebelum atau sesudah titik kosong yang menentukan.",
+   "woerter": {
+    "入れる": "memasukkan",
+    "のに": "untuk (di sini: untuk diisikan)"
+   }
+  },
+  "bedeutung-nah": {
+   "bedeutung": "Pilih kata yang artinya paling dekat dengan kata yang digarisbawahi.",
+   "tipp": "Yang dicari adalah sinonim (言い換え): tukar kata yang digarisbawahi dengan tiap pilihan.",
+   "woerter": {
+    "意味": "arti",
+    "近い": "dekat, mirip"
+   }
+  },
+  "gebrauch": {
+   "bedeutung": "Pilih kalimat yang memakai kata itu dengan paling tepat.",
+   "tipp": "Keempat kalimat memuat kata itu – hanya satu yang memakainya secara wajar.",
+   "woerter": {
+    "使い方": "cara pemakaian"
+   }
+  },
+  "stern": {
+   "bedeutung": "Pilih bagian yang menempati posisi ★ dalam kalimat.",
+   "tipp": "Susun dulu keempat bagian dengan urutan yang benar, lalu lihat bagian mana yang jatuh di ★.",
+   "woerter": {
+    "文": "kalimat",
+    "入る": "masuk, pas"
+   }
+  },
+  "textgrammatik": {
+   "bedeutung": "Bacalah teks, lalu dengan memperhatikan keseluruhan isinya pilih yang cocok untuk bagian kosong.",
+   "tipp": "Di sini konteks yang penting: kata penghubung (しかし, つまり …) dan apa yang ditunjuk これ/その.",
+   "woerter": {
+    "全体": "keseluruhan",
+    "内容": "isi",
+    "考えて": "mempertimbangkan"
+   }
+  },
+  "inhalt-passt": {
+   "bedeutung": "Mana yang sesuai dengan isi teks?",
+   "tipp": "Jawaban yang benar menyatakan hal yang sama dengan kata lain (言い換え). Jawaban yang menyalin persis sering jebakan.",
+   "woerter": {
+    "本文": "teks (soal)",
+    "内容": "isi",
+    "合っている": "sesuai, cocok",
+    "どれか": "yang mana? (bentuk tanya)"
+   }
+  },
+  "inhalt-passt-nicht": {
+   "bedeutung": "Mana yang TIDAK sesuai dengan isi teks?",
+   "tipp": "Perhatikan bentuk negatif: ないもの = yang TIDAK cocok. Tiga jawaban ada di teks, satu tidak.",
+   "woerter": {
+    "合っていない": "tidak sesuai",
+    "もの": "yang …"
+   }
+  },
+  "nicht-geschrieben": {
+   "bedeutung": "Apa yang TIDAK tertulis di teks?",
+   "tipp": "Perhatikan bentuk negatif: 書かれていない = tidak tertulis.",
+   "woerter": {
+    "書かれていない": "tidak tertulis (pasif, negatif)"
+   }
+  },
+  "autor-meinung": {
+   "bedeutung": "Mana yang sesuai dengan pendapat penulis?",
+   "tipp": "筆者 adalah penulis teks. Pendapatnya biasanya ada di bagian akhir.",
+   "woerter": {
+    "筆者": "penulis (teks)",
+    "考え": "pendapat, pikiran",
+    "合う": "cocok, sesuai"
+   }
+  },
+  "autor-hauptsache": {
+   "bedeutung": "Apa yang paling ingin disampaikan penulis?",
+   "tipp": "Yang dicari adalah gagasan utama – bukan rincian yang sekadar muncul di teks.",
+   "woerter": {
+    "筆者": "penulis",
+    "最も": "paling",
+    "言いたいこと": "hal yang ingin disampaikan"
+   }
+  },
+  "autor-wie-denkt": {
+   "bedeutung": "Bagaimana pandangan penulis tentang hal itu?",
+   "tipp": "どのように = bagaimana. Perhatikan kata seperti と思う, べきだ, のではないか.",
+   "woerter": {
+    "について": "tentang, mengenai",
+    "どのように": "bagaimana"
+   }
+  },
+  "laut-autor": {
+   "bedeutung": "Menurut penulis, apa yang penting?",
+   "tipp": "によると = menurut. Yang dihitung bukan pendapatmu, melainkan yang ada di teks.",
+   "woerter": {
+    "によると": "menurut",
+    "大切": "penting"
+   }
+  },
+  "autor-sagt": {
+   "bedeutung": "Apa yang dikemukakan penulis dalam teks ini?",
+   "tipp": "述べる = mengemukakan (ragam tulis). Sering muncul pada soal teks panjang.",
+   "woerter": {
+    "述べている": "mengemukakan"
+   }
+  },
+  "toaruga-bedeutung": {
+   "bedeutung": "Di teks tertulis “…” – apa maksudnya?",
+   "tipp": "とあるが = “di situ tertulis …, nah”. Jawabannya hampir selalu tepat sebelum atau sesudah bagian yang digarisbawahi.",
+   "woerter": {
+    "とあるが": "di teks tertulis “…” (nah)",
+    "どういうことか": "apa maksudnya?"
+   }
+  },
+  "toaruga-warum": {
+   "bedeutung": "Di teks tertulis “…” – mengapa begitu?",
+   "tipp": "Cari alasannya: から, ので, ため, のだ di sekitar bagian itu.",
+   "woerter": {
+    "とあるが": "di teks tertulis “…” (nah)",
+    "なぜ": "mengapa"
+   }
+  },
+  "verweis": {
+   "bedeutung": "“…” merujuk pada apa?",
+   "tipp": "Pada これ, それ, この〜, yang dimaksud biasanya ada di kalimat sebelumnya.",
+   "woerter": {
+    "指している": "merujuk, menunjuk pada"
+   }
+  },
+  "grund": {
+   "bedeutung": "Apa alasan yang paling tepat untuk “…”?",
+   "tipp": "Dalam soal ujian 適当 berarti “tepat, sesuai” – bukan “asal-asalan” seperti dalam percakapan.",
+   "woerter": {
+    "理由": "alasan",
+    "適当": "tepat, sesuai"
+   }
+  },
+  "warum-leicht": {
+   "bedeutung": "Mengapa begitu?",
+   "tipp": "Bentuk pertanyaan “mengapa” yang sopan dan sederhana (tingkat 1–2). どうして = mengapa.",
+   "woerter": {
+    "どうして": "mengapa"
+   }
+  },
+  "was-fuer": {
+   "bedeutung": "Apa yang dimaksud dengan “pakaian bekas” – barang seperti apa itu?",
+   "tipp": "〜とは menanyakan penjelasan atau definisi: “Apa itu …?”",
+   "woerter": {
+    "とは": "apa itu … (definisi)",
+    "どんな": "yang seperti apa"
+   }
+  },
+  "richtig": {
+   "bedeutung": "Mana yang benar tentang hal itu?",
+   "tipp": "正しい = benar. Pada soal jebakan: 正しくないもの = yang salah.",
+   "woerter": {
+    "正しい": "benar"
+   }
+  },
+  "a-und-b": {
+   "bedeutung": "Apa pendapat penulis teks A dan teks B tentang hal itu?",
+   "tipp": "Dua teks dengan topik sama (統合理解): cari di mana keduanya sepakat dan di mana tidak.",
+   "woerter": {
+    "AとB": "teks A dan teks B",
+    "述べている": "mengemukakan"
+   }
+  },
+  "beide-texte": {
+   "bedeutung": "Hal mana yang disinggung di kedua teks (A dan B)?",
+   "tipp": "どちらにも = di keduanya. Jawaban yang hanya ada di satu teks salah.",
+   "woerter": {
+    "どちら": "yang mana (dari dua)",
+    "触れられている": "disinggung",
+    "点": "hal, poin"
+   }
+  },
+  "aushang": {
+   "bedeutung": "Halaman kanan adalah pengumuman tentang kolam renang kota.",
+   "tipp": "Mencari informasi (情報検索): baca pertanyaannya dulu, lalu cari hanya syarat yang relevan di pengumuman.",
+   "woerter": {
+    "右": "kanan",
+    "案内": "informasi, pengumuman, panduan"
+   }
+  },
+  "anmelden": {
+   "bedeutung": "Tanaka bisa mendaftar untuk apa?",
+   "tipp": "Periksa syaratnya satu per satu: usia, hari, jam, harga – satu jawaban memenuhi semuanya.",
+   "woerter": {
+    "申し込める": "bisa mendaftar"
+   }
+  },
+  "muss-tun": {
+   "bedeutung": "Apa yang harus dilakukan Tanaka?",
+   "tipp": "しなければならない = harus melakukan. Di pengumuman perhatikan 必ず (wajib) dan 〜こと (kewajiban).",
+   "woerter": {
+    "しなければならない": "harus melakukan"
+   }
+  },
+  "im-fall": {
+   "bedeutung": "Apa yang harus dilakukan kalau hujan?",
+   "tipp": "場合 = hal, keadaan. Di pengumuman pengecualian sering ditulis kecil di bagian akhir.",
+   "woerter": {
+    "場合": "dalam hal, jika",
+    "どうすればよいか": "sebaiknya bagaimana?"
+   }
+  },
+  "hoeren-als-naechstes": {
+   "bedeutung": "Apa yang akan dilakukan laki-laki itu selanjutnya?",
+   "tipp": "Pemahaman tugas (課題理解): rencana sering berubah dalam percakapan – yang dihitung keputusan terakhir.",
+   "woerter": {
+    "男の人": "laki-laki itu",
+    "このあと": "setelah ini, selanjutnya"
+   }
+  },
+  "hoeren-zuerst": {
+   "bedeutung": "Apa yang pertama harus dilakukan perempuan itu?",
+   "tipp": "まず = pertama-tama. Ingat urutan yang disebut dalam percakapan.",
+   "woerter": {
+    "女の人": "perempuan itu",
+    "まず": "pertama-tama"
+   }
+  },
+  "hoeren-grund": {
+   "bedeutung": "Mengapa perempuan itu bilang ia pindah rumah?",
+   "tipp": "Pemahaman poin (ポイント理解): pertanyaannya sudah menyebut apa yang harus disimak – di sini alasannya.",
+   "woerter": {
+    "と言っていますか": "apakah ia bilang (bahwa …)?"
+   }
+  },
+  "hoeren-worueber": {
+   "bedeutung": "Kedua orang itu sedang membicarakan apa?",
+   "tipp": "Pemahaman garis besar (概要理解): jangan terpaku pada rincian – secara keseluruhan tentang apa?",
+   "woerter": {
+    "二人": "dua orang itu",
+    "何について": "tentang apa"
+   }
+  },
+  "hoeren-meinung": {
+   "bedeutung": "Apa pendapat laki-laki itu tentang sistem yang baru?",
+   "tipp": "どう思っていますか = bagaimana pendapatnya. Perhatikan ungkapan seperti けど, ただ, とはいえ.",
+   "woerter": {
+    "どう思っていますか": "bagaimana pendapatnya?"
+   }
+  },
+  "hoeren-nichts-gedruckt": {
+   "bedeutung": "Tidak ada apa pun yang tercetak di lembar soal.",
+   "tipp": "Pada bagian menyimak ini tidak ada gambar maupun pilihan jawaban di lembar – mencatat akan membantu.",
+   "woerter": {
+    "問題用紙": "lembar soal",
+    "印刷": "cetakan"
+   }
+  },
+  "hoeren-reaktion": {
+   "bedeutung": "Dengarkan dulu kalimatnya. Lalu dengarkan jawabannya dan pilih yang paling tepat.",
+   "tipp": "Respons cepat (即時応答): kalimat sehari-hari yang pendek – perhatikan tingkat kesopanan dan siapa mau melakukan apa.",
+   "woerter": {
+    "それに対する": "terhadap itu",
+    "返事": "jawaban, balasan"
+   }
+  },
+  "hoeren-beide-waehlen": {
+   "bedeutung": "Mana yang dipilih keduanya?",
+   "tipp": "Pemahaman menyeluruh (統合理解): beberapa kemungkinan disebut – simak sampai akhir untuk tahu mana yang dipilih.",
+   "woerter": {
+    "選びました": "sudah memilih"
+   }
+  }
+ }
+}

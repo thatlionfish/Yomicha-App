@@ -1,0 +1,136 @@
+{
+ "titel": "E-mail: changing a booking",
+ "woerter": {
+  "Anmeldung": "reservation",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "(Objekt)": "(object)",
+  "ändern": "to change",
+  "es ist nämlich so, dass …": "it is that …",
+  "(Subjekt)": "(subject)",
+  "Himawari (Name)": "Himawari (name)",
+  "Essen, Gericht": "cooking, dish",
+  "Klassenzimmer": "classroom",
+  "Empfang, Theke": "front desk",
+  "Sie alle": "everyone",
+  "Dezember": "December",
+  "der 5.": "the 5th",
+  "Haushalt": "household",
+  "Brot": "bread",
+  "bilden, gründen": "to form",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "tun, machen": "to do",
+  "sein (bescheiden)": "to be (humble)",
+  "Nadia (Name)": "Nadia (name)",
+  "und": "and",
+  "heißen (bescheiden)": "to be called (humble)",
+  "plötzlich": "sudden",
+  "Arbeit": "work",
+  "hineingehen, eintreten": "to enter",
+  "jener, dieser": "that",
+  "(Thema)": "(topic)",
+  "Teilnahme": "participation",
+  "können": "was able to",
+  "werden": "to become",
+  "(ganz, leider) tun": "to end up doing",
+  "wenn möglich": "if possible",
+  "gleich": "same",
+  "Inhalt": "content",
+  "anderer": "another",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "ist": "is",
+  "Samstag": "Saturday",
+  "Sonntag": "Sunday",
+  "Nachmittag": "p.m.",
+  "wann; いつでも = jederzeit": "when; いつでも = any time",
+  "auch, selbst": "even",
+  "Umstände, Zeitplan": "circumstances",
+  "(都合がつく = es passt)": "(都合がつく = to be available)",
+  "falls": "if",
+  "frei werden": "to become free",
+  "nicht; es gibt nicht": "not; there is not",
+  "Fall": "case",
+  "diesmal": "this time",
+  "Stornierung": "cancellation",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)",
+  "bei Gelegenheit": "on the occasion",
+  "(先に = vorab)": "(先に = in advance)",
+  "bezahlen": "to pay",
+  "Teilnahmegebühr": "participation fee",
+  "wie": "how",
+  "auch": "also",
+  "zeigen, lehren": "to teach, show",
+  "hilfreich sein": "to be a help",
+  "Unannehmlichkeit (höflich)": "trouble (polite)",
+  "bereiten (höflich)": "to cause (humble)",
+  "Entschuldigung": "apology",
+  "Antwort (höflich)": "reply (polite)",
+  "Warten (höflich)": "waiting (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did Nadia write?",
+   "erklaerung": "Sentence 3: sudden work means she cannot attend.",
+   "gruende": [
+    "It restates the sudden work.",
+    "It is not asking about content.",
+    "The fee is already paid.",
+    "No friend is mentioned."
+   ]
+  },
+  {
+   "frage": "What does Nadia want most?",
+   "erklaerung": "Sentence 4: to move to another date with the same class.",
+   "gruende": [
+    "Cancelling is only the fallback.",
+    "She wants the same class.",
+    "She names weekend afternoons.",
+    "It restates changing the date."
+   ]
+  },
+  {
+   "frage": "What should happen if no date works?",
+   "erklaerung": "Sentences 6 and 7: cancel and say what happens to the fee.",
+   "gruende": [
+    "Next year is not mentioned.",
+    "No book is requested.",
+    "It joins cancelling and the fee question.",
+    "A phone call is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the e-mail?",
+   "erklaerung": "Sentence 7: the fee has already been paid.",
+   "gruende": [
+    "She cannot come that day.",
+    "It restates that the fee was paid in advance.",
+    "She says afternoons.",
+    "She is waiting for a reply."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ていただけないでしょうか: could you please.",
+   "beispiel": "Could you please explain it again?"
+  },
+  "g2": {
+   "bedeutung": "と申します: my name is (humble).",
+   "beispiel": "My name is Tanaka."
+  },
+  "g3": {
+   "bedeutung": "際: when, on that occasion.",
+   "beispiel": "Please take care when leaving."
+  }
+ },
+ "saetze": {
+  "1": "My name is Nadia, and I have a booking for \"Home Bread Making\" on December 5th.",
+  "2": "Urgent work has come up, and I'm no longer able to attend that day.",
+  "3": "If possible, could you move me to another date with the same content?",
+  "4": "Any Saturday or Sunday afternoon would suit me.",
+  "5": "If there are no open dates, please cancel my booking this time.",
+  "6": "In that case, it would help to know what happens to the fee I've already paid.",
+  "8": "I look forward to your reply."
+ }
+}

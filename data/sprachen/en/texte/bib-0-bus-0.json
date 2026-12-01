@@ -1,0 +1,55 @@
+{
+ "titel": "A bus trip",
+ "woerter": {
+  "Bus": "bus",
+  "(Zugehörigkeit)": "(of)",
+  "Reise": "trip",
+  "heute": "today",
+  "(Thema)": "(topic)",
+  "in, auf": "onto",
+  "einsteigen": "to ride",
+  "Fenster": "window",
+  "aus, durch": "from",
+  "Meer": "sea",
+  "(Subjekt)": "(subject)",
+  "zu sehen sein": "can be seen",
+  "neben": "next to",
+  "ältere Dame": "old lady",
+  "Bonbon": "sweet",
+  "(Objekt)": "(object)",
+  "(mir) geben": "to give (me)",
+  "ich": "I",
+  "danke": "thank you",
+  "(Zitat)": "(quote)",
+  "sagen": "to say",
+  "schön": "fun",
+  "ist": "is"
+ },
+ "fragen": [
+  {
+   "frage": "What can be seen through the window?",
+   "erklaerung": "Sentence 2: the sea.",
+   "gruende": [
+    "Mountains are not mentioned.",
+    "No town is mentioned.",
+    "Sentence 2: the sea.",
+    "No park is mentioned."
+   ]
+  },
+  {
+   "frage": "What did the old lady give?",
+   "erklaerung": "Sentence 3: a sweet.",
+   "gruende": [
+    "Sentence 3: a sweet.",
+    "Tea is not mentioned.",
+    "Flowers are not mentioned.",
+    "No ticket is mentioned."
+   ]
+  }
+ ],
+ "grammatik": {},
+ "saetze": {
+  "1": "You can see the sea from the window.",
+  "2": "The old lady next to me gave me a candy."
+ }
+}

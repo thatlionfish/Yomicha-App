@@ -1,0 +1,356 @@
+{
+  "id": "bib-4-kengaku-4",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 4,
+  "titleDe": "Anfrage für eine Werksbesichtigung",
+  "title": [
+    {"t": "工場見学", "r": "こうじょうけんがく", "g": "Werksbesichtigung"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お申し込み", "r": "おもうしこみ", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anfrage, Anmeldung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "青木", "r": "あおき", "g": "Aoki (Name)"},
+        {"t": "食品", "r": "しょくひん", "g": "Lebensmittel", "j": 3},
+        {"t": "　"},
+        {"t": "見学", "r": "けんがく", "g": "Besichtigung", "j": 2},
+        {"t": "係", "r": "かかり", "g": "zuständige Stelle", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)", "j": 4}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich schreibe Ihnen zum ersten Mal."
+    },
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "教師", "r": "きょうし", "g": "Lehrkraft"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "山本", "r": "やまもと", "g": "Yamamoto (Name)"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "申します", "r": "もうします", "ruby": [["申", "もう"], ["します", ""]], "b": "申す", "g": "heißen (bescheiden)", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "私ども", "r": "わたくしども", "ruby": [["私", "わたくし"], ["ども", ""]], "g": "wir (bescheiden)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "訪ねる", "r": "たずねる", "ruby": [["訪", "たず"], ["ねる", ""]], "g": "besuchen", "j": 4},
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行って", "r": "おこなって", "ruby": [["行", "おこな"], ["って", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In unserer Klasse gibt es jeden Herbst eine Unterrichtseinheit, in der die Studierenden Betriebe in der Stadt besuchen."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "御社", "r": "おんしゃ", "g": "Ihre Firma"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "工場", "r": "こうじょう", "g": "Fabrik", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見学", "r": "けんがく", "g": "Besichtigung", "j": 2},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただきたい", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "denken", "j": 4},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Dieses Jahr würden wir gern Ihre Misofabrik besichtigen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "うかがいたい", "b": "うかがう", "g": "kommen (bescheiden)", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober", "j": 5},
+        {"t": "十五日", "r": "じゅうごにち", "g": "der Fünfzehnte"},
+        {"t": "か", "g": "oder"},
+        {"t": "二十二日", "r": "にじゅうににち", "g": "der Zweiundzwanzigste"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als Termin wünschen wir uns den Vormittag des 15. oder 22. Oktober."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "二十名", "r": "にじゅうめい", "g": "zwanzig Personen"},
+        {"t": "と", "g": "und"},
+        {"t": "教師", "r": "きょうし", "g": "Lehrkraft"},
+        {"t": "二名", "r": "にめい", "g": "zwei Personen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Teilnehmen werden zwanzig Studierende und zwei Lehrkräfte."
+    },
+    {
+      "tokens": [
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "皆", "r": "みな", "g": "alle", "j": 4},
+        {"t": "、"},
+        {"t": "かんたんな", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "たら", "b": "た"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Alle Studierenden verstehen einfaches Japanisch."
+    },
+    {
+      "tokens": [
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とって", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "か", "g": "(かどうか = ob)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "(かどうか = ob)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5, "gr": "g2"},
+        {"t": "いただければ", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g2"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wir wären auch dankbar zu erfahren, ob wir fotografieren dürfen."
+    },
+    {
+      "tokens": [
+        {"t": "お忙しい", "r": "おいそがしい", "ruby": [["お", ""], ["忙", "いそが"], ["しい", ""]], "g": "beschäftigt (höflich)", "j": 5},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "恐れ入ります", "r": "おそれいります", "ruby": [["恐", "おそ"], ["れ", ""], ["入", "い"], ["ります", ""]], "b": "恐れ入る", "g": "恐れ入ります = entschuldigen Sie", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "今月末", "r": "こんげつまつ", "g": "Ende dieses Monats"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "でしょう", "b": "です", "g": "ist"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Entschuldigen Sie die Mühe in Ihrer geschäftigen Zeit; dürften wir bis Ende dieses Monats um Antwort bitten?"
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と申します",
+      "j": 3,
+      "de": "bescheiden: „ich heiße …“.",
+      "ex": "{山田|やまだ}と{申|もう}します。",
+      "exDe": "Mein Name ist Yamada."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただければ幸いです",
+      "j": 2,
+      "de": "höflich: „ich wäre dankbar, wenn …“.",
+      "ex": "ご{返事|へんじ}をいただければ{幸|さいわ}いです。",
+      "exDe": "Über eine Antwort würde ich mich freuen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールを送った一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der Hauptzweck?",
+      "options": ["学校で使うみそを、まとめて注文すること。", "学生を連れて工場を見せてもらえるように頼むこと。", "工場で働きたい学生を、{紹介|しょうかい}すること。", "以前の見学のお礼を伝えること。"],
+      "answer": 1,
+      "explain": "Satz 5: Bitte, die Miso-Fabrik besichtigen zu dürfen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Bestellt wird nichts.",
+          "ja": "注文の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Besichtigen dürfen“ ist umschrieben.",
+          "ja": "工場の見学をお願いするメールです。",
+          "stellen": [[4, "見学させていただきたい"]]
+        },
+        {
+          "de": "Um Arbeitsstellen geht es nicht.",
+          "ja": "仕事の{紹介|しょうかい}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es ist der erste Kontakt.",
+          "ja": "初めての{連絡|れんらく}です。",
+          "stellen": [[1, "初めてメールをお送りいたします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{授業|じゅぎょう}は、どのようなものか。",
+      "qDe": "Was ist das für ein Unterricht?",
+      "options": ["毎月一回、学生が料理を作って食べる。", "会社の人が学校に来て、日本語を教える。", "秋になると毎年、地元の{企業|きぎょう}を学生が訪問する。", "夏休みに、教師だけが工場で{研修|けんしゅう}を受ける。"],
+      "answer": 2,
+      "explain": "Satz 4: jeden Herbst Besuch bei Firmen der Umgebung.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Kochen kommt nicht vor.",
+          "ja": "料理の{授業|じゅぎょう}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Richtung ist vertauscht.",
+          "ja": "学生が会社へ行きます。",
+          "stellen": [[3, "学生が町の会社を訪ねる"]]
+        },
+        {
+          "de": "„Jeden Herbst, Firmen der Region“ ist umschrieben.",
+          "ja": "毎年秋に、町の会社を訪ねます。",
+          "stellen": [[3, "毎年秋に"], [3, "町の会社を訪ねる"]]
+        },
+        {
+          "de": "Auch die Studierenden gehen mit.",
+          "ja": "学生も参加します。",
+          "stellen": [[6, "学生二十名"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "見学について、メールの内容と合っているものはどれか。",
+      "qDe": "Was stimmt zum Besuch?",
+      "options": ["参加者は全部で二十名の予定である。", "写真は{撮|と}らないことを約束している。", "学生は日本語がまったく{分|わ}からない。", "午前の見学を望んでおり、{候補|こうほ}の日は二つある。"],
+      "answer": 3,
+      "explain": "Satz 6: zwei mögliche Vormittage.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Mit den Lehrkräften sind es 22.",
+          "ja": "教師を入れて二十二名です。",
+          "stellen": [[6, "学生二十名と教師二名"]]
+        },
+        {
+          "de": "Ob man fotografieren darf, wird erst gefragt.",
+          "ja": "写真は{撮|と}れるかどうか、聞いています。",
+          "stellen": [[8, "とってもよいかどうか"]]
+        },
+        {
+          "de": "Einfaches Japanisch verstehen sie.",
+          "ja": "かんたんな日本語は{分|わ}かります。",
+          "stellen": [[7, "理解できます"]]
+        },
+        {
+          "de": "Zwei Daten, jeweils vormittags.",
+          "ja": "二つの日の午前を{希望|きぼう}しています。",
+          "stellen": [[5, "十月十五日か二十二日の午前中"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "受け取った人は、今月末までに何をすることを期待されているか。",
+      "qDe": "Was wird bis Monatsende erwartet?",
+      "options": ["見学ができるかなどを、返信で知らせる。", "見学の料金を学校にはらう。", "工場の写真を学校へ送る。", "学生二十名の名前を確かめる。"],
+      "answer": 0,
+      "explain": "Satz 10: Bitte um Antwort bis Monatsende.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Gebeten wird um eine Antwort.",
+          "ja": "今月末までに返事がほしいのです。",
+          "stellen": [[9, "今月末までにお返事"]]
+        },
+        {
+          "de": "Geld kommt nicht vor.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fotos sollen nicht geschickt werden.",
+          "ja": "写真を送るお願いではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Namen werden nicht erwähnt.",
+          "ja": "名前の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

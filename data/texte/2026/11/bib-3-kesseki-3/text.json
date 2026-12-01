@@ -1,0 +1,319 @@
+{
+  "id": "bib-3-kesseki-3",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "Absage für den Kochkurs",
+  "title": [
+    {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+    {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "休ませて", "r": "やすませて", "ruby": [["休", "やす"], ["ませて", ""]], "b": "休む", "g": "fehlen; sich ausruhen", "j": 5},
+    {"t": "ください", "b": "くださる", "g": "bitte", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "田中", "r": "たなか", "g": "Tanaka (Name)"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "Fürsorge"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "リン", "g": "Lin (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今週", "r": "こんしゅう", "g": "diese Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "しまい", "b": "しまう", "g": "(〜てしまう) leider tun", "j": 4},
+        {"t": "、"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "できなく", "b": "できる", "g": "können", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zum Kurs diesen Samstag: Mir ist Arbeit in der Firma dazwischengekommen, sodass ich nicht teilnehmen kann."
+    },
+    {
+      "tokens": [
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "申しわけ", "r": "もうしわけ", "ruby": [["申", "もう"], ["しわけ", ""]], "g": "Entschuldigung; 申しわけありません = es tut mir leid", "j": 3},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "回", "r": "かい", "g": "Kurstermin", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "残念", "r": "ざんねん", "g": "schade", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もし", "g": "falls", "j": 4},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありましたら", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "いただけない", "b": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g1"},
+        {"t": "でしょう", "b": "です", "g": "ist", "gr": "g1"},
+        {"t": "か", "g": "(Frage)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Falls es an einem anderen Tag einen Kurs mit demselben Inhalt gibt, dürfte ich dann daran teilnehmen?"
+    },
+    {
+      "tokens": [
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "金曜日", "r": "きんようび", "say": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist", "gr": "g2"},
+        {"t": "たら", "b": "た", "gr": "g2"},
+        {"t": "、"},
+        {"t": "うかがう", "g": "kommen (bescheiden)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Mittwoch- und Freitagabend könnte ich kommen."
+    },
+    {
+      "tokens": [
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おはらい", "g": "bezahlen"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Das Geld für die Zutaten bezahle ich bei meiner nächsten Teilnahme."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜させていただけないでしょうか",
+      "j": 3,
+      "de": "sehr höfliche Bitte um Erlaubnis.",
+      "ex": "{早|はや}く{帰|かえ}らせていただけないでしょうか。",
+      "exDe": "Dürfte ich früher gehen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜でしたら",
+      "j": 4,
+      "de": "„wenn es … ist“ (höflich).",
+      "ex": "{午後|ごご}でしたら、{時間|じかん}があります。",
+      "exDe": "Nachmittags hätte ich Zeit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで一番伝えたいことは何か。",
+      "qDe": "Was ist das Hauptanliegen?",
+      "options": ["土曜日の教室の時間を、夜に変えてほしい。", "仕事がいそがしいので、料理教室をやめたい。", "ケーキの作り方を、メールで教えてほしい。", "今週は休むので、別の日に参加できるか知りたい。"],
+      "answer": 3,
+      "explain": "Sätze 3 und 6: Absage und Bitte um einen anderen Termin.",
+      "evidence": [2, 5],
+      "why": [
+        {
+          "de": "Der Samstagskurs soll nicht verlegt werden.",
+          "ja": "時間を変えるお願いではありません。",
+          "stellen": [[5, "ほかの日に"]]
+        },
+        {
+          "de": "Die Person will weiter teilnehmen.",
+          "ja": "やめるとは言っていません。",
+          "stellen": [[7, "次に参加するとき"]]
+        },
+        {
+          "de": "Um eine Anleitung wird nicht gebeten.",
+          "ja": "作り方は聞いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Absage und Frage sind zusammengefasst.",
+          "ja": "土曜日は休み、ほかの日に参加したいです。",
+          "stellen": [[2, "参加できなくなりました"], [5, "参加させていただけないでしょうか"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リンさんが教室を休む理由は何か。",
+      "qDe": "Warum fehlt Lin?",
+      "options": ["仕事の予定ができたから。", "体の調子が悪いから。", "家族と旅行に行くから。", "{材料|ざいりょう}のお金が用意できないから。"],
+      "answer": 0,
+      "explain": "Satz 3: Arbeit ist dazwischengekommen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "„Arbeit kam dazwischen“ ist umschrieben.",
+          "ja": "会社の仕事が入りました。",
+          "stellen": [[2, "会社の仕事が入ってしまい"]]
+        },
+        {
+          "de": "Von Krankheit steht nichts da.",
+          "ja": "病気の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Reise kommt nicht vor.",
+          "ja": "旅行の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Geld wird beim nächsten Mal bezahlt, es ist kein Grund.",
+          "ja": "お金は理由ではありません。",
+          "stellen": [[7, "次に参加するとき"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リンさんが教室に行けるのは、いつか。",
+      "qDe": "Wann kann Lin kommen?",
+      "options": ["日曜日の午後。", "水曜日か金曜日の夜。", "土曜日の朝。", "毎日の昼休み。"],
+      "answer": 1,
+      "explain": "Satz 7 nennt Mittwoch- und Freitagabend.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Sonntag kommt nicht vor.",
+          "ja": "日曜日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Genau diese Zeiten werden genannt.",
+          "ja": "水曜と金曜の夜なら行けます。",
+          "stellen": [[6, "水曜日と金曜日の夜"]]
+        },
+        {
+          "de": "Samstag geht diese Woche gerade nicht.",
+          "ja": "今週の土曜日は行けません。",
+          "stellen": [[2, "参加できなくなりました"]]
+        },
+        {
+          "de": "Mittags wird nicht angeboten.",
+          "ja": "昼の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{材料|ざいりょう}のお金について、リンさんは何と言っているか。",
+      "qDe": "Was sagt Lin zum Geld für Zutaten?",
+      "options": ["メールを送る前に、もうはらった。", "休んだ回の{分|ぶん}は、はらいたくない。", "次に教室へ行ったときにはらう。", "今週のうちに、先生に送る。"],
+      "answer": 2,
+      "explain": "Satz 8: Bezahlung beim nächsten Besuch.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Noch ist nicht bezahlt.",
+          "ja": "まだはらっていません。",
+          "stellen": [[7, "次に"]]
+        },
+        {
+          "de": "Lin will bezahlen.",
+          "ja": "お金ははらうと言っています。",
+          "stellen": [[7, "おはらいします"]]
+        },
+        {
+          "de": "„Beim nächsten Teilnehmen“ ist umschrieben.",
+          "ja": "次の参加のときにはらいます。",
+          "stellen": [[7, "次に参加するときにおはらいします"]]
+        },
+        {
+          "de": "Geschickt wird nichts.",
+          "ja": "送るとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

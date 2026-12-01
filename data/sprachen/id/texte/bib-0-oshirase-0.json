@@ -1,0 +1,55 @@
+{
+ "titel": "Pengumuman toko roti",
+ "woerter": {
+  "Laden": "toko",
+  "von; (Zugehörigkeit)": "(kepemilikan) milik, -nya",
+  "Mitteilung": "pemberitahuan",
+  "immer": "selalu",
+  "danke": "terima kasih",
+  "(höflich) ist, gibt es": "(sopan) ada, adalah",
+  "morgen": "besok",
+  "Ruhetag, geschlossen": "hari libur, tutup",
+  "übermorgen": "lusa",
+  "ab, von": "mulai, dari",
+  "neu": "baru",
+  "Brot, Gebäck": "roti, kue",
+  "verkaufen": "menjual",
+  "Erdbeere": "stroberi",
+  "und": "dan",
+  "Matcha (Pulvertee)": "matcha (teh bubuk)",
+  "Morgen": "pagi",
+  "Abend": "malam",
+  "bis": "sampai",
+  "geöffnet sein": "buka",
+  "unbedingt, gern": "silakan, jangan lupa",
+  "kommen": "datang",
+  "bitte": "tolong, silakan"
+ },
+ "fragen": [
+  {
+   "frage": "Bagaimana toko besok?",
+   "erklaerung": "Kalimat 2: あしたはおみせがやすみです – besok tutup.",
+   "gruende": [
+    "あしたはおみせがやすみです – besok tokonya libur.",
+    "Buka sampai malam berlaku pada hari buka; besok tokonya libur.",
+    "Tidak ada keterangan buka mulai siang – besok tutup sepanjang hari.",
+    "やすみ (libur) mirip dengan やすい (murah). Soal harga turun tidak disebut."
+   ]
+  },
+  {
+   "frage": "Roti mana yang baru?",
+   "erklaerung": "Kalimat 4: いちごのパンと、まっちゃのパンです – roti stroberi dan roti matcha.",
+   "gruende": [
+    "Roti keju dan roti kari tidak ada dalam pengumuman.",
+    "Hanya setengah benar: roti stroberi memang betul, tetapi yang kedua roti matcha, bukan keju.",
+    "Hanya setengah benar: roti matcha memang betul, tetapi yang satunya stroberi, bukan kari.",
+    "Pengumumannya mengatakan persis ini: いちごのパンと、まっちゃのパンです."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "Besok toko tutup.",
+  "3": "Yaitu roti stroberi dan roti matcha.",
+  "4": "Toko buka dari pagi sampai malam."
+ }
+}

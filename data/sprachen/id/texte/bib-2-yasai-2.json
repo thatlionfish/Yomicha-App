@@ -1,0 +1,126 @@
+{
+ "titel": "Tomat di balkon",
+ "woerter": {
+  "Balkon": "balkon",
+  "Tomate": "tomat",
+  "dieses Jahr": "tahun ini",
+  "Frühling": "musim semi",
+  "seit": "sejak",
+  "anbauen": "menanam",
+  "anfangen": "mulai",
+  "jeden Morgen": "setiap pagi",
+  "Wasser": "air",
+  "(Wasser) geben, gießen": "menyiram",
+  "ich": "aku",
+  "Aufgabe, Arbeit": "tugas, pekerjaan",
+  "zwei Monate": "dua bulan",
+  "ungefähr": "kira-kira",
+  "gelb": "kuning",
+  "Blume, Blüte": "bunga",
+  "blühen": "mekar",
+  "dieser": "ini, itu",
+  "danach": "setelah, nanti",
+  "klein": "kecil",
+  "wachsen, entstehen": "tumbuh, muncul",
+  "ところが = aber dann": "ところが = tetapi kemudian",
+  "rot": "merah",
+  "werden": "menjadi",
+  "Vogel": "burung",
+  "essen, fressen": "makan",
+  "(leider) tun": "(sayangnya) terjadi",
+  "morgens": "pagi",
+  "aufstehen": "bangun",
+  "drei (Stück)": "tiga buah",
+  "verschwinden": "hilang",
+  "es ist nämlich so, dass …": "soalnya …",
+  "そこで = deshalb": "そこで = karena itu",
+  "alt": "lama, bekas",
+  "Netz": "jaring",
+  "verwenden": "memakai",
+  "hineinkommen können": "bisa masuk",
+  "machen": "melakukan, membuat",
+  "gestern": "kemarin",
+  "zum ersten Mal": "untuk pertama kali",
+  "selbst; 自分の = eigen": "sendiri; 自分の = milik sendiri",
+  "Laden": "toko",
+  "kaufen": "membeli",
+  "Sache; hier: die (Tomaten)": "barang; di sini: yang (tomat)",
+  "als": "daripada",
+  "sehr": "sangat",
+  "süß": "manis",
+  "nächstes Jahr": "tahun depan",
+  "Gurke": "mentimun",
+  "ausprobieren": "mencoba",
+  "denken, möchten": "berpikir, ingin"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa tiga tomat hilang?",
+   "erklaerung": "Kalimat 4 dan 5: burung memakan tomat yang merah.",
+   "gruende": [
+    "鳥が食べてしまいました – pelakunya burung.",
+    "Angin tidak muncul dalam teks.",
+    "Tidak ada yang diberikan kepada teman.",
+    "Tanamannya disiram setiap pagi."
+   ]
+  },
+  {
+   "frage": "Apa yang “aku” lakukan agar burung tidak memakan tomat?",
+   "erklaerung": "Kalimat 6: memakai jaring lama supaya burung tidak bisa masuk.",
+   "gruende": [
+    "Tidak disebut memberi makan burung.",
+    "Tanamannya tetap di balkon.",
+    "Jaring supaya burung tidak bisa masuk – dengan begitu tomatnya terlindungi.",
+    "Tomat pertama baru dimakan kemarin."
+   ]
+  },
+  {
+   "frage": "Mana yang benar tentang tomat “aku”?",
+   "erklaerung": "Kalimat 8: lebih kecil daripada tomat toko, tetapi sangat manis.",
+   "gruende": [
+    "Tomatnya lebih kecil daripada yang dari toko.",
+    "Kecil tetapi manis – persis seperti yang tertulis.",
+    "Yang pertama sudah dimakan kemarin.",
+    "Mentimun mau ditambah juga (も); berhenti menanam tomat tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 仕事?",
+   "erklaerung": "仕事 dibaca しごと (pekerjaan, tugas).",
+   "gruende": [
+    "こ menjadi bersuara dalam kata gabungan ini: ご.",
+    "事 di sini tidak dibaca じ.",
+    "仕 = し, 事 = ごと: しごと.",
+    "仕 di sini dibaca し."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Batang kata kerja + はじめる: “mulai …”.",
+   "beispiel": "Hujan mulai turun."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + しまう: sesuatu (sayangnya) terjadi.",
+   "beispiel": "Sayangnya saya lupa kunci."
+  },
+  "g3": {
+   "bedeutung": "Bentuk ない + ようにする: mengusahakan agar sesuatu tidak terjadi.",
+   "beispiel": "Saya mengusahakan agar anjing tidak keluar."
+  },
+  "g4": {
+   "bedeutung": "Bentuk て + みる: mencoba melakukan sesuatu.",
+   "beispiel": "Saya akan mencoba membuat masakan ini."
+  }
+ },
+ "saetze": {
+  "0": "Sejak musim semi tahun ini, saya mulai menanam tomat di balkon.",
+  "1": "Menyiram setiap pagi adalah tugas saya.",
+  "3": "Namun, burung memakan tomat yang sudah merah.",
+  "4": "Saat bangun pagi, ternyata tiga buah sudah hilang.",
+  "5": "Karena itu, saya memakai jaring bekas agar burung tidak bisa masuk.",
+  "6": "Kemarin saya makan tomat hasil sendiri untuk pertama kalinya.",
+  "7": "Ukurannya lebih kecil daripada yang dijual di toko, tetapi manis sekali.",
+  "8": "Tahun depan saya ingin mencoba menanam mentimun juga."
+ }
+}

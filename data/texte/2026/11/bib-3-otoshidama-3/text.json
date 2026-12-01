@@ -1,0 +1,365 @@
+{
+  "id": "bib-3-otoshidama-3",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Wohin mit dem Neujahrsgeld",
+  "title": [
+    {"t": "お年玉", "r": "おとしだま", "ruby": [["お", ""], ["年玉", "としだま"]], "g": "Neujahrsgeld"},
+    {"t": "の"},
+    {"t": "使い道", "r": "つかいみち", "ruby": [["使", "つか"], ["い", ""], ["道", "みち"]], "g": "Verwendung", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "に"},
+        {"t": "大人", "r": "おとな", "g": "Erwachsene", "j": 5},
+        {"t": "が"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kinder", "j": 5},
+        {"t": "に"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を"},
+        {"t": "わたす", "g": "geben", "j": 5},
+        {"t": "「"},
+        {"t": "お年玉", "r": "おとしだま", "ruby": [["お", ""], ["年玉", "としだま"]], "g": "Neujahrsgeld"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Brauch", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "小学生", "r": "しょうがくせい", "g": "Grundschulkind", "j": 2},
+        {"t": "の"},
+        {"t": "めい", "g": "Nichte", "j": 2},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "と"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "ゲーム", "g": "Spiel", "j": 3},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "話していた", "r": "はなしていた", "ruby": [["話", "はな"], ["していた", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Meine Nichte, eine Grundschülerin, sagte, sie wolle sich sofort ein Spiel kaufen, sobald sie das Geld bekomme."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "が"},
+        {"t": "姉", "r": "あね", "g": "ältere Schwester", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "ausgeben", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "の"},
+        {"t": "ふうとう", "g": "Umschläge", "j": 5},
+        {"t": "に"},
+        {"t": "分けるように", "r": "わけるように", "ruby": [["分", "わ"], ["けるように", ""]], "b": "分ける", "g": "aufteilen", "j": 3, "gr": "g1"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Meine ältere Schwester aber sagte, sie solle es vor dem Ausgeben auf drei Umschläge aufteilen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "ausgeben", "j": 5},
+        {"t": "分", "r": "ぶん", "say": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "、"},
+        {"t": "半年後", "r": "はんとしご", "g": "in einem halben Jahr"},
+        {"t": "の"},
+        {"t": "夏休み", "r": "なつやすみ", "ruby": [["夏休", "なつやす"], ["み", ""]], "g": "Sommerferien", "j": 5},
+        {"t": "の"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の"},
+        {"t": "分", "r": "ぶん", "say": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "、"},
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "銀行", "r": "ぎんこう", "g": "Bank", "j": 5},
+        {"t": "に"},
+        {"t": "あずける", "g": "einzahlen", "j": 3},
+        {"t": "分", "r": "ぶん", "say": "ぶん", "g": "Anteil", "j": 3},
+        {"t": "で", "b": "だ"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Einen Teil für jetzt, einen für die Sommerferien in einem halben Jahr und einen für die Bank."
+    },
+    {
+      "tokens": [
+        {"t": "めい", "g": "Nichte", "j": 2},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "不満", "r": "ふまん", "g": "unzufrieden", "j": 3},
+        {"t": "そうだった", "b": "そう", "g": "wie man hört", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "の"},
+        {"t": "分け方", "r": "わけかた", "ruby": [["分", "わ"], ["け", ""], ["方", "かた"]], "g": "Aufteilung"},
+        {"t": "を"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4, "gr": "g2"},
+        {"t": "よい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "と"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Meine Nichte wirkte etwas unzufrieden, doch als sie hörte, dass sie die Aufteilung selbst bestimmen dürfe, begann sie gründlich nachzudenken."
+    },
+    {
+      "tokens": [
+        {"t": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "、"},
+        {"t": "ゲーム", "g": "Spiel", "j": 3},
+        {"t": "は"},
+        {"t": "あきらめず", "b": "あきらめる", "g": "verzichten", "j": 3},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "一さつ", "r": "いっさつ", "ruby": [["一", "いっ"], ["さつ", ""]], "say": "いっさつ", "g": "ein (Buch)"},
+        {"t": "へらした", "b": "へらす", "g": "verringern", "j": 3},
+        {"t": "だけ"},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Am Ende gab sie das Spiel nicht auf, sondern strich nur ein Buch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "ただ", "g": "einfach so", "j": 3},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "ausgeben", "j": 5},
+        {"t": "の"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "ausgeben", "j": 5},
+        {"t": "の"},
+        {"t": "と", "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5, "gr": "g3"},
+        {"t": "ちがう", "g": "anders sein", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Trotzdem ist es ein großer Unterschied, ob man Geld einfach ausgibt oder dabei überlegt."
+    },
+    {
+      "tokens": [
+        {"t": "お年玉", "r": "おとしだま", "ruby": [["お", ""], ["年玉", "としだま"]], "g": "Neujahrsgeld"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kinder", "j": 5},
+        {"t": "が"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "と"},
+        {"t": "の"},
+        {"t": "つき合い方", "r": "つきあいかた", "ruby": [["つき", ""], ["合", "あ"], ["い", ""], ["方", "かた"]], "g": "Umgang"},
+        {"t": "を"},
+        {"t": "学ぶ", "r": "まなぶ", "ruby": [["学", "まな"], ["ぶ", ""]], "g": "lernen", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "empfinden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich fand, dass das Neujahrsgeld Kindern auch eine Gelegenheit bietet, den Umgang mit Geld zu lernen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ように言う",
+      "j": 3,
+      "de": "Wörterbuchform + ように言う: jemanden bitten, etwas zu tun.",
+      "ex": "{母|はは}に{早|はや}く{寝|ね}るように{言|い}われた。",
+      "exDe": "Mutter sagte, ich solle früh schlafen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てよい",
+      "j": 4,
+      "de": "て-Form + よい: man darf …",
+      "ex": "{先|さき}に{帰|かえ}ってよい。",
+      "exDe": "Du darfst schon gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜とでは",
+      "j": 3,
+      "de": "A と、B とでは: zwischen A und B …",
+      "ex": "{見|み}るのと、するのとでは{大|おお}ちがいだ。",
+      "exDe": "Zusehen und Tun sind zweierlei."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "めいは、はじめお{年玉|としだま}をどうするつもりだったか。",
+      "qDe": "Was hatte die Nichte zuerst vor?",
+      "options": ["銀行に全部{預|あず}ける", "遊ぶための物をすぐに手に入れる", "夏休みの旅行にとっておく", "姉に本を買ってもらう"],
+      "answer": 1,
+      "explain": "Satz 2: sofort ein Spiel kaufen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das schlug sie nicht vor.",
+          "ja": "{預|あず}けるのは後の話です。",
+          "stellen": [[3, "銀行にあずける分"]]
+        },
+        {
+          "de": "Umschreibt すぐにゲームを買う.",
+          "ja": "すぐにゲームを買うつもりでした。",
+          "stellen": [[1, "すぐにゲームを買うつもり"]]
+        },
+        {
+          "de": "Das kam erst durch die Aufteilung.",
+          "ja": "それは{分|わ}けた後の話です。",
+          "stellen": [[3, "夏休みのための分"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "姉がめいにすすめたことは何か。",
+      "qDe": "Wozu riet die ältere Schwester?",
+      "options": ["ゲームを買わずに本を読むこと", "お{年玉|としだま}を全部親にわたすこと", "半年は一円も使わないこと", "{目的|もくてき}ごとに三つに{分|わ}けてから使うこと"],
+      "answer": 3,
+      "explain": "Sätze 3 und 4: drei Anteile.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Verboten wurde das Spiel nicht.",
+          "ja": "ゲームはだめだと言っていません。",
+          "stellen": [[5, "ゲームはあきらめず"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "わたすとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Teil ist für jetzt.",
+          "ja": "今使う{分|ぶん}もあります。",
+          "stellen": [[3, "今使う分"]]
+        },
+        {
+          "de": "Umschreibt 三つのふうとうに分ける.",
+          "ja": "三つに{分|わ}けます。",
+          "stellen": [[2, "三つのふうとうに分ける"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "めいがよく考え始めたのは、なぜか。",
+      "qDe": "Warum überlegte die Nichte ernsthaft?",
+      "options": ["それぞれいくらにするかを{自分|じぶん}で選べると{分|わ}かったから", "姉にしかられたから", "ゲームのねだんが上がったから", "友だちに笑われたから"],
+      "answer": 0,
+      "explain": "Satz 5: Sie durfte die Beträge selbst bestimmen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 自分でお金の分け方を決めてよい.",
+          "ja": "{自分|じぶん}で{分|わ}け{方|かた}を決められるからです。",
+          "stellen": [[4, "自分でお金の分け方を決めてよいと聞くと"]]
+        },
+        {
+          "de": "Geschimpft wurde nicht.",
+          "ja": "しかられていません。",
+          "stellen": []
+        },
+        {
+          "de": "Preise kommen nicht vor.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["子どもにお金をわたすのは、やめたほうがよい", "めいの買い物はまちがいだった", "この習慣は、{金銭|きんせん}の使い方を{身|み}につける場にもなる", "大人がすべての使い道を決めるべきだ"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: Lernen im Umgang mit Geld.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Der Brauch wird positiv gesehen.",
+          "ja": "学ぶ機会だと考えています。",
+          "stellen": [[7, "学ぶ機会にもなる"]]
+        },
+        {
+          "de": "Kritisiert wird der Kauf nicht.",
+          "ja": "まちがいとは言っていません。",
+          "stellen": [[5, "ゲームはあきらめず"]]
+        },
+        {
+          "de": "Umschreibt お金とのつき合い方を学ぶ機会.",
+          "ja": "お金の使い方を学べます。",
+          "stellen": [[7, "お金とのつき合い方を学ぶ機会"]]
+        },
+        {
+          "de": "Die Nichte entschied selbst.",
+          "ja": "めいが{自分|じぶん}で決めました。",
+          "stellen": [[4, "自分でお金の分け方を決めてよい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

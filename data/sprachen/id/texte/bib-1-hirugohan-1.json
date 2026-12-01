@@ -1,0 +1,103 @@
+{
+ "titel": "Istirahat siang",
+ "woerter": {
+  "Mittagspause": "istirahat siang",
+  "(Zugehörigkeit)": "(dari)",
+  "Zeit": "waktu",
+  "Schule": "sekolah",
+  "(Thema)": "(topik)",
+  "halb eins": "setengah satu",
+  "aus": "dari",
+  "ist": "adalah",
+  "ich": "aku",
+  "oft; gut": "sering",
+  "Freund, Freundin": "teman",
+  "und": "dan",
+  "draußen": "luar",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "essen": "makan",
+  "Bank": "bangku",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "sich setzen": "duduk",
+  "Sandwich": "roti lapis",
+  "(Partikel: und)": "dan",
+  "Reisbällchen (Onigiri)": "onigiri (nasi kepal)",
+  "(Objekt)": "(objek)",
+  "danach": "setelah, nanti",
+  "ein wenig": "sedikit",
+  "Buch": "buku",
+  "lesen": "membaca",
+  "Wetter": "cuaca",
+  "(Subjekt)": "(subjek)",
+  "schlecht": "buruk",
+  "Tag": "hari",
+  "Klassenzimmer": "ruang kelas",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "Nachmittag": "sore",
+  "Unterricht": "les",
+  "ein Uhr": "jam satu",
+  "halb": "setengah",
+  "sprechen": "berbicara",
+  "auch": "juga",
+  "sehr": "sangat",
+  "schön": "menyenangkan"
+ },
+ "fragen": [
+  {
+   "frage": "Istirahat mulai jam berapa?",
+   "erklaerung": "Kalimat 1: mulai 12.30.",
+   "gruende": [
+    "Benar: mulai 12.30.",
+    "Ada setengahnya.",
+    "1.30 mulai pelajaran.",
+    "Bukan 11.30."
+   ]
+  },
+  {
+   "frage": "Setelah makan melakukan apa?",
+   "erklaerung": "Kalimat 4: membaca sebentar.",
+   "gruende": [
+    "Tidak jalan-jalan.",
+    "Tidak bersih-bersih.",
+    "Benar: membaca sebentar.",
+    "Tidak ada gim."
+   ]
+  },
+  {
+   "frage": "Saat cuaca buruk di mana?",
+   "erklaerung": "Kalimat 5: di kelas.",
+   "gruende": [
+    "Bangku ada di luar.",
+    "Benar: di kelas.",
+    "Bukan perpustakaan.",
+    "Tidak pulang."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 外?",
+   "erklaerung": "外 dibaca そと.",
+   "gruende": [
+    "なか ditulis 中.",
+    "うえ ditulis 上.",
+    "まえ ditulis 前.",
+    "Benar: 外 dibaca そと."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk た + 後(で): setelah …",
+   "beispiel": "Setelah makan, saya berjalan."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + の: menjadikan klausa kata benda",
+   "beispiel": "Bernyanyi itu menyenangkan."
+  }
+ },
+ "saetze": {
+  "0": "Istirahat siang di sekolah mulai pukul 12.30.",
+  "1": "Saya sering makan di luar bersama teman.",
+  "3": "Setelah makan, saya membaca buku sebentar.",
+  "4": "Pada hari cuaca buruk, saya di dalam kelas."
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "titel": "A kind person",
+ "woerter": {
+  "freundlich, lieb": "kind, friendly",
+  "Person": "person",
+  "gestern": "yesterday",
+  "Nachmittag": "afternoon",
+  "plötzlich": "suddenly",
+  "Regen": "rain",
+  "fallen (Regen)": "to fall (rain)",
+  "ich": "I",
+  "Regenschirm": "umbrella",
+  "nicht haben": "not to have",
+  "Bahnhof": "station",
+  "vor": "before",
+  "in Not sein": "to be in trouble",
+  "diese, jene": "that",
+  "Zeitpunkt": "moment, time",
+  "weiblich, Frau": "female, woman",
+  "bitte (beim Anbieten)": "please (when offering)",
+  "dieser": "this",
+  "benutzen": "to use",
+  "bitte (…)": "please (…)",
+  "sagen": "to say",
+  "Auto": "car",
+  "nach Hause fahren": "to go home",
+  "lächeln, lachen": "to smile, to laugh",
+  "heute Morgen": "this morning",
+  "Nähe, neben": "near, beside",
+  "Konbini (kleiner Laden)": "konbini (convenience store)",
+  "zurückgeben": "to return",
+  "gehen": "to go",
+  "dort": "there",
+  "arbeiten": "to work",
+  "hören": "to hear",
+  "Dank, Dankeschön": "thanks, thank-you",
+  "klein": "small",
+  "Schokolade": "chocolate",
+  "überreichen": "to hand over",
+  "in Strömen (Regen)": "pouring (rain)",
+  "(Partikel: auf diese Weise)": "(particle: in this way)"
+ },
+ "fragen": [
+  {
+   "frage": "Why was “I” in trouble in front of the station?",
+   "erklaerung": "Sentences 1 and 2: it suddenly rained and “I” had no umbrella.",
+   "gruende": [
+    "Nothing is said about trains.",
+    "It rained and there was no umbrella.",
+    "Money plays no part in this story.",
+    "Nobody got lost."
+   ]
+  },
+  {
+   "frage": "Why could the woman do without the umbrella?",
+   "erklaerung": "Sentence 4: わたしは車でかえりますから – she was going home by car.",
+   "gruende": [
+    "Nothing says the rain had stopped.",
+    "Two umbrellas are not mentioned.",
+    "車でかえります – in the car she will not get wet.",
+    "She is not waiting for anyone; she is going home."
+   ]
+  },
+  {
+   "frage": "What was the main reason “I” went to the konbini this morning?",
+   "erklaerung": "Sentence 5: かさを返しに行きました – to return the borrowed umbrella.",
+   "gruende": [
+    "The chocolate is only an extra thank-you.",
+    "No new umbrella is bought.",
+    "“I” am not looking for a job – the woman works there.",
+    "“Returning what was borrowed” restates かさを返しに行きました."
+   ]
+  },
+  {
+   "frage": "How do you read 女の人?",
+   "erklaerung": "女の人 is read おんなのひと (woman).",
+   "gruende": [
+    "女 = おんな, 人 = ひと: おんなのひと.",
+    "おとこのひと is a man (男の人).",
+    "女 is read じょ in compounds such as 女性.",
+    "After の, 人 is read ひと here."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + ください: a polite request or offer.",
+   "beispiel": "Please come in."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + に行く: go in order to do something.",
+   "beispiel": "I’m going to buy bread."
+  },
+  "g3": {
+   "bedeutung": "Gives the reason for the previous statement (“because …”).",
+   "beispiel": "I’m taking today off, because I have a fever."
+  }
+ },
+ "saetze": {
+  "0": "Yesterday afternoon it suddenly started pouring.",
+  "1": "I had no umbrella and was stuck in front of the station.",
+  "2": "Then a woman said, \"Here, please use this umbrella.\"",
+  "3": "\"I'm going home by car,\" she said with a smile.",
+  "4": "This morning I went to the convenience store near the station to return the umbrella.",
+  "5": "That's because I heard yesterday that she works there.",
+  "6": "As a thank-you, I also gave her a small chocolate."
+ }
+}

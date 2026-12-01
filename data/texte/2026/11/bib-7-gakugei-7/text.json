@@ -1,0 +1,482 @@
+{
+  "id": "bib-7-gakugei-7",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "infoblatt",
+  "stufe": 7,
+  "titleDe": "Infoblatt: Ehrenamt im Museum",
+  "title": [
+    {"t": "博物館", "r": "はくぶつかん", "g": "Museum", "j": 3},
+    {"t": "ボランティア", "g": "Freiwillige"},
+    {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市立", "r": "しりつ", "g": "Stadt", "j": 2},
+        {"t": "博物館", "r": "はくぶつかん", "g": "Museum", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "展示", "r": "てんじ", "g": "Ausstellung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手伝って", "r": "てつだって", "ruby": [["手伝", "てつだ"], ["って", ""]], "b": "手伝う", "g": "helfen", "j": 4},
+        {"t": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "ボランティア", "g": "Freiwillige"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "分野", "r": "ぶんや", "g": "Gebiet", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "分かれています", "r": "わかれています", "ruby": [["分", "わ"], ["かれています", ""]], "b": "分かれる", "g": "sich aufteilen", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "展示", "r": "てんじ", "g": "Ausstellung", "j": 1},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "館内", "r": "かんない", "g": "im Gebäude"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "来館者", "r": "らいかんしゃ", "g": "Besucher"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "答える", "r": "こたえる", "ruby": [["答", "こた"], ["える", ""]], "g": "antworten", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Ausstellungsbetreuung beantwortet samstag- und sonntagnachmittags im Haus Fragen der Besuchenden."
+    },
+    {
+      "tokens": [
+        {"t": "体験", "r": "たいけん", "g": "Mitmach-", "j": 1},
+        {"t": "教室", "r": "きょうしつ", "g": "Klassenzimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "補助", "r": "ほじょ", "g": "Unterstützung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎月", "r": "まいつき", "g": "jeden Monat", "j": 5},
+        {"t": "第二", "r": "だいに", "g": "zweite(r)"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "die Kinder"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "工作", "r": "こうさく", "g": "Basteln", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手伝う", "r": "てつだう", "ruby": [["手伝", "てつだ"], ["う", ""]], "g": "helfen", "j": 4},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Assistenz bei Mitmachkursen hilft am Vormittag jedes zweiten Sonntags im Monat Kindern beim Basteln."
+    },
+    {
+      "tokens": [
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "整理", "r": "せいり", "g": "ordnen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "平日", "r": "へいじつ", "g": "Werktag", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "手紙", "r": "てがみ", "g": "Brief", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "分類", "r": "ぶんるい", "g": "Ordnung", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bei der Materialordnung sortiert man werktagvormittags alte Fotos und Briefe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "応募", "r": "おうぼ", "g": "Bewerbung", "j": 1},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十八歳", "r": "じゅうはっさい", "g": "18 Jahre"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "say": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3, "gr": "g2"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bewerben kann sich, wer mindestens 18 ist; Bedingung ist, mindestens ein Jahr lang mitarbeiten zu können."
+    },
+    {
+      "tokens": [
+        {"t": "展示", "r": "てんじ", "g": "Ausstellung", "j": 1},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "四回", "r": "よんかい", "g": "viermal"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "研修", "r": "けんしゅう", "g": "Schulung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "受ける", "r": "うける", "ruby": [["受", "う"], ["ける", ""]], "g": "bekommen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer Ausstellungsbetreuung wünscht, muss alle vier Schulungen besuchen."
+    },
+    {
+      "tokens": [
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "分野", "r": "ぶんや", "g": "Gebiet", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一回目", "r": "いっかいめ", "g": "das erste Mal"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "説明会", "r": "せつめいかい", "g": "Infotreffen"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "始められます", "r": "はじめられます", "ruby": [["始", "はじ"], ["められます", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "In den anderen beiden Bereichen kann man beginnen, wenn man an der ersten Informationsveranstaltung teilgenommen hat."
+    },
+    {
+      "tokens": [
+        {"t": "交通費", "r": "こうつうひ", "g": "Fahrtkosten"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一回", "r": "いっかい", "g": "einmal"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つき", "b": "つく", "g": "につき = pro", "j": 5},
+        {"t": "五百円", "r": "ごひゃくえん", "g": "500 Yen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "支給", "r": "しきゅう", "g": "Erstattung", "j": 3},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "各自", "r": "かくじ", "g": "jeder selbst", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご用意", "r": "ごようい", "ruby": [["ご", ""], ["用意", "ようい"]], "g": "Bereitstellung"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Pro Einsatz zahlen wir 500 Yen Fahrtgeld, Verpflegung bringen Sie bitte selbst mit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "応募用紙", "r": "おうぼようし", "g": "Bewerbungsbogen"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "配る", "r": "くばる", "ruby": [["配", "くば"], ["る", ""]], "g": "verteilen", "j": 2, "gr": "g3"},
+        {"t": "ほか", "g": "andere", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "から", "g": "aus"},
+        {"t": "も", "g": "auch"},
+        {"t": "印刷", "r": "いんさつ", "g": "Druck", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Das Bewerbungsformular liegt am Empfang aus und kann auch von der Website der Stadt ausgedruckt werden."
+    },
+    {
+      "tokens": [
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "郵送", "r": "ゆうそう", "g": "per Post schicken", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "か"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "直接", "r": "ちょくせつ", "g": "direkt, persönlich", "j": 3},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "定員", "r": "ていいん", "g": "Teilnehmerzahl", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "超えた", "r": "こえた", "ruby": [["超", "こ"], ["えた", ""]], "b": "超える", "g": "übersteigen", "j": 3},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "面接", "r": "めんせつ", "g": "Vorstellungsgespräch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行い", "r": "おこない", "ruby": [["行", "おこな"], ["い", ""]], "g": "Tun", "j": 4},
+        {"t": "、"},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Bei zu vielen Bewerbungen führen wir Gespräche und teilen das Ergebnis Anfang April mit."
+    },
+    {
+      "tokens": [
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始める", "r": "はじめる", "ruby": [["始", "はじ"], ["める", ""]], "g": "anfangen", "j": 4},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ボランティア", "g": "Freiwillige"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "全員", "r": "ぜんいん", "g": "alle", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "保険", "r": "ほけん", "g": "Versicherung", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s13.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "保険", "r": "ほけん", "g": "Versicherung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s14.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に分かれる",
+      "j": 3,
+      "de": "„sich gliedern in“.",
+      "ex": "コースは{二|ふた}つに{分|わ}かれています。",
+      "exDe": "Der Kurs ist zweigeteilt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことが条件",
+      "j": 2,
+      "de": "„Bedingung ist, dass“.",
+      "ex": "{毎週|まいしゅう}{参加|さんか}できることが{条件|じょうけん}です。",
+      "exDe": "Bedingung ist die wöchentliche Teilnahme."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ほか",
+      "j": 2,
+      "de": "„außer dass …, auch“.",
+      "ex": "{店|みせ}で{買|か}えるほか、{通信販売|つうしんはんばい}もあります。",
+      "exDe": "Man kann es im Laden kaufen und auch bestellen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "平日にしか時間がとれない人が参加できる活動はどれか。",
+      "qDe": "Was kann jemand machen, der nur werktags Zeit hat?",
+      "options": ["{展示|てんじ}{案内|あんない}だけ。", "資料の{整理|せいり}だけ。", "体験教室の補助と、資料の{整理|せいり}。", "三つの{分野|ぶんや}のすべて。"],
+      "answer": 1,
+      "explain": "Sätze 3 bis 5: Nur das Ordnen der Materialien findet werktags statt.",
+      "evidence": [2, 3, 4],
+      "why": [
+        {
+          "de": "Führungen sind samstags und sonntags.",
+          "ja": "{展示|てんじ}{案内|あんない}は土日です。",
+          "stellen": [[2, "土曜日と日曜日"]]
+        },
+        {
+          "de": "Führungen sind am Wochenende, der Werkkurs sonntags.",
+          "ja": "平日にあるのは資料の{整理|せいり}だけです。",
+          "stellen": [[4, "平日の午前中"]]
+        },
+        {
+          "de": "Der Werkkurs ist an einem Sonntag.",
+          "ja": "体験教室は日曜日です。",
+          "stellen": [[3, "第二日曜日"]]
+        },
+        {
+          "de": "Zwei Bereiche liegen am Wochenende.",
+          "ja": "土日の活動には参加できません。",
+          "stellen": [[2, "土曜日と日曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{展示|てんじ}{案内|あんない}を始めるために必要なことは何か。",
+      "qDe": "Was braucht man, um Führungen zu übernehmen?",
+      "options": ["最初の説明会に、一度だけ参加すること。", "子どもの工作を手伝った経験があること。", "四回行われる{研修|けんしゅう}を、一つも休まずに受けること。", "古い手紙を読むことができること。"],
+      "answer": 2,
+      "explain": "Satz 7: alle vier Schulungen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das genügt nur für die anderen beiden Bereiche.",
+          "ja": "それはほかの{分野|ぶんや}の{条件|じょうけん}です。",
+          "stellen": [[7, "ほかの二つの分野は"]]
+        },
+        {
+          "de": "Erfahrung wird nicht verlangt.",
+          "ja": "経験の{条件|じょうけん}はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Alle“ heißt keine auslassen.",
+          "ja": "{研修|けんしゅう}を全部受ける必要があります。",
+          "stellen": [[6, "四回の研修をすべて"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "手紙を読む{条件|じょうけん}はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一か月に二回活動した場合、支給される交通費はいくらか。",
+      "qDe": "Wie viel Fahrtgeld gibt es bei zwei Einsätzen im Monat?",
+      "options": ["合わせて千円。", "合わせて五百円。", "合わせて二千円。", "実際にかかった金額の全部。"],
+      "answer": 0,
+      "explain": "Satz 9: 500 Yen je Einsatz.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Zweimal 500 Yen.",
+          "ja": "五百円の{二回分|にかいぶん}です。",
+          "stellen": [[8, "一回の活動につき五百円"]]
+        },
+        {
+          "de": "Das ist nur für einen Einsatz.",
+          "ja": "{一回分|いちかいぶん}の金額です。",
+          "stellen": [[8, "五百円"]]
+        },
+        {
+          "de": "Das wären vier Einsätze.",
+          "ja": "{四回分|よんかいぶん}の金額です。",
+          "stellen": []
+        },
+        {
+          "de": "Gezahlt wird pauschal.",
+          "ja": "決まった金額が支払われます。",
+          "stellen": [[8, "五百円を支給"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{案内|あんない}の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Infoblatt?",
+      "options": ["{応募用紙|おうぼようし}は、郵便でしか手に入れることができない。", "半年だけ活動したい人も、{応募|おうぼ}することができる。", "活動する日の昼食は、{博物館|はくぶつかん}が用意してくれる。", "{応募|おうぼ}する人が多すぎるときは、会って話をした上で選ぶ。"],
+      "answer": 3,
+      "explain": "Satz 12: Bei zu vielen Bewerbungen wird interviewt.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Es gibt sie am Empfang und online.",
+          "ja": "受付やホームページで手に入ります。",
+          "stellen": [[9, "受付で配るほか"]]
+        },
+        {
+          "de": "Verlangt ist mindestens ein Jahr.",
+          "ja": "一年以上続ける必要があります。",
+          "stellen": [[5, "一年以上"]]
+        },
+        {
+          "de": "Essen bringt jeder selbst mit.",
+          "ja": "食事は{自分|じぶん}で用意します。",
+          "stellen": [[8, "食事は各自で"]]
+        },
+        {
+          "de": "„Treffen und sprechen“ umschreibt das Gespräch.",
+          "ja": "人数が多ければ面接があります。",
+          "stellen": [[11, "面接を行い"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,411 @@
+{
+  "id": "bib-6-akitenpo-6",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "infoblatt",
+  "stufe": 6,
+  "titleDe": "Ausschreibung: leere Läden nutzen",
+  "title": [
+    {"t": "空いた", "r": "あいた", "ruby": [["空", "あ"], ["いた", ""]], "b": "空く", "g": "frei werden", "j": 4},
+    {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+    {"t": "みません", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "商店", "r": "しょうてん", "g": "Handelsgeschäft", "j": 2},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "使われていない", "r": "つかわれていない", "ruby": [["使", "つか"], ["われていない", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "新しく", "r": "あたらしく", "ruby": [["新", "あたら"], ["しく", ""]], "b": "新しい", "g": "neu", "j": 5},
+        {"t": "ビジネス", "g": "Geschäft", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めたい", "r": "はじめたい", "ruby": [["始", "はじ"], ["めたい", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "貸し出す", "r": "かしだす", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["す", ""]], "g": "verleihen"},
+        {"t": "取り組み", "r": "とりくみ", "ruby": [["取", "と"], ["り", ""], ["組", "く"], ["み", ""]], "g": "Initiative"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行って", "r": "おこなって", "ruby": [["行", "おこな"], ["って", ""]], "b": "行う", "g": "gehen", "j": 4},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Die Ladengemeinschaft Midori vermietet derzeit leer stehende Läden an alle, die ein neues Geschäft eröffnen möchten."
+    },
+    {
+      "tokens": [
+        {"t": "対象", "r": "たいしょう", "g": "Gegenstand", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "飲食", "r": "いんしょく", "g": "Gastronomie"},
+        {"t": "、"},
+        {"t": "販売", "r": "はんばい", "g": "Verkauf", "j": 3},
+        {"t": "、"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "新たに", "r": "あらたに", "ruby": [["新", "あら"], ["たに", ""]], "b": "新た", "g": "neu", "j": 3},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "個人", "r": "こじん", "g": "Einzelperson", "j": 3},
+        {"t": "また", "g": "außerdem; wieder", "j": 5, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "団体", "r": "だんたい", "g": "Gruppe, Verein", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Angesprochen sind Einzelpersonen oder Gruppen, die in der Gegend neu Gastronomie, Verkauf, Kurse oder Ähnliches eröffnen wollen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "最長", "r": "さいちょう", "g": "höchstens"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "二年間", "r": "にねんかん", "g": "zwei Jahre"},
+        {"t": "と", "g": "und"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "半年", "r": "はんとし", "g": "ein halbes Jahr"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "家賃", "r": "やちん", "g": "Miete", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "半額", "r": "はんがく", "g": "halber Betrag"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "商店", "r": "しょうてん", "g": "Handelsgeschäft", "j": 2},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Nutzungsdauer beträgt höchstens zwei Jahre, im ersten halben Jahr trägt die Gemeinschaft die Hälfte der Miete."
+    },
+    {
+      "tokens": [
+        {"t": "改装", "r": "かいそう", "g": "Umbau", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "満たせば", "r": "みたせば", "ruby": [["満", "み"], ["たせば", ""]], "b": "満たす", "g": "erfüllen", "j": 1},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "補助金", "r": "ほじょきん", "g": "Zuschuss"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "申し込む", "r": "もうしこむ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["む", ""]], "g": "sich anmelden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Umbaukosten tragen die Mieter, bei erfüllten Bedingungen kann jedoch ein städtischer Zuschuss beantragt werden."
+    },
+    {
+      "tokens": [
+        {"t": "応募", "r": "おうぼ", "g": "Bewerbung", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "事業", "r": "じぎょう", "g": "Geschäftsvorhaben", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "収支", "r": "しゅうし", "g": "Einnahmen und Ausgaben", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見込み", "r": "みこみ", "ruby": [["見込", "みこ"], ["み", ""]], "g": "Prognose", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "計画書", "r": "けいかくしょ", "g": "Plan (Dokument)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Für die Bewerbung ist ein Plan mit Geschäftsinhalt und erwarteten Einnahmen und Ausgaben nötig."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "書類", "r": "しょるい", "g": "Formular", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "九月", "r": "くがつ", "g": "September"},
+        {"t": "三十日", "r": "さんじゅうにち", "g": "der 30."},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "事務局", "r": "じむきょく", "g": "Geschäftsstelle"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "直接", "r": "ちょくせつ", "g": "direkt, persönlich", "j": 3},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bringen Sie die Unterlagen bitte bis zum 30. September persönlich zum Schalter der Geschäftsstelle."
+    },
+    {
+      "tokens": [
+        {"t": "郵送", "r": "ゆうそう", "g": "per Post schicken", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "受け付け", "r": "うけつけ", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["け", ""]], "g": "Annahme", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g2"},
+        {"t": "おりません", "b": "おる", "g": "sein (bescheiden)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Einreichung per Post oder E-Mail ist nicht möglich."
+    },
+    {
+      "tokens": [
+        {"t": "一次", "r": "いちじ", "g": "erste Runde", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "選考", "r": "せんこう", "g": "Auswahl", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通過", "r": "つうか", "g": "Bestehen", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中ごろ", "r": "なかごろ", "ruby": [["中", "なか"], ["ごろ", ""]], "g": "Mitte"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "面接", "r": "めんせつ", "g": "Vorstellungsgespräch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行い", "r": "おこない", "ruby": [["行", "おこな"], ["い", ""]], "g": "Tun", "j": 4},
+        {"t": "、"},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "月末", "r": "げつまつ", "g": "Monatsende", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "営業", "r": "えいぎょう", "g": "Öffnung, Betrieb", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "商店", "r": "しょうてん", "g": "Handelsgeschäft", "j": 2},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "行事", "r": "ぎょうじ", "g": "Veranstaltung", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "条件", "r": "じょうけん", "g": "Bedingung", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Bedingung für die Nutzung sind außerdem Öffnung an mindestens fünf Tagen pro Woche und die Teilnahme an Veranstaltungen der Gemeinschaft."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜または",
+      "j": 2,
+      "de": "„oder“ (förmlich).",
+      "ex": "{黒|くろ}または{青|あお}のペンで{書|か}いてください。",
+      "exDe": "Bitte mit schwarzem oder blauem Stift schreiben."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ておりません",
+      "j": 2,
+      "de": "bescheiden: „wir tun … nicht“.",
+      "ex": "{当店|とうてん}では{扱|あつか}っておりません。",
+      "exDe": "Das führen wir nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この制度を利用できるのは、どんな人か。",
+      "qDe": "Wer kann sich bewerben?",
+      "options": ["その地域で店や教室を始めようとする個人や集まり。", "すでに商店会で店を二年以上続けている人。", "住まいとして、安い部屋を探している学生。", "市の外で事業をしていて、{倉庫|そうこ}が必要な会社。"],
+      "answer": 0,
+      "explain": "Sätze 1 und 2: wer im Viertel ein Geschäft eröffnen will, allein oder als Gruppe.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das umschreibt Personen oder Gruppen mit Plänen im Viertel.",
+          "ja": "この地域で事業を始めたい人です。",
+          "stellen": [[1, "個人または団体"]]
+        },
+        {
+          "de": "Gesucht werden Neueinsteiger.",
+          "ja": "新しく始める人が対象です。",
+          "stellen": [[0, "新しくビジネスを始めたい方"]]
+        },
+        {
+          "de": "Wohnraum wird nicht angeboten.",
+          "ja": "住む部屋ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lagerzwecke sind nicht genannt.",
+          "ja": "{倉庫|そうこ}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "利用者の費用について、正しいものはどれか。",
+      "qDe": "Was stimmt zu den Kosten?",
+      "options": ["{家賃|やちん}は、二年間ずっと商店会がすべて支払う。", "店の改装の費用は、商店会が必ず全額を出す。", "始めの六か月は、部屋代の支払いが{半分|はんぶん}で済む。", "市の補助金は、だれでも{無条件|むじょうけん}で受け取れる。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: halbe Miete im ersten Halbjahr; Umbau selbst, Förderung möglich.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Nur die halbe Miete und nur ein halbes Jahr.",
+          "ja": "半年間だけ半額です。",
+          "stellen": [[2, "最初の半年は家賃の半額"]]
+        },
+        {
+          "de": "Den Umbau zahlen die Nutzer.",
+          "ja": "改装費は利用者が払います。",
+          "stellen": [[3, "利用者の負担"]]
+        },
+        {
+          "de": "Das umschreibt: die ersten sechs Monate halbe Miete.",
+          "ja": "半年は{半分|はんぶん}の負担です。",
+          "stellen": [[2, "半額を商店会が負担"]]
+        },
+        {
+          "de": "Es gibt Bedingungen.",
+          "ja": "{条件|じょうけん}を満たす必要があります。",
+          "stellen": [[3, "条件を満たせば"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{応募|おうぼ}する人は、書類をどのように出せばよいか。",
+      "qDe": "Wie reicht man ein?",
+      "options": ["九月の末までに、郵便で事務局に送る。", "十月{中旬|ちゅうじゅん}の面接のときに、手渡しする。", "計画書をメールに付けて、いつでも送る。", "期限の日までに、窓口へ{自分|じぶん}で持って行く。"],
+      "answer": 3,
+      "explain": "Sätze 6 und 7: bis 30.9. persönlich, nicht per Post oder Mail.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Post wird nicht angenommen.",
+          "ja": "郵送はできません。",
+          "stellen": [[6, "郵送やメールでの受け付けは行っておりません"]]
+        },
+        {
+          "de": "Dann ist es zu spät.",
+          "ja": "期限は九月三十日です。",
+          "stellen": [[5, "九月三十日まで"]]
+        },
+        {
+          "de": "Mail wird nicht angenommen.",
+          "ja": "メールはできません。",
+          "stellen": [[6, "メール"]]
+        },
+        {
+          "de": "Das umschreibt die persönliche Abgabe bis zur Frist.",
+          "ja": "窓口に直接出します。",
+          "stellen": [[5, "窓口へ直接お持ちください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "利用が認められた人に求められることはどれか。",
+      "qDe": "Was wird verlangt?",
+      "options": ["商店会の事務局で、週に五日働くこと。", "決まった日数以上店を開け、地域の{催|もよお}しにも加わること。", "毎月、収支の計画を新しく作り直すこと。", "二年が過ぎる前に、店を買い取ること。"],
+      "answer": 1,
+      "explain": "Satz 9: mindestens fünf Tage öffnen und bei Veranstaltungen mitmachen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Im Büro arbeiten muss niemand.",
+          "ja": "事務局で働く話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Öffnungstage und Teilnahme an Aktionen.",
+          "ja": "五日以上営業して、行事に参加します。",
+          "stellen": [[8, "週に五日以上営業すること"]]
+        },
+        {
+          "de": "Ein monatlicher Plan wird nicht verlangt.",
+          "ja": "計画書は{応募|おうぼ}のときです。",
+          "stellen": [[4, "応募には"]]
+        },
+        {
+          "de": "Ein Kauf ist nicht vorgesehen.",
+          "ja": "買う話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,113 @@
+{
+ "titel": "Nama bunga di taman",
+ "woerter": {
+  "Park": "taman",
+  "(Zugehörigkeit)": "(dari)",
+  "Blume": "bunga",
+  "Name": "nama",
+  "letztes Jahr": "tahun lalu",
+  "bis": "sampai",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "(Objekt)": "(objek)",
+  "fast gar nicht": "hampir tidak",
+  "kennen": "tahu",
+  "ist": "adalah",
+  "da sein, haben": "ada",
+  "Tag": "hari",
+  "Foto": "foto",
+  "(Foto) machen": "memotret",
+  "alter Herr": "kakek",
+  "treffen": "bertemu",
+  "ein Stück": "satu buah",
+  "jeweils; 一つずつ = einen nach dem anderen": "masing-masing; 一つずつ = satu per satu",
+  "erklären": "mengajarkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "seitdem": "sejak itu",
+  "Spaziergang": "jalan-jalan",
+  "unterwegs": "di tengah jalan",
+  "sehen": "melihat",
+  "(Subjekt)": "(subjek)",
+  "schön": "menyenangkan",
+  "werden": "menjadi",
+  "wissen": "mengerti",
+  "Haus": "rumah",
+  "nachschlagen": "mencari",
+  "gleich": "sama",
+  "Weg": "jalan",
+  "aber": "tetapi",
+  "jeden Tag": "setiap hari",
+  "anders sein": "berbeda",
+  "aussehen": "terlihat",
+  "jetzt": "sekarang",
+  "Jahreszeit": "musim",
+  "wechseln": "berganti",
+  "vor": "sebelum",
+  "von (Absender)": "dari",
+  "früh": "awal, cepat",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "verstehen": "mengerti"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dilakukan kakek itu?",
+   "erklaerung": "Kalimat 3: mengajarkan nama.",
+   "gruende": [
+    "Tidak diberi bunga.",
+    "Mengajarkan nama bunga.",
+    "Ia memotret sendiri.",
+    "Bukan memandu."
+   ]
+  },
+  {
+   "frage": "Bagaimana kalau tidak tahu?",
+   "erklaerung": "Kalimat 5: foto lalu cari.",
+   "gruende": [
+    "Tidak menelepon.",
+    "Hanya foto.",
+    "Difoto lalu dicari.",
+    "Dicari."
+   ]
+  },
+  {
+   "frage": "Apa perubahannya?",
+   "erklaerung": "Kalimat 6 dan 7.",
+   "gruende": [
+    "Tidak disebut.",
+    "Bukan kerja.",
+    "Justru memotret.",
+    "Lebih cepat merasakan pergantian musim."
+   ]
+  },
+  {
+   "frage": "Apa arti とちゅうで?",
+   "erklaerung": "とちゅう = di tengah jalan.",
+   "gruende": [
+    "Saat sedang berlangsung.",
+    "Bukan sebelum.",
+    "Bukan sesudah.",
+    "Bukan sepanjang hari."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Jumlah + ずつ: satu per satu.",
+   "beispiel": "Satu per satu menyebut nama."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + と: begitu …",
+   "beispiel": "Begitu musim semi, bunga mekar."
+  }
+ },
+ "saetze": {
+  "1": "Suatu hari di taman, saya bertemu seorang kakek yang sedang memotret bunga.",
+  "2": "Kakek itu memberi tahu namanya satu per satu.",
+  "3": "Sejak itu, melihat bunga saat jalan-jalan jadi menyenangkan.",
+  "4": "Bunga yang tidak saya kenal saya foto, lalu saya cari tahu di rumah.",
+  "5": "Kalau tahu namanya, jalan yang sama pun tampak berbeda setiap hari.",
+  "6": "Sekarang saya lebih cepat menyadari pergantian musim daripada dulu."
+ }
+}

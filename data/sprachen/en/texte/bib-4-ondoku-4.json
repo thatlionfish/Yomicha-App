@@ -1,0 +1,169 @@
+{
+ "titel": "Reading aloud",
+ "woerter": {
+  "Stimme": "voice",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(声に出す = laut sagen)": "(声に出す = aloud)",
+  "lesen": "to read",
+  "Erwachsene": "adults",
+  "werden": "to become",
+  "und": "and",
+  "Buch": "book",
+  "(Partikel: und)": "(particle: and)",
+  "Zeitung": "newspaper",
+  "(Objekt)": "(object)",
+  "Gelegenheit": "opportunity",
+  "(Thema)": "(topic)",
+  "fast (alles)": "almost",
+  "verschwinden": "to disappear",
+  "hinausstellen, herausgeben": "to put out",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "(Subjekt)": "(subject)",
+  "schnell": "fast",
+  "Nähe": "nearby",
+  "Mensch, Person": "person",
+  "sein, da sein": "to be",
+  "lautes Lesen": "reading aloud",
+  "tun, machen": "to do",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "auch": "also",
+  "(わけにもいかない = geht auch nicht)": "(わけにもいかない = can't very well)",
+  "aus": "from",
+  "jedoch": "however",
+  "Fremdsprache": "foreign language",
+  "Lernen": "learning",
+  "anfangen": "to start",
+  "ich": "I",
+  "(Zugehörigkeit)": "(of)",
+  "wichtig": "important",
+  "von Neuem": "anew",
+  "empfinden": "to feel",
+  "Augen": "eyes",
+  "nur": "only",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "verstehen; wissen": "to understand",
+  "Worte": "words",
+  "es gibt, sein": "there is, to be",
+  "(何となく = irgendwie)": "(何となく = somehow)",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "überspringen": "to skip",
+  "weiter": "ahead",
+  "an": "to",
+  "vorangehen": "to proceed",
+  "(ganz, leider) tun": "to end up doing",
+  "Moment, Lage": "moment, situation",
+  "Lesung": "reading",
+  "unbedingt": "by all means",
+  "stoppen, abgestellt sein": "to stop, to be shut off",
+  "man selbst, eigen": "oneself, own",
+  "was": "what",
+  "unbekannt": "unfamiliar",
+  "deutlich": "considerably",
+  "zu sehen sein": "to be visible",
+  "kommen": "to come",
+  "weil": "because",
+  "außerdem; wieder": "also; again",
+  "wie oft auch": "many times",
+  "wiederholen": "to keep up",
+  "während": "while",
+  "Satz": "sentence",
+  "Einschnitt": "break",
+  "Befinden": "condition",
+  "Körper": "body",
+  "bleiben": "to remain",
+  "(hin)gehen": "to go",
+  "jeden Tag": "every day",
+  "lang": "long",
+  "Zeit": "time",
+  "benutzen": "to use",
+  "nötig": "necessary",
+  "nicht; es gibt nicht": "not; there is not",
+  "gefallen": "to like",
+  "kurz": "short",
+  "Nachricht": "news item",
+  "ein": "one",
+  "wählen": "to choose",
+  "schlafen gehen": "to go to bed",
+  "vorn": "forward",
+  "fünf Minuten": "five minutes",
+  "so sehr, dass": "to the extent that",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Smartphone": "smartphone",
+  "Aufnahme": "recording",
+  "machen": "to do",
+  "eine Woche später": "a week later",
+  "Wandel": "change",
+  "nachprüfen": "to check",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "was able to",
+  "gehen": "to go",
+  "verstehen": "to understand",
+  "kennen, wissen": "to know"
+ },
+ "fragen": [
+  {
+   "frage": "Why do adults rarely read aloud?",
+   "erklaerung": "Sentence 2: silent reading is faster and speaking is awkward around others.",
+   "gruende": [
+    "Past practice is not mentioned.",
+    "It combines both reasons.",
+    "Reading aloud actually reveals gaps.",
+    "Difficulty is not the reason."
+   ]
+  },
+  {
+   "frage": "What happens when you try to read aloud?",
+   "erklaerung": "Sentences 5 and 6: you stop where you can't read and see what you don't know.",
+   "gruende": [
+    "It restates noticing gaps.",
+    "That happens in silent reading.",
+    "Speed gains are not claimed.",
+    "This is not stated."
+   ]
+  },
+  {
+   "frage": "What is the effect of repetition?",
+   "erklaerung": "Sentence 7: phrasing and rhythm become part of you.",
+   "gruende": [
+    "Volume is not the point.",
+    "Meanings don't appear by themselves.",
+    "Whole books are not mentioned.",
+    "It restates internalising rhythm."
+   ]
+  },
+  {
+   "frage": "What practice does the writer recommend?",
+   "erklaerung": "Sentences 8–10: a short favourite text for a few minutes, recording yourself.",
+   "gruende": [
+    "Sentence 8 says long sessions aren't needed.",
+    "No listener is involved.",
+    "It sums up the suggestion.",
+    "It suggests one text before bed."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "わけにもいかない: can't very well.",
+   "beispiel": "There's a test tomorrow, so I can't very well skip."
+  },
+  "g2": {
+   "bedeutung": "ようになる: come to.",
+   "beispiel": "I've started getting up early."
+  },
+  "g3": {
+   "bedeutung": "うちに: while …-ing.",
+   "beispiel": "I memorised it while hearing it again and again."
+  }
+ },
+ "saetze": {
+  "1": "That's because silent reading is faster, and you can't read aloud with people nearby.",
+  "3": "Reading with only your eyes, you tend to skip past unknown words and move on.",
+  "4": "But when you try to say it aloud, you always stop where you don't know the reading.",
+  "5": "You come to see clearly what you don't know.",
+  "6": "Also, as you repeat it many times, the phrasing and rhythm stay with you.",
+  "7": "There's no need to spend a long time every day.",
+  "8": "Pick one short news item or passage you like and read it for about five minutes before bed.",
+  "9": "If you record your voice on your phone, you can also check how it changes after a week."
+ }
+}

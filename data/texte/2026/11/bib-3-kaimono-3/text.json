@@ -1,0 +1,331 @@
+{
+  "id": "bib-3-kaimono-3",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Die Liste vor dem Einkauf",
+  "title": [
+    {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "メモ", "g": "Notiz", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "まで", "g": "sogar"},
+        {"t": "、"},
+        {"t": "かご", "g": "Korb", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Supermarkt lege ich oft auch Dinge in den Korb, die ich gar nicht kaufen wollte."
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "heimkommen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "残っていた", "r": "のこっていた", "ruby": [["残", "のこ"], ["っていた", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Manchmal habe ich erst zu Hause gemerkt, dass noch etwas vom selben da war."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "losgehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "調べて", "r": "しらべて", "ruby": [["調", "しら"], ["べて", ""]], "b": "調べる", "g": "nachschlagen", "j": 4},
+        {"t": "、"},
+        {"t": "足りない", "r": "たりない", "ruby": [["足", "た"], ["りない", ""]], "b": "足りる", "g": "genügen", "j": 4, "bg": "reichen"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g1", "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb sehe ich neuerdings vor dem Losgehen immer in der Küche nach und schreibe auf einen Zettel, was fehlt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "先", "r": "さき", "g": "zuerst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "か", "g": "(かどうか = ob)"},
+        {"t": "どう", "g": "(かどうか = ob)", "j": 5},
+        {"t": "か", "g": "(かどうか = ob)"},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "考えるように", "r": "かんがえるように", "ruby": [["考", "かんが"], ["えるように", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch wenn mir billige Süßigkeiten ins Auge fallen, überlege ich erst einmal, ob ich sie wirklich brauche."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "一か月", "r": "いっかげつ", "ruby": [["一", "いっ"], ["か", ""], ["月", "げつ"]], "g": "ein Monat"},
+        {"t": "、"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "だけ", "g": "nur", "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Einen Monat nach Beginn dieser Methode gebe ich nicht nur weniger aus, auch das Einkaufen geht schneller."
+    },
+    {
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すてる", "g": "wegwerfen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Dass ich weniger Essen wegwerfe, ist ebenfalls eine erfreuliche Veränderung."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにする",
+      "j": 3,
+      "de": "„sich entscheiden, … zu tun“.",
+      "ex": "{毎朝|まいあさ}{歩|ある}くことにした。",
+      "exDe": "Ich habe beschlossen, jeden Morgen zu gehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜だけでなく",
+      "j": 3,
+      "de": "„nicht nur … (sondern auch)“.",
+      "ex": "この{店|みせ}は{安|やす}いだけでなく、{近|ちか}い。",
+      "exDe": "Der Laden ist nicht nur günstig, sondern auch nah."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がメモを書くようになったのはなぜか。",
+      "qDe": "Warum schreibt die Person jetzt eine Liste?",
+      "options": ["よく行くスーパーが、前より遠くなったから。", "店の人に、メモを使うようにすすめられたから。", "料理の作り方を、忘れないようにするため。", "いらない物や、家にある物まで買うことがあったから。"],
+      "answer": 3,
+      "explain": "Sätze 1 bis 3: Ungeplantes und Doppeltes landete im Korb.",
+      "evidence": [0, 1, 2],
+      "why": [
+        {
+          "de": "Die Entfernung spielt keine Rolle.",
+          "ja": "店の遠さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Rat eines Verkäufers steht nichts da.",
+          "ja": "店の人の話は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Rezepte geht es nicht.",
+          "ja": "料理の作り方の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Ungeplantes und noch Vorhandenes.",
+          "ja": "買うつもりのない物や、家にある物を買ってしまったからです。",
+          "stellen": [[0, "買うつもりのなかった物"], [1, "同じ物がまだ残っていた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "メモは、いつ、どのように作るか。",
+      "qDe": "Wann und wie entsteht die Liste?",
+      "options": ["一か月に一度、必要な物をまとめて書く。", "店に着いてから、安い物を見て書く。", "出かける前に、台所で足りない物を確かめて書く。", "家に帰ってから、買った物を全部書く。"],
+      "answer": 2,
+      "explain": "Satz 3: vor dem Losgehen die Küche prüfen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Einmal im Monat steht nicht da.",
+          "ja": "一か月は、続けた長さです。",
+          "stellen": [[5, "始めて一か月"]]
+        },
+        {
+          "de": "Die Liste entsteht zu Hause, nicht im Laden.",
+          "ja": "店に着く前に書きます。",
+          "stellen": [[2, "出かける前に"]]
+        },
+        {
+          "de": "„Küche prüfen“ wird zu „bestätigen, was fehlt“.",
+          "ja": "出かける前に台所を調べて書きます。",
+          "stellen": [[2, "出かける前に必ず台所を調べて"]]
+        },
+        {
+          "de": "Gekauftes wird nicht nachträglich notiert.",
+          "ja": "帰ってから書くのではありません。",
+          "stellen": [[2, "出かける前に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "安いおかしを見たとき、{筆者|ひっしゃ}はどうするようにしているか。",
+      "qDe": "Was tut die Person bei billigen Süßigkeiten?",
+      "options": ["すぐには買わず、本当にいるかどうかを考える。", "安いうちに、多めに買っておく。", "おかしを売っている所には、行かないようにする。", "メモに書き足して、次の週に買う。"],
+      "answer": 0,
+      "explain": "Satz 5: erst überlegen, ob es nötig ist.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das entspricht „einmal überlegen, ob es nötig ist“.",
+          "ja": "必要かどうか、一度考えます。",
+          "stellen": [[4, "本当に必要かどうか、一度考える"]]
+        },
+        {
+          "de": "Vorratskäufe passen nicht zum Text.",
+          "ja": "多く買うとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Bereich wird nicht gemieden.",
+          "ja": "目に入ることはあります。",
+          "stellen": [[4, "目に入っても"]]
+        },
+        {
+          "de": "Vom Nachtragen für später steht nichts da.",
+          "ja": "次の週の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt?",
+      "options": ["お金は{減|へ}ったが、買い物は長くかかるようになった。", "お金も時間も、前ほどかからなくなった。", "始めたばかりなので、{結果|けっか}はまだ{分|わ}からない。", "すてる食べ物が、前より多くなった。"],
+      "answer": 1,
+      "explain": "Sätze 6 und 7: weniger Geld, weniger Zeit, weniger Weggeworfenes.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Zeit ist kürzer geworden.",
+          "ja": "買い物の時間は{短|みじか}くなりました。",
+          "stellen": [[5, "時間も短くなった"]]
+        },
+        {
+          "de": "Beide Ergebnisse aus Satz 6 sind zusammengefasst.",
+          "ja": "使うお金が{減|へ}って、時間も{短|みじか}くなりました。",
+          "stellen": [[5, "使うお金が減った"], [5, "時間も短くなった"]]
+        },
+        {
+          "de": "Nach einem Monat gibt es schon Ergebnisse.",
+          "ja": "一か月続けて、{結果|けっか}が出ています。",
+          "stellen": [[5, "一か月"]]
+        },
+        {
+          "de": "Es wird weniger weggeworfen.",
+          "ja": "すてる物は少なくなりました。",
+          "stellen": [[6, "少なくなった"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

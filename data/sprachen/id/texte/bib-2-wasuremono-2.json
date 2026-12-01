@@ -1,0 +1,112 @@
+{
+ "titel": "Sehari tanpa ponsel",
+ "woerter": {
+  "Telefon, Handy": "telepon, ponsel",
+  "(Objekt)": "(objek)",
+  "vergessen": "lupa",
+  "ein Tag": "satu hari",
+  "heute früh": "tadi pagi",
+  "Smartphone": "ponsel pintar",
+  "Zuhause": "rumah (sendiri)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Firma": "perusahaan",
+  "an": "untuk",
+  "gehen": "pergi",
+  "Anfang": "awal",
+  "(Thema)": "(topik)",
+  "sehr": "sangat",
+  "Sorge": "khawatir",
+  "ist": "adalah",
+  "(Vergangenheit)": "(lampau)",
+  "Karte": "kartu",
+  "auch": "juga",
+  "Zeit": "waktu",
+  "immer": "selalu",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "sehen": "melihat",
+  "aus": "dari",
+  "auch, selbst": "juga",
+  "Bahnhof": "stasiun",
+  "(Zugehörigkeit)": "(dari)",
+  "Uhr": "pukul",
+  "Weg": "jalan",
+  "Laden": "toko",
+  "Mensch, Person": "orang",
+  "fragen": "bertanya",
+  "Mittagspause": "istirahat siang",
+  "Spiel": "permainan",
+  "machen": "membuat",
+  "und": "dan",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "denken": "berpikir",
+  "als (Vergleich)": "daripada",
+  "schön, macht Spaß": "menyenangkan",
+  "werden": "menjadi",
+  "ab und zu": "sesekali",
+  "hinlegen, stellen": "meletakkan",
+  "losgehen": "berangkat",
+  "gut": "enak, harum",
+  "alle (Anrede)": "semuanya (sapaan)",
+  "einmal": "sekali",
+  "ausprobieren": "mencoba",
+  "(〜てみる) ausprobieren": "mencoba",
+  "bitte": "tolong"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang terjadi pagi itu?",
+   "erklaerung": "Kalimat 1: ponsel tertinggal di rumah.",
+   "gruende": [
+    "Tetap pergi ke kantor.",
+    "Benar: ponsel tertinggal di rumah.",
+    "Tidak membeli.",
+    "Ada di rumah."
+   ]
+  },
+  {
+   "frage": "Mengapa khawatir?",
+   "erklaerung": "Kalimat 3: peta dan jam biasanya dari ponsel.",
+   "gruende": [
+    "Tidak takut rekan.",
+    "Jam stasiun berfungsi.",
+    "Benar: peta dan jam biasanya dari ponsel.",
+    "Bukan soal makan siang."
+   ]
+  },
+  {
+   "frage": "Apa kesimpulannya?",
+   "erklaerung": "Kalimat 7: sesekali pergi tanpa ponsel itu baik.",
+   "gruende": [
+    "Tidak menyarankan dua ponsel.",
+    "Hanya sesekali.",
+    "Mengobrol menyenangkan.",
+    "Benar: sesekali pergi tanpa ponsel itu baik."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 地図?",
+   "erklaerung": "地図 dibaca ちず.",
+   "gruende": [
+    "Benar: 地図 dibaca ちず.",
+    "ちかく ditulis 近く.",
+    "じかん ditulis 時間.",
+    "とけい ditulis 時計."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk ない) + で: tanpa …",
+   "beispiel": "Saya berangkat tanpa sarapan."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja (bentuk て) + みる: mencoba …",
+   "beispiel": "Saya coba pakai baju ini."
+  }
+ },
+ "saetze": {
+  "0": "Tadi pagi saya pergi ke kantor dan ponsel tertinggal di rumah.",
+  "2": "Sebab peta dan jam selalu saya lihat di ponsel.",
+  "6": "Menurut saya, sesekali pergi tanpa ponsel juga bagus."
+ }
+}

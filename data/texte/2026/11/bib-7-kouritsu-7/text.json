@@ -1,0 +1,466 @@
+{
+  "id": "bib-7-kouritsu-7",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die Falle der Effizienz",
+  "title": [
+    {"t": "効率", "r": "こうりつ", "g": "Effizienz", "j": 1},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "追う", "r": "おう", "ruby": [["追", "お"], ["う", ""]], "g": "folgen", "j": 3},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "落とし穴", "r": "おとしあな", "ruby": [["落", "お"], ["とし", ""], ["穴", "あな"]], "g": "Falle"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "限られた", "r": "かぎられた", "ruby": [["限", "かぎ"], ["られた", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "より", "g": "als (Vergleich)", "j": 3},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "こなす", "g": "bewältigen"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "さまざまな", "b": "さまざま", "g": "vielfältig", "j": 3},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "番組", "r": "ばんぐみ", "g": "Sendung", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "紹介", "r": "しょうかい", "g": "Vorstellung", "j": 4},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "移動中", "r": "いどうちゅう", "g": "unterwegs"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音声", "r": "おんせい", "g": "Ton, Audio"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "学び", "r": "まなび", "ruby": [["学", "まな"], ["び", ""]], "b": "学ぶ", "g": "Lernen", "j": 3},
+        {"t": "、"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "返信", "r": "へんしん", "g": "Antwort"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "済ませ", "r": "すませ", "ruby": [["済", "す"], ["ませ", ""]], "b": "済む", "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "、"},
+        {"t": "ニュース", "g": "Nachrichten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動画", "r": "どうが", "g": "Video"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "速度", "r": "そくど", "g": "Geschwindigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "上げて", "r": "あげて", "ruby": [["上", "あ"], ["げて", ""]], "b": "上げる", "g": "erheben", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Unterwegs lernt man per Smartphone-Audio, beim Essen erledigt man Antworten, und Nachrichtenvideos schaut man beschleunigt."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "、"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "すき間", "r": "すきま", "ruby": [["すき", ""], ["間", "ま"]], "g": "Lücke", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どんどん", "g": "immer weiter", "j": 4},
+        {"t": "埋められて", "r": "うめられて", "ruby": [["埋", "う"], ["められて", ""]], "b": "埋める", "g": "füllen", "j": 3},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "むだ", "g": "Verschwendung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "なくせば", "b": "なくす", "g": "verlieren", "j": 5},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増える", "r": "ふえる", "ruby": [["増", "ふ"], ["える", ""]], "g": "zunehmen", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "考えている", "r": "かんがえている", "ruby": [["考", "かんが"], ["えている", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "空いた", "r": "あいた", "ruby": [["空", "あ"], ["いた", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "新たな", "r": "あらたな", "ruby": [["新", "あら"], ["たな", ""]], "b": "新た", "g": "neu", "j": 3},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入り込み", "r": "はいりこみ", "ruby": [["入", "はい"], ["り", ""], ["込", "こ"], ["み", ""]], "b": "入り込む", "g": "sich einschleichen"},
+        {"t": "、"},
+        {"t": "忙しさ", "r": "いそがしさ", "ruby": [["忙", "いそが"], ["しさ", ""]], "g": "Geschäftigkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "増して", "r": "まして", "ruby": [["増", "ま"], ["して", ""]], "b": "増す", "g": "zunehmen", "j": 3},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In Wirklichkeit schieben sich jedoch nicht selten neue Termine in die freie Zeit, und die Hektik nimmt sogar zu."
+    },
+    {
+      "tokens": [
+        {"t": "速く", "r": "はやく", "ruby": [["速", "はや"], ["く", ""]], "b": "速い", "g": "schnell", "j": 5},
+        {"t": "片づける", "r": "かたづける", "ruby": [["片", "かた"], ["づける", ""]], "g": "erledigen, aufräumen", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "高まる", "r": "たかまる", "ruby": [["高", "たか"], ["まる", ""]], "g": "steigen", "j": 3, "gr": "g1"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g1"},
+        {"t": "、"},
+        {"t": "引き受ける", "r": "ひきうける", "ruby": [["引", "ひ"], ["き", ""], ["受", "う"], ["ける", ""]], "g": "übernehmen", "j": 2},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ふくらむ", "g": "anschwellen", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Denn je besser man Dinge schnell erledigt, desto mehr wächst auch die Menge, die man übernimmt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "さらに", "g": "außerdem", "j": 3},
+        {"t": "見過ごせない", "r": "みすごせない", "ruby": [["見過", "みす"], ["ごせない", ""]], "b": "見過ごせる", "g": "übersehen können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "効率", "r": "こうりつ", "g": "Effizienz", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "物差し", "r": "ものさし", "ruby": [["物差", "ものさ"], ["し", ""]], "g": "Maßstab", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "測れない", "r": "はかれない", "ruby": [["測", "はか"], ["れない", ""]], "b": "測れる", "g": "messbar sein"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "切り捨てられやすい", "r": "きりすてられやすい", "ruby": [["切", "き"], ["り", ""], ["捨", "す"], ["てられやすい", ""]], "b": "切り捨てる", "g": "leicht gestrichen", "bg": "wegschneiden, streichen"},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nicht übersehen darf man außerdem, dass leicht aussortiert wird, was sich mit dem Maßstab der Effizienz nicht messen lässt."
+    },
+    {
+      "tokens": [
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ながめて", "b": "ながめる", "g": "betrachten", "j": 3},
+        {"t": "ぼんやり", "g": "gedankenverloren", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "成果", "r": "せいか", "g": "Ergebnis", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "残らない", "r": "のこらない", "ruby": [["残", "のこ"], ["らない", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Zielloses Plaudern mit Freunden oder gedankenverlorenes Schauen aus dem Fenster bleiben nicht als Ergebnis zurück."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "思いがけない", "r": "おもいがけない", "ruby": [["思", "おも"], ["いがけない", ""]], "b": "思いがける", "g": "unerwartet", "j": 2},
+        {"t": "発想", "r": "はっそう", "g": "Einfall", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "深い", "r": "ふかい", "ruby": [["深", "ふか"], ["い", ""]], "g": "tief", "j": 4},
+        {"t": "つながり", "g": "Verbindung", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "余白", "r": "よはく", "g": "Freiraum"},
+        {"t": "から", "g": "aus"},
+        {"t": "生まれる", "r": "うまれる", "ruby": [["生", "う"], ["まれる", ""]], "g": "entstehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Doch unerwartete Einfälle und tiefe Verbindungen zu Menschen entstehen oft aus solchen Freiräumen."
+    },
+    {
+      "tokens": [
+        {"t": "手段", "r": "しゅだん", "g": "Mittel", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "効率", "r": "こうりつ", "g": "Effizienz", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ま", "g": "(いつのまにか = unversehens)", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なれば", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なん", "g": "was", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "節約", "r": "せつやく", "g": "Sparen", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分からなく", "r": "わからなく", "ruby": [["分", "わ"], ["からなく", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wird die Effizienz, die ein Mittel sein sollte, unversehens zum Zweck, weiß man nicht mehr, wofür man Zeit spart."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "速く", "r": "はやく", "ruby": [["速", "はや"], ["く", ""]], "b": "速い", "g": "schnell", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "あえて", "g": "bewusst, absichtlich", "j": 1, "gr": "g2"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かける", "g": "(橋をかける = eine Brücke bauen)", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意思", "r": "いし", "g": "Wille", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "選び分ける", "r": "えらびわける", "ruby": [["選", "えら"], ["び", ""], ["分", "わ"], ["ける", ""]], "g": "gezielt auswählen"},
+        {"t": "心がけ", "r": "こころがけ", "ruby": [["心", "こころ"], ["がけ", ""]], "g": "Bemühen, Haltung", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Kommt es nicht darauf an, aus eigenem Willen zu wählen, was man beschleunigt und wofür man sich bewusst Zeit nimmt?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ほど",
+      "j": 2,
+      "de": "„je …, desto“ (mit も).",
+      "ex": "{調|しら}べるほど、{疑問|ぎもん}も{増|ふ}える。",
+      "exDe": "Je mehr man forscht, desto mehr Fragen."
+    },
+    {
+      "id": "g2",
+      "pattern": "あえて",
+      "j": 2,
+      "de": "„bewusst, absichtlich (obwohl nicht nötig)“.",
+      "ex": "あえて{歩|ある}いて{帰|かえ}った。",
+      "exDe": "Ich ging bewusst zu Fuß heim."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{無駄|むだ}をなくしても忙しさが減らないのは、なぜか。",
+      "qDe": "Warum wird man trotz Effizienz nicht weniger beschäftigt?",
+      "options": ["速く作業すると失敗が増え、やり直しが必要になるから。", "本や番組の方法が、まちがっていることが多いから。", "生まれた時間に、別の用事がどんどん加わるから。", "友人と話す時間が、長くなりすぎるから。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Freie Zeit füllt sich, die Last wächst mit dem Tempo.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Fehler durch Tempo werden nicht erwähnt.",
+          "ja": "失敗の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Methoden werden nicht als falsch bezeichnet.",
+          "ja": "方法がまちがいだとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt neue Termine in den Lücken.",
+          "ja": "空いた時間に新しい予定が入るからです。",
+          "stellen": [[4, "新たな予定が入り込み"]]
+        },
+        {
+          "de": "Solche Gespräche gehen eher verloren.",
+          "ja": "話す時間は減りやすいです。",
+          "stellen": [[6, "切り捨てられやすい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{効率|こうりつ}の物差しでは測れないもの」の例はどれか。",
+      "qDe": "Was lässt sich nicht mit Effizienz messen?",
+      "options": ["用のないおしゃべりや、ぼんやりする時間。", "移動の間に、音声で語学を勉強した時間。", "食事と同時に、返信を終わらせた回数。", "速度を上げて見終えた、動画の本数。"],
+      "answer": 0,
+      "explain": "Satz 8: zielloses Reden und Träumen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt Gespräche ohne Zweck und das Träumen.",
+          "ja": "{目的|もくてき}のない会話やぼんやりする時間です。",
+          "stellen": [[7, "目的もなく友人と話す時間"]]
+        },
+        {
+          "de": "Das ist gerade ein Effizienzbeispiel.",
+          "ja": "{効率|こうりつ}を上げる例です。",
+          "stellen": [[1, "音声で学び"]]
+        },
+        {
+          "de": "Auch das ist Zeitoptimierung.",
+          "ja": "これも{効率|こうりつ}の例です。",
+          "stellen": [[1, "返信を済ませ"]]
+        },
+        {
+          "de": "Zählbares schnelles Schauen ist messbar.",
+          "ja": "数えられるものです。",
+          "stellen": [[1, "速度を上げて見る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「手段であるはずの{効率|こうりつ}がいつのまにか{目的|もくてき}になれば」とあるが、その{結果|けっか}はどうなるか。",
+      "qDe": "Was folgt, wenn Effizienz zum Selbstzweck wird?",
+      "options": ["{節約|せつやく}した時間が、自然にお金に変わるようになる。", "周りの人が、{自分|じぶん}の予定を決めてくれるようになる。", "仕事の成果が、まったく出なくなってしまう。", "時間を浮かせる理由そのものが、見えなくなる。"],
+      "answer": 3,
+      "explain": "Satz 10: Man weiß nicht mehr, wozu man Zeit spart.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Von Geld ist keine Rede.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fremdbestimmung wird nicht genannt.",
+          "ja": "他人が決める話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ausbleibende Ergebnisse werden nicht behauptet.",
+          "ja": "成果が出ないとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Der Zweck des Sparens geht verloren.",
+          "ja": "何のための{節約|せつやく}か{分|わ}からなくなります。",
+          "stellen": [[9, "何のために時間を節約するのかが分からなくなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["{効率|こうりつ}を高める工夫は、すべて捨てるべきである。", "急ぐ場面とゆっくりする場面を、自ら判断することが重要だ。", "空いた時間には、必ず新しい勉強を入れるのがよい。", "成果の残らない時間は、できるだけ減らすべきだ。"],
+      "answer": 1,
+      "explain": "Satz 11: selbst wählen, wann schnell und wann langsam.",
+      "evidence": [10],
+      "why": [
+        {
+          "de": "Alle Methoden zu verwerfen verlangt der Text nicht.",
+          "ja": "工夫を全部捨てろとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die bewusste eigene Wahl.",
+          "ja": "{自分|じぶん}で{選|えら}び{分|わ}けることが大切です。",
+          "stellen": [[10, "自分の意思で選び分ける"]]
+        },
+        {
+          "de": "Genau dieses Vollstopfen wird kritisiert.",
+          "ja": "予定を入れすぎる問題を{指摘|してき}しています。",
+          "stellen": [[4, "忙しさはかえって増して"]]
+        },
+        {
+          "de": "Gerade diese Zeiten werden verteidigt.",
+          "ja": "余白は大切だと言っています。",
+          "stellen": [[8, "余白から生まれる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

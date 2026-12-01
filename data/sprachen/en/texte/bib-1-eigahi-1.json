@@ -1,0 +1,97 @@
+{
+ "titel": "Film day",
+ "woerter": {
+  "Film, Kino": "film",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "jeden Monat": "every month",
+  "der Erste (Monatstag)": "the first of the month",
+  "(Thema)": "(topic)",
+  "(Subjekt)": "(subject)",
+  "billig": "cheap",
+  "ist": "is",
+  "immer": "always",
+  "1900 Yen": "1,900 yen",
+  "diese, jene": "that",
+  "1200 Yen": "1,200 yen",
+  "nächsten Monat": "next month",
+  "Sonntag": "Sunday",
+  "Freund, Freundin": "friend",
+  "Mira (Name)": "Mira (name)",
+  "gehen": "to go",
+  "danach": "after, later",
+  "Restaurant": "restaurant",
+  "hineingehen": "to go into",
+  "erzählen, sprechen": "to tell, to talk",
+  "Popcorn": "popcorn",
+  "auch": "also",
+  "essen": "to eat",
+  "Bahnhof": "station",
+  "vor": "before",
+  "elf Uhr": "eleven o'clock",
+  "treffen": "to meet",
+  "sehr": "very",
+  "Vorfreude": "looking forward",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)"
+ },
+ "fragen": [
+  {
+   "frage": "How much is a film on the first?",
+   "erklaerung": "Sentence 2: 1,200 yen.",
+   "gruende": [
+    "That is the usual price.",
+    "Sentence 2: 1,200 yen.",
+    "200 is not stated.",
+    "2,200 is not stated."
+   ]
+  },
+  {
+   "frage": "Who will “I” go with?",
+   "erklaerung": "Sentence 4: with Mira.",
+   "gruende": [
+    "No mother is mentioned.",
+    "No teacher.",
+    "Sentence 4: with Mira.",
+    "It is two people."
+   ]
+  },
+  {
+   "frage": "What will they do after the film?",
+   "erklaerung": "Sentence 5: go to a restaurant and talk.",
+   "gruende": [
+    "It restates talking at a restaurant.",
+    "No second film.",
+    "They go out first.",
+    "No shopping."
+   ]
+  },
+  {
+   "frage": "How is 一日 read as a date?",
+   "erklaerung": "As a date: ついたち.",
+   "gruende": [
+    "いちにち means one whole day.",
+    "This reading is wrong here.",
+    "This reading is not used.",
+    "The first of the month is ついたち."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + が: but …",
+   "beispiel": "It's pricey but good."
+  },
+  "g2": {
+   "bedeutung": "Noun + の後で: after …",
+   "beispiel": "We talk after class."
+  }
+ },
+ "saetze": {
+  "0": "The first day of every month is a cheap movie day.",
+  "1": "It's usually 1,900 yen, but on that day it's 1,200 yen.",
+  "3": "I'm going with my friend Mira.",
+  "4": "After the movie, we'll go to a restaurant and talk."
+ }
+}

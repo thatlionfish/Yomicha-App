@@ -1,0 +1,278 @@
+{
+  "id": "bib-1-mail-1",
+  "date": "2026-11-24",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 1,
+  "titleDe": "E-Mail: Gehen wir ins Kino?",
+  "title": [
+    {"t": "えいが", "g": "Film; えいがに行く = ins Kino gehen", "j": 5},
+    {"t": "に"},
+    {"t": "行きません", "r": "いきません", "ruby": [["行", "い"], ["きません", ""]], "b": "行く", "g": "gehen", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "、"},
+        {"t": "こんにちは", "g": "hallo, guten Tag", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "こんど", "g": "nächstes Mal, demnächst", "j": 4},
+        {"t": "の"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen; いっしょに = zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "えいが", "g": "Film; えいがに行く = ins Kino gehen", "j": 5},
+        {"t": "を"},
+        {"t": "見ません", "r": "みません", "ruby": [["見", "み"], ["ません", ""]], "b": "見る", "g": "sehen, schauen", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wollen wir am nächsten freien Tag zusammen einen Film sehen?"
+    },
+    {
+      "tokens": [
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; 〜の前 = vor …", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "えいがかん", "g": "Kino", "j": 5},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sich befinden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor dem Bahnhof gibt es ein großes Kino."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; 〜の前 = vor …", "j": 5},
+        {"t": "に"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Komm bitte um zwei Uhr nachmittags vor den Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "えいが", "g": "Film; えいがに行く = ins Kino gehen", "j": 5, "gr": "g2"},
+        {"t": "の", "gr": "g2"},
+        {"t": "あと", "g": "danach; 〜のあとで = nach …", "j": 5, "gr": "g2"},
+        {"t": "で", "gr": "g2"},
+        {"t": "、"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "で"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を"},
+        {"t": "食べましょう", "r": "たべましょう", "ruby": [["食", "た"], ["べましょう", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Nach dem Film lass uns im Café Kuchen essen."
+    },
+    {
+      "tokens": [
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "は"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "えいが", "g": "Film; えいがに行く = ins Kino gehen", "j": 5},
+        {"t": "を"},
+        {"t": "見たい", "r": "みたい", "ruby": [["見", "み"], ["たい", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "へんじ", "g": "Antwort", "j": 4},
+        {"t": "を"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ユキ", "g": "Yuki (Name)"},
+        {"t": "より", "g": "von (am Briefende)"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ませんか",
+      "j": 5,
+      "de": "Einladung: „Wollen wir nicht …?“, „Hast du Lust …?“",
+      "ex": "いっしょにおちゃを{飲|の}みませんか。",
+      "exDe": "Wollen wir zusammen Tee trinken?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のあとで",
+      "j": 5,
+      "de": "Nomen + のあとで: „nach …“.",
+      "ex": "{仕事|しごと}のあとで、{買|か}いものをします。",
+      "exDe": "Nach der Arbeit gehe ich einkaufen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ましょう",
+      "j": 5,
+      "de": "„Lass uns …“: freundlicher Vorschlag.",
+      "ex": "{少|すこ}し{休|やす}みましょう。",
+      "exDe": "Lass uns kurz Pause machen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで、ユキさんがいちばん{言|い}いたいことは何ですか。",
+      "qDe": "Was will Yuki in dieser E-Mail vor allem sagen?",
+      "options": ["いっしょにえいがを見たい", "えいがかんではたらきたい", "ケーキを{作|つく}りたい", "えきに行きたくない"],
+      "answer": 0,
+      "explain": "Satz 2: いっしょにえいがを見ませんか – eine Einladung ins Kino.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "えいがを見ませんか ist die Einladung – darum geht es in der ganzen E-Mail.",
+          "ja": "ユキさんは、いっしょにえいがを見たいです。",
+          "stellen": [[1, "いっしょにえいがを見ませんか"]]
+        },
+        {
+          "de": "Vom Arbeiten im Kino steht nichts da.",
+          "ja": "はたらきたいとは書いてありません。",
+          "stellen": [[1, "えいがを見ませんか"]]
+        },
+        {
+          "de": "Kuchen will Yuki nach dem Film essen, nicht selbst backen.",
+          "ja": "ケーキは{作|つく}りません。カフェで食べます。",
+          "stellen": [[4, "カフェでケーキを食べましょう"]]
+        },
+        {
+          "de": "Das Gegenteil: Der Bahnhof ist der Treffpunkt.",
+          "ja": "えきの前で{会|あ}いたいです。",
+          "stellen": [[3, "えきの前に来てください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "二人はどこで{会|あ}いますか。",
+      "qDe": "Wo treffen sich die beiden?",
+      "options": ["えいがかんの中", "えきの前", "カフェ", "ミラさんのうち"],
+      "answer": 1,
+      "explain": "Satz 4: 午後二時に、えきの前に来てください – vor dem Bahnhof.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das Kino steht vor dem Bahnhof, getroffen wird sich aber draußen vor dem Bahnhof.",
+          "ja": "{会|あ}うのはえいがかんの中ではありません。",
+          "stellen": [[3, "えきの前に来てください"]]
+        },
+        {
+          "de": "午後二時に、えきの前に来てください – Treffpunkt ist vor dem Bahnhof.",
+          "ja": "二人はえきの前で{会|あ}います。",
+          "stellen": [[3, "えきの前に来てください"]]
+        },
+        {
+          "de": "Ins Café geht es erst nach dem Film.",
+          "ja": "カフェは、えいがのあとで行くところです。",
+          "stellen": [[4, "えいがのあとで"]]
+        },
+        {
+          "de": "Von Miras Zuhause ist nicht die Rede.",
+          "ja": "ミラさんのうちは出てきません。",
+          "stellen": [[3, "えきの前"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "えいがのあとで、何をしますか。",
+      "qDe": "Was machen sie nach dem Film?",
+      "options": ["えきに行く", "ケーキを食べる", "うちにかえる", "テレビを見る"],
+      "answer": 1,
+      "explain": "Satz 5: カフェでケーキを食べましょう – im Café Kuchen essen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Zum Bahnhof geht man vor dem Film, nämlich zum Treffen.",
+          "ja": "えきはえいがの前に行くところです。",
+          "stellen": [[3, "えきの前に来てください"]]
+        },
+        {
+          "de": "えいがのあとで、カフェでケーキを食べましょう – danach gibt es Kuchen im Café.",
+          "ja": "えいがのあとで、ケーキを食べます。",
+          "stellen": [[4, "ケーキを食べましょう"]]
+        },
+        {
+          "de": "Vom Heimgehen steht nichts da – vorgeschlagen wird das Café.",
+          "ja": "かえるとは書いてありません。",
+          "stellen": [[4, "カフェで"]]
+        },
+        {
+          "de": "Fernsehen kommt nicht vor; es geht um einen Film im Kino.",
+          "ja": "テレビは出てきません。",
+          "stellen": [[4, "ケーキを食べましょう"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「大きい」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 大きい?",
+      "options": ["おおきい", "おきい", "だいきい", "たいきい"],
+      "answer": 0,
+      "explain": "大きい liest man おおきい (groß).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "大きい hat ein langes お: おおきい.",
+          "ja": "「大きい」は「おおきい」と読みます。",
+          "stellen": [[2, "大きい"]]
+        },
+        {
+          "de": "Das お muss lang sein: おお, nicht nur お.",
+          "ja": "「お」はながいです。「おお」です。",
+          "stellen": [[2, "大きい"]]
+        },
+        {
+          "de": "だい liest man 大 in Wörtern wie 大学, nicht im Adjektiv 大きい.",
+          "ja": "「だい」は「大学」の読み方です。",
+          "stellen": [[2, "大きい"]]
+        },
+        {
+          "de": "たい kommt in Wörtern wie 大切 vor; hier heißt es おお.",
+          "ja": "「たい」は「大切（たいせつ）」の読み方です。",
+          "stellen": [[2, "大きい"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

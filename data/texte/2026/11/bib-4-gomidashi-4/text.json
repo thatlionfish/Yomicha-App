@@ -1,0 +1,373 @@
+{
+  "id": "bib-4-gomidashi-4",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Ein Wort am Morgen",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ひとこと", "g": "ein Wort, ein Satz", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アパート", "g": "Wohnung (im Mietshaus)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住み", "r": "すみ", "ruby": [["住", "す"], ["み", ""]], "b": "住む", "g": "wohnen", "j": 5, "gr": "g1"},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4, "gr": "g1"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "知らなかった", "r": "しらなかった", "ruby": [["知", "し"], ["らなかった", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich gerade in meine jetzige Wohnung gezogen war, kannte ich kein einziges Gesicht aus der Nachbarschaft."
+    },
+    {
+      "tokens": [
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Heimkehr", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おそく", "b": "おそい", "g": "spät", "j": 5},
+        {"t": "、"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "過ごす", "r": "すごす", "ruby": [["過", "す"], ["ごす", ""]], "g": "verbringen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn ich kam spät von der Arbeit und verbrachte freie Tage meist im Zimmer."
+    },
+    {
+      "tokens": [
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ごみ出し", "r": "ごみだし", "ruby": [["ごみ", ""], ["出", "だ"], ["し", ""]], "g": "Müll rausbringen"},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Anlass zur Veränderung war das Hinausbringen des Mülls jeden Dienstagmorgen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "年配", "r": "ねんぱい", "g": "älter (Mensch)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "会う", "r": "あう", "ruby": [["会", "あ"], ["う", ""]], "g": "treffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn ich zur selben Zeit hinausgehe, treffe ich oft eine ältere Frau aus dem Erdgeschoss."
+    },
+    {
+      "tokens": [
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "下げる", "r": "さげる", "ruby": [["下", "さ"], ["げる", ""]], "g": "senken; 頭を下げる = nicken", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "思い切って", "r": "おもいきって", "ruby": [["思", "おも"], ["い", ""], ["切", "き"], ["って", ""]], "b": "思い切る", "g": "sich ein Herz fassen"},
+        {"t": "「"},
+        {"t": "冷えます", "r": "ひえます", "ruby": [["冷", "ひ"], ["えます", ""]], "b": "冷える", "g": "kalt werden", "j": 4},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけた", "b": "かける", "g": "(電話をかける = anrufen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Anfangs neigte ich nur den Kopf, doch an einem kalten Morgen fasste ich mir ein Herz und sagte: „Frisch heute, nicht wahr?“"
+    },
+    {
+      "tokens": [
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "笑顔", "r": "えがお", "g": "Lächeln", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できた", "b": "できる", "g": "neu eröffnen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Frau lächelte und erzählte mir, dass in der Nähe eine gute Bäckerei eröffnet hatte."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "以来", "r": "いらい", "g": "seitdem", "j": 3},
+        {"t": "、"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Seitdem sind kurze Gespräche zur Gewohnheit geworden."
+    },
+    {
+      "tokens": [
+        {"t": "親しい", "r": "したしい", "ruby": [["親", "した"], ["しい", ""]], "g": "vertraut, eng", "j": 3},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Enge Freundinnen sind wir nicht."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知っている", "r": "しっている", "ruby": [["知", "し"], ["っている", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "じしん", "g": "Erdbeben", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "心強い", "r": "こころづよい", "ruby": [["心強", "こころづよ"], ["い", ""]], "g": "beruhigend", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem finde ich, dass es bei Erdbeben oder Krankheit beruhigt, jemanden in der Nähe zu haben, dessen Gesicht und Namen man kennt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜始める",
+      "j": 4,
+      "de": "„anfangen zu …“.",
+      "ex": "{日記|にっき}を{書|か}き{始|はじ}めた。",
+      "exDe": "Ich habe angefangen, Tagebuch zu schreiben."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜というわけではない",
+      "j": 3,
+      "de": "„nicht, dass … wäre“.",
+      "ex": "{嫌|きら}いというわけではない。",
+      "exDe": "Nicht, dass ich es nicht mag."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が近所の人を知らなかったのは、なぜか。",
+      "qDe": "Warum kannte die Person niemanden?",
+      "options": ["ごみを出す日が決まっていなかったから。", "帰る時間がおそく、休日も外に出ないことが多かったから。", "近所の人が、あいさつを返してくれなかったから。", "アパートに、ほかの人がだれも住んでいなかったから。"],
+      "answer": 1,
+      "explain": "Satz 2: spät zurück und frei zu Hause.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Der Tag stand fest.",
+          "ja": "毎週火曜日です。",
+          "stellen": [[2, "毎週火曜日"]]
+        },
+        {
+          "de": "Beide Gründe sind umschrieben.",
+          "ja": "帰りがおそく、休みは部屋にいました。",
+          "stellen": [[1, "帰りがおそく"], [1, "部屋で過ごす"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "女性は笑顔で話しました。",
+          "stellen": [[5, "笑顔で"]]
+        },
+        {
+          "de": "Es wohnen andere dort.",
+          "ja": "{一階|いちかい}に女性が住んでいます。",
+          "stellen": [[3, "一階に住む"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "女性と話すようになったきっかけは何か。",
+      "qDe": "Was führte zum ersten Gespräch?",
+      "options": ["女性のごみ出しを、毎回手伝ったこと。", "女性が、パンを部屋まで持って来てくれたこと。", "{地震|じしん}があって、いっしょににげたこと。", "{筆者|ひっしゃ}が{勇気|ゆうき}を出して、天気について話しかけたこと。"],
+      "answer": 3,
+      "explain": "Satz 5: sich ein Herz fassen und über die Kälte sprechen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Geholfen wurde nicht.",
+          "ja": "手伝う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Brot wurde nicht gebracht.",
+          "ja": "パンの店を教えてくれました。",
+          "stellen": [[5, "パンの店ができたことを教えて"]]
+        },
+        {
+          "de": "Ein Beben ist nur ein Gedanke am Ende.",
+          "ja": "{地震|じしん}は起きていません。",
+          "stellen": [[8, "じしんや病気のときにも"]]
+        },
+        {
+          "de": "„Es wird kalt“ ist ein Satz übers Wetter.",
+          "ja": "思い切って、寒さの話をしました。",
+          "stellen": [[4, "思い切って「冷えますね」と声をかけた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「親しい友人というわけではない」とあるが、{筆者|ひっしゃ}はこの関係をどう思っているか。",
+      "qDe": "Wie sieht die Person die Beziehung?",
+      "options": ["深い{仲|なか}ではないが、近くにいると安心できる。", "友人ではないので、話すのをやめたい。", "家族のように、何でも相談できる。", "{短|みじか}い話では、何の意味もない。"],
+      "answer": 0,
+      "explain": "Sätze 8 und 9: keine enge Freundschaft, doch beruhigend.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "„Dennoch Rückhalt“ ist umschrieben.",
+          "ja": "親しくなくても、心強いです。",
+          "stellen": [[8, "心強いと思う"]]
+        },
+        {
+          "de": "Die Gespräche sind zur Gewohnheit geworden.",
+          "ja": "話は習慣になりました。",
+          "stellen": [[6, "習慣になった"]]
+        },
+        {
+          "de": "So eng ist es nicht.",
+          "ja": "親しい友人ではありません。",
+          "stellen": [[7, "というわけではない"]]
+        },
+        {
+          "de": "Die Person sieht einen Wert darin.",
+          "ja": "{価値|かち}があると考えています。",
+          "stellen": [[8, "心強い"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の内容と合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt?",
+      "options": ["引っ越してすぐに、多くの友人ができた。", "パンの店で働くことになった。", "小さなあいさつから、近所とのつながりが生まれた。", "女性に会わないように、時間を変えた。"],
+      "answer": 2,
+      "explain": "Der Text: vom Nicken zum regelmäßigen Gespräch.",
+      "evidence": [4, 6],
+      "why": [
+        {
+          "de": "Anfangs kannte die Person niemanden.",
+          "ja": "はじめは一人も知りませんでした。",
+          "stellen": [[0, "一人も知らなかった"]]
+        },
+        {
+          "de": "Dort zu arbeiten steht nicht da.",
+          "ja": "働く話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das fasst den Verlauf zusammen.",
+          "ja": "あいさつから話が始まりました。",
+          "stellen": [[4, "声をかけた"], [6, "短い話をするのが習慣"]]
+        },
+        {
+          "de": "Man trifft sich weiter.",
+          "ja": "よく会って話します。",
+          "stellen": [[3, "よく会う"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

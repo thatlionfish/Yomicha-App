@@ -1,0 +1,99 @@
+{
+ "titel": "The morning convenience store",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "Minimarkt (Konbini)": "convenience store",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "jeder, jede": "every",
+  "gehen": "to go",
+  "Reisbällchen": "rice ball",
+  "(Objekt)": "(object)",
+  "zwei (Stück)": "two",
+  "Tee": "tea",
+  "eine (Flasche)": "one (bottle)",
+  "kaufen": "to buy",
+  "Kasse": "register",
+  "Mensch": "person",
+  "immer": "always",
+  "Lächeln": "smile",
+  "ist": "is",
+  "Guten Morgen": "good morning",
+  "heute": "today",
+  "auch": "also",
+  "kalt": "cold",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "sagen": "to say",
+  "kurz": "short",
+  "Gespräch; 話をする = sich unterhalten": "talk; 話をする = to chat",
+  "(Subjekt)": "(subject)",
+  "froh": "happy",
+  "Gefühl": "feeling",
+  "werden": "to become",
+  "danach": "after, later",
+  "Zug": "train",
+  "einsteigen": "to ride",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "so; そうですね = ja, stimmt": "so; そうですね = that's right"
+ },
+ "fragen": [
+  {
+   "frage": "What does “I” buy?",
+   "erklaerung": "Sentence 2: two rice balls and one bottle of tea.",
+   "gruende": [
+    "Bread and coffee are not mentioned.",
+    "Sentence 2 names both.",
+    "It is two, plus tea.",
+    "Juice is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is the cashier like?",
+   "erklaerung": "Sentence 3: always smiling.",
+   "gruende": [
+    "Being busy is not mentioned.",
+    "The person chats every morning.",
+    "The person is at the register.",
+    "It restates always smiling."
+   ]
+  },
+  {
+   "frage": "How does the short chat make “I” feel?",
+   "erklaerung": "Sentence 6: happy.",
+   "gruende": [
+    "It restates feeling happy.",
+    "Cold is about the weather.",
+    "Sleepiness is not mentioned.",
+    "The opposite."
+   ]
+  },
+  {
+   "frage": "What does えがお mean?",
+   "erklaerung": "えがお = smiling face.",
+   "gruende": [
+    "That would be an angry face.",
+    "That would be a sleeping face.",
+    "A smiling face.",
+    "Nothing to do with colour."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + も: also …",
+   "beispiel": "I'm going too."
+  },
+  "g2": {
+   "bedeutung": "ね at the end: seeking agreement.",
+   "beispiel": "Nice weather, isn't it?"
+  }
+ },
+ "saetze": {
+  "1": "I buy two rice balls and a bottle of tea.",
+  "2": "The cashier is always smiling.",
+  "3": "The cashier says, \"Good morning. It's cold again today, isn't it?\"",
+  "5": "It's just a short chat, but it makes me happy."
+ }
+}

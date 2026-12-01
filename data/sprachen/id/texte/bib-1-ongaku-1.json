@@ -1,0 +1,106 @@
+{
+ "titel": "Pengumuman: konser di sekolah",
+ "woerter": {
+  "Konzert": "konser",
+  "Mitteilung": "pengumuman",
+  "nächste Woche": "minggu depan",
+  "Samstag": "hari Sabtu",
+  "Schule": "sekolah",
+  "groß": "besar",
+  "Raum": "ruangan",
+  "machen, veranstalten": "mengadakan",
+  "Zeit": "waktu",
+  "nachmittags": "siang, sore",
+  "zwei Uhr": "pukul dua",
+  "von, ab": "dari, mulai",
+  "halb vier": "pukul setengah empat",
+  "bis": "sampai",
+  "Studierende, Schüler": "siswa, mahasiswa",
+  "Klavier": "piano",
+  "(ein Instrument) spielen": "memainkan (alat musik)",
+  "Lied": "lagu",
+  "singen": "menyanyi",
+  "Geld": "uang",
+  "kosten (Geld, Zeit)": "memakan (biaya, waktu)",
+  "wer (höflich)": "siapa (sopan)",
+  "auch; どなたでも = jede Person": "juga; どなたでも = siapa saja",
+  "kommen": "datang",
+  "bitte (…)": "silakan, tolong (…)",
+  "drinnen": "di dalam",
+  "essen": "makan",
+  "trinken": "minum",
+  "danach; 〜のあとで = nach …": "setelah; 〜のあとで = sesudah …",
+  "draußen": "luar",
+  "Kaffee": "kopi",
+  "sich unterhalten": "mengobrol",
+  "Regen": "hujan",
+  "Tag": "hari",
+  "Foyer": "lobi",
+  "ausgeben, servieren": "menyajikan, membagikan"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa lama konsernya?",
+   "erklaerung": "Kalimat 2: pukul 14.00 sampai 15.30 – satu setengah jam.",
+   "gruende": [
+    "Satu jam berarti hanya sampai pukul tiga.",
+    "Dari pukul dua sampai setengah empat adalah satu setengah jam.",
+    "二時 adalah waktu mulai, bukan lamanya.",
+    "三時半 adalah waktu selesai, bukan lamanya."
+   ]
+  },
+  {
+   "frage": "Mana yang benar tentang konser ini?",
+   "erklaerung": "Kalimat 4: お金はかかりません – tidak perlu membayar.",
+   "gruende": [
+    "お金はかかりません artinya masuknya gratis.",
+    "Semua orang boleh datang, bukan hanya siswa.",
+    "Yang diumumkan hanya hari Sabtu minggu depan.",
+    "Yang bermain piano adalah siswa, bukan guru."
+   ]
+  },
+  {
+   "frage": "Apa yang terjadi kalau hujan?",
+   "erklaerung": "Kalimat 8: kalau hujan, kopi dibagikan di lobi di dalam.",
+   "gruende": [
+    "Konsernya di dalam ruangan dan tidak batal.",
+    "中のロビー ada di dalam gedung – kopi dibagikan di sana.",
+    "Yang di luar hanya acara minum kopi saat cuaca baik, bukan konsernya.",
+    "Saat hujan tetap ada kopi, hanya tempatnya berbeda."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 午後?",
+   "erklaerung": "午後 dibaca ごご (siang/sore).",
+   "gruende": [
+    "ごぜん adalah 午前, pagi hari.",
+    "後 sendirian sering dibaca あと, tetapi dalam 午後 dibaca ご.",
+    "午 = ご, 後 = ご: ごご.",
+    "ここ artinya “di sini” – kedua suku kata 午後 bersuara."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk た + り: memberi contoh beberapa kegiatan.",
+   "beispiel": "Hari Minggu saya antara lain membaca dan berjalan-jalan."
+  },
+  "g2": {
+   "bedeutung": "Bentuk ない + でください: “tolong jangan …”.",
+   "beispiel": "Tolong jangan memotret di sini."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + ながら: “sambil …”.",
+   "beispiel": "Saya memasak sambil mendengarkan musik."
+  }
+ },
+ "saetze": {
+  "0": "Sabtu depan kami mengadakan konser di ruangan besar sekolah.",
+  "1": "Waktunya dari jam dua siang sampai setengah empat.",
+  "2": "Para siswa akan bermain piano, menyanyi, dan sebagainya.",
+  "3": "Tidak dipungut biaya.",
+  "4": "Siapa saja silakan datang.",
+  "6": "Setelah konser, mari mengobrol di luar sambil minum kopi.",
+  "7": "Jika hujan, kopi disajikan di lobi dalam."
+ }
+}

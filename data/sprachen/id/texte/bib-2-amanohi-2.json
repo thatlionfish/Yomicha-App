@@ -1,0 +1,116 @@
+{
+ "titel": "Hari hujan di bioskop",
+ "woerter": {
+  "Regen": "hujan",
+  "(Zugehörigkeit)": "(dari)",
+  "Tag": "hari",
+  "Kino": "bioskop",
+  "Morgen": "pagi",
+  "stark": "deras",
+  "(Subjekt)": "(subjek)",
+  "fallen": "turun",
+  "weil": "karena",
+  "Berg": "gunung",
+  "an": "untuk",
+  "gehen": "pergi",
+  "Plan": "rencana",
+  "(Objekt)": "(objek)",
+  "aufgeben": "membatalkan",
+  "diese, jene": "itu, tersebut",
+  "stattdessen": "sebagai gantinya",
+  "Freund, Freundin": "teman",
+  "vor dem Bahnhof": "depan stasiun",
+  "alt": "tua",
+  "Gäste": "pengunjung",
+  "(Thema)": "(topik)",
+  "fünf Personen": "lima orang",
+  "nur (mit Verneinung)": "hanya (dengan negatif)",
+  "da sein (Menschen, Tiere)": "ada (orang, hewan)",
+  "ist": "adalah",
+  "Film": "film",
+  "klein": "kecil",
+  "Stadt": "kota",
+  "Brot": "roti",
+  "Laden": "toko",
+  "Geschichte": "cerita",
+  "sehr": "sangat",
+  "ruhig": "tenang",
+  "Ende": "akhir",
+  "ein wenig": "sedikit",
+  "(ungewollt) tun": "terlanjur",
+  "draußen": "luar",
+  "hinausgehen": "keluar",
+  "schon": "sudah",
+  "aufhören": "berhenti",
+  "auch": "juga",
+  "schlecht": "buruk",
+  "denken": "berpikir",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "weinen": "menangis",
+  "in Strömen (Regen)": "deras (hujan)",
+  "(Partikel: auf diese Weise)": "(partikel: dengan cara)"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa “aku” ke bioskop?",
+   "erklaerung": "Kalimat 1 dan 2: hujan.",
+   "gruende": [
+    "Rencana ke gunung batal.",
+    "Tidak ditunggu.",
+    "Bukan kerja.",
+    "Bioskopnya di depan stasiun."
+   ]
+  },
+  {
+   "frage": "Bagaimana suasana bioskop?",
+   "erklaerung": "Kalimat 3: hanya lima pengunjung.",
+   "gruende": [
+    "Kebalikannya.",
+    "Anak-anak tidak disebut.",
+    "Hanya lima orang.",
+    "Bioskopnya tua."
+   ]
+  },
+  {
+   "frage": "Apa yang dipikirkan setelahnya?",
+   "erklaerung": "Kalimat 7: hari hujan tidak buruk.",
+   "gruende": [
+    "Tidak menyesal.",
+    "Filmnya menyentuh.",
+    "Tidak disebut.",
+    "Hari hujan juga baik."
+   ]
+  },
+  {
+   "frage": "Apa arti やんでいました?",
+   "erklaerung": "やむ = (hujan) berhenti.",
+   "gruende": [
+    "Kebalikannya.",
+    "Hujan sudah berhenti.",
+    "Bukan baru mulai.",
+    "Salju tidak disebut."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "その代わりに: sebagai gantinya.",
+   "beispiel": "Saya tidak bisa pergi. Sebagai gantinya saya telepon."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + しか + negatif: hanya …",
+   "beispiel": "Saya hanya punya 100 yen."
+  }
+ },
+ "saetze": {
+  "0": "Hujan deras turun sejak pagi, jadi saya membatalkan rencana pergi ke gunung.",
+  "1": "Sebagai gantinya, saya pergi dengan teman ke bioskop tua di depan stasiun.",
+  "2": "Penontonnya hanya lima orang.",
+  "3": "Filmnya tentang tukang roti di sebuah kota kecil.",
+  "4": "Filmnya sangat tenang, tetapi di akhir saya sampai menangis sedikit.",
+  "5": "Ketika keluar, hujan sudah berhenti.",
+  "6": "Menurut saya, hari hujan tidak buruk juga."
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "titel": "Notice: a concert at school",
+ "woerter": {
+  "Konzert": "concert",
+  "Mitteilung": "notice",
+  "nächste Woche": "next week",
+  "Samstag": "Saturday",
+  "Schule": "school",
+  "groß": "big",
+  "Raum": "room",
+  "machen, veranstalten": "to do, to hold (an event)",
+  "Zeit": "time",
+  "nachmittags": "in the afternoon",
+  "zwei Uhr": "two o’clock",
+  "von, ab": "from",
+  "halb vier": "half past three",
+  "bis": "until",
+  "Studierende, Schüler": "students",
+  "Klavier": "piano",
+  "(ein Instrument) spielen": "to play (an instrument)",
+  "Lied": "song",
+  "singen": "to sing",
+  "Geld": "money",
+  "kosten (Geld, Zeit)": "to cost (money, time)",
+  "wer (höflich)": "who (polite)",
+  "auch; どなたでも = jede Person": "also; どなたでも = anyone",
+  "kommen": "to come",
+  "bitte (…)": "please (…)",
+  "drinnen": "inside",
+  "essen": "to eat",
+  "trinken": "to drink",
+  "danach; 〜のあとで = nach …": "after; 〜のあとで = after …",
+  "draußen": "outside",
+  "Kaffee": "coffee",
+  "sich unterhalten": "to chat",
+  "Regen": "rain",
+  "Tag": "day",
+  "Foyer": "lobby",
+  "ausgeben, servieren": "to serve, to hand out"
+ },
+ "fragen": [
+  {
+   "frage": "How long is the concert?",
+   "erklaerung": "Sentence 2: from 2:00 to 3:30 p.m. – an hour and a half.",
+   "gruende": [
+    "One hour would only be until three.",
+    "From two to half past three is an hour and a half.",
+    "二時 is the start, not the length.",
+    "三時半 is the end, not the length."
+   ]
+  },
+  {
+   "frage": "What is true about this concert?",
+   "erklaerung": "Sentence 4: お金はかかりません – it costs nothing.",
+   "gruende": [
+    "お金はかかりません means admission is free.",
+    "Everyone may come, not only students.",
+    "Only next Saturday is announced.",
+    "Students play the piano, not teachers."
+   ]
+  },
+  {
+   "frage": "What happens if it rains?",
+   "erklaerung": "Sentence 8: if it rains, the coffee is served inside in the lobby.",
+   "gruende": [
+    "The concert is held in a room and is not cancelled.",
+    "中のロビー is inside the building – the coffee is served there.",
+    "Only the coffee is outside in good weather, not the concert.",
+    "There is coffee on rainy days too, just in another place."
+   ]
+  },
+  {
+   "frage": "How do you read 午後?",
+   "erklaerung": "午後 is read ごご (afternoon).",
+   "gruende": [
+    "ごぜん is 午前, the morning.",
+    "後 on its own is often あと, but in 午後 it is ご.",
+    "午 = ご, 後 = ご: ごご.",
+    "ここ means “here” – both syllables of 午後 are voiced."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + り: gives examples of several actions.",
+   "beispiel": "On Sundays I do things like reading and going for walks."
+  },
+  "g2": {
+   "bedeutung": "ない-form + でください: “please don’t …”.",
+   "beispiel": "Please do not take photos here."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + ながら: “while doing …”.",
+   "beispiel": "I cook while listening to music."
+  }
+ },
+ "saetze": {
+  "0": "Next Saturday we're holding a concert in the school's big room.",
+  "1": "It runs from 2:00 to 3:30 in the afternoon.",
+  "2": "Students will play the piano, sing songs, and so on.",
+  "3": "It's free of charge.",
+  "4": "Everyone is welcome.",
+  "6": "After the concert, let's chat outside over coffee.",
+  "7": "On rainy days, coffee will be served in the lobby inside."
+ }
+}

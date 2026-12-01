@@ -1,0 +1,99 @@
+{
+ "titel": "Sehari sebelum tes",
+ "woerter": {
+  "Test": "ujian",
+  "(Zugehörigkeit)": "(dari)",
+  "der Tag davor": "hari sebelumnya",
+  "morgen": "besok",
+  "(Thema)": "(topik)",
+  "Japanisch": "bahasa Jepang",
+  "(Subjekt)": "(subjek)",
+  "da sein, haben": "ada",
+  "Kanji": "kanji",
+  "gestern Abend": "tadi malam",
+  "Freund, Freundin": "teman",
+  "online": "daring",
+  "Lernen": "belajar",
+  "machen": "membuat",
+  "Heft": "buku catatan",
+  "wie oft; なんども = viele Male": "berapa kali; なんども = berkali-kali",
+  "auch": "juga",
+  "schreiben": "menulis",
+  "Wasser": "air",
+  "Baum": "pohon",
+  "schon": "sudah",
+  "kein Problem": "aman",
+  "ist": "adalah",
+  "enden": "selesai",
+  "Eis": "es krim",
+  "(Objekt)": "(objek)",
+  "essen": "makan",
+  "Absicht": "rencana",
+  "Brot": "roti",
+  "kaufen": "membeli",
+  "heimgehen": "pulang",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(im Test) vorkommen": "keluar (di tes)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Ada apa besok?",
+   "erklaerung": "Kalimat 1: tes bahasa Jepang.",
+   "gruende": [
+    "Kalimat 1: tes.",
+    "Pesta tidak disebut.",
+    "Wisata tidak disebut.",
+    "Kerja tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana “aku” belajar tadi malam?",
+   "erklaerung": "Kalimat 3: daring bersama teman.",
+   "gruende": [
+    "Tidak sendirian.",
+    "Guru tidak disebut.",
+    "Kalimat 3: daring bersama teman.",
+    "Toko buku tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang akan dimakan setelah tes?",
+   "erklaerung": "Kalimat 6: es krim.",
+   "gruende": [
+    "Roti hanya dibeli.",
+    "Kue tidak disebut.",
+    "Ramen tidak disebut.",
+    "Kalimat 6: es krim."
+   ]
+  },
+  {
+   "frage": "Apa arti だいじょうぶ di sini?",
+   "erklaerung": "Huruf itu sudah dikuasai.",
+   "gruende": [
+    "Kebalikannya.",
+    "Sudah dikuasai.",
+    "Bukan itu.",
+    "Bukan tidak mau."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + が出る: keluar (di tes).",
+   "beispiel": "Huruf ini keluar di tes."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + つもり: berencana.",
+   "beispiel": "Saya berencana ke Jepang."
+  }
+ },
+ "saetze": {
+  "0": "Besok ada tes bahasa Jepang.",
+  "2": "Tadi malam saya belajar daring dengan teman.",
+  "4": "Huruf 水 dan 木 sudah saya kuasai.",
+  "5": "Setelah tes selesai, saya berencana makan es krim.",
+  "6": "Saya juga akan membeli roti lalu pulang."
+ }
+}

@@ -1,0 +1,458 @@
+{
+  "id": "bib-7-kakaku-7",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 7,
+  "titleDe": "Geschäfts-E-Mail: Preiserhöhung",
+  "title": [
+    {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+    {"t": "改定", "r": "かいてい", "g": "Änderung", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Midori (Firmenname)", "j": 5},
+        {"t": "商店", "r": "しょうてん", "g": "Handelsgeschäft", "j": 2},
+        {"t": "　"},
+        {"t": "営業部", "r": "えいぎょうぶ", "g": "Vertriebsabteilung"},
+        {"t": "　"},
+        {"t": "中村様", "r": "なかむらさま", "g": "Herr/Frau Nakamura (höflich)"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "平素", "r": "へいそ", "g": "stets"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "格別", "r": "かくべつ", "g": "besonders", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "厚く", "r": "あつく", "ruby": [["厚", "あつ"], ["く", ""]], "b": "厚い", "g": "herzlich", "j": 5},
+        {"t": "御礼", "r": "おんれい", "g": "Dank"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あおい", "g": "Aoi (Firmenname)", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "工業", "r": "こうぎょう", "g": "Industrie", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "森田", "r": "もりた", "g": "Morita (Name)"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "さて", "g": "nun", "j": 3},
+        {"t": "、"},
+        {"t": "当社", "r": "とうしゃ", "g": "unsere Firma"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "包み紙", "r": "つつみがみ", "ruby": [["包", "つつ"], ["み", ""], ["紙", "がみ"]], "g": "Einwickelpapier"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つきまして", "b": "つく", "g": "(につきまして = bezüglich)", "j": 5},
+        {"t": "、"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wir haben nun ein Anliegen zum Preis unseres Packpapiers."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "当社", "r": "とうしゃ", "g": "unsere Firma"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "製造", "r": "せいぞう", "g": "Herstellung", "j": 3},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見直し", "r": "みなおし", "ruby": [["見直", "みなお"], ["し", ""]], "g": "Überprüfung"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "経費", "r": "けいひ", "g": "Betriebskosten", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "節約", "r": "せつやく", "g": "Sparen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "より", "b": "よる", "g": "von (Absender)", "j": 5},
+        {"t": "、"},
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変えないよう", "r": "かえないよう", "ruby": [["変", "か"], ["えないよう", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "努めて", "r": "つとめて", "ruby": [["努", "つと"], ["めて", ""]], "b": "努める", "g": "sich bemühen", "j": 2},
+        {"t": "まいりました", "b": "まいる", "g": "(bescheiden) gekommen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bisher haben wir uns bemüht, durch überarbeitete Fertigung und Sparmaßnahmen die Preise unverändert zu lassen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5, "gr": "g1"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "原料", "r": "げんりょう", "g": "Rohstoff", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "輸送", "r": "ゆそう", "g": "Transport", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コスト", "g": "Kosten"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "昨年", "r": "さくねん", "g": "letztes Jahr"},
+        {"t": "から", "g": "aus"},
+        {"t": "上がり", "r": "あがり", "ruby": [["上", "あ"], ["がり", ""]], "b": "上がる", "g": "hinaufgehen", "j": 4},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "おり", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "自社", "r": "じしゃ", "g": "eigene Firma"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "努力", "r": "どりょく", "g": "Bemühung", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "吸収", "r": "きゅうしゅう", "g": "auffangen", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "きれない", "b": "きれる", "g": "nicht ganz schaffen", "j": 3, "bg": "ganz schaffen"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Da jedoch die Kosten für Rohstoffe und Transport seit letztem Jahr ständig steigen, können wir sie nicht mehr allein durch eigene Anstrengungen auffangen."
+    },
+    {
+      "tokens": [
+        {"t": "つきまし", "b": "つく", "g": "(つきましては = deshalb)", "j": 5},
+        {"t": "ては"},
+        {"t": "、"},
+        {"t": "まこと", "g": "wirklich, aufrichtig", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "不本意", "r": "ふほんい", "g": "gegen unseren Willen"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "分", "r": "ぶん", "g": "(ご注文分より = ab diesen Bestellungen)", "j": 3},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "、"},
+        {"t": "全商品", "r": "ぜんしょうひん", "g": "Ware"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "8パーセント", "g": "8 Prozent"},
+        {"t": "引き上げ", "r": "ひきあげ", "ruby": [["引", "ひ"], ["き", ""], ["上", "あ"], ["げ", ""]], "g": "Erhöhung"},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "いただきたく", "b": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "存じます", "r": "ぞんじます", "ruby": [["存", "ぞん"], ["じます", ""]], "b": "存ずる", "g": "(bescheiden) denken", "j": 2, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Daher möchten wir, wenn auch sehr ungern, ab den Bestellungen des nächsten April die Preise aller Artikel um 8 Prozent anheben."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "年間", "r": "ねんかん", "g": "jährlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "数", "r": "すう", "g": "Anzahl", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一万枚", "r": "いちまんまい", "g": "10.000 Stück"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "超える", "r": "こえる", "ruby": [["超", "こ"], ["える", ""]], "g": "übersteigen", "j": 3},
+        {"t": "お取引先", "r": "おとりひきさき", "ruby": [["お", ""], ["取引先", "とりひきさき"]], "g": "Geschäftspartner"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つきまし", "b": "つく", "g": "(つきましては = deshalb)", "j": 5},
+        {"t": "ては"},
+        {"t": "、"},
+        {"t": "引き上げ", "r": "ひきあげ", "ruby": [["引", "ひ"], ["き", ""], ["上", "あ"], ["げ", ""]], "g": "Erhöhung"},
+        {"t": "幅", "r": "はば", "g": "Breite, Spanne", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "5パーセント", "g": "5 Prozent"},
+        {"t": "と", "g": "und"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Für Kunden mit mehr als 10 000 bestellten Stück im Jahr beträgt die Erhöhung jedoch 5 Prozent."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "末日", "r": "まつじつ", "g": "letzter Tag"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いただいた", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "納品", "r": "のうひん", "g": "Lieferung"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "以降", "r": "いこう", "g": "ab", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "なりまして", "b": "なる", "g": "werden", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "承ります", "r": "うけたまわります", "ruby": [["承", "うけたまわ"], ["ります", ""]], "b": "承る", "g": "entgegennehmen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Bestellungen, die bis Ende März eingehen, nehmen wir auch bei Lieferung ab April zum jetzigen Preis an."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "価格", "r": "かかく", "g": "Preis", "j": 3},
+        {"t": "表", "r": "ひょう", "g": "(表に出る = ans Licht kommen)", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "付けて", "r": "つけて", "ruby": [["付", "つ"], ["けて", ""]], "b": "付ける", "g": "anbringen", "j": 3},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご確認", "r": "ごかくにん", "ruby": [["ご", ""], ["確認", "かくにん"]], "g": "Prüfung"},
+        {"t": "くださいますよう", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Die neue Preisliste liegt dieser E-Mail bei; wir bitten um Kenntnisnahme."
+    },
+    {
+      "tokens": [
+        {"t": "ご負担", "r": "ごふたん", "ruby": [["ご", ""], ["負担", "ふたん"]], "g": "von Ihnen zu tragen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "心苦しい", "r": "こころぐるしい", "ruby": [["心苦", "こころぐる"], ["しい", ""]], "g": "unangenehm (jemandem gegenüber)", "gr": "g3"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "g": "äußerst", "j": 2, "gr": "g3"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "何とぞ", "r": "なにとぞ", "ruby": [["何", "なに"], ["とぞ", ""]], "g": "bitte (förmlich)", "j": 1},
+        {"t": "ご理解", "r": "ごりかい", "ruby": [["ご", ""], ["理解", "りかい"]], "g": "Verständnis (höflich)"},
+        {"t": "くださいますよう", "b": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Es ist uns äußerst unangenehm, Sie zu belasten, doch wir bitten herzlich um Ihr Verständnis."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "来週中", "r": "らいしゅうちゅう", "g": "nächste Woche"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "改めて", "r": "あらためて", "ruby": [["改", "あらた"], ["めて", ""]], "g": "noch einmal gesondert", "j": 2},
+        {"t": "お電話", "r": "おでんわ", "ruby": [["お", ""], ["電話", "でんわ"]], "g": "Anruf"},
+        {"t": "にて"},
+        {"t": "ご説明", "r": "ごせつめい", "ruby": [["ご", ""], ["説明", "せつめい"]], "g": "Erklärung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただければ", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "存じます", "r": "ぞんじます", "ruby": [["存", "ぞん"], ["じます", ""]], "b": "存ずる", "g": "(bescheiden) denken", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Wir wären zudem dankbar, wenn wir Ihnen im Laufe der nächsten Woche telefonisch alles erläutern dürften."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "しかしながら",
+      "j": 2,
+      "de": "Förmlich für „jedoch“.",
+      "ex": "しかしながら、{実現|じつげん}は{難|むずか}しいと{存|ぞん}じます。",
+      "exDe": "Wir halten die Umsetzung jedoch für schwierig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜させていただきたく存じます",
+      "j": 2,
+      "de": "Sehr höflich: „wir möchten … dürfen“.",
+      "ex": "{日程|にってい}を{変更|へんこう}させていただきたく{存|ぞん}じます。",
+      "exDe": "Wir möchten den Termin verschieben dürfen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜限りではございますが",
+      "j": 1,
+      "de": "„es ist überaus …, doch“.",
+      "ex": "{残念|ざんねん}な{限|かぎ}りではございますが、{欠席|けっせき}いたします。",
+      "exDe": "Es ist äußerst bedauerlich, aber ich muss fehlen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールの一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der Hauptzweck der E-Mail?",
+      "options": ["新しい商品を紹介し、注文を増やしてもらうこと。", "{納品|のうひん}が遅れることをわび、日程を相談すること。", "値段を上げることを説明し、承知してもらうこと。", "代金の支払い方法を、変えてもらうこと。"],
+      "answer": 2,
+      "explain": "Sätze 4 und 7: Preiserhöhung ankündigen und um Verständnis bitten.",
+      "evidence": [3, 6, 10],
+      "why": [
+        {
+          "de": "Neue Waren werden nicht vorgestellt.",
+          "ja": "新商品の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Verzug geht es nicht.",
+          "ja": "遅れの話ではありません。",
+          "stellen": [[8, "納品が"]]
+        },
+        {
+          "de": "Das umschreibt Ankündigung und Bitte um Verständnis.",
+          "ja": "値上げを知らせて、理解を求めるメールです。",
+          "stellen": [[6, "引き上げさせていただきたく"], [10, "ご理解くださいますよう"]]
+        },
+        {
+          "de": "Die Zahlungsweise kommt nicht vor.",
+          "ja": "支払い方法は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{価格|かかく}を上げる理由として述べられているのはどれか。",
+      "qDe": "Welcher Grund wird genannt?",
+      "options": ["作り方を新しくして、商品の質が以前より高くなったから。", "材料や運ぶための負担が増え、社内の工夫では補えなくなったから。", "昨年から注文の数が減り、{利益|りえき}が少なくなったから。", "経費を{節約|せつやく}する取り組みを、やめることにしたから。"],
+      "answer": 1,
+      "explain": "Satz 6: Rohstoff- und Transportkosten übersteigen die eigenen Mittel.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Umstellung diente dem Sparen.",
+          "ja": "品質が上がったとは書いてありません。",
+          "stellen": [[4, "製造方法の見直し"]]
+        },
+        {
+          "de": "Das umschreibt Satz 6.",
+          "ja": "原料と輸送の費用が上がったからです。",
+          "stellen": [[5, "原料や輸送のコスト"]]
+        },
+        {
+          "de": "Von weniger Bestellungen ist keine Rede.",
+          "ja": "注文が減った話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Man hat sich bis jetzt bemüht; es reicht nur nicht mehr.",
+          "ja": "努力をやめたのではありません。",
+          "stellen": [[4, "努めてまいりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "年に二万枚を注文する会社が、五月に注文した場合、引き上げの割合はどうなるか。",
+      "qDe": "Firma mit 20.000 Stück im Jahr bestellt im Mai – welche Erhöhung?",
+      "options": ["8パーセントになる。", "3パーセントになる。", "{価格|かかく}は変わらない。", "5パーセントになる。"],
+      "answer": 3,
+      "explain": "Satz 8: über 10.000 Stück gilt 5 Prozent.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das gilt nur bis 10.000 Stück.",
+          "ja": "一万枚以下の場合の割合です。",
+          "stellen": [[6, "8パーセント"]]
+        },
+        {
+          "de": "Diese Zahl steht nirgends.",
+          "ja": "三パーセントという数字はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Im Mai gilt bereits der neue Preis.",
+          "ja": "四月からの注文は値上がりします。",
+          "stellen": [[6, "四月のご注文分より"]]
+        },
+        {
+          "de": "20.000 liegt über 10.000, also der ermäßigte Satz.",
+          "ja": "一万枚より多いので、低いほうの割合です。",
+          "stellen": [[7, "一万枚を超える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容と合っているものはどれか。",
+      "qDe": "Was passt zur E-Mail?",
+      "options": ["三月中に頼めば、届くのが四月でも今の値段で買える。", "四月に届く商品は、いつ注文しても新しい値段になる。", "森田さんは、来週相手の会社を訪ねる予定だ。", "新しい{価格|かかく}表は、後日郵便で送られてくる。"],
+      "answer": 0,
+      "explain": "Satz 9: Bestellungen bis Ende März zum alten Preis.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "三月末までの注文は、今の{価格|かかく}です。",
+          "stellen": [[8, "現在の価格で承ります"]]
+        },
+        {
+          "de": "Satz 9 sagt das Gegenteil.",
+          "ja": "三月の注文なら今の値段です。",
+          "stellen": [[8, "四月以降となりましても"]]
+        },
+        {
+          "de": "Angeboten wird ein Telefonat.",
+          "ja": "電話で説明したいと書いてあります。",
+          "stellen": [[11, "お電話にて"]]
+        },
+        {
+          "de": "Sie hängt an der E-Mail.",
+          "ja": "{価格|かかく}表はこのメールに付いています。",
+          "stellen": [[9, "価格表を付けて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

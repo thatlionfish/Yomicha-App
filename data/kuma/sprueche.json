@@ -1,0 +1,163 @@
+{
+  "_info": "Kumachans Sprüche:Japanisch auf N5–N4-Niveau in Ruby-Schreibweise ({漢字|かな}), dazu Deutsch, Englisch (en) und Indonesisch (id). Aufnahmen erzeugt tool/tts.dart (Stimme ja-JP-AoiNeural, etwas höher).",
+  "begruessung": {
+    "posen": ["bow", "tea"],
+    "sprueche": [
+      {"ja": "お{茶|ちゃ}をどうぞ。", "de": "Bitte, ein Tee für dich.", "en": "Here you go, a cup of tea.", "id": "Silakan, ini tehnya.", "ne": "लिनुहोस्, तपाईंका लागि चिया।"},
+      {"ja": "いらっしゃい！{今日|きょう}も{一緒|いっしょ}に{読|よ}もうね。", "de": "Willkommen! Lass uns heute wieder zusammen lesen.", "en": "Welcome! Let’s read together again today.", "id": "Selamat datang! Hari ini kita baca sama-sama lagi, ya.", "ne": "स्वागत छ! आज पनि सँगै पढौँ है।"},
+      {"ja": "ようこそ。ゆっくりしていってね。", "de": "Willkommen. Mach es dir gemütlich.", "en": "Welcome. Make yourself at home.", "id": "Selamat datang. Santai saja, ya.", "ne": "स्वागत छ। आरामले बस्नुहोस् है।"},
+      {"ja": "{今日|きょう}もがんばろうね！", "de": "Lass uns auch heute unser Bestes geben!", "en": "Let’s do our best today too!", "id": "Hari ini juga semangat, ya!", "ne": "आज पनि मन लगाएर गरौँ!"},
+      {"ja": "{温|あたた}かいお{茶|ちゃ}、{入|い}れたよ。", "de": "Ich habe dir warmen Tee gemacht.", "en": "I made you some warm tea.", "id": "Aku sudah menyeduh teh hangat.", "ne": "तातो चिया पकाएकी छु।"},
+      {"ja": "{今日|きょう}のお{話|はなし}、{楽|たの}しみだね。", "de": "Ich freue mich auf die heutige Geschichte.", "en": "I’m looking forward to today’s story.", "id": "Cerita hari ini pasti seru.", "ne": "आजको कथा सुन्न आतुर छु।"},
+      {"ja": "おはよう！お{茶|ちゃ}の{準備|じゅんび}ができたよ。", "de": "Guten Morgen! Der Tee ist bereit.", "en": "Good morning! The tea is ready.", "id": "Selamat pagi! Tehnya sudah siap.", "ne": "शुभ प्रभात! चिया तयार छ।"},
+      {"ja": "{待|ま}ってたよ！", "de": "Ich habe auf dich gewartet!", "en": "I’ve been waiting for you!", "id": "Aku sudah menunggumu!", "ne": "म पर्खिरहेकी थिएँ!"},
+      {"ja": "{今日|きょう}はどんなお{話|はなし}かな。", "de": "Was für eine Geschichte es heute wohl gibt?", "en": "I wonder what today’s story is.", "id": "Cerita apa ya hari ini?", "ne": "आजको कथा कस्तो होला?"},
+      {"ja": "{一杯|いっぱい}のお{茶|ちゃ}と、{一|ひと}つのお{話|はなし}。", "de": "Eine Tasse Tee und eine Geschichte.", "en": "A cup of tea and a story.", "id": "Secangkir teh dan satu cerita.", "ne": "एक कप चिया र एउटा कथा।"},
+      {"ja": "{会|あ}えてうれしいな。", "de": "Schön, dich zu sehen.", "en": "It’s nice to see you.", "id": "Senang bertemu denganmu.", "ne": "भेट्न पाउँदा खुसी लाग्यो।"},
+      {"ja": "さあ、{始|はじ}めようか。", "de": "Na dann, fangen wir an?", "en": "Well then, shall we start?", "id": "Nah, kita mulai?", "ne": "ल, सुरु गरौँ?"},
+      {"ja": "{今日|きょう}も{来|き}てくれてありがとう。", "de": "Danke, dass du heute wieder da bist.", "en": "Thank you for coming again today.", "id": "Terima kasih sudah datang lagi hari ini.", "ne": "आज पनि आइदिनुभएकोमा धन्यवाद।"},
+      {"ja": "{新|あたら}しいお{話|はなし}が{届|とど}いたよ。", "de": "Eine neue Geschichte ist angekommen.", "en": "A new story has arrived.", "id": "Ada cerita baru.", "ne": "नयाँ कथा आइपुगेको छ।"},
+      {"ja": "{少|すこ}しずつ、{一緒|いっしょ}に{進|すす}もうね。", "de": "Gehen wir Schritt für Schritt zusammen weiter.", "en": "Let’s go on together, little by little.", "id": "Kita maju sama-sama, sedikit demi sedikit.", "ne": "थोरै-थोरै गर्दै सँगै अघि बढौँ।"},
+      {"ja": "お{湯|ゆ}が{沸|わ}いたよ。{読|よ}む{準備|じゅんび}はいい？", "de": "Das Wasser kocht. Bereit zum Lesen?", "en": "The water is boiling. Ready to read?", "id": "Airnya sudah mendidih. Siap membaca?", "ne": "पानी उम्लियो। पढ्न तयार हुनुहुन्छ?"}
+    ]
+  },
+  "fertig": {
+    "posen": ["thumbs"],
+    "sprueche": [
+      {"ja": "よくできました！", "de": "Gut gemacht!", "en": "Well done!", "id": "Bagus sekali!", "ne": "धेरै राम्रो गर्नुभयो!"},
+      {"ja": "いいね！その{調子|ちょうし}！", "de": "Super! Weiter so!", "en": "Great! Keep it up!", "id": "Mantap! Pertahankan!", "ne": "गज्जब! यसै गरी गर्दै जानुहोस्!"},
+      {"ja": "お{疲|つか}れさま。", "de": "Gute Arbeit – danke für deine Mühe.", "en": "Good work.", "id": "Terima kasih atas kerja kerasmu.", "ne": "मेहनत सफल रह्यो।"},
+      {"ja": "{毎日|まいにち}{少|すこ}しずつ、だね。", "de": "Jeden Tag ein bisschen, nicht wahr?", "en": "A little every day, right?", "id": "Sedikit setiap hari, ya.", "ne": "हरेक दिन अलिअलि, होइन त?"},
+      {"ja": "いい{感|かん}じだよ！", "de": "Das fühlt sich gut an!", "en": "This feels good!", "id": "Sudah bagus, lho!", "ne": "कति आनन्द आयो!"},
+      {"ja": "{最後|さいご}まで{読|よ}めたね。", "de": "Du hast bis zum Ende gelesen.", "en": "You read it to the end.", "id": "Kamu membacanya sampai habis.", "ne": "तपाईंले अन्त्यसम्म पढ्नुभयो।"},
+      {"ja": "{今日|きょう}も{一|ひと}つ{進|すす}んだね。", "de": "Heute bist du wieder einen Schritt weitergekommen.", "en": "You moved one step forward today.", "id": "Hari ini kamu maju selangkah lagi.", "ne": "आज एक पाइला अघि बढ्नुभयो।"},
+      {"ja": "がんばったね！", "de": "Du hast dich angestrengt!", "en": "You worked hard!", "id": "Kamu sudah berusaha keras!", "ne": "खुब मेहनत गर्नुभयो!"},
+      {"ja": "お{茶|ちゃ}、もう{一杯|いっぱい}どう？", "de": "Noch eine Tasse Tee?", "en": "How about another cup of tea?", "id": "Mau secangkir teh lagi?", "ne": "अर्को एक कप चिया लिनुहुन्छ?"},
+      {"ja": "{新|あたら}しい{言葉|ことば}、{覚|おぼ}えたかな？", "de": "Hast du dir neue Wörter gemerkt?", "en": "Did you remember some new words?", "id": "Sudah hafal kata-kata barunya?", "ne": "केही नयाँ शब्द सम्झनुभयो?"},
+      {"ja": "この{調子|ちょうし}で{続|つづ}けよう。", "de": "Machen wir so weiter.", "en": "Let’s keep going like this.", "id": "Ayo lanjutkan seperti ini.", "ne": "यही गतिमा अघि बढौँ।"},
+      {"ja": "{少|すこ}しずつ{上手|じょうず}になってるよ。", "de": "Du wirst Stück für Stück besser.", "en": "You’re getting better bit by bit.", "id": "Kamu makin pintar sedikit demi sedikit.", "ne": "तपाईं अलिअलि गर्दै सिपालु हुँदै हुनुहुन्छ।"},
+      {"ja": "{明日|あした}も{一緒|いっしょ}に{読|よ}もうね。", "de": "Lass uns morgen wieder zusammen lesen.", "en": "Let’s read together again tomorrow.", "id": "Besok kita baca sama-sama lagi, ya.", "ne": "भोलि फेरि सँगै पढौँ।"},
+      {"ja": "ちょっと{休|やす}もうか。", "de": "Wollen wir kurz Pause machen?", "en": "Shall we take a little break?", "id": "Istirahat sebentar, yuk?", "ne": "अलिकति आराम गरौँ?"},
+      {"ja": "{今日|きょう}の{分|ぶん}、おしまい！", "de": "Das war’s für heute!", "en": "That’s all for today!", "id": "Bagian hari ini selesai!", "ne": "आजका लागि यति नै!"}
+    ]
+  },
+  "perfekt": {
+    "posen": ["cheer"],
+    "sprueche": [
+      {"ja": "{全部|ぜんぶ}{正解|せいかい}！すごい！", "de": "Alles richtig! Toll!", "en": "All correct! Amazing!", "id": "Benar semua! Hebat!", "ne": "सबै सही! कमाल!"},
+      {"ja": "パーフェクト！", "de": "Perfekt!", "en": "Perfect!", "id": "Sempurna!", "ne": "उत्कृष्ट!"},
+      {"ja": "やったね！", "de": "Geschafft!", "en": "You did it!", "id": "Berhasil!", "ne": "तपाईंले गरेर देखाउनुभयो!"},
+      {"ja": "すばらしい！", "de": "Großartig!", "en": "Wonderful!", "id": "Luar biasa!", "ne": "अति राम्रो!"},
+      {"ja": "{完璧|かんぺき}だね！", "de": "Perfekt!", "en": "That’s flawless!", "id": "Sempurna sekali!", "ne": "एउटै खोट छैन!"},
+      {"ja": "{一|ひと}つもまちがえなかったね！", "de": "Kein einziger Fehler!", "en": "Not a single mistake!", "id": "Tidak ada satu pun yang salah!", "ne": "एउटा पनि गल्ती छैन!"},
+      {"ja": "{本当|ほんとう}にすごいよ！", "de": "Wirklich toll!", "en": "That’s really great!", "id": "Kamu benar-benar hebat!", "ne": "साँच्चै गज्जब!"},
+      {"ja": "{満点|まんてん}おめでとう！", "de": "Glückwunsch zur vollen Punktzahl!", "en": "Congratulations on full marks!", "id": "Selamat, nilaimu penuh!", "ne": "पूर्णाङ्कमा बधाई!"},
+      {"ja": "お{祝|いわ}いにお{菓子|かし}をどうぞ。", "de": "Zur Feier gibt es Süßes.", "en": "Have some sweets to celebrate.", "id": "Ini kue untuk merayakannya.", "ne": "खुसीयालीमा मिठाई खानुहोस्।"},
+      {"ja": "{今日|きょう}は{最高|さいこう}の{日|ひ}だね！", "de": "Heute ist ein super Tag!", "en": "Today is the best day!", "id": "Hari ini hari yang paling asyik!", "ne": "आजको दिन त सबभन्दा राम्रो!"},
+      {"ja": "{自分|じぶん}をほめてあげてね。", "de": "Lob dich ruhig selbst.", "en": "Go ahead, praise yourself.", "id": "Boleh memuji diri sendiri, lho.", "ne": "आफ्नो प्रशंसा आफैँ गर्नुहोस् है।"},
+      {"ja": "N2も{夢|ゆめ}じゃないね！", "de": "Die N2 ist kein Traum mehr!", "en": "N2 isn’t just a dream any more!", "id": "N2 bukan sekadar mimpi lagi!", "ne": "अब N2 सपना मात्र रहेन!"},
+      {"ja": "{抹茶|まっちゃ}みたいに{完璧|かんぺき}！", "de": "Perfekt wie ein Matcha!", "en": "As perfect as matcha!", "id": "Sempurna seperti matcha!", "ne": "माच्चा जस्तै उत्तम!"},
+      {"ja": "{全問|ぜんもん}{正解|せいかい}、さすが！", "de": "Alle Fragen richtig – wie erwartet von dir!", "en": "All correct – just as I thought!", "id": "Semua benar – memang hebat!", "ne": "सबै सही – मैले सोचेकै थिएँ!"}
+    ]
+  },
+  "rueckschlag": {
+    "posen": ["whisk"],
+    "sprueche": [
+      {"ja": "{大丈夫|だいじょうぶ}、{次|つぎ}はきっとできるよ。", "de": "Keine Sorge, nächstes Mal klappt es bestimmt.", "en": "It’s okay, you’ll surely manage next time.", "id": "Tidak apa-apa, lain kali pasti bisa.", "ne": "केही छैन, अर्को पटक पक्कै हुन्छ।"},
+      {"ja": "{惜|お}しい！もう{少|すこ}し！", "de": "Knapp! Nur noch ein bisschen!", "en": "So close! Just a little more!", "id": "Nyaris! Sedikit lagi!", "ne": "झन्डै! अलिकति मात्र बाँकी!"},
+      {"ja": "ゆっくりでいいよ。", "de": "Langsam ist völlig in Ordnung.", "en": "Taking it slowly is fine.", "id": "Pelan-pelan saja tidak apa-apa.", "ne": "बिस्तारै गरे पनि हुन्छ।"},
+      {"ja": "まちがえても{大丈夫|だいじょうぶ}。お{茶|ちゃ}を{入|い}れるね。", "de": "Fehler sind okay. Ich mache dir einen Tee.", "en": "Mistakes are okay. I’ll make you some tea.", "id": "Salah itu tidak apa-apa. Aku seduhkan teh, ya.", "ne": "गल्ती हुनु ठीकै हो। म चिया पकाइदिन्छु।"},
+      {"ja": "{大丈夫|だいじょうぶ}、{誰|だれ}でもまちがえるよ。", "de": "Keine Sorge, jeder macht Fehler.", "en": "It’s okay, everyone makes mistakes.", "id": "Tenang, semua orang pernah salah.", "ne": "चिन्ता नगर्नुहोस्, गल्ती सबैबाट हुन्छ।"},
+      {"ja": "まちがえたところが、{一番|いちばん}{覚|おぼ}えられるよ。", "de": "Was man falsch hatte, merkt man sich am besten.", "en": "What you got wrong is what you remember best.", "id": "Yang salah justru paling mudah diingat.", "ne": "बिराएको कुरा नै सबभन्दा राम्ररी याद हुन्छ।"},
+      {"ja": "{今日|きょう}は{難|むずか}しかったね。", "de": "Heute war es schwer, oder?", "en": "Today was hard, wasn’t it?", "id": "Hari ini susah, ya?", "ne": "आज गाह्रो भयो, है?"},
+      {"ja": "{一歩|いっぽ}ずつでいいんだよ。", "de": "Ein Schritt nach dem anderen reicht.", "en": "One step at a time is enough.", "id": "Selangkah demi selangkah saja.", "ne": "एक-एक पाइला नै काफी छ।"},
+      {"ja": "お{茶|ちゃ}を{飲|の}んで、{深呼吸|しんこきゅう}しよう。", "de": "Trink einen Tee und atme tief durch.", "en": "Have some tea and take a deep breath.", "id": "Minum teh dulu, lalu tarik napas dalam-dalam.", "ne": "चिया पिएर लामो सास फेर्नुहोस्।"},
+      {"ja": "{次|つぎ}は{一緒|いっしょ}にがんばろうね。", "de": "Nächstes Mal schaffen wir es zusammen.", "en": "Let’s do our best together next time.", "id": "Lain kali kita berjuang sama-sama, ya.", "ne": "अर्को पटक सँगै मेहनत गरौँ।"},
+      {"ja": "{難|むずか}しい{日|ひ}もあるよ。", "de": "Es gibt auch schwere Tage.", "en": "Some days are hard.", "id": "Ada kalanya hari terasa sulit.", "ne": "कुनै दिन गाह्रो पनि हुन्छ।"},
+      {"ja": "あきらめないでね。", "de": "Gib nicht auf.", "en": "Don’t give up.", "id": "Jangan menyerah, ya.", "ne": "हार नमान्नुहोस् है।"},
+      {"ja": "{昨日|きのう}より{少|すこ}し{前|まえ}に{進|すす}んでるよ。", "de": "Du bist trotzdem weiter als gestern.", "en": "You’re still a bit further than yesterday.", "id": "Kamu tetap sudah lebih maju daripada kemarin.", "ne": "तैपनि तपाईं हिजोभन्दा अलि अघि हुनुहुन्छ।"},
+      {"ja": "{失敗|しっぱい}は{成功|せいこう}のもと、だよ。", "de": "Aus Fehlern wird Erfolg (Sprichwort).", "en": "Failure is the root of success.", "id": "Kegagalan adalah awal keberhasilan.", "ne": "असफलता नै सफलताको जग हो।"}
+    ]
+  },
+  "hinweis": {
+    "posen": ["think"],
+    "sprueche": [
+      {"ja": "うーん、どこに{書|か}いてあるかな？", "de": "Hmm, wo steht das wohl?", "en": "Hmm, where is it written?", "id": "Hmm, tertulis di mana, ya?", "ne": "हम्म, कहाँ लेखिएको होला?"},
+      {"ja": "もう{一度|いちど}{読|よ}んでみよう。", "de": "Lass es uns noch einmal lesen.", "en": "Let’s read it once more.", "id": "Ayo baca sekali lagi.", "ne": "एक पटक फेरि पढौँ।"},
+      {"ja": "ヒントは{下|した}にあるよ。", "de": "Der Hinweis steht unten.", "en": "The hint is below.", "id": "Petunjuknya ada di bawah.", "ne": "सङ्केत तल छ।"},
+      {"ja": "{答|こた}えは{本文|ほんぶん}の{中|なか}にあるよ。", "de": "Die Antwort steht im Text.", "en": "The answer is in the text.", "id": "Jawabannya ada di dalam bacaan.", "ne": "उत्तर पाठभित्रै छ।"},
+      {"ja": "{大事|だいじ}な{言葉|ことば}を{探|さが}してみて。", "de": "Such nach den wichtigen Wörtern.", "en": "Look for the important words.", "id": "Coba cari kata-kata pentingnya.", "ne": "महत्त्वपूर्ण शब्द खोज्नुहोस्।"},
+      {"ja": "{文|ぶん}の{最後|さいご}も{大事|だいじ}だよ。", "de": "Auch das Satzende ist wichtig – dort steht im Japanischen oft die Aussage.", "en": "The end of the sentence matters too.", "id": "Bagian akhir kalimat juga penting.", "ne": "वाक्यको अन्त्य पनि महत्त्वपूर्ण हुन्छ।"},
+      {"ja": "「しかし」の{後|あと}に{注意|ちゅうい}してね。", "de": "Achte auf das, was nach „しかし“ kommt.", "en": "Watch what comes after “しかし”.", "id": "Perhatikan yang datang setelah “しかし”.", "ne": "“しかし” पछि आउने कुरामा ध्यान दिनुहोस्।"},
+      {"ja": "{筆者|ひっしゃ}は{何|なに}を{言|い}いたいのかな？", "de": "Was will der Verfasser wohl sagen?", "en": "What does the writer want to say?", "id": "Penulisnya mau bilang apa, ya?", "ne": "लेख्ने व्यक्ति के भन्न चाहन्छन्?"},
+      {"ja": "{答|こた}えをよく{比|くら}べてみて。", "de": "Vergleiche die Antworten genau.", "en": "Compare the answers carefully.", "id": "Bandingkan pilihan jawabannya baik-baik.", "ne": "विकल्पहरू ध्यान दिएर तुलना गर्नुहोस्।"},
+      {"ja": "{本文|ほんぶん}にない{答|こた}えに{気|き}をつけて。", "de": "Vorsicht bei Antworten, die nicht im Text stehen.", "en": "Watch out for answers that aren’t in the text.", "id": "Hati-hati dengan jawaban yang tidak ada di bacaan.", "ne": "पाठमा नभएका विकल्पबाट सावधान।"},
+      {"ja": "{誰|だれ}が、{何|なに}をしたのかな？", "de": "Wer hat was getan?", "en": "Who did what?", "id": "Siapa melakukan apa?", "ne": "कसले के गर्‍यो?"},
+      {"ja": "{理由|りゆう}は「から」や「ので」の{前|まえ}にあるよ。", "de": "Den Grund findest du vor „から“ oder „ので“.", "en": "You’ll find the reason before “から” or “ので”.", "id": "Alasannya ada sebelum “から” atau “ので”.", "ne": "कारण “から” वा “ので” को अघि भेटिन्छ।"},
+      {"ja": "{知|し}らない{言葉|ことば}は、{前後|ぜんご}から{考|かんが}えてみて。", "de": "Bei unbekannten Wörtern: Denk vom Zusammenhang her.", "en": "For unknown words, think from the context.", "id": "Kata yang belum dikenal, tebak dari konteksnya.", "ne": "नबुझेका शब्द अघिपछिको प्रसङ्गबाट अनुमान गर्नुहोस्।"}
+    ]
+  },
+  "serie": {
+    "posen": ["thumbs"],
+    "sprueche": [
+      {"ja": "{毎日|まいにち}{続|つづ}いてるね！", "de": "Du bleibst jeden Tag dran!", "en": "You keep at it every day!", "id": "Kamu terus belajar setiap hari!", "ne": "तपाईं हरेक दिन लागिरहनुभएको छ!"},
+      {"ja": "{続|つづ}けるのが{一番|いちばん}だよ。", "de": "Dranbleiben ist das Wichtigste.", "en": "Keeping going is what counts most.", "id": "Yang paling penting itu terus berlanjut.", "ne": "निरन्तरता नै सबभन्दा ठूलो कुरा हो।"},
+      {"ja": "{毎日|まいにち}えらいね！", "de": "Jeden Tag – toll von dir!", "en": "Every day – good for you!", "id": "Setiap hari – kamu hebat!", "ne": "दिनहुँ – स्याबास!"},
+      {"ja": "{続|つづ}けると、{力|ちから}になるよ。", "de": "Dranbleiben macht stark.", "en": "Keep going and it becomes strength.", "id": "Kalau diteruskan, jadi kekuatan.", "ne": "लागिरहे त्यो बल बन्छ।"},
+      {"ja": "{毎日|まいにち}のお{茶|ちゃ}みたいに、{習慣|しゅうかん}になったね。", "de": "Wie der tägliche Tee ist es zur Gewohnheit geworden.", "en": "Like your daily tea, it’s become a habit.", "id": "Sudah jadi kebiasaan, seperti teh harian.", "ne": "दिनको चिया जस्तै, बानी नै भइसक्यो।"},
+      {"ja": "{継続|けいぞく}は{力|ちから}なり！", "de": "Beharrlichkeit ist Stärke (Sprichwort).", "en": "Persistence is power!", "id": "Ketekunan adalah kekuatan!", "ne": "निरन्तरता नै शक्ति!"},
+      {"ja": "その{調子|ちょうし}で、N2まで{行|い}こう！", "de": "Weiter so, bis zur N2!", "en": "Keep it up, all the way to N2!", "id": "Teruskan, sampai N2!", "ne": "N2 सम्मै यसरी नै लागिरहौँ!"},
+      {"ja": "{毎日|まいにち}{少|すこ}しずつが、{一番|いちばん}の{近道|ちかみち}だよ。", "de": "Jeden Tag ein bisschen ist der kürzeste Weg.", "en": "A little every day is the shortest way.", "id": "Sedikit setiap hari adalah jalan tercepat.", "ne": "हरेक दिन अलिअलि नै सबभन्दा छोटो बाटो हो।"},
+      {"ja": "{毎日|まいにち}{会|あ}えてうれしいよ。", "de": "Ich freue mich, dich jeden Tag zu sehen.", "en": "I’m happy to see you every day.", "id": "Aku senang bertemu denganmu setiap hari.", "ne": "दिनहुँ भेट्न पाउँदा म खुसी छु।"},
+      {"ja": "{明日|あした}も{待|ま}ってるね。", "de": "Ich warte morgen wieder auf dich.", "en": "I’ll be waiting tomorrow too.", "id": "Besok aku tunggu lagi, ya.", "ne": "भोलि पनि पर्खिरहन्छु है।"},
+      {"ja": "{少|すこ}しずつ{山|やま}を{登|のぼ}ってるね。", "de": "Du steigst Stück für Stück den Berg hinauf.", "en": "You’re climbing the mountain bit by bit.", "id": "Kamu mendaki gunung sedikit demi sedikit.", "ne": "तपाईं अलिअलि गर्दै पहाड चढ्दै हुनुहुन्छ।"},
+      {"ja": "{毎日|まいにち}がんばってて、{本当|ほんとう}にすごい。", "de": "Dass du dich jeden Tag anstrengst, ist wirklich toll.", "en": "Working hard every day – that’s really impressive.", "id": "Berusaha setiap hari – benar-benar hebat.", "ne": "दिनहुँ मेहनत – साँच्चै प्रशंसनीय।"}
+    ]
+  },
+  "ruhetag": {
+    "posen": ["sip"],
+    "sprueche": [
+      {"ja": "{今日|きょう}はゆっくり{休|やす}んでね。", "de": "Ruh dich heute gut aus.", "en": "Have a good rest today.", "id": "Hari ini istirahat yang cukup, ya.", "ne": "आज राम्ररी आराम गर्नुहोस्।"},
+      {"ja": "また{明日|あした}ね。", "de": "Bis morgen!", "en": "See you tomorrow.", "id": "Sampai besok.", "ne": "भोलि भेटौँला।"},
+      {"ja": "のんびりしよう。", "de": "Lass es uns gemütlich angehen.", "en": "Let’s take it easy.", "id": "Santai saja, yuk.", "ne": "आरामसँग बिताऔँ।"},
+      {"ja": "お{茶|ちゃ}がおいしいね。", "de": "Der Tee schmeckt gut, nicht?", "en": "The tea tastes good, doesn’t it?", "id": "Tehnya enak, ya?", "ne": "चिया मीठो छ, होइन?"},
+      {"ja": "{休|やす}むのも{勉強|べんきょう}のうちだよ。", "de": "Ausruhen gehört auch zum Lernen.", "en": "Resting is part of studying.", "id": "Istirahat juga bagian dari belajar.", "ne": "आराम पनि पढाइकै एउटा भाग हो।"},
+      {"ja": "{今日|きょう}はお{休|やす}み。{本|ほん}より、お{茶|ちゃ}。", "de": "Heute ist frei. Lieber Tee als Bücher.", "en": "Today’s a day off. Tea instead of books.", "id": "Hari ini libur. Lebih baik teh daripada buku.", "ne": "आज बिदा। किताब होइन, चिया।"},
+      {"ja": "ゆっくり{寝|ね}てね。", "de": "Schlaf dich aus.", "en": "Sleep well.", "id": "Tidur yang nyenyak, ya.", "ne": "राम्ररी सुत्नुहोस् है।"},
+      {"ja": "{散歩|さんぽ}でもどう？", "de": "Wie wäre es mit einem Spaziergang?", "en": "How about a walk?", "id": "Bagaimana kalau jalan-jalan?", "ne": "टहल्न जाने कि?"},
+      {"ja": "{頭|あたま}を{休|やす}めるのも{大事|だいじ}だよ。", "de": "Den Kopf ausruhen ist auch wichtig.", "en": "Resting your head is important too.", "id": "Mengistirahatkan pikiran juga penting.", "ne": "दिमागलाई आराम दिनु पनि जरुरी छ।"},
+      {"ja": "{明日|あした}からまた{一緒|いっしょ}に{読|よ}もうね。", "de": "Ab morgen lesen wir wieder zusammen.", "en": "From tomorrow we’ll read together again.", "id": "Mulai besok kita baca sama-sama lagi.", "ne": "भोलिदेखि फेरि सँगै पढौँ।"},
+      {"ja": "{来週|らいしゅう}もよろしくね。", "de": "Auf eine gute neue Woche!", "en": "Here’s to a good new week.", "id": "Minggu depan juga mohon bantuannya.", "ne": "नयाँ हप्ता पनि शुभ रहोस्।"}
+    ]
+  },
+  "aufstieg": {
+    "posen": ["cheer"],
+    "sprueche": [
+      {"ja": "{新|あたら}しいお{茶|ちゃ}の{時間|じかん}だよ！", "de": "Zeit für einen neuen Tee – deine neue Stufe!", "en": "Time for a new tea!", "id": "Waktunya teh baru!", "ne": "नयाँ चियाको पालो आयो!"},
+      {"ja": "レベルアップ！おめでとう！", "de": "Eine Stufe höher! Glückwunsch!", "en": "Level up! Congratulations!", "id": "Naik tingkat! Selamat!", "ne": "तह बढ्यो! बधाई छ!"},
+      {"ja": "{新|あたら}しいステージへ、ようこそ！", "de": "Willkommen auf der neuen Stufe!", "en": "Welcome to the new level!", "id": "Selamat datang di tingkat baru!", "ne": "नयाँ तहमा स्वागत छ!"},
+      {"ja": "{一|ひと}つ{上|うえ}のお{茶|ちゃ}だね。", "de": "Ein Tee eine Stufe höher.", "en": "A tea one level up.", "id": "Teh satu tingkat lebih tinggi.", "ne": "एक तह माथिको चिया।"},
+      {"ja": "ここまで{来|き}たね！", "de": "So weit bist du schon gekommen!", "en": "Look how far you’ve come!", "id": "Kamu sudah sampai sejauh ini!", "ne": "हेर्नुहोस् त, कति टाढा आइपुग्नुभयो!"},
+      {"ja": "{少|すこ}し{難|むずか}しくなるけど、{大丈夫|だいじょうぶ}。", "de": "Es wird etwas schwerer, aber das klappt.", "en": "It gets a bit harder, but you’ll be fine.", "id": "Sedikit lebih sulit, tapi pasti bisa.", "ne": "अलि गाह्रो हुन्छ, तर तपाईं सक्नुहुन्छ।"},
+      {"ja": "{努力|どりょく}が{実|みの}ったね。", "de": "Deine Mühe hat sich ausgezahlt.", "en": "Your effort has paid off.", "id": "Usahamu membuahkan hasil.", "ne": "तपाईंको मेहनतले फल दियो।"},
+      {"ja": "N2に{一歩|いっぽ}{近|ちか}づいたよ！", "de": "Einen Schritt näher an der N2!", "en": "One step closer to N2!", "id": "Selangkah lebih dekat ke N2!", "ne": "N2 अझ एक पाइला नजिक!"},
+      {"ja": "{新|あたら}しいお{茶|ちゃ}で{乾杯|かんぱい}しよう！", "de": "Stoßen wir mit dem neuen Tee an!", "en": "Let’s toast with the new tea!", "id": "Ayo bersulang dengan teh baru!", "ne": "नयाँ चियासँग खुसी मनाऔँ!"},
+      {"ja": "{前|まえ}より{長|なが}い{文|ぶん}も{読|よ}めるね。", "de": "Jetzt kannst du auch längere Texte lesen.", "en": "Now you can read longer texts too.", "id": "Sekarang kamu bisa membaca teks yang lebih panjang.", "ne": "अब लामा पाठ पनि पढ्न सक्नुहुन्छ।"},
+      {"ja": "{自信|じしん}を{持|も}ってね。", "de": "Sei selbstbewusst.", "en": "Have confidence in yourself.", "id": "Percaya diri, ya.", "ne": "आफूमाथि भरोसा राख्नुहोस्।"},
+      {"ja": "これからも{一緒|いっしょ}に{登|のぼ}ろうね。", "de": "Lass uns weiter zusammen hinaufsteigen.", "en": "Let’s keep climbing together.", "id": "Ayo terus mendaki sama-sama.", "ne": "अबका दिनमा पनि सँगै उक्लौँ।"}
+    ]
+  },
+  "woche": {
+    "posen": ["cheer", "tea"],
+    "sprueche": [
+      {"ja": "{今週|こんしゅう}もおつかれさま！", "de": "Gute Arbeit diese Woche!", "en": "Good work this week too!", "id": "Terima kasih atas kerja kerasmu minggu ini!", "ne": "यो हप्ता पनि राम्रो मेहनत गर्नुभयो!"},
+      {"ja": "{一週間|いっしゅうかん}、よくがんばったね。", "de": "Eine ganze Woche drangeblieben – toll gemacht.", "en": "A whole week – you worked really hard.", "id": "Seminggu penuh – kamu sudah berusaha keras.", "ne": "पूरै हप्ता – साँच्चै खटिनुभयो।"},
+      {"ja": "{今週|こんしゅう}の{分|ぶん}、ちゃんとできたね！", "de": "Diese Woche hast du geschafft!", "en": "You managed this week’s share!", "id": "Bagian minggu ini beres!", "ne": "यो हप्ताको लक्ष्य पूरा भयो!"},
+      {"ja": "お{茶|ちゃ}を{入|い}れて、お{祝|いわ}いしよう！", "de": "Ich mache Tee – lass uns feiern!", "en": "Let’s make tea and celebrate!", "id": "Ayo seduh teh dan rayakan!", "ne": "चिया पकाएर खुसी मनाऔँ!"},
+      {"ja": "{一歩|いっぽ}ずつ、N2に{近|ちか}づいてるよ。", "de": "Schritt für Schritt kommst du der N2 näher.", "en": "Step by step you’re getting closer to N2.", "id": "Selangkah demi selangkah kamu mendekati N2.", "ne": "पाइला-पाइला गर्दै N2 नजिकिँदै छ।"},
+      {"ja": "{来週|らいしゅう}も{一緒|いっしょ}に{読|よ}もうね。", "de": "Nächste Woche lesen wir wieder zusammen.", "en": "Let’s read together next week too.", "id": "Minggu depan kita baca sama-sama lagi.", "ne": "आउने हप्ता पनि सँगै पढौँ।"},
+      {"ja": "{週末|しゅうまつ}はゆっくり{休|やす}んでね。", "de": "Ruh dich am Wochenende gut aus.", "en": "Have a good rest at the weekend.", "id": "Akhir pekan istirahat yang cukup, ya.", "ne": "सप्ताहन्तमा राम्ररी आराम गर्नुहोस्।"},
+      {"ja": "がんばった{自分|じぶん}に、お{茶|ちゃ}を{一杯|いっぱい}。", "de": "Eine Tasse Tee für dich – du hast sie dir verdient.", "en": "A cup of tea for your hard-working self.", "id": "Secangkir teh untuk dirimu yang sudah berusaha.", "ne": "मेहनती तपाईंलाई एक कप चिया।"}
+    ]
+  }
+}

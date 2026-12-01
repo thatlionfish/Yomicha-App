@@ -1,0 +1,269 @@
+{
+  "id": "bib-1-bustour-1",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Eine kleine Busreise",
+  "title": [
+    {"t": "バス", "g": "Bus", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+    {"t": "りょこう", "g": "Reise", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "土よう", "r": "どよう", "ruby": [["土", "ど"], ["よう", ""]], "g": "(土よう日 = Samstag)"},
+        {"t": "日", "r": "び", "g": "Tag", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "バスツアー", "g": "Busausflug"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出ました", "r": "でました", "ruby": [["出", "で"], ["ました", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Morgens um acht sind wir vor dem Bahnhof losgefahren."
+    },
+    {
+      "tokens": [
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べ", "r": "たべ", "ruby": [["食", "た"], ["べ", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g1"},
+        {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Im Bus haben wir Süßes gegessen und uns unterhalten."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "ふるい", "g": "alt (Dinge)", "j": 5},
+        {"t": "おてら", "g": "Tempel"},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zuerst haben wir einen großen Fluss gesehen, dann sind wir zu einem alten Tempel gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "うどん", "g": "Udon-Nudeln", "j": 2},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Zu Mittag gab es leckere Udon."
+    },
+    {
+      "tokens": [
+        {"t": "かえり", "g": "Rückweg", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二人とも", "r": "ふたりとも", "ruby": [["二人", "ふたり"], ["とも", ""]], "g": "zwei Personen; 二人とも = alle beide"},
+        {"t": "くたくたで", "b": "くたくた", "g": "völlig erschöpft"},
+        {"t": "、"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "ねました", "b": "ねる", "g": "schlafen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Im Bus auf der Rückfahrt waren wir beide völlig erschöpft und haben viel geschlafen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "Verb-Stamm + ながら: während man etwas tut.",
+      "ex": "{音楽|おんがく}を{聞|き}きながら{歩|ある}きます。",
+      "exDe": "Ich höre beim Gehen Musik."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たい",
+      "j": 5,
+      "de": "Verb-Stamm + たい: etwas tun wollen.",
+      "ex": "{日本|にほん}へ{行|い}きたいです。",
+      "exDe": "Ich möchte nach Japan."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "バスは何時に出ましたか。",
+      "qDe": "Wann fuhr der Bus ab?",
+      "options": ["午前八時", "午前七時", "午前九時", "午後八時"],
+      "answer": 0,
+      "explain": "Satz 2: um acht Uhr.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: Morgens um acht.",
+          "ja": "あさ八時に出ました。",
+          "stellen": [[1, "あさ八時"]]
+        },
+        {
+          "de": "Sieben Uhr steht nicht da.",
+          "ja": "七時ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Neun Uhr steht nicht da.",
+          "ja": "九時ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es war morgens, nicht abends.",
+          "ja": "あさです。",
+          "stellen": [[1, "あさ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おてらの前に、何を見ましたか。",
+      "qDe": "Was sahen sie vor dem Tempel?",
+      "options": ["高い山", "{広|ひろ}い{海|うみ}", "大きい川", "ふるいえき"],
+      "answer": 2,
+      "explain": "Satz 4: zuerst den großen Fluss.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Ein Berg kommt nicht vor.",
+          "ja": "山は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Meer kommt nicht vor.",
+          "ja": "{海|うみ}は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Zuerst den großen Fluss.",
+          "ja": "はじめに川を見ました。",
+          "stellen": [[3, "はじめに大きい川"]]
+        },
+        {
+          "de": "Alt ist der Tempel, nicht ein Bahnhof.",
+          "ja": "ふるいのはおてらです。",
+          "stellen": [[3, "ふるいおてら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かえりのバスで、二人はどうしましたか。",
+      "qDe": "Was taten sie auf der Rückfahrt?",
+      "options": ["うどんを食べました。", "ねむりました。", "ずっと話しました。", "しゃしんをとりました。"],
+      "answer": 1,
+      "explain": "Satz 6: Beide schliefen ein.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Udon gab es mittags.",
+          "ja": "うどんはひるごはんです。",
+          "stellen": [[4, "ひるごはん"]]
+        },
+        {
+          "de": "Richtig: Beide schliefen ein.",
+          "ja": "二人ともねました。",
+          "stellen": [[5, "よくねました"]]
+        },
+        {
+          "de": "Geredet wurde auf der Hinfahrt.",
+          "ja": "話したのは行きのバスです。",
+          "stellen": [[2, "話しました"]]
+        },
+        {
+          "de": "Fotos werden nicht erwähnt.",
+          "ja": "しゃしんは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「話しながら」とちがう{形|かたち}で、{正|ただ}しいものはどれですか。",
+      "qDe": "Welche Form von 話す passt: „etwas essen und dabei reden“?",
+      "options": ["食べるながら", "食べてながら", "食べたながら", "食べながら"],
+      "answer": 3,
+      "explain": "〜ながら hängt an die ます-Form: 食べながら.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Grundform passt nicht vor ながら.",
+          "ja": "食べるにはつきません。",
+          "stellen": []
+        },
+        {
+          "de": "Die て-Form passt nicht.",
+          "ja": "「て」にはつきません。",
+          "stellen": []
+        },
+        {
+          "de": "Die た-Form passt nicht.",
+          "ja": "「た」にはつきません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ます-Stamm plus ながら.",
+          "ja": "食べ（ます）＋ながらです。",
+          "stellen": [[2, "食べながら"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

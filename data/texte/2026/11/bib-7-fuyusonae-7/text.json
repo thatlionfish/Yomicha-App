@@ -1,0 +1,461 @@
+{
+  "id": "bib-7-fuyusonae-7",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die Zeit der Wintervorbereitung",
+  "title": [
+    {"t": "冬支度", "r": "ふゆじたく", "g": "Wintervorbereitung"},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "かつて", "g": "früher", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "冬支度", "r": "ふゆじたく", "g": "Wintervorbereitung", "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "追われる", "r": "おわれる", "ruby": [["追", "お"], ["われる", ""]], "b": "追う", "g": "folgen", "j": 3, "gr": "g1"},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "干し", "r": "ほし", "ruby": [["干", "ほ"], ["し", ""]], "b": "干す", "g": "trocknen", "j": 2},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "漬物", "r": "つけもの", "g": "eingelegtes Gemüse"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "仕込ん", "r": "しこん", "ruby": [["仕込", "しこ"], ["ん", ""]], "b": "仕込む", "g": "ansetzen, vorbereiten"},
+        {"t": "だり", "g": "unter anderem"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "食料", "r": "しょくりょう", "g": "Lebensmittelvorrat", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ためこみ", "b": "ためこむ", "g": "horten"},
+        {"t": "、"},
+        {"t": "着物", "r": "きもの", "g": "Kimono", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "布団", "r": "ふとん", "g": "Futon, Bettzeug", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ぬい", "b": "ぬう", "g": "nähen", "j": 2},
+        {"t": "直し", "r": "なおし", "ruby": [["直", "なお"], ["し", ""]], "b": "直す", "g": "reparieren", "j": 4},
+        {"t": "、"},
+        {"t": "燃料", "r": "ねんりょう", "g": "Treibstoff", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "軒下", "r": "のきした", "g": "unter dem Dachvorsprung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "積み上げた", "r": "つみあげた", "ruby": [["積", "つ"], ["み", ""], ["上", "あ"], ["げた", ""]], "b": "積み上げる", "g": "aufstapeln"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Man trocknete Gemüse, legte es ein und häufte so Vorräte an, nähte Kleidung und Bettzeug neu und stapelte Brennstoff unter dem Dachvorsprung."
+    },
+    {
+      "tokens": [
+        {"t": "寒さ", "r": "さむさ", "ruby": [["寒", "さむ"], ["さ", ""]], "g": "Kälte"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "間に合わない", "r": "まにあわない", "ruby": [["間", "ま"], ["に", ""], ["合", "あ"], ["わない", ""]], "b": "間に合う", "g": "ausreichen; rechtzeitig sein", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "先", "r": "さき", "g": "weiter vorn; 三つ先 = drei (Halte) weiter", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Weil es zu spät gewesen wäre, erst bei Kälte anzufangen, musste man vorausschauend Hand anlegen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
+        {"t": "セーター", "g": "Pullover", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "買いそろえる", "r": "かいそろえる", "ruby": [["買", "か"], ["いそろえる", ""]], "g": "zusammenkaufen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "調節", "r": "ちょうせつ", "g": "Regulierung", "j": 2},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Zimmertemperatur regelt man per Knopfdruck."
+    },
+    {
+      "tokens": [
+        {"t": "準備", "r": "じゅんび", "g": "Vorbereitung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何週間", "r": "なんしゅうかん", "g": "wie viele Wochen"},
+        {"t": "も", "g": "auch"},
+        {"t": "費やす", "r": "ついやす", "ruby": [["費", "つい"], ["やす", ""]], "g": "aufwenden", "j": 1},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくなった", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "助け", "r": "たすけ", "ruby": [["助", "たす"], ["け", ""]], "g": "Hilfe", "j": 1},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "言うべきだろう", "r": "ゆうべきだろう", "ruby": [["言", "ゆ"], ["うべきだろう", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Dass man nicht mehr wochenlang mit Vorbereitungen verbringen muss, ist, das muss man sagen, eine große Hilfe."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "移り変わり", "r": "うつりかわり", "ruby": [["移", "うつ"], ["り", ""], ["変", "か"], ["わり", ""]], "g": "Wechsel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "減ったように", "r": "へったように", "ruby": [["減", "へ"], ["ったように", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Andererseits habe ich den Eindruck, dass es weniger Gelegenheiten gibt, den Wechsel der Jahreszeiten körperlich wahrzunehmen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住む", "r": "すむ", "ruby": [["住", "す"], ["む", ""]], "g": "wohnen", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "集まって", "r": "あつまって", "ruby": [["集", "あつ"], ["まって", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "白菜", "r": "はくさい", "g": "Chinakohl"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "漬ける", "r": "つける", "ruby": [["漬", "つ"], ["ける", ""]], "g": "einlegen", "j": 4},
+        {"t": "会", "r": "かい", "g": "Treffen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "開かれている", "r": "ひらかれている", "ruby": [["開", "ひら"], ["かれている", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "早い", "r": "はやい", "ruby": [["早", "はや"], ["い", ""]], "g": "früh, schnell", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Kaufen ginge viel schneller, doch die Zahl der Teilnehmenden soll jedes Jahr steigen."
+    },
+    {
+      "tokens": [
+        {"t": "冷たい", "r": "つめたい", "ruby": [["冷", "つめ"], ["たい", ""]], "g": "kalt", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "赤く", "r": "あかく", "ruby": [["赤", "あか"], ["く", ""]], "b": "赤い", "g": "rot", "j": 5},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "年長者", "r": "ねんちょうしゃ", "g": "Ältere"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "塩", "r": "しお", "g": "Salz", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "加減", "r": "かげん", "g": "Dosieren", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教わる", "r": "おそわる", "ruby": [["教", "おそ"], ["わる", ""]], "g": "beigebracht bekommen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Während die Hände vom kalten Wasser rot werden, lernt man von Älteren, wie man das Salz dosiert."
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "仕込んだ", "r": "しこんだ", "ruby": [["仕込", "しこ"], ["んだ", ""]], "b": "仕込む", "g": "ansetzen, vorbereiten"},
+        {"t": "おけ", "g": "Holzbottich"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "数週間", "r": "すうしゅうかん", "g": "einige Wochen"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "変えて", "r": "かえて", "ruby": [["変", "か"], ["えて", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Die Wochen des Wartens auf den Geschmack aus dem so angesetzten Fass sollen den Winter zu etwas machen, worauf man sich freut."
+    },
+    {
+      "tokens": [
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "なくなった", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5, "gr": "g2"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4, "gr": "g2"},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g2"},
+        {"t": "、"},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "支度", "r": "したく", "g": "Vorbereitung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見いだされている", "r": "みいだされている", "ruby": [["見", "み"], ["いだされている", ""]], "b": "見いだす", "g": "entdecken"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "oder"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Gerade jetzt, da die einst nötige Arbeit weggefallen ist, wird in aufwendigen Vorbereitungen vielleicht ein anderer Wert entdeckt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に追われる",
+      "j": 2,
+      "de": "„von … getrieben sein“.",
+      "ex": "{毎日|まいにち}{仕事|しごと}に{追|お}われている。",
+      "exDe": "Jeden Tag bin ich von der Arbeit gehetzt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜からこそ",
+      "j": 2,
+      "de": "„gerade weil“.",
+      "ex": "{離|はな}れているからこそ、{大切|たいせつ}さが{分|わ}かる。",
+      "exDe": "Gerade aus der Ferne begreift man den Wert."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "昔、秋の終わりに先を読んで準備する必要があったのは、なぜか。",
+      "qDe": "Warum musste man früher vorausplanen?",
+      "options": ["秋の祭りの日程が、毎年変わっていたから。", "店の値段が、冬になると下がったから。", "寒くなってから始めたのでは、遅すぎたから。", "{漬物|つけもの}は、冬にしか食べられなかったから。"],
+      "answer": 2,
+      "explain": "Satz 3: Nach Kälteeinbruch wäre es zu spät.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Feste werden nicht erwähnt.",
+          "ja": "祭りの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Preise spielen keine Rolle.",
+          "ja": "値段の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Sonst wäre es nicht mehr zu schaffen.",
+          "ja": "寒くなってからでは間に合わないからです。",
+          "stellen": [[2, "寒さが来てからでは間に合わない"]]
+        },
+        {
+          "de": "Das wird nicht gesagt.",
+          "ja": "食べる時期の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "現代の暮らしについて、筆者はどう述べているか。",
+      "qDe": "Wie beurteilt der Verfasser die Gegenwart?",
+      "options": ["便利だが、{季節|きせつ}を感じる場面は減った。", "昔よりも、冬の準備に多くの時間が必要だ。", "部屋の温度を{調節|ちょうせつ}できないので、不便が多い。", "{季節|きせつ}の変化は、以前より強く感じられる。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: großer Gewinn, aber weniger Jahreszeitengefühl.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt Segen und Verlust zugleich.",
+          "ja": "便利でも、{季節|きせつ}を感じにくくなりました。",
+          "stellen": [[6, "意識する機会は減った"]]
+        },
+        {
+          "de": "Es braucht gerade weniger Zeit.",
+          "ja": "時間は必要なくなりました。",
+          "stellen": [[5, "費やす必要がなくなった"]]
+        },
+        {
+          "de": "Die Temperatur lässt sich leicht regeln.",
+          "ja": "ボタンで{調節|ちょうせつ}できます。",
+          "stellen": [[4, "ボタン一つで調節"]]
+        },
+        {
+          "de": "Das Gegenteil wird empfunden.",
+          "ja": "減ったと感じています。",
+          "stellen": [[6, "減ったように"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "白菜を{漬|つ}ける会の参加者が増えていることについて、本文に合うのはどれか。",
+      "qDe": "Was passt zum Treffen zum Kohleinlegen?",
+      "options": ["店で{漬物|つけもの}が買えなくなったので、必要に{迫|せま}られている。", "短い時間で仕上がるため、人気がある。", "若い人が、年長者に{漬|つ}け{方|かた}を教えている。", "手早く買える物を、あえて手をかけて作っている。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 12: Obwohl Kaufen schneller wäre, kommt man.",
+      "evidence": [8, 9, 10],
+      "why": [
+        {
+          "de": "Man könnte sehr wohl kaufen.",
+          "ja": "買うほうが早いのです。",
+          "stellen": [[8, "買ったほうがずっと早い"]]
+        },
+        {
+          "de": "Es dauert Wochen.",
+          "ja": "数週間待ちます。",
+          "stellen": [[10, "数週間"]]
+        },
+        {
+          "de": "Die Rollen sind umgekehrt.",
+          "ja": "年長者が教えます。",
+          "stellen": [[9, "年長者に"]]
+        },
+        {
+          "de": "Das umschreibt bewusstes Selbermachen trotz Alternative.",
+          "ja": "手間をかけて作ることを選んでいます。",
+          "stellen": [[8, "買ったほうがずっと早いのだが"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["昔の冬支度を、すべての家庭が取り戻すべきだ。", "{義務|ぎむ}でなくなった手仕事が、新しい意味を持ち始めている{可能性|かのうせい}がある。", "便利な道具は、冬の楽しみを必ず{奪|うば}ってしまう。", "{漬物|つけもの}作りは、時間の{無駄|むだ}なのでやめるべきだ。"],
+      "answer": 1,
+      "explain": "Satz 12: Heute gewinnt die aufwendige Vorbereitung neuen Wert.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Eine Pflicht für alle wird nicht gefordert.",
+          "ja": "すべての家に求めてはいません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den neuen Wert freiwilliger Mühe.",
+          "ja": "手間の支度に別の{価値|かち}が出てきたのかもしれません。",
+          "stellen": [[11, "別の価値が見いだされている"]]
+        },
+        {
+          "de": "So absolut urteilt der Text nicht.",
+          "ja": "便利さも認めています。",
+          "stellen": [[5, "大きな助け"]]
+        },
+        {
+          "de": "Das Gegenteil: Das Treffen wächst.",
+          "ja": "参加者は増えています。",
+          "stellen": [[8, "毎年増えている"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

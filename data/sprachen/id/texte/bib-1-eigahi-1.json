@@ -1,0 +1,97 @@
+{
+ "titel": "Hari film",
+ "woerter": {
+  "Film, Kino": "film",
+  "(Zugehörigkeit)": "(dari)",
+  "Tag": "hari",
+  "jeden Monat": "setiap bulan",
+  "der Erste (Monatstag)": "tanggal satu",
+  "(Thema)": "(topik)",
+  "(Subjekt)": "(subjek)",
+  "billig": "murah",
+  "ist": "adalah",
+  "immer": "selalu",
+  "1900 Yen": "1.900 yen",
+  "diese, jene": "itu, tersebut",
+  "1200 Yen": "1.200 yen",
+  "nächsten Monat": "bulan depan",
+  "Sonntag": "hari Minggu",
+  "Freund, Freundin": "teman",
+  "Mira (Name)": "Mira (nama)",
+  "gehen": "pergi",
+  "danach": "setelah, nanti",
+  "Restaurant": "restoran",
+  "hineingehen": "masuk",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "Popcorn": "berondong jagung",
+  "auch": "juga",
+  "essen": "makan",
+  "Bahnhof": "stasiun",
+  "vor": "sebelum",
+  "elf Uhr": "jam sebelas",
+  "treffen": "bertemu",
+  "sehr": "sangat",
+  "Vorfreude": "menantikan",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)"
+ },
+ "fragen": [
+  {
+   "frage": "Berapa harga film pada tanggal satu?",
+   "erklaerung": "Kalimat 2: 1.200 yen.",
+   "gruende": [
+    "Itu harga biasa.",
+    "Kalimat 2: 1.200 yen.",
+    "Bukan 200.",
+    "Bukan 2.200."
+   ]
+  },
+  {
+   "frage": "Dengan siapa “aku” pergi?",
+   "erklaerung": "Kalimat 4: dengan Mira.",
+   "gruende": [
+    "Ibu tidak disebut.",
+    "Guru tidak disebut.",
+    "Kalimat 4: dengan Mira.",
+    "Tidak sendiri."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan setelah film?",
+   "erklaerung": "Kalimat 5: ke restoran dan mengobrol.",
+   "gruende": [
+    "Kalimat 5: mengobrol di restoran.",
+    "Tidak ada film kedua.",
+    "Mereka ke restoran dulu.",
+    "Belanja tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 一日 sebagai tanggal?",
+   "erklaerung": "Sebagai tanggal: ついたち.",
+   "gruende": [
+    "いちにち = satu hari penuh.",
+    "Bacaan ini salah.",
+    "Bacaan ini tidak dipakai.",
+    "Tanggal satu dibaca ついたち."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kalimat + が: tetapi …",
+   "beispiel": "Mahal tapi enak."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + の後で: setelah …",
+   "beispiel": "Setelah pelajaran kita ngobrol."
+  }
+ },
+ "saetze": {
+  "0": "Tanggal satu setiap bulan adalah hari tiket film murah.",
+  "1": "Biasanya 1.900 yen, tetapi pada hari itu 1.200 yen.",
+  "3": "Saya akan pergi dengan teman saya, Mira.",
+  "4": "Setelah film, kami akan ke restoran dan mengobrol."
+ }
+}

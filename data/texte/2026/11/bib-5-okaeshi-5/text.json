@@ -1,0 +1,392 @@
+{
+  "id": "bib-5-okaeshi-5",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Das Gegengeschenk",
+  "title": [
+    {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "プレゼント", "g": "Geschenk", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "手助け", "r": "てだすけ", "ruby": [["手助", "てだす"], ["け", ""]], "g": "Hilfe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受ける", "r": "うける", "ruby": [["受", "う"], ["ける", ""]], "g": "bekommen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Japan ist es Brauch, sich zu revanchieren, wenn man ein Geschenk oder Hilfe bekommt."
+    },
+    {
+      "tokens": [
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おみやげ", "g": "Mitbringsel", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらえば", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出かけた", "r": "でかけた", "ruby": [["出", "で"], ["かけた", ""]], "b": "出かける", "g": "losgehen", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "具合", "r": "ぐあい", "g": "Art", "j": 4, "gr": "g1"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Hat man etwa ein Reisemitbringsel erhalten, bringt man beim nächsten Ausflug selbst etwas mit."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感謝", "r": "かんしゃ", "g": "Dankbarkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あり", "b": "ある", "g": "(であり = ist … und)", "j": 5},
+        {"t": "、"},
+        {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "保つ", "r": "たもつ", "ruby": [["保", "たも"], ["つ", ""]], "g": "erhalten wollen", "j": 1},
+        {"t": "知恵", "r": "ちえ", "g": "Weisheit, Klugheit", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "も", "g": "auch"},
+        {"t": "言える", "r": "いえる", "ruby": [["言", "い"], ["える", ""]], "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "So gibt man dem Dank eine Gestalt, und man kann es auch eine Klugheit nennen, die Beziehungen erhält."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "悩む", "r": "なやむ", "ruby": [["悩", "なや"], ["む", ""]], "g": "grübeln", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Allerdings zerbrechen sich nicht wenige den Kopf über das Gegengeschenk."
+    },
+    {
+      "tokens": [
+        {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "安くて", "r": "やすくて", "ruby": [["安", "やす"], ["くて", ""]], "b": "安い", "g": "billig", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "失礼", "r": "しつれい", "g": "(失礼いたしました = bitte verzeihen Sie)", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "高", "r": "たか", "b": "高い", "g": "hoch", "j": 5},
+        {"t": "すぎれば", "b": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "困らせる", "r": "こまらせる", "ruby": [["困", "こま"], ["らせる", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Denn ist es billiger als das Erhaltene, ist es unhöflich, und ist es zu teuer, bringt man das Gegenüber in Verlegenheit."
+    },
+    {
+      "tokens": [
+        {"t": "ついに", "g": "am Ende sogar", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "贈り物", "r": "おくりもの", "ruby": [["贈", "おく"], ["り", ""], ["物", "もの"]], "g": "Geschenk", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "自体", "r": "じたい", "g": "an sich", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重荷", "r": "おもに", "g": "Last", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "品物", "r": "しなもの", "g": "Waren", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "メッセージ", "g": "Nachricht", "j": 3},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "渡すように", "r": "わたすように", "ruby": [["渡", "わた"], ["すように", ""]], "b": "渡す", "g": "übergeben", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Freundin überreicht statt eines Gegenstands eine kurze Grußkarte."
+    },
+    {
+      "tokens": [
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "場面", "r": "ばめん", "g": "Szene", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "うれしかった", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "具体的", "r": "ぐたいてき", "g": "konkret"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "喜ばれる", "r": "よろこばれる", "ruby": [["喜", "よろこ"], ["ばれる", ""]], "b": "喜ぶ", "g": "sich freuen", "j": 4},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn sie konkret schreibt, in welcher Situation sie sich gefreut hat, komme das sehr gut an."
+    },
+    {
+      "tokens": [
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "金額", "r": "きんがく", "g": "Geldbetrag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そろえれば", "b": "そろえる", "g": "vollzählig bereitstellen", "j": 3},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4, "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Beim Gegengeschenk kommt es doch sicher nicht bloß darauf an, den Betrag anzugleichen."
+    },
+    {
+      "tokens": [
+        {"t": "受け取った", "r": "うけとった", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["った", ""]], "b": "受け取る", "g": "entgegennehmen", "j": 3},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "もっと", "g": "mehr", "j": 5},
+        {"t": "気楽に", "r": "きらくに", "ruby": [["気楽", "きらく"], ["に", ""]], "b": "気楽", "g": "unbeschwert"},
+        {"t": "なれる", "g": "sich gewöhnen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wenn man überlegt, wie man das empfangene Gefühl erwidert, könnte man es doch unbeschwerter angehen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜という具合だ",
+      "j": 2,
+      "de": "„so läuft das dann“.",
+      "ex": "{朝|あさ}はパン、{昼|ひる}はめんという{具合|ぐあい}だ。",
+      "exDe": "Morgens Brot, mittags Nudeln – so geht das."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜はずである",
+      "j": 3,
+      "de": "„müsste eigentlich“.",
+      "ex": "{彼|かれ}はもう{着|つ}いたはずである。",
+      "exDe": "Er müsste schon angekommen sein."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "お返しの習慣について、筆者はどのように説明しているか。",
+      "qDe": "Wie wird der Brauch erklärt?",
+      "options": ["{高価|こうか}な品を手に入れるための、便利な方法である。", "ありがたい気持ちを表し、つき合いを続ける工夫である。", "旅行に行けない人のために、作られた決まりである。", "相手に勝つために、行われるようになったものである。"],
+      "answer": 1,
+      "explain": "Satz 3: Dank in Form bringen und Beziehungen pflegen.",
+      "evidence": [0, 2],
+      "why": [
+        {
+          "de": "Um Gewinn geht es nicht.",
+          "ja": "得をするためではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Dank ausdrücken und Beziehungen halten.",
+          "ja": "{感謝|かんしゃ}を伝え、関係を{保|たも}つためです。",
+          "stellen": [[2, "関係を保つ知恵"]]
+        },
+        {
+          "de": "Reisen ist nur ein Beispiel.",
+          "ja": "旅行は例です。",
+          "stellen": [[1, "旅行のおみやげ"]]
+        },
+        {
+          "de": "Von Wettstreit ist keine Rede.",
+          "ja": "勝ち負けの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "お返しに悩む人が多いのは、なぜか。",
+      "qDe": "Warum fällt das Gegengeschenk schwer?",
+      "options": ["お返しを売っている店が、少なくなってきたから。", "手紙を書くことが、法律で決まっているから。", "相手が、何をもらったかをすぐ忘れるから。", "ちょうどよい値段の加減を、決めにくいから。"],
+      "answer": 3,
+      "explain": "Satz 5: zu billig unhöflich, zu teuer belastend.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Geschäfte sind nicht das Problem.",
+          "ja": "店の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Gesetz gibt es nicht.",
+          "ja": "法律の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vergessen wird nicht erwähnt.",
+          "ja": "忘れる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Schwierigkeit zwischen zu billig und zu teuer.",
+          "ja": "安すぎても高すぎても困るからです。",
+          "stellen": [[4, "安くては失礼"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "友人の方法は、どのようなものか。",
+      "qDe": "Was macht die befreundete Person?",
+      "options": ["物を返さずに、喜んだ点を書いた便りを渡す。", "もらった物と同じ値段の品を、必ず選んで返す。", "贈り物を受け取らないと、前もって伝えておく。", "旅行に出るたびに、同じおみやげを買ってくる。"],
+      "answer": 0,
+      "explain": "Sätze 7 und 8: ein kurzer, konkreter Brief statt eines Geschenks.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt den Brief mit konkreter Freude.",
+          "ja": "手紙にうれしかったことを書きます。",
+          "stellen": [[7, "具体的に書く"]]
+        },
+        {
+          "de": "Gleiche Preise strebt sie gerade nicht an.",
+          "ja": "値段はそろえていません。",
+          "stellen": [[6, "品物の代わりに"]]
+        },
+        {
+          "de": "Ablehnen tut sie nicht.",
+          "ja": "受け取らないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mitbringsel sind das allgemeine Beispiel.",
+          "ja": "同じおみやげの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が言いたいことは何か。",
+      "qDe": "Was will der Verfasser sagen?",
+      "options": ["お返しの習慣は、重荷になるのでやめるべきだ。", "もらった額を調べて、正確に同じにするのがよい。", "値段よりも、思いの伝え方を考えるほうが大切だ。", "{感謝|かんしゃ}は、言葉にしなくても自然に相手に届くものだ。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: Es geht um das Gefühl, nicht um den Betrag.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Eine Abschaffung wird nicht verlangt.",
+          "ja": "やめろとは言っていません。",
+          "stellen": [[9, "もっと気楽になれる"]]
+        },
+        {
+          "de": "Den Betrag anzugleichen lehnt der Text ab.",
+          "ja": "金額をそろえる作業ではありません。",
+          "stellen": [[8, "金額をそろえればよいというわけではない"]]
+        },
+        {
+          "de": "Das umschreibt den Schlussgedanken.",
+          "ja": "気持ちの伝え方を考えることです。",
+          "stellen": [[9, "受け取った気持ちをどう伝えるか"]]
+        },
+        {
+          "de": "Gerade das Mitteilen wird betont.",
+          "ja": "伝えることが大切です。",
+          "stellen": [[7, "喜ばれる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

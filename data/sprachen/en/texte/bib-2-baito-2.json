@@ -1,0 +1,122 @@
+{
+ "titel": "My new part-time job",
+ "woerter": {
+  "Nebenjob, Aushilfsjob": "part-time job",
+  "anfangen": "to start",
+  "letzten Monat": "last month",
+  "Bahnhof": "station",
+  "Nähe": "near",
+  "Brot": "bread",
+  "Laden": "shop",
+  "machen": "to do",
+  "Woche": "week",
+  "drei Tage": "three days",
+  "Schule": "school",
+  "zu Ende sein": "to finish",
+  "früher Abend": "early evening",
+  "fünf Uhr": "five o’clock",
+  "acht Uhr": "eight o’clock",
+  "bis": "until",
+  "arbeiten": "to work",
+  "Arbeit, Aufgabe": "job, task",
+  "aufreihen, einräumen": "to line up, to put on shelves",
+  "Kasse": "checkout",
+  "Geld": "money",
+  "bekommen": "to receive",
+  "Sache; 〜ことです = besteht darin, …": "thing; 〜ことです = is to …",
+  "Anfang": "beginning",
+  "Kunde, Kundin": "customer",
+  "Japanisch": "Japanese",
+  "schnell": "fast",
+  "gut": "well",
+  "verstehen": "to understand",
+  "aber": "but",
+  "Filialleiter, Filialleiterin": "store manager",
+  "freundlich": "kind, gently",
+  "beibringen, erklären": "to explain, to teach",
+  "(für mich) tun": "(do for me)",
+  "weil": "because",
+  "jetzt": "now",
+  "(nicht) sehr": "(not) very",
+  "Probleme haben": "to have trouble",
+  "schließen": "to close",
+  "vor": "before",
+  "übrig bleiben": "to be left over",
+  "billig": "cheap",
+  "kaufen": "to buy",
+  "können": "to be able to",
+  "froh, schön": "happy",
+  "nächsten Monat": "next month",
+  "mehr": "more",
+  "lang": "long",
+  "Zeit; Stunden": "time; hours",
+  "(versuchen)": "(try)",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "When does “I” work at the part-time job?",
+   "erklaerung": "Sentence 2: 週に三日、学校が終わってから – three times a week after school.",
+   "gruende": [
+    "Neither daily nor in the morning: it is three days a week, from early evening.",
+    "“Three days of the week, after school” restates 週に三日、学校が終わってから.",
+    "The weekend is not mentioned – the text names three days after classes.",
+    "Wrong order: the work starts only after school is over."
+   ]
+  },
+  {
+   "frage": "What was difficult at the beginning?",
+   "erklaerung": "Sentence 4: the customers spoke fast and “I” did not understand them well.",
+   "gruende": [
+    "Arranging bread is part of the job but is not described as hard.",
+    "The customers spoke fast and were hard to follow – so listening was the difficulty.",
+    "Taking money at the till is only listed as a task, not as a problem.",
+    "Getting up early is not mentioned – the job is in the evening."
+   ]
+  },
+  {
+   "frage": "Why is there hardly any trouble now?",
+   "erklaerung": "Sentences 4 and 5: it was hard at first, but the manager explained things kindly (やさしく).",
+   "gruende": [
+    "The text says nothing about a Japanese class.",
+    "“Explained things carefully” restates 店長がやさしく教えてくれた – that is the reason (ので).",
+    "The job itself did not get easier; what helped was being taught.",
+    "The text says nothing about fewer customers."
+   ]
+  },
+  {
+   "frage": "How do you read 夕方?",
+   "erklaerung": "夕方 is read ゆうがた (early evening).",
+   "gruende": [
+    "夕 = ゆう, 方 = がた: ゆうがた (early evening).",
+    "In this word 方 is voiced: がた, not かた.",
+    "ほう is another reading of 方, used for direction – here it is がた.",
+    "夕 is read ゆう; よる is the reading of 夜."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + から: “after …”, “first …, then …”.",
+   "beispiel": "I eat after washing my hands."
+  },
+  "g2": {
+   "bedeutung": "Reason, neutral and polite: “because …”.",
+   "beispiel": "Because it is raining, I’m not going out."
+  },
+  "g3": {
+   "bedeutung": "Dictionary form + ことができる: “can …”.",
+   "beispiel": "You can drink tea here."
+  },
+  "g4": {
+   "bedeutung": "て-form + みたい: “want to try …”.",
+   "beispiel": "I want to try wearing a kimono."
+  }
+ },
+ "saetze": {
+  "1": "I work three days a week after school, from five to eight in the evening.",
+  "2": "My job is things like arranging the bread and taking payment at the register.",
+  "3": "At first, customers spoke Japanese so fast that I couldn't understand well.",
+  "4": "But the manager kindly taught me, so now I rarely have trouble."
+ }
+}

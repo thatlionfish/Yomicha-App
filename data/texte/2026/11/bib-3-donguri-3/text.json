@@ -1,0 +1,342 @@
+{
+  "id": "bib-3-donguri-3",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Eicheln auf dem Weg",
+  "title": [
+    {"t": "どんぐり", "g": "Eichel"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "ひろう", "g": "aufheben", "j": 4},
+    {"t": "道", "r": "みち", "g": "Weg", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "、"},
+        {"t": "五歳", "r": "ごさい", "g": "fünf Jahre alt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "むすめ", "g": "Tochter", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn ich Ende Oktober mit meiner fünfjährigen Tochter durch den Park gehe, brauchen wir bis nach Hause viel länger als sonst."
+    },
+    {
+      "tokens": [
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "落ちている", "r": "おちている", "ruby": [["落", "お"], ["ちている", ""]], "b": "落ちる", "g": "herunterfallen, liegen"},
+        {"t": "どんぐり", "g": "Eichel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5, "gr": "g1"},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen", "gr": "g1"},
+        {"t": "ひろう", "g": "aufheben", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil sie die Eicheln auf dem Weg eine nach der anderen aufhebt."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "むすめ", "g": "Tochter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "熱心に", "r": "ねっしんに", "ruby": [["熱心", "ねっしん"], ["に", ""]], "b": "熱心", "g": "eifrig", "j": 4},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ほそ長い", "r": "ほそながい", "ruby": [["ほそ", ""], ["長", "なが"], ["い", ""]], "g": "lang und schmal"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "、"},
+        {"t": "まるい", "g": "rund", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "、"},
+        {"t": "ぼうし", "g": "Hut", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かぶった", "b": "かぶる", "g": "aufsetzen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "むすめ", "g": "Tochter", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ティッシュ", "g": "Papiertaschentuch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空き箱", "r": "あきばこ", "ruby": [["空", "あ"], ["き", ""], ["箱", "ばこ"]], "g": "leere Schachtel"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ならべて", "b": "ならべる", "g": "aufreihen", "j": 5},
+        {"t": "、"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つける", "g": "(Namen) geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Zu Hause legt meine Tochter sie in eine leere Taschentuchschachtel und gibt ihnen Namen."
+    },
+    {
+      "tokens": [
+        {"t": "いそがしい", "g": "beschäftigt, hektisch", "j": 5},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "忘れていた", "r": "わすれていた", "ruby": [["忘", "わす"], ["れていた", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "足元", "r": "あしもと", "g": "vor den Füßen", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Im hektischen Alltag hatte ich es vergessen, aber auch zu unseren Füßen gibt es Jahreszeiten."
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "どんぐり", "g": "Eichel"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "図かん", "r": "ずかん", "ruby": [["図", "ず"], ["かん", ""]], "g": "Bestimmungsbuch", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "借りよう", "r": "かりよう", "ruby": [["借", "か"], ["りよう", ""]], "b": "借りる", "g": "ausleihen", "j": 5, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Demnächst möchte ich mit ihr in der Bibliothek ein Bestimmungsbuch über Eicheln ausleihen."
+    },
+    {
+      "tokens": [
+        {"t": "ポケット", "g": "Hosentasche", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やわらかく", "b": "やわらかい", "g": "sanft", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn ich eine in die Tasche stecke und zur Arbeit gehe, wird mir etwas leichter ums Herz."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ずつ",
+      "j": 4,
+      "de": "„jeweils, nach und nach“.",
+      "ex": "{一人|ひとり}ずつ{名前|なまえ}を{言|い}う。",
+      "exDe": "Eine Person nach der anderen nennt den Namen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜（よ）うと思う",
+      "j": 4,
+      "de": "„ich habe vor …“.",
+      "ex": "{週末|しゅうまつ}は{掃除|そうじ}しようと{思|おも}う。",
+      "exDe": "Am Wochenende will ich putzen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "帰るまでの時間が長くなるのはなぜか。",
+      "qDe": "Warum dauert der Heimweg länger?",
+      "options": ["子どもが、落ちている実を一つずつ集めるから。", "子どもが歩くのをいやがるから。", "親子で図書館に寄ってから帰るから。", "公園の道が工事で遠くなったから。"],
+      "answer": 0,
+      "explain": "Satz 2: Jede Eichel wird aufgehoben.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "„Eicheln aufheben“ wird zu „Früchte sammeln“.",
+          "ja": "どんぐりをひろうからです。",
+          "stellen": [[1, "どんぐりを、一つずつひろう"]]
+        },
+        {
+          "de": "Dass sie nicht laufen will, steht nicht da.",
+          "ja": "歩きたくない話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Bibliothek ist erst ein Plan.",
+          "ja": "図書館はこれから行く予定です。",
+          "stellen": [[6, "借りようと思う"]]
+        },
+        {
+          "de": "Bauarbeiten kommen nicht vor.",
+          "ja": "工事の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "むすめは、家に帰ってから何をするか。",
+      "qDe": "Was macht die Tochter zu Hause?",
+      "options": ["どんぐりの絵をかいて、公園にはる。", "どんぐりを料理して、家族で食べる。", "箱にどんぐりを置いて、それぞれ呼び名を考える。", "どんぐりを庭にうめて、木を育てる。"],
+      "answer": 2,
+      "explain": "Satz 5: in eine Schachtel legen und benennen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Gezeichnet wird nicht.",
+          "ja": "絵の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gegessen werden sie nicht.",
+          "ja": "食べる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Namen geben“ wird zu „Rufnamen ausdenken“.",
+          "ja": "箱にならべて、名前をつけます。",
+          "stellen": [[4, "箱にならべて、名前をつける"]]
+        },
+        {
+          "de": "Gepflanzt wird nicht.",
+          "ja": "木を育てる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「忘れていた」のは、どんなことか。",
+      "qDe": "Was hatte die Person vergessen?",
+      "options": ["公園に行く道と、帰りの時間。", "{身近|みじか}な所にも、{季節|きせつ}を感じるものがあること。", "図書館で借りた本を返すこと。", "むすめの{誕生日|たんじょうび}が十月だということ。"],
+      "answer": 1,
+      "explain": "Satz 6: Auch zu Füßen gibt es die Jahreszeit.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Den Weg kennt die Person.",
+          "ja": "道を忘れたのではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Zu Füßen“ wird zu „ganz nah“.",
+          "ja": "足元にも{季節|きせつ}があることです。",
+          "stellen": [[5, "足元にも季節はある"]]
+        },
+        {
+          "de": "Ein Buch wurde noch nicht geliehen.",
+          "ja": "本はまだ借りていません。",
+          "stellen": [[6, "借りようと思う"]]
+        },
+        {
+          "de": "Ein Geburtstag kommt nicht vor.",
+          "ja": "{誕生日|たんじょうび}の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "どんぐりを会社へ持って行くことについて、正しいものはどれか。",
+      "qDe": "Was gilt für die Eichel im Büro?",
+      "options": ["仕事で使うために、たくさん必要だ。", "むすめに知られると、おこられる。", "会社の人に名前をつけてもらう。", "そばにあると、心がおだやかになる。"],
+      "answer": 3,
+      "explain": "Satz 8: Das Gemüt wird weicher.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es ist nur eine, nicht für die Arbeit.",
+          "ja": "一つだけポケットに入れます。",
+          "stellen": [[7, "ポケットに一つ"]]
+        },
+        {
+          "de": "Ärger kommt nicht vor.",
+          "ja": "おこる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Namen gibt die Tochter.",
+          "ja": "名前をつけるのは、むすめです。",
+          "stellen": [[4, "名前をつける"]]
+        },
+        {
+          "de": "„Weicheres Gefühl“ wird zu „ruhiges Herz“.",
+          "ja": "気持ちがやわらかくなります。",
+          "stellen": [[7, "気持ちがやわらかくなる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

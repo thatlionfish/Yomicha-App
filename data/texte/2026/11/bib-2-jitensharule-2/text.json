@@ -1,0 +1,273 @@
+{
+  "id": "bib-2-jitensharule-2",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Aushang: Fahrradstellplatz",
+  "title": [
+    {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+    {"t": "置き場", "r": "おきば", "ruby": [["置", "お"], ["き", ""], ["場", "ば"]], "g": "Abstellplatz"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "アパート", "g": "Wohnhaus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "みなさん", "g": "Sie alle", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächster Monat", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "、"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "置き場", "r": "おきば", "ruby": [["置", "お"], ["き", ""], ["場", "ば"]], "g": "Abstellplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Nutzungsweise"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわります", "b": "かわる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大家さん", "r": "おおやさん", "ruby": [["大家", "おおや"], ["さん", ""]], "g": "Vermieter"},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "もらう", "g": "bekommen", "j": 4},
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はって", "b": "はる", "g": "aufkleben", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bitte kleben Sie auf Ihr Fahrrad den Aufkleber, den Sie vom Vermieter bekommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht haben", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "四月", "r": "しがつ", "say": "しがつ", "g": "April", "gr": "g1"},
+        {"t": "一日", "r": "ついたち", "say": "ついたち", "g": "der Erste", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "von, aus, ab; weil", "gr": "g1"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Ort", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "うつします", "b": "うつす", "g": "wegbringen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Fahrräder ohne Aufkleber werden ab dem 1. April an einen anderen Ort gebracht."
+    },
+    {
+      "tokens": [
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一台", "r": "いちだい", "g": "ein (Fahrzeug)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein (Flaches)"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かかりません", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es gibt einen Aufkleber pro Fahrrad, und er ist kostenlos."
+    },
+    {
+      "tokens": [
+        {"t": "もう", "g": "nicht mehr", "j": 5},
+        {"t": "使わない", "r": "つかわない", "ruby": [["使", "つか"], ["わない", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "da sein, haben", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今月中", "r": "こんげつちゅう", "g": "noch in diesem Monat", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "kennen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer ein Fahrrad hat, das nicht mehr benutzt wird, sagt bitte noch diesen Monat Bescheid."
+    },
+    {
+      "tokens": [
+        {"t": "ごきょうりょく", "g": "Ihre Mithilfe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜から",
+      "j": 5,
+      "de": "Zeitpunkt + から: ab …",
+      "ex": "{来週|らいしゅう}から{始|はじ}まります。",
+      "exDe": "Ab nächster Woche geht es los."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜中に",
+      "j": 4,
+      "de": "今月中に: noch in diesem Monat.",
+      "ex": "{今日|きょう}{中|じゅう}に{出|だ}してください。",
+      "exDe": "Geben Sie es noch heute ab."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "自転車に何をしなければなりませんか。",
+      "qDe": "Was muss man mit dem Fahrrad tun?",
+      "options": ["大家さんの家の中に{置|お}く", "もらったシールをつける", "名前を紙に書いてつける", "毎月お金を{払|はら}う"],
+      "answer": 1,
+      "explain": "Satz 3: einen Aufkleber anbringen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vom Vermieter bekommt man nur den Aufkleber.",
+          "ja": "大家さんはシールをくれる人です。",
+          "stellen": [[2, "大家さんからもらう"]]
+        },
+        {
+          "de": "Umschreibt シールをはる.",
+          "ja": "シールをはります。",
+          "stellen": [[2, "シールをはってください"]]
+        },
+        {
+          "de": "Ein Namenszettel wird nicht verlangt.",
+          "ja": "名前は書いていません。",
+          "stellen": [[2, "シール"]]
+        },
+        {
+          "de": "Es kostet nichts.",
+          "ja": "お金はいりません。",
+          "stellen": [[4, "お金はかかりません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "四月一日からシールがない自転車はどうなりますか。",
+      "qDe": "Was passiert ab April ohne Aufkleber?",
+      "options": ["すぐに{捨|す}てられる", "お金を{取|と}られる", "そのまま使える", "ほかのところに動かされる"],
+      "answer": 3,
+      "explain": "Satz 4: Sie werden woandershin gebracht.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Weggeworfen werden sie nicht.",
+          "ja": "{捨|す}てるとは書いていません。",
+          "stellen": [[3, "うつします"]]
+        },
+        {
+          "de": "Eine Strafe kommt nicht vor.",
+          "ja": "お金の話はシールのことです。",
+          "stellen": [[4, "お金"]]
+        },
+        {
+          "de": "Sie bleiben nicht stehen.",
+          "ja": "そのままではありません。",
+          "stellen": [[3, "シールがない自転車は"]]
+        },
+        {
+          "de": "Umschreibt 別のところへうつす.",
+          "ja": "ほかのところへうつします。",
+          "stellen": [[3, "別のところへうつします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "もう使わない自転車がある人は、どうすればいいですか。",
+      "qDe": "Was tun mit nicht mehr genutzten Rädern?",
+      "options": ["今月のうちに{連絡|れんらく}する", "四月に{自分|じぶん}で{捨|す}てる", "シールを二まいはる", "何もしなくていい"],
+      "answer": 0,
+      "explain": "Satz 6: noch diesen Monat melden.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt 今月中に知らせる.",
+          "ja": "今月中に知らせます。",
+          "stellen": [[5, "今月中に知らせてください"]]
+        },
+        {
+          "de": "Man soll nur Bescheid geben.",
+          "ja": "知らせるだけです。",
+          "stellen": [[5, "知らせてください"]]
+        },
+        {
+          "de": "Pro Rad ein Aufkleber.",
+          "ja": "一台に一まいです。",
+          "stellen": [[4, "一台に一まい"]]
+        },
+        {
+          "de": "Eine Meldung ist erbeten.",
+          "ja": "知らせます。",
+          "stellen": [[5, "知らせてください"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「かかりません」の意味はどれですか。",
+      "qDe": "Was heißt „お金はかかりません“?",
+      "options": ["お金をもらえる", "お金が足りない", "ただで、はらうものがない", "お金を後ではらう"],
+      "answer": 2,
+      "explain": "Es kostet nichts.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Man bekommt nichts ausgezahlt.",
+          "ja": "もらう意味ではありません。",
+          "stellen": [[4, "かかりません"]]
+        },
+        {
+          "de": "Um Geldmangel geht es nicht.",
+          "ja": "足りない意味ではありません。",
+          "stellen": [[4, "かかりません"]]
+        },
+        {
+          "de": "Kostenlos.",
+          "ja": "お金をはらわなくていいです。",
+          "stellen": [[4, "お金はかかりません"]]
+        },
+        {
+          "de": "Auch später zahlt man nicht.",
+          "ja": "後ではらうのでもありません。",
+          "stellen": [[4, "かかりません"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

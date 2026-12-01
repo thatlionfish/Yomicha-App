@@ -1,0 +1,168 @@
+{
+ "titel": "Not fearing pauses in conversation",
+ "woerter": {
+  "Gespräch": "talk",
+  "(Zugehörigkeit)": "(of)",
+  "Pause (im Gespräch)": "pause",
+  "(Objekt)": "(object)",
+  "fürchten": "to fear",
+  "Mensch, Person": "person",
+  "und": "and",
+  "sprechen": "to speak",
+  "unterwegs": "on the way",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Worte": "words",
+  "(Subjekt)": "(subject)",
+  "abreißen": "to break off",
+  "unruhig sein": "to feel uneasy",
+  "Gefühl": "feeling",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "werden": "to become",
+  "(Thema)": "(topic)",
+  "viel, zahlreich": "many",
+  "etwas": "something",
+  "sagen": "to say",
+  "in Hast": "in a hurry",
+  "denken": "to think",
+  "auch": "also",
+  "sein, da sein": "to be",
+  "Sache; das, was …": "thing; the act of …",
+  "口にする = zu sich nehmen": "口にする = to eat or drink",
+  "tun, machen": "to do",
+  "danach": "after",
+  "(しまったと思う = es bereuen)": "(しまったと思う = to think “oh no”)",
+  "Erfahrung": "experience",
+  "ich": "I",
+  "es gibt, sein": "there is, to be",
+  "besonders": "special",
+  "online": "online",
+  "Besprechung": "meeting",
+  "gering": "slight",
+  "Schweigen": "silence",
+  "länger": "longer",
+  "empfinden": "to feel",
+  "(せいか = vielleicht weil)": "(せいか = perhaps because)",
+  "jemand": "someone",
+  "sofort, gleich": "right away",
+  "anfangen": "to start",
+  "Tendenz": "tendency",
+  "(それによって = dadurch)": "(それによって = as a result)",
+  "(によると = laut)": "(によると = according to)",
+  "Stimme": "voice",
+  "groß": "large-size",
+  "(Partikel: und)": "(particle: and)",
+  "Tempo": "tempo",
+  "oft; gut": "often; well",
+  "Meinung": "opinion",
+  "nur": "only",
+  "auffallen": "to stand out",
+  "werden könnte": "could end up",
+  "überlegen": "to think",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "unbedingt": "by all means",
+  "Fehlgriff": "mistake",
+  "とは限らない = nicht unbedingt": "とは限らない = not necessarily",
+  "sagen können": "to be able to say",
+  "Gegenüber": "the other person",
+  "aufnehmen": "to take in",
+  "man selbst, eigen": "oneself, own",
+  "Gedanke": "thought",
+  "zusammenstellen": "to put together",
+  "Zeit": "time",
+  "auch, selbst": "even",
+  "aus": "from",
+  "Moderator": "host",
+  "Frage": "question",
+  "tat, machte": "did",
+  "Herz, Gemüt": "mind, heart",
+  "Mitte, Inneres": "inside, middle",
+  "in Ruhe": "unhurriedly",
+  "bis": "until",
+  "zählen": "to count",
+  "nächste": "next",
+  "hinausstellen, herausgeben": "to put out",
+  "das": "that",
+  "nicht sprechen": "not to speak",
+  "Teilnehmende": "participants",
+  "(考え抜く = gründlich durchdenken)": "(考え抜く = to think through)",
+  "wie man hört": "they say",
+  "geschickt": "good at",
+  "Unterbrechung": "pause",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "sprechen können": "to be able to speak",
+  "warten können": "can wait",
+  "wie": "how",
+  "jener, dieser": "that",
+  "fragen, hören": "to ask, hear",
+  "Kraft, Fähigkeit": "ability",
+  "sich zeigen": "to show",
+  "sprechen, erzählen": "to speak, to tell"
+ },
+ "fragen": [
+  {
+   "frage": "What did the writer later regret?",
+   "erklaerung": "Sentence 2: saying things they didn't mean in a hurry to fill silence.",
+   "gruende": [
+    "It restates sentence 2.",
+    "The regret was speaking, not silence.",
+    "Leaving is not mentioned.",
+    "Volume is not the issue."
+   ]
+  },
+  {
+   "frage": "What concerns the writer about online meetings?",
+   "erklaerung": "Sentence 4: only loud or quick people's opinions may stand out.",
+   "gruende": [
+    "People fill silences quickly.",
+    "It restates sentence 4.",
+    "Technology problems are not mentioned.",
+    "Attendance is not mentioned."
+   ]
+  },
+  {
+   "frage": "What often happens when the host waits after a question?",
+   "erklaerung": "Sentence 8: previously silent participants offer well-considered opinions.",
+   "gruende": [
+    "The effect is positive.",
+    "The host waits.",
+    "It restates sentence 8.",
+    "That is the problem without waiting."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentence 10: listening ability shows in waiting for others to think.",
+   "gruende": [
+    "Sentence 9 rejects this.",
+    "Sentence 5 denies this.",
+    "No speaking order is proposed.",
+    "It restates sentence 10."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "せいか: perhaps because.",
+   "beispiel": "Perhaps because I'm tired, I have no appetite."
+  },
+  "g2": {
+   "bedeutung": "傾向がある: tend to.",
+   "beispiel": "Electricity use tends to rise in winter."
+  },
+  "g3": {
+   "bedeutung": "考えてみれば: come to think of it.",
+   "beispiel": "Come to think of it, it's only natural."
+  }
+ },
+ "saetze": {
+  "0": "Many people probably feel uneasy when a conversation suddenly stalls.",
+  "1": "I too have rushed to say something, blurted out what I didn't mean and regretted it later.",
+  "2": "In online meetings especially, perhaps because even brief silences feel long, someone tends to start talking at once.",
+  "3": "As a result, only the views of loud or quick talkers may stand out.",
+  "4": "Come to think of it, silence isn't necessarily a failure of conversation.",
+  "6": "One facilitator reportedly counts slowly to ten in their head after asking a question before speaking again.",
+  "7": "Then participants who had been silent often start to share carefully considered opinions.",
+  "8": "A good conversationalist surely isn't someone who can talk without pause.",
+  "9": "I think a person's ability to listen shows precisely in whether they can wait while others think."
+ }
+}

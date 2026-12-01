@@ -1,0 +1,443 @@
+{
+  "id": "bib-5-shitsumon-5",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Fragen auf Zetteln",
+  "title": [
+    {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+    {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "何か", "r": "なにか", "ruby": [["何", "なに"], ["か", ""]], "g": "etwas", "j": 3},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "聞かれて", "r": "きかれて", "ruby": [["聞", "き"], ["かれて", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "挙げる", "r": "あげる", "ruby": [["挙", "あ"], ["げる", ""]], "g": "heben", "j": 3},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "から", "g": "weil"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "より", "g": "(というより = eher)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "周り", "r": "まわり", "ruby": [["周", "まわ"], ["り", ""]], "g": "Umgebung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "聞けない", "r": "きけない", "ruby": [["聞", "き"], ["けない", ""]], "b": "聞ける", "g": "nicht fragen können", "bg": "fragen können, hören können"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wohl weniger, weil sie alles verstanden haben, als weil sie aus Sorge um die Blicke der anderen nicht fragen."
+    },
+    {
+      "tokens": [
+        {"t": "こんな", "g": "so ein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞いたら", "r": "きいたら", "ruby": [["聞", "き"], ["いたら", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "笑われる", "r": "わらわれる", "ruby": [["笑", "わら"], ["われる", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "と", "g": "und"},
+        {"t": "迷っている", "r": "まよっている", "ruby": [["迷", "まよ"], ["っている", ""]], "b": "迷う", "g": "unschlüssig sein", "j": 3},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Während sie zögern, ob man über eine solche Frage lachen würde, vergeht die Zeit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ゼミ", "g": "Seminar", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "担当", "r": "たんとう", "g": "zuständig", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "知人", "r": "ちじん", "g": "Bekannte(r)", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "解決", "r": "かいけつ", "g": "Lösung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ルール", "g": "Regeln", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞いた", "r": "きいた", "ruby": [["聞", "き"], ["いた", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "全員", "r": "ぜんいん", "g": "alle", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "提出", "r": "ていしゅつ", "g": "Abgabe", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Nach dem Anhören eines Vortrags schreibt jede und jeder eine Frage auf einen kleinen Zettel und gibt ihn ab."
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "書かなくて", "r": "かかなくて", "ruby": [["書", "か"], ["かなくて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Den Namen muss man nicht dazuschreiben."
+    },
+    {
+      "tokens": [
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "当初", "r": "とうしょ", "g": "anfangs", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "感想", "r": "かんそう", "g": "Eindruck", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "、"},
+        {"t": "回", "r": "かい", "g": "Mal", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねる", "r": "かさねる", "ruby": [["重", "かさ"], ["ねる", ""]], "g": "wiederholen; 回を重ねる = Mal um Mal", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "つれて", "b": "つれる", "g": "(につれて = je mehr …)", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "中身", "r": "なかみ", "g": "Inhalt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "濃い", "r": "こい", "ruby": [["濃", "こ"], ["い", ""]], "g": "dicht; 中身の濃い = gehaltvoll", "j": 3},
+        {"t": "問い", "r": "とい", "ruby": [["問", "と"], ["い", ""]], "g": "Frage", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "いった", "b": "いく", "g": "(〜ていく: Entwicklung)", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Anfangs waren es meist kurze, eindrucksartige Bemerkungen, doch mit jeder Runde sollen die gehaltvollen Fragen zugenommen haben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "知人", "r": "ちじん", "g": "Bekannte(r)", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よれば", "b": "よる", "g": "(によれば = laut)", "j": 5},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書かれた", "r": "かかれた", "ruby": [["書", "か"], ["かれた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "疑問", "r": "ぎもん", "g": "Zweifel, Frage", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "何人", "r": "なんにん", "g": "wie viele; 何人もの = viele"},
+        {"t": "も", "g": "auch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "共通", "r": "きょうつう", "g": "gemeinsam", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Meinem Bekannten zufolge teilten viele Studierende die Zweifel, die auf den Zetteln standen."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Merkt man, dass nicht nur man selbst etwas nicht versteht, wird auch die Angst, laut zu fragen, kleiner."
+    },
+    {
+      "tokens": [
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "足りない", "r": "たりない", "ruby": [["足", "た"], ["りない", ""]], "b": "足りる", "g": "genügen", "j": 4, "bg": "reichen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "学び", "r": "まなび", "ruby": [["学", "まな"], ["び", ""]], "g": "Lernen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "深める", "r": "ふかめる", "ruby": [["深", "ふか"], ["める", ""]], "g": "vertiefen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "ほか", "g": "(にほかならない = nichts anderes als)", "j": 5, "gr": "g3"},
+        {"t": "ならない", "b": "なる", "g": "(にほかならない = nichts anderes als)", "j": 5, "gr": "g3", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Eine Frage zeigt nicht mangelndes Verständnis, sondern ist nichts anderes als ein Eingang zu tieferem Lernen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜というより",
+      "j": 2,
+      "de": "„weniger …, sondern eher …“.",
+      "ex": "{涼|すず}しいというより、{寒|さむ}いくらいだ。",
+      "exDe": "Es ist weniger kühl als schon kalt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜につれて",
+      "j": 2,
+      "de": "„je mehr …, desto …“; mit fortschreitender Veränderung.",
+      "ex": "{暗|くら}くなるにつれて、{星|ほし}が{増|ふ}える。",
+      "exDe": "Je dunkler es wird, desto mehr Sterne erscheinen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にほかならない",
+      "j": 2,
+      "de": "„ist nichts anderes als“ – nachdrücklich.",
+      "ex": "{成功|せいこう}は{努力|どりょく}の{結果|けっか}にほかならない。",
+      "exDe": "Der Erfolg ist nichts anderes als das Ergebnis der Mühe."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "手を{挙|あ}げる学生が少ないことについて、筆者はどう考えているか。",
+      "qDe": "Warum melden sich laut Verfasser wenige?",
+      "options": ["{授業|じゅぎょう}の内容を、すべて理解しているためだ。", "{授業|じゅぎょう}の時間が、あまりにも短いためだ。", "他の学生にどう思われるかを、心配しているためだ。", "質問のしかたを、教わっていないためだ。"],
+      "answer": 2,
+      "explain": "Sätze 2 und 3: Sie fürchten, was andere denken.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Satz 2 hält gerade das nicht für den Hauptgrund.",
+          "ja": "全部わかったからではありません。",
+          "stellen": [[1, "理解したからというより"]]
+        },
+        {
+          "de": "Die Zeit vergeht, weil sie zögern – nicht, weil sie zu kurz wäre.",
+          "ja": "時間が短いとは書いてありません。",
+          "stellen": [[2, "迷っているうちに"]]
+        },
+        {
+          "de": "Das umschreibt „die Blicke der anderen“ und die Angst, ausgelacht zu werden.",
+          "ja": "周りの目が気になるからです。",
+          "stellen": [[1, "周りの目が気になって"]]
+        },
+        {
+          "de": "Davon steht nichts im Text.",
+          "ja": "教え方の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "知人が作ったルールは、どのようなものか。",
+      "qDe": "Welche Regel hat die bekannte Person eingeführt?",
+      "options": ["発表した人が、紙に書いた問題を全員に出す。", "疑問がある人だけが、名前を書いた紙を出す。", "全員が順番に手を{挙|あ}げて、質問を一つする。", "聞いた人は全員、名前を出さずに疑問を書いて渡す。"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Alle geben eine Frage auf Papier ab, ohne Namen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Zuhörenden schreiben, nicht die vortragende Person.",
+          "ja": "書くのは発表を聞いた人です。",
+          "stellen": [[4, "発表を聞いた後"]]
+        },
+        {
+          "de": "Es schreiben alle, und Namen sind nicht nötig.",
+          "ja": "全員が出し、名前はいりません。",
+          "stellen": [[5, "名前は書かなくてよい"]]
+        },
+        {
+          "de": "Gefragt wird auf Papier, nicht mündlich.",
+          "ja": "手を{挙|あ}げるのではなく紙に書きます。",
+          "stellen": [[4, "紙に質問を一つ書いて"]]
+        },
+        {
+          "de": "Das fasst Satz 5 und 6 zusammen: alle, schriftlich, ohne Namen.",
+          "ja": "全員が名前なしで質問を出します。",
+          "stellen": [[4, "全員が小さな紙に質問を一つ書いて提出する"], [5, "名前は書かなくてよい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "声に出して聞くことへの不安も小さくなる、とあるが、なぜか。",
+      "qDe": "Warum wird die Angst vor dem lauten Fragen kleiner?",
+      "options": ["紙に書けば、もう聞く必要がなくなるから。", "同じ疑問を持つ仲間がいると、わかるから。", "教師が、質問の上手な学生をほめるから。", "回を重ねると、{授業|じゅぎょう}の内容がやさしくなるから。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: Man merkt, dass andere dieselbe Frage haben.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Dass das Fragen überflüssig wird, steht nicht da.",
+          "ja": "聞く必要がなくなるとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 9 sagt: Man ist nicht allein mit dem Nichtverstehen.",
+          "ja": "わからないのは{自分|じぶん}だけではないからです。",
+          "stellen": [[8, "自分だけではないと気づく"]]
+        },
+        {
+          "de": "Lob wird nicht erwähnt.",
+          "ja": "ほめる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Fragen werden gehaltvoller; der Stoff wird nicht leichter.",
+          "ja": "{授業|じゅぎょう}がやさしくなるとは書いてありません。",
+          "stellen": [[6, "中身の濃い問いが増えていった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["わからないことを{尋|たず}ねるのは、学習をさらに進めるきっかけになる。", "質問が多いのは、{授業|じゅぎょう}の説明が足りない{証拠|しょうこ}である。", "学生は質問する前に、まず{自分|じぶん}で調べるべきである。", "質問は、紙に書いて行うのが最もよい方法である。"],
+      "answer": 0,
+      "explain": "Satz 10: Fragen sind ein Zugang zu tieferem Lernen.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "„Ausgangspunkt, um weiterzukommen“ umschreibt den „Eingang zum tieferen Lernen“.",
+          "ja": "質問は学びを深める始まりだということです。",
+          "stellen": [[9, "学びを深めるための入口"]]
+        },
+        {
+          "de": "Über die Erklärungen der Lehrenden wird nicht geurteilt.",
+          "ja": "説明が足りないとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Selbst nachschlagen wird nicht gefordert.",
+          "ja": "{自分|じぶん}で調べる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Zettel ist ein Beispiel; die Aussage betrifft das Fragen selbst.",
+          "ja": "紙は一つの例にすぎません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

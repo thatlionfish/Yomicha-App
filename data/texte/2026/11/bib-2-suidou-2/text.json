@@ -1,0 +1,319 @@
+{
+  "id": "bib-2-suidou-2",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Aushang: Das Wasser wird abgestellt",
+  "title": [
+    {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+    {"t": "が"},
+    {"t": "止まる", "r": "とまる", "ruby": [["止", "と"], ["まる", ""]], "g": "stoppen, abgestellt sein", "j": 5},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "アパート", "g": "Wohnhaus", "j": 5},
+        {"t": "に"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "みなさん", "g": "alle (höflich)", "j": 5},
+        {"t": "へ", "g": "an (Anrede)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十五日", "r": "じゅうごにち", "g": "der Fünfzehnte"},
+        {"t": "の"},
+        {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "の"},
+        {"t": "パイプ", "g": "Rohr", "j": 3},
+        {"t": "を"},
+        {"t": "なおします", "b": "なおす", "g": "reparieren", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am Dienstag, dem 15. Dezember, werden die Wasserrohre repariert."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "から", "g": "von, ab; nachdem"},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が"},
+        {"t": "出なく", "r": "でなく", "ruby": [["出", "で"], ["なく", ""]], "b": "出る", "g": "herauskommen", "j": 5, "gr": "g1"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Von ein bis drei Uhr nachmittags gibt es kein Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "なく", "b": "ない", "g": "nicht", "j": 5},
+        {"t": "、"},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "や"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "の"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "も"},
+        {"t": "止まります", "r": "とまります", "ruby": [["止", "と"], ["まります", ""]], "b": "止まる", "g": "stoppen, abgestellt sein", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "ご注意", "r": "ごちゅうい", "ruby": [["ご", ""], ["注意", "ちゅうい"]], "g": "Achtung, Vorsicht", "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte beachten Sie, dass nicht nur in der Küche, sondern auch in Bad und Toilette das Wasser abgestellt ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "verwenden, brauchen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "im Laufe des Vormittags"},
+        {"t": "に"},
+        {"t": "バケツ", "g": "Eimer", "j": 2},
+        {"t": "に"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineinfüllen", "j": 5, "gr": "g3"},
+        {"t": "おいて", "b": "おく", "g": "(vorsorglich) tun", "j": 5, "gr": "g3"},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Füllen Sie Wasser, das Sie brauchen, bitte vormittags in einen Eimer."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "出たら", "r": "でたら", "ruby": [["出", "で"], ["たら", ""]], "b": "出る", "g": "herauskommen", "j": 5},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang; はじめは = anfangs", "j": 5},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "茶色", "r": "ちゃいろ", "g": "braun", "j": 5},
+        {"t": "か", "gr": "g4"},
+        {"t": "も", "gr": "g4"},
+        {"t": "しれません", "b": "しれる", "g": "(in かもしれない) vielleicht", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn das Wasser wieder läuft, ist es anfangs vielleicht etwas bräunlich."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "とき", "g": "Zeit, Fall", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "herauslaufen lassen", "j": 5},
+        {"t": "から", "g": "von, ab; nachdem"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "verwenden, brauchen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Lassen Sie es dann eine Weile laufen, bevor Sie es benutzen."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen", "j": 5},
+        {"t": "こと", "g": "Sache", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "大家さん", "r": "おおやさん", "ruby": [["大家", "おおや"], ["さん", ""]], "g": "Vermieter, Vermieterin"},
+        {"t": "に"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (…)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bei Fragen wenden Sie sich bitte an den Vermieter."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜なくなる",
+      "j": 4,
+      "de": "ない-Form ohne い + くなる: etwas ist dann nicht mehr so.",
+      "ex": "{雨|あめ}で、{山|やま}が{見|み}えなくなりました。",
+      "exDe": "Wegen des Regens war der Berg nicht mehr zu sehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "ご〜ください",
+      "j": 4,
+      "de": "ご + Nomen + ください: höfliche Bitte in Aushängen.",
+      "ex": "こちらでご{利用|りよう}ください。",
+      "exDe": "Bitte nutzen Sie es hier."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "て-Form + おく: etwas im Voraus erledigen.",
+      "ex": "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}しておきます。",
+      "exDe": "Vor der Reise buche ich schon einmal das Hotel."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜かもしれません",
+      "j": 4,
+      "de": "„vielleicht …“, „es kann sein, dass …“.",
+      "ex": "{午後|ごご}は{雨|あめ}になるかもしれません。",
+      "exDe": "Am Nachmittag regnet es vielleicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "水が出ないのは、いつですか。",
+      "qDe": "Wann gibt es kein Wasser?",
+      "options": ["十二月十五日の午前中", "十二月十五日の午後の二時間", "十二月十五日から三日間", "毎週火曜日の午後"],
+      "answer": 1,
+      "explain": "Satz 2 und 3: am 15. Dezember von 13 bis 15 Uhr – zwei Stunden.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Am Vormittag läuft das Wasser noch – da soll man Wasser abfüllen.",
+          "ja": "午前中は、水が出ます。",
+          "stellen": [[4, "午前中にバケツに入れておいて"]]
+        },
+        {
+          "de": "Von ein Uhr bis drei Uhr nachmittags sind es zwei Stunden.",
+          "ja": "一時から三時までは、二時間です。",
+          "stellen": [[1, "十二月十五日"], [2, "午後一時から三時まで"]]
+        },
+        {
+          "de": "Es ist nur ein Tag.",
+          "ja": "水が止まるのは十五日の一日だけです。",
+          "stellen": [[1, "十二月十五日の火曜日に"]]
+        },
+        {
+          "de": "Der Dienstag ist ein einzelnes Datum, nicht jede Woche.",
+          "ja": "毎週ではありません。",
+          "stellen": [[1, "十二月十五日の火曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "水が止まる前に、何をしておくといいですか。",
+      "qDe": "Was sollte man tun, bevor das Wasser abgestellt wird?",
+      "options": ["おふろをそうじすること", "大家さんに電話をすること", "あとで{必要|ひつよう}な水を用意すること", "朝からトイレを使わないこと"],
+      "answer": 2,
+      "explain": "Satz 5: Wasser, das man braucht, vormittags in Gefäße füllen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Bad wird nur genannt, weil auch dort kein Wasser kommt.",
+          "ja": "そうじのことは書いてありません。",
+          "stellen": [[3, "おふろや"]]
+        },
+        {
+          "de": "Beim Vermieter meldet man sich nur mit Fragen.",
+          "ja": "大家さんには、{分|わ}からないことを聞きます。",
+          "stellen": [[7, "分からないことは"]]
+        },
+        {
+          "de": "Wasser abfüllen heißt: für später vorsorgen.",
+          "ja": "水をバケツに入れておきます。",
+          "stellen": [[4, "使う水は、午前中にバケツに入れておいてください"]]
+        },
+        {
+          "de": "Am Morgen darf man die Toilette ganz normal benutzen.",
+          "ja": "水が止まるのは午後です。",
+          "stellen": [[2, "午後一時から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "また出た水が茶色だったら、どうしますか。",
+      "qDe": "Was tut man, wenn das Wasser danach braun herauskommt?",
+      "options": ["水を出したら、すぐに飲む", "水を出すのをやめて、{次|つぎ}の{日|ひ}まで待つ", "大家さんにパイプを見てもらう", "少しの間、水を出したままにする"],
+      "answer": 3,
+      "explain": "Satz 7: erst eine Weile laufen lassen, dann benutzen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Sofort benutzen soll man es nicht – erst laufen lassen.",
+          "ja": "すぐには使いません。",
+          "stellen": [[6, "しばらく水を出してから"]]
+        },
+        {
+          "de": "Warten bis zum nächsten Tag steht nirgends.",
+          "ja": "{次|つぎ}の{日|ひ}まで待つとは書いてありません。",
+          "stellen": [[6, "しばらく"]]
+        },
+        {
+          "de": "An den Vermieter wendet man sich nur mit Fragen.",
+          "ja": "大家さんには、{分|わ}からないことを聞きます。",
+          "stellen": [[7, "大家さんに聞いてください"]]
+        },
+        {
+          "de": "しばらく水を出してから heißt: eine Zeit lang laufen lassen.",
+          "ja": "しばらく水を出してから使います。",
+          "stellen": [[6, "しばらく水を出してから使ってください"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「台所」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 台所?",
+      "options": ["だいどころ", "たいどころ", "だいところ", "だいしょ"],
+      "answer": 0,
+      "explain": "台所 liest man だいどころ (Küche).",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "台 = だい, 所 = どころ: だいどころ.",
+          "ja": "「台所」は「だいどころ」と読みます。",
+          "stellen": [[3, "台所"]]
+        },
+        {
+          "de": "Die erste Silbe ist stimmhaft: だい, nicht たい.",
+          "ja": "「たい」ではなくて「だい」です。",
+          "stellen": [[3, "台所"]]
+        },
+        {
+          "de": "ところ wird in diesem Wort stimmhaft: どころ.",
+          "ja": "「ところ」ではなくて「どころ」です。",
+          "stellen": [[3, "台所"]]
+        },
+        {
+          "de": "しょ ist die on-Lesung von 所, in 台所 liest man どころ.",
+          "ja": "ここでは「しょ」と読みません。",
+          "stellen": [[3, "台所"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

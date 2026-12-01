@@ -1,0 +1,161 @@
+{
+  "id": "bib-0-onsen-0",
+  "date": "2026-11-25",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Im Thermalbad",
+  "title": [{"t": "おんせん", "g": "Thermalbad (heiße Quelle)", "j": 2}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "ともだち", "g": "Freund, Freundin", "j": 5},
+        {"t": "と", "g": "mit"},
+        {"t": "おんせん", "g": "Thermalbad (heiße Quelle)", "j": 2},
+        {"t": "に"},
+        {"t": "いきました", "b": "いく", "g": "gehen, fahren", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を"},
+        {"t": "ロッカー", "g": "Schließfach", "j": 2},
+        {"t": "に"},
+        {"t": "いれました", "b": "いれる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "まえ", "g": "vor", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "からだ", "g": "Körper", "j": 5},
+        {"t": "を"},
+        {"t": "よく", "g": "gut, gründlich", "j": 5},
+        {"t": "あらいました", "b": "あらう", "g": "waschen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor dem Bad habe ich meinen Körper gründlich gewaschen."
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "に"},
+        {"t": "いれません", "b": "いれる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "きもち", "g": "Gefühl", "j": 4},
+        {"t": "が"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "つめたい", "g": "kalt", "j": 5},
+        {"t": "ぎゅうにゅう", "say": "牛乳", "g": "Milch", "j": 5},
+        {"t": "を"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nach dem Bad habe ich kalte Milch getrunken."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "おふろのまえに、なにをしましたか。",
+      "qDe": "Was passiert vor dem Bad?",
+      "options": ["ごはんをたべた", "からだをあらった", "ねた", "ぎゅうにゅうをのんだ"],
+      "answer": 1,
+      "explain": "Satz 3: おふろのまえに、からだをよくあらいました – erst gründlich waschen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vor dem Bad wird nichts gegessen – davon steht nichts im Text.",
+          "ja": "ごはんのことは、かいてありません。",
+          "stellen": [[2, "からだをよくあらいました"]]
+        },
+        {
+          "de": "おふろのまえに、からだをよくあらいました – vor dem Becken wäscht man sich.",
+          "ja": "おふろのまえに、からだをあらいました。",
+          "stellen": [[2, "からだをよくあらいました"]]
+        },
+        {
+          "de": "Von Schlafen ist im Text nicht die Rede.",
+          "ja": "ねたことは、かいてありません。",
+          "stellen": [[2, "からだをよくあらいました"]]
+        },
+        {
+          "de": "Falsche Zeit: Die Milch gibt es erst nach dem Bad (おふろのあとで).",
+          "ja": "ぎゅうにゅうは、おふろのあとです。まえではありません。",
+          "stellen": [[5, "おふろのあとで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おふろのあとで、なにをのみましたか。",
+      "qDe": "Was wird nach dem Bad getrunken?",
+      "options": ["おちゃ", "ジュース", "ぎゅうにゅう", "コーヒー"],
+      "answer": 2,
+      "explain": "Satz 6: つめたいぎゅうにゅうをのみました – kalte Milch.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Tee kommt hier nicht vor – getrunken wird Milch.",
+          "ja": "おちゃではありません。ぎゅうにゅうです。",
+          "stellen": [[5, "つめたいぎゅうにゅう"]]
+        },
+        {
+          "de": "Saft wird nicht erwähnt.",
+          "ja": "ジュースはでてきません。ぎゅうにゅうです。",
+          "stellen": [[5, "つめたいぎゅうにゅう"]]
+        },
+        {
+          "de": "つめたいぎゅうにゅうをのみました – nach dem Bad gibt es kalte Milch.",
+          "ja": "おふろのあとで、つめたいぎゅうにゅうをのみました。",
+          "stellen": [[5, "つめたいぎゅうにゅうをのみました"]]
+        },
+        {
+          "de": "Kaffee kommt im Text nicht vor.",
+          "ja": "コーヒーはでてきません。ぎゅうにゅうです。",
+          "stellen": [[5, "つめたいぎゅうにゅう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

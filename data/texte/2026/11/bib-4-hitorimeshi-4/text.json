@@ -1,0 +1,360 @@
+{
+  "id": "bib-4-hitorimeshi-4",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Abendessen allein auf Reisen",
+  "title": [
+    {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+    {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "なやむ", "g": "sich den Kopf zerbrechen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どきどき", "g": "mit Herzklopfen", "j": 2},
+        {"t": "して", "b": "する", "g": "tun; sein", "bg": "tun; sein", "j": 5},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "勇気", "r": "ゆうき", "g": "Mut", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn allein in ein Restaurant zu gehen verursacht Herzklopfen und braucht etwas Mut."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "思い切って", "r": "おもいきって", "ruby": [["思", "おも"], ["い", ""], ["切", "き"], ["って", ""]], "b": "思い切る", "g": "sich ein Herz fassen"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カウンター", "g": "Theke"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "座る", "r": "すわる", "ruby": [["座", "すわ"], ["る", ""]], "g": "sitzen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "意外な", "r": "いがいな", "ruby": [["意外", "いがい"], ["な", ""]], "b": "意外", "g": "überraschend", "j": 3},
+        {"t": "楽しさ", "r": "たのしさ", "ruby": [["楽", "たの"], ["しさ", ""]], "g": "Freude"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "待っている", "r": "まっている", "ruby": [["待", "ま"], ["っている", ""]], "b": "待つ", "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "見られる", "r": "みられる", "ruby": [["見", "み"], ["られる", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "し", "g": "und außerdem"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "交わす", "r": "かわす", "ruby": [["交", "か"], ["わす", ""]], "g": "wechseln (Worte)", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Man kann direkt vor sich zusehen, wie das Essen zubereitet wird, und auch mit den Leuten im Lokal ins Gespräch kommen."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "おとずれた", "b": "おとずれる", "g": "besuchen", "j": 1},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おすすめ", "g": "empfehlen (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In einem Ort, den ich neulich besuchte, empfahl mir der Gast nebenan ein Fischgericht."
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "しか", "g": "nur (mit Verneinung)", "gr": "g1"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "gr": "g1", "bg": "kennen, wissen"},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "聞けて", "r": "きけて", "ruby": [["聞", "き"], ["けて", ""]], "b": "聞ける", "g": "hören können"},
+        {"t": "、"},
+        {"t": "次の日", "r": "つぎのひ", "ruby": [["次", "つぎ"], ["の", ""], ["日", "ひ"]], "g": "der nächste Tag"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g2"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich hörte sogar von Aussichten, die nur Einheimische kennen, sodass sich meine Pläne für den nächsten Tag änderten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
+        {"t": "、"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "仲間どうし", "r": "なかまどうし", "ruby": [["仲間", "なかま"], ["どうし", ""]], "g": "unter Vertrauten"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "中心", "r": "ちゅうしん", "g": "Hauptsache", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auf Reisen mit Familie oder Freunden dreht sich das Gespräch zwangsläufig um die eigene Gruppe."
+    },
+    {
+      "tokens": [
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "こそ", "g": "gerade, eben"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出会い", "r": "であい", "ruby": [["出会", "であ"], ["い", ""]], "g": "Begegnung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生まれやすい", "r": "うまれやすい", "ruby": [["生", "う"], ["まれやすい", ""]], "g": "leicht entstehen"},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Entstehen nicht gerade deshalb, weil man allein ist, leichter Begegnungen mit den Menschen vor Ort?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜しか〜ない",
+      "j": 4,
+      "de": "„nur …“ – immer mit Verneinung.",
+      "ex": "{朝|あさ}はパンしか{食|た}べない。",
+      "exDe": "Morgens esse ich nur Brot."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ほどだ",
+      "j": 3,
+      "de": "„so sehr, dass …“ – gibt den Grad an.",
+      "ex": "{足|あし}が{痛|いた}くて、{歩|ある}けないほどだ。",
+      "exDe": "Mir tun die Beine so weh, dass ich kaum gehen kann."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "一人旅の夕食になやむ人がいるのは、なぜか。",
+      "qDe": "Warum fällt manchen das Abendessen schwer?",
+      "options": ["知らない町では、開いている店が見つかりにくいから。", "一人で飲食店に入ることに、ためらいを感じるから。", "一人{分|ぶん}だけの料理は、値段が高くなりやすいから。", "旅のつかれで、食べたい物が思いうかばないから。"],
+      "answer": 1,
+      "explain": "Satz 2: Allein in ein Restaurant zu gehen kostet Mut.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Geschlossene Läden kommen nicht vor.",
+          "ja": "店がないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das „Zögern“ umschreibt, dass es etwas Mut braucht.",
+          "ja": "一人で店に入るのに{勇気|ゆうき}がいるからです。",
+          "stellen": [[1, "少し勇気がいる"]]
+        },
+        {
+          "de": "Preise werden nicht erwähnt.",
+          "ja": "値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Müdigkeit ist keine Rede.",
+          "ja": "つかれの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がこの前の旅で経験したことは、どれか。",
+      "qDe": "Was hat der Verfasser erlebt?",
+      "options": ["店の人に、魚料理の作り方を習わせてもらった。", "となりの客に、夕食の代金を代わりに出してもらった。", "町の人といっしょに、次の日の観光に出かけた。", "ほかの客に、食べるとよい料理を{紹介|しょうかい}してもらった。"],
+      "answer": 3,
+      "explain": "Satz 5: Ein Sitznachbar empfahl ein Fischgericht.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Man kann beim Kochen zusehen, Unterricht gab es nicht.",
+          "ja": "作り方を習ったとは書いてありません。",
+          "stellen": [[3, "目の前で見られる"]]
+        },
+        {
+          "de": "Niemand hat für den Verfasser bezahlt.",
+          "ja": "お金を出してもらった話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein gemeinsamer Ausflug wird nicht beschrieben.",
+          "ja": "いっしょに出かけたとは書いてありません。",
+          "stellen": [[5, "次の日の予定"]]
+        },
+        {
+          "de": "Das umschreibt, dass der Nachbar ein Fischgericht empfahl.",
+          "ja": "となりの客がおすすめを教えてくれました。",
+          "stellen": [[4, "おすすめの魚料理を教えてくれた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「予定が変わったほどだ」とは、どういうことか。",
+      "qDe": "Was heißt „sogar der Plan änderte sich“?",
+      "options": ["聞いた話にひかれて、行き先を考え直したということ。", "食事が長くなって、次の日は昼まで寝ていたということ。", "店が急に休みになり、別の町へ{移|うつ}ったということ。", "話に夢中で、帰りの電車に乗りおくれたということ。"],
+      "answer": 0,
+      "explain": "Satz 6: Die Geschichten waren so reizvoll, dass der Plan geändert wurde.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Erzählungen waren so interessant, dass der Verfasser anders plante.",
+          "ja": "話がおもしろくて、予定を変えたのです。",
+          "stellen": [[5, "景色の話も聞けて"]]
+        },
+        {
+          "de": "Vom Ausschlafen steht nichts da.",
+          "ja": "寝ていた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Laden schließt nicht.",
+          "ja": "店が休みになったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein verpasster Zug kommt nicht vor.",
+          "ja": "電車の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が言いたいことは何か。",
+      "qDe": "Was will der Verfasser sagen?",
+      "options": ["旅というものは、家族とではなく一人で行くべきだ。", "一人で食事をするときは、静かに過ごすのがよい。", "一人の旅には、現地で暮らす人とつながる機会が多い。", "有名なレストランほど、一人の客を大切にする。"],
+      "answer": 2,
+      "explain": "Satz 8: Gerade allein entstehen Begegnungen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Eine solche Pflicht wird nicht behauptet.",
+          "ja": "一人で行くべきだとは言っていません。",
+          "stellen": [[6, "家族や友人との旅なら"]]
+        },
+        {
+          "de": "Der Text lobt gerade das Gespräch.",
+          "ja": "店の人と話す楽しさを書いています。",
+          "stellen": [[3, "言葉を交わす"]]
+        },
+        {
+          "de": "Das sagt mit anderen Worten, dass Begegnungen leichter entstehen.",
+          "ja": "一人だと、町の人と出会いやすいと言っています。",
+          "stellen": [[7, "出会いが生まれやすい"]]
+        },
+        {
+          "de": "Berühmte Restaurants kommen nicht vor.",
+          "ja": "有名な店の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

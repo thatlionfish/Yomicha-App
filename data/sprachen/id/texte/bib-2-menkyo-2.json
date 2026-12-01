@@ -1,0 +1,120 @@
+{
+ "titel": "Saya ikut sekolah mengemudi",
+ "woerter": {
+  "Auto": "mobil",
+  "(Zugehörigkeit)": "(dari)",
+  "Schule": "sekolah",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "regelmäßig hingehen": "rutin mengikuti",
+  "dieses Jahr": "tahun ini",
+  "Sommer": "musim panas",
+  "anfangen": "mulai",
+  "Mittag": "siang",
+  "(Thema)": "(topik)",
+  "Firma": "perusahaan",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "weil": "karena",
+  "Nacht": "malam",
+  "Klasse": "kelas",
+  "gehen": "pergi",
+  "Verkehr": "lalu lintas",
+  "Regeln": "aturan",
+  "Buch": "buku",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Lernen": "belajar",
+  "tun, machen": "melakukan",
+  "schwierig": "sulit",
+  "Sprache, Worte": "kata",
+  "viele": "banyak",
+  "Autofahren": "mengemudi",
+  "Übung": "latihan",
+  "Anfang": "awal",
+  "Lenkrad": "setir",
+  "(Objekt)": "(objek)",
+  "halten": "memegang",
+  "Hand": "tangan",
+  "zittern": "gemetar",
+  "Lehrerin, Lehrer": "guru",
+  "in Ruhe": "dengan santai",
+  "gut": "enak, harum",
+  "ist": "adalah",
+  "(Nachdruck)": "(penegasan)",
+  "und": "dan",
+  "(何回でも = beliebig oft)": "(berkali-kali)",
+  "auch": "juga",
+  "sagen": "berkata",
+  "(für mich) tun": "melakukan (untukku)",
+  "letzte Woche": "minggu lalu",
+  "endlich": "akhirnya",
+  "draußen": "luar",
+  "Weg": "jalan",
+  "laufen": "berlari",
+  "Sache; das, was …": "hal",
+  "können, schaffen": "bisa, berhasil",
+  "können": "bisa",
+  "werden": "menjadi",
+  "Familie": "keluarga",
+  "Meer": "laut",
+  "an": "untuk",
+  "mitnehmen": "membawa",
+  "gehen, fahren": "pergi"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan penulis ke sekolah mengemudi?",
+   "erklaerung": "Kalimat 2: kelas malam setelah kerja.",
+   "gruende": [
+    "Bukan hari libur.",
+    "Benar: kelas malam setelah kerja.",
+    "Siang di kantor.",
+    "Siang tidak bisa."
+   ]
+  },
+  {
+   "frage": "Bagaimana awal latihannya?",
+   "erklaerung": "Kalimat 4: tangannya gemetar.",
+   "gruende": [
+    "Tidak mudah.",
+    "Mengantuk tidak disebut.",
+    "Gurunya sabar.",
+    "Benar: tangannya gemetar."
+   ]
+  },
+  {
+   "frage": "Apa rencana setelah punya SIM?",
+   "erklaerung": "Kalimat 7: mengajak keluarga ke laut.",
+   "gruende": [
+    "Benar: mengajak keluarga ke laut.",
+    "Bukan soal pekerjaan.",
+    "Bukan gunung.",
+    "Tidak ingin mengajar."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 会社?",
+   "erklaerung": "会社 dibaca かいしゃ.",
+   "gruende": [
+    "かいじょう ditulis 会場.",
+    "しゃかい ditulis 社会.",
+    "Benar: 会社 dibaca かいしゃ.",
+    "かいぎ ditulis 会議."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + くれる: (orang) melakukan untuk saya",
+   "beispiel": "Kakak memotretkan saya."
+  },
+  "g2": {
+   "bedeutung": "Bentuk た + ら: kalau sudah …",
+   "beispiel": "Kalau sampai di stasiun, saya telepon."
+  }
+ },
+ "saetze": {
+  "1": "Siang hari saya bekerja, jadi saya ikut kelas malam.",
+  "3": "Saat latihan menyetir, awalnya tangan saya gemetar memegang setir.",
+  "6": "Kalau sudah bisa menyetir, saya ingin mengajak keluarga ke laut."
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "titel": "Notice: The outdoor pool opens",
+ "woerter": {
+  "Schwimmbad, Freibad": "swimming pool",
+  "Mitteilung, Bekanntmachung": "notice",
+  "alle (Anrede)": "everyone (greeting)",
+  "guten Tag": "hello",
+  "Juli": "July",
+  "der Erste (Datum)": "the first (date)",
+  "ab, von": "from",
+  "beginnen": "to begin",
+  "Zeit; Öffnungszeit": "time; opening hours",
+  "vormittags": "morning (a.m.)",
+  "neun Uhr": "nine o’clock",
+  "nachmittags": "afternoon",
+  "fünf Uhr": "five o’clock",
+  "bis": "until",
+  "Mittwoch": "Wednesday",
+  "geschlossen, Ruhetag": "closed",
+  "Kind": "child",
+  "Erwachsene": "adult",
+  "zusammen; いっしょに = zusammen": "together; いっしょに = together",
+  "kommen": "to come",
+  "bitte (…)": "please (…)",
+  "Handtuch": "towel",
+  "Mütze, Hut": "cap, hat",
+  "vergessen": "to forget",
+  "draußen": "outside",
+  "lang": "long",
+  "sein, sich aufhalten": "to be, to stay",
+  "wenn, als": "when",
+  "Wasser": "water",
+  "trinken": "to drink",
+  "viele, zahlreich": "many, plenty",
+  "(Satzende, freundlich) nicht wahr": "(sentence ending, friendly) right"
+ },
+ "fragen": [
+  {
+   "frage": "From when is the pool open?",
+   "erklaerung": "Sentence 2: 七月一日から – from 1 July.",
+   "gruende": [
+    "Wrong month: it starts in July (七月), not June.",
+    "七月一日から – from July 1st.",
+    "Wrong day: it is the first (ついたち), not the seventh (なのか).",
+    "By August the pool has long been open."
+   ]
+  },
+  {
+   "frage": "On which day of the week is the pool closed?",
+   "erklaerung": "Sentence 4: 水曜日は休みです – closed on Wednesdays.",
+   "gruende": [
+    "Monday is not mentioned in the notice.",
+    "Tuesday appears nowhere – the closing day is Wednesday.",
+    "水曜日は休みです – closed on Wednesdays.",
+    "Sunday is not named as a closing day."
+   ]
+  },
+  {
+   "frage": "Who should children come with?",
+   "erklaerung": "Sentence 5: 子どもは大人といっしょに来てください – with an adult.",
+   "gruende": [
+    "Children should not come alone – an adult is required.",
+    "Friends are not enough: 大人 means adults.",
+    "子どもは大人といっしょに来てください – children come with an adult.",
+    "Teachers are not mentioned."
+   ]
+  },
+  {
+   "frage": "How do you read 午前?",
+   "erklaerung": "午前 is read ごぜん (morning, a.m.).",
+   "gruende": [
+    "午 = ご, 前 = ぜん: ごぜん (morning, a.m.).",
+    "午 is short: ご, not ごう.",
+    "The first syllable is voiced: ご, not こ.",
+    "Here 前 is voiced: ぜん, not せん."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + ください: polite request “please …”.",
+   "beispiel": "Please write your name here."
+  },
+  "g2": {
+   "bedeutung": "ない-form + でください: “please don’t …”.",
+   "beispiel": "Please don’t take photos here."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + ましょう: “let’s …”, a friendly suggestion.",
+   "beispiel": "Let’s go together."
+  }
+ },
+ "saetze": {
+  "1": "The pool opens on July 1st.",
+  "2": "Hours are from 9 a.m. to 5 p.m.",
+  "3": "It's closed on Wednesdays.",
+  "4": "Children, please come with an adult."
+ }
+}

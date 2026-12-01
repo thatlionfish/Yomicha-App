@@ -1,0 +1,102 @@
+{
+ "titel": "Tonight's dinner",
+ "woerter": {
+  "heute Abend": "tonight",
+  "(Zugehörigkeit)": "(of)",
+  "Abendessen": "dinner",
+  "heute": "today",
+  "(Thema)": "(topic)",
+  "ich": "I",
+  "(Subjekt)": "(subject)",
+  "(Objekt)": "(object)",
+  "machen, zubereiten": "to make, to prepare",
+  "Kühlschrank": "fridge",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Ei": "egg",
+  "und": "and",
+  "Tomate": "tomato",
+  "da sein, haben": "to have",
+  "Omelett": "omelette",
+  "Salat": "salad",
+  "tun, machen": "to do",
+  "Vater": "father",
+  "Reis, Essen": "rice, meal",
+  "viele": "many",
+  "essen": "to eat",
+  "weil": "because",
+  "etwas mehr": "a bit more",
+  "sieben Uhr": "seven o'clock",
+  "(meine) Mutter": "(my) mother",
+  "nach Hause kommen": "to come home",
+  "lecker": "tasty",
+  "sagen": "to say",
+  "(für mich) tun": "to do (for me)",
+  "froh": "happy",
+  "ist": "is",
+  "Nachtisch": "dessert",
+  "Apfel": "apple",
+  "ausgeben, servieren": "to serve, to hand out",
+  "jetzt": "now",
+  "aus": "from",
+  "kochen, zubereiten": "to cook",
+  "anfangen": "to start"
+ },
+ "fragen": [
+  {
+   "frage": "Who cooks tonight?",
+   "erklaerung": "Sentence 1: the writer.",
+   "gruende": [
+    "The father eats.",
+    "Correct: the writer.",
+    "The mother comes home later.",
+    "No friend."
+   ]
+  },
+  {
+   "frage": "What will be made?",
+   "erklaerung": "Sentence 3: omelette and salad.",
+   "gruende": [
+    "No curry.",
+    "No fish.",
+    "Correct: omelette and salad.",
+    "No ramen."
+   ]
+  },
+  {
+   "frage": "Why make extra?",
+   "erklaerung": "Sentence 4: the father eats a lot.",
+   "gruende": [
+    "Correct: the father eats a lot.",
+    "No visitors.",
+    "Tomorrow is not mentioned.",
+    "Old eggs are not mentioned."
+   ]
+  },
+  {
+   "frage": "How is 七時 read?",
+   "erklaerung": "七時 is read しちじ.",
+   "gruende": [
+    "いちじ is written 一時.",
+    "はちじ is written 八時.",
+    "くじ is written 九時.",
+    "Correct: 七時 is read しちじ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + にする: to decide on …",
+   "beispiel": "I'll have coffee."
+  },
+  "g2": {
+   "bedeutung": "Clause + ので: because, since",
+   "beispiel": "Since it's raining, I'm staying home."
+  }
+ },
+ "saetze": {
+  "0": "Today I'm making dinner.",
+  "2": "I'll make an omelette and a salad.",
+  "3": "My father eats a lot of rice, so I'll make extra.",
+  "4": "My father and mother come home at seven."
+ }
+}

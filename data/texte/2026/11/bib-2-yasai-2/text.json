@@ -1,0 +1,335 @@
+{
+  "id": "bib-2-yasai-2",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Tomaten auf dem Balkon",
+  "title": [
+    {"t": "ベランダ", "g": "Balkon"},
+    {"t": "の"},
+    {"t": "トマト", "g": "Tomate"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "から", "g": "seit"},
+        {"t": "、"},
+        {"t": "ベランダ", "g": "Balkon"},
+        {"t": "で"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "を"},
+        {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "anbauen", "j": 5, "gr": "g1"},
+        {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit diesem Frühling ziehe ich auf dem Balkon Tomaten."
+    },
+    {
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を"},
+        {"t": "やる", "g": "(Wasser) geben, gießen", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "仕事", "r": "しごと", "g": "Aufgabe, Arbeit", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Jeden Morgen zu gießen ist meine Aufgabe."
+    },
+    {
+      "tokens": [
+        {"t": "二か月", "r": "にかげつ", "ruby": [["二", "に"], ["か", ""], ["月", "げつ"]], "g": "zwei Monate"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "で"},
+        {"t": "黄色い", "r": "きいろい", "ruby": [["黄色", "きいろ"], ["い", ""]], "g": "gelb", "j": 5},
+        {"t": "花", "r": "はな", "g": "Blume, Blüte", "j": 5},
+        {"t": "が"},
+        {"t": "さき", "b": "さく", "g": "blühen", "j": 5},
+        {"t": "、"},
+        {"t": "その", "g": "dieser", "j": 5},
+        {"t": "あと", "g": "danach", "j": 5},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "が"},
+        {"t": "できました", "b": "できる", "g": "wachsen, entstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ところ", "g": "ところが = aber dann", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "赤く", "r": "あかく", "ruby": [["赤", "あか"], ["く", ""]], "b": "赤い", "g": "rot", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "を"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen, fressen", "j": 5, "gr": "g2"},
+        {"t": "しまいました", "b": "しまう", "g": "(leider) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch dann haben Vögel die rot gewordenen Tomaten gefressen."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "morgens", "j": 5},
+        {"t": "起きたら", "r": "おきたら", "ruby": [["起", "お"], ["きたら", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei (Stück)", "j": 5},
+        {"t": "も"},
+        {"t": "なくなっていた", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "のです", "g": "es ist nämlich so, dass …"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich morgens aufstand, fehlten gleich drei."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "ネット", "g": "Netz"},
+        {"t": "を"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "verwenden", "j": 5},
+        {"t": "、"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が"},
+        {"t": "はいれないように", "b": "はいれる", "g": "hineinkommen können", "gr": "g3"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb habe ich ein altes Netz benutzt, damit die Vögel nicht herankommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "自分", "r": "じぶん", "g": "selbst; 自分の = eigen", "j": 5},
+        {"t": "の"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "を"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen, fressen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Gestern habe ich zum ersten Mal eine eigene Tomate gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "もの", "g": "Sache; hier: die (Tomaten)", "j": 5},
+        {"t": "より", "g": "als"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "あまかった", "b": "あまい", "g": "süß", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Sie war kleiner als die aus dem Laden, aber sehr süß."
+    },
+    {
+      "tokens": [
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "きゅうり", "g": "Gurke"},
+        {"t": "も"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "anbauen", "j": 5, "gr": "g4"},
+        {"t": "みたい", "b": "みる", "g": "ausprobieren", "j": 5, "gr": "g4"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, möchten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Nächstes Jahr möchte ich auch Gurken ziehen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜はじめる",
+      "j": 4,
+      "de": "Verbstamm + はじめる: „anfangen zu …“.",
+      "ex": "{雨|あめ}がふりはじめました。",
+      "exDe": "Es hat angefangen zu regnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "て-Form + しまう: etwas ist (leider) passiert.",
+      "ex": "かぎを{忘|わす}れてしまいました。",
+      "exDe": "Ich habe leider den Schlüssel vergessen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ないようにする",
+      "j": 4,
+      "de": "ない-Form + ようにする: dafür sorgen, dass etwas nicht passiert.",
+      "ex": "{犬|いぬ}が{外|そと}に{出|で}ないようにしました。",
+      "exDe": "Ich habe dafür gesorgt, dass der Hund nicht hinausläuft."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "て-Form + みる: etwas einmal ausprobieren.",
+      "ex": "この{料理|りょうり}を{作|つく}ってみます。",
+      "exDe": "Ich probiere dieses Gericht einmal aus."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "トマトが三つなくなったのは、どうしてですか。",
+      "qDe": "Warum fehlten drei Tomaten?",
+      "options": ["鳥に食べられたから", "強い風で{落|お}ちたから", "友だちにあげたから", "水をやらなかったから"],
+      "answer": 0,
+      "explain": "Satz 4 und 5: Ein Vogel hat die roten Tomaten gefressen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "鳥が食べてしまいました – ein Vogel war es.",
+          "ja": "鳥がトマトを食べました。",
+          "stellen": [[3, "鳥が食べてしまいました"]]
+        },
+        {
+          "de": "Wind kommt im Text nicht vor.",
+          "ja": "風のことは書いてありません。",
+          "stellen": [[3, "鳥が"]]
+        },
+        {
+          "de": "Verschenkt wurde nichts.",
+          "ja": "友だちにあげたとは書いてありません。",
+          "stellen": [[4, "なくなっていた"]]
+        },
+        {
+          "de": "Gegossen wird jeden Morgen.",
+          "ja": "水は毎朝やっています。",
+          "stellen": [[1, "毎朝、水をやる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "鳥がトマトを食べないように、「わたし」は何をしましたか。",
+      "qDe": "Was hat „ich“ gegen den Vogel unternommen?",
+      "options": ["毎朝、鳥にパンをあげた", "トマトを{部屋|へや}の中に入れた", "ネットでトマトをまもった", "赤くなる前にぜんぶ食べた"],
+      "answer": 2,
+      "explain": "Satz 6: Mit einem alten Netz dafür gesorgt, dass kein Vogel herankommt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Vom Füttern steht nichts da.",
+          "ja": "鳥に何かをあげたとは書いてありません。",
+          "stellen": [[5, "鳥がはいれないように"]]
+        },
+        {
+          "de": "Die Pflanzen sind auf dem Balkon geblieben.",
+          "ja": "トマトはベランダにあります。",
+          "stellen": [[0, "ベランダでトマト"]]
+        },
+        {
+          "de": "Ein Netz, damit der Vogel nicht hereinkommt – so werden die Tomaten geschützt.",
+          "ja": "ネットを使いました。",
+          "stellen": [[5, "古いネットを使って、鳥がはいれないようにしました"]]
+        },
+        {
+          "de": "Gegessen hat „ich“ die erste Tomate erst gestern.",
+          "ja": "はじめて食べたのはきのうです。",
+          "stellen": [[6, "きのう、はじめて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」のトマトについて、正しいものはどれですか。",
+      "qDe": "Was stimmt über die eigenen Tomaten?",
+      "options": ["店のトマトより大きくて、あまい", "小さいけれども、あまくておいしかった", "まだ一つも食べていない", "来年はトマトをやめて、べつのものを作る"],
+      "answer": 1,
+      "explain": "Satz 8: kleiner als gekaufte, aber sehr süß.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Sie sind kleiner als die aus dem Laden.",
+          "ja": "店のものより小さいです。",
+          "stellen": [[7, "店で買うものより小さい"]]
+        },
+        {
+          "de": "Klein, aber süß – genau das steht da.",
+          "ja": "小さいですが、とてもあまかったです。",
+          "stellen": [[7, "小さいですが、とてもあまかった"]]
+        },
+        {
+          "de": "Gestern hat „ich“ die erste gegessen.",
+          "ja": "きのう食べました。",
+          "stellen": [[6, "はじめて自分のトマトを食べました"]]
+        },
+        {
+          "de": "Gurken sollen zusätzlich dazukommen (も), von Aufhören ist nicht die Rede.",
+          "ja": "「きゅうりも」なので、トマトをやめるとは言っていません。",
+          "stellen": [[8, "きゅうりも作ってみたい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「仕事」の読み方はどれですか。",
+      "qDe": "Wie liest man 仕事?",
+      "options": ["しこと", "しじ", "しごと", "つかえごと"],
+      "answer": 2,
+      "explain": "仕事 liest man しごと (Arbeit, Aufgabe).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das こ wird in der Zusammensetzung stimmhaft: ご.",
+          "ja": "「こと」ではなくて「ごと」です。",
+          "stellen": [[1, "仕事"]]
+        },
+        {
+          "de": "事 liest man hier nicht じ.",
+          "ja": "「しじ」ではありません。",
+          "stellen": [[1, "仕事"]]
+        },
+        {
+          "de": "仕 = し, 事 = ごと: しごと.",
+          "ja": "「仕事」は「しごと」と読みます。",
+          "stellen": [[1, "仕事"]]
+        },
+        {
+          "de": "仕 liest man hier し.",
+          "ja": "「つかえ」とは読みません。",
+          "stellen": [[1, "仕事"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

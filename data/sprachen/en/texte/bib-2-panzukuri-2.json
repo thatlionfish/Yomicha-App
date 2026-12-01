@@ -1,0 +1,114 @@
+{
+ "titel": "The joy of baking bread",
+ "woerter": {
+  "Brot": "bread",
+  "(Objekt)": "(object)",
+  "machen, kochen": "to make",
+  "Freude": "pleasure",
+  "freier Tag, Ferien": "day off, holiday",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Subjekt)": "(subject)",
+  "ich": "I",
+  "ist": "is",
+  "zum ersten Mal": "for the first time",
+  "(Thema)": "(topic)",
+  "Stein": "stone",
+  "wie": "how",
+  "hart": "hard",
+  "werden": "to become",
+  "Buch": "book",
+  "oft; gut": "often; well",
+  "lesen": "to read",
+  "und": "and",
+  "Wasser": "water",
+  "heiß": "hot",
+  "zu sehr tun": "to do too much",
+  "(Vergangenheit)": "(past)",
+  "zweite(s) Mal": "second",
+  "warm": "warm",
+  "Milch": "milk",
+  "ein wenig": "a little",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "hineintun": "to put in",
+  "ausprobieren (〜てみる)": "to try (〜てみる)",
+  "Ofen": "oven",
+  "aus": "from",
+  "herausholen": "to take out",
+  "Zeit, wenn": "time, when",
+  "gut": "good",
+  "Duft, Geruch": "smell",
+  "Zimmer": "room",
+  "sich ausbreiten": "to spread",
+  "jüngere Schwester": "younger sister",
+  "drei": "three",
+  "auch": "also",
+  "essen": "to eat",
+  "außerdem; wieder": "also; again",
+  "sagen": "to say",
+  "nächste Woche": "next week",
+  "Käse": "cheese",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Absicht": "intention",
+  "weich und luftig": "soft and fluffy"
+ },
+ "fragen": [
+  {
+   "frage": "How was the first bread?",
+   "erklaerung": "Sentence 2: it turned out very hard.",
+   "gruende": [
+    "Sweetness is not mentioned.",
+    "Correct: it turned out very hard.",
+    "It did not burn.",
+    "Size is not mentioned."
+   ]
+  },
+  {
+   "frage": "What was the likely cause?",
+   "erklaerung": "Sentence 3: the water was too hot.",
+   "gruende": [
+    "Milk came the second time.",
+    "Baking time is not mentioned.",
+    "Correct: the water was too hot.",
+    "The book helped."
+   ]
+  },
+  {
+   "frage": "What did the sister think?",
+   "erklaerung": "Sentence 6: she asked for it again.",
+   "gruende": [
+    "Correct: she asked for it again.",
+    "She ate three.",
+    "She had three.",
+    "She wants them to bake."
+   ]
+  },
+  {
+   "frage": "How is 楽しみ read?",
+   "erklaerung": "楽しみ is read たのしみ.",
+   "gruende": [
+    "かなしみ is written 悲しみ.",
+    "くるしみ is written 苦しみ.",
+    "やすみ is written 休み.",
+    "Correct: 楽しみ is read たのしみ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Stem + すぎる: too …",
+   "beispiel": "This bag is too heavy."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + つもりだ: to intend to …",
+   "beispiel": "I plan to go home in summer."
+  }
+ },
+ "saetze": {
+  "0": "Making bread on my days off is something I enjoy.",
+  "1": "The first bread I made turned out as hard as a rock.",
+  "2": "When I read the book carefully, it seemed the water had been too hot.",
+  "5": "My sister ate as many as three pieces of the fluffy bread and said, \"Make it again.\""
+ }
+}

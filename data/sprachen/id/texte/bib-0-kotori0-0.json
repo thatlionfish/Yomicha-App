@@ -1,0 +1,52 @@
+{
+ "titel": "Burung yang lucu",
+ "woerter": {
+  "niedlich, hübsch": "lucu, manis",
+  "Vögelchen": "burung kecil",
+  "jeder, jede": "setiap",
+  "Morgen": "pagi",
+  "Fenster": "jendela",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Subjekt)": "(subjek)",
+  "kommen": "datang",
+  "(Thema)": "(topik)",
+  "klein": "kecil",
+  "Gelb": "kuning",
+  "ist": "adalah",
+  "ich": "aku",
+  "Brot": "roti",
+  "(Objekt)": "(objek)",
+  "ein wenig": "sedikit",
+  "geben (an andere)": "memberi (kepada orang lain)",
+  "gut": "enak, harum",
+  "Stimme": "suara",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "singen": "bernyanyi"
+ },
+ "fragen": [
+  {
+   "frage": "Burungnya warna apa?",
+   "erklaerung": "Kalimat 2: kuning.",
+   "gruende": [
+    "Bukan hijau.",
+    "Bukan biru.",
+    "Benar: kuning.",
+    "Bukan cokelat."
+   ]
+  },
+  {
+   "frage": "Kapan burungnya datang?",
+   "erklaerung": "Kalimat 1: setiap pagi.",
+   "gruende": [
+    "Benar: setiap pagi.",
+    "Bukan malam.",
+    "Bukan hanya Minggu.",
+    "Bukan hanya musim dingin."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Setiap pagi seekor burung kecil datang ke jendela.",
+  "1": "Burung itu kecil dan berwarna kuning."
+ }
+}

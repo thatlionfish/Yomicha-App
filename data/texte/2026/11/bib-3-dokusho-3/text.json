@@ -1,0 +1,341 @@
+{
+  "id": "bib-3-dokusho-3",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "meinung",
+  "stufe": 3,
+  "titleDe": "Herbstabende und Bücher",
+  "title": [
+    {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+    {"t": "の"},
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+    {"t": "と"},
+    {"t": "本", "r": "ほん", "g": "Buch", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "は"},
+        {"t": "読書", "r": "どくしょ", "g": "Lesen", "j": 3},
+        {"t": "に"},
+        {"t": "向いた", "r": "むいた", "ruby": [["向", "む"], ["いた", ""]], "b": "向く", "g": "sich eignen", "j": 3},
+        {"t": "時期", "r": "じき", "g": "Zeit(raum)", "j": 3},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "いわれる", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "が"},
+        {"t": "去り", "r": "さり", "ruby": [["去", "さ"], ["り", ""]], "b": "去る", "g": "vergehen", "j": 3},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "が"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "から"},
+        {"t": "だろう", "b": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wohl weil die Hitze vergeht und die Nächte länger werden."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "beschäftigt", "j": 5, "gr": "g1"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "とって", "b": "とる", "g": "(Foto) machen", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufschlagen", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "やさしくない", "b": "やさしい", "g": "einfach", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Für vielbeschäftigte Menschen ist es allerdings nicht leicht, Zeit zum Aufschlagen eines Buches zu finden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "ためしている", "b": "ためす", "g": "ausprobieren", "j": 3},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "寝る", "r": "ねる", "ruby": [["寝", "ね"], ["る", ""]], "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の"},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "だけ"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3, "gr": "g2"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb probiere ich gerade die Methode aus, nur die zehn Minuten vor dem Schlafen zu lesen."
+    },
+    {
+      "tokens": [
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "数", "r": "すう", "g": "Anzahl", "j": 3},
+        {"t": "は"},
+        {"t": "決めない", "r": "きめない", "ruby": [["決", "き"], ["めない", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "つまらなければ", "b": "つまる", "g": "つまらない = langweilig", "j": 2},
+        {"t": "途中", "r": "とちゅう", "g": "mittendrin", "j": 4},
+        {"t": "で"},
+        {"t": "やめて", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "も"},
+        {"t": "かまわない", "b": "かまう", "g": "かまわない = ist in Ordnung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich lege keine Seitenzahl fest, und wenn es langweilig ist, darf ich mittendrin aufhören."
+    },
+    {
+      "tokens": [
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "を"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に"},
+        {"t": "置く", "r": "おく", "ruby": [["置", "お"], ["く", ""]], "g": "legen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "より"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich das Smartphone in ein anderes Zimmer legte, konnte ich mich besser konzentrieren als erwartet."
+    },
+    {
+      "tokens": [
+        {"t": "一か月", "r": "いっかげつ", "ruby": [["一", "いっ"], ["か", ""], ["月", "げつ"]], "g": "ein Monat"},
+        {"t": "で"},
+        {"t": "読めた", "r": "よめた", "ruby": [["読", "よ"], ["めた", ""]], "b": "読める", "g": "lesen können"},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "小説", "r": "しょうせつ", "g": "Roman", "j": 4},
+        {"t": "が"},
+        {"t": "二さつ", "r": "にさつ", "ruby": [["二", "に"], ["さつ", ""]], "g": "zwei (Bücher)"},
+        {"t": "と"},
+        {"t": "みじかい", "g": "kurz", "j": 5},
+        {"t": "エッセイ", "g": "Essay"},
+        {"t": "の"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "だけ"},
+        {"t": "で", "b": "だ"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "In einem Monat habe ich nur zwei Romane und ein Buch mit kurzen Essays geschafft."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "毎晩", "r": "まいばん", "g": "jeden Abend", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の"},
+        {"t": "世界", "r": "せかい", "g": "Welt", "j": 4},
+        {"t": "に"},
+        {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "aufbrechen", "j": 5},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "何に", "r": "なんに", "ruby": [["何", "なん"], ["に", ""]], "g": "durch nichts; 何にも = gar nichts"},
+        {"t": "も"},
+        {"t": "かえがたい", "g": "unersetzlich", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Trotzdem ist die Freude, jeden Abend ein kleines Stück in eine andere Welt zu reisen, durch nichts zu ersetzen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "Nomen + にとって: für … (aus dessen Sicht).",
+      "ex": "{学生|がくせい}にとって、{休|やす}みは{大切|たいせつ}だ。",
+      "exDe": "Für Studierende sind Ferien wichtig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜という",
+      "j": 3,
+      "de": "Satz + という + Nomen: nämlich …",
+      "ex": "{毎朝|まいあさ}{歩|ある}くという{習慣|しゅうかん}。",
+      "exDe": "Die Gewohnheit, jeden Morgen zu gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜がたい",
+      "j": 3,
+      "de": "Verbstamm + がたい: kaum zu …",
+      "ex": "{信|しん}じがたい{話|はなし}だ。",
+      "exDe": "Eine kaum zu glaubende Geschichte."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "秋が読書の{季節|きせつ}といわれる理由について、{筆者|ひっしゃ}はどう考えているか。",
+      "qDe": "Warum gilt der Herbst als Lesezeit?",
+      "options": ["本のねだんが安くなるから", "新しい小説がたくさん出るから", "仕事が少なくなる時期だから", "すずしくなって、日が暮れてからの時間が増えるためだろう"],
+      "answer": 3,
+      "explain": "Satz 2: kühler, lange Nächte.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Preise kommen nicht vor.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Neuerscheinungen kommen nicht vor.",
+          "ja": "{出版|しゅっぱん}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beschäftigte haben weiterhin wenig Zeit.",
+          "ja": "忙しい人は時間がありません。",
+          "stellen": [[2, "忙しい人にとって"]]
+        },
+        {
+          "de": "Umschreibt 暑さが去り、夜が長くなる.",
+          "ja": "{暑|あつ}くなくなり、夜が長いからです。",
+          "stellen": [[1, "暑さが去り、夜が長くなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の読み方として合うのはどれか。",
+      "qDe": "Wie liest die Person?",
+      "options": ["毎晩、決まったページまで必ず読む", "ねる前の{短|みじか}い時間に、自由に読む", "おもしろくなくても、最後まで読み切る", "休みの日にまとめて何時間も読む"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: zehn Minuten, ohne Zwang.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Eine Seitenzahl wird nicht festgelegt.",
+          "ja": "ページは決めません。",
+          "stellen": [[4, "ページ数は決めない"]]
+        },
+        {
+          "de": "Umschreibt 十分だけ und やめてもかまわない.",
+          "ja": "寝る前に{十分|じゅうぶん}読みます。",
+          "stellen": [[3, "寝る前の十分だけ"]]
+        },
+        {
+          "de": "Abbrechen ist erlaubt.",
+          "ja": "途中でやめてもいいです。",
+          "stellen": [[4, "途中でやめてもかまわない"]]
+        },
+        {
+          "de": "Es ist täglich ein wenig.",
+          "ja": "毎晩少しずつです。",
+          "stellen": [[7, "毎晩少しずつ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "集中できるようになったのは、何をしたからか。",
+      "qDe": "Was half der Konzentration?",
+      "options": ["電話を手のとどかない所へ{移|うつ}した", "部屋の明かりを明るくした", "静かな音楽をかけた", "読む時間を一時間にふやした"],
+      "answer": 0,
+      "explain": "Satz 6: Handy in ein anderes Zimmer.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt スマホを別の部屋に置く.",
+          "ja": "スマホを別の部屋に置きました。",
+          "stellen": [[5, "スマホを別の部屋に置くと"]]
+        },
+        {
+          "de": "Das Licht kommt nicht vor.",
+          "ja": "明かりの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Musik kommt nicht vor.",
+          "ja": "音楽は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Es bleibt bei zehn Minuten.",
+          "ja": "{十分|じゅうふん}だけです。",
+          "stellen": [[3, "十分だけ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["一か月に二さつでは、少なすぎて意味がない", "秋でなければ、本は読めない", "読む{量|りょう}は多くなくても、本の世界にふれる時間には大きな{価値|かち}がある", "忙しい人は、読書をあきらめるべきだ"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: wenig gelesen, doch unersetzliche Freude.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Gerade doch wertvoll.",
+          "ja": "それでも楽しいと書いています。",
+          "stellen": [[7, "それでも"]]
+        },
+        {
+          "de": "So eine Regel gibt es nicht.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 少しずつ別の世界に出かける楽しみはかえがたい.",
+          "ja": "少しでも読む楽しみは大切だという意見です。",
+          "stellen": [[7, "別の世界に出かける楽しみは、何にもかえがたい"]]
+        },
+        {
+          "de": "Der Text zeigt einen Weg.",
+          "ja": "方法を{紹介|しょうかい}しています。",
+          "stellen": [[3, "ためしているのは"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

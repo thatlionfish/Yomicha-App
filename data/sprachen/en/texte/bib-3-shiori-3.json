@@ -1,0 +1,131 @@
+{
+ "titel": "A handmade bookmark",
+ "woerter": {
+  "selbst gemacht": "handmade",
+  "(Zugehörigkeit)": "(of)",
+  "Lesezeichen": "bookmark",
+  "Herbst": "autumn",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Park": "park",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "entdecken": "to discover",
+  "rot": "red",
+  "Blatt": "leaf",
+  "(Objekt)": "(object)",
+  "alt": "old",
+  "Zeitschrift": "magazine",
+  "Zeitraum, Zwischenraum": "period, between",
+  "dazwischenlegen": "to put between",
+  "(vorher) tun": "to do in advance",
+  "zwei Wochen später": "two weeks later",
+  "aufgehen, öffnen": "to open",
+  "und": "and",
+  "(Thema)": "(topic)",
+  "Papier": "paper",
+  "wie": "how",
+  "dünn": "thin",
+  "flach": "flat",
+  "werden": "to become",
+  "Farbe": "colour",
+  "auch": "also",
+  "so, wie es ist": "as it is",
+  "bleiben": "to remain",
+  "das": "that",
+  "klein": "small",
+  "aufkleben": "to stick on",
+  "durchsichtig": "transparent",
+  "Aufkleber": "sticker",
+  "darauflegen": "to put on top",
+  "(Subjekt)": "(subject)",
+  "können": "can, to be able",
+  "Zubereitung": "how to make",
+  "sehr": "very",
+  "einfach": "simple",
+  "Geld": "money",
+  "fast (alles)": "almost",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "angelesen": "half-read",
+  "Buch": "book",
+  "jedes Mal wenn": "every time",
+  "aufheben": "to pick up",
+  "Tag": "day",
+  "blau": "blue",
+  "Himmel": "sky",
+  "sich erinnern": "to remember",
+  "Freund, Freundin": "friend",
+  "ein Stück (Flaches)": "one (flat thing)",
+  "Geschenk": "present",
+  "tat, machte": "did",
+  "Moment, Lage": "moment, situation",
+  "sich freuen": "to be delighted",
+  "(für mich) tun": "to do (for me)",
+  "hoch": "high",
+  "Sache, Ding": "thing",
+  "(ではなくても = auch wenn nicht)": "(ではなくても = even if not)",
+  "Hand": "hand",
+  "(電話をかける = anrufen)": "(電話をかける = to make a call)",
+  "Gefühl": "feeling",
+  "sich übertragen": "to be transmitted",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "What happened to the leaf in the magazine?",
+   "erklaerung": "Sentence 2: thin and flat like paper.",
+   "gruende": [
+    "It restates thin and flat.",
+    "Fading is not mentioned.",
+    "It did not grow.",
+    "The magazine's colour is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is true about making the bookmark?",
+   "erklaerung": "Sentence 4: very simple and almost free.",
+   "gruende": [
+    "Two weeks were enough.",
+    "It costs very little.",
+    "It restates simple and cheap.",
+    "No machine is needed."
+   ]
+  },
+  {
+   "frage": "What does the writer think of on opening a book?",
+   "erklaerung": "Sentence 5: the blue sky of that day.",
+   "gruende": [
+    "No missed meeting occurs.",
+    "The book's ending is not mentioned.",
+    "No shop is mentioned.",
+    "It restates remembering the sky."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 7: things made with care convey feelings.",
+   "gruende": [
+    "Price is not what matters.",
+    "It restates the last sentence.",
+    "No comparison with shops is made.",
+    "The friend was delighted."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "たびに: every time.",
+   "beispiel": "Every time I hear this song, I remember the trip."
+  },
+  "g2": {
+   "bedeutung": "たところ: when I did.",
+   "beispiel": "When I asked, it became clear at once."
+  }
+ },
+ "saetze": {
+  "0": "I slipped a red leaf I found in the park in autumn between the pages of an old magazine.",
+  "1": "When I opened it two weeks later, the leaf was thin and flat like paper, and still red.",
+  "3": "It's very easy to make and costs almost nothing.",
+  "4": "Every time I open the book I'm reading, I remember the blue sky of the day I picked it up.",
+  "5": "When I gave one to a friend too, they were delighted.",
+  "6": "It seems that something made with care conveys feeling, even if it isn't expensive."
+ }
+}

@@ -1,0 +1,298 @@
+{
+  "id": "bib-2-maigo-2",
+  "date": "2026-11-26",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Der Junge im Park",
+  "title": [
+    {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "会った", "r": "あった", "ruby": [["会", "あ"], ["った", ""]], "b": "会う", "g": "treffen", "j": 5},
+    {"t": "男の子", "r": "おとこのこ", "ruby": [["男", "おとこ"], ["の", ""], ["子", "こ"]], "g": "Junge", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩いている", "r": "あるいている", "ruby": [["歩", "ある"], ["いている", ""]], "b": "歩く", "g": "zu Fuß gehen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "男の子", "r": "おとこのこ", "ruby": [["男", "おとこ"], ["の", ""], ["子", "こ"]], "g": "Junge", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ないていました", "b": "ない", "g": "nicht haben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Als ich am Sonntag durch den Park ging, weinte dort ein kleiner Junge."
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "けん", "g": "Ken (Name)", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Als ich nach seinem Namen fragte, sagte er leise: „Ken.“"
+    },
+    {
+      "tokens": [
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いなく", "b": "いる", "g": "いなくなる = verschwinden", "j": 5, "gr": "g2"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "しまった", "b": "しまう", "g": "(leider) geschehen", "j": 4, "gr": "g2"},
+        {"t": "そう", "g": "wie es heißt; wirkend", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Seine Mutter war verschwunden, erzählte er."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "けんくん", "g": "Ken (Name)"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つないで", "b": "つなぐ", "g": "halten (Hand)", "j": 3},
+        {"t": "、"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "、"},
+        {"t": "かかり", "g": "zuständige Person", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Ort", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich nahm Ken an der Hand und ging mit ihm zum Mitarbeiter am Parkeingang."
+    },
+    {
+      "tokens": [
+        {"t": "かかり", "g": "zuständige Person", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ほうそう", "g": "Durchsage", "j": 3},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für uns) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Mitarbeiter machte sofort eine Durchsage."
+    },
+    {
+      "tokens": [
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "走って", "r": "はしって", "ruby": [["走", "はし"], ["って", ""]], "b": "走る", "g": "rennen", "j": 5},
+        {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nach etwa fünf Minuten kam die Mutter angerannt."
+    },
+    {
+      "tokens": [
+        {"t": "けんくん", "g": "Ken (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "やっと", "g": "endlich", "j": 4},
+        {"t": "にこにこ", "g": "strahlend, lächelnd", "j": 2},
+        {"t": "して", "b": "する", "g": "sein (Gefühl)", "bg": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "うれしそうに", "b": "うれしい", "g": "froh", "j": 4, "gr": "g3"},
+        {"t": "わらいました", "b": "わらう", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Endlich strahlte Ken und lachte froh."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と（〜ていました）",
+      "j": 4,
+      "de": "〜ていると、…: während ich …, (sah ich).",
+      "ex": "{歩|ある}いていると、{雨|あめ}がふりました。",
+      "exDe": "Als ich ging, begann es zu regnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "て-Form + しまう: leider passiert.",
+      "ex": "かぎをなくしてしまいました。",
+      "exDe": "Ich habe leider den Schlüssel verloren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜そうだ（様子）",
+      "j": 4,
+      "de": "い-Adj.-Stamm + そうに: aussehend.",
+      "ex": "おいしそうに{食|た}べます。",
+      "exDe": "Er isst, als schmecke es."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "男の子はどうしてないていましたか。",
+      "qDe": "Warum weinte der Junge?",
+      "options": ["足がいたかったから", "友だちとけんかしたから", "ははおやとはぐれたから", "おなかがすいたから"],
+      "answer": 2,
+      "explain": "Satz 3: Die Mutter war weg.",
+      "evidence": [0, 2],
+      "why": [
+        {
+          "de": "Schmerzen kommen nicht vor.",
+          "ja": "けがはしていません。",
+          "stellen": [[0, "ないていました"]]
+        },
+        {
+          "de": "Ein Streit kommt nicht vor.",
+          "ja": "友だちはでてきません。",
+          "stellen": [[0, "男の子"]]
+        },
+        {
+          "de": "Umschreibt お母さんがいなくなった.",
+          "ja": "お母さんがいなくなったからです。",
+          "stellen": [[2, "お母さんがいなくなってしまった"]]
+        },
+        {
+          "de": "Hunger kommt nicht vor.",
+          "ja": "おなかの話はありません。",
+          "stellen": [[0, "ないていました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は男の子とどこへ行きましたか。",
+      "qDe": "Wohin ging „ich“ mit dem Jungen?",
+      "options": ["いりぐちにいる{係|かかり}の人のところ", "けんくんの家", "駅の人のところ", "駅の前"],
+      "answer": 0,
+      "explain": "Satz 4: ins Büro am Eingang.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Satz 4.",
+          "ja": "かかりの人のところへ行きました。",
+          "stellen": [[3, "公園の入口にいる、かかりの人のところ"]]
+        },
+        {
+          "de": "Zum Haus ging niemand.",
+          "ja": "家には行っていません。",
+          "stellen": [[3, "かかりの人のところへ"]]
+        },
+        {
+          "de": "Das Bahnpersonal kommt nicht vor.",
+          "ja": "駅の人はでてきません。",
+          "stellen": [[3, "かかりの人のところへ"]]
+        },
+        {
+          "de": "Der Bahnhof kommt nicht vor.",
+          "ja": "駅はでてきません。",
+          "stellen": [[3, "かかりの人"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "お母さんはどうして男の子を見つけられましたか。",
+      "qDe": "Wodurch fand die Mutter den Jungen?",
+      "options": ["男の子が電話をしたから", "「わたし」が家へつれて行ったから", "お母さんが{公園|こうえん}の地図を持っていたから", "お知らせのほうそうを聞いたから"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: wegen der Durchsage.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Telefoniert hat niemand.",
+          "ja": "電話はしていません。",
+          "stellen": [[1, "小さいこえで言いました"]]
+        },
+        {
+          "de": "Sie gingen ins Büro.",
+          "ja": "家には行きませんでした。",
+          "stellen": [[3, "かかりの人のところへ行きました"]]
+        },
+        {
+          "de": "Eine Karte kommt nicht vor.",
+          "ja": "地図はでてきません。",
+          "stellen": [[5, "お母さんが走ってきました"]]
+        },
+        {
+          "de": "Nach der Durchsage kam sie.",
+          "ja": "ほうそうの後で来ました。",
+          "stellen": [[4, "すぐにほうそうしてくれました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「うれしそうにわらいました」の意味はどれですか。",
+      "qDe": "Was heißt „うれしそうにわらいました“?",
+      "options": ["うれしいと言ってからないた", "よろこんでいる{様子|ようす}でわらった", "うれしいふりをして帰った", "わらうのをがまんした"],
+      "answer": 1,
+      "explain": "そうに = sichtlich.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Er weinte nicht.",
+          "ja": "ないていません。",
+          "stellen": [[6, "わらいました"]]
+        },
+        {
+          "de": "そう beschreibt den Eindruck.",
+          "ja": "うれしい様子でわらいました。",
+          "stellen": [[6, "うれしそうにわらいました"]]
+        },
+        {
+          "de": "Vortäuschen heißt es nicht.",
+          "ja": "ふりではありません。",
+          "stellen": [[6, "うれしそうに"]]
+        },
+        {
+          "de": "Er lachte.",
+          "ja": "わらいました。",
+          "stellen": [[6, "わらいました"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

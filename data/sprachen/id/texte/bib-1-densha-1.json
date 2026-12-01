@@ -1,0 +1,102 @@
+{
+ "titel": "Ketinggalan di kereta",
+ "woerter": {
+  "(Elektro-)Zug": "kereta listrik",
+  "vergessene Sache": "barang tertinggal",
+  "gestern": "kemarin",
+  "drinnen; 〜の中 = in …": "dalam; 〜の中 = di dalam …",
+  "Tasche": "tas",
+  "vergessen": "lupa, ketinggalan",
+  "Buch": "buku",
+  "Kamera": "kamera",
+  "darin sein": "ada di dalam",
+  "ich": "aku",
+  "Bahnhof": "stasiun",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "erzählen, sprechen": "bercerita, berbicara",
+  "was für ein": "yang seperti apa",
+  "fragen": "bertanya",
+  "schwarz": "hitam",
+  "klein": "kecil",
+  "weiß": "putih",
+  "Katze": "kucing",
+  "Schlüsselanhänger": "gantungan kunci",
+  "(vorhanden) sein; hier: dran sein": "ada; di sini: tergantung",
+  "sagen": "berkata",
+  "Telefon": "telepon",
+  "電話をかける = anrufen": "電話をかける = menelepon",
+  "ein wenig": "sedikit",
+  "danach": "setelah, nanti",
+  "drei (Stück)": "tiga buah",
+  "weiter vorn; 三つ先 = drei (Halte) weiter": "di depan; 三つ先 = tiga stasiun setelahnya",
+  "herausfinden, verstehen": "mengetahui, mengerti",
+  "einsteigen, fahren mit": "naik",
+  "holen": "mengambil",
+  "gehen": "pergi",
+  "Sache": "barang",
+  "alles": "semuanya"
+ },
+ "fragen": [
+  {
+   "frage": "Yang mana tas “aku”?",
+   "erklaerung": "Kalimat 5: hitam dan kecil, dengan gantungan kunci kucing putih.",
+   "gruende": [
+    "Tasnya tidak besar, melainkan kecil.",
+    "Warnanya tertukar: tasnya hitam, kucingnya putih.",
+    "Hitam, kecil, dengan gantungan kucing putih – persis seperti yang “aku” gambarkan.",
+    "Warna dan ukurannya salah, dan ada gantungan kuncinya."
+   ]
+  },
+  {
+   "frage": "Tas itu ada di mana?",
+   "erklaerung": "Kalimat 7: 三つ先のえき – tiga stasiun setelahnya.",
+   "gruende": [
+    "Di sana “aku” hanya bertanya – tasnya ada di tempat lain.",
+    "Tas ketinggalan di kereta, bukan di rumah.",
+    "三つ先のえき artinya stasiun tiga pemberhentian berikutnya.",
+    "Tidak ada toko dalam teks."
+   ]
+  },
+  {
+   "frage": "Bagaimana “aku” mendapatkan tas itu kembali?",
+   "erklaerung": "Kalimat 8: saya naik kereta ke sana dan mengambilnya.",
+   "gruende": [
+    "Petugas stasiun hanya menelepon, tidak membawakan apa-apa.",
+    "Teman tidak disebut.",
+    "Tas tidak dikirim lewat pos – “aku” mengambilnya sendiri.",
+    "“Aku” sendiri naik kereta ke sana dan mengambilnya."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 電車?",
+   "erklaerung": "電車 dibaca でんしゃ (kereta).",
+   "gruende": [
+    "電 = でん, 車 = しゃ: でんしゃ.",
+    "Suku kata pertama bersuara: でん, bukan てん.",
+    "車 di sini dibaca しゃ tanpa perubahan bunyi.",
+    "くるま adalah 車 sendirian (mobil); dalam 電車 dibaca しゃ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata tanya sebelum kata benda: “… yang seperti apa?”",
+   "beispiel": "Kamu suka musik yang seperti apa?"
+  },
+  "g2": {
+   "bedeutung": "Kata sifat-い tanpa い + くて: menghubungkan dua sifat.",
+   "beispiel": "Tempat makan ini murah dan enak."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + に行く: pergi untuk melakukan sesuatu.",
+   "beispiel": "Saya pergi untuk mengembalikan buku."
+  }
+ },
+ "saetze": {
+  "0": "Kemarin tas saya ketinggalan di kereta.",
+  "4": "Saya berkata, “Tasnya kecil dan hitam. Ada gantungan kunci kucing putih.”",
+  "5": "Petugas stasiun menelepon.",
+  "6": "Tak lama kemudian, diketahui tas itu ada di stasiun yang jaraknya tiga perhentian.",
+  "7": "Saya naik kereta dan pergi mengambilnya."
+ }
+}

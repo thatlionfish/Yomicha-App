@@ -1,0 +1,111 @@
+{
+ "titel": "Di bioskop",
+ "woerter": {
+  "Kino": "bioskop",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "gehen": "pergi",
+  "Sonntag": "hari Minggu",
+  "(Zugehörigkeit)": "(dari)",
+  "Nachmittag": "sore",
+  "Freund, Freundin": "teman",
+  "und": "dan",
+  "sehen": "melihat",
+  "(Thema)": "(topik)",
+  "Amerika, USA": "Amerika Serikat",
+  "Tier": "hewan",
+  "Film": "film",
+  "ist": "adalah",
+  "beginnen": "mulai",
+  "vor; vorher": "di depan; sebelum",
+  "Popcorn": "berondong jagung",
+  "Cola": "kola",
+  "(Objekt)": "(objek)",
+  "kaufen": "membeli",
+  "Japanisch": "bahasa Jepang",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(ではなくて = nicht …, sondern)": "(ではなくて = bukan …, melainkan)",
+  "Englisch": "bahasa Inggris",
+  "(Vergangenheit)": "(lampau)",
+  "Schrift": "huruf",
+  "(Subjekt)": "(subjek)",
+  "klein": "kecil",
+  "weil": "karena",
+  "lesen": "membaca",
+  "ein wenig": "sedikit",
+  "mühsam": "berat",
+  "auch, selbst": "juga",
+  "Ende": "akhir",
+  "Hund": "anjing",
+  "Zuhause": "rumah",
+  "heimgehen": "pulang",
+  "Zeit, wenn": "saat",
+  "Tränen": "air mata",
+  "hinausgehen": "keluar",
+  "als Nächstes": "selanjutnya",
+  "verstehen; wissen": "mengerti",
+  "werden": "menjadi",
+  "Heimweg": "perjalanan pulang",
+  "jener, dieser": "itu",
+  "über, wegen": "tentang",
+  "lang": "lama, panjang",
+  "erzählen, sprechen": "bercerita, berbicara"
+ },
+ "fragen": [
+  {
+   "frage": "Film tentang apa?",
+   "erklaerung": "Kalimat 2: film tentang hewan.",
+   "gruende": [
+    "Bukan tentang mobil.",
+    "Bukan tentang sekolah.",
+    "Benar: film tentang hewan.",
+    "Bukan tentang masak."
+   ]
+  },
+  {
+   "frage": "Apa yang sulit?",
+   "erklaerung": "Kalimat 5: huruf yang kecil.",
+   "gruende": [
+    "Benar: huruf yang kecil.",
+    "Duduk tidak disebut.",
+    "Membeli bukan masalah.",
+    "Tidak sulit menemukan."
+   ]
+  },
+  {
+   "frage": "Apa tujuan berikutnya?",
+   "erklaerung": "Kalimat 7: paham tanpa teks.",
+   "gruende": [
+    "Tidak ingin menonton ulang.",
+    "Tidak ingin pindah.",
+    "Anjing hanya di film.",
+    "Benar: paham tanpa teks."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 映画館?",
+   "erklaerung": "映画館 dibaca えいがかん.",
+   "gruende": [
+    "としょかん ditulis 図書館.",
+    "Benar: 映画館 dibaca えいがかん.",
+    "びじゅつかん ditulis 美術館.",
+    "たいいくかん ditulis 体育館."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Klausa + ので: karena",
+   "beispiel": "Karena hujan, saya di rumah."
+  },
+  "g2": {
+   "bedeutung": "Kata kerja + ようになる: menjadi bisa …",
+   "beispiel": "Sekarang saya bisa membaca kanji."
+  }
+ },
+ "saetze": {
+  "0": "Minggu siang saya pergi ke bioskop dengan teman.",
+  "1": "Yang kami tonton adalah film Amerika tentang hewan.",
+  "4": "Hurufnya kecil, jadi agak susah dibaca.",
+  "6": "Lain kali saya ingin bisa mengerti tanpa melihat tulisannya."
+ }
+}

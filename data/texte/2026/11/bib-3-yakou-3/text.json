@@ -1,0 +1,368 @@
+{
+  "id": "bib-3-yakou-3",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Mit dem Nachtbus in die Morgenstadt",
+  "title": [
+    {"t": "夜行", "r": "やこう", "g": "Nacht- (Verkehr)", "j": 2},
+    {"t": "バス", "g": "Bus", "j": 5},
+    {"t": "で"},
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の"},
+    {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+    {"t": "へ"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "zum ersten Mal", "j": 5},
+        {"t": "夜行", "r": "やこう", "g": "Nacht- (Verkehr)", "j": 2},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "で"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "を"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "特急", "r": "とっきゅう", "g": "Expresszug", "j": 4, "gr": "g1"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "比べて", "r": "くらべて", "ruby": [["比", "くら"], ["べて", ""]], "b": "比べる", "g": "vergleichen", "j": 4, "gr": "g1"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "料金", "r": "りょうきん", "g": "Fahrpreis, Gebühr", "j": 3},
+        {"t": "は"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "ほど"},
+        {"t": "で", "b": "だ"},
+        {"t": "済む", "r": "すむ", "ruby": [["済", "す"], ["む", ""]], "g": "erledigt sein; auskommen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Verglichen mit dem Schnellzug dauert es länger, kostet aber nur etwa die Hälfte."
+    },
+    {
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の"},
+        {"t": "十一時", "r": "じゅういちじ", "g": "elf Uhr"},
+        {"t": "に"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "を"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "の"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "は"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "暗く", "r": "くらく", "ruby": [["暗", "くら"], ["く", ""]], "b": "暗い", "g": "dunkel", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als wir um elf Uhr nachts vom Bahnhof abfuhren, wurde es im Bus sofort dunkel."
+    },
+    {
+      "tokens": [
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "いびき", "g": "Schnarchen", "j": 1},
+        {"t": "が"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "なかなか", "g": "(mit Verneinung) einfach nicht", "j": 4},
+        {"t": "眠れなかった", "r": "ねむれなかった", "ruby": [["眠", "ねむ"], ["れなかった", ""]], "b": "眠れる", "g": "schlafen können"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das Schnarchen neben mir störte mich, sodass ich anfangs kaum schlafen konnte."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "耳せん", "r": "みみせん", "ruby": [["耳", "みみ"], ["せん", ""]], "g": "Ohrstöpsel"},
+        {"t": "と"},
+        {"t": "アイマスク", "g": "Schlafmaske"},
+        {"t": "を"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5, "gr": "g2"},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "おかげ", "g": "dank", "j": 4, "gr": "g2"},
+        {"t": "で", "b": "だ", "gr": "g2"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と"},
+        {"t": "眠る", "r": "ねむる", "ruby": [["眠", "ねむ"], ["る", ""]], "g": "schlafen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "できた", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Dank der mitgebrachten Ohrstöpsel und Schlafmaske konnte ich jedoch nach einer Weile einschlafen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "、"},
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の"},
+        {"t": "カーテン", "g": "Vorhang", "j": 4},
+        {"t": "を"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "が"},
+        {"t": "明るく", "r": "あかるく", "ruby": [["明", "あか"], ["るく", ""]], "b": "明るい", "g": "hell", "j": 5},
+        {"t": "光っていた", "r": "ひかっていた", "ruby": [["光", "ひか"], ["っていた", ""]], "b": "光る", "g": "leuchten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "着いた", "r": "ついた", "ruby": [["着", "つ"], ["いた", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "早朝", "r": "そうちょう", "g": "früher Morgen"},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "は"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "閉まっていた", "r": "しまっていた", "ruby": [["閉", "し"], ["まっていた", ""]], "b": "閉まる", "g": "zu sein, schließen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Weil wir am frühen Morgen ankamen, hatten die Läden noch geschlossen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "を"},
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "ながら"},
+        {"t": "、"},
+        {"t": "市場", "r": "いちば", "g": "Markt", "j": 3},
+        {"t": "が"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "aufgehen, öffnen", "j": 4},
+        {"t": "の"},
+        {"t": "を"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g3", "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Deshalb beschloss ich, vor dem Bahnhof herumzulaufen und zu warten, bis der Markt öffnet."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の"},
+        {"t": "静かな", "r": "しずかな", "ruby": [["静", "しず"], ["かな", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "得", "r": "とく", "g": "Gewinn; 得をする = profitieren", "j": 3},
+        {"t": "を"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "気分", "r": "きぶん", "g": "Gefühl, Stimmung", "j": 4},
+        {"t": "に"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Während ich die stille Stadt am Morgen betrachtete, fühlte es sich an, als hätte ich etwas gewonnen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に比べて",
+      "j": 3,
+      "de": "Nomen + に比べて: verglichen mit …",
+      "ex": "{兄|あに}に{比|くら}べて、{弟|おとうと}は{背|せ}が{高|たか}い。",
+      "exDe": "Verglichen mit dem älteren Bruder ist der jüngere groß."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜おかげで",
+      "j": 3,
+      "de": "Satz + おかげで: dank … (Grund für etwas Gutes).",
+      "ex": "{地図|ちず}があったおかげで、{道|みち}に{迷|まよ}わなかった。",
+      "exDe": "Dank der Karte habe ich mich nicht verlaufen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Wörterbuchform + ことにする: sich entscheiden, etwas zu tun.",
+      "ex": "{雨|あめ}なので、{家|いえ}で{本|ほん}を{読|よ}むことにした。",
+      "exDe": "Weil es regnete, habe ich beschlossen, zu Hause zu lesen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "特急電車と{比|くら}べた夜行バスの説明として、本文に合うのはどれか。",
+      "qDe": "Welche Beschreibung des Nachtbusses im Vergleich zum Expresszug passt zum Text?",
+      "options": ["早く着くが、お金が多くかかる", "時間は長いが、安く行ける", "時間もお金もあまりかからない", "時間はかかるが、席が広くて楽だ"],
+      "answer": 1,
+      "explain": "Satz 2: dauert länger, kostet aber nur etwa die Hälfte.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Beides ist vertauscht: Der Bus braucht länger und kostet weniger.",
+          "ja": "バスは時間がかかって、安いです。",
+          "stellen": [[1, "時間はかかるが"]]
+        },
+        {
+          "de": "安く行ける umschreibt 料金は半分ほどで済む.",
+          "ja": "料金が{半分|はんぶん}ぐらいなので、安いです。",
+          "stellen": [[1, "料金は半分ほどで済む"]]
+        },
+        {
+          "de": "Zeit kostet der Bus durchaus mehr.",
+          "ja": "バスは時間がかかります。",
+          "stellen": [[1, "時間はかかる"]]
+        },
+        {
+          "de": "Über breite Sitze steht nichts im Text.",
+          "ja": "席の広さは書いてありません。",
+          "stellen": [[1, "料金は半分ほど"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が眠れるようになったのは、なぜか。",
+      "qDe": "Warum konnte „ich“ schließlich schlafen?",
+      "options": ["となりの人がいびきをやめたから", "途中で席をかえてもらったから", "バスの中が暗くなったから", "音と光をふせぐ物を用意していたから"],
+      "answer": 3,
+      "explain": "Satz 5: Ohrstöpsel und Schlafmaske halfen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Dass der Nachbar aufhörte, steht nicht im Text.",
+          "ja": "いびきが止まったとは書いてありません。",
+          "stellen": [[3, "となりの人のいびき"]]
+        },
+        {
+          "de": "Ein Platzwechsel kommt nicht vor.",
+          "ja": "席をかえた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Dunkel war es von Anfang an, trotzdem konnte „ich“ nicht schlafen.",
+          "ja": "暗くなっても、はじめは眠れませんでした。",
+          "stellen": [[2, "すぐに暗くなった"], [3, "なかなか眠れなかった"]]
+        },
+        {
+          "de": "Umschreibt 耳せんとアイマスクを持ってきた.",
+          "ja": "耳せんとアイマスクを持ってきたからです。",
+          "stellen": [[4, "耳せんとアイマスクを持ってきたおかげで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「市場が開くのを待つことにした」のは、なぜか。",
+      "qDe": "Warum beschloss „ich“, auf die Öffnung des Marktes zu warten?",
+      "options": ["着くのが早くて、どの店もまだ{営業|えいぎょう}していなかったから", "市場でバスの{切符|きっぷ}を買う必要があったから", "友だちと市場の前で会う約束をしていたから", "駅の中が暗くて、外へ出られなかったから"],
+      "answer": 0,
+      "explain": "Satz 7 und 8: So früh waren die Läden noch zu.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Umschreibt 早朝だったので、店はまだ閉まっていた.",
+          "ja": "朝早くて、店が閉まっていたからです。",
+          "stellen": [[6, "店はまだ閉まっていた"]]
+        },
+        {
+          "de": "Von Fahrkarten ist nicht die Rede.",
+          "ja": "{切符|きっぷ}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Verabredung gibt es im Text nicht.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "„Ich“ ging draußen vor dem Bahnhof spazieren.",
+          "ja": "駅前を歩いていました。",
+          "stellen": [[7, "駅前を歩きながら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この旅の朝について、「わたし」はどう感じたか。",
+      "qDe": "Wie empfand „ich“ den Morgen auf dieser Reise?",
+      "options": ["眠れなかったので、二度と乗りたくないと思った", "町がにぎやかで、ゆっくりできないと感じた", "落ち着いた町の様子を楽しめて、よかったと感じた", "特急電車を使えばよかったと思った"],
+      "answer": 2,
+      "explain": "Satz 9: ein Gefühl, etwas gewonnen zu haben.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Von so einem Entschluss steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": [[3, "はじめはなかなか眠れなかった"]]
+        },
+        {
+          "de": "Die Stadt war ruhig, nicht lebhaft.",
+          "ja": "町は静かでした。",
+          "stellen": [[8, "朝の静かな町"]]
+        },
+        {
+          "de": "よかった umschreibt 少し得をした気分.",
+          "ja": "得をした{気分|きぶん}になりました。",
+          "stellen": [[8, "少し得をした気分になった"]]
+        },
+        {
+          "de": "Reue kommt nicht vor.",
+          "ja": "{後悔|こうかい}は書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,298 @@
+{
+  "id": "bib-1-yuki-1",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Der erste Schnee",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の"},
+    {"t": "ゆき", "g": "Schnee", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "けさ", "g": "heute Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "aus, von"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "を"},
+        {"t": "見ました", "r": "みました", "ruby": [["見", "み"], ["ました", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute Morgen habe ich aus dem Fenster geschaut."
+    },
+    {
+      "tokens": [
+        {"t": "にわ", "g": "Garten", "j": 5},
+        {"t": "も"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "白く", "r": "しろく", "ruby": [["白", "しろ"], ["く", ""]], "b": "白い", "g": "weiß", "j": 5, "gr": "g1"},
+        {"t": "なっていました", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Der Garten und das Auto waren ganz weiß geworden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の"},
+        {"t": "国", "r": "くに", "g": "Land, Heimat", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が"},
+        {"t": "ふりません", "b": "ふる", "g": "fallen (Schnee, Regen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In meiner Heimat schneit es nicht."
+    },
+    {
+      "tokens": [
+        {"t": "です", "g": "sein (höflich)", "gr": "g2"},
+        {"t": "から", "g": "aus, von", "gr": "g2"},
+        {"t": "、"},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "を"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "でし", "b": "です", "g": "sein (höflich)"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb habe ich zum ersten Mal Schnee gesehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "セーター", "g": "Pullover", "j": 5},
+        {"t": "を"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に"},
+        {"t": "出ました", "r": "でました", "ruby": [["出", "で"], ["ました", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich habe einen Pullover angezogen und bin sofort hinausgegangen."
+    },
+    {
+      "tokens": [
+        {"t": "となり", "g": "Nachbar-, nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "die Kinder"},
+        {"t": "と"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "だるま", "g": "Daruma-Figur; ゆきだるま = Schneemann"},
+        {"t": "を"},
+        {"t": "つくりました", "b": "つくる", "g": "bauen, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mit den Nachbarskindern habe ich einen kleinen Schneemann gebaut."
+    },
+    {
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "つめたかった", "b": "つめたい", "g": "kalt", "j": 5},
+        {"t": "です", "g": "sein (höflich)", "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "、"},
+        {"t": "たのしかった", "b": "たのしい", "g": "lustig, schön", "j": 5},
+        {"t": "です", "g": "sein (höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Meine Hände waren sehr kalt, aber es hat Spaß gemacht."
+    },
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "に"},
+        {"t": "かえって", "b": "かえる", "g": "zurückkommen", "j": 5},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "ココア", "g": "Kakao"},
+        {"t": "を"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Zu Hause habe ich warmen Kakao getrunken."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜くなる",
+      "j": 5,
+      "de": "い-Adjektiv ohne い + くなる: „… werden“.",
+      "ex": "{空|そら}が{暗|くら}くなりました。",
+      "exDe": "Der Himmel ist dunkel geworden."
+    },
+    {
+      "id": "g2",
+      "pattern": "ですから",
+      "j": 5,
+      "de": "„deshalb“: nennt die Folge aus dem Satz davor.",
+      "ex": "あしたは{休|やす}みです。ですから、ゆっくりねます。",
+      "exDe": "Morgen ist frei. Deshalb schlafe ich aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜が（しかし）",
+      "j": 5,
+      "de": "が zwischen zwei Satzteilen: „…, aber …“.",
+      "ex": "このへやは{小|ちい}さいですが、きれいです。",
+      "exDe": "Dieses Zimmer ist klein, aber schön."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」がゆきをはじめて見たのは、どうしてですか。",
+      "qDe": "Warum hat „ich“ zum ersten Mal Schnee gesehen?",
+      "options": ["いつもはおそくおきるから", "生まれた国にはゆきがないから", "いつもうちの中にいるから", "まえのうちにはまどがないから"],
+      "answer": 1,
+      "explain": "Satz 3 und 4: Im Heimatland schneit es nicht, deshalb war es das erste Mal.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Wann „ich“ sonst aufsteht, steht nicht im Text.",
+          "ja": "おきる時間は書いてありません。",
+          "stellen": [[0, "けさ"]]
+        },
+        {
+          "de": "わたしの国では、ゆきがふりません – in der Heimat gibt es keinen Schnee.",
+          "ja": "「わたし」の国では、ゆきがふりません。",
+          "stellen": [[2, "わたしの国では、ゆきがふりません"]]
+        },
+        {
+          "de": "Dass „ich“ nie nach draußen geht, sagt der Text nicht.",
+          "ja": "そのことは書いてありません。",
+          "stellen": [[4, "すぐ外に出ました"]]
+        },
+        {
+          "de": "Das Fenster erwähnt der Text nur für heute Morgen, nicht als Grund.",
+          "ja": "まどはりゆうではありません。",
+          "stellen": [[0, "まどから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は外で何をしましたか。",
+      "qDe": "Was hat „ich“ draußen gemacht?",
+      "options": ["車の上のゆきをとった", "ひとりで長いさんぽをした", "ちかくの子と、ゆきであそんだ", "友だちに電話をかけた"],
+      "answer": 2,
+      "explain": "Satz 6: mit den Nachbarskindern einen Schneemann gebaut – also im Schnee gespielt.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Das Auto war nur weiß – vom Räumen steht nichts da.",
+          "ja": "車のゆきをとったとは書いてありません。",
+          "stellen": [[1, "車も、白くなって"]]
+        },
+        {
+          "de": "„Ich“ war nicht allein, sondern mit Kindern, und spazieren ging niemand.",
+          "ja": "子どもたちといっしょでした。",
+          "stellen": [[5, "子どもたちといっしょに"]]
+        },
+        {
+          "de": "Mit den Nachbarskindern einen Schneemann bauen heißt: mit Kindern aus der Nähe im Schnee spielen.",
+          "ja": "子どもたちとゆきだるまをつくりました。",
+          "stellen": [[5, "となりの子どもたちといっしょに、小さいゆきだるまをつくりました"]]
+        },
+        {
+          "de": "Telefoniert wird im Text nicht.",
+          "ja": "電話のことは書いてありません。",
+          "stellen": [[5, "ゆきだるまをつくりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文|ぶん}と{合|あ}っているものはどれですか。",
+      "qDe": "Was passt zum Text?",
+      "options": ["ゆきは前にも{何回|なんかい}も見ている", "{手|て}はつめたくなったが、ゆきあそびはおもしろかった", "けさは車だけが白くなっていた", "外からかえって、つめたいジュースをのんだ"],
+      "answer": 1,
+      "explain": "Satz 7: Die Hände waren sehr kalt, aber es hat Spaß gemacht.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Falsch: Es war das erste Mal.",
+          "ja": "はじめてゆきを見ました。",
+          "stellen": [[3, "ゆきを見たのは、はじめて"]]
+        },
+        {
+          "de": "つめたかったですが、たのしかったです – kalt, aber schön.",
+          "ja": "{手|て}はつめたかったですが、たのしかったです。",
+          "stellen": [[6, "つめたかったですが、たのしかったです"]]
+        },
+        {
+          "de": "Nicht nur das Auto, auch der Garten war weiß.",
+          "ja": "にわも白くなっていました。",
+          "stellen": [[1, "にわも車も"]]
+        },
+        {
+          "de": "Zu Hause gab es warmen Kakao, nichts Kaltes.",
+          "ja": "あたたかいココアをのみました。",
+          "stellen": [[7, "あたたかいココア"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「白い」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 白い?",
+      "options": ["しろい", "くろい", "あおい", "しらい"],
+      "answer": 0,
+      "explain": "白い liest man しろい (weiß).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "白い = しろい, weiß.",
+          "ja": "「白い」は「しろい」と読みます。",
+          "stellen": [[1, "白く"]]
+        },
+        {
+          "de": "くろい ist schwarz (黒い).",
+          "ja": "「くろい」は「黒い」です。",
+          "stellen": [[1, "白く"]]
+        },
+        {
+          "de": "あおい ist blau (青い).",
+          "ja": "「あおい」は「青い」です。",
+          "stellen": [[1, "白く"]]
+        },
+        {
+          "de": "しら kommt nur in manchen Zusammensetzungen vor; das Adjektiv heißt しろい.",
+          "ja": "「しらい」ではなくて「しろい」です。",
+          "stellen": [[1, "白く"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

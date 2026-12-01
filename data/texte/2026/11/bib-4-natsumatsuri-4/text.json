@@ -1,0 +1,369 @@
+{
+  "id": "bib-4-natsumatsuri-4",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 4,
+  "titleDe": "Helfer fürs Sommerfest gesucht",
+  "title": [
+    {"t": "夏祭り", "r": "なつまつり", "ruby": [["夏祭", "なつまつ"], ["り", ""]], "g": "Sommerfest"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "手伝い", "r": "てつだい", "ruby": [["手伝", "てつだ"], ["い", ""]], "g": "Hilfe", "j": 3},
+    {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "八月", "r": "はちがつ", "g": "August", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夏祭り", "r": "なつまつり", "ruby": [["夏祭", "なつまつ"], ["り", ""]], "g": "Sommerfest"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "、"},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "じゅんび", "g": "Vorbereitung"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "かたづけ", "g": "Aufräumen", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "手伝って", "r": "てつだって", "ruby": [["手伝", "てつだ"], ["って", ""]], "b": "手伝う", "g": "helfen", "j": 4},
+        {"t": "くださる", "g": "geben (höflich); ください = bitte", "j": 4},
+        {"t": "ボランティア", "g": "Freiwillige"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "募集", "r": "ぼしゅう", "g": "Ausschreibung", "j": 2},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "町内", "r": "ちょうない", "g": "im Ort"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "通っている", "r": "かよっている", "ruby": [["通", "かよ"], ["っている", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "、"},
+        {"t": "高校生", "r": "こうこうせい", "g": "Oberschüler", "j": 4},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "なら", "b": "だ", "g": "(どなたでも …)"},
+        {"t": "どなた", "g": "wer (höflich)", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "申し込めます", "r": "もうしこめます", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["めます", ""]], "b": "申し込める", "g": "sich anmelden können"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Anmelden kann sich jeder ab dem Oberschulalter, der im Ortsteil wohnt oder dorthin pendelt."
+    },
+    {
+      "tokens": [
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Erfahrung ist nicht nötig."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部", "r": "ぶ", "g": "Teil", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "正午", "r": "しょうご", "g": "Mittag", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部", "r": "ぶ", "g": "Teil", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die Einsatzzeiten sind vormittags von neun bis zwölf Uhr und abends von acht bis zehn Uhr."
+    },
+    {
+      "tokens": [
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "一方", "r": "いっぽう", "g": "(どちらか一方 = eines von beiden)", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "高校生", "r": "こうこうせい", "g": "Oberschüler", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部", "r": "ぶ", "g": "Teil", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "限ります", "r": "かぎります", "ruby": [["限", "かぎ"], ["ります", ""]], "b": "限る", "g": "(に限ります = beschränkt auf)", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Man kann auch nur bei einem der beiden mitmachen, Oberschüler jedoch nur am Vormittag."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "チケット", "g": "Gutschein"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お渡し", "r": "おわたし", "ruby": [["お", ""], ["渡", "わた"], ["し", ""]], "g": "Ausgabe (bescheiden)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer mitmacht, erhält Getränke und Essensgutscheine für das Fest."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "七月", "r": "しちがつ", "say": "しちがつ", "g": "Juli", "j": 5},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "会館", "r": "かいかん", "g": "Gemeindehaus", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "申込書", "r": "もうしこみしょ", "g": "Anmeldeformular"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "abgeben", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer teilnehmen möchte, gibt bis zum 10. Juli das Anmeldeformular am Empfang des Gemeindehauses ab."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "祭り", "r": "まつり", "ruby": [["祭", "まつ"], ["り", ""]], "g": "Fest", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "中止", "r": "ちゅうし", "g": "Absage", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Falls das Fest wegen Regen ausfällt, geben wir das am selben Tag um sieben Uhr morgens auf der Website bekannt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に限る",
+      "j": 2,
+      "de": "„nur für …“ (Einschränkung).",
+      "ex": "{入場|にゅうじょう}は{会員|かいいん}に{限|かぎ}ります。",
+      "exDe": "Zutritt nur für Mitglieder."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "„falls …“.",
+      "ex": "{欠席|けっせき}する{場合|ばあい}は{連絡|れんらく}してください。",
+      "exDe": "Bei Fehlen bitte melden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このボランティアに申し込めるのは、どんな人か。",
+      "qDe": "Wer kann sich melden?",
+      "options": ["町に住む、または町へ通う、高校生以上の人。", "町の学校に通う小学生と、その家族。", "町に住んでいる大人で、経験がある人。", "年や住所に関係なく、だれでも。"],
+      "answer": 0,
+      "explain": "Satz 3: ab Oberschulalter, im Ort wohnend oder dorthin pendelnd.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Alter und Ortsbezug stimmen.",
+          "ja": "高校生以上で、町に住むか通う人です。",
+          "stellen": [[2, "高校生以上の"], [2, "住んでいるか通っている"]]
+        },
+        {
+          "de": "Grundschulkinder sind zu jung.",
+          "ja": "高校生以上です。",
+          "stellen": [[2, "高校生以上"]]
+        },
+        {
+          "de": "Erfahrung ist nicht nötig.",
+          "ja": "経験は必要ありません。",
+          "stellen": [[3, "経験は必要ありません"]]
+        },
+        {
+          "de": "Es gibt Bedingungen.",
+          "ja": "{条件|じょうけん}があります。",
+          "stellen": [[2, "高校生以上の"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "高校生が参加できるのは、いつか。",
+      "qDe": "Wann dürfen Oberschüler helfen?",
+      "options": ["午前と夜の両方の部。", "{祭|まつ}りが終わった次の日の朝。", "九時から正午までの間だけ。", "午後八時から十時までの間だけ。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Oberschüler nur vormittags.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Beides geht für sie nicht.",
+          "ja": "両方はできません。",
+          "stellen": [[5, "午前の部に限ります"]]
+        },
+        {
+          "de": "Der nächste Tag wird nicht genannt.",
+          "ja": "次の日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ist die Vormittagsschicht.",
+          "ja": "高校生は午前の部だけです。",
+          "stellen": [[5, "高校生は午前の部に限ります"]]
+        },
+        {
+          "de": "Die Abendschicht ist ihnen nicht erlaubt.",
+          "ja": "夜の部には出られません。",
+          "stellen": [[5, "午前の部に限ります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "参加したい人は、まず何をすればよいか。",
+      "qDe": "Was muss man zuerst tun?",
+      "options": ["ホームページから、食事のチケットを買う。", "当日の朝、公園で名前を言う。", "七月十日の後で、電話をする。", "期限までに、会館の窓口へ申込書を持って行く。"],
+      "answer": 3,
+      "explain": "Satz 8: bis 10. Juli das Formular am Empfang abgeben.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Essensmarken kauft man nicht.",
+          "ja": "食事のチケットはもらえます。",
+          "stellen": [[6, "お渡しします"]]
+        },
+        {
+          "de": "Anmeldung am Festtag ist zu spät.",
+          "ja": "当日の申し込みではありません。",
+          "stellen": [[7, "七月十日までに"]]
+        },
+        {
+          "de": "Das wäre nach der Frist.",
+          "ja": "十日より前に出します。",
+          "stellen": [[7, "までに"]]
+        },
+        {
+          "de": "Frist, Ort und Formular stimmen.",
+          "ja": "七月十日までに、受付に出します。",
+          "stellen": [[7, "七月十日までに"], [7, "申込書を出してください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨のとき、中止かどうかはどのように{分|わ}かるか。",
+      "qDe": "Wie erfährt man von einer Absage?",
+      "options": ["前の日の夜に、会館から電話が来る。", "{祭|まつ}りの日の朝、ホームページを見る。", "七月の申し込みのときに聞く。", "公園の入り口に行って、紙を読む。"],
+      "answer": 1,
+      "explain": "Satz 9: Am Morgen um sieben auf der Webseite.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Ein Anruf wird nicht angekündigt.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zeitpunkt und Ort der Nachricht stimmen.",
+          "ja": "当日の朝七時に、ホームページで知らせます。",
+          "stellen": [[8, "朝七時にホームページで"]]
+        },
+        {
+          "de": "Beim Anmelden weiß man das Wetter noch nicht.",
+          "ja": "知らせは当日の朝です。",
+          "stellen": [[8, "当日の朝"]]
+        },
+        {
+          "de": "Von einem Zettel am Eingang steht nichts da.",
+          "ja": "紙の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

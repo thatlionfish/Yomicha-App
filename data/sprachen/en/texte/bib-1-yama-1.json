@@ -1,0 +1,98 @@
+{
+ "titel": "I climbed a mountain",
+ "woerter": {
+  "Berg": "mountain",
+  "hinaufsteigen": "to climb",
+  "letzten Monat": "last month",
+  "Freund, Freundin": "friend",
+  "Morgen": "morning",
+  "früh": "early",
+  "Zug": "train",
+  "mit (Verkehrsmittel); an (Ort)": "by (transport); at (place)",
+  "unten; 山の下 = Fuß des Berges": "bottom; 山の下 = foot of the mountain",
+  "bis": "as far as",
+  "gehen, fahren": "to go",
+  "oben; 山の上 = Gipfel": "top; 山の上 = summit",
+  "sehr": "very",
+  "ruhig, still": "quiet",
+  "Wetter": "weather",
+  "gut": "good",
+  "hoch": "high",
+  "Baum": "tree",
+  "viele": "many",
+  "zu sehen sein": "to be visible",
+  "Mittag": "midday",
+  "Reisbällchen (Onigiri)": "rice ball (onigiri)",
+  "essen": "to eat",
+  "Minimarkt (Konbini)": "convenience store",
+  "kaufen": "to buy",
+  "Tee": "tea",
+  "trinken": "to drink",
+  "Rückweg": "way back",
+  "zwei Personen; 二人とも = alle beide": "two people; 二人とも = both of them",
+  "sofort, gleich": "immediately",
+  "schlafen": "to sleep",
+  "nächstes Mal": "next time",
+  "Kamera": "camera",
+  "halten, mitnehmen": "to take along"
+ },
+ "fragen": [
+  {
+   "frage": "How did they get to the foot of the mountain?",
+   "erklaerung": "Sentence 2: 電車で山の下まで行きました – by train.",
+   "gruende": [
+    "There is no bus in the text.",
+    "電車で山の下まで行きました – by train to the foot of the mountain.",
+    "車 is part of 電車, but 電車 is a train, not a car.",
+    "They did not walk there – they took the train."
+   ]
+  },
+  {
+   "frage": "What was it like at the top?",
+   "erklaerung": "Sentence 3: 山の上は、とてもしずかでした – very quiet.",
+   "gruende": [
+    "The opposite: it was very quiet at the top, and no crowds are mentioned.",
+    "山の上は、とてもしずかでした – the top was very quiet.",
+    "Cold is not mentioned.",
+    "The weather was good (天気がよくて), so no rain."
+   ]
+  },
+  {
+   "frage": "What did they eat at midday?",
+   "erklaerung": "Sentence 5: おにぎりを食べました. They had bought the tea at the konbini (sentence 6).",
+   "gruende": [
+    "There is no bread in the text.",
+    "おひるに、山の上でおにぎりを食べました – rice balls on the mountain top.",
+    "Cake is not mentioned.",
+    "No ramen appears – only the tea came from the convenience store."
+   ]
+  },
+  {
+   "frage": "How do you read 電車?",
+   "erklaerung": "電車 is read でんしゃ (train).",
+   "gruende": [
+    "電 = でん, 車 = しゃ: でんしゃ (train).",
+    "The first part is voiced: でん, not てん.",
+    "The や is small: しゃ is one beat, しや would be two.",
+    "車 is read くるま only on its own; in 電車 it is しゃ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "い-adjective: い → くて joins “… and …” or gives a reason.",
+   "beispiel": "This room is big and bright."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + たい: “want to …”.",
+   "beispiel": "I want to go to Japan."
+  }
+ },
+ "saetze": {
+  "1": "Early in the morning we took the train to the foot of the mountain.",
+  "2": "It was very quiet at the top of the mountain.",
+  "3": "The weather was nice, and we could see many tall trees.",
+  "4": "At noon we ate rice balls on the mountaintop.",
+  "5": "I also drank the tea I bought at the convenience store."
+ }
+}

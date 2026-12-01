@@ -1,0 +1,116 @@
+{
+ "titel": "The neighbourhood sports day",
+ "woerter": {
+  "Viertel": "town",
+  "(Zugehörigkeit)": "(of)",
+  "Sportfest": "sports day",
+  "Oktober": "October",
+  "Sonntag": "Sunday",
+  "(Subjekt)": "(subject)",
+  "da sein, haben": "to have",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "letztes Jahr": "last year",
+  "dieser, diese": "this",
+  "kommen": "to come",
+  "weil": "because",
+  "zum ersten Mal": "for the first time",
+  "Teilnahme": "participation",
+  "ist": "is",
+  "laufen": "to run",
+  "nicht gut darin": "not good at",
+  "neben": "next to",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "einladen": "to invite",
+  "mitmachen": "to take part",
+  "(macht aus Verb ein Nomen)": "(turns a verb into a noun)",
+  "machen": "to make",
+  "Staffellauf": "relay",
+  "Beine": "legs",
+  "langsam": "slow",
+  "zwei Personen": "two people",
+  "überholen": "to overtake",
+  "deshalb": "because of that",
+  "auch": "also",
+  "alle": "everyone",
+  "groß": "big",
+  "Stimme": "voice",
+  "Anfeuern": "cheering",
+  "(für mich) tun": "to do (for me)",
+  "zu Ende sein": "to finish",
+  "danach": "after, later",
+  "zusammen": "together",
+  "Reisbällchen": "rice balls",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "während": "while",
+  "viele": "many",
+  "erzählen, sprechen": "to tell, to talk",
+  "kennen": "to know",
+  "mehr werden": "to increase",
+  "froh": "glad",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "Why did “I” take part?",
+   "erklaerung": "Sentence 3: invited by a neighbour.",
+   "gruende": [
+    "It restates being invited by a neighbour.",
+    "The opposite.",
+    "Food is not the reason.",
+    "It is a town event."
+   ]
+  },
+  {
+   "frage": "How did the relay go?",
+   "erklaerung": "Sentence 4: overtaken by two.",
+   "gruende": [
+    "The writer was overtaken.",
+    "No injury.",
+    "It sums up being overtaken yet cheered.",
+    "Everyone cheered."
+   ]
+  },
+  {
+   "frage": "What made “I” happy?",
+   "erklaerung": "Sentence 7: knowing more people.",
+   "gruende": [
+    "No prize.",
+    "Not stated.",
+    "Moving away is not mentioned.",
+    "It restates knowing more people."
+   ]
+  },
+  {
+   "frage": "What is the opposite of にがて?",
+   "erklaerung": "にがて ↔ とくい (good at).",
+   "gruende": [
+    "That is nearly the same.",
+    "とくい means good at.",
+    "大変 means hard.",
+    "必要 means necessary."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Passive: the person with に acts on me.",
+   "beispiel": "I was praised by the teacher."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + ながら: while …",
+   "beispiel": "I walk while listening to music."
+  }
+ },
+ "saetze": {
+  "0": "On a Sunday in October, the town sports day was held.",
+  "1": "I came to this town last year, so it was my first time taking part.",
+  "2": "I'm not good at running, but my neighbor invited me, so I decided to join.",
+  "3": "In the relay, I was slow and two people passed me.",
+  "4": "Even so, everyone cheered for me loudly.",
+  "5": "Afterwards, we talked a lot while eating rice balls together.",
+  "6": "I was happy to know more people in town."
+ }
+}

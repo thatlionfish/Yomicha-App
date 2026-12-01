@@ -1,0 +1,110 @@
+{
+ "titel": "Sekarang saya sarapan",
+ "woerter": {
+  "Frühstück": "sarapan",
+  "(Objekt)": "(objek)",
+  "essen": "makan",
+  "werden": "menjadi",
+  "vor; vorher": "di depan; sebelum",
+  "(Thema)": "(topik)",
+  "fast (alles)": "hampir",
+  "ist": "adalah",
+  "(Vergangenheit)": "(lampau)",
+  "bis zur letzten Minute": "sampai mepet",
+  "bis": "sampai",
+  "schlafen": "tidur",
+  "aus": "dari",
+  "auch, selbst": "juga",
+  "während des Unterrichts": "saat pelajaran",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Bauch": "perut",
+  "(Subjekt)": "(subjek)",
+  "(おなかがすく = Hunger bekommen)": "(おなかがすく = lapar)",
+  "Lernen": "belajar",
+  "Konzentration": "konsentrasi",
+  "können": "bisa",
+  "deshalb": "karena itu",
+  "letzten Monat": "bulan lalu",
+  "15 Minuten": "15 menit",
+  "früh": "awal, cepat",
+  "aufstehen": "bangun",
+  "Sache; das, was …": "hal",
+  "machen": "membuat",
+  "Speisekarte": "menu",
+  "Brot": "roti",
+  "und": "dan",
+  "Banane": "pisang",
+  "Joghurt": "yogurt",
+  "einfach": "mudah",
+  "Mittagessen": "makan siang",
+  "munter, fit": "bertenaga",
+  "(つもりでいる = glauben zu)": "(berniat)",
+  "(können)": "(bisa)",
+  "(höflich)": "(sopan)",
+  "manchmal": "kadang-kadang",
+  "der Tag davor": "hari sebelumnya",
+  "(Zugehörigkeit)": "(dari)",
+  "Nacht": "malam",
+  "machen, kochen": "membuat, memasak",
+  "Suppe": "sup",
+  "auch": "juga",
+  "(Medizin) einnehmen": "minum (obat)"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa dulu tidak sarapan?",
+   "erklaerung": "Kalimat 2: tidur sampai menit terakhir.",
+   "gruende": [
+    "Tidak disebut tidak suka.",
+    "Benar: tidur sampai menit terakhir.",
+    "Bukan soal yang memasak.",
+    "Uang tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa akibatnya?",
+   "erklaerung": "Kalimat 3: tidak bisa konsentrasi.",
+   "gruende": [
+    "Terlambat tidak disebut.",
+    "Teman tidak disebut.",
+    "Tidak dimarahi guru.",
+    "Benar: tidak bisa konsentrasi."
+   ]
+  },
+  {
+   "frage": "Mana yang benar tentang sarapan kini?",
+   "erklaerung": "Kalimat 6: sederhana.",
+   "gruende": [
+    "Benar: sederhana.",
+    "Yang dimakan roti.",
+    "Toko tidak disebut.",
+    "Menunya mudah."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 勉強?",
+   "erklaerung": "勉強 dibaca べんきょう.",
+   "gruende": [
+    "けんきゅう ditulis 研究.",
+    "べんり ditulis 便利.",
+    "Benar: 勉強 dibaca べんきょう.",
+    "りょこう ditulis 旅行."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Klausa + からです: itu karena …",
+   "beispiel": "Saya mengantuk. Karena begadang."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ことにする: memutuskan untuk …",
+   "beispiel": "Saya memutuskan berjalan tiap hari."
+  }
+ },
+ "saetze": {
+  "1": "Karena saya tidur sampai saat terakhir.",
+  "2": "Tetapi saat pelajaran saya lapar dan tidak bisa berkonsentrasi belajar.",
+  "5": "Sederhana, tetapi membuat saya tetap bertenaga sampai makan siang."
+ }
+}

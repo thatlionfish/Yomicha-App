@@ -1,0 +1,448 @@
+{
+  "id": "bib-6-yasumikata-6",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Richtig ausruhen, je nach Müdigkeit",
+  "title": [
+    {"t": "疲れ", "r": "つかれ", "ruby": [["疲", "つか"], ["れ", ""]], "g": "Müdigkeit", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "合った", "r": "あった", "ruby": [["合", "あ"], ["った", ""]], "b": "合う", "g": "passen", "j": 4},
+    {"t": "休み方", "r": "やすみかた", "ruby": [["休", "やす"], ["み", ""], ["方", "かた"]], "g": "Art auszuruhen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "忙しい", "r": "いそがしい", "ruby": [["忙", "いそが"], ["しい", ""]], "g": "beschäftigt", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "続く", "r": "つづく", "ruby": [["続", "つづ"], ["く", ""]], "g": "anhalten", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "休日", "r": "きゅうじつ", "g": "freier Tag, Feiertag"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "せず", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "寝て", "r": "ねて", "ruby": [["寝", "ね"], ["て", ""]], "b": "寝る", "g": "schlafen gehen", "j": 5},
+        {"t": "過ごしたい", "r": "すごしたい", "ruby": [["過", "す"], ["ごしたい", ""]], "b": "過ごす", "g": "verbringen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "晩", "r": "ばん", "g": "Abend", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かして", "r": "うごかして", "ruby": [["動", "うご"], ["かして", ""]], "b": "動かす", "g": "bewegen", "j": 3},
+        {"t": "働いた", "r": "はたらいた", "ruby": [["働", "はたら"], ["いた", ""]], "b": "働く", "g": "arbeiten", "j": 5},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "ausruhen, pausieren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "理", "r": "り", "g": "(理にかなう = vernünftig sein)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かなっている", "b": "かなう", "g": "entsprechen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Nach körperlicher Arbeit von früh bis spät ist es vernünftig, sich hinzulegen."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "長時間", "r": "ちょうじかん", "g": "lange Zeit"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "向かって", "r": "むかって", "ruby": [["向", "む"], ["かって", ""]], "b": "向かう", "g": "sitzen vor", "j": 4},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "b": "働く", "g": "Funktion", "j": 5},
+        {"t": "、"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "疲れている", "r": "つかれている", "ruby": [["疲", "つか"], ["れている", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "じっと", "g": "regungslos", "j": 3},
+        {"t": "寝ていて", "r": "ねていて", "ruby": [["寝", "ね"], ["ていて", ""]], "b": "寝る", "g": "schlafen gehen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "気分", "r": "きぶん", "g": "Gefühl, Stimmung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すっきり", "g": "erleichtert, klar", "j": 2},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Hat man jedoch lange am Bildschirm gearbeitet und ist nur der Kopf müde, wird man mitunter auch durch Herumliegen nicht frisch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "専門家", "r": "せんもんか", "g": "Fachleute"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "疲れ", "r": "つかれ", "ruby": [["疲", "つか"], ["れ", ""]], "g": "Müdigkeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "応じて", "r": "おうじて", "ruby": [["応", "おう"], ["じて", ""]], "b": "応ずる", "g": "(に応じて = je nach)", "j": 2, "gr": "g1"},
+        {"t": "休み方", "r": "やすみかた", "ruby": [["休", "やす"], ["み", ""], ["方", "かた"]], "g": "Art auszuruhen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "勧められている", "r": "すすめられている", "ruby": [["勧", "すす"], ["められている", ""]], "b": "勧める", "g": "empfohlen werden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Fachleute empfehlen, die Art der Erholung nach der Art der Müdigkeit zu wählen."
+    },
+    {
+      "tokens": [
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "Gedanke", "j": 4},
+        {"t": "すぎて", "b": "すぎる", "g": "zu sehr tun", "j": 4},
+        {"t": "疲れた", "r": "つかれた", "ruby": [["疲", "つか"], ["れた", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "軽い", "r": "かるい", "ruby": [["軽", "かる"], ["い", ""]], "g": "leicht", "j": 5},
+        {"t": "ジョギング", "g": "Joggen"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "手足", "r": "てあし", "g": "Hände und Füße"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "回復", "r": "かいふく", "g": "Erholung", "j": 3},
+        {"t": "しやすい", "g": "tun, machen"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wer vom vielen Denken erschöpft ist, erhole sich eher durch Tätigkeiten mit Händen und Füßen wie leichtes Joggen oder Kochen."
+    },
+    {
+      "tokens": [
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つかう", "g": "benutzen", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "j": 5},
+        {"t": "過ごす", "r": "すごす", "ruby": [["過", "す"], ["ごす", ""]], "g": "verbringen", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なるだろう", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer dagegen beruflich ständig auf andere Rücksicht nehmen muss, braucht wohl stille Zeit allein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "何", "r": "なに", "g": "(何も = nichts)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "疲れている", "r": "つかれている", "ruby": [["疲", "つか"], ["れている", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wichtig ist zu wissen, wovon man müde ist."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめない", "r": "たしかめない", "ruby": [["確", "たし"], ["かめない", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "、"},
+        {"t": "なん", "g": "(なんとなく = irgendwie)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "半日", "r": "はんにち", "g": "halber Tag"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ごせば", "r": "すごせば", "ruby": [["過", "す"], ["ごせば", ""]], "b": "過ごす", "g": "verbringen", "j": 3},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "休まる", "r": "やすまる", "ruby": [["休", "やす"], ["まる", ""]], "g": "zur Ruhe kommen", "gr": "g2"},
+        {"t": "どころ", "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Prüft man das nicht und verbringt den halben Tag beiläufig am Smartphone, kommen weder Augen noch Kopf zur Ruhe."
+    },
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "、"},
+        {"t": "単に", "r": "たんに", "ruby": [["単", "たん"], ["に", ""]], "g": "bloß", "j": 3},
+        {"t": "働かない", "r": "はたらかない", "ruby": [["働", "はたら"], ["かない", ""]], "b": "働く", "g": "arbeiten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "指す", "r": "さす", "ruby": [["指", "さ"], ["す", ""]], "g": "bezeichnen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Erholung bezeichnet nicht bloß die Zeit ohne Arbeit."
+    },
+    {
+      "tokens": [
+        {"t": "失った", "r": "うしなった", "ruby": [["失", "うしな"], ["った", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り戻す", "r": "とりもどす", "ruby": [["取", "と"], ["り", ""], ["戻", "もど"], ["す", ""]], "g": "zurückgewinnen", "j": 1},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "行動", "r": "こうどう", "g": "Handeln", "j": 3},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "休日", "r": "きゅうじつ", "g": "freier Tag, Feiertag"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "過ごし方", "r": "すごしかた", "ruby": [["過", "す"], ["ごし", ""], ["方", "かた"]], "g": "wie man die Zeit verbringt"},
+        {"t": "も", "g": "auch"},
+        {"t": "おのずと", "g": "von selbst", "gr": "g3"},
+        {"t": "変わって", "r": "かわって", "ruby": [["変", "か"], ["わって", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Versteht man sie als Handeln, um verlorene Kraft zurückzugewinnen, ändert sich auch der freie Tag von selbst."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に応じて",
+      "j": 2,
+      "de": "„je nach, entsprechend“.",
+      "ex": "{年齢|ねんれい}に{応|おう}じて、{料金|りょうきん}が{変|か}わる。",
+      "exDe": "Der Preis richtet sich nach dem Alter."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜どころではない",
+      "j": 2,
+      "de": "„von … kann keine Rede sein“.",
+      "ex": "{忙|いそが}しくて、{旅行|りょこう}どころではない。",
+      "exDe": "Ich bin so beschäftigt, an Reisen ist nicht zu denken."
+    },
+    {
+      "id": "g3",
+      "pattern": "おのずと",
+      "j": 1,
+      "de": "„von selbst, ganz natürlich“.",
+      "ex": "{続|つづ}けていれば、{結果|けっか}はおのずと{出|で}る。",
+      "exDe": "Wer dranbleibt, bei dem stellt sich das Ergebnis von selbst ein."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "じっと寝ていても{気分|きぶん}がすっきりしないことがある、とあるが、どのような場合か。",
+      "qDe": "Wann hilft bloßes Liegen nicht?",
+      "options": ["重い物を運ぶ仕事を、朝から晩まで続けた場合。", "休日に、長い時間をかけて運動をした場合。", "神経を使う作業が中心で、体はあまり動かしていない場合。", "仕事が忙しくて、夜の{睡眠|すいみん}が足りなかった場合。"],
+      "answer": 2,
+      "explain": "Satz 3: wenn nur der Kopf erschöpft ist.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Nach körperlicher Arbeit ist Liegen laut Satz 2 sinnvoll.",
+          "ja": "体の疲れには寝るのがよいです。",
+          "stellen": [[1, "理にかなっている"]]
+        },
+        {
+          "de": "Diese Lage wird nicht beschrieben.",
+          "ja": "休日の運動の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt lange Bildschirmarbeit mit müdem Kopf.",
+          "ja": "頭だけが疲れているときです。",
+          "stellen": [[2, "頭ばかりが疲れている"]]
+        },
+        {
+          "de": "Schlafmangel wird nicht genannt.",
+          "ja": "{睡眠不足|すいみんふそく}の話は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "考えすぎて疲れた人に{勧|すす}められている休み方はどれか。",
+      "qDe": "Was wird bei geistiger Erschöpfung empfohlen?",
+      "options": ["一日中、部屋で横になったまま過ごす。", "{無理|むり}のない{範囲|はんい}で、体を使うことをする。", "難しい本を読んで、頭を使い続ける。", "大勢で集まって、長い時間話し合う。"],
+      "answer": 1,
+      "explain": "Satz 5: leichtes Joggen oder Kochen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das hilft gerade nicht.",
+          "ja": "寝るだけではすっきりしません。",
+          "stellen": [[2, "すっきりしない"]]
+        },
+        {
+          "de": "Leichtes Joggen und Kochen sind maßvolle körperliche Tätigkeiten.",
+          "ja": "軽く手足を動かす活動です。",
+          "stellen": [[4, "手足を使う活動"]]
+        },
+        {
+          "de": "Der Kopf soll sich erholen.",
+          "ja": "頭を使う活動は{勧|すす}められていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht empfohlen.",
+          "ja": "集まりの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "目も頭も休まるどころではないとあるが、何をした場合か。",
+      "qDe": "Wann ruhen weder Augen noch Kopf?",
+      "options": ["{自分|じぶん}の疲れに合う運動を選んで、軽く汗をかいた場合。", "仕事の後で、一人で静かに考える時間を持った場合。", "料理をして、手を動かすことに集中した場合。", "疲れの原因を考えず、ぼんやりと{携帯|けいたい}の画面を見続けた場合。"],
+      "answer": 3,
+      "explain": "Satz 8: ohne Nachdenken stundenlang aufs Handy schauen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das wäre die empfohlene Erholung.",
+          "ja": "それはよい休み方です。",
+          "stellen": [[4, "軽いジョギング"]]
+        },
+        {
+          "de": "Stille Zeit wird als hilfreich genannt.",
+          "ja": "静かな時間は必要だと書いてあります。",
+          "stellen": [[5, "静かに過ごす時間"]]
+        },
+        {
+          "de": "Kochen wird empfohlen.",
+          "ja": "料理は回復によい活動です。",
+          "stellen": [[4, "料理のように"]]
+        },
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "理由を確かめないで画面を見た場合です。",
+          "stellen": [[7, "なんとなくスマートフォンを見て"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["疲れの{中身|なかみ}を{見分|みわ}けて、回復につながる時間の使い方を選ぶべきだ。", "休みの日は、とにかく体を動かすのが一番よい。", "疲れたときは、何もしない時間を長くとるべきだ。", "仕事の量を減らさなければ、疲れは決して取れない。"],
+      "answer": 0,
+      "explain": "Sätze 7 und 10: die Art der Müdigkeit erkennen und passend erholen.",
+      "evidence": [6, 8, 9],
+      "why": [
+        {
+          "de": "Das verbindet Satz 7 und 10.",
+          "ja": "何の疲れかを知って、合う休み方をします。",
+          "stellen": [[6, "何に疲れているのかを知る"], [9, "取り戻すための行動"]]
+        },
+        {
+          "de": "Welche Erholung passt, hängt von der Müdigkeit ab.",
+          "ja": "疲れの種類によって違います。",
+          "stellen": [[3, "疲れの種類に応じて"]]
+        },
+        {
+          "de": "Satz 9: Erholung ist mehr als Nichtarbeiten.",
+          "ja": "休みはただ働かない時間ではありません。",
+          "stellen": [[8, "単に働かない時間を指すのではない"]]
+        },
+        {
+          "de": "Von weniger Arbeit ist nicht die Rede.",
+          "ja": "仕事を減らす話ではありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

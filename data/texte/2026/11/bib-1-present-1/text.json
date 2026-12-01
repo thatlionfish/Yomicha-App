@@ -1,0 +1,261 @@
+{
+  "id": "bib-1-present-1",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mutters Geburtstag",
+  "title": [
+    {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "たんじょう", "g": "Geburt; たんじょうび = Geburtstag", "j": 3},
+    {"t": "び", "g": "Tag", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "たんじょう", "g": "Geburt; たんじょうび = Geburtstag", "j": 3},
+        {"t": "び", "g": "Tag", "j": 1},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Nächste Woche hat meine Mutter Geburtstag."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あげたら", "b": "あげる", "g": "schenken", "j": 5, "gr": "g1"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "、"},
+        {"t": "あまり", "g": "nicht recht", "j": 5},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "いもうと", "g": "kleine Schwester", "j": 5},
+        {"t": "と", "g": "wenn"},
+        {"t": "デパート", "g": "Kaufhaus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb bin ich mit meiner kleinen Schwester ins Kaufhaus gegangen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "はな", "g": "Blume", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すき", "g": "mögen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "から", "g": "von, aus, ab; weil", "gr": "g2"},
+        {"t": "、"},
+        {"t": "あかい", "g": "rot", "j": 5},
+        {"t": "はな", "g": "Blume", "j": 5},
+        {"t": "と", "g": "wenn"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Darum habe ich rote Blumen und eine kleine Karte gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よろこんで", "b": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "くれる", "g": "(mir zuliebe) tun", "j": 4},
+        {"t": "と", "g": "wenn"},
+        {"t": "、"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "」"},
+        {"t": "と", "g": "wenn"},
+        {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たらいい",
+      "j": 4,
+      "de": "Frage + たらいいか: was man … soll.",
+      "ex": "どこへ{行|い}ったらいいですか。",
+      "exDe": "Wohin soll ich gehen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "ですから",
+      "j": 5,
+      "de": "ですから: deshalb (höflich).",
+      "ex": "{雨|あめ}です。ですから、{行|い}きません。",
+      "exDe": "Es regnet. Deshalb gehe ich nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "らいしゅうは何がありますか。",
+      "qDe": "Was ist nächste Woche?",
+      "options": ["いもうとのたんじょうび", "お母さんのたんじょうび", "学校のテスト", "りょこう"],
+      "answer": 1,
+      "explain": "Satz 1: Mutters Geburtstag.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Die Schwester kommt nur mit.",
+          "ja": "いもうとはいっしょに行きます。",
+          "stellen": [[2, "いもうとと"]]
+        },
+        {
+          "de": "Satz 1.",
+          "ja": "母のたんじょうびです。",
+          "stellen": [[0, "母のたんじょうびです"]]
+        },
+        {
+          "de": "Ein Test kommt nicht vor.",
+          "ja": "テストはありません。",
+          "stellen": [[0, "らいしゅうは"]]
+        },
+        {
+          "de": "Eine Reise kommt nicht vor.",
+          "ja": "りょこうではありません。",
+          "stellen": [[0, "らいしゅうは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "だれとデパートに行きましたか。",
+      "qDe": "Mit wem ging „ich“ ins Kaufhaus?",
+      "options": ["母", "友だち", "一人で", "いもうと"],
+      "answer": 3,
+      "explain": "Satz 3: mit der Schwester.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Mutter bekommt das Geschenk.",
+          "ja": "母はもらう人です。",
+          "stellen": [[0, "母のたんじょうび"]]
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちはでてきません。",
+          "stellen": [[2, "いもうとと"]]
+        },
+        {
+          "de": "Zu zweit.",
+          "ja": "一人ではありません。",
+          "stellen": [[2, "いもうとと"]]
+        },
+        {
+          "de": "Satz 3.",
+          "ja": "いもうとと行きました。",
+          "stellen": [[2, "いもうととデパートに行きました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は何をかいましたか。",
+      "qDe": "Was wurde gekauft?",
+      "options": ["はなとカード", "はなとケーキ", "大きいバッグ", "あかいようふく"],
+      "answer": 0,
+      "explain": "Satz 5: rote Blumen und eine Karte.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Satz 5.",
+          "ja": "はなとカードをかいました。",
+          "stellen": [[4, "あかいはなと小さいカード"]]
+        },
+        {
+          "de": "Kuchen kommt nicht vor.",
+          "ja": "ケーキはかっていません。",
+          "stellen": [[4, "はな"]]
+        },
+        {
+          "de": "Eine Tasche kommt nicht vor.",
+          "ja": "バッグはでてきません。",
+          "stellen": [[4, "カード"]]
+        },
+        {
+          "de": "Rot sind die Blumen.",
+          "ja": "あかいのははなです。",
+          "stellen": [[4, "あかいはな"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ですから」と{同|おな}じ{意味|いみ}はどれですか。",
+      "qDe": "Was heißt „ですから“?",
+      "options": ["しかし", "たとえば", "そのため", "まだ"],
+      "answer": 2,
+      "explain": "ですから = deshalb.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "しかし heißt aber.",
+          "ja": "はんたいをつなぐことばです。",
+          "stellen": [[4, "ですから"]]
+        },
+        {
+          "de": "たとえば heißt zum Beispiel.",
+          "ja": "れいを出すことばです。",
+          "stellen": [[4, "ですから"]]
+        },
+        {
+          "de": "Beides heißt deshalb.",
+          "ja": "りゆうを表すことばです。",
+          "stellen": [[4, "ですから"]]
+        },
+        {
+          "de": "まだ heißt noch.",
+          "ja": "時間のことばです。",
+          "stellen": [[4, "ですから"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

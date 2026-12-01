@@ -1,0 +1,150 @@
+{
+  "id": "bib-0-eki-0",
+  "date": "2026-11-24",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Am Bahnhof",
+  "title": [{"t": "えき", "g": "Bahnhof", "j": 5}, {"t": "で", "b": "だ"}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "は"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Hier ist der Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "ひと", "g": "Mensch, Leute", "j": 5},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "きっぷ", "g": "Fahrkarte", "j": 5},
+        {"t": "を"},
+        {"t": "かいます", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich kaufe eine Fahrkarte."
+    },
+    {
+      "tokens": [
+        {"t": "きっぷ", "g": "Fahrkarte", "j": 5},
+        {"t": "は"},
+        {"t": "やすい", "g": "billig", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ホーム", "g": "Bahnsteig", "j": 3},
+        {"t": "に"},
+        {"t": "いきます", "b": "いく", "g": "gehen, fahren", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich gehe zum Bahnsteig."
+    },
+    {
+      "tokens": [
+        {"t": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "が"},
+        {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "に"},
+        {"t": "のります", "b": "のる", "g": "einsteigen, fahren mit", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich steige in den Zug ein."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "わたしはなにをかいますか。",
+      "qDe": "Was kaufe ich?",
+      "options": ["きっぷ", "でんしゃ", "ホーム", "えき"],
+      "answer": 0,
+      "explain": "Satz 3: わたしはきっぷをかいます – ich kaufe eine Fahrkarte.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Genau das steht im Text: きっぷをかいます – ich kaufe eine Fahrkarte.",
+          "ja": "ほんぶんに「きっぷをかいます」とあります。",
+          "stellen": [[2, "きっぷをかいます"]]
+        },
+        {
+          "de": "Den Zug kauft niemand – man steigt ein (でんしゃにのります).",
+          "ja": "でんしゃはかいません。でんしゃにのります。",
+          "stellen": [[6, "でんしゃにのります"]]
+        },
+        {
+          "de": "Zum Bahnsteig (ホーム) geht man, man kauft ihn nicht.",
+          "ja": "ホームはいくところです。かうものではありません。",
+          "stellen": [[4, "ホームにいきます"]]
+        },
+        {
+          "de": "Der Bahnhof ist der Ort, an dem alles passiert, nicht das, was gekauft wird.",
+          "ja": "えきはいまいるところです。かうものではありません。",
+          "stellen": [[0, "ここはえきです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "わたしはなににのりますか。",
+      "qDe": "Womit fahre ich?",
+      "options": ["バス", "タクシー", "でんしゃ", "ふね"],
+      "answer": 2,
+      "explain": "Satz 7: でんしゃにのります – ich steige in den Zug.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Ein Bus kommt im Text nicht vor.",
+          "ja": "バスはでてきません。でんしゃです。",
+          "stellen": [[6, "でんしゃにのります"]]
+        },
+        {
+          "de": "Von einem Taxi steht nichts da – alles spielt am Bahnhof.",
+          "ja": "タクシーはでてきません。ここはえきです。",
+          "stellen": [[6, "でんしゃにのります"]]
+        },
+        {
+          "de": "Der Zug kommt, und dann steige ich ein: でんしゃにのります.",
+          "ja": "でんしゃがきて、わたしはのります。",
+          "stellen": [[6, "でんしゃにのります"]]
+        },
+        {
+          "de": "Ein Schiff (ふね) kommt am Bahnhof nicht vor.",
+          "ja": "ふねはでてきません。のるのはでんしゃです。",
+          "stellen": [[6, "でんしゃにのります"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

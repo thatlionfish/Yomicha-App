@@ -1,0 +1,129 @@
+{
+ "titel": "My cooking class",
+ "woerter": {
+  "Gericht, Kochen": "dish, cooking",
+  "Kurs, Klassenraum": "class, classroom",
+  "regelmäßig hingehen": "to attend regularly",
+  "letzter Monat": "last month",
+  "seit": "since",
+  "Monat": "month",
+  "zweimal": "twice",
+  "Lehrerin, Lehrer": "teacher",
+  "in der Nähe": "nearby",
+  "klein": "small",
+  "Restaurant": "restaurant",
+  "machen; (ein Lokal) führen": "to do; to run (a business)",
+  "Frau": "woman",
+  "Person": "person",
+  "letzte Woche": "last week",
+  "Fisch": "fish",
+  "verwenden": "to use",
+  "Italien": "Italy",
+  "lernen (bei jemandem)": "to learn (from someone)",
+  "ich": "I",
+  "schneiden": "to cut",
+  "ungeschickt": "clumsy, bad at",
+  "weil, da": "because, since",
+  "Anfang; はじめは = anfangs": "beginning; はじめは = at first",
+  "sehr": "very",
+  "Zeit": "time",
+  "(Zeit) brauchen": "to take (time)",
+  "das": "that",
+  "sehen": "to see",
+  "Hand": "hand",
+  "Art, etwas zu benutzen": "way of using something",
+  "noch": "still, more",
+  "einmal": "once",
+  "sorgfältig": "carefully",
+  "zeigen, beibringen": "to show, to teach",
+  "(für mich) tun": "to do (for me)",
+  "dieser": "this, that",
+  "so wie": "just as",
+  "vorher": "before",
+  "als; mehr als": "than; more than",
+  "geschickt": "skilful",
+  "schneiden können": "to be able to cut",
+  "werden": "to become",
+  "fertig werden": "to be ready",
+  "alle": "everyone",
+  "essen": "to eat",
+  "selbst": "oneself",
+  "machen, kochen": "to make, to cook",
+  "sonst, immer": "usually, always",
+  "lecker": "tasty",
+  "nächstes Mal": "next time",
+  "Haus, Zuhause": "house, home",
+  "auch (zu Hause)": "also (at home)",
+  "(meine) Mutter": "(my) mother",
+  "bekommen; 〜てもらう = jemanden etwas tun lassen": "to receive; 〜てもらう = to have someone do something",
+  "Absicht": "intention"
+ },
+ "fragen": [
+  {
+   "frage": "How often do “I” go to the cooking class?",
+   "erklaerung": "Sentence 1: 月に二回 – twice a month.",
+   "gruende": [
+    "Not per week: 月に means “per month”.",
+    "ひと月に二度 says the same as 月に二回: twice a month.",
+    "Numbers swapped: twice in one month, not once in two.",
+    "“I” do not go every day."
+   ]
+  },
+  {
+   "frage": "Why did it take so long at first?",
+   "erklaerung": "Sentence 4: 魚を切るのが下手なので – because “I” was bad at cutting fish.",
+   "gruende": [
+    "Nothing in the text is about not understanding.",
+    "Nothing says a knife was missing – the teacher explains how to use the hands.",
+    "うまく切れない says in other words what 下手 means.",
+    "The number of people in the class is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which statement matches the text?",
+   "erklaerung": "Sentences 5 and 6: after the teacher’s explanation “I” cut better than before.",
+   "gruende": [
+    "The teacher is a woman with a small restaurant.",
+    "Cooking it at home is still only a plan.",
+    "It was “I” who was clumsy, not the teacher.",
+    "The teacher shows how to use the hands, then it goes better – that is exactly what this answer says."
+   ]
+  },
+  {
+   "frage": "How do you read 下手?",
+   "erklaerung": "下手 meaning “clumsy” is read へた.",
+   "gruende": [
+    "へた is the special reading for “bad at”.",
+    "したて has a different meaning and does not fit here.",
+    "げて does not fit here.",
+    "しもて is a theatre word (side of the stage)."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb stem + 方（かた）: “the way of doing …”.",
+   "beispiel": "Please tell me how to read this kanji."
+  },
+  "g2": {
+   "bedeutung": "Potential form + ようになる: to become able to do something.",
+   "beispiel": "I have become able to speak a little Japanese."
+  },
+  "g3": {
+   "bedeutung": "て-form + もらう: someone does something and I benefit.",
+   "beispiel": "I had my brother take a photo."
+  },
+  "g4": {
+   "bedeutung": "Dictionary form + つもり: “I intend to …”.",
+   "beispiel": "I intend to go to Japan next year."
+  }
+ },
+ "saetze": {
+  "0": "Since last month I've been going to a cooking class twice a month.",
+  "1": "The teacher is a woman who runs a small restaurant nearby.",
+  "3": "I'm bad at cutting fish, so at first it took me a very long time.",
+  "4": "Seeing that, the teacher carefully showed me once more how to use my hands.",
+  "5": "When I did as shown, I could cut better than before.",
+  "8": "I plan to make it at home soon and have my mother try it."
+ }
+}

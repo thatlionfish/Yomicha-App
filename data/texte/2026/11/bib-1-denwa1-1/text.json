@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-denwa1-1",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "brief",
+  "stufe": 1,
+  "titleDe": "Eine Nachricht auf dem Anrufbeantworter",
+  "title": [
+    {"t": "るすばん", "g": "(るすばん電話 = Anrufbeantworter)", "j": 2},
+    {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "もしもし", "g": "hallo (am Telefon)", "j": 5},
+        {"t": "、"},
+        {"t": "田中", "r": "たなか", "g": "Tanaka (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Hallo, hier ist Tanaka."
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パーティー", "g": "Party, Feier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "から", "g": "aus"},
+        {"t": "七時", "r": "ななじ", "g": "sieben Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かわりました", "b": "かわる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Zeit wurde von sechs auf sieben Uhr verschoben."
+    },
+    {
+      "tokens": [
+        {"t": "ばしょ", "g": "Platz, Ort", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おなじ", "g": "gleich", "j": 5},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "飲みもの", "r": "のみもの", "ruby": [["飲", "の"], ["みもの", ""]], "g": "Getränk", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "かいます", "b": "かう", "g": "kaufen", "j": 5, "gr": "g1"},
+        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "、"},
+        {"t": "いりません", "b": "いる", "g": "nötig sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Getränke kaufen wir selbst, deshalb sind keine nötig."
+    },
+    {
+      "tokens": [
+        {"t": "あと", "g": "später", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "も", "g": "auch"},
+        {"t": "おくります", "b": "おくる", "g": "schicken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "あいましょう", "b": "あう", "g": "treffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来られない", "r": "こられない", "ruby": [["来", "こ"], ["られない", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おしえて", "b": "おしえる", "g": "erklären", "j": 5, "gr": "g2"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜から（理由）",
+      "j": 5,
+      "de": "Satz + から: weil.",
+      "ex": "{時間|じかん}がありませんから、{急|いそ}ぎます。",
+      "exDe": "Weil ich keine Zeit habe, beeile ich mich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てください",
+      "j": 5,
+      "de": "Verb (て-Form) + ください: bitte tu …",
+      "ex": "ここに{名前|なまえ}を{書|か}いてください。",
+      "exDe": "Bitte schreiben Sie hier Ihren Namen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "何がかわりましたか。",
+      "qDe": "Was hat sich geändert?",
+      "options": ["ばしょ", "日", "りょうり", "{始|はじ}まる時間"],
+      "answer": 3,
+      "explain": "Satz 3: die Uhrzeit.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Der Ort bleibt gleich.",
+          "ja": "ばしょはおなじです。",
+          "stellen": []
+        },
+        {
+          "de": "Es bleibt morgen.",
+          "ja": "日はあしたです。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Essen ist keine Rede.",
+          "ja": "りょうりの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: die Uhrzeit.",
+          "ja": "時間がかわりました。",
+          "stellen": [[2, "時間が六時から七時に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "パーティーは何時からですか。",
+      "qDe": "Ab wann ist die Feier?",
+      "options": ["七時", "六時", "五時", "八時"],
+      "answer": 0,
+      "explain": "Satz 3: jetzt ab sieben.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: jetzt ab sieben.",
+          "ja": "七時からです。",
+          "stellen": [[2, "七時にかわりました"]]
+        },
+        {
+          "de": "Sechs war die alte Zeit.",
+          "ja": "六時は前の時間です。",
+          "stellen": []
+        },
+        {
+          "de": "Fünf steht nicht da.",
+          "ja": "五時ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Acht steht nicht da.",
+          "ja": "八時ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{飲|の}みものはどうしますか。",
+      "qDe": "Was ist mit den Getränken?",
+      "options": ["一本{持|も}って行きます。", "{持|も}って行かなくてもいいです。", "レストランに電話します。", "{飲|の}みものはありません。"],
+      "answer": 1,
+      "explain": "Satz 5: Man muss nichts mitbringen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Nichts soll mitgebracht werden.",
+          "ja": "{持|も}って行きません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Man muss nichts mitbringen.",
+          "ja": "いりません。",
+          "stellen": [[4, "いりません"]]
+        },
+        {
+          "de": "Das wird nicht verlangt.",
+          "ja": "電話は書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Getränke werden besorgt.",
+          "ja": "こちらでかいます。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{田中|たなか}」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 田中?",
+      "options": ["やまなか", "なかた", "たなか", "たうえ"],
+      "answer": 2,
+      "explain": "田中 liest man たなか.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "やまなか schreibt man 山中.",
+          "ja": "やまなかは山中です。",
+          "stellen": []
+        },
+        {
+          "de": "なかた schreibt man 中田.",
+          "ja": "なかたは中田です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 田中 liest man たなか.",
+          "ja": "田中（たなか）です。",
+          "stellen": [[0, "田中"]]
+        },
+        {
+          "de": "たうえ schreibt man 田上.",
+          "ja": "たうえは田上です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

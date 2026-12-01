@@ -1,0 +1,102 @@
+{
+ "titel": "Pengumuman: pekerjaan di stasiun",
+ "woerter": {
+  "Bahnhof": "stasiun",
+  "(Zugehörigkeit)": "(dari)",
+  "Bauarbeiten": "pekerjaan",
+  "Mitteilung": "pemberitahuan",
+  "werte Fahrgäste": "penumpang yang terhormat",
+  "an": "untuk",
+  "Dezember": "Desember",
+  "der Erste": "tanggal satu",
+  "der Zehnte": "tanggal sepuluh",
+  "bis": "sampai",
+  "(Subjekt)": "(subjek)",
+  "da sein, haben": "ada",
+  "diese, jene": "itu, tersebut",
+  "Norden": "utara",
+  "Ausgang": "pintu keluar",
+  "(Thema)": "(topik)",
+  "benutzbar sein": "bisa dipakai",
+  "Süden": "selatan",
+  "(Objekt)": "(objek)",
+  "benutzen": "memakai",
+  "bitte": "tolong",
+  "Aufzug": "lift",
+  "immer": "selalu",
+  "gleich": "sama",
+  "wie": "seperti",
+  "Zeit": "waktu",
+  "Morgen": "pagi",
+  "neun Uhr": "jam sembilan",
+  "Nachmittag": "sore",
+  "fünf Uhr": "jam lima",
+  "ist": "adalah",
+  "Unannehmlichkeit": "ketidaknyamanan",
+  "bereiten (höflich)": "menimbulkan",
+  "machen": "membuat",
+  "(Grußformel)": "(salam permohonan)",
+  "Bitte": "permohonan",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "Zeitraum; その間 = währenddessen": "jangka waktu; その間 = selama itu",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)"
+ },
+ "fragen": [
+  {
+   "frage": "Sampai kapan pekerjaannya?",
+   "erklaerung": "Kalimat 2: sampai 10 Desember.",
+   "gruende": [
+    "“十二月一日” tidak ada di teks.",
+    "“十一月十日” tidak ada di teks.",
+    "Kalimat 2: sampai tanggal 10.",
+    "“一月十日” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Pintu keluar mana yang dipakai?",
+   "erklaerung": "Kalimat 3 dan 4: pintu selatan.",
+   "gruende": [
+    "Kalimat 4: pintu selatan.",
+    "Pintu utara ditutup.",
+    "Pintu timur tidak disebut.",
+    "Pintu selatan bisa."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan lift?",
+   "erklaerung": "Kalimat 5: bisa dipakai seperti biasa.",
+   "gruende": [
+    "Masih bisa dipakai.",
+    "Seperti biasa.",
+    "Tidak dibatasi.",
+    "Biaya tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa arti 使えません?",
+   "erklaerung": "Bentuk potensial negatif.",
+   "gruende": [
+    "Itu berarti tidak mau.",
+    "Itu berarti boleh.",
+    "Itu berarti sedang memakai.",
+    "Tidak bisa dipakai."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A から B まで: dari A sampai B.",
+   "beispiel": "Saya bekerja dari jam 9 sampai 5."
+  },
+  "g2": {
+   "bedeutung": "おなじように: sama seperti.",
+   "beispiel": "Saya tidur seperti kemarin."
+  }
+ },
+ "saetze": {
+  "1": "Dari tanggal 1 sampai 10 Desember ada pekerjaan konstruksi di stasiun.",
+  "2": "Selama itu, pintu keluar utara tidak dapat digunakan.",
+  "3": "Silakan gunakan pintu keluar selatan.",
+  "4": "Lift dapat digunakan seperti biasa."
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "titel": "Shoes bought online",
+ "woerter": {
+  "Netz": "net",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "kaufen": "to buy",
+  "Schuhe": "shoes",
+  "letzte Woche": "last week",
+  "Internet": "internet",
+  "weiß": "white",
+  "Turnschuhe": "sneakers",
+  "(Objekt)": "(object)",
+  "Laden": "shop",
+  "als (Vergleich)": "than",
+  "dreitausend Yen": "3,000 yen",
+  "auch": "also",
+  "günstig": "cheap",
+  "aus": "from",
+  "ist": "is",
+  "(ところが = jedoch)": "(ところが = however)",
+  "(Subjekt)": "(subject)",
+  "ankommen": "to arrive",
+  "(Thema)": "(topic)",
+  "ich": "I",
+  "(Zugehörigkeit)": "(of)",
+  "Fuß": "foot",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "klein": "small",
+  "zu sehr sein": "to be too much",
+  "gleich": "same",
+  "Größe": "size",
+  "auch, selbst": "even",
+  "Firma": "company",
+  "(によって = je nach)": "(によって = depending on)",
+  "anders sein": "to be different",
+  "wie man hört": "they say",
+  "Website": "website",
+  "eine Woche": "one week",
+  "bis": "until",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "Umtausch": "exchange",
+  "können": "can, to be able",
+  "und": "and",
+  "schreiben": "to write",
+  "(〜てある = stand da)": "(〜てある = was written)",
+  "sofort, gleich": "right away",
+  "E-Mail": "email",
+  "tun, machen": "to do",
+  "ein": "one",
+  "groß": "big",
+  "bestellen": "to order",
+  "als Nächstes": "next",
+  "vor; vorher": "before; in front",
+  "andere": "other",
+  "Mensch, Person": "person",
+  "Meinung": "opinion",
+  "lesen": "to read",
+  "denken": "to think"
+ },
+ "fragen": [
+  {
+   "frage": "Why buy online?",
+   "erklaerung": "Sentence 2: it was 3,000 yen cheaper.",
+   "gruende": [
+    "Closure is not mentioned.",
+    "Correct: it was 3,000 yen cheaper.",
+    "Availability is not the issue.",
+    "Distance is not mentioned."
+   ]
+  },
+  {
+   "frage": "What was wrong with the shoes?",
+   "erklaerung": "Sentence 3: they were too small.",
+   "gruende": [
+    "The colour was fine.",
+    "Delivery time is not mentioned.",
+    "No dirt is mentioned.",
+    "Correct: they were too small."
+   ]
+  },
+  {
+   "frage": "What did the writer do next?",
+   "erklaerung": "Sentence 6: asked for a bigger size.",
+   "gruende": [
+    "Correct: asked for a bigger size.",
+    "They chose an exchange.",
+    "It was done by email.",
+    "Nothing was given away."
+   ]
+  },
+  {
+   "frage": "How is 意見 read?",
+   "erklaerung": "意見 is read いけん.",
+   "gruende": [
+    "いみ is written 意味.",
+    "けんがく is written 見学.",
+    "Correct: 意見 is read いけん.",
+    "いか is written 以下."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A より: than A",
+   "beispiel": "The train is faster than the bus."
+  },
+  "g2": {
+   "bedeutung": "Plain form + そうだ: I hear that …",
+   "beispiel": "I hear it will snow tomorrow."
+  },
+  "g3": {
+   "bedeutung": "Verb (て-form) + ある: resulting state",
+   "beispiel": "A name is written on the door."
+  }
+ },
+ "saetze": {
+  "1": "That was because they were 3,000 yen cheaper than in a store.",
+  "2": "However, the shoes that arrived were too small for my feet.",
+  "5": "I emailed right away and asked for one size up.",
+  "6": "From now on, I'll read other people's reviews before buying."
+ }
+}

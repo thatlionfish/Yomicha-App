@@ -1,0 +1,379 @@
+{
+  "id": "bib-4-wataridori-4",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die lange Reise der Zugvögel",
+  "title": [
+    {"t": "わたり鳥", "r": "わたりどり", "ruby": [["わたり", ""], ["鳥", "どり"]], "g": "Zugvogel", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+    {"t": "旅", "r": "たび", "g": "Reise", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "深まる", "r": "ふかまる", "ruby": [["深", "ふか"], ["まる", ""]], "g": "tiefer werden", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "シベリア", "g": "Sibirien"},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "北", "r": "きた", "g": "Norden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "やって", "b": "やる", "g": "(やってくる = kommen)", "j": 5},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きびしい", "g": "streng, hart", "j": 4},
+        {"t": "寒さ", "r": "さむさ", "ruby": [["寒", "さむ"], ["さ", ""]], "g": "Kälte"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "さけて", "b": "さける", "g": "meiden", "j": 3},
+        {"t": "、"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ごす", "r": "すごす", "ruby": [["過", "す"], ["ごす", ""]], "g": "verbringen", "j": 3},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Sie weichen der strengen Kälte aus und verbringen den Winter dort, wo es Futter gibt."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "道のり", "r": "みちのり", "ruby": [["道", "みち"], ["のり", ""]], "g": "Wegstrecke"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飛んで", "r": "とんで", "ruby": [["飛", "と"], ["んで", ""]], "b": "飛ぶ", "g": "fliegen", "j": 5},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "進む", "r": "すすむ", "ruby": [["進", "すす"], ["む", ""]], "g": "vorangehen", "j": 4},
+        {"t": "方向", "r": "ほうこう", "g": "Richtung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "よる", "g": "(によると = laut)", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "、"},
+        {"t": "太陽", "r": "たいよう", "g": "Sonne", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "星", "r": "ほし", "g": "Stern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "位置", "r": "いち", "g": "Position", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "目印", "r": "めじるし", "g": "Erkennungszeichen", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考えられている", "r": "かんがえられている", "ruby": [["考", "かんが"], ["えられている", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Forschung zufolge dienen ihnen wohl die Positionen von Sonne und Sternen als Orientierung."
+    },
+    {
+      "tokens": [
+        {"t": "さらに", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "地球", "r": "ちきゅう", "g": "Erde", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "、"},
+        {"t": "じしゃく", "g": "Magnet", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "いるらしい", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Außerdem gibt es offenbar Vögel, die die magnetartige Kraft der Erde spüren."
+    },
+    {
+      "tokens": [
+        {"t": "カーナビ", "g": "Navigationsgerät"},
+        {"t": "も", "g": "auch"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "のに", "g": "obwohl", "gr": "g2"},
+        {"t": "、"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "ほぼ", "g": "fast", "j": 3},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "戻る", "r": "もどる", "ruby": [["戻", "もど"], ["る", ""]], "g": "zurückkehren", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おどろかされる", "b": "おどろかす", "g": "in Erstaunen versetzen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es ist erstaunlich, dass sie ohne Navigationsgerät jedes Jahr an fast denselben Ort zurückkehren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "途中", "r": "とちゅう", "g": "unterwegs", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "鳥", "r": "とり", "g": "Vogel", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "休んで", "r": "やすんで", "ruby": [["休", "やす"], ["んで", ""]], "b": "休む", "g": "sich ausruhen", "j": 5},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Vögel auf der Reise brauchen unbedingt Orte zum Rasten und Fressen."
+    },
+    {
+      "tokens": [
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "自然", "r": "しぜん", "g": "Natur", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十分で", "r": "じゅうぶんで", "ruby": [["十分", "じゅうぶん"], ["で", ""]], "b": "十分", "g": "genug", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "通り道", "r": "とおりみち", "ruby": [["通", "とお"], ["り", ""], ["道", "みち"]], "g": "Weg, Route"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "合わせる", "r": "あわせる", "ruby": [["合", "あ"], ["わせる", ""]], "g": "einstellen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Es genügt nicht, wenn ein einzelnes Land die Natur schützt; viele Länder entlang der Route müssen zusammenarbeiten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜によると",
+      "j": 3,
+      "de": "„laut …“ – nennt die Quelle.",
+      "ex": "ニュースによると、{明日|あした}は{雪|ゆき}だ。",
+      "exDe": "Laut den Nachrichten schneit es morgen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のに",
+      "j": 4,
+      "de": "„obwohl“ – mit Überraschung oder Bedauern.",
+      "ex": "{春|はる}なのに、まだ{寒|さむ}い。",
+      "exDe": "Obwohl Frühling ist, ist es noch kalt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "秋に鳥が日本にやって来るのは、何のためか。",
+      "qDe": "Wozu kommen die Vögel im Herbst nach Japan?",
+      "options": ["{暖|あたた}かくなる前に、日本の{池|いけ}で子どもを育てるため。", "えさに困らない所で、寒い{季節|きせつ}を乗りこえるため。", "北の国より広い海で、魚を取る{練習|れんしゅう}をするため。", "太陽や{星|ほし}がよく見える場所を、新しく探すため。"],
+      "answer": 1,
+      "explain": "Satz 2: Kälte meiden, an Futterplätzen überwintern.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von Brut steht nichts im Text.",
+          "ja": "子どもを育てる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „der Kälte ausweichen und dort überwintern, wo es Futter gibt“.",
+          "ja": "食べ物のある所で冬を過ごすためです。",
+          "stellen": [[1, "食べ物のある場所で冬を過ごす"]]
+        },
+        {
+          "de": "Fischen üben kommt nicht vor.",
+          "ja": "魚を取る{練習|れんしゅう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sonne und Sterne dienen nur zur Orientierung.",
+          "ja": "太陽や{星|ほし}は{目印|めじるし}です。",
+          "stellen": [[4, "目印"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "鳥が方向を知る手がかりとして、{述|の}べられていないものはどれか。",
+      "qDe": "Welche Orientierungshilfe wird NICHT genannt?",
+      "options": ["昼の空の太陽の場所", "夜の空の{星|ほし}の場所", "地球の{磁石|じしゃく}に似た力", "海の{波|なみ}が立てる音"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6 nennen Sonne, Sterne und eine magnetische Kraft.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Sonne wird ausdrücklich genannt.",
+          "ja": "太陽は{目印|めじるし}です。",
+          "stellen": [[4, "太陽"]]
+        },
+        {
+          "de": "Die Sterne werden ausdrücklich genannt.",
+          "ja": "{星|ほし}の位置も{目印|めじるし}です。",
+          "stellen": [[4, "星の位置"]]
+        },
+        {
+          "de": "Die magnetartige Kraft der Erde wird genannt.",
+          "ja": "じしゃくのような力を感じる鳥もいます。",
+          "stellen": [[5, "じしゃくのような力"]]
+        },
+        {
+          "de": "Meeresrauschen kommt nirgends vor.",
+          "ja": "{波|なみ}の音の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「おどろかされる」のは、なぜか。",
+      "qDe": "Warum erstaunt das?",
+      "options": ["{機械|きかい}の助けがなくても、ほとんど同じ所に帰れるから。", "一つの場所に、数え切れないほどたくさん集まるから。", "毎年ちがう道を通って、新しい{池|いけ}を見つけるから。", "長い{距離|きょり}を飛んだ後、すぐに次の旅に出るから。"],
+      "answer": 0,
+      "explain": "Satz 7: ohne Navi finden sie fast immer denselben Ort.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das umschreibt „ohne Navi jedes Jahr fast an denselben Ort zurück“.",
+          "ja": "カーナビがないのに、同じ場所に戻るからです。",
+          "stellen": [[6, "毎年ほぼ同じ場所に戻る"]]
+        },
+        {
+          "de": "Von der Menge ist hier nicht die Rede.",
+          "ja": "数の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie kehren gerade an denselben Ort zurück.",
+          "ja": "鳥は同じ場所に戻ります。",
+          "stellen": [[6, "同じ場所"]]
+        },
+        {
+          "de": "Unterwegs müssen sie sogar rasten.",
+          "ja": "旅の途中で休む必要があります。",
+          "stellen": [[7, "休んで食事をする"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["この鳥たちの数は、研究が進めば自然に増えていくだろう。", "日本の自然さえ守れば、鳥の問題はすべてなくなる。", "この鳥たちを守るには、国どうしが共に取り組むことが大切だ。", "鳥が方向を知る力は、車の{機械|きかい}にも利用されるべきだ。"],
+      "answer": 2,
+      "explain": "Satz 9: Viele Länder müssen zusammenarbeiten.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Über wachsende Zahlen durch Forschung steht nichts da.",
+          "ja": "数が増えるとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Land allein genügt ausdrücklich nicht.",
+          "ja": "一つの国だけでは足りません。",
+          "stellen": [[8, "一つの国で自然を守るだけでは十分ではなく"]]
+        },
+        {
+          "de": "Das umschreibt die nötige Zusammenarbeit der Länder auf dem Weg.",
+          "ja": "多くの国が力を合わせる必要があると言っています。",
+          "stellen": [[8, "多くの国が力を合わせる"]]
+        },
+        {
+          "de": "Eine Nutzung für Autos wird nicht gefordert.",
+          "ja": "車に使う話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,370 @@
+{
+  "id": "bib-4-tegaki-4",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Notizen von Hand",
+  "title": [
+    {"t": "手", "r": "て", "g": "Hand", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+    {"t": "メモ", "g": "Notiz", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふえている", "b": "ふえる", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "速く", "r": "はやく", "ruby": [["速", "はや"], ["く", ""]], "b": "速い", "g": "schnell", "j": 5},
+        {"t": "打てる", "r": "うてる", "ruby": [["打", "う"], ["てる", ""]], "g": "tippen können", "gr": "g1"},
+        {"t": "し", "gr": "g1"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "verbessern", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "かんたんだ", "b": "かんたん", "g": "einfach", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr"},
+        {"t": "ほど", "g": "etwa"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "全部", "r": "ぜんぶ", "g": "alles", "j": 5},
+        {"t": "打ちこんでいた", "r": "うちこんでいた", "ruby": [["打", "う"], ["ちこんでいた", ""]], "b": "打ちこむ", "g": "eintippen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "テスト", "g": "Test", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "読み返す", "r": "よみかえす", "ruby": [["読", "よ"], ["み", ""], ["返", "かえ"], ["す", ""]], "g": "noch einmal lesen"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残っていなかった", "r": "のこっていなかった", "ruby": [["残", "のこ"], ["っていなかった", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich es vor einem Test nachlas, war jedoch kaum etwas vom Inhalt im Kopf geblieben."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ためし", "g": "Versuch", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "ペン", "g": "Stift", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "もどして", "b": "もどす", "g": "zurückkehren (zu)", "j": 3},
+        {"t": "みた", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Deshalb kehrte ich probeweise zu Heft und Stift zurück."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おそい", "g": "spät", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "写す", "r": "うつす", "ruby": [["写", "うつ"], ["す", ""]], "g": "abschreiben", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mit der Hand zu schreiben ist langsam, man kann nicht alles mitschreiben."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大事", "r": "だいじ", "g": "wichtig", "j": 4},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "直す", "r": "なおす", "ruby": [["直", "なお"], ["す", ""]], "g": "umsetzen", "j": 4, "gr": "g2"},
+        {"t": "しか", "g": "nur (mit Verneinung)", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "だ", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es bleibt nur, zu überlegen, was wichtig ist, und es in eigene Worte zu fassen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5, "gr": "g3"},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3, "gr": "g3"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g3"},
+        {"t": "おかげ", "g": "dank", "j": 4, "gr": "g3"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "授業中", "r": "じゅぎょうちゅう", "g": "während des Unterrichts"},
+        {"t": "から", "g": "aus"},
+        {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dank dieser Mühe habe ich das Gefühl, schon im Unterricht tiefer zu verstehen."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "場面", "r": "ばめん", "g": "Situation", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Natürlich ist der Computer in vielen Situationen praktisch."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "新しさ", "r": "あたらしさ", "ruby": [["新", "あたら"], ["しさ", ""]], "g": "Neuheit"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "Gedanke", "j": 4},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wichtig ist meiner Meinung nach nicht, wie neu das Werkzeug ist, sondern beim Aufzeichnen mitzudenken."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜し",
+      "j": 4,
+      "de": "し: und außerdem.",
+      "ex": "この{町|まち}は{静|しず}かだし、{安全|あんぜん}だ。",
+      "exDe": "Die Stadt ist ruhig und außerdem sicher."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜しかない",
+      "j": 3,
+      "de": "しかない: es bleibt nur …",
+      "ex": "{電車|でんしゃ}がないので、{歩|ある}くしかない。",
+      "exDe": "Es fährt kein Zug, also bleibt nur Laufen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜おかげで",
+      "j": 3,
+      "de": "おかげで: dank.",
+      "ex": "{先生|せんせい}のおかげで{合格|ごうかく}した。",
+      "exDe": "Dank der Lehrkraft habe ich bestanden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がノートとペンを使ってみたのは、なぜか。",
+      "qDe": "Warum griff die Person wieder zum Heft?",
+      "options": ["打った内容を、あまり覚えていないと{分|わ}かったから", "パソコンがこわれて使えなくなったから", "先生にパソコンを{禁|きん}じられたから", "手で書くほうが、ずっと速いから"],
+      "answer": 0,
+      "explain": "Satz 4 und 5: Vom Getippten blieb kaum etwas im Kopf.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Umschreibt 内容がほとんど頭に残っていなかった.",
+          "ja": "内容を覚えていなかったからです。",
+          "stellen": [[3, "内容がほとんど頭に残っていなかった"]]
+        },
+        {
+          "de": "Von einem Defekt ist nicht die Rede.",
+          "ja": "こわれた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Verbot kommt nicht vor.",
+          "ja": "先生に言われたのではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Handschrift ist langsamer.",
+          "ja": "手で書くのはおそいです。",
+          "stellen": [[5, "手で書くのはおそい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その手間とは、何を指しているか。",
+      "qDe": "Was meint „diese Mühe“?",
+      "options": ["先生の話を一つ残らず書き写すこと", "大切な点を選んで、{自分|じぶん}なりに言いかえること", "テストの前にパソコンで読み返すこと", "新しいペンとノートを買いに行くこと"],
+      "answer": 1,
+      "explain": "Satz 7: das Wichtige auswählen und in eigene Worte fassen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das ist per Hand nicht möglich.",
+          "ja": "全部は写せません。",
+          "stellen": [[5, "すべてを写すことはできない"]]
+        },
+        {
+          "de": "Umschreibt 何が大事かを考えて、自分のことばに直す.",
+          "ja": "大事な所を考えて、{自分|じぶん}のことばで書くことです。",
+          "stellen": [[6, "何が大事かを考えて、自分のことばに直す"]]
+        },
+        {
+          "de": "Das gehört zur früheren Methode.",
+          "ja": "前のやり方の話です。",
+          "stellen": [[3, "テストの前に読み返す"]]
+        },
+        {
+          "de": "Ein Einkauf kommt nicht vor.",
+          "ja": "買いに行く話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "手で書くことについて、{筆者|ひっしゃ}はどう感じているか。",
+      "qDe": "Wie empfindet die Person das Schreiben von Hand?",
+      "options": ["時間がかかるだけで、役に立たない", "字がきたないので、読み返せない", "聞いたその場で、内容がよく{分|わ}かるようになった", "書くのがおそいので、すぐにやめたい"],
+      "answer": 2,
+      "explain": "Satz 8: Das Verständnis wirkt tiefer.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Wirkung ist positiv.",
+          "ja": "よい点があります。",
+          "stellen": [[7, "おかげで"]]
+        },
+        {
+          "de": "Von der Schrift ist nicht die Rede.",
+          "ja": "字の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 授業中から理解が深くなった.",
+          "ja": "{授業中|じゅぎょうちゅう}によく{分|わ}かるようになりました。",
+          "stellen": [[7, "授業中から理解が深くなった"]]
+        },
+        {
+          "de": "Das Langsame wird als Vorteil gesehen.",
+          "ja": "やめたいとは言っていません。",
+          "stellen": [[5, "手で書くのはおそい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["学生は、{授業|じゅぎょう}でパソコンを使ってはいけない", "新しい道具を使えば、勉強はいつも進む", "先生の話は、全部そのまま残すべきだ", "何を使うかよりも、頭を働かせて書くことが重要だ"],
+      "answer": 3,
+      "explain": "Satz 10: Es zählt, beim Notieren zu denken.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Computer sind oft praktisch.",
+          "ja": "便利な場面も多いです。",
+          "stellen": [[8, "パソコンが便利な場面も多い"]]
+        },
+        {
+          "de": "Neuheit ist gerade nicht entscheidend.",
+          "ja": "道具の新しさではありません。",
+          "stellen": [[9, "道具の新しさではなく"]]
+        },
+        {
+          "de": "So kam gerade nichts im Kopf an.",
+          "ja": "全部打っても覚えていませんでした。",
+          "stellen": [[3, "ほとんど頭に残っていなかった"]]
+        },
+        {
+          "de": "Umschreibt 道具の新しさではなく、考えながら記録する.",
+          "ja": "考えながら書くことが大切です。",
+          "stellen": [[9, "考えながら記録すること"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

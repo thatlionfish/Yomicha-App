@@ -1,0 +1,159 @@
+{
+ "titel": "Notice: library temporarily closed",
+ "woerter": {
+  "Bibliothek": "library",
+  "geschlossen": "closed",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Benutzer": "user",
+  "Sie alle (höflich)": "everyone (polite)",
+  "an": "to",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "Klimaanlage": "air conditioning",
+  "Anlage, Ausstattung": "equipment",
+  "Tausch": "exchange",
+  "Bauarbeiten": "construction work",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(に伴い = im Zuge von)": "(に伴い = due to)",
+  "unten genannt": "stated below",
+  "Zeitraum": "period",
+  "im Gebäude": "inside the building",
+  "Benutzung": "use",
+  "(Objekt)": "(object)",
+  "Aussetzen": "suspension",
+  "tun (bescheiden)": "to do (humble)",
+  "Februar": "February",
+  "der 3.": "the 3rd",
+  "aus": "from",
+  "der 28.": "the 28th",
+  "bis": "until",
+  "Plan, Vorhaben": "plan",
+  "ist": "is",
+  "allerdings": "however",
+  "Fortschritt": "progress",
+  "(による = durch)": "(による = by means of)",
+  "Wiedereröffnung": "reopening",
+  "Tag": "day",
+  "(Subjekt)": "(subject)",
+  "sich verändern": "to change",
+  "Fall": "case",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "auch": "also",
+  "Anmeldung": "reservation",
+  "tun, machen": "to do",
+  "Buch": "book",
+  "Abholung": "pickup",
+  "und": "and",
+  "Rückgabe": "return",
+  "Vorderseite": "front",
+  "Eingang": "entrance",
+  "Seite, neben": "side, beside",
+  "einrichten": "to set up",
+  "vorläufig": "temporary",
+  "Theke": "counter",
+  "annehmen": "to accept",
+  "Annahmezeiten": "reception hours",
+  "Vormittag": "a.m.",
+  "zehn Uhr": "ten o'clock",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "außerdem": "additionally",
+  "Lernraum": "study room",
+  "Kopie": "copy",
+  "Maschine": "machine",
+  "Benutzung (höflich)": "use (polite)",
+  "(ご利用になれません = nicht benutzbar)": "(ご利用になれません = cannot be used)",
+  "weil": "because",
+  "Achtung, Vorsicht": "attention, caution",
+  "bitte": "please",
+  "derzeit": "currently",
+  "verleihen": "to lend",
+  "Frist": "deadline",
+  "automatisch": "automatic",
+  "März": "March",
+  "der zehnte": "the tenth",
+  "Verlängerung": "extension",
+  "Formalität": "procedure",
+  "nötig": "necessary",
+  "es gibt, sein": "there is, to be",
+  "Internet": "internet",
+  "dies": "this",
+  "wie (geplant)": "as (planned)",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "Verständnis (höflich)": "understanding (polite)",
+  "Mithilfe (höflich)": "cooperation (polite)",
+  "Bitte": "request",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "werden können": "to be able to become"
+ },
+ "fragen": [
+  {
+   "frage": "Why is the library closing temporarily?",
+   "erklaerung": "Sentence 2: the air-conditioning equipment is being replaced.",
+   "gruende": [
+    "It restates replacing the air-conditioning equipment.",
+    "Sorting books is not mentioned.",
+    "The entrance is only where the temporary counter is.",
+    "The copier is merely unavailable."
+   ]
+  },
+  {
+   "frage": "What can users do while the library is closed?",
+   "erklaerung": "Sentences 5 and 6: reserved books can be picked up at the temporary counter.",
+   "gruende": [
+    "The study room cannot be used.",
+    "The inside of the library is closed.",
+    "It restates picking up reserved books at the temporary counter.",
+    "The counter is open only until 5 p.m."
+   ]
+  },
+  {
+   "frage": "What should someone with borrowed books do?",
+   "erklaerung": "Sentences 8 and 9: the due date is extended automatically.",
+   "gruende": [
+    "No application is needed for the extension.",
+    "It combines automatic extension with no procedure needed.",
+    "The new due date is March 10.",
+    "No procedure is required."
+   ]
+  },
+  {
+   "frage": "Which matches the notice?",
+   "erklaerung": "Sentence 4: the reopening date may change.",
+   "gruende": [
+    "Online reservations still work.",
+    "Books can be returned at the temporary counter.",
+    "The copier is unavailable.",
+    "Sentence 4 says the reopening date may change."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "に伴い: along with, due to (formal).",
+   "beispiel": "The road will be closed due to construction."
+  },
+  "g2": {
+   "bedeutung": "によっては: depending on … (it may).",
+   "beispiel": "Depending on the weather, it will be cancelled."
+  },
+  "g3": {
+   "bedeutung": "ご〜になれる: honorific potential, “you can …”.",
+   "beispiel": "You cannot use this seat."
+  }
+ },
+ "saetze": {
+  "1": "Due to replacement of the air-conditioning system, the library will be closed for use during the period below.",
+  "2": "The period is scheduled to run from February 3rd to February 28th.",
+  "3": "However, the reopening date may change depending on the progress of the work.",
+  "4": "During the closure, reserved books can be collected and returns made at a temporary counter beside the main entrance.",
+  "5": "It is open from 10 a.m. to 5 p.m.",
+  "6": "Please note that the study room and photocopiers will not be available.",
+  "7": "Due dates for books currently on loan are automatically extended to March 10th.",
+  "8": "No procedure is necessary.",
+  "9": "Online reservations remain available as usual."
+ }
+}

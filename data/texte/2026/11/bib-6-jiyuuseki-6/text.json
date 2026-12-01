@@ -1,0 +1,433 @@
+{
+  "id": "bib-6-jiyuuseki-6",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 6,
+  "titleDe": "Mitteilung: freie Platzwahl im Büro",
+  "title": [
+    {"t": "座席", "r": "ざせき", "g": "Sitzplatz", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "利用方法", "r": "りようほうほう", "g": "Nutzungsweise"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "社員", "r": "しゃいん", "g": "Mitarbeitende"},
+        {"t": "各位", "r": "かくい", "g": "an alle"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "、"},
+        {"t": "三階", "r": "さんがい", "g": "dritte Etage"},
+        {"t": "オフィス", "g": "Büro", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "座席", "r": "ざせき", "g": "Sitzplatz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "固定", "r": "こてい", "g": "fest", "j": 1},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "自由席", "r": "じゆうせき", "g": "freie Platzwahl"},
+        {"t": "へ", "g": "an"},
+        {"t": "と", "g": "und"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "部署", "r": "ぶしょ", "g": "Abteilung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "こえた", "b": "こえる", "g": "überschreiten", "j": 3},
+        {"t": "交流", "r": "こうりゅう", "g": "Austausch", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "増やす", "r": "ふやす", "ruby": [["増", "ふ"], ["やす", ""]], "g": "erhöhen", "j": 3},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "とも", "g": "(とともに = zugleich)", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "使われていない", "r": "つかわれていない", "ruby": [["使", "つか"], ["われていない", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空間", "r": "くうかん", "g": "Raum", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "活用", "r": "かつよう", "g": "Nutzung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目的", "r": "もくてき", "g": "Ziel", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ziel ist es, den Austausch über Abteilungsgrenzen zu fördern und ungenutzte Flächen als Besprechungsraum zu verwenden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "出社", "r": "しゅっしゃ", "g": "zur Arbeit kommen", "j": 1},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "順", "r": "じゅん", "g": "Reihenfolge", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "gern haben", "j": 5},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選び", "r": "えらび", "ruby": [["選", "えら"], ["び", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "、"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "登録", "r": "とうろく", "g": "Registrierung", "j": 1},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wählen Sie jeden Morgen in der Reihenfolge Ihres Eintreffens einen Platz und registrieren Sie dessen Nummer am Gerät am Eingang."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二日", "r": "ふつか", "g": "zwei Tage", "j": 5},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "原則", "r": "げんそく", "g": "Grundsatz", "j": 1, "gr": "g2"},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "ご遠慮", "r": "ごえんりょ", "ruby": [["ご", ""], ["遠慮", "えんりょ"]], "g": "bitte unterlassen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Denselben Platz an zwei aufeinanderfolgenden Tagen zu nutzen, ist grundsätzlich zu unterlassen."
+    },
+    {
+      "tokens": [
+        {"t": "退社", "r": "たいしゃ", "g": "Feierabend machen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "机", "r": "つくえ", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "私物", "r": "しぶつ", "g": "persönliche Sachen", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残さず", "r": "のこさず", "ruby": [["残", "のこ"], ["さず", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "、"},
+        {"t": "各自", "r": "かくじ", "g": "jeder selbst", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ロッカー", "g": "Schließfach", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "保管", "r": "ほかん", "g": "Verwahrung", "j": 1},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Lassen Sie beim Gehen keine persönlichen Dinge auf dem Tisch, sondern bewahren Sie sie in Ihrem Schließfach auf."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "対応", "r": "たいおう", "g": "Bearbeitung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "総務", "r": "そうむ", "g": "allgemeine Verwaltung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "大型", "r": "おおがた", "g": "groß"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "設計", "r": "せっけい", "g": "Konstruktion, Planung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "引き続き", "r": "ひきつづき", "ruby": [["引", "ひ"], ["き", ""], ["続", "つづ"], ["き", ""]], "b": "引き続く", "g": "weiterhin"},
+        {"t": "固定", "r": "こてい", "g": "fest", "j": 1},
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使用", "r": "しよう", "g": "Benutzung", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Beschäftigte der Verwaltung mit vielen Telefonaten und der Konstruktion, die große Bildschirme brauchen, behalten jedoch feste Plätze."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本格的", "r": "ほんかくてき", "g": "richtig, in vollem Umfang"},
+        {"t": "な", "b": "だ"},
+        {"t": "実施", "r": "じっし", "g": "Durchführung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "先立ち", "r": "さきだち", "ruby": [["先立", "さきだ"], ["ち", ""]], "b": "先立つ", "g": "(に先立ち = im Vorfeld)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "、"},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "試験的", "r": "しけんてき", "g": "probeweise"},
+        {"t": "な", "b": "だ"},
+        {"t": "運用", "r": "うんよう", "g": "Betrieb", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Vor der eigentlichen Einführung gibt es im Dezember zwei Wochen lang einen Testbetrieb in einem Teil der zweiten Etage."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もと", "g": "ursprünglich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "細かな", "r": "こまかな", "ruby": [["細", "こま"], ["かな", ""]], "b": "細か", "g": "detailliert"},
+        {"t": "規則", "r": "きそく", "g": "Vorschrift", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "修正", "r": "しゅうせい", "g": "Änderung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "終了後", "r": "しゅうりょうご", "g": "nach Abschluss"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アンケート", "g": "Umfrage", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご協力", "r": "ごきょうりょく", "ruby": [["ご", ""], ["協力", "きょうりょく"]], "g": "Mithilfe (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Da Einzelregeln aufgrund der Rückmeldungen geändert werden können, bitten wir um Teilnahme an der anschließenden Umfrage."
+    },
+    {
+      "tokens": [
+        {"t": "ご不明", "r": "ごふめい", "ruby": [["ご", ""], ["不明", "ふめい"]], "g": "unklar (höflich)"},
+        {"t": "な", "b": "だ"},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "人事課", "r": "じんじか", "g": "Personalabteilung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "山本", "r": "やまもと", "g": "Yamamoto (Name)"},
+        {"t": "まで", "g": "bis"},
+        {"t": "お問い合わせ", "r": "おといあわせ", "ruby": [["お", ""], ["問", "と"], ["い", ""], ["合", "あ"], ["わせ", ""]], "g": "Anfrage"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とともに",
+      "j": 2,
+      "de": "„zugleich mit, und außerdem“.",
+      "ex": "{売|う}り{上|あ}げを{増|ふ}やすとともに、むだを{減|へ}らす。",
+      "exDe": "Den Umsatz steigern und zugleich Verschwendung verringern."
+    },
+    {
+      "id": "g2",
+      "pattern": "原則として",
+      "j": 2,
+      "de": "„grundsätzlich“.",
+      "ex": "{原則|げんそく}として、{返品|へんぴん}はできません。",
+      "exDe": "Eine Rückgabe ist grundsätzlich nicht möglich."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜に先立ち",
+      "j": 2,
+      "de": "„im Vorfeld von, vor“.",
+      "ex": "{開店|かいてん}に{先立|さきだ}ち、{説明会|せつめいかい}を{開|ひら}く。",
+      "exDe": "Vor der Eröffnung eine Infoveranstaltung abhalten."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "座席を変更する{目的|もくてき}は何か。",
+      "qDe": "Wozu wird die Sitzordnung geändert?",
+      "options": ["電話の{対応|たいおう}をする社員の数を、今より増やすこと。", "違う部門の社員が関わる機会を増やし、空いた所を役立てること。", "社員が毎朝出社する時間を、全体に早くすること。", "大型の画面を、すべての社員に行き渡らせること。"],
+      "answer": 1,
+      "explain": "Satz 3: mehr Austausch und Nutzung leerer Flächen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Telefonteam wird nur als Ausnahme genannt.",
+          "ja": "電話の担当者は例外として出ています。",
+          "stellen": [[6, "電話の対応が多い"]]
+        },
+        {
+          "de": "Das umschreibt beide Ziele aus Satz 3.",
+          "ja": "交流を増やし、使わない場所を活用するためです。",
+          "stellen": [[2, "部署をこえた交流を増やすとともに"]]
+        },
+        {
+          "de": "Die Reihenfolge der Ankunft regelt nur die Platzwahl.",
+          "ja": "出社時間を早くする{目的|もくてき}はありません。",
+          "stellen": [[3, "出社した順に"]]
+        },
+        {
+          "de": "Große Bildschirme brauchen nur die Planer.",
+          "ja": "画面を配る話ではありません。",
+          "stellen": [[6, "大型の画面を必要とする"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一月以降、自由席を使う社員が朝にすることは何か。",
+      "qDe": "Was tun Mitarbeitende mit freier Platzwahl am Morgen?",
+      "options": ["空いている席を{自分|じぶん}で決め、その番号を機械に入力する。", "前の日と同じ席に座り、上の人にそのことを報告する。", "{自分|じぶん}のロッカーの番号を、人事課に連絡する。", "人事課が決めた席を、{掲示|けいじ}を見て確かめる。"],
+      "answer": 0,
+      "explain": "Satz 4: Platz wählen und Nummer am Gerät registrieren.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 4.",
+          "ja": "好きな席を選んで、番号を登録します。",
+          "stellen": [[3, "席の番号を登録して"]]
+        },
+        {
+          "de": "Zwei Tage derselbe Platz soll vermieden werden.",
+          "ja": "同じ席を続けて使わないことになっています。",
+          "stellen": [[4, "二日続けて利用することは"]]
+        },
+        {
+          "de": "Die Fächer dienen nur zum Verwahren.",
+          "ja": "ロッカーの番号を知らせる必要はありません。",
+          "stellen": [[5, "各自のロッカーに保管"]]
+        },
+        {
+          "de": "Jeder wählt selbst.",
+          "ja": "席は{自分|じぶん}で選びます。",
+          "stellen": [[3, "好きな席を選び"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "これまでと同じように決まった席を使えるのは、どのような社員か。",
+      "qDe": "Wer darf seinen festen Platz behalten?",
+      "options": ["朝、ほかの人よりも早く出社した社員。", "十二月の{試験的|しけんてき}な運用に参加した社員。", "終了後のアンケートに協力した社員。", "仕事の内容から、場所を移ると不便が大きい社員。"],
+      "answer": 3,
+      "explain": "Satz 7: Telefonbetreuung und Konstruktion.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Frühes Kommen gibt nur die erste Wahl.",
+          "ja": "早く来ても固定席にはなりません。",
+          "stellen": [[3, "出社した順に"]]
+        },
+        {
+          "de": "Die Teilnahme bringt keinen festen Platz.",
+          "ja": "参加と固定席は関係ありません。",
+          "stellen": [[7, "試験的な運用"]]
+        },
+        {
+          "de": "Die Umfrage dient der Regelverbesserung.",
+          "ja": "アンケートは規則を直すためです。",
+          "stellen": [[8, "アンケートにご協力"]]
+        },
+        {
+          "de": "Telefonleute und Planer brauchen aus Arbeitsgründen ihren Platz.",
+          "ja": "仕事の事情で席が必要な人です。",
+          "stellen": [[6, "引き続き固定席を使用できます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{試験的|しけんてき}な運用について、正しいものはどれか。",
+      "qDe": "Was stimmt über den Probebetrieb?",
+      "options": ["三階のオフィスで、一月から二週間にわたって行われる。", "参加した社員は、その後も固定席を使い続けることができる。", "正式に始める前に行われ、{結果|けっか}によって決まりが直されることもある。", "参加者が意見を出しても、規則が変わることはない。"],
+      "answer": 2,
+      "explain": "Sätze 8 und 9: vor der Einführung; Regeln können angepasst werden.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Sie findet im Dezember im zweiten Stock statt.",
+          "ja": "十二月に二階で行います。",
+          "stellen": [[7, "十二月の二週間、二階の一部で"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "固定席がもらえるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das verbindet „vor der Einführung“ und „Regeln können geändert werden“.",
+          "ja": "始める前に試して、規則を直すかもしれません。",
+          "stellen": [[7, "本格的な実施に先立ち"], [8, "規則を修正する場合"]]
+        },
+        {
+          "de": "Satz 9 sagt das Gegenteil.",
+          "ja": "意見で規則が変わることがあります。",
+          "stellen": [[8, "意見をもとに"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

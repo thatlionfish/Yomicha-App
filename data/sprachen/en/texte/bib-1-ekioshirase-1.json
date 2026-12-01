@@ -1,0 +1,102 @@
+{
+ "titel": "Notice: station works",
+ "woerter": {
+  "Bahnhof": "station",
+  "(Zugehörigkeit)": "(of)",
+  "Bauarbeiten": "construction",
+  "Mitteilung": "notice",
+  "werte Fahrgäste": "dear passengers",
+  "an": "to",
+  "Dezember": "December",
+  "der Erste": "the first",
+  "der Zehnte": "the tenth",
+  "bis": "until",
+  "(Subjekt)": "(subject)",
+  "da sein, haben": "to have",
+  "diese, jene": "that",
+  "Norden": "north",
+  "Ausgang": "exit",
+  "(Thema)": "(topic)",
+  "benutzbar sein": "can be used",
+  "Süden": "south",
+  "(Objekt)": "(object)",
+  "benutzen": "to use",
+  "bitte": "please",
+  "Aufzug": "lift",
+  "immer": "always",
+  "gleich": "same",
+  "wie": "like",
+  "Zeit": "hours",
+  "Morgen": "morning",
+  "neun Uhr": "nine o'clock",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "ist": "is",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "machen": "to make",
+  "(Grußformel)": "(set phrase)",
+  "Bitte": "request",
+  "von, aus, ab; weil": "from; because",
+  "Zeitraum; その間 = währenddessen": "period; その間 = during that time",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)"
+ },
+ "fragen": [
+  {
+   "frage": "Until when are the works?",
+   "erklaerung": "Sentence 2: until 10 December.",
+   "gruende": [
+    "“十二月一日” is not in the text.",
+    "“十一月十日” is not in the text.",
+    "Sentence 2: until the 10th.",
+    "“一月十日” is not in the text."
+   ]
+  },
+  {
+   "frage": "Which exit should you use?",
+   "erklaerung": "Sentences 3 and 4: the south exit.",
+   "gruende": [
+    "Sentence 4: use the south exit.",
+    "It is closed.",
+    "No east exit.",
+    "The south one works."
+   ]
+  },
+  {
+   "frage": "What about the lift?",
+   "erklaerung": "Sentence 5: usable as usual.",
+   "gruende": [
+    "It keeps running.",
+    "It restates being usable as usual.",
+    "No restriction.",
+    "No fee."
+   ]
+  },
+  {
+   "frage": "What does 使えません mean?",
+   "erklaerung": "Negative potential: cannot be used.",
+   "gruende": [
+    "That would be not wanting.",
+    "That would be permission.",
+    "That would be using now.",
+    "Cannot be used."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A から B まで: from A to B.",
+   "beispiel": "I work from nine to five."
+  },
+  "g2": {
+   "bedeutung": "おなじように: in the same way.",
+   "beispiel": "I slept as I did yesterday."
+  }
+ },
+ "saetze": {
+  "1": "There will be construction work at the station from December 1st to 10th.",
+  "2": "During that time, the north exit cannot be used.",
+  "3": "Please use the south exit.",
+  "4": "The elevator can be used as usual."
+ }
+}

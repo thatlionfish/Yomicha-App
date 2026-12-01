@@ -1,0 +1,291 @@
+{
+  "id": "bib-2-erebeetaa-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "aushang",
+  "stufe": 2,
+  "titleDe": "Aushang: Arbeiten am Aufzug",
+  "title": [
+    {"t": "エレベーター", "g": "Aufzug", "j": 5},
+    {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みなさま", "g": "Sie alle"},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "六日", "r": "むいか", "g": "der 6.", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am 5. und 6. nächsten Monats wird am Aufzug gearbeitet."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "間", "r": "あいだ", "say": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "、"},
+        {"t": "エレベーター", "g": "Aufzug", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "使えない", "r": "つかえない", "ruby": [["使", "つか"], ["えない", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "かいだん", "g": "Treppe", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
+        {"t": "にもつ", "g": "Paket", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "運んで", "r": "はこんで", "ruby": [["運", "はこ"], ["んで", ""]], "b": "運ぶ", "g": "tragen, transportieren", "j": 4, "gr": "g1"},
+        {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wer schweres Gepäck hat, trage es bitte bis zum Vortag hinauf oder hinunter."
+    },
+    {
+      "tokens": [
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "わるい", "g": "schlecht", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "ruhen", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wer schlecht zu Fuß ist, kann sich in einem Raum im Erdgeschoss ausruhen."
+    },
+    {
+      "tokens": [
+        {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "マンション", "g": "Wohnhaus (Eigentumswohnungen)", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大家", "r": "おおや", "g": "Vermieter", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "Verb (て-Form) + おく: etwas im Voraus tun.",
+      "ex": "ホテルをよやくしておきます。",
+      "exDe": "Ich buche das Hotel im Voraus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことができる",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + ことができる: etwas tun können.",
+      "ex": "ここで{休|やす}むことができます。",
+      "exDe": "Hier kann man sich ausruhen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "工事はいつですか。",
+      "qDe": "Wann wird gearbeitet?",
+      "options": ["今月の五日の一日だけ", "来月の九日の夜だけ", "来月はじめの二日間", "毎週土曜日の午前中"],
+      "answer": 2,
+      "explain": "Satz 2: am fünften und sechsten nächsten Monats.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Weder dieser Monat noch nur ein Tag.",
+          "ja": "来月の二日間です。",
+          "stellen": []
+        },
+        {
+          "de": "Neun ist die Uhrzeit.",
+          "ja": "九は時間です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: am fünften und sechsten nächsten Monats.",
+          "ja": "来月の五日と六日です。",
+          "stellen": [[1, "五日と六日"]]
+        },
+        {
+          "de": "Wöchentlich ist es nicht.",
+          "ja": "毎週ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "重いにもつがある人はどうしますか。",
+      "qDe": "Was tun mit schweren Sachen?",
+      "options": ["工事が始まる前にうつしておく", "工事の人に運んでもらう", "工事のあいだに運ぶ", "{一階|いちかい}のへやに{置|お}いておく"],
+      "answer": 0,
+      "explain": "Satz 5: vorher transportieren.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: vorher transportieren.",
+          "ja": "前の日までに運びます。",
+          "stellen": [[4, "前の日までに運んで"]]
+        },
+        {
+          "de": "Die Handwerker helfen nicht.",
+          "ja": "たのむとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Dann fährt der Aufzug nicht.",
+          "ja": "その間は使えません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Raum ist zum Ausruhen da.",
+          "ja": "へやは休むためです。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "足がわるい人は何ができますか。",
+      "qDe": "Was wird Gehbehinderten angeboten?",
+      "options": ["エレベーターに{乗|の}ること", "ほかの家にとまること", "お金を{返|かえ}してもらうこと", "下の{階|きざはし}でひと休みすること"],
+      "answer": 3,
+      "explain": "Satz 6: Ruheraum im Erdgeschoss.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Der Aufzug fährt nicht.",
+          "ja": "使えないと書いてあります。",
+          "stellen": []
+        },
+        {
+          "de": "Übernachten wird nicht angeboten.",
+          "ja": "とまる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geld wird nicht erstattet.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ruheraum im Erdgeschoss.",
+          "ja": "{一階|いちかい}のへやで休めます。",
+          "stellen": [[5, "一階のへやで休む"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「工事」の読み方はどれですか。",
+      "qDe": "Wie liest man 工事?",
+      "options": ["こうば", "こうじ", "こうつう", "ようじ"],
+      "answer": 1,
+      "explain": "工事 liest man こうじ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "こうば schreibt man 工場.",
+          "ja": "こうばは工場です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 工事 liest man こうじ.",
+          "ja": "工事（こうじ）です。",
+          "stellen": [[1, "工事"]]
+        },
+        {
+          "de": "こうつう schreibt man 交通.",
+          "ja": "こうつうは交通です。",
+          "stellen": []
+        },
+        {
+          "de": "ようじ schreibt man 用事.",
+          "ja": "ようじは用事です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

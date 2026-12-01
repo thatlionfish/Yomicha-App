@@ -1,0 +1,295 @@
+{
+  "id": "bib-2-menkyo-2",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ich gehe in die Fahrschule",
+  "title": [
+    {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "通っています", "r": "かよっています", "ruby": [["通", "かよ"], ["っています", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "、"},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "通い", "r": "かよい", "ruby": [["通", "かよ"], ["い", ""]], "b": "通う", "g": "regelmäßig hingehen", "j": 4},
+        {"t": "はじめました", "b": "はじめる", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行っています", "r": "いっています", "ruby": [["行", "い"], ["っています", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Tagsüber bin ich in der Firma, deshalb gehe ich in den Abendkurs."
+    },
+    {
+      "tokens": [
+        {"t": "交通", "r": "こうつう", "g": "Verkehr", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ルール", "g": "Regeln", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "むずかしい", "g": "schwierig", "j": 5},
+        {"t": "ことば", "g": "Sprache, Worte", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "運転", "r": "うんてん", "g": "Autofahren", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "、"},
+        {"t": "ハンドル", "g": "Lenkrad", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふるえました", "b": "ふるえる", "g": "zittern", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bei den Fahrübungen zitterten am Anfang meine Hände am Lenkrad."
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "も", "g": "auch"},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "やっと", "g": "endlich", "j": 4},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "走る", "r": "はしる", "ruby": [["走", "はし"], ["る", ""]], "g": "laufen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できました", "b": "できる", "g": "können, schaffen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "運転", "r": "うんてん", "g": "Autofahren", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できるように", "b": "できる", "g": "können", "j": 5},
+        {"t": "なったら", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "つれて", "b": "つれる", "g": "mitnehmen", "j": 4},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn ich fahren kann, möchte ich mit meiner Familie ans Meer fahren."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "Verb (て-Form) + くれる: jemand tut mir einen Gefallen.",
+      "ex": "{兄|あに}がしゃしんをとってくれました。",
+      "exDe": "Mein Bruder hat ein Foto für mich gemacht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たら",
+      "j": 4,
+      "de": "Verb (た-Form) + ら: wenn / sobald …",
+      "ex": "{駅|えき}に{着|つ}いたら、{電話|でんわ}します。",
+      "exDe": "Wenn ich am Bahnhof bin, rufe ich an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この人はいつ車の学校に行きますか。",
+      "qDe": "Wann geht die Person zur Fahrschule?",
+      "options": ["会社が休みの日の朝", "仕事が終わったあとの時間", "昼ごはんを食べる時間", "夏休みの毎日の昼間"],
+      "answer": 1,
+      "explain": "Satz 2: im Abendkurs nach der Arbeit.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Vom freien Tag ist keine Rede.",
+          "ja": "朝ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: im Abendkurs nach der Arbeit.",
+          "ja": "夜のクラスです。",
+          "stellen": [[1, "夜のクラス"]]
+        },
+        {
+          "de": "Mittags ist sie in der Firma.",
+          "ja": "昼は会社にいます。",
+          "stellen": []
+        },
+        {
+          "de": "Tagsüber arbeitet sie.",
+          "ja": "昼は行けません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "れんしゅうのはじめは、どうでしたか。",
+      "qDe": "Wie war der Anfang beim Üben?",
+      "options": ["すぐに上手に走れた", "ねむくてしかたなかった", "先生におこられて帰った", "とてもきんちょうしていた"],
+      "answer": 3,
+      "explain": "Satz 4: Die Hände am Lenkrad zitterten.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Leicht fiel es nicht.",
+          "ja": "手がふるえていました。",
+          "stellen": []
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Lehrer war geduldig.",
+          "ja": "先生はやさしかったです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Hände am Lenkrad zitterten.",
+          "ja": "手がふるえました。",
+          "stellen": [[3, "手がふるえました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "運転ができるようになったら、何がしたいですか。",
+      "qDe": "Was ist nach dem Führerschein geplant?",
+      "options": ["家の人と海に出かけること", "車を売る仕事をすること", "一人で高い山に行くこと", "学校で運転を教えること"],
+      "answer": 0,
+      "explain": "Satz 7: die Familie ans Meer fahren.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: die Familie ans Meer fahren.",
+          "ja": "家族を海へつれて行きたいです。",
+          "stellen": [[6, "家族を海へ"]]
+        },
+        {
+          "de": "Beruflich ist nichts geplant.",
+          "ja": "仕事の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Weder allein noch Berge.",
+          "ja": "山ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Unterrichten will sie nicht.",
+          "ja": "先生になる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「会社」の読み方はどれですか。",
+      "qDe": "Wie liest man 会社?",
+      "options": ["かいじょう", "しゃかい", "かいしゃ", "かいぎ"],
+      "answer": 2,
+      "explain": "会社 liest man かいしゃ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "かいじょう schreibt man 会場.",
+          "ja": "かいじょうは会場です。",
+          "stellen": []
+        },
+        {
+          "de": "しゃかい schreibt man 社会.",
+          "ja": "しゃかいは社会です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 会社 liest man かいしゃ.",
+          "ja": "会社（かいしゃ）です。",
+          "stellen": [[1, "会社"]]
+        },
+        {
+          "de": "かいぎ schreibt man 会議.",
+          "ja": "かいぎは会議です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

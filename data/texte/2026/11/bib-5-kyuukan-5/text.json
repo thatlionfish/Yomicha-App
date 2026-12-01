@@ -1,0 +1,391 @@
+{
+  "id": "bib-5-kyuukan-5",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 5,
+  "titleDe": "Aushang: Bibliothek vorübergehend geschlossen",
+  "title": [
+    {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+    {"t": "休館", "r": "きゅうかん", "g": "geschlossen"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "当図書館", "r": "とうとしょかん", "g": "Bibliothek"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "空調", "r": "くうちょう", "g": "Klimaanlage"},
+        {"t": "設備", "r": "せつび", "g": "Anlage, Ausstattung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "伴い", "r": "ともない", "ruby": [["伴", "ともな"], ["い", ""]], "b": "伴う", "g": "(に伴い = im Zuge von)", "j": 1, "gr": "g1"},
+        {"t": "、"},
+        {"t": "下記", "r": "かき", "g": "unten genannt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "、"},
+        {"t": "館内", "r": "かんない", "g": "im Gebäude"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "休止", "r": "きゅうし", "g": "Aussetzen"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wegen des Austauschs der Klimaanlage bleibt unsere Bibliothek im folgenden Zeitraum für die Nutzung geschlossen."
+    },
+    {
+      "tokens": [
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "三日", "r": "みっか", "g": "der 3.", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "二十八日", "r": "にじゅうはちにち", "g": "der 28."},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Geplant ist der Zeitraum vom 3. bis 28. Februar."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "進み方", "r": "すすみかた", "ruby": [["進", "すす"], ["み", ""], ["方", "かた"]], "g": "Fortschritt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "よって", "b": "よる", "g": "(による = durch)", "j": 5, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "再開", "r": "さいかい", "g": "Wiedereröffnung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Je nach Baufortschritt kann sich der Tag der Wiedereröffnung ändern."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "休館中", "r": "きゅうかんちゅう", "g": "geschlossen"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "された", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "受け取り", "r": "うけとり", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["り", ""]], "g": "Abholung", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "返却", "r": "へんきゃく", "g": "Rückgabe"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "正面", "r": "しょうめん", "g": "Vorderseite", "j": 2},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "設ける", "r": "もうける", "ruby": [["設", "もう"], ["ける", ""]], "g": "einrichten", "j": 1},
+        {"t": "仮", "r": "かり", "g": "vorläufig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カウンター", "g": "Theke"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "受け付けます", "r": "うけつけます", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["けます", ""]], "b": "受け付ける", "g": "annehmen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch während der Schließung können vorbestellte Bücher an einer provisorischen Theke neben dem Haupteingang abgeholt und Bücher zurückgegeben werden."
+    },
+    {
+      "tokens": [
+        {"t": "受付時間", "r": "うけつけじかん", "g": "Annahmezeiten"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Geöffnet ist die Theke von zehn Uhr vormittags bis fünf Uhr nachmittags."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "学習室", "r": "がくしゅうしつ", "g": "Lernraum"},
+        {"t": "と", "g": "und"},
+        {"t": "コピー", "g": "Kopie"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)", "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "なれません", "b": "なれる", "g": "(ご利用になれません = nicht benutzbar)", "j": 4, "gr": "g3", "bg": "werden können"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご注意", "r": "ごちゅうい", "ruby": [["ご", ""], ["注意", "ちゅうい"]], "g": "Achtung, Vorsicht"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Beachten Sie bitte, dass Lernraum und Kopiergeräte nicht genutzt werden können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "貸し出している", "r": "かしだしている", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["している", ""]], "b": "貸し出す", "g": "verleihen"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "返却", "r": "へんきゃく", "g": "Rückgabe"},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自動的", "r": "じどうてき", "g": "automatisch"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "延長", "r": "えんちょう", "g": "Verlängerung", "j": 2},
+        {"t": "されます", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Rückgabefrist derzeit ausgeliehener Bücher verlängert sich automatisch bis zum 10. März."
+    },
+    {
+      "tokens": [
+        {"t": "手続き", "r": "てつづき", "ruby": [["手続", "てつづ"], ["き", ""]], "g": "Formalität", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Sie müssen nichts unternehmen."
+    },
+    {
+      "tokens": [
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よる", "g": "(による = durch)", "j": 5},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "どおり", "g": "wie (geplant)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Reservierungen über das Internet sind wie bisher möglich."
+    },
+    {
+      "tokens": [
+        {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ご理解", "r": "ごりかい", "ruby": [["ご", ""], ["理解", "りかい"]], "g": "Verständnis (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "ご協力", "r": "ごきょうりょく", "ruby": [["ご", ""], ["協力", "きょうりょく"]], "g": "Mithilfe (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に伴い",
+      "j": 2,
+      "de": "„im Zuge von, wegen“ – förmlich, oft in Mitteilungen.",
+      "ex": "{工事|こうじ}に{伴|ともな}い、{道|みち}が{通|とお}れなくなります。",
+      "exDe": "Wegen der Bauarbeiten ist die Straße nicht passierbar."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜によっては",
+      "j": 2,
+      "de": "„je nach … (kann es sein, dass)“.",
+      "ex": "{天気|てんき}によっては、{中止|ちゅうし}します。",
+      "exDe": "Je nach Wetter fällt es aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "ご〜になれる",
+      "j": 2,
+      "de": "Höfliche Form von „können“: „Sie können … (benutzen)“; verneint: „nicht möglich“.",
+      "ex": "この{席|せき}はご{利用|りよう}になれません。",
+      "exDe": "Diesen Platz können Sie nicht benutzen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "図書館が休館になるのは、なぜか。",
+      "qDe": "Warum schließt die Bibliothek vorübergehend?",
+      "options": ["{冷房|れいぼう}や{暖房|だんぼう}の{機器|きき}を新しくするから。", "館内の本をすべて{整理|せいり}するから。", "正面の入口を作り直すから。", "コピーの機械を新しいものに替えるから。"],
+      "answer": 0,
+      "explain": "Satz 2: Die Klimaanlage wird ausgetauscht.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "„Geräte zum Kühlen und Heizen erneuern“ umschreibt den Austausch der Klimaanlage.",
+          "ja": "空調の設備を取り替えるからです。",
+          "stellen": [[1, "空調設備の交換工事"]]
+        },
+        {
+          "de": "Vom Ordnen der Bücher steht dort nichts.",
+          "ja": "本の{整理|せいり}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Eingang ist nur der Ort des Ersatzschalters.",
+          "ja": "入口は{仮|かり}の窓口がある場所です。",
+          "stellen": [[4, "正面入口の横"]]
+        },
+        {
+          "de": "Der Kopierer ist während der Schließung nur nicht benutzbar.",
+          "ja": "コピーの機械は使えないだけです。",
+          "stellen": [[6, "コピーの機械はご利用になれません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "休館中にできることはどれか。",
+      "qDe": "Was ist während der Schließung möglich?",
+      "options": ["学習室を使って、静かに勉強する。", "館内の{棚|たな}から、借りたい本を{自分|じぶん}で選ぶ。", "頼んでおいた本を、特別に作られた窓口で受け取る。", "夜の七時に、{仮|かり}の窓口で本を返す。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Vorgemerkte Bücher kann man am Ersatzschalter am Eingang abholen.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Der Lernraum ist laut Satz 7 nicht benutzbar.",
+          "ja": "学習室は使えません。",
+          "stellen": [[6, "学習室とコピーの機械はご利用になれません"]]
+        },
+        {
+          "de": "Das Innere der Bibliothek ist gesperrt.",
+          "ja": "館内は利用できません。",
+          "stellen": [[1, "館内の利用を休止"]]
+        },
+        {
+          "de": "Das entspricht Satz 5: vorgemerkte Bücher gibt es am Ersatzschalter.",
+          "ja": "予約した本は{仮|かり}のカウンターで受け取れます。",
+          "stellen": [[4, "予約された本の受け取り"]]
+        },
+        {
+          "de": "Der Schalter ist nur bis 17 Uhr offen.",
+          "ja": "受付は午後五時までです。",
+          "stellen": [[5, "午後五時まで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、図書館の本を借りている人は、どうすればよいか。",
+      "qDe": "Was muss tun, wer gerade Bücher ausgeliehen hat?",
+      "options": ["インターネットで延長を申し込む。", "何もしなくても、返す期限が先に延びる。", "二月三日までに、必ずすべて返す。", "{仮|かり}のカウンターで延長の手続きをする。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: Die Frist verlängert sich von selbst.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Online kann man vormerken; für die Verlängerung ist nichts zu tun.",
+          "ja": "延長の申し込みはいりません。",
+          "stellen": [[8, "手続きの必要はありません"]]
+        },
+        {
+          "de": "Das fasst „automatisch verlängert“ und „kein Antrag nötig“ zusammen.",
+          "ja": "自動で延長されて、手続きはいりません。",
+          "stellen": [[7, "自動的に三月十日まで延長されます"], [8, "手続きの必要はありません"]]
+        },
+        {
+          "de": "Die neue Frist ist der 10. März.",
+          "ja": "返す期限は三月十日になります。",
+          "stellen": [[7, "三月十日まで"]]
+        },
+        {
+          "de": "Laut Satz 9 ist kein Verfahren nötig.",
+          "ja": "手続きは必要ありません。",
+          "stellen": [[8, "手続きの必要はありません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容と合っているものはどれか。",
+      "qDe": "Was passt zum Inhalt der Mitteilung?",
+      "options": ["休館中は、本の予約がまったくできない。", "本の{返却|へんきゃく}は、工事が終わるまでできない。", "コピーの機械は、{仮|かり}のカウンターで利用できる。", "予定の日に必ず開館するとは限らない。"],
+      "answer": 3,
+      "explain": "Satz 4: Der Termin der Wiedereröffnung kann sich ändern.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Über das Internet kann man weiter vormerken.",
+          "ja": "インターネットの予約はできます。",
+          "stellen": [[9, "これまでどおりご利用いただけます"]]
+        },
+        {
+          "de": "Zurückgeben kann man am Ersatzschalter.",
+          "ja": "{仮|かり}の窓口で返せます。",
+          "stellen": [[4, "返却は"]]
+        },
+        {
+          "de": "Der Kopierer steht nicht zur Verfügung.",
+          "ja": "コピーの機械は使えません。",
+          "stellen": [[6, "コピーの機械はご利用になれません"]]
+        },
+        {
+          "de": "Satz 4 sagt, dass sich der Termin je nach Baufortschritt ändern kann.",
+          "ja": "再開の日は変わるかもしれません。",
+          "stellen": [[3, "再開の日が変わる場合"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

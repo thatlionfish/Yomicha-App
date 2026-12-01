@@ -1,0 +1,103 @@
+{
+ "titel": "A department store sale",
+ "woerter": {
+  "Kaufhaus": "department store",
+  "(Zugehörigkeit)": "(of)",
+  "Ausverkauf": "sale",
+  "(日よう日 = Sonntag)": "(日よう日 = Sunday)",
+  "Tag": "day",
+  "(meine) Mutter": "(my) mother",
+  "und": "and",
+  "an": "to",
+  "gehen": "to go",
+  "dritter Stock": "third floor",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "blau": "blue",
+  "Mantel": "coat",
+  "finden": "to find",
+  "anziehen": "to put on",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "genau": "exact",
+  "gut": "good",
+  "Größe": "size",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "Preis": "price",
+  "Hälfte": "half",
+  "5000 Yen": "5,000 yen",
+  "rot": "red",
+  "Tasche": "bag",
+  "kaufen": "to buy",
+  "zwei Personen; 二人とも = alle beide": "two people; 二人とも = both of them",
+  "sehr": "very",
+  "froh": "happy",
+  "Rückweg": "way back",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Café": "café",
+  "Tee": "tea",
+  "trinken": "to drink",
+  "strahlend, lächelnd": "smiling",
+  "waren, taten": "were doing"
+ },
+ "fragen": [
+  {
+   "frage": "On which floor was the sale?",
+   "erklaerung": "Sentence 2: on the third floor.",
+   "gruende": [
+    "Not the first floor.",
+    "Correct: on the third floor.",
+    "Five is in the price.",
+    "Two refers to people."
+   ]
+  },
+  {
+   "frage": "How much was the coat?",
+   "erklaerung": "Sentence 5: half price, 5,000 yen.",
+   "gruende": [
+    "That would be full price.",
+    "Not 3,000.",
+    "Correct: half price, 5,000 yen.",
+    "Not 500."
+   ]
+  },
+  {
+   "frage": "What did the mother buy?",
+   "erklaerung": "Sentence 6: a red bag.",
+   "gruende": [
+    "The coat is the writer's.",
+    "No shoes.",
+    "No shirt.",
+    "Correct: a red bag."
+   ]
+  },
+  {
+   "frage": "How is 半分 read?",
+   "erklaerung": "半分 is read はんぶん.",
+   "gruende": [
+    "Correct: 半分 is read はんぶん.",
+    "ごふん is written 五分.",
+    "じぶん is written 自分.",
+    "はんとし is written 半年."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + いた: was …ing",
+   "beispiel": "My brother was sleeping."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + みる: to try …ing",
+   "beispiel": "I'll try these clothes on."
+  }
+ },
+ "saetze": {
+  "1": "There was a sale on the third floor.",
+  "4": "The price was half off, five thousand yen.",
+  "5": "My mother bought a red bag."
+ }
+}

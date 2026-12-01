@@ -1,0 +1,381 @@
+{
+  "id": "bib-4-kikikata-4",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Anders zuhören",
+  "title": [
+    {"t": "聞き方", "r": "ききかた", "ruby": [["聞", "き"], ["き", ""], ["方", "かた"]], "g": "Art zuzuhören"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "変える", "r": "かえる", "ruby": [["変", "か"], ["える", ""]], "g": "ändern", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "悩み", "r": "なやみ", "ruby": [["悩", "なや"], ["み", ""]], "g": "Kummer, Sorge", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "解決", "r": "かいけつ", "g": "Lösung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えて", "r": "かんがえて", "ruby": [["考", "かんが"], ["えて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "くせ", "g": "Angewohnheit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn Freunde mir ihre Sorgen anvertrauten, hatte ich die Angewohnheit, sofort an Lösungen zu denken."
+    },
+    {
+      "tokens": [
+        {"t": "役", "r": "やく", "g": "役に立つ = nützlich sein", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立ちたい", "r": "たちたい", "ruby": [["立", "た"], ["ちたい", ""]], "b": "立つ", "g": "stehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "つぎつぎ", "g": "eins nach dem anderen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "言っていた", "r": "いっていた", "ruby": [["言", "い"], ["っていた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil ich helfen wollte, äußerte ich eine Meinung nach der anderen: „Mach es doch so.“"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ほしい", "g": "haben wollen", "j": 5, "gr": "g1"},
+        {"t": "わけ", "g": "わけだ = so kommt es, dass", "j": 4, "gr": "g1"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch dann sagte mir eine Freundin: „Ich will gar keine Antwort.“"
+    },
+    {
+      "tokens": [
+        {"t": "話し", "r": "はなし", "ruby": [["話", "はな"], ["し", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整理", "r": "せいり", "g": "ordnen", "j": 3},
+        {"t": "したかった", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "ので", "g": "のである = es ist nämlich so"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie habe nur beim Reden ihre Gedanken ordnen wollen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それから", "g": "seitdem, danach", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "gr": "g2", "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seitdem höre ich zuerst bis zum Ende zu."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "みじかく", "b": "みじかい", "g": "kurz", "j": 5},
+        {"t": "言い直し", "r": "いいなおし", "ruby": [["言", "い"], ["い", ""], ["直", "なお"], ["し", ""]], "g": "umformulieren"},
+        {"t": "、"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich fasse kurz zusammen, was gesagt wurde, und frage nur nach, was ich nicht verstanden habe."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけ", "r": "みつけ", "ruby": [["見", "み"], ["つけ", ""]], "b": "見つける", "g": "finden", "j": 4},
+        {"t": "、"},
+        {"t": "すっきり", "g": "erleichtert, klar", "j": 2},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "So kommt es oft vor, dass mein Gegenüber selbst eine Antwort findet und erleichtert nach Hause geht."
+    },
+    {
+      "tokens": [
+        {"t": "アドバイス", "g": "Ratschlag"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "求められて", "r": "もとめられて", "ruby": [["求", "もと"], ["められて", ""]], "b": "求める", "g": "verlangen, bitten um", "j": 3, "gr": "g3"},
+        {"t": "から", "g": "aus", "gr": "g3"},
+        {"t": "でも", "g": "auch, selbst", "j": 5, "gr": "g3"},
+        {"t": "おそくない", "b": "おそい", "g": "spät", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Manchmal braucht es auch Rat, aber damit ist es nicht zu spät, wenn man darum gebeten wird."
+    },
+    {
+      "tokens": [
+        {"t": "だまって", "b": "だまる", "g": "schweigen", "j": 3},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ich glaube, schweigend zuzuhören heißt nicht, nichts zu tun."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけではない",
+      "j": 3,
+      "de": "わけではない: es ist nicht so, dass …",
+      "ex": "{料理|りょうり}がきらいなわけではない。",
+      "exDe": "Es ist nicht so, dass ich ungern koche."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "ことにする: sich vornehmen.",
+      "ex": "{毎朝|まいあさ}{歩|ある}くことにした。",
+      "exDe": "Ich habe beschlossen, jeden Morgen zu gehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "てからでもおそくない: auch nachdem … ist es nicht zu spät.",
+      "ex": "{調|しら}べてから{決|き}めてもおそくない。",
+      "exDe": "Es reicht, nach dem Nachsehen zu entscheiden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前の{筆者|ひっしゃ}がつぎつぎに意見を言ったのは、なぜか。",
+      "qDe": "Warum gab die Person früher ständig ihre Meinung ab?",
+      "options": ["相手の力になりたいと思っていたから", "友人の話を早く終わらせたかったから", "{自分|じぶん}の{悩|なや}みも聞いてほしかったから", "友人に答えを求められていたから"],
+      "answer": 0,
+      "explain": "Satz 2: aus dem Wunsch zu helfen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Umschreibt 役に立ちたいという気持ち.",
+          "ja": "助けたかったからです。",
+          "stellen": [[1, "役に立ちたいという気持ち"]]
+        },
+        {
+          "de": "Ein Wunsch, das Gespräch abzukürzen, steht nicht da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von eigenen Sorgen ist nicht die Rede.",
+          "ja": "{自分|じぶん}の{悩|なや}みの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Freund wollte gerade keine Antwort.",
+          "ja": "友人は答えがほしくなかったのです。",
+          "stellen": [[2, "答えがほしいわけではない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "友人が望んでいたのは、どんなことか。",
+      "qDe": "Was hatte sich der Freund gewünscht?",
+      "options": ["よい解決の方法を教えてもらうこと", "口に出すことで、頭の中をまとめること", "{筆者|ひっしゃ}の{悩|なや}みをくわしく知ること", "だれにも話さずに一人で考えること"],
+      "answer": 1,
+      "explain": "Satz 4: beim Reden die Gedanken ordnen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Genau das wollte der Freund nicht.",
+          "ja": "答えはいらなかったのです。",
+          "stellen": [[2, "答えがほしいわけではない"]]
+        },
+        {
+          "de": "Umschreibt 話しながら、自分の考えを整理したかった.",
+          "ja": "話して考えをまとめたかったのです。",
+          "stellen": [[3, "話しながら、自分の考えを整理したかった"]]
+        },
+        {
+          "de": "Das kommt nicht vor.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Freund wollte ja reden.",
+          "ja": "友人は話したかったのです。",
+          "stellen": [[3, "話しながら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "聞き方を変えた後、相手はどうなることが多くなったか。",
+      "qDe": "Wie ging es dem Gegenüber danach oft?",
+      "options": ["前よりも長くなやむようになる", "{筆者|ひっしゃ}にアドバイスをするようになる", "自ら{結論|けつろん}を出して、晴れた表情になる", "質問に答えるのをいやがるようになる"],
+      "answer": 2,
+      "explain": "Satz 7: selbst eine Antwort finden und erleichtert gehen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Wirkung ist gegenteilig.",
+          "ja": "すっきりして帰ります。",
+          "stellen": [[6, "すっきりした顔"]]
+        },
+        {
+          "de": "Das steht nicht im Text.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 自分で答えを見つけ、すっきりした顔.",
+          "ja": "{自分|じぶん}で答えを見つけます。",
+          "stellen": [[6, "自分で答えを見つけ、すっきりした顔"]]
+        },
+        {
+          "de": "Eine Abneigung gegen Fragen kommt nicht vor.",
+          "ja": "いやがる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["相談されても、意見は決して言ってはいけない", "{悩|なや}みは、早く答えを出すほど{軽|かる}くなる", "友人の相談には、質問をしないほうがよい", "静かに耳をかたむけることも、{立派|りっぱ}な手助けになる"],
+      "answer": 3,
+      "explain": "Satz 8 und 9: Zuhören ist selbst Hilfe.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Rat ist manchmal nötig, wenn darum gebeten wird.",
+          "ja": "アドバイスが必要なときもあります。",
+          "stellen": [[7, "アドバイスが必要なときもある"]]
+        },
+        {
+          "de": "Der Text rät, erst bis zum Ende zuzuhören.",
+          "ja": "まず最後まで聞きます。",
+          "stellen": [[4, "まず最後まで話を聞く"]]
+        },
+        {
+          "de": "Unklare Punkte werden erfragt.",
+          "ja": "{分|わ}からない点は質問します。",
+          "stellen": [[5, "分からない点だけを質問する"]]
+        },
+        {
+          "de": "Umschreibt だまって聞くことは、何もしないことではない.",
+          "ja": "聞くことも助けになります。",
+          "stellen": [[8, "だまって聞くことは、何もしないことではない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

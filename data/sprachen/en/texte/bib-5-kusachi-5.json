@@ -1,0 +1,151 @@
+{
+ "titel": "A patch left unmown",
+ "woerter": {
+  "Gras, Kräuter": "grasses",
+  "(Objekt)": "(object)",
+  "bewahren": "to keep",
+  "Ort": "place",
+  "Nachbarschaft": "neighbourhood",
+  "(Zugehörigkeit)": "(of)",
+  "Park": "park",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "mähen": "to mow",
+  "und": "and",
+  "schreiben": "to write",
+  "Schild": "signboard",
+  "(Subjekt)": "(subject)",
+  "stehen": "to stand",
+  "Pflege": "care",
+  "(手入れが行き届く = gut gepflegt sein)": "to be thorough",
+  "zu sehen sein": "to be visible",
+  "für, zum Zweck": "for, in order to",
+  "anfangs": "at first",
+  "(Thema)": "(topic)",
+  "Beschwerde": "complaint",
+  "auch": "also",
+  "es gibt, sein": "there is, to be",
+  "sagen": "to say",
+  "jedoch": "however",
+  "Sommer": "summer",
+  "sich nähern": "to approach",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Heuschrecke": "grasshopper",
+  "(Partikel: und)": "(particle: and)",
+  "Schmetterling": "butterfly",
+  "Ansammlung": "collection",
+  "Kind": "child",
+  "Beobachtung": "observation",
+  "besuchen": "to visit",
+  "werden": "to become",
+  "kurz": "short",
+  "freier Platz": "open square",
+  "gut begehbar": "easy to walk on",
+  "Sache, Ding": "thing",
+  "klein": "small",
+  "Lebewesen": "living thing",
+  "(身に付く = sich aneignen)": "(身に付く = to acquire)",
+  "verstecken": "to hide",
+  "Lücke": "gap",
+  "fast (alles)": "almost",
+  "nicht; es gibt nicht": "not; there is not",
+  "eine Ecke": "a corner",
+  "Insekt": "insect",
+  "にとって = für": "にとって = for",
+  "Mahlzeit": "meal",
+  "Platz": "seat",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(であり = ist … und)": "(であり = is … and)",
+  "Ei": "egg",
+  "(Eier) legen, gebären": "to lay, give birth",
+  "auch, selbst": "even",
+  "とは限らない = nicht unbedingt": "とは限らない = not necessarily",
+  "Pflege, Verwaltung": "upkeep, management",
+  "ganz und gar": "completely",
+  "aufhören": "to stop",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "Weg, Route": "route",
+  "hinausragen": "to stick out",
+  "Teil": "part",
+  "schneiden": "to cut",
+  "Herbst": "autumn",
+  "einmal": "once",
+  "Gesamtheit": "the whole group",
+  "Mensch, Person": "person",
+  "benutzen": "to use",
+  "aufteilen": "to divide",
+  "Sache; das, was …": "thing; the act of …",
+  "beides": "both",
+  "Ziel": "aim",
+  "erfüllen können": "can fulfil",
+  "sauber, schön": "clean",
+  "verschönern, in Ordnung bringen": "to tidy, to arrange",
+  "nur": "only",
+  "Natur": "nature",
+  "wichtig; 大切にする = schätzen": "precious; 大切にする = to cherish",
+  "tun, machen": "to do",
+  "Methode": "method",
+  "weil": "because",
+  "begrenzen": "to limit"
+ },
+ "fragen": [
+  {
+   "frage": "What happened at first?",
+   "erklaerung": "Sentence 2: complaints because it looked neglected.",
+   "gruende": [
+    "Children came only as summer approached.",
+    "Care continues elsewhere.",
+    "No donations appear.",
+    "It restates complaints about apparent neglect."
+   ]
+  },
+  {
+   "frage": "What is the weakness of the mown lawn?",
+   "erklaerung": "Sentence 4: hardly any hiding places.",
+   "gruende": [
+    "It is in fact easy to walk there.",
+    "It restates the lack of hiding gaps.",
+    "Water is not mentioned.",
+    "Costs are not mentioned."
+   ]
+  },
+  {
+   "frage": "Which is true about the maintenance?",
+   "erklaerung": "Sentence 7: trim overhangs and mow once in autumn.",
+   "gruende": [
+    "Care has not stopped.",
+    "Replanting is not mentioned.",
+    "It restates trimming paths and an autumn mow.",
+    "No such mowing is described."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentence 9: tidiness is not the only way to care for nature.",
+   "gruende": [
+    "It restates that tidying is not the only way.",
+    "The text argues for dividing the space.",
+    "People should keep using the park.",
+    "Despite early complaints the effort is praised."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ものの: although.",
+   "beispiel": "I bought it but have not used it yet."
+  },
+  "g2": {
+   "bedeutung": "とは限らない: not necessarily.",
+   "beispiel": "Expensive things are not necessarily good."
+  }
+ },
+ "saetze": {
+  "1": "Because it looked neglected, there were reportedly complaints at first.",
+  "2": "But as summer approached, grasshoppers and butterflies gathered there, and children came to watch them.",
+  "3": "A closely mown lawn is easy to walk on, but offers small creatures almost nowhere to hide.",
+  "5": "That said, upkeep hasn't been abandoned altogether.",
+  "6": "Growth spilling onto the paths is cut, and once each autumn the whole area is mown.",
+  "7": "By separating space for people from space for wildlife, both aims can be met.",
+  "8": "Keeping things neat isn't necessarily the only way to care for nature."
+ }
+}

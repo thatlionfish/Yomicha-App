@@ -1,0 +1,407 @@
+{
+  "id": "bib-5-yukkuri-5",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Langsam sprechen als Rücksicht",
+  "title": [
+    {"t": "ゆっくり", "g": "in Ruhe"},
+    {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+    {"t": "と", "g": "und"},
+    {"t": "いう", "g": "sagen", "j": 5},
+    {"t": "思いやり", "r": "おもいやり", "ruby": [["思", "おも"], ["いやり", ""]], "g": "Rücksicht, Mitgefühl"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "発表", "r": "はっぴょう", "g": "Vortrag, Referat", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "緊張", "r": "きんちょう", "g": "Anspannung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "早口", "r": "はやくち", "g": "schnelles Sprechen", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele sprechen unwillkürlich schnell, wenn sie bei einem Vortrag nervös sind."
+    },
+    {
+      "tokens": [
+        {"t": "本人", "r": "ほんにん", "g": "die Person selbst", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一生", "r": "いっしょう", "g": "(一生けんめい = mit aller Kraft)", "j": 3},
+        {"t": "けんめい", "g": "eifrig", "j": 2},
+        {"t": "伝えている", "r": "つたえている", "ruby": [["伝", "つた"], ["えている", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "追う", "r": "おう", "ruby": [["追", "お"], ["う", ""]], "g": "folgen", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "疲れて", "r": "つかれて", "ruby": [["疲", "つか"], ["れて", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch wenn man selbst glaubt, sich nach Kräften mitzuteilen, ermüdet das Publikum schon beim Folgen."
+    },
+    {
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "専門的", "r": "せんもんてき", "g": "fachlich"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なおさら", "g": "umso mehr", "j": 1, "gr": "g1"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "学生", "r": "がくせい", "g": "Studierende", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "聞き手", "r": "ききて", "ruby": [["聞", "き"], ["き", ""], ["手", "て"]], "g": "Zuhörer"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取れる", "r": "とれる", "ruby": [["取", "と"], ["れる", ""]], "g": "abgehen", "j": 3},
+        {"t": "速さ", "r": "はやさ", "ruby": [["速", "はや"], ["さ", ""]], "g": "Schnelligkeit"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話すように", "r": "はなすように", "ruby": [["話", "はな"], ["すように", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "助言", "r": "じょげん", "g": "Rat", "j": 1},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine Lehrkraft rät den Studierenden: „Sprecht so schnell, dass man mitschreiben kann.“"
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "スピード", "g": "Tempo"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "落とす", "r": "おとす", "ruby": [["落", "お"], ["とす", ""]], "g": "herunterschlagen", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "一", "r": "ひと", "g": "eins", "j": 5},
+        {"t": "呼吸", "r": "こきゅう", "g": "Atmung", "j": 3},
+        {"t": "置く", "r": "おく", "ruby": [["置", "お"], ["く", ""]], "g": "legen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "効果的", "r": "こうかてき", "g": "wirksam"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wirksam sei nicht nur, langsamer zu werden, sondern auch vor wichtigen Punkten einmal Luft zu holen."
+    },
+    {
+      "tokens": [
+        {"t": "間", "r": "ま", "g": "Zeitraum, Zwischenraum", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "聞き手", "r": "ききて", "ruby": [["聞", "き"], ["き", ""], ["手", "て"]], "g": "Zuhörer"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "整理", "r": "せいり", "g": "ordnen", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "備える", "r": "そなえる", "ruby": [["備", "そな"], ["える", ""]], "g": "sich vorbereiten", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine Pause erlaubt dem Publikum, das Bisherige zu ordnen und sich auf das Folgende vorzubereiten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "量", "r": "りょう", "g": "Menge", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "決断", "r": "けつだん", "g": "Entschluss", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Um langsam zu sprechen, braucht es auch die Entscheidung, weniger zu vermitteln."
+    },
+    {
+      "tokens": [
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "盛り込もう", "r": "もりこもう", "ruby": [["盛", "も"], ["り", ""], ["込", "こ"], ["もう", ""]], "b": "盛り込む", "g": "hineinpacken"},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "足りなく", "r": "たりなく", "ruby": [["足", "た"], ["りなく", ""]], "b": "足りる", "g": "genügen", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Gerade weil man alles hineinpacken will, reicht die Zeit nicht."
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "省く", "r": "はぶく", "ruby": [["省", "はぶ"], ["く", ""]], "g": "weglassen", "j": 3},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝えたい", "r": "つたえたい", "ruby": [["伝", "つた"], ["えたい", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "明らかに", "r": "あきらかに", "ruby": [["明", "あき"], ["らかに", ""]], "b": "明らか", "g": "klar", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "話し方", "r": "はなしかた", "ruby": [["話", "はな"], ["し", ""], ["方", "かた"]], "g": "Sprechweise"},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "気づかい", "r": "きづかい", "ruby": [["気", "き"], ["づかい", ""]], "g": "Rücksicht"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "zuhören", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "敬意", "r": "けいい", "g": "Respekt", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "ほか", "g": "andere", "j": 5, "gr": "g2"},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "gr": "g2", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Auf die Sprechweise zu achten ist nichts anderes als Respekt gegenüber den Zuhörenden."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "なおさら",
+      "j": 2,
+      "de": "„umso mehr“.",
+      "ex": "{雨|あめ}の{日|ひ}はなおさら{注意|ちゅうい}が{必要|ひつよう}だ。",
+      "exDe": "An Regentagen ist umso mehr Vorsicht nötig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にほかならない",
+      "j": 2,
+      "de": "„ist nichts anderes als“.",
+      "ex": "{成功|せいこう}は{努力|どりょく}の{結果|けっか}にほかならない。",
+      "exDe": "Der Erfolg ist nichts anderes als das Ergebnis der Mühe."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "早口で発表すると、聞く側はどうなるか。",
+      "qDe": "Was passiert bei schnellem Vortrag?",
+      "options": ["話し手の{緊張|きんちょう}が伝わり、安心して聞けるようになる。", "話についていくことに力を使い、くたびれてしまう。", "短い時間で多くを学べて、満足するようになる。", "メモを取る量が増えて、理解が深くなる。"],
+      "answer": 1,
+      "explain": "Satz 2: Dem Inhalt zu folgen ermüdet.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Beruhigend wirkt es nicht.",
+          "ja": "安心する話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: schon das Mithalten erschöpft.",
+          "ja": "内容を追うだけで疲れます。",
+          "stellen": [[1, "内容を追うだけで疲れて"]]
+        },
+        {
+          "de": "Ein Gewinn wird nicht behauptet.",
+          "ja": "満足するとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mitschreiben wird gerade schwer.",
+          "ja": "速いとメモが取れません。",
+          "stellen": [[3, "メモを取れる速さ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "大事な点の前で一呼吸置くと、どんな効果があるか。",
+      "qDe": "Was bewirkt die Atempause?",
+      "options": ["話し手が、{原稿|げんこう}を見直す時間を{十分|じゅうぶん}に取れる。", "発表の全体の時間が、予定より短くなる。", "聞き手が、途中で自由に意見を言えるようになる。", "聞く人が内容をまとめ、続きを聞く準備ができる。"],
+      "answer": 3,
+      "explain": "Satz 6: Zuhörende ordnen und bereiten sich vor.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Um das Manuskript geht es nicht.",
+          "ja": "{原稿|げんこう}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Kürzer wird es dadurch nicht.",
+          "ja": "時間が短くなる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zwischenfragen sind nicht gemeint.",
+          "ja": "意見を言う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Ordnen und Sich-Einstellen.",
+          "ja": "内容を{整理|せいり}して、次に備えられます。",
+          "stellen": [[5, "整理し、次の話に備える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ゆっくり話すために必要になることは何か。",
+      "qDe": "Was braucht es noch?",
+      "options": ["{盛|も}り{込|こ}む話の量を、思い切ってしぼること。", "発表の時間を、先生に延ばしてもらうこと。", "{専門的|せんもんてき}な言葉を、できるだけ多く使うこと。", "{原稿|げんこう}をすべて暗記してから話し始めること。"],
+      "answer": 0,
+      "explain": "Satz 7: die Stoffmenge reduzieren.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Das umschreibt: weniger Stoff hineinpacken.",
+          "ja": "伝える量を減らすことです。",
+          "stellen": [[6, "伝える量を減らす"]]
+        },
+        {
+          "de": "Mehr Zeit zu erbitten wird nicht vorgeschlagen.",
+          "ja": "時間を延ばす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Fachwörter werden nicht empfohlen.",
+          "ja": "言葉を増やす話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Auswendiglernen kommt nicht vor.",
+          "ja": "暗記の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["発表では、できるだけ多くの情報を伝えるべきだ。", "{緊張|きんちょう}する人は、人前で話すのを{避|さ}けたほうがよい。", "聞きやすく話す工夫は、相手を大切にする{態度|たいど}である。", "話の速さは、内容の理解にはあまり関係がない。"],
+      "answer": 2,
+      "explain": "Satz 10: Rücksicht beim Sprechen ist Respekt.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Weniger ist laut Text oft besser.",
+          "ja": "量を減らすことも必要です。",
+          "stellen": [[6, "減らす決断"]]
+        },
+        {
+          "de": "Vermeiden wird nicht empfohlen.",
+          "ja": "{避|さ}けろとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt den Schlusssatz.",
+          "ja": "話し方の{配慮|はいりょ}は敬意です。",
+          "stellen": [[9, "聞いてくれる人への敬意"]]
+        },
+        {
+          "de": "Das Tempo ist gerade entscheidend.",
+          "ja": "速いと聞き手が疲れます。",
+          "stellen": [[1, "疲れてしまう"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

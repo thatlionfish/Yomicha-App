@@ -1,0 +1,100 @@
+{
+ "titel": "Restaurant work",
+ "woerter": {
+  "Restaurant": "restaurant",
+  "(Zugehörigkeit)": "(of)",
+  "Arbeit": "work",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Woche": "week",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "dreimal": "three times",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "arbeiten": "to work",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "aus": "from",
+  "neun Uhr": "nine o'clock",
+  "bis": "until",
+  "ist": "is",
+  "Gast": "customer",
+  "Wasser": "water",
+  "(Objekt)": "(object)",
+  "hinausstellen": "to put out",
+  "Essen, Gericht": "dish",
+  "tragen": "to carry",
+  "Speisekarte": "menu",
+  "Name": "name",
+  "sich merken": "to memorise",
+  "(Subjekt)": "(subject)",
+  "anstrengend": "tough",
+  "(Vergangenheit)": "(past)",
+  "auch, selbst": "even",
+  "jetzt": "now",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "kein Problem": "no problem",
+  "danach": "after",
+  "essen": "to eat",
+  "Reis, Essen": "rice, meal",
+  "sehr": "very",
+  "lecker": "tasty"
+ },
+ "fragen": [
+  {
+   "frage": "How many times a week?",
+   "erklaerung": "Sentence 1: three times.",
+   "gruende": [
+    "Not once.",
+    "Correct: three times.",
+    "Five is the time.",
+    "Nine is the time."
+   ]
+  },
+  {
+   "frage": "What does the job involve?",
+   "erklaerung": "Sentence 3: serving water and food.",
+   "gruende": [
+    "No cooking.",
+    "No dishwashing.",
+    "Names are only memorised.",
+    "Correct: serving water and food."
+   ]
+  },
+  {
+   "frage": "What was hard at first?",
+   "erklaerung": "Sentence 4: learning menu names.",
+   "gruende": [
+    "Correct: learning menu names.",
+    "Work is in the evening.",
+    "No letters.",
+    "No money."
+   ]
+  },
+  {
+   "frage": "How is 九時 read?",
+   "erklaerung": "九時 is read くじ.",
+   "gruende": [
+    "きゅうじつ is written 休日.",
+    "くがつ is written 九月.",
+    "Correct: 九時 is read くじ.",
+    "ここのつ is written 九つ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + いる: ongoing or habitual action",
+   "beispiel": "My brother works at a bank."
+  },
+  "g2": {
+   "bedeutung": "Noun + の後で: after …",
+   "beispiel": "Let's meet after class."
+  }
+ },
+ "saetze": {
+  "0": "I work at a restaurant three times a week.",
+  "1": "The shift is from five to nine in the evening.",
+  "2": "I serve water to customers and carry the dishes.",
+  "3": "Memorizing the names on the menu was hard."
+ }
+}

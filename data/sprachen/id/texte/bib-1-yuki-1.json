@@ -1,0 +1,105 @@
+{
+ "titel": "Salju pertama",
+ "woerter": {
+  "zum ersten Mal": "untuk pertama kali",
+  "Schnee": "salju",
+  "heute Morgen": "tadi pagi",
+  "Fenster": "jendela",
+  "aus, von": "dari",
+  "draußen": "luar",
+  "sehen, schauen": "melihat, memandang",
+  "Garten": "halaman, taman",
+  "Auto": "mobil",
+  "weiß": "putih",
+  "werden": "menjadi",
+  "ich": "aku",
+  "Land, Heimat": "negara, negara asal",
+  "fallen (Schnee, Regen)": "turun (salju, hujan)",
+  "sein (höflich)": "adalah (sopan)",
+  "Pullover": "sweter",
+  "anziehen": "memakai (baju)",
+  "sofort": "segera",
+  "hinausgehen": "keluar",
+  "Nachbar-, nebenan": "tetangga, sebelah",
+  "die Kinder": "anak-anak",
+  "zusammen": "bersama",
+  "klein": "kecil",
+  "Daruma-Figur; ゆきだるま = Schneemann": "boneka Daruma; ゆきだるま = orang-orangan salju",
+  "bauen, machen": "membuat",
+  "Hand": "tangan",
+  "sehr": "sangat",
+  "kalt": "dingin",
+  "lustig, schön": "menyenangkan",
+  "Zuhause": "rumah (sendiri)",
+  "zurückkommen": "pulang",
+  "warm": "hangat",
+  "Kakao": "cokelat panas",
+  "trinken": "minum"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa baru kali ini “aku” melihat salju?",
+   "erklaerung": "Kalimat 3 dan 4: di negara asal tidak turun salju, jadi ini pertama kalinya.",
+   "gruende": [
+    "Teks tidak menyebut kapan “aku” biasanya bangun.",
+    "わたしの国では、ゆきがふりません – di negara asal tidak ada salju.",
+    "Teks tidak mengatakan “aku” tidak pernah keluar.",
+    "Jendela hanya disebut untuk pagi ini, bukan sebagai alasan."
+   ]
+  },
+  {
+   "frage": "Apa yang “aku” lakukan di luar?",
+   "erklaerung": "Kalimat 6: membuat orang-orangan salju bersama anak tetangga – jadi bermain salju.",
+   "gruende": [
+    "Mobil hanya tampak putih – tidak disebut saljunya dibersihkan.",
+    "“Aku” tidak sendirian, melainkan bersama anak-anak, dan tidak ada yang berjalan-jalan.",
+    "Membuat orang-orangan salju dengan anak tetangga berarti bermain salju dengan anak-anak di dekat rumah.",
+    "Tidak ada telepon dalam teks."
+   ]
+  },
+  {
+   "frage": "Mana yang sesuai dengan teks?",
+   "erklaerung": "Kalimat 7: tangan sangat dingin, tetapi menyenangkan.",
+   "gruende": [
+    "Salah: ini pertama kalinya.",
+    "つめたかったですが、たのしかったです – dingin, tetapi menyenangkan.",
+    "Bukan hanya mobil, halaman juga putih.",
+    "Di rumah minum cokelat hangat, bukan yang dingin."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 白い?",
+   "erklaerung": "白い dibaca しろい (putih).",
+   "gruende": [
+    "白い = しろい, putih.",
+    "くろい adalah hitam (黒い).",
+    "あおい adalah biru (青い).",
+    "しら hanya muncul dalam beberapa kata gabungan; kata sifatnya しろい."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata sifat-い tanpa い + くなる: “menjadi …”.",
+   "beispiel": "Langit menjadi gelap."
+  },
+  "g2": {
+   "bedeutung": "“karena itu”: menyebut akibat dari kalimat sebelumnya.",
+   "beispiel": "Besok libur. Karena itu, saya akan tidur sepuasnya."
+  },
+  "g3": {
+   "bedeutung": "が di antara dua bagian kalimat: “…, tetapi …”.",
+   "beispiel": "Kamar ini kecil, tetapi bagus."
+  }
+ },
+ "saetze": {
+  "0": "Tadi pagi saya melihat ke luar jendela.",
+  "1": "Halaman dan mobil sudah menjadi putih.",
+  "2": "Di negara saya tidak turun salju.",
+  "3": "Jadi, itu pertama kalinya saya melihat salju.",
+  "4": "Saya memakai sweter dan langsung keluar.",
+  "5": "Bersama anak-anak tetangga, saya membuat boneka salju kecil.",
+  "6": "Tangan saya sangat dingin, tetapi menyenangkan.",
+  "7": "Sesampai di rumah, saya minum cokelat hangat."
+ }
+}

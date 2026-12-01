@@ -1,0 +1,305 @@
+{
+  "id": "bib-2-matsurivol-2",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Helfen beim Fest",
+  "title": [
+    {"t": "おまつり", "g": "Fest", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "てつだい", "g": "Mithilfe", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おまつり", "g": "Fest", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "てつだい", "g": "Mithilfe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕事", "r": "しごと", "g": "Aufgabe", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "金魚すくい", "r": "きんぎょすくい", "ruby": [["金魚", "きんぎょ"], ["すくい", ""]], "g": "Goldfischfangen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "wie es geht"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教える", "r": "おしえる", "ruby": [["教", "おし"], ["える", ""]], "g": "erklären", "j": 5},
+        {"t": "こと", "g": "(macht aus Verb ein Nomen)", "j": 4},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Meine Aufgabe war, kleinen Kindern zu zeigen, wie man Goldfische fängt."
+    },
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しんぱい", "g": "Sorge"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "Kinder"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "よく", "g": "oft", "j": 5},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "zuhören", "j": 5},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich hatte Sorge, es auf Japanisch zu erklären, aber die Kinder haben gut zugehört."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "上手に", "r": "じょうずに", "ruby": [["上手", "じょうず"], ["に", ""]], "b": "上手", "g": "geschickt", "j": 5},
+        {"t": "すくえなくて", "b": "すくえる", "g": "schöpfen können"},
+        {"t": "なく", "b": "ない", "g": "weinen", "j": 5},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "やらせて", "b": "やる", "g": "machen", "j": 5, "gr": "g1"},
+        {"t": "あげました", "b": "あげる", "g": "(für jemanden) tun", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Kinder, die weinten, weil sie keinen erwischten, durften es noch einmal versuchen."
+    },
+    {
+      "tokens": [
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Viertel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つめたい", "g": "kalt", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als die Zeit um war, haben mir Leute aus der Stadt kalten Tee gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "うれしかった", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "„Wir zählen nächstes Jahr wieder auf dich“, hieß es, und ich habe mich sehr gefreut."
+    },
+    {
+      "tokens": [
+        {"t": "おまつり", "g": "Fest", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5, "gr": "g2"},
+        {"t": "だけ", "g": "nur", "gr": "g2"},
+        {"t": "より", "g": "von (Absender)", "gr": "g2"},
+        {"t": "さんか", "g": "Teilnahme", "j": 3, "gr": "g2"},
+        {"t": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "ほう", "g": "ほうが = eher (Vergleich)", "j": 3, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "思い出", "r": "おもいで", "ruby": [["思", "おも"], ["い", ""], ["出", "で"]], "g": "Erinnerung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のこる", "g": "bleiben", "j": 4},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich glaube, ein Fest bleibt besser in Erinnerung, wenn man mitmacht, als wenn man nur zuschaut."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜させてあげる",
+      "j": 4,
+      "de": "Kausativ て + あげる: jemandem erlauben.",
+      "ex": "{弟|おとうと}にゲームをさせてあげた。",
+      "exDe": "Ich ließ meinen Bruder spielen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜より〜ほうが",
+      "j": 4,
+      "de": "A より B ほうが: B ist … als A.",
+      "ex": "{読|よ}むより{聞|き}くほうが{好|す}きです。",
+      "exDe": "Hören mag ich lieber als Lesen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」の仕事は何でしたか。",
+      "qDe": "Was war die Aufgabe?",
+      "options": ["金魚を売ること", "お茶を作ること", "町の人を{案内|あんない}すること", "おさない子たちに{遊|あそ}び{方|かた}をしめすこと"],
+      "answer": 3,
+      "explain": "Satz 2: Kindern das Spiel erklären.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Verkauft wird nicht.",
+          "ja": "売る仕事ではありません。",
+          "stellen": [[1, "金魚すくい"]]
+        },
+        {
+          "de": "Den Tee bekam „ich“.",
+          "ja": "お茶はもらいました。",
+          "stellen": [[4, "お茶をくれました"]]
+        },
+        {
+          "de": "Eine Führung kommt nicht vor.",
+          "ja": "{案内|あんない}はしていません。",
+          "stellen": [[4, "町の人が"]]
+        },
+        {
+          "de": "Umschreibt やり方を教える.",
+          "ja": "{遊|あそ}び{方|かた}を教えます。",
+          "stellen": [[1, "金魚すくいのやり方を教えること"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめ、「わたし」がしんぱいだったのは何ですか。",
+      "qDe": "Was bereitete anfangs Sorge?",
+      "options": ["子どもがなくかどうか", "ことばがうまくつたわるかどうか", "お茶が足りるかどうか", "金魚がにげるかどうか"],
+      "answer": 1,
+      "explain": "Satz 3: auf Japanisch erklären.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Weinen kam erst während des Spiels.",
+          "ja": "なくのは後の話です。",
+          "stellen": [[3, "なく子には"]]
+        },
+        {
+          "de": "Umschreibt 日本語でせつめいする.",
+          "ja": "日本語で話すことです。",
+          "stellen": [[2, "日本語でせつめいするのはしんぱいでした"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いていません。",
+          "stellen": [[4, "お茶"]]
+        },
+        {
+          "de": "Fliehende Fische kommen nicht vor.",
+          "ja": "にげる話はありません。",
+          "stellen": [[1, "金魚"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おまつりについて、「わたし」はどう考えていますか。",
+      "qDe": "Wie denkt „ich“ über das Fest?",
+      "options": ["{自分|じぶん}も何かする方が、心にのこる", "見ているだけが{一番|いちばん}楽しい", "おまつりは{大変|たいへん}なので行かないほうがいい", "日本のおまつりは子どもだけのものだ"],
+      "answer": 0,
+      "explain": "Satz 7: Mitmachen bleibt stärker in Erinnerung.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Umschreibt さんかするほうが.",
+          "ja": "さんかすると思い出にのこります。",
+          "stellen": [[6, "見るだけよりさんかするほうが思い出にのこる"]]
+        },
+        {
+          "de": "Das Gegenteil.",
+          "ja": "さんかするほうがいいです。",
+          "stellen": [[6, "見るだけより"]]
+        },
+        {
+          "de": "Es war schön.",
+          "ja": "うれしかったです。",
+          "stellen": [[5, "うれしかった"]]
+        },
+        {
+          "de": "So eine Aussage fehlt.",
+          "ja": "そうは言っていません。",
+          "stellen": [[1, "小さい子ども"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「やらせてあげました」の意味はどれですか。",
+      "qDe": "Was heißt „やらせてあげました“?",
+      "options": ["むりにやらせた", "代わりにやった", "してもいいようにした", "やめさせた"],
+      "answer": 2,
+      "explain": "Erlauben, es zu tun.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Zwang ist hier nicht gemeint.",
+          "ja": "いやなことをさせたのではありません。",
+          "stellen": [[3, "やらせて"]]
+        },
+        {
+          "de": "„Ich“ tat es nicht selbst.",
+          "ja": "子どもがしました。",
+          "stellen": [[3, "やらせて"]]
+        },
+        {
+          "de": "させてあげる: jemandem ermöglichen.",
+          "ja": "できるようにした、という意味です。",
+          "stellen": [[3, "もう一度やらせてあげました"]]
+        },
+        {
+          "de": "Verbieten ist das Gegenteil.",
+          "ja": "はんたいです。",
+          "stellen": [[3, "やらせて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

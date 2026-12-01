@@ -1,0 +1,269 @@
+{
+  "id": "bib-1-sentaku-1",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Wäsche am Sonntag",
+  "title": [
+    {"t": "日よう", "r": "にちよう", "ruby": [["日", "にち"], ["よう", ""]], "g": "(日よう日 = Sonntag)"},
+    {"t": "日", "r": "び", "g": "Tag", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "せんたく", "g": "Wäsche", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "日よう", "r": "にちよう", "ruby": [["日", "にち"], ["よう", ""]], "g": "(日よう日 = Sonntag)"},
+        {"t": "日", "r": "び", "g": "Tag", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "シャツ", "g": "Hemd", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "あらいました", "b": "あらう", "g": "waschen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich habe viele Hemden und Handtücher gewaschen."
+    },
+    {
+      "tokens": [
+        {"t": "ベランダ", "g": "Balkon"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "hinausstellen", "j": 5},
+        {"t": "、"},
+        {"t": "かわく", "g": "trocknen", "j": 4, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "を", "g": "(Objekt)", "gr": "g1"},
+        {"t": "まちます", "b": "まつ", "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ちかく", "b": "ちかい", "g": "Nähe; 〜のちかく = in der Nähe von …", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Mittags habe ich in einem Laden in der Nähe Brot gekauft."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "ごろ", "g": "etwa um", "j": 5},
+        {"t": "、"},
+        {"t": "そら", "g": "Himmel", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "くらく", "b": "くらい", "g": "dunkel", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Gegen drei Uhr nachmittags wurde der Himmel dunkel."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ふる", "g": "fallen", "j": 5, "gr": "g2"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "いそいで", "b": "いそぐ", "g": "sich beeilen", "j": 4},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れました", "r": "いれました", "ruby": [["入", "い"], ["れました", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bevor es regnete, habe ich alles schnell hereingeholt."
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あらった", "b": "あらう", "g": "waschen", "j": 5},
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つかいました", "b": "つかう", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のを待つ",
+      "j": 4,
+      "de": "Verb + のを: das … (als Objekt).",
+      "ex": "バスが{来|く}るのを{待|ま}ちます。",
+      "exDe": "Ich warte, dass der Bus kommt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜前に",
+      "j": 5,
+      "de": "Verb (Wörterbuchform) + 前に: bevor …",
+      "ex": "ねる{前|まえ}に{本|ほん}を{読|よ}みます。",
+      "exDe": "Vor dem Schlafen lese ich."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あさ、この人は何をしましたか。",
+      "qDe": "Was tat die Person morgens?",
+      "options": ["ちかくの山にのぼりました。", "パンを{自分|じぶん}で{作|つく}りました。", "ふくやタオルをあらいました。", "シャツをみせでかいました。"],
+      "answer": 2,
+      "explain": "Satz 2: Wäsche gewaschen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Berg kommt nicht vor.",
+          "ja": "山は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Brot wurde mittags gekauft.",
+          "ja": "パンはひるにかいました。",
+          "stellen": [[3, "パンを買いました"]]
+        },
+        {
+          "de": "Richtig: Hemden und Handtücher wurden gewaschen.",
+          "ja": "シャツやタオルをあらいました。",
+          "stellen": [[1, "シャツやタオル"]]
+        },
+        {
+          "de": "Die Hemden wurden gewaschen, nicht gekauft.",
+          "ja": "シャツはあらいました。",
+          "stellen": [[1, "あらいました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ひる、この人はどこへ行きましたか。",
+      "qDe": "Wohin ging die Person mittags?",
+      "options": ["いえから{近|ちか}いみせ", "{遠|とお}いデパート", "えきの中のレストラン", "友だちのいえ"],
+      "answer": 0,
+      "explain": "Satz 4: in einen Laden in der Nähe.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: Brot aus dem Laden in der Nähe.",
+          "ja": "ちかくのみせに行きました。",
+          "stellen": [[3, "ちかくの店"]]
+        },
+        {
+          "de": "Ein Kaufhaus kommt nicht vor.",
+          "ja": "デパートは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Restaurant kommt nicht vor.",
+          "ja": "レストランは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Freunde kommen nicht vor.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "どうして、いそいで中に入れましたか。",
+      "qDe": "Warum wurde die Wäsche schnell hereingeholt?",
+      "options": ["{夜|よる}になったから", "{風|かぜ}でよごれたから", "出かける時間になったから", "雨になりそうだったから"],
+      "answer": 3,
+      "explain": "Sätze 5 und 6: Es sah nach Regen aus.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Es war erst 15 Uhr.",
+          "ja": "まだ三時ごろです。",
+          "stellen": [[4, "午後三時ごろ"]]
+        },
+        {
+          "de": "Schmutz wird nicht genannt.",
+          "ja": "よごれたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ausgehen kommt nicht vor.",
+          "ja": "出かける話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Der Himmel wurde dunkel, Regen drohte.",
+          "ja": "雨がふりそうでした。",
+          "stellen": [[5, "雨がふる前に"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「午後」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 午後?",
+      "options": ["ごぜん", "ごご", "ひる", "ゆうがた"],
+      "answer": 1,
+      "explain": "午後 liest man ごご.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "ごぜん ist 午前, Vormittag.",
+          "ja": "ごぜんは午前です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: ごご heißt Nachmittag.",
+          "ja": "午後（ごご）はひるの後です。",
+          "stellen": [[4, "午後"]]
+        },
+        {
+          "de": "ひる schreibt man ひる.",
+          "ja": "ひるはひると書きます。",
+          "stellen": []
+        },
+        {
+          "de": "ゆうがた ist der Abend, ein anderes Wort.",
+          "ja": "ゆうがたは別の言葉です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bib-0-juice-0",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Der Saftstand",
+  "title": [
+    {"t": "ジュース", "g": "Saft", "j": 3},
+    {"t": "スタンド", "g": "Stand", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "オレンジジュース", "g": "Orangensaft"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "アップル", "g": "Apfel"},
+        {"t": "ジュース", "g": "Saft", "j": 3}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "バナナ", "g": "Banane"},
+        {"t": "ミルク", "g": "Milch", "j": 3}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "メロン", "g": "Melone"},
+        {"t": "ソーダ", "g": "Limonade"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [{"t": "レモネード", "g": "Zitronenlimonade"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "マンゴー", "g": "Mango"},
+        {"t": "ジュース", "g": "Saft", "j": 3}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "ミックスジュース", "g": "Mischsaft"}],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

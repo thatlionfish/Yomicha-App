@@ -1,0 +1,115 @@
+{
+ "titel": "My first flight",
+ "woerter": {
+  "zum ersten Mal": "for the first time",
+  "(Zugehörigkeit)": "(of)",
+  "Flugzeug": "aeroplane",
+  "letzten Monat": "last month",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "einsteigen": "to ride",
+  "Reiseziel": "destination",
+  "(Thema)": "(topic)",
+  "Süden": "south",
+  "Insel": "island",
+  "ist": "is",
+  "Abfahrt": "departure",
+  "vor; vorher": "before; in front",
+  "ein wenig": "a little",
+  "furchteinflößend, ängstlich": "scared",
+  "und": "and",
+  "denken": "to think",
+  "auch, selbst": "even",
+  "(Subjekt)": "(subject)",
+  "hinaufgehen": "to climb",
+  "Fenster": "window",
+  "aus": "from",
+  "Stadt": "town",
+  "klein": "small",
+  "zu sehen sein": "to be visible",
+  "Wolke": "cloud",
+  "oben; より上 = darüber": "above",
+  "blau": "blue",
+  "Himmel": "sky",
+  "sich ausbreiten": "to spread",
+  "sauber, schön": "clean",
+  "weil": "because",
+  "Kamera": "camera",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Foto) machen": "to take (a photo)",
+  "Saft": "juice",
+  "(Objekt)": "(object)",
+  "trinken": "to drink",
+  "(〜ているうちに = während)": "(〜ているうちに = while)",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "ankommen": "to arrive",
+  "(ungewollt) tun": "to end up",
+  "Heimkehr": "return home",
+  "auch": "also",
+  "draußen": "outside",
+  "Sitzplatz": "seat",
+  "sich setzen": "to sit",
+  "außerdem; wieder": "also; again",
+  "Reise": "trip",
+  "gehen, fahren": "to go",
+  "mit Herzklopfen": "with a pounding heart",
+  "sein (Gefühl)": "feeling",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "How did the writer feel before departure?",
+   "erklaerung": "Sentence 3: a little scared.",
+   "gruende": [
+    "No wish to go home.",
+    "Correct: a little scared.",
+    "Hunger is not mentioned.",
+    "Sleepiness is not mentioned."
+   ]
+  },
+  {
+   "frage": "What was seen above the clouds?",
+   "erklaerung": "Sentence 5: a wide blue sky.",
+   "gruende": [
+    "The town was seen while climbing.",
+    "No mountains.",
+    "No rain.",
+    "Correct: a wide blue sky."
+   ]
+  },
+  {
+   "frage": "What does the writer want on the way back?",
+   "erklaerung": "Sentence 7: a window seat again.",
+   "gruende": [
+    "Correct: a window seat again.",
+    "Two drinks are not mentioned.",
+    "No ship.",
+    "Sleeping is not wished for."
+   ]
+  },
+  {
+   "frage": "How is 出発 read?",
+   "erklaerung": "出発 is read しゅっぱつ.",
+   "gruende": [
+    "とうちゃく is written 到着.",
+    "しゅっせき is written 出せき.",
+    "Correct: 出発 is read しゅっぱつ.",
+    "はつおん is written 発音."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + ているうちに: while …ing (before one knew it)",
+   "beispiel": "While we talked, morning came."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + しまう: completely / unfortunately",
+   "beispiel": "I ended up forgetting my wallet."
+  }
+ },
+ "saetze": {
+  "2": "Before departure, my heart was pounding and I felt a little scared.",
+  "4": "Above the clouds the blue sky stretched out, and it was so pretty that I took a photo.",
+  "6": "On the way back, I want to sit in a seat where I can see outside again."
+ }
+}

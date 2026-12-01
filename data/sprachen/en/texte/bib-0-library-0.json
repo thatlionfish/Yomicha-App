@@ -1,0 +1,51 @@
+{
+ "titel": "The bookshop",
+ "woerter": {
+  "Buch": "book",
+  "Laden": "shop",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "(Subjekt)": "(subject)",
+  "mögen": "to like",
+  "sehr": "very",
+  "ruhig": "quiet",
+  "hinten": "at the back",
+  "in, an": "in",
+  "Manga": "manga",
+  "es gibt": "there is",
+  "vorne": "at the front",
+  "Café": "café",
+  "auch": "also",
+  "immer": "always",
+  "(Objekt)": "(object)",
+  "lesen": "to read"
+ },
+ "fragen": [
+  {
+   "frage": "Where are the manga?",
+   "erklaerung": "Sentence 3: at the back.",
+   "gruende": [
+    "The café is at the front.",
+    "Sentence 3: manga are at the back.",
+    "The manga are not inside the café.",
+    "No station is mentioned."
+   ]
+  },
+  {
+   "frage": "What does “I” always read?",
+   "erklaerung": "Sentence 5: manga.",
+   "gruende": [
+    "Magazines are not mentioned.",
+    "No newspaper is mentioned.",
+    "No menu is mentioned.",
+    "Sentence 5: reads manga."
+   ]
+  }
+ ],
+ "grammatik": {},
+ "saetze": {
+  "2": "There are manga in the back.",
+  "3": "There is also a café in the front.",
+  "4": "I always read manga."
+ }
+}

@@ -1,0 +1,395 @@
+{
+  "id": "bib-5-amadome-5",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "An der Haltestelle im Regen",
+  "title": [
+    {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "停留所", "r": "ていりゅうじょ", "g": "Haltestelle", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "高校", "r": "こうこう", "g": "Oberschule", "j": 4},
+        {"t": "二年", "r": "にねん", "g": "zweites Jahr"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "テニス", "g": "Tennis", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "部活動", "r": "ぶかつどう", "g": "Schul-AG"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やめよう", "b": "やめる", "g": "aufhören", "j": 4},
+        {"t": "か", "g": "oder"},
+        {"t": "と", "g": "und"},
+        {"t": "悩んでいた", "r": "なやんでいた", "ruby": [["悩", "なや"], ["んでいた", ""]], "b": "悩む", "g": "grübeln", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Herbst des zweiten Oberschuljahrs überlegte ich, ob ich aus dem Tennisklub austreten sollte."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "停留所", "r": "ていりゅうじょ", "g": "Haltestelle", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "屋根", "r": "やね", "g": "Dach", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "年配", "r": "ねんぱい", "g": "älter (Mensch)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "いなかった", "b": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "遅れて", "r": "おくれて", "ruby": [["遅", "おく"], ["れて", ""]], "b": "遅れる", "g": "sich verspäten", "j": 4},
+        {"t": "おり", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "時刻表", "r": "じこくひょう", "g": "Fahrplan", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "何度", "r": "なんど", "g": "wie oft auch"},
+        {"t": "も", "g": "auch"},
+        {"t": "見直していた", "r": "みなおしていた", "ruby": [["見直", "みなお"], ["していた", ""]], "b": "見直す", "g": "überdenken", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der Bus hatte über fünfzehn Minuten Verspätung, und ich sah immer wieder auf den Fahrplan."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "沈黙", "r": "ちんもく", "g": "Schweigen", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "気まずく", "r": "きまずく", "ruby": [["気", "き"], ["まずく", ""]], "b": "気まずい", "g": "unangenehm"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "かけた", "b": "かける", "g": "(電話をかける = anrufen)", "j": 5, "gr": "g1"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "「"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "つぶやいた", "b": "つぶやく", "g": "murmeln", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als das Schweigen unangenehm zu werden begann, murmelte die Frau: „Ein schönes Geräusch.“"
+    },
+    {
+      "tokens": [
+        {"t": "屋根", "r": "やね", "g": "Dach", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たたく", "g": "klopfen", "j": 3},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "らしい", "g": "anscheinend"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Sie meinte offenbar das Prasseln des Regens auf dem Dach."
+    },
+    {
+      "tokens": [
+        {"t": "若い", "r": "わかい", "ruby": [["若", "わか"], ["い", ""]], "g": "jung", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "きらい", "g": "nicht mögen", "j": 5},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "やめて", "b": "やめる", "g": "aufhören", "j": 4, "gr": "g2"},
+        {"t": "から", "g": "aus", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "schön", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als sie jung war, habe sie Regentage gehasst, doch seit sie nicht mehr arbeite, mache ihr sogar das Warten Freude."
+    },
+    {
+      "tokens": [
+        {"t": "続けている", "r": "つづけている", "ruby": [["続", "つづ"], ["けている", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "見えない", "r": "みえない", "ruby": [["見", "み"], ["えない", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "立ち止まる", "r": "たちどまる", "ruby": [["立", "た"], ["ち", ""], ["止", "ど"], ["まる", ""]], "g": "innehalten", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "聞こえて", "r": "きこえて", "ruby": [["聞", "き"], ["こえて", ""]], "b": "聞こえる", "g": "zu hören sein", "j": 4},
+        {"t": "くる", "g": "kommen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "思わず", "r": "おもわず", "ruby": [["思", "おも"], ["わず", ""]], "b": "思う", "g": "unwillkürlich", "j": 4},
+        {"t": "、"},
+        {"t": "部活動", "r": "ぶかつどう", "g": "Schul-AG"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "迷っている", "r": "まよっている", "ruby": [["迷", "まよ"], ["っている", ""]], "b": "迷う", "g": "unschlüssig sein", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話した", "r": "はなした", "ruby": [["話", "はな"], ["した", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "答え", "r": "こたえ", "ruby": [["答", "こた"], ["え", ""]], "g": "Antwort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "言わず", "r": "いわず", "ruby": [["言", "い"], ["わず", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "「"},
+        {"t": "急がなくて", "r": "いそがなくて", "ruby": [["急", "いそ"], ["がなくて", ""]], "b": "急ぐ", "g": "es eilig haben", "j": 4},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "笑った", "r": "わらった", "ruby": [["笑", "わら"], ["った", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Eine Antwort gab die Frau nicht, sie lächelte nur: „Du brauchst dich nicht zu beeilen.“"
+    },
+    {
+      "tokens": [
+        {"t": "やがて", "g": "schließlich", "j": 3},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "別れた", "r": "わかれた", "ruby": [["別", "わか"], ["れた", ""]], "b": "別れる", "g": "sich trennen", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "あの", "g": "jener (damals)", "j": 5},
+        {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
+        {"t": "横顔", "r": "よこがお", "g": "Profil, Gesicht von der Seite"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Bald kam der Bus und wir trennten uns, doch wenn ich Regen höre, denke ich noch heute an dieses freundliche Profil."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かける",
+      "j": 3,
+      "de": "„beginnen zu …, kurz davor sein“.",
+      "ex": "{寝|ね}かけたとき、{電話|でんわ}が{鳴|な}った。",
+      "exDe": "Als ich gerade einschlief, klingelte das Telefon."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てからは",
+      "j": 3,
+      "de": "„seit ich …“.",
+      "ex": "{働|はたら}き{始|はじ}めてからは、{朝|あさ}が{早|はや}い。",
+      "exDe": "Seit ich arbeite, stehe ich früh auf."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "停留所で、女性が「いい音」と言ったのは、何の音か。",
+      "qDe": "Welches Geräusch meint die Frau?",
+      "options": ["遠くから近づいてくる、バスのエンジンの音。", "学校の部活動で、生徒が出している音。", "頭の上の屋根に、雨粒が当たって立てる音。", "となりに座った人が、小さく歌う声。"],
+      "answer": 2,
+      "explain": "Satz 5: der Regen auf dem Dach.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Der Bus kommt erst später.",
+          "ja": "バスはまだ来ていません。",
+          "stellen": [[2, "遅れており"]]
+        },
+        {
+          "de": "Schulklänge kommen nicht vor.",
+          "ja": "部活の音ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Trommeln des Regens aufs Dach.",
+          "ja": "屋根の雨の音です。",
+          "stellen": [[4, "屋根をたたく雨の音"]]
+        },
+        {
+          "de": "Gesang gibt es nicht.",
+          "ja": "歌の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "女性が、待つ時間を楽しめるようになったのはいつからか。",
+      "qDe": "Seit wann genießt sie das Warten?",
+      "options": ["働くのをやめた後のこと。", "高校を卒業したころのこと。", "バスで通うようになった時のこと。", "雨の日に歌を習い始めてからのこと。"],
+      "answer": 0,
+      "explain": "Satz 6: seit dem Ende des Berufslebens.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das umschreibt: nach dem Aufhören mit der Arbeit.",
+          "ja": "仕事をやめてからです。",
+          "stellen": [[5, "仕事をやめてから"]]
+        },
+        {
+          "de": "Ihre Schulzeit wird nicht erwähnt.",
+          "ja": "高校の話は筆者のことです。",
+          "stellen": [[0, "高校二年"]]
+        },
+        {
+          "de": "Busfahren ist nicht der Anlass.",
+          "ja": "バスの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Unterricht kommt nicht vor.",
+          "ja": "歌の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の悩みを聞いた女性は、どうしたか。",
+      "qDe": "Wie reagierte die Frau?",
+      "options": ["部活動を続けるように、強くすすめた。", "すぐにやめて、勉強に集中するよう言った。", "{自分|じぶん}の昔の失敗を、長い時間をかけて話して聞かせた。", "{結論|けつろん}は示さず、あせらないようにと伝えた。"],
+      "answer": 3,
+      "explain": "Satz 9: keine Antwort, nur Gelassenheit.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Sie rät nicht zum Weitermachen.",
+          "ja": "続けろとは言っていません。",
+          "stellen": [[8, "答えを言わず"]]
+        },
+        {
+          "de": "Auch zum Aufhören rät sie nicht.",
+          "ja": "やめろとも言っていません。",
+          "stellen": [[8, "答えを言わず"]]
+        },
+        {
+          "de": "Eine lange Erzählung folgt nicht.",
+          "ja": "長い話はしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: ohne Antwort, nur „keine Eile“.",
+          "ja": "答えを言わず、急がなくていいと言いました。",
+          "stellen": [[8, "急がなくていいのよ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この文章で、雨の音は筆者にとってどんなものか。",
+      "qDe": "Was bedeutet der Regenklang heute?",
+      "options": ["部活動の失敗を思い出させる、いやな音。", "あの日の出会いを、心によみがえらせる音。", "バスの遅れを知らせる、合図のような音。", "勉強を始める時間が来たことを告げる音。"],
+      "answer": 1,
+      "explain": "Satz 10: Er ruft die Begegnung zurück.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Der Klang ist nicht negativ besetzt.",
+          "ja": "いやな思い出ではありません。",
+          "stellen": [[9, "今でもあのやさしい横顔を思い出す"]]
+        },
+        {
+          "de": "Er erinnert an das Gesicht der Frau.",
+          "ja": "雨の音で女性を思い出します。",
+          "stellen": [[9, "やさしい横顔"]]
+        },
+        {
+          "de": "Mit Busverspätung hat er nichts zu tun.",
+          "ja": "バスの合図ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Lernen ist nicht die Rede.",
+          "ja": "勉強の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

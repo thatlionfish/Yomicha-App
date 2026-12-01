@@ -1,0 +1,464 @@
+{
+  "id": "bib-7-chizu-7",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Was die Karte nicht lehrt",
+  "title": [
+    {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+    {"t": "くれない", "b": "くれる", "g": "(für mich) tun", "j": 4},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "unbekannt", "j": 5, "bg": "kennen, wissen"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "とおり", "g": "so wie", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "歩けば", "r": "あるけば", "ruby": [["歩", "ある"], ["けば", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "迷う", "r": "まよう", "ruby": [["迷", "まよ"], ["う", ""]], "g": "unschlüssig sein", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "現在", "r": "げんざい", "g": "derzeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "示す", "r": "しめす", "ruby": [["示", "しめ"], ["す", ""]], "g": "zeigen", "j": 3},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "一緒", "r": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "動き", "r": "うごき", "ruby": [["動", "うご"], ["き", ""]], "b": "動く", "g": "Bewegung", "j": 4},
+        {"t": "、"},
+        {"t": "曲がる", "r": "まがる", "ruby": [["曲", "ま"], ["がる", ""]], "g": "abbiegen", "j": 5},
+        {"t": "所", "r": "ところ", "g": "Ort", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "知らせて", "r": "しらせて", "ruby": [["知", "し"], ["らせて", ""]], "b": "知る", "g": "mitteilen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ein Punkt, der den Standort anzeigt, bewegt sich mit einem mit, und an Abzweigungen meldet sich eine Stimme."
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "感心", "r": "かんしん", "g": "Staunen", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "終えた", "r": "おえた", "ruby": [["終", "お"], ["えた", ""]], "b": "終える", "g": "beenden", "j": 3},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "通った", "r": "かよった", "ruby": [["通", "かよ"], ["った", ""]], "b": "通う", "g": "entlanggehen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まるで", "g": "(まるで〜ない = überhaupt nicht)", "j": 3},
+        {"t": "思い出せない", "r": "おもいだせない", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["せない", ""]], "b": "思い出せる", "g": "sich erinnern können"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "驚かされる", "r": "おどろかされる", "ruby": [["驚", "おどろ"], ["かされる", ""]], "b": "驚かす", "g": "überrascht werden", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Während man staunt, wie praktisch alles geworden ist, überrascht es, dass man sich nach dem Gehen überhaupt nicht erinnert, wo und wie man entlangkam."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "頼り", "r": "たより", "ruby": [["頼", "たよ"], ["り", ""]], "g": "Stütze", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "いかなかった", "b": "いく", "g": "(こうはいかない = so ging es nicht)", "j": 2, "gr": "g1", "bg": "gehen"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als man sich noch auf Papierkarten verließ, war das anders."
+    },
+    {
+      "tokens": [
+        {"t": "看板", "r": "かんばん", "g": "Schild", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ビル", "g": "Hochhaus", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめて", "r": "たしかめて", "ruby": [["確", "たし"], ["かめて", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "見比べ", "r": "みくらべ", "ruby": [["見比", "みくら"], ["べ", ""]], "b": "見比べる", "g": "vergleichen"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "いる", "g": "sein, da sein", "j": 5},
+        {"t": "位置", "r": "いち", "g": "Position", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "絶えず", "r": "たえず", "ruby": [["絶", "た"], ["えず", ""]], "b": "絶える", "g": "ständig", "j": 1},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Denn man musste Schilder und Gebäudeformen prüfen, mit der Karte vergleichen und ständig über den eigenen Standort nachdenken."
+    },
+    {
+      "tokens": [
+        {"t": "面倒", "r": "めんどう", "g": "lästig", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "通じて", "r": "つうじて", "ruby": [["通", "つう"], ["じて", ""]], "b": "通ずる", "g": "(を通じて = durch)", "j": 2, "gr": "g2"},
+        {"t": "、"},
+        {"t": "頭", "r": "あたま", "g": "Kopf; 頭がいい = klug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "組み立てられて", "r": "くみたてられて", "ruby": [["組", "く"], ["み", ""], ["立", "た"], ["てられて", ""]], "b": "組み立てる", "g": "zusammengesetzt werden", "j": 2},
+        {"t": "いった", "b": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es war mühsam, doch durch diese Arbeit setzte sich im Kopf nach und nach ein Gesamtbild der Stadt zusammen."
+    },
+    {
+      "tokens": [
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "従う", "r": "したがう", "ruby": [["従", "したが"], ["う", ""]], "g": "befolgen", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "、"},
+        {"t": "私たち", "r": "わたしたち", "ruby": [["私", "わたし"], ["たち", ""]], "g": "wir"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一歩", "r": "いっぽ", "g": "ein Schritt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "関心", "r": "かんしん", "g": "Interesse", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向けない", "r": "むけない", "ruby": [["向", "む"], ["けない", ""]], "b": "向ける", "g": "nicht richten", "j": 3, "bg": "richten auf"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "急ぐ", "r": "いそぐ", "ruby": [["急", "いそ"], ["ぐ", ""]], "g": "es eilig haben", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "機械", "r": "きかい", "g": "Maschine", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "助け", "r": "たすけ", "ruby": [["助", "たす"], ["け", ""]], "g": "Hilfe", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "借りない", "r": "かりない", "ruby": [["借", "か"], ["りない", ""]], "b": "借りる", "g": "ausleihen", "j": 5, "gr": "g3"},
+        {"t": "手", "r": "て", "g": "(ない手はない = man wäre dumm, nicht)", "j": 5, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Natürlich spricht alles dafür, bei Eile oder Unsicherheit an einem neuen Ort die Hilfe der Technik zu nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "bloß", "j": 3},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しまい", "b": "しまう", "g": "wegstecken", "j": 4},
+        {"t": "、"},
+        {"t": "方角", "r": "ほうがく", "g": "Himmelsrichtung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見当", "r": "けんとう", "g": "(見当をつける = abschätzen)", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つけ", "b": "つける", "g": "(見当をつける = abschätzen)", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "よいだろう", "b": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "An Tagen mit Zeit ist es aber vielleicht gut, den Bildschirm wegzustecken und sich beim Gehen an der Himmelsrichtung zu orientieren."
+    },
+    {
+      "tokens": [
+        {"t": "多少", "r": "たしょう", "g": "ein wenig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "回り道", "r": "まわりみち", "ruby": [["回", "まわ"], ["り", ""], ["道", "みち"]], "g": "Umweg", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "引き換え", "r": "ひきかえ", "ruby": [["引", "ひ"], ["き", ""], ["換", "か"], ["え", ""]], "g": "Gegenleistung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残る", "r": "のこる", "ruby": [["残", "のこ"], ["る", ""]], "g": "bleiben", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Im Tausch gegen einige Umwege dürfte die Stadt als eigene Erfahrung tief in Erinnerung bleiben."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "こうはいかない",
+      "j": 2,
+      "de": "„so geht es dann nicht“ – anders als im beschriebenen Fall.",
+      "ex": "{一人|ひとり}ではこうはいかない。",
+      "exDe": "Allein ginge das nicht so."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜を通じて",
+      "j": 2,
+      "de": "„durch, über“.",
+      "ex": "{仕事|しごと}を{通|つう}じて、{多|おお}くを{学|まな}んだ。",
+      "exDe": "Durch die Arbeit habe ich viel gelernt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ない手はない",
+      "j": 1,
+      "de": "„man wäre dumm, nicht …“.",
+      "ex": "こんなに{安|やす}いなら、{買|か}わない{手|て}はない。",
+      "exDe": "So billig – das muss man einfach kaufen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{驚|おどろ}かされる、とあるが、何に{驚|おどろ}くのか。",
+      "qDe": "Worüber wundert man sich?",
+      "options": ["歩いたばかりの道順が、ほとんど頭に残っていないこと。", "声による{案内|あんない}が、たびたびまちがっていること。", "画面の点が、{自分|じぶん}とは違う動きをすること。", "紙の地図を使うより、時間が長くかかること。"],
+      "answer": 0,
+      "explain": "Satz 3: Man erinnert sich kaum an den Weg.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das umschreibt „sich gar nicht erinnern, wo man ging“.",
+          "ja": "通った道を覚えていないことです。",
+          "stellen": [[2, "まるで思い出せない"]]
+        },
+        {
+          "de": "Fehler der Ansagen kommen nicht vor.",
+          "ja": "{案内|あんない}のまちがいは書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Punkt bewegt sich mit.",
+          "ja": "点は{自分|じぶん}と一緒に動きます。",
+          "stellen": [[1, "自分と一緒に動き"]]
+        },
+        {
+          "de": "Zeit wird nicht verglichen.",
+          "ja": "時間の{比較|ひかく}はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "こうはいかなかった、とはどういうことか。",
+      "qDe": "Was bedeutet „so ging das nicht“?",
+      "options": ["紙の地図では、道に迷うことが一度もなかった。", "紙の地図は、持ち歩くのに少しも不便がなかった。", "紙の地図を使うと、町の形をすぐに忘れてしまった。", "紙の地図では、周りに注意を払わずに歩くことはできなかった。"],
+      "answer": 3,
+      "explain": "Sätze 4 und 5: Mit Papierkarte musste man ständig hinschauen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "迷わなかったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es war sogar mühsam.",
+          "ja": "面倒だったと書いてあります。",
+          "stellen": [[5, "面倒ではあった"]]
+        },
+        {
+          "de": "Gerade so entstand das Gesamtbild.",
+          "ja": "町全体が頭に入りました。",
+          "stellen": [[5, "町の全体の形"]]
+        },
+        {
+          "de": "Man musste Schilder und Gebäude ständig vergleichen.",
+          "ja": "周りをよく見る必要がありました。",
+          "stellen": [[4, "絶えず考える必要があった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "機械の助けを借りない手はない、とはどういう意味か。",
+      "qDe": "Was bedeutet der Ausdruck über die Hilfe der Technik?",
+      "options": ["機械に頼ることは、できるだけ{避|さ}けるべきだということ。", "{自分|じぶん}の手で、地図を書いて持ち歩くべきだということ。", "状況によっては、利用するのが当然だということ。", "機械の助けがなくても、少しも困らないということ。"],
+      "answer": 2,
+      "explain": "Satz 8: In solchen Lagen soll man sie selbstverständlich nutzen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das ist das Gegenteil.",
+          "ja": "使うべきだという意味です。",
+          "stellen": [[7, "借りない手はない"]]
+        },
+        {
+          "de": "„手“ heißt hier Vorgehen, nicht Hand.",
+          "ja": "手で書く話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wenn es eilt oder man unsicher ist, wäre es dumm, darauf zu verzichten.",
+          "ja": "そんなときは使ったほうがよいという意味です。",
+          "stellen": [[7, "急ぐときや"]]
+        },
+        {
+          "de": "Die Hilfe wird gerade empfohlen.",
+          "ja": "困るときは使います。",
+          "stellen": [[7, "不安なとき"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が{提案|ていあん}していることはどれか。",
+      "qDe": "Was schlägt der Text vor?",
+      "options": ["初めての土地では、紙の地図だけを使うようにする。", "{余裕|よゆう}があれば、{案内|あんない}に頼らず、{自分|じぶん}で方向を考えて歩く。", "回り道をしないように、前もって道を{詳|くわ}しく調べる。", "町をすっかり覚えるまで、同じ道を何度も歩く。"],
+      "answer": 1,
+      "explain": "Satz 9: bei Zeit ohne Bildschirm nach Gefühl gehen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Dort wird gerade Technik empfohlen.",
+          "ja": "初めての土地では機械が助けになります。",
+          "stellen": [[7, "初めての土地"]]
+        },
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "時間があるときは、画面を見ずに歩きます。",
+          "stellen": [[8, "方角の見当をつけながら"]]
+        },
+        {
+          "de": "Umwege werden in Kauf genommen.",
+          "ja": "回り道はしてもよいと考えています。",
+          "stellen": [[9, "多少の回り道"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "同じ道を歩く話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

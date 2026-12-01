@@ -1,0 +1,149 @@
+{
+ "titel": "At the bus stop in the rain",
+ "woerter": {
+  "Regen": "rain",
+  "(Zugehörigkeit)": "(of)",
+  "Haltestelle": "bus stop",
+  "Oberschule": "high school",
+  "zweites Jahr": "second year",
+  "Herbst": "autumn",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Tennis": "tennis",
+  "Schul-AG": "club activity",
+  "(Objekt)": "(object)",
+  "aufhören": "to stop",
+  "oder": "or",
+  "und": "and",
+  "grübeln": "to agonise",
+  "jener, dieser": "that",
+  "Tag": "day",
+  "plötzlich": "sudden",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "klein": "small",
+  "Dach": "roof",
+  "unten": "below",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "älter (Mensch)": "elderly",
+  "Frau": "woman",
+  "nur (mit Verneinung)": "only (with negative)",
+  "sein, da sein": "to be",
+  "Bus": "bus",
+  "15 Minuten": "15 minutes",
+  "mehr als": "more than",
+  "auch": "also",
+  "sich verspäten": "to be delayed",
+  "sein (bescheiden)": "to be (humble)",
+  "Fahrplan": "timetable",
+  "wie oft auch": "many times",
+  "überdenken": "to rethink",
+  "Schweigen": "silence",
+  "(Subjekt)": "(subject)",
+  "unangenehm": "awkward",
+  "werden": "to become",
+  "(電話をかける = anrufen)": "(電話をかける = to make a call)",
+  "Zeit (damals)": "time (back then)",
+  "gut": "good",
+  "Ton": "sound",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "murmeln": "to murmur",
+  "klopfen": "to beat",
+  "Sache; das, was …": "thing; the act of …",
+  "anscheinend": "apparently",
+  "jung": "young",
+  "nicht mögen": "to dislike",
+  "(Vergangenheit)": "(past)",
+  "Arbeit": "work",
+  "aus": "from",
+  "warten": "to wait",
+  "Zeit": "time",
+  "schön": "fun",
+  "sagen": "to say",
+  "weitermachen": "to continue",
+  "Zeit, wenn": "time, when",
+  "zu sehen sein": "to be visible",
+  "Sache, Ding": "thing",
+  "innehalten": "to pause",
+  "zu hören sein": "to be heard",
+  "kommen": "to come",
+  "wie man hört": "they say",
+  "unwillkürlich": "without meaning to",
+  "unschlüssig sein": "to be unsure",
+  "sprechen": "to speak",
+  "Antwort": "reply",
+  "bloß": "mere",
+  "es eilig haben": "to hurry",
+  "(Nachdruck)": "(emphasis)",
+  "lachen": "to laugh",
+  "schließlich": "eventually",
+  "sich trennen": "to part",
+  "fragen, hören": "to ask, hear",
+  "jetzt": "now",
+  "auch, selbst": "even",
+  "jener (damals)": "that",
+  "freundlich, lieb": "kind, friendly",
+  "Profil, Gesicht von der Seite": "profile",
+  "sich erinnern": "to remember"
+ },
+ "fragen": [
+  {
+   "frage": "What sound does the woman mean?",
+   "erklaerung": "Sentence 5: rain on the roof.",
+   "gruende": [
+    "The bus has not arrived yet.",
+    "School sounds do not appear.",
+    "It restates rain hitting the roof.",
+    "No singing occurs."
+   ]
+  },
+  {
+   "frage": "Since when has she enjoyed waiting?",
+   "erklaerung": "Sentence 6: since leaving work.",
+   "gruende": [
+    "It restates after she stopped working.",
+    "High school refers to the narrator.",
+    "Taking the bus is not the turning point.",
+    "No lessons are mentioned."
+   ]
+  },
+  {
+   "frage": "How did the woman respond?",
+   "erklaerung": "Sentence 9: no answer, only a calm smile.",
+   "gruende": [
+    "She does not urge continuing.",
+    "Nor does she urge quitting.",
+    "No long story follows.",
+    "It restates giving no answer, only 'no rush'."
+   ]
+  },
+  {
+   "frage": "What is the sound of rain to the narrator now?",
+   "erklaerung": "Sentence 10: it brings back the encounter.",
+   "gruende": [
+    "It carries no bad memory.",
+    "It brings back the woman's face.",
+    "It is no signal about buses.",
+    "Study is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "かける: be about to.",
+   "beispiel": "The phone rang as I was dozing off."
+  },
+  "g2": {
+   "bedeutung": "てからは: ever since.",
+   "beispiel": "Since starting work, I get up early."
+  }
+ },
+ "saetze": {
+  "0": "In the autumn of my second year of high school, I was wondering whether to quit the tennis club.",
+  "2": "The bus was more than fifteen minutes late, and I kept checking the timetable.",
+  "3": "Just as the silence was growing awkward, the woman murmured, \"What a nice sound.\"",
+  "4": "She apparently meant the sound of rain drumming on the roof.",
+  "5": "She said she'd hated rainy days when she was young, but since retiring, even waiting had become enjoyable.",
+  "8": "She didn't give me an answer; she just smiled and said, \"There's no need to rush.\"",
+  "9": "Soon the bus came and we parted, but even now, when I hear rain, I remember that gentle face in profile."
+ }
+}

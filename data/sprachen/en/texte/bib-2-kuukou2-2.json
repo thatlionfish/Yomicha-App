@@ -1,0 +1,119 @@
+{
+ "titel": "Extra time at the airport",
+ "woerter": {
+  "Flughafen": "airport",
+  "an": "to",
+  "Zeit": "time",
+  "(Subjekt)": "(subject)",
+  "übrig sein": "to be left over",
+  "Tag": "day",
+  "Heimatland": "home country",
+  "heimkehren": "to go home",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "Abflug": "departure",
+  "(Zugehörigkeit)": "(of)",
+  "drei Stunden": "three hours",
+  "vor": "before",
+  "ankommen": "to arrive",
+  "Ort": "place",
+  "Wetter": "weather",
+  "schlecht": "bad",
+  "Flugzeug": "aeroplane",
+  "zwei Stunden": "two hours",
+  "sich verspäten": "to be delayed",
+  "(macht aus Verb ein Nomen)": "(turns a verb into a noun)",
+  "werden": "to become",
+  "Anfang, zuerst": "beginning, first",
+  "enttäuscht": "disappointed",
+  "machen": "to make",
+  "aber": "but",
+  "(Objekt)": "(object)",
+  "gehen": "to walk",
+  "ausprobieren (〜てみる)": "to try (〜てみる)",
+  "interessant": "interesting",
+  "Laden": "shop",
+  "viele": "many",
+  "da sein, haben": "to have",
+  "Dachterrasse": "rooftop",
+  "hinausgehen": "to go out",
+  "fliegen": "to fly",
+  "in Ruhe": "leisurely",
+  "sehen": "to see",
+  "Mitbringsel": "souvenir",
+  "auswählen": "to choose",
+  "Japan": "Japan",
+  "Süßigkeiten": "sweets",
+  "auch": "also",
+  "kaufen": "to buy",
+  "warten": "to wait",
+  "Art der Nutzung": "how one uses",
+  "je nachdem": "depending on",
+  "schön": "fun",
+  "erkennen": "to realise",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "können": "can"
+ },
+ "fragen": [
+  {
+   "frage": "Why was the flight delayed?",
+   "erklaerung": "Sentence 2: bad weather.",
+   "gruende": [
+    "Arriving early delays nothing.",
+    "It restates bad weather.",
+    "No breakdown.",
+    "Shopping came later."
+   ]
+  },
+  {
+   "frage": "What did “I” do on the rooftop?",
+   "erklaerung": "Sentence 5: watched planes.",
+   "gruende": [
+    "Bought, not eaten there.",
+    "No phone call.",
+    "No sleeping.",
+    "It restates watching planes take off."
+   ]
+  },
+  {
+   "frage": "What did “I” realise?",
+   "erklaerung": "Sentence 7: waiting can be fun.",
+   "gruende": [
+    "It restates that how you use it matters.",
+    "No general rule.",
+    "Nobody advises that.",
+    "Bought in Japan."
+   ]
+  },
+  {
+   "frage": "What does がっかりしました mean?",
+   "erklaerung": "がっかり = disappointed.",
+   "gruende": [
+    "Joy does not fit.",
+    "Relief does not fit.",
+    "Disappointment.",
+    "Nothing to do with sleepiness."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + みると: when I tried, …",
+   "beispiel": "When I tried it, it was good."
+  },
+  "g2": {
+   "bedeutung": "Noun + しだいで: depending on …",
+   "beispiel": "Depending on how you think, it can be fun."
+  }
+ },
+ "saetze": {
+  "0": "On the day I went home to my country, I arrived at the airport three hours before departure.",
+  "1": "However, because of bad weather, the flight was going to be delayed by two hours.",
+  "2": "At first I was disappointed.",
+  "4": "Out on the rooftop deck, I could take my time watching the planes take off.",
+  "5": "I picked out souvenirs and also bought Japanese sweets.",
+  "6": "I learned that even waiting time can be fun, depending on how you use it."
+ }
+}

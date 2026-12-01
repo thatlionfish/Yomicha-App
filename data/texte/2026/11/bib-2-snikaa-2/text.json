@@ -1,0 +1,298 @@
+{
+  "id": "bib-2-snikaa-2",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Online gekaufte Schuhe",
+  "title": [
+    {"t": "ネット", "g": "Netz"},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+    {"t": "くつ", "g": "Schuhe", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "スニーカー", "g": "Turnschuhe"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5, "gr": "g1"},
+        {"t": "より", "g": "als (Vergleich)", "gr": "g1"},
+        {"t": "三千円", "r": "さんせんえん", "g": "dreitausend Yen"},
+        {"t": "も", "g": "auch"},
+        {"t": "安かった", "r": "やすかった", "ruby": [["安", "やす"], ["かった", ""]], "b": "安い", "g": "günstig", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn sie waren ganze dreitausend Yen billiger als im Laden."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "(ところが = jedoch)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "とどいた", "b": "とどく", "g": "ankommen", "j": 3},
+        {"t": "くつ", "g": "Schuhe", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小さ", "r": "ちいさ", "ruby": [["小", "ちい"], ["さ", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "すぎました", "b": "すぎる", "g": "zu sehr sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch die gelieferten Schuhe waren zu klein für meine Füße."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によって = je nach)", "j": 5},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ちがう", "g": "anders sein", "j": 5, "gr": "g2"},
+        {"t": "そう", "g": "wie man hört", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "サイト", "g": "Website"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "まで", "g": "bis"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
+        {"t": "こうかん", "g": "Umtausch", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5, "gr": "g3"},
+        {"t": "ありました", "b": "ある", "g": "(〜てある = stand da)", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たのみました", "b": "たのむ", "g": "bestellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich schrieb sofort eine E-Mail und bat um eine Nummer größer."
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "als Nächstes", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "ほか", "g": "andere", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "読もう", "r": "よもう", "ruby": [["読", "よ"], ["もう", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ab jetzt will ich vor dem Kauf auch die Meinungen anderer lesen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜より",
+      "j": 4,
+      "de": "A より: als A (Vergleich).",
+      "ex": "バスより{電車|でんしゃ}のほうがはやいです。",
+      "exDe": "Die Bahn ist schneller als der Bus."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ（伝聞）",
+      "j": 4,
+      "de": "Satz + そうだ: man sagt, dass …",
+      "ex": "あしたは{雪|ゆき}がふるそうです。",
+      "exDe": "Morgen soll es schneien."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てある",
+      "j": 4,
+      "de": "Verb (て-Form) + ある: Ergebnis einer Handlung liegt vor.",
+      "ex": "ドアに{名前|なまえ}が{書|か}いてあります。",
+      "exDe": "An der Tür steht ein Name."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ネットで買ったのはなぜですか。",
+      "qDe": "Warum online?",
+      "options": ["店がお休みだったから", "ねだんがひくかったから", "白いくつが店になかったから", "店まで{遠|とお}かったから"],
+      "answer": 1,
+      "explain": "Satz 2: dreitausend Yen günstiger.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Der Laden war nicht das Problem.",
+          "ja": "休みとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: dreitausend Yen günstiger.",
+          "ja": "三千円安かったです。",
+          "stellen": [[1, "三千円も安かった"]]
+        },
+        {
+          "de": "Das Angebot im Laden wird nicht kritisiert.",
+          "ja": "ない物の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Entfernung kommt nicht vor.",
+          "ja": "{遠|とお}いとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "くつにはどんな問題がありましたか。",
+      "qDe": "Was war mit den Schuhen?",
+      "options": ["ちがう色のものがとどいた", "とどくのに一か月かかった", "はじめからよごれていた", "足が入りにくいほど小さかった"],
+      "answer": 3,
+      "explain": "Satz 3: Sie waren zu klein.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Farbe stimmte.",
+          "ja": "色の問題はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Lieferzeit ist kein Thema.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schmutz kommt nicht vor.",
+          "ja": "よごれの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Sie waren zu klein.",
+          "ja": "小さすぎました。",
+          "stellen": [[2, "小さすぎました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "そのあと、この人は何をしましたか。",
+      "qDe": "Was tat die Person dann?",
+      "options": ["大きいものをおねがいした", "お金を{返|かえ}してもらった", "近くの店へ持って行った", "友だちにくつをあげた"],
+      "answer": 0,
+      "explain": "Satz 6: eine Nummer größer angefordert.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: eine Nummer größer angefordert.",
+          "ja": "大きいサイズをたのみました。",
+          "stellen": [[5, "大きいサイズをたのみました"]]
+        },
+        {
+          "de": "Erstattet wurde nichts, getauscht wird.",
+          "ja": "こうかんをえらびました。",
+          "stellen": []
+        },
+        {
+          "de": "Alles lief per Mail.",
+          "ja": "メールをしました。",
+          "stellen": []
+        },
+        {
+          "de": "Verschenkt wurde nichts.",
+          "ja": "あげたとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「意見」の読み方はどれですか。",
+      "qDe": "Wie liest man 意見?",
+      "options": ["いみ", "けんがく", "いけん", "いか"],
+      "answer": 2,
+      "explain": "意見 liest man いけん.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "いみ schreibt man 意味.",
+          "ja": "いみは意味です。",
+          "stellen": []
+        },
+        {
+          "de": "けんがく schreibt man 見学.",
+          "ja": "けんがくは見学です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 意見 liest man いけん.",
+          "ja": "意見（いけん）です。",
+          "stellen": [[6, "意見"]]
+        },
+        {
+          "de": "いか schreibt man 以下.",
+          "ja": "いかは以下です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

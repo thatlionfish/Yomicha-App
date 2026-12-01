@@ -1,0 +1,376 @@
+{
+  "id": "bib-4-bijutsu-4",
+  "date": "2026-11-26",
+  "topic": "kultur",
+  "type": "meinung",
+  "stufe": 4,
+  "titleDe": "Vor einem einzigen Bild",
+  "title": [
+    {"t": "一枚", "r": "いちまい", "g": "ein (Bild)"},
+    {"t": "の"},
+    {"t": "絵", "r": "え", "g": "Bild", "j": 5},
+    {"t": "の"},
+    {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+    {"t": "で"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "美術館", "r": "びじゅつかん", "g": "Kunstmuseum", "j": 4},
+        {"t": "に"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "チケット", "g": "Eintrittskarte"},
+        {"t": "を"},
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5, "gr": "g2"},
+        {"t": "の", "gr": "g2"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "、"},
+        {"t": "全部", "r": "ぜんぶ", "g": "alle", "j": 5},
+        {"t": "の"},
+        {"t": "作品", "r": "さくひん", "g": "Werk", "j": 3},
+        {"t": "を"},
+        {"t": "見よう", "r": "みよう", "ruby": [["見", "み"], ["よう", ""]], "b": "見る", "g": "sehen", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Kunstmuseum versucht man manchmal, alle Werke anzusehen, weil man schließlich Eintritt bezahlt hat."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "hinausgehen, abfahren; auftauchen", "j": 5},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "足", "r": "あし", "g": "Beine", "j": 5},
+        {"t": "が"},
+        {"t": "疲れ", "r": "つかれ", "ruby": [["疲", "つか"], ["れ", ""]], "b": "疲れる", "g": "müde werden", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "か"},
+        {"t": "も"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "覚えていない", "r": "おぼえていない", "ruby": [["覚", "おぼ"], ["えていない", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Doch beim Hinausgehen sind die Beine müde, und man erinnert sich kaum, was man gesehen hat."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "、"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "絵", "r": "え", "g": "Bild", "j": 5},
+        {"t": "を"},
+        {"t": "一枚", "r": "いちまい", "g": "ein (Bild)"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "auswählen", "j": 4},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の"},
+        {"t": "ベンチ", "g": "Bank", "j": 3},
+        {"t": "に"},
+        {"t": "すわるように", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Deshalb suche ich mir neuerdings ein Bild aus, das mich interessiert, und setze mich auf die Bank davor."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "分からなくて", "r": "わからなくて", "ruby": [["分", "わ"], ["からなくて", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "ほど"},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "の"},
+        {"t": "重ね方", "r": "かさねかた", "ruby": [["重", "かさ"], ["ね", ""], ["方", "かた"]], "g": "Art der Schichtung"},
+        {"t": "や"},
+        {"t": "人物", "r": "じんぶつ", "g": "Figur", "j": 3},
+        {"t": "の"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の"},
+        {"t": "向き", "r": "むき", "ruby": [["向", "む"], ["き", ""]], "g": "Richtung"},
+        {"t": "に"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auch wenn man anfangs nicht weiß, was daran gut ist, bemerkt man nach etwa zehn Minuten, wie die Farben geschichtet sind und wohin die Figuren blicken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かいた", "b": "かく", "g": "malen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "に"},
+        {"t": "立っていた", "r": "たっていた", "ruby": [["立", "た"], ["っていた", ""]], "b": "立つ", "g": "stehen", "j": 5},
+        {"t": "の"},
+        {"t": "か"},
+        {"t": "を"},
+        {"t": "想像", "r": "そうぞう", "g": "Vorstellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es macht auch Spaß, sich vorzustellen, wo die Person stand, die es gemalt hat."
+    },
+    {
+      "tokens": [
+        {"t": "数多く", "r": "かずおおく", "ruby": [["数多", "かずおお"], ["く", ""]], "g": "viele"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "gern haben", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に"},
+        {"t": "出会える", "r": "であえる", "ruby": [["出会", "であ"], ["える", ""]], "g": "begegnen können"},
+        {"t": "と"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "良さ", "r": "よさ", "ruby": [["良", "よ"], ["さ", ""]], "g": "Vorzug"},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Viele Werke zu sehen hat den Vorzug, dass man auf Lieblingsstücke stößt."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "allerdings", "j": 3},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "と"},
+        {"t": "向き合う", "r": "むきあう", "ruby": [["向", "む"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "sich widmen"},
+        {"t": "見方", "r": "みかた", "g": "Betrachtungsweise", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "特別な", "r": "とくべつな", "ruby": [["特別", "とくべつ"], ["な", ""]], "b": "特別", "g": "besonders", "j": 4},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "を"},
+        {"t": "していなくて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も"},
+        {"t": "始められる", "r": "はじめられる", "ruby": [["始", "はじ"], ["められる", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Doch sich auf ein einziges einzulassen kann man auch ohne besondere Vorbildung beginnen."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "に"},
+        {"t": "美術館", "r": "びじゅつかん", "g": "Kunstmuseum", "j": 4},
+        {"t": "を"},
+        {"t": "訪れる", "r": "おとずれる", "ruby": [["訪", "おとず"], ["れる", ""]], "g": "besuchen", "j": 1},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Beine", "j": 5},
+        {"t": "を"},
+        {"t": "止める", "r": "とめる", "ruby": [["止", "と"], ["める", ""]], "g": "anhalten", "j": 4},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g3"},
+        {"t": "ほしい", "g": "てみてほしい = probieren Sie", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Verweilen Sie bei Ihrem nächsten Museumsbesuch doch ein wenig länger."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようとする",
+      "j": 3,
+      "de": "意向形 + とする: versuchen zu …",
+      "ex": "{全部|ぜんぶ}{覚|おぼ}えようとする。",
+      "exDe": "Man versucht, alles zu behalten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のだからと",
+      "j": 3,
+      "de": "Satz + のだからと: mit der Begründung, dass doch …",
+      "ex": "{来|き}たのだからと、{長|なが}くいた。",
+      "exDe": "Weil wir schon einmal da waren, blieben wir lange."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てほしい",
+      "j": 4,
+      "de": "て-Form + ほしい: ich wünsche, dass jemand …",
+      "ex": "{早|はや}く{来|き}てほしい。",
+      "exDe": "Ich möchte, dass du bald kommst."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前の見方では、どんなことが起きていたか。",
+      "qDe": "Was passierte beim früheren Betrachten?",
+      "options": ["好きな作品を、何度も見に戻った", "チケットが高くて、入れなかった", "くたびれるばかりで、心にあまり残らなかった", "{一枚|いちまい}の絵の前に、長く座っていた"],
+      "answer": 2,
+      "explain": "Satz 2: müde und kaum Erinnerung.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Das steht nicht da.",
+          "ja": "戻る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Karte wurde gekauft.",
+          "ja": "チケットは買っています。",
+          "stellen": [[0, "チケットを買った"]]
+        },
+        {
+          "de": "Umschreibt 足が疲れ、覚えていない.",
+          "ja": "疲れて、あまり覚えていませんでした。",
+          "stellen": [[1, "足が疲れ、何を見たかもほとんど覚えていない"]]
+        },
+        {
+          "de": "Das ist erst die neue Art.",
+          "ja": "それは最近の見方です。",
+          "stellen": [[2, "最近"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{一枚|いちまい}の絵を長く見ていると、どうなるか。",
+      "qDe": "Was passiert beim langen Betrachten?",
+      "options": ["初めは見えなかった{細|こま}かい工夫が{分|わ}かってくる", "絵のねだんが{分|わ}かってくる", "かいた人と話せるようになる", "足が疲れて、眠くなる"],
+      "answer": 0,
+      "explain": "Satz 4: Man bemerkt Farben und Blickrichtungen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Umschreibt 色の重ね方や目の向きに気づく.",
+          "ja": "{細|こま}かいことに気がつきます。",
+          "stellen": [[3, "色の重ね方や人物の目の向きに気づく"]]
+        },
+        {
+          "de": "Preise spielen keine Rolle.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Man stellt sich den Standort nur vor.",
+          "ja": "{想像|そうぞう}するだけです。",
+          "stellen": [[4, "想像するのも楽しい"]]
+        },
+        {
+          "de": "Man sitzt gerade.",
+          "ja": "ベンチにすわっています。",
+          "stellen": [[2, "ベンチにすわる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "たくさん見ることについて、{筆者|ひっしゃ}はどう考えているか。",
+      "qDe": "Wie wird das viele Sehen beurteilt?",
+      "options": ["まったく意味がないと考えている", "必ずそうするべきだと考えている", "{専門家|せんもんか}だけがすることだと考えている", "よい点もあると認めている"],
+      "answer": 3,
+      "explain": "Satz 6: Es hat auch einen Vorzug.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Satz 6 nennt einen Vorteil.",
+          "ja": "良さがあると書いています。",
+          "stellen": [[5, "良さがある"]]
+        },
+        {
+          "de": "Empfohlen wird das längere Verweilen.",
+          "ja": "すすめているのは長く見ることです。",
+          "stellen": [[7, "足を止める時間を少し長く"]]
+        },
+        {
+          "de": "Fachleute kommen nicht vor.",
+          "ja": "{専門家|せんもんか}の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 好きな物に出会える良さ.",
+          "ja": "いいところもあると言っています。",
+          "stellen": [[5, "好きな物に出会えるという良さがある"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめていることは何か。",
+      "qDe": "Was wird empfohlen?",
+      "options": ["美術の本を読んでから行くこと", "知識がなくても、一つの前でゆっくり時間をかけてみること", "一日で全部の部屋を回ること", "人の少ない日を選んで行くこと"],
+      "answer": 1,
+      "explain": "Sätze 7 und 8: auch ohne Vorwissen länger verweilen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Vorwissen ist gerade nicht nötig.",
+          "ja": "勉強は必要ありません。",
+          "stellen": [[6, "勉強をしていなくても"]]
+        },
+        {
+          "de": "Umschreibt 勉強をしていなくても始められる und 足を止める時間を長く.",
+          "ja": "一つの前で長く見てみることです。",
+          "stellen": [[6, "特別な勉強をしていなくても始められる"], [7, "足を止める時間を少し長く"]]
+        },
+        {
+          "de": "Davon rät der Text ab.",
+          "ja": "疲れるからです。",
+          "stellen": [[1, "足が疲れ"]]
+        },
+        {
+          "de": "Das wird nicht erwähnt.",
+          "ja": "日を選ぶ話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

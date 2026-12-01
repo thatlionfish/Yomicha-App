@@ -1,0 +1,458 @@
+{
+  "id": "bib-7-yoru-7",
+  "date": "2026-11-27",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Die Nacht nicht zu hell machen",
+  "title": [
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "明るく", "r": "あかるく", "ruby": [["明", "あか"], ["るく", ""]], "b": "明るい", "g": "hell", "j": 5},
+    {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+    {"t": "すぎない", "b": "すぎる", "g": "zu sehr tun", "j": 4, "bg": "zu viel sein"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "明るい", "r": "あかるい", "ruby": [["明", "あか"], ["るい", ""]], "g": "hell", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "しるし", "g": "Zeichen", "j": 3},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考えられて", "r": "かんがえられて", "ruby": [["考", "かんが"], ["えられて", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "近年", "r": "きんねん", "g": "in den letzten Jahren"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "照明", "r": "しょうめい", "g": "Beleuchtung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "困らせている", "r": "こまらせている", "ruby": [["困", "こま"], ["らせている", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "知られるように", "r": "しられるように", "ruby": [["知", "し"], ["られるように", ""]], "b": "知る", "g": "wissen, kennen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In letzter Zeit ist jedoch bekannt geworden, dass übermäßige Beleuchtung Lebewesen zu schaffen macht."
+    },
+    {
+      "tokens": [
+        {"t": "海辺", "r": "うみべ", "g": "Strand"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "カメ", "g": "Schildkröte"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本来", "r": "ほんらい", "g": "eigentlich", "j": 2},
+        {"t": "、"},
+        {"t": "月", "r": "つき", "g": "Mond", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "星", "r": "ほし", "g": "Stern", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "映して", "r": "うつして", "ruby": [["映", "うつ"], ["して", ""]], "b": "映す", "g": "spiegeln", "j": 3},
+        {"t": "明るく", "r": "あかるく", "ruby": [["明", "あか"], ["るく", ""]], "b": "明るい", "g": "hell", "j": 5},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方向", "r": "ほうこう", "g": "Himmelsrichtung", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "進む", "r": "すすむ", "ruby": [["進", "すす"], ["む", ""]], "g": "vorangehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am Strand geschlüpfte Schildkröten streben von Natur aus in Richtung des Meeres, das Mond und Sterne spiegelt und hell erscheint."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "陸", "r": "りく", "g": "Land", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "反対", "r": "はんたい", "g": "Gegenteil; 反対側 = andere Seite", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "向き", "r": "むき", "ruby": [["向", "む"], ["き", ""]], "g": "Richtung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "歩き", "r": "あるき", "ruby": [["歩", "ある"], ["き", ""]], "b": "歩く", "g": "gehen, laufen", "j": 5},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "(歩き出す = losgehen)", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gibt es jedoch auf der Landseite starkes Licht, laufen sie manchmal in die entgegengesetzte Richtung los."
+    },
+    {
+      "tokens": [
+        {"t": "渡り鳥", "r": "わたりどり", "ruby": [["渡", "わた"], ["り", ""], ["鳥", "どり"]], "g": "Zugvogel", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "方角", "r": "ほうがく", "g": "Himmelsrichtung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見失っ", "r": "みうしなっ", "ruby": [["見失", "みうしな"], ["っ", ""]], "b": "見失う", "g": "aus den Augen verlieren"},
+        {"t": "たり"},
+        {"t": "、"},
+        {"t": "虫", "r": "むし", "g": "Insekt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "明かり", "r": "あかり", "ruby": [["明", "あ"], ["かり", ""]], "g": "Licht", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集まった", "r": "あつまった", "ruby": [["集", "あつ"], ["まった", ""]], "b": "集まる", "g": "sich versammeln", "j": 4},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "迎え", "r": "むかえ", "ruby": [["迎", "むか"], ["え", ""]], "b": "迎える", "g": "empfangen", "j": 4},
+        {"t": "たり"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "例", "r": "れい", "g": "Fall, Beispiel", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "報告", "r": "ほうこく", "g": "Bericht", "j": 3},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Berichtet wird auch von Zugvögeln, die die Orientierung verlieren, und von Insekten, die bis zum Morgen um Lampen geschart bleiben."
+    },
+    {
+      "tokens": [
+        {"t": "人間", "r": "にんげん", "g": "Mensch", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "遅く", "r": "おそく", "ruby": [["遅", "おそ"], ["く", ""]], "g": "spät"},
+        {"t": "まで", "g": "bis"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "浴びる", "r": "あびる", "ruby": [["浴", "あ"], ["びる", ""]], "g": "(Licht) abbekommen, baden in", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "眠り", "r": "ねむり", "ruby": [["眠", "ねむ"], ["り", ""]], "g": "Schlaf"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いわれる", "b": "いう", "g": "man sagt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch für Menschen soll starkes Licht bis spät in die Nacht dem Schlaf schaden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "明かり", "r": "あかり", "ruby": [["明", "あ"], ["かり", ""]], "g": "Licht", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "消す", "r": "けす", "ruby": [["消", "け"], ["す", ""]], "g": "ausschalten", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "現実的", "r": "げんじつてき", "g": "realistisch"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Andererseits ist es nicht realistisch, alle Lichter der Stadt auszuschalten."
+    },
+    {
+      "tokens": [
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "照らす", "r": "てらす", "ruby": [["照", "て"], ["らす", ""]], "g": "beleuchten", "j": 2},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "明るさ", "r": "あかるさ", "ruby": [["明", "あか"], ["るさ", ""]], "g": "Helligkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "保ち", "r": "たもち", "ruby": [["保", "たも"], ["ち", ""]], "b": "保つ", "g": "beibehalten", "j": 1, "gr": "g1"},
+        {"t": "つつ", "gr": "g1"},
+        {"t": "、"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "空", "r": "そら", "g": "Himmel", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "向かわないよう", "r": "むかわないよう", "ruby": [["向", "む"], ["かわないよう", ""]], "b": "向かう", "g": "sich nicht richten auf", "j": 4, "bg": "zugehen auf"},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Schon wenn man die zum Beleuchten der Wege nötige Helligkeit beibehält und nur dafür sorgt, dass Licht nicht zum Himmel oder aufs Meer fällt, ändert sich viel."
+    },
+    {
+      "tokens": [
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "海岸", "r": "かいがん", "g": "Küste", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "ライト", "g": "Licht, Beleuchtung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "低い", "r": "ひくい", "ruby": [["低", "ひく"], ["い", ""]], "g": "niedrig", "j": 5},
+        {"t": "位置", "r": "いち", "g": "Stand", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "移した", "r": "うつした", "ruby": [["移", "うつ"], ["した", ""]], "b": "移す", "g": "versetzen", "gr": "g3"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "たどり着く", "r": "たどりつく", "ruby": [["たどり", ""], ["着", "つ"], ["く", ""]], "g": "erreichen", "j": 1},
+        {"t": "カメ", "g": "Schildkröte"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Tatsächlich sollen in einem Küstenort, der die Lampen nur im Sommer niedriger anbrachte, mehr Schildkrötenjunge das Meer erreicht haben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "明るさ", "r": "あかるさ", "ruby": [["明", "あか"], ["るさ", ""]], "g": "Helligkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "足す", "r": "たす", "ruby": [["足", "た"], ["す", ""]], "g": "hinzufügen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "ばかり", "g": "nur", "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "暗さ", "r": "くらさ", "ruby": [["暗", "くら"], ["さ", ""]], "g": "Dunkelheit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来ている", "r": "きている", "ruby": [["来", "き"], ["ている", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist nicht die Zeit gekommen, nicht nur Helligkeit hinzuzufügen, sondern zu überlegen, wo man Dunkelheit bewahrt?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つつ",
+      "j": 2,
+      "de": "„während man gleichzeitig …“.",
+      "ex": "{景色|けしき}を{楽|たの}しみつつ、{歩|ある}いた。",
+      "exDe": "Ich ging und genoss dabei die Landschaft."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ばかりでなく",
+      "j": 2,
+      "de": "„nicht nur …, sondern auch“.",
+      "ex": "{味|あじ}ばかりでなく、{値段|ねだん}もよい。",
+      "exDe": "Nicht nur der Geschmack, auch der Preis stimmt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たところ",
+      "j": 2,
+      "de": "„als man … tat, (zeigte sich)“.",
+      "ex": "{調|しら}べたところ、まちがいが{見|み}つかった。",
+      "exDe": "Beim Nachprüfen fand sich ein Fehler."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "海辺で生まれたカメの子が、反対の向きに歩くことがあるのはなぜか。",
+      "qDe": "Warum laufen frisch geschlüpfte Schildkröten manchmal verkehrt herum?",
+      "options": ["月や星の光が、昔よりもずっと弱くなったから。", "海の水が、以前よりも冷たくなってしまったから。", "人が作った光を、進むべき方角の目印と取り違えるから。", "親のカメが陸へ向かうのを、まねしているから。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: Sie halten das Licht an Land für das helle Meer.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Die Gestirne haben sich nicht verändert.",
+          "ja": "月や星が弱くなった話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Wassertemperatur kommt nicht vor.",
+          "ja": "水の温度は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie folgen sonst der Helligkeit des Meeres; starkes Landlicht täuscht sie.",
+          "ja": "明るいほうを海だと思うからです。",
+          "stellen": [[3, "陸の側に強い光がある"]]
+        },
+        {
+          "de": "Eltern werden nicht erwähnt.",
+          "ja": "親の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "光の{影響|えいきょう}の例として、本文に{挙|あ}げられていないものはどれか。",
+      "qDe": "Welches Beispiel kommt NICHT vor?",
+      "options": ["植物の花が、咲かなくなってしまう。", "{季節|きせつ}で移動する鳥が、行く方向を見失う。", "虫が光のそばを{離|はな}れないまま、朝になる。", "人の{睡眠|すいみん}に、よくない作用が出る。"],
+      "answer": 0,
+      "explain": "Sätze 4 bis 6: Pflanzen kommen nicht vor.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Von Pflanzen ist nirgends die Rede.",
+          "ja": "植物の例はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das sind die Zugvögel aus Satz 5.",
+          "ja": "渡り鳥の例があります。",
+          "stellen": [[4, "渡り鳥が方角を見失ったり"]]
+        },
+        {
+          "de": "Das steht in Satz 5.",
+          "ja": "虫の例があります。",
+          "stellen": [[4, "虫が明かりに集まったまま"]]
+        },
+        {
+          "de": "Das steht in Satz 6.",
+          "ja": "眠りの例があります。",
+          "stellen": [[5, "眠りに悪い"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある海岸の町の例は、何を示しているか。",
+      "qDe": "Was zeigt das Beispiel des Küstenorts?",
+      "options": ["生き物のためには、町の明かりを全部消す必要があること。", "夏の間は、明かりを増やしたほうが安全であること。", "カメは、光の強さや位置に{影響|えいきょう}されないこと。", "照らし方を変えるだけでも、生き物への害を減らせること。"],
+      "answer": 3,
+      "explain": "Sätze 8 und 9: Schon eine andere Beleuchtung hilft.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Die Lampen wurden nur versetzt.",
+          "ja": "全部消してはいません。",
+          "stellen": [[6, "現実的ではない"]]
+        },
+        {
+          "de": "Mehr Licht wird nicht gefordert.",
+          "ja": "明かりを増やす話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Beispiel zeigt das Gegenteil.",
+          "ja": "カメは光の{影響|えいきょう}を受けます。",
+          "stellen": [[8, "カメの子が増えた"]]
+        },
+        {
+          "de": "Tiefer gesetzte Lampen halfen den Jungtieren.",
+          "ja": "光の工夫で効果があるということです。",
+          "stellen": [[8, "低い位置に移した"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Text vor allem sagen?",
+      "options": ["安全のためには、町をできる限り明るくするべきだ。", "必要な光は残しながら、暗くしておく所も考えるべきだ。", "生き物を守るには、夜の外出を禁止するべきだ。", "便利な暮らしと自然を守ることは、両立できない。"],
+      "answer": 1,
+      "explain": "Satz 10: auch überlegen, wo es dunkel bleiben soll.",
+      "evidence": [7, 9],
+      "why": [
+        {
+          "de": "Der Text hinterfragt gerade das.",
+          "ja": "明るすぎることを問題にしています。",
+          "stellen": [[1, "必要以上の照明"]]
+        },
+        {
+          "de": "Das verbindet Satz 8 und 10.",
+          "ja": "明るさだけでなく、暗さも考えることが大切です。",
+          "stellen": [[9, "どこに暗さを残すか"]]
+        },
+        {
+          "de": "Ausgehverbote kommen nicht vor.",
+          "ja": "外出の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 8 zeigt eine Lösung für beides.",
+          "ja": "工夫すれば両方できると言っています。",
+          "stellen": [[7, "保ちつつ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,275 @@
+{
+  "id": "bib-1-cafe-1",
+  "date": "2026-11-24",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Ein freier Tag im Café",
+  "title": [
+    {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+    {"t": "の"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "の"},
+    {"t": "カフェ", "g": "Café"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "と"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "に"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "カフェ", "g": "Café"},
+        {"t": "は"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "ちかく", "b": "ちかい", "g": "Nähe; 〜のちかく = in der Nähe von …", "j": 5},
+        {"t": "に"},
+        {"t": "あります", "b": "ある", "g": "sich befinden (Dinge)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Café ist in der Nähe des Bahnhofs."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe Kaffee getrunken."
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "は"},
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "と"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を"},
+        {"t": "たのみました", "b": "たのむ", "g": "bestellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Mein Freund hat Saft und Kuchen bestellt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "大きかった", "r": "おおきかった", "ruby": [["大", "おお"], ["きかった", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Kuchen war sehr groß."
+    },
+    {
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen; 二人で = zu zweit", "j": 5, "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "いっしょ", "g": "zusammen; いっしょに = zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wir haben ihn zu zweit gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
+        {"t": "まで", "gr": "g2"},
+        {"t": "、"},
+        {"t": "いろいろな", "b": "いろいろ", "g": "verschieden; いろいろな = allerlei", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch; 話をする = sich unterhalten", "j": 5},
+        {"t": "を"},
+        {"t": "しました", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bis drei Uhr nachmittags haben wir über alles Mögliche geredet."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g1"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たい",
+      "j": 5,
+      "de": "Verbstamm + たい: „möchte …“ (eigener Wunsch).",
+      "ex": "{水|みず}がのみたいです。",
+      "exDe": "Ich möchte Wasser trinken."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜まで",
+      "j": 5,
+      "de": "„bis“ (zeitlich oder räumlich).",
+      "ex": "{九時|くじ}までねます。",
+      "exDe": "Ich schlafe bis neun Uhr."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜で（人数）",
+      "j": 5,
+      "de": "Anzahl + で: „zu …“ – wie viele etwas zusammen tun.",
+      "ex": "{一人|ひとり}で{行|い}きます。",
+      "exDe": "Ich gehe allein."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "カフェはどこにありますか。",
+      "qDe": "Wo ist das Café?",
+      "options": ["がっこうのちかく", "えきのちかく", "うちのちかく", "こうえんの中"],
+      "answer": 1,
+      "explain": "Satz 2: カフェはえきのちかくにあります – in der Nähe des Bahnhofs.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von einer Schule steht nichts im Text. Das Café ist beim Bahnhof.",
+          "ja": "学校は出てきません。カフェはえきのちかくです。",
+          "stellen": [[1, "えきのちかく"]]
+        },
+        {
+          "de": "Genau das steht im Text: えきのちかく – in der Nähe des Bahnhofs.",
+          "ja": "「カフェはえきのちかくにあります」と書いてあります。",
+          "stellen": [[1, "えきのちかくにあります"]]
+        },
+        {
+          "de": "Das Zuhause kommt nicht vor – genannt wird nur der Bahnhof.",
+          "ja": "うちのちかくとは書いてありません。",
+          "stellen": [[1, "えきのちかく"]]
+        },
+        {
+          "de": "Von einem Park ist nicht die Rede.",
+          "ja": "こうえんは出てきません。",
+          "stellen": [[1, "えきのちかく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はなにをのみましたか。",
+      "qDe": "Was hat „ich“ getrunken?",
+      "options": ["ジュース", "おちゃ", "コーヒー", "ミルク"],
+      "answer": 2,
+      "explain": "Satz 3: わたしはコーヒーをのみました. Den Saft hat die Freundin bestellt (Satz 4).",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Vertauschte Person: Den Saft hat der Freund oder die Freundin bestellt.",
+          "ja": "ジュースをたのんだのは友だちです。",
+          "stellen": [[3, "友だちはジュース"]]
+        },
+        {
+          "de": "Tee kommt im Text nicht vor.",
+          "ja": "おちゃは出てきません。",
+          "stellen": [[2, "コーヒーをのみました"]]
+        },
+        {
+          "de": "わたしはコーヒーをのみました – ich habe Kaffee getrunken.",
+          "ja": "「わたし」はコーヒーをのみました。",
+          "stellen": [[2, "わたしはコーヒーをのみました"]]
+        },
+        {
+          "de": "Milch wird nicht erwähnt.",
+          "ja": "ミルクは出てきません。",
+          "stellen": [[2, "コーヒー"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ケーキはどうしましたか。",
+      "qDe": "Was haben sie mit dem Kuchen gemacht?",
+      "options": ["友だちが一人で食べた", "二人で食べた", "うちに{持|も}って{帰|かえ}った", "食べなかった"],
+      "answer": 1,
+      "explain": "Satz 6: 二人でいっしょに食べました – sie haben ihn zu zweit gegessen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Nicht allein: Die beiden haben den Kuchen zusammen gegessen.",
+          "ja": "一人ではありません。二人で食べました。",
+          "stellen": [[5, "二人でいっしょに食べました"]]
+        },
+        {
+          "de": "Der Kuchen war sehr groß, und 二人でいっしょに食べました – zu zweit gegessen.",
+          "ja": "大きいケーキを二人でいっしょに食べました。",
+          "stellen": [[5, "二人でいっしょに食べました"]]
+        },
+        {
+          "de": "Vom Mitnehmen steht nichts da – gegessen wurde im Café.",
+          "ja": "うちに{持|も}って{帰|かえ}ったとは書いてありません。",
+          "stellen": [[5, "食べました"]]
+        },
+        {
+          "de": "Das Gegenteil steht im Text: Sie haben ihn gegessen (食べました).",
+          "ja": "ケーキは食べました。",
+          "stellen": [[5, "食べました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「午後」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 午後?",
+      "options": ["ごご", "ごうご", "こご", "ごごう"],
+      "answer": 0,
+      "explain": "午後 liest man ごご (nachmittags).",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "午 liest man ご, 後 ebenfalls ご: ごご (nachmittags).",
+          "ja": "「午後」は「ごご」と読みます。",
+          "stellen": [[6, "午後"]]
+        },
+        {
+          "de": "午 wird kurz gesprochen: ご, nicht ごう.",
+          "ja": "「午」はみじかい「ご」です。「ごう」ではありません。",
+          "stellen": [[6, "午後"]]
+        },
+        {
+          "de": "Hier fehlen die zwei Striche: Die erste Silbe ist ご, nicht こ.",
+          "ja": "はじめは「こ」ではなくて「ご」です。",
+          "stellen": [[6, "午後"]]
+        },
+        {
+          "de": "Ein langes う am Ende gibt es hier nicht – 後 liest man ご.",
+          "ja": "「後」はここではみじかい「ご」です。",
+          "stellen": [[6, "午後"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

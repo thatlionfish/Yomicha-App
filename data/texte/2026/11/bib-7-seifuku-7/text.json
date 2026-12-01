@@ -1,0 +1,496 @@
+{
+  "id": "bib-7-seifuku-7",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Braucht die Schule eine Uniform? (zwei Meinungen)",
+  "title": [
+    {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "制服", "r": "せいふく", "g": "Schuluniform", "j": 1},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "制服", "r": "せいふく", "g": "Schuluniform", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen", "j": 5},
+        {"t": "か"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "悩む", "r": "なやむ", "ruby": [["悩", "なや"], ["む", ""]], "g": "grübeln", "j": 3},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "省いて", "r": "はぶいて", "ruby": [["省", "はぶ"], ["いて", ""]], "b": "省く", "g": "ersparen", "j": 3},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Eine Uniform erspart die Zeit, jeden Morgen zu grübeln, was man anzieht."
+    },
+    {
+      "tokens": [
+        {"t": "家庭", "r": "かてい", "g": "Haushalt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "経済", "r": "けいざい", "g": "Wirtschaft", "j": 4},
+        {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "服装", "r": "ふくそう", "g": "Kleidung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "表れにくく", "r": "あらわれにくく", "ruby": [["表", "あらわ"], ["れにくく", ""]], "b": "表れにくい", "g": "sich zeigen"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "見逃せない", "r": "みのがせない", "ruby": [["見逃", "みのが"], ["せない", ""]], "b": "見逃せる", "g": "nicht zu übersehen", "gr": "g1", "bg": "übersehen können"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch dass sich die wirtschaftliche Lage der Familie weniger in der Kleidung zeigt, darf man nicht übersehen."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "着ている", "r": "きている", "ruby": [["着", "き"], ["ている", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "生徒", "r": "せいと", "g": "Schüler", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "外見", "r": "がいけん", "g": "Äußeres"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "中身", "r": "なかみ", "g": "Inhalt", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "互い", "r": "たがい", "ruby": [["互", "たが"], ["い", ""]], "g": "gegenseitig", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gerade weil sie dasselbe tragen, können Schüler einander nach dem Inneren statt dem Äußeren kennenlernen."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "式", "r": "しき", "g": "Feier", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "面接", "r": "めんせつ", "g": "Vorstellungsgespräch", "j": 3},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "改まった", "r": "あらたまった", "ruby": [["改", "あらた"], ["まった", ""]], "b": "改まる", "g": "förmlich", "j": 1},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "行ける", "r": "いける", "ruby": [["行", "い"], ["ける", ""]], "g": "hingehen können", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "利点", "r": "りてん", "g": "Vorteil", "j": 1},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ein Vorteil ist auch, dass man sie unverändert zu Feiern, Vorstellungsgesprächen und anderen förmlichen Anlässen tragen kann."
+    },
+    {
+      "tokens": [
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "生徒", "r": "せいと", "g": "Schüler", "j": 5},
+        {"t": "か"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一目", "r": "ひとめ", "g": "ein Blick", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "つながるだろう", "b": "つながる", "g": "führen zu", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch für die Menschen im Ort ist es wohl beruhigend, auf einen Blick zu erkennen, zu welcher Schule jemand gehört."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "向き合う", "r": "むきあう", "ruby": [["向", "む"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "sich widmen"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "訓練", "r": "くんれん", "g": "Übung", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Kleidung auszuwählen ist eine kleine Übung darin, sich mit den eigenen Gedanken und dem Befinden auseinanderzusetzen."
+    },
+    {
+      "tokens": [
+        {"t": "暑さ", "r": "あつさ", "ruby": [["暑", "あつ"], ["さ", ""]], "g": "Hitze"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "寒さ", "r": "さむさ", "ruby": [["寒", "さむ"], ["さ", ""]], "g": "Kälte"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "感じ方", "r": "かんじかた", "ruby": [["感", "かん"], ["じ", ""], ["方", "かた"]], "g": "empfinden"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によって = je nach)", "j": 5},
+        {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "全員", "r": "ぜんいん", "g": "alle", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "デザイン", "g": "Design", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "求める", "r": "もとめる", "ruby": [["求", "もと"], ["める", ""]], "g": "verlangen, bitten um", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Hitze und Kälte empfindet jeder anders, und doch von allen dasselbe Modell zu verlangen, geht nicht auf."
+    },
+    {
+      "tokens": [
+        {"t": "制服", "r": "せいふく", "g": "Schuluniform", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "限らず", "r": "かぎらず", "ruby": [["限", "かぎ"], ["らず", ""]], "b": "限る", "g": "(とも限らない = nicht gesagt)", "j": 3, "gr": "g2", "bg": "begrenzen"},
+        {"t": "、"},
+        {"t": "成長", "r": "せいちょう", "g": "Wachstum", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合わせて", "r": "あわせて", "ruby": [["合", "あ"], ["わせて", ""]], "b": "合わせる", "g": "(に合わせて = entsprechend)", "j": 3},
+        {"t": "シャツ", "g": "Hemd", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "上着", "r": "うわぎ", "g": "Jacke", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買い替えれば", "r": "かいかえれば", "ruby": [["買", "か"], ["い", ""], ["替", "か"], ["えれば", ""]], "b": "買い替える", "g": "neu kaufen"},
+        {"t": "、"},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "重く", "r": "おもく", "ruby": [["重", "おも"], ["く", ""]], "b": "重い", "g": "schwer", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Uniformen sind nicht unbedingt billig, und wenn man Hemden und Jacken mit dem Wachstum neu kaufen muss, wird die Last schwer."
+    },
+    {
+      "tokens": [
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "g": "Regel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守らせる", "r": "まもらせる", "ruby": [["守", "まも"], ["らせる", ""]], "b": "守る", "g": "einhalten lassen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注ぐ", "r": "そそぐ", "ruby": [["注", "そそ"], ["ぐ", ""]], "g": "(力を注ぐ = sich verlegen auf)", "j": 3},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "、"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "ふさわしい", "g": "passend", "j": 1, "gr": "g3"},
+        {"t": "服装", "r": "ふくそう", "g": "Kleidung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "生徒", "r": "せいと", "g": "Schüler", "j": 5},
+        {"t": "自身", "r": "じしん", "g": "selbst", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "与える", "r": "あたえる", "ruby": [["与", "あた"], ["える", ""]], "g": "geben, ausüben", "j": 3},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "教育", "r": "きょういく", "g": "Erziehung", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Ist es pädagogisch nicht sinnvoller, Schülern Gelegenheit zu geben, selbst über passende Kleidung nachzudenken, als Kraft in das Durchsetzen von Regeln zu stecken?"
+    },
+    {
+      "tokens": [
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "卒業", "r": "そつぎょう", "g": "Schulabschluss", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "式", "r": "しき", "g": "Feier", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen", "j": 5},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "役立つ", "r": "やくだつ", "ruby": [["役立", "やくだ"], ["つ", ""]], "g": "nützen"},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "迷い", "r": "まよい", "ruby": [["迷", "まよ"], ["い", ""]], "g": "Unschlüssigkeit"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "伴う", "r": "ともなう", "ruby": [["伴", "ともな"], ["う", ""]], "g": "mit sich bringen", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "迷う", "r": "まよう", "ruby": [["迷", "まよ"], ["う", ""]], "g": "unschlüssig sein", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "学び", "r": "まなび", "ruby": [["学", "まな"], ["び", ""]], "g": "Lernen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "考えたい", "r": "かんがえたい", "ruby": [["考", "かんが"], ["えたい", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s13.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜も見逃せない",
+      "j": 2,
+      "de": "„auch … darf man nicht übersehen“.",
+      "ex": "{費用|ひよう}の{問題|もんだい}も{見逃|みのが}せない。",
+      "exDe": "Auch die Kostenfrage darf man nicht übersehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜とも限らない",
+      "j": 2,
+      "de": "„ist auch nicht gesagt“.",
+      "ex": "{高|たか}い{店|みせ}がおいしいとも{限|かぎ}らない。",
+      "exDe": "Ein teures Lokal muss auch nicht gut sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜にふさわしい",
+      "j": 2,
+      "de": "„passend zu, würdig“.",
+      "ex": "この{場|ば}にふさわしい{言葉|ことば}を{選|えら}ぶ。",
+      "exDe": "Worte wählen, die zum Anlass passen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが制服の利点として{挙|あ}げていないものはどれか。",
+      "qDe": "Welchen Vorteil nennt A NICHT?",
+      "options": ["朝の支度で、服選びに迷わなくて済む。", "家の暮らし向きの差が、目立ちにくくなる。", "正式な場にも、そのまま出ることができる。", "{暑|あつ}さや寒さに合わせて、自由に{調節|ちょうせつ}できる。"],
+      "answer": 3,
+      "explain": "Sätze 2 bis 6: Anpassung ans Wetter kommt nicht vor.",
+      "evidence": [1, 2, 4, 5],
+      "why": [
+        {
+          "de": "Das steht in Satz 2.",
+          "ja": "Aが{挙|あ}げた利点です。",
+          "stellen": [[1, "悩む時間を省いて"]]
+        },
+        {
+          "de": "Das steht in Satz 3.",
+          "ja": "Aが{挙|あ}げた利点です。",
+          "stellen": [[2, "経済状況が服装に表れにくく"]]
+        },
+        {
+          "de": "Das steht in Satz 5.",
+          "ja": "Aが{挙|あ}げた利点です。",
+          "stellen": [[4, "改まった場に"]]
+        },
+        {
+          "de": "Das nennt A nicht; B kritisiert gerade, dass es nicht geht.",
+          "ja": "Aはこの点を言っていません。",
+          "stellen": [[8, "暑さや寒さ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bは、服を選ぶことをどのようにとらえているか。",
+      "qDe": "Wie sieht B das Aussuchen der Kleidung?",
+      "options": ["時間のむだなので、できるだけ減らすべきものだ。", "家庭の{経済的|けいざいてき}な差を、いっそう広げる原因になる。", "{自分|じぶん}の{状態|じょうたい}や考えを見つめる、練習の機会になる。", "学校が細かい点まで指導すべき、大事なことだ。"],
+      "answer": 2,
+      "explain": "Satz 8: als kleine Übung, auf sich zu achten.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das entspräche eher A.",
+          "ja": "それはAに近い考えです。",
+          "stellen": [[1, "悩む時間を省いて"]]
+        },
+        {
+          "de": "Das sagt B nicht.",
+          "ja": "Bはそう言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 8.",
+          "ja": "{自分|じぶん}と向き合う訓練だと考えています。",
+          "stellen": [[7, "向き合う小さな訓練"]]
+        },
+        {
+          "de": "B will gerade, dass die Schüler selbst denken.",
+          "ja": "生徒が{自分|じぶん}で考えることを望んでいます。",
+          "stellen": [[10, "生徒自身が考える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが制服の費用について述べていることはどれか。",
+      "qDe": "Was sagt B zu den Kosten?",
+      "options": ["ふだんの服をそろえるより、必ず安く済む。", "体が大きくなって新しくすれば、出費が増えることになる。", "学校が費用の全部を引き受けるべきだ。", "古くなっても、買い替える必要はまずない。"],
+      "answer": 1,
+      "explain": "Satz 10: Neuanschaffungen beim Wachsen belasten.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "B sagt, billig sei nicht gesagt.",
+          "ja": "安いとは限らないと言っています。",
+          "stellen": [[9, "安いとも限らず"]]
+        },
+        {
+          "de": "Das umschreibt Satz 10.",
+          "ja": "成長すると買い直すお金がかかります。",
+          "stellen": [[9, "成長に合わせて"]]
+        },
+        {
+          "de": "Diese Forderung gibt es nicht.",
+          "ja": "学校が払うべきだとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "B rechnet gerade mit Neukäufen.",
+          "ja": "買い替えの負担を心配しています。",
+          "stellen": [[9, "買い替えれば"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの考え方の違いとして、正しいものはどれか。",
+      "qDe": "Worin unterscheiden sich A und B?",
+      "options": ["Aはそろいの装いがもたらす効果を、Bは本人が判断する経験を重く見る。", "Aは費用の高さを、Bは地域の安心を問題にしている。", "AもBも、制服はすぐに{廃止|はいし}すべきだと考えている。", "Aは生徒の自由を、Bは決まりを守ることを{主張|しゅちょう}している。"],
+      "answer": 0,
+      "explain": "Sätze 4 und 11: A schätzt das Gleiche, B das eigene Urteil.",
+      "evidence": [3, 10],
+      "why": [
+        {
+          "de": "Das fasst Satz 4 und 11 zusammen.",
+          "ja": "Aは同じ服のよさ、Bは{自分|じぶん}で選ぶことを大切にしています。",
+          "stellen": [[3, "同じ服を着ている"], [10, "生徒自身が考える機会"]]
+        },
+        {
+          "de": "Es ist anders verteilt: Kosten erwähnt B, die Nachbarschaft A.",
+          "ja": "費用はB、地域はAの話です。",
+          "stellen": [[9, "負担は重くなる"], [5, "安心につながる"]]
+        },
+        {
+          "de": "A ist dafür.",
+          "ja": "Aは制服に賛成です。",
+          "stellen": [[1, "省いてくれる"]]
+        },
+        {
+          "de": "Umgekehrt: B will mehr eigenes Urteil.",
+          "ja": "自由を重んじるのはBです。",
+          "stellen": [[10, "決まりを守らせることに力を注ぐより"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

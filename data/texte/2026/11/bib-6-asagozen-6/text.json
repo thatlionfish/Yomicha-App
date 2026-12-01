@@ -1,0 +1,441 @@
+{
+  "id": "bib-6-asagozen-6",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Was das Frühstück im Gasthaus erzählt",
+  "title": [
+    {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "伝える", "r": "つたえる", "ruby": [["伝", "つた"], ["える", ""]], "g": "weitergeben, mitteilen", "j": 4},
+    {"t": "もの", "g": "Sache, Ding", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen", "j": 4},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wichtig; 大切にする = schätzen", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ぜいたく", "g": "üppig", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "並ぶ", "r": "ならぶ", "ruby": [["並", "なら"], ["ぶ", ""]], "g": "in einer Reihe stehen", "j": 5},
+        {"t": "広い", "r": "ひろい", "ruby": [["広", "ひろ"], ["い", ""]], "g": "weit", "j": 5},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "確かに", "r": "たしかに", "ruby": [["確", "たし"], ["かに", ""]], "b": "確か", "g": "freilich", "j": 4},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ひかれる", "b": "ひく", "g": "angezogen werden", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取ろう", "r": "とろう", "ruby": [["取", "と"], ["ろう", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "と", "g": "und"},
+        {"t": "迷う", "r": "まよう", "ruby": [["迷", "まよ"], ["う", ""]], "g": "unschlüssig sein", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ein großer Saal mit vielen üppigen Speisen ist zweifellos verlockend, und das Überlegen, was man nimmt, ist eine der Freuden."
+    },
+    {
+      "tokens": [
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "翌日", "r": "よくじつ", "g": "am nächsten Tag"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "印象", "r": "いんしょう", "g": "Eindruck", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "薄れて", "r": "うすれて", "ruby": [["薄", "うす"], ["れて", ""]], "b": "薄れる", "g": "verblassen"},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "事実", "r": "じじつ", "g": "Tatsache", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Andererseits stimmt es auch, dass bei überall ähnlichem Angebot der Eindruck schon am nächsten Tag verblasst."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "山あい", "r": "やまあい", "ruby": [["山", "やま"], ["あい", ""]], "g": "zwischen den Bergen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen", "j": 5},
+        {"t": "品", "r": "しな", "g": "Ware, Stück", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とれた", "b": "とれる", "g": "geerntet werden", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "限っている", "r": "かぎっている", "ruby": [["限", "かぎ"], ["っている", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Eine kleine Herberge in den Bergen beschränkt ihr Frühstück auf Erzeugnisse aus der Region."
+    },
+    {
+      "tokens": [
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "引く", "r": "ひく", "ruby": [["引", "ひ"], ["く", ""]], "g": "ziehen", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "畑", "r": "はたけ", "g": "Feld", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しぼった", "b": "しぼる", "g": "melken, auspressen", "j": 2},
+        {"t": "牛乳", "r": "ぎゅうにゅう", "g": "Milch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "並ぶ", "r": "ならぶ", "ruby": [["並", "なら"], ["ぶ", ""]], "g": "in einer Reihe stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auffällige Gerichte gibt es nicht, doch auf dem Tisch stehen Gemüse von nahen Feldern und morgens gemolkene Milch."
+    },
+    {
+      "tokens": [
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "産地", "r": "さんち", "g": "Herkunftsort", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "食べ方", "r": "たべかた", "ruby": [["食", "た"], ["べ", ""], ["方", "かた"]], "g": "essen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "簡単に", "r": "かんたんに", "ruby": [["簡単", "かんたん"], ["に", ""]], "b": "簡単", "g": "einfach", "j": 4},
+        {"t": "説明", "r": "せつめい", "g": "Erklärung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Beim Essen erklären die Gastgeber kurz, woher die Zutaten stammen und wie man sie isst."
+    },
+    {
+      "tokens": [
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たより", "g": "Verlass", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "帰りがけ", "r": "かえりがけ", "ruby": [["帰", "かえ"], ["りがけ", ""]], "g": "auf dem Rückweg", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "直売所", "r": "ちょくばいじょ", "g": "Hofverkauf"},
+        {"t": "へ", "g": "an"},
+        {"t": "寄って", "r": "よって", "ruby": [["寄", "よ"], ["って", ""]], "b": "寄る", "g": "sich neigen zu", "j": 4},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買い求める", "r": "かいもとめる", "ruby": [["買", "か"], ["い", ""], ["求", "もと"], ["める", ""]], "g": "kaufen"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Die Gäste sollen sich daran orientieren und auf dem Heimweg im Hofladen vorbeischauen, um dasselbe Gemüse zu kaufen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "品数", "r": "しなかず", "g": "Anzahl der Speisen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "減らす", "r": "へらす", "ruby": [["減", "へ"], ["らす", ""]], "g": "verringern", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一見", "r": "いっけん", "g": "auf den ersten Blick", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "サービス", "g": "Versorgung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "低下", "r": "ていか", "g": "Abnahme", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "思える", "r": "おもえる", "ruby": [["思", "おも"], ["える", ""]], "g": "scheinen"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "g": "Alltag, Leben", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "味わえる", "r": "あじわえる", "ruby": [["味", "あじ"], ["わえる", ""]], "g": "erleben können"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "価値", "r": "かち", "g": "Wert", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "数", "r": "すう", "g": "Anzahl", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多さ", "r": "おおさ", "ruby": [["多", "おお"], ["さ", ""]], "g": "Menge"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "置きかえられない", "r": "おきかえられない", "ruby": [["置", "お"], ["きかえられない", ""]], "b": "置きかえる", "g": "ersetzen"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Doch den Wert, das Leben der Gegend zu schmecken, kann bloße Menge nicht ersetzen."
+    },
+    {
+      "tokens": [
+        {"t": "宿", "r": "やど", "g": "Unterkunft", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "と", "g": "und"},
+        {"t": "なれば", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "旅人", "r": "たびびと", "g": "Reisende"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "生産者", "r": "せいさんしゃ", "g": "Erzeuger"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "得る", "r": "える", "ruby": [["得", "え"], ["る", ""]], "g": "erhalten", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wird die Herberge zum Fenster der Region, haben Reisende wie Erzeuger etwas davon."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ものの",
+      "j": 2,
+      "de": "„zwar …, aber“.",
+      "ex": "{小|ちい}さいものの、{居心地|いごこち}がいい。",
+      "exDe": "Es ist zwar klein, aber gemütlich."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜がけに",
+      "j": 2,
+      "de": "„beim …, auf dem Weg“.",
+      "ex": "{帰|かえ}りがけに{本屋|ほんや}に{寄|よ}った。",
+      "exDe": "Auf dem Heimweg ging ich in die Buchhandlung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "どこでも同じような朝食の問題点は、何か。",
+      "qDe": "Was ist das Problem beim Einheitsfrühstück?",
+      "options": ["料理を選ぶのに、時間がかかりすぎること。", "宿の料金が、必要以上に高くなること。", "野菜が足りず、{健康|けんこう}によくないこと。", "{記憶|きおく}に残りにくく、すぐに忘れられること。"],
+      "answer": 3,
+      "explain": "Satz 3: Der Eindruck verblasst bald.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das Auswählen gilt gerade als Vergnügen.",
+          "ja": "迷うのも楽しみです。",
+          "stellen": [[1, "迷うのも楽しみ"]]
+        },
+        {
+          "de": "Preise werden nicht erwähnt.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gesundheit ist kein Thema.",
+          "ja": "{健康|けんこう}の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das schnelle Verblassen.",
+          "ja": "次の日には印象が薄くなります。",
+          "stellen": [[2, "印象が薄れてしまう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山あいの宿の朝食の{特徴|とくちょう}は、どれか。",
+      "qDe": "Was zeichnet das Frühstück dort aus?",
+      "options": ["各国の料理を、数多くそろえている。", "その地域で生産された材料だけを使っている。", "客が{自分|じぶん}で、{畑|はたけ}の野菜を取って料理する。", "宿が忙しい日は、朝食を出さない。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: nur Produkte der Gegend.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das Angebot ist bewusst begrenzt.",
+          "ja": "数は多くありません。",
+          "stellen": [[4, "目を引く料理はないものの"]]
+        },
+        {
+          "de": "Das umschreibt die Beschränkung auf Örtliches.",
+          "ja": "土地でとれたものだけを出します。",
+          "stellen": [[3, "土地でとれたものに限っている"]]
+        },
+        {
+          "de": "Gäste ernten und kochen nicht.",
+          "ja": "客が作る話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ruhetage werden nicht erwähnt.",
+          "ja": "休みの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "宿の人の説明を聞いた客は、何をすることがあるか。",
+      "qDe": "Was tun manche Gäste danach?",
+      "options": ["帰る途中に店に立ち寄り、味わった野菜を手に入れる。", "次の朝は、{自分|じぶん}で朝食を用意したいと申し出る。", "産地の農家に、宿の料金を直接支払う。", "説明を書き写して、別の宿に{提出|ていしゅつ}する。"],
+      "answer": 0,
+      "explain": "Satz 7: auf dem Rückweg das Gemüse kaufen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt den Einkauf beim Hofladen auf dem Rückweg.",
+          "ja": "帰りに直売所で野菜を買います。",
+          "stellen": [[6, "帰りがけに直売所へ寄って"]]
+        },
+        {
+          "de": "Selbst kochen kommt nicht vor.",
+          "ja": "{自分|じぶん}で作る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bezahlt wird nicht an die Bauern.",
+          "ja": "料金の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht beschrieben.",
+          "ja": "別の宿の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["朝食の{価値|かち}は、並ぶ料理の数で決まる。", "宿は、食事の説明をする必要はない。", "地元の味を伝える工夫は、旅人と地域の双方に役立つ。", "品数を減らした宿は、客から選ばれなくなる。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: Das Erleben der Region zählt mehr als die Menge.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Genau das bestreitet der Text.",
+          "ja": "数では置きかえられません。",
+          "stellen": [[8, "数の多さでは置きかえられない"]]
+        },
+        {
+          "de": "Die Erklärung wird positiv dargestellt.",
+          "ja": "説明は役に立っています。",
+          "stellen": [[5, "説明してくれる"]]
+        },
+        {
+          "de": "Das umschreibt Nutzen für Reisende und Erzeuger.",
+          "ja": "旅人にも生産者にもよいことがあります。",
+          "stellen": [[9, "旅人にとっても生産者にとっても"]]
+        },
+        {
+          "de": "Das wird nicht vorhergesagt.",
+          "ja": "選ばれないとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

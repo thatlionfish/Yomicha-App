@@ -1,0 +1,392 @@
+{
+  "id": "bib-6-kakuninmail-6",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 6,
+  "titleDe": "Mail: Ergebnisse der Besprechung bestätigen",
+  "title": [
+    {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+    {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ご確認", "r": "ごかくにん", "ruby": [["ご", ""], ["確認", "かくにん"]], "g": "Prüfung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "あおば", "g": "Aoba (Firmenname)"},
+        {"t": "出版", "r": "しゅっぱん", "g": "Verlag", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中村様", "r": "なかむらさま", "g": "Herr/Frau Nakamura"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "大変", "r": "たいへん", "g": "sehr", "j": 5},
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "(お世話になっております = Grußformel)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本日", "r": "ほんじつ", "g": "heute (förmlich)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ご多忙", "r": "ごたぼう", "ruby": [["ご", ""], ["多忙", "たぼう"]], "g": "Beschäftigtsein (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "、"},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "お時間", "r": "おじかん", "ruby": [["お", ""], ["時間", "じかん"]], "g": "Zeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "誠", "r": "まこと", "g": "wirklich, aufrichtig", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございました", "b": "ござる", "g": "(höflich) sein"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vielen herzlichen Dank, dass Sie sich heute trotz Ihrer vielen Arbeit so lange Zeit für die Besprechung genommen haben."
+    },
+    {
+      "tokens": [
+        {"t": "お話し", "r": "おはなし", "ruby": [["お", ""], ["話", "はな"], ["し", ""]], "g": "sprechen (bescheiden)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "念", "r": "ねん", "g": "(念のため = sicherheitshalber)", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "以下", "r": "いか", "g": "und darunter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "確認", "r": "かくにん", "g": "Prüfung", "j": 3, "gr": "g2"},
+        {"t": "させて", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zur Sicherheit fasse ich das Besprochene wie folgt zusammen."
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "、"},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パンフレット", "g": "Broschüre"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五千部", "r": "ごせんぶ", "g": "5000 Exemplare"},
+        {"t": "と", "g": "und"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "と", "g": "und"},
+        {"t": "同じで", "r": "おなじで", "ruby": [["同", "おな"], ["じで", ""]], "b": "同じ", "g": "gleich", "j": 5},
+        {"t": "、"},
+        {"t": "お届け日", "r": "おとどけび", "ruby": [["お", ""], ["届", "とど"], ["け", ""], ["日", "び"]], "g": "Liefertag"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "三月", "r": "さんがつ", "g": "März"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Erstens: Die Produktbroschüre erscheint in 5000 Exemplaren, im bisherigen Format, Liefertermin ist der 10. März."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "表紙", "r": "ひょうし", "g": "Einband", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当社", "r": "とうしゃ", "g": "unsere Firma"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "三", "r": "さん", "g": "drei", "j": 5},
+        {"t": "案", "r": "あん", "g": "Einfall, Vorschlag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "今週", "r": "こんしゅう", "g": "diese Woche", "j": 5},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご希望", "r": "ごきぼう", "ruby": [["ご", ""], ["希望", "きぼう"]], "g": "Ihr Wunsch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案", "r": "あん", "g": "Einfall, Vorschlag", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zweitens: Wir bereiten drei Vorschläge für das Titelfoto vor und senden sie bis Freitag dieser Woche per E-Mail; teilen Sie uns bitte Ihre Wahl mit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "費用", "r": "ひよう", "g": "Kosten", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "つきまし", "b": "つく", "g": "(つきましては = deshalb)", "j": 5, "gr": "g1"},
+        {"t": "ては", "g": "(につきましては = was … betrifft)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見積もり", "r": "みつもり", "ruby": [["見積", "みつ"], ["もり", ""]], "g": "Kostenvoranschlag", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "改めて", "r": "あらためて", "ruby": [["改", "あらた"], ["めて", ""]], "g": "noch einmal gesondert", "j": 2},
+        {"t": "作成", "r": "さくせい", "g": "Erstellen", "j": 2},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "あわせて", "b": "あわせる", "g": "(あわせて = zugleich)", "j": 3},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Zu den Kosten erstellen wir erneut ein Angebot für den Fall einer anderen Papiersorte und teilen es Ihnen mit."
+    },
+    {
+      "tokens": [
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相違", "r": "そうい", "g": "Abweichung", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ございましたら", "b": "ござる", "g": "sein (höflich)"},
+        {"t": "、"},
+        {"t": "お手数", "r": "おてすう", "ruby": [["お", ""], ["手数", "てすう"]], "g": "Ihre Mühe"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "か", "g": "oder"},
+        {"t": "お電話", "r": "おでんわ", "ruby": [["お", ""], ["電話", "でんわ"]], "g": "Anruf (höflich)"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お知ら", "r": "おしら", "ruby": [["お", ""], ["知", "し"], ["ら", ""]], "g": "mitteilen"},
+        {"t": "せ", "b": "せる", "g": "(お知らせ = mitteilen)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Sollte etwas abweichen, informieren Sie uns bitte bis Mittwoch, 17 Uhr, per E-Mail oder Telefon."
+    },
+    {
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "進めさせて", "r": "すすめさせて", "ruby": [["進", "すす"], ["めさせて", ""]], "b": "進める", "g": "vorangetrieben werden", "j": 3},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Hören wir nichts, setzen wir die Arbeit auf dieser Grundlage fort."
+    },
+    {
+      "tokens": [
+        {"t": "今後とも", "r": "こんごとも", "ruby": [["今後", "こんご"], ["とも", ""]], "g": "auch künftig"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜につきましては",
+      "j": 2,
+      "de": "höflich: „was … betrifft“.",
+      "ex": "{日程|にってい}につきましては、{後日|ごじつ}お{知|し}らせします。",
+      "exDe": "Zum Termin informieren wir Sie später."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜させていただきます",
+      "j": 2,
+      "de": "bescheiden: „ich erlaube mir zu …“.",
+      "ex": "{本日|ほんじつ}は{休|やす}ませていただきます。",
+      "exDe": "Heute haben wir geschlossen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールの一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der Hauptzweck?",
+      "options": ["次の打ち合わせの日時を、決めてもらうため。", "話し合いで決まったことに、まちがいがないか確かめるため。", "支払いが遅れていることを、知らせるため。", "別の会社に仕事を頼むことを、伝えるため。"],
+      "answer": 1,
+      "explain": "Satz 4: die besprochenen Punkte bestätigen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Ein neuer Termin wird nicht gesucht.",
+          "ja": "次の日程の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: das Besprochene zur Sicherheit bestätigen.",
+          "ja": "内容を確認するためのメールです。",
+          "stellen": [[3, "確認させていただきます"]]
+        },
+        {
+          "de": "Zahlungsverzug kommt nicht vor.",
+          "ja": "支払いの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Wechsel des Auftragnehmers wird nicht erwähnt.",
+          "ja": "別の会社の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "書き手の会社が今週中にすることは何か。",
+      "qDe": "Was tut die Firma noch diese Woche?",
+      "options": ["パンフレットを五千部、相手の会社に届ける。", "中村さんの会社を、もう一度訪問する。", "紙の代金を、先に相手に支払う。", "表紙に使う写真の候補を、三つ送る。"],
+      "answer": 3,
+      "explain": "Satz 6: drei Titelfotos bis Freitag schicken.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Geliefert wird erst im März.",
+          "ja": "{納品|のうひん}は三月です。",
+          "stellen": [[4, "お届け日は三月十日"]]
+        },
+        {
+          "de": "Ein Besuch wird nicht angekündigt.",
+          "ja": "訪問の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bezahlt wird nichts; es kommt ein neues Angebot.",
+          "ja": "見積もりを作るだけです。",
+          "stellen": [[6, "見積もりを改めて作成"]]
+        },
+        {
+          "de": "Das umschreibt die drei Fotovorschläge bis Freitag.",
+          "ja": "写真の{案|あん}を三つ送ります。",
+          "stellen": [[5, "三案を用意し"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "内容に違う点がない場合、中村さんはどうすればよいか。",
+      "qDe": "Was tun, wenn alles stimmt?",
+      "options": ["特に返事をしなくても、作業はそのまま進む。", "水曜日までに、承認の書類を郵送しなければならない。", "金曜日に、電話で同意を伝える必要がある。", "見積もりが届くまで、作業を止めてもらう。"],
+      "answer": 0,
+      "explain": "Satz 9: ohne Nachricht wird so weitergearbeitet.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt: ohne Rückmeldung läuft die Arbeit weiter.",
+          "ja": "連絡がなければ、このまま進みます。",
+          "stellen": [[8, "ご連絡がない場合は"]]
+        },
+        {
+          "de": "Unterlagen per Post werden nicht verlangt.",
+          "ja": "書類を送る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Anruf ist nicht nötig.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Arbeitsstopp wird nicht beschrieben.",
+          "ja": "止めるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["{納品|のうひん}の日は、まだ決まっていない。", "写真は、中村さんの会社が用意することになった。", "紙を変えた場合の金額は、後で改めて示される。", "パンフレットの部数は、三月に決める予定だ。"],
+      "answer": 2,
+      "explain": "Satz 7: Bei anderem Papier gibt es ein neues Angebot.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das Datum steht fest.",
+          "ja": "三月十日に決まりました。",
+          "stellen": [[4, "お届け日は三月十日"]]
+        },
+        {
+          "de": "Die Fotos liefert die Absenderfirma.",
+          "ja": "写真は書き手の会社が用意します。",
+          "stellen": [[5, "当社で"]]
+        },
+        {
+          "de": "Das umschreibt das neue Angebot bei Papierwechsel.",
+          "ja": "紙を変える場合の見積もりを作ります。",
+          "stellen": [[6, "見積もりを改めて作成"]]
+        },
+        {
+          "de": "Die Auflage steht bereits fest.",
+          "ja": "五千部と決まっています。",
+          "stellen": [[4, "五千部"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

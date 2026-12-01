@@ -1,0 +1,142 @@
+{
+ "titel": "A three-line diary",
+ "woerter": {
+  "drei": "three",
+  "(Zugehörigkeit)": "(of)",
+  "Tagebuch": "diary",
+  "(Objekt)": "(object)",
+  "schreiben": "to write",
+  "und": "and",
+  "festlegen": "to decide",
+  "auch": "also",
+  "der 3.": "the 3rd",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "aufhören": "to stop",
+  "(ganz, leider) tun": "to end up doing",
+  "Mensch, Person": "person",
+  "(Thema)": "(topic)",
+  "wenig": "few",
+  "ich": "I",
+  "jener, dieser": "that",
+  "eine Person, allein": "one person",
+  "jeden Abend": "every evening",
+  "Heft": "notebook",
+  "ein Stück (Flaches)": "one (flat thing)",
+  "füllen": "to fill",
+  "tun, machen": "to do",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "nicht; es gibt nicht": "not; there is not",
+  "Tag": "day",
+  "mühsam": "hard",
+  "werden": "to become",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "ein Tag": "one day",
+  "nur": "only",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "tat, machte": "did",
+  "froh": "happy",
+  "morgen": "tomorrow",
+  "tun wollen": "to want to do",
+  "jeweilig": "each",
+  "eins": "one",
+  "zusammenstellen": "to put together",
+  "fünf Minuten": "five minutes",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "weil": "because",
+  "müde sein": "to be tired",
+  "Bett": "bed",
+  "hineingehen, eintreten": "to enter",
+  "vorn": "forward",
+  "auch, selbst": "even",
+  "weitermachen": "to continue",
+  "ein halbes Jahr": "half a year",
+  "Ausmaß": "amount",
+  "noch einmal lesen": "to reread",
+  "vergessen": "to forget",
+  "klein": "small",
+  "Freude": "joy",
+  "viel": "much",
+  "gefunden werden": "to be found",
+  "etwas": "something",
+  "Anfang": "beginning",
+  "aus": "from",
+  "groß": "large-size",
+  "Plan": "plan",
+  "aufrecht hinstellen": "to stand up",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "gut": "good",
+  "denken": "to think",
+  "einfach": "simple",
+  "zu sehr tun": "to do too much",
+  "ungefähr, wenigstens": "about, at least",
+  "genau": "exact",
+  "かもしれない = vielleicht": "かもしれない = maybe"
+ },
+ "fragen": [
+  {
+   "frage": "When did keeping a diary become hard for the writer?",
+   "erklaerung": "Sentence 3: on days with nothing to write while trying to fill a page.",
+   "gruende": [
+    "It restates filling a page with nothing to say.",
+    "Buying notebooks is not the issue.",
+    "Rereading was pleasant.",
+    "Family is not mentioned."
+   ]
+  },
+  {
+   "frage": "What is written with the new method?",
+   "erklaerung": "Sentence 5: what you did, what pleased you, what you want to do tomorrow.",
+   "gruende": [
+    "Weather and money are not mentioned.",
+    "It restates the three items.",
+    "Failures are not listed.",
+    "These are not the items."
+   ]
+  },
+  {
+   "frage": "Why is the three-line diary easy to continue?",
+   "erklaerung": "Sentence 6: it takes less than five minutes.",
+   "gruende": [
+    "Skipping days is not mentioned.",
+    "No reward is mentioned.",
+    "It restates that it is quick.",
+    "Sharing is not mentioned."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentences 8 and 9: start small.",
+   "gruende": [
+    "Sentence 8 says the opposite.",
+    "That was what became a burden.",
+    "The writer started again.",
+    "It restates starting small."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ようとする: try to.",
+   "beispiel": "Trying to memorise everything is tiring."
+  },
+  "g2": {
+   "bedeutung": "ことにする: decide to.",
+   "beispiel": "I decided to go home early today."
+  },
+  "g3": {
+   "bedeutung": "くらいがちょうどいい: … is just about right.",
+   "beispiel": "A little cool is just right."
+  }
+ },
+ "saetze": {
+  "2": "If you try to fill a page every night, days with nothing to write become painful.",
+  "3": "So I decided to try writing just three lines a day.",
+  "4": "I sum up, in one line each, what I did, what made me happy and what I want to do tomorrow.",
+  "5": "It takes under five minutes, so I can manage it even when going to bed tired.",
+  "6": "Rereading six months' worth, I found many small joys I had forgotten.",
+  "7": "If you want to keep something up, I think it's better not to make big plans at the start.",
+  "8": "Maybe \"almost too easy\" is just about right."
+ }
+}

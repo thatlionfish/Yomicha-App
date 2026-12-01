@@ -1,0 +1,283 @@
+{
+  "id": "bib-2-sentakuki-2",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Wegen der Waschmaschine",
+  "title": [
+    {"t": "せんたく", "g": "Wäsche", "j": 5},
+    {"t": "き", "g": "(せんたくき = Waschmaschine)", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "山田さん", "r": "やまださん", "ruby": [["山田", "やまだ"], ["さん", ""]], "g": "Yamada (Name)"},
+        {"t": "へ", "g": "an"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "二かい", "r": "にかい", "ruby": [["二", "に"], ["かい", ""]], "g": "erster Stock"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "リー", "g": "Lee (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "せんたく", "g": "Wäsche", "j": 5},
+        {"t": "き", "g": "(せんたくき = Waschmaschine)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
+        {"t": "動きません", "r": "うごきません", "ruby": [["動", "うご"], ["きません", ""]], "b": "動く", "g": "sich bewegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おす", "g": "drücken", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ません", "r": "でません", "ruby": [["出", "で"], ["ません", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn man auf den Knopf drückt, macht sie ein Geräusch, aber es kommt kein Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "コンセント", "g": "Steckdose", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "たしかめました", "b": "たしかめる", "g": "überprüfen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Steckdose und Wasserleitung habe ich geprüft, dort gab es kein Problem."
+    },
+    {
+      "tokens": [
+        {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "もらう", "g": "bekommen", "j": 4, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5, "gr": "g2"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Am Montag- und Mittwochnachmittag bin ich zu Hause."
+    },
+    {
+      "tokens": [
+        {"t": "おいそがしい", "g": "beschäftigt (höflich)"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "Verb (て-Form) + もらう: jemanden etwas für sich tun lassen.",
+      "ex": "{先生|せんせい}に{見|み}てもらいました。",
+      "exDe": "Ich habe die Lehrerin nachsehen lassen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なら",
+      "j": 4,
+      "de": "Nomen + なら: wenn es um … geht; falls …",
+      "ex": "{日曜日|にちようび}ならひまです。",
+      "exDe": "Sonntags hätte ich Zeit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "どんな問題がありますか。",
+      "qDe": "Was ist das Problem?",
+      "options": ["ボタンがおせなくなった", "へやの電気がつかない", "せんたくきに水が来ない", "水が止まらなくなった"],
+      "answer": 2,
+      "explain": "Satz 4: Es kommt kein Wasser.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Die Taste lässt sich drücken.",
+          "ja": "ボタンはおせます。",
+          "stellen": []
+        },
+        {
+          "de": "Das Zimmerlicht ist nicht betroffen.",
+          "ja": "電気の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es kommt kein Wasser.",
+          "ja": "水が出ません。",
+          "stellen": [[3, "水が出ません"]]
+        },
+        {
+          "de": "Das Gegenteil ist der Fall.",
+          "ja": "水は出ないのです。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リーさんがもうしたことは何ですか。",
+      "qDe": "Was hat Lee schon getan?",
+      "options": ["新しいせんたくきを買った", "電気と水のところを見た", "{修理|しゅうり}の店に電話した", "{自分|じぶん}で中を{直|なお}した"],
+      "answer": 1,
+      "explain": "Satz 5: Stecker und Wasseranschluss geprüft.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Gekauft wurde nichts.",
+          "ja": "買っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Stecker und Wasseranschluss geprüft.",
+          "ja": "コンセントと水道をたしかめました。",
+          "stellen": [[4, "コンセントや水道はたしかめました"]]
+        },
+        {
+          "de": "Die Reparatur wird erst erbeten.",
+          "ja": "まだたのんでいるところです。",
+          "stellen": []
+        },
+        {
+          "de": "Selbst repariert wurde nicht.",
+          "ja": "{直|なお}したとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{修理|しゅうり}に来てもらえるのはいつですか。",
+      "qDe": "Wann passt der Besuch?",
+      "options": ["毎日、朝の早い時間", "土曜か日曜の午前", "火曜か木曜の夜おそく", "月曜か水曜の昼すぎ"],
+      "answer": 3,
+      "explain": "Satz 7: Montag- oder Mittwochnachmittag.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Täglich morgens steht nicht da.",
+          "ja": "毎日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Wochenende wird nicht genannt.",
+          "ja": "{週末|しゅうまつ}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Andere Tage und Zeit.",
+          "ja": "その日ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Montag- oder Mittwochnachmittag.",
+          "ja": "月曜日と水曜日の午後です。",
+          "stellen": [[6, "月曜日と水曜日の午後"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「水道」の読み方はどれですか。",
+      "qDe": "Wie liest man 水道?",
+      "options": ["すいどう", "すいよう", "どうろ", "すいえい"],
+      "answer": 0,
+      "explain": "水道 liest man すいどう.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: 水道 liest man すいどう.",
+          "ja": "水道（すいどう）です。",
+          "stellen": [[4, "水道"]]
+        },
+        {
+          "de": "すいよう schreibt man 水曜.",
+          "ja": "すいようは水曜です。",
+          "stellen": []
+        },
+        {
+          "de": "どうろ schreibt man 道路.",
+          "ja": "どうろは道路です。",
+          "stellen": []
+        },
+        {
+          "de": "すいえい schreibt man 水泳.",
+          "ja": "すいえいは水泳です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

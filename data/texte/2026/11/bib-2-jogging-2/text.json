@@ -1,0 +1,304 @@
+{
+  "id": "bib-2-jogging-2",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Joggen am Morgen",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ジョギング", "g": "Joggen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "三か月", "r": "さんかげつ", "ruby": [["三", "さん"], ["か", ""], ["月", "げつ"]], "g": "drei Monate"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ジョギング", "g": "Joggen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つづけています", "b": "つづける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "起きて", "r": "おきて", "ruby": [["起", "お"], ["きて", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "三", "r": "さん", "g": "drei (三十分 = 30 Minuten)", "j": 5},
+        {"t": "十分", "r": "じゅっぷん", "g": "(三十分 = 30 Minuten)", "j": 4},
+        {"t": "走ります", "r": "はしります", "ruby": [["走", "はし"], ["ります", ""]], "b": "走る", "g": "rennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "帰ったら", "r": "かえったら", "ruby": [["帰", "かえ"], ["ったら", ""]], "b": "帰る", "g": "heimgehen", "j": 5},
+        {"t": "、"},
+        {"t": "シャワー", "g": "Dusche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あびて", "b": "あびる", "g": "(シャワーをあびる = duschen)", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "くたくたで", "b": "くたくた", "g": "völlig erschöpft"},
+        {"t": "、"},
+        {"t": "足", "r": "あし", "g": "Fuß", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いたくて", "b": "いたい", "g": "wehtun", "j": 5},
+        {"t": "、"},
+        {"t": "やめよう", "b": "やめる", "g": "aufhören", "j": 4, "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In der ersten Woche war ich völlig erschöpft, meine Beine taten weh, und ich überlegte aufzuhören."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "おじいさん", "g": "alter Herr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "会って", "r": "あって", "ruby": [["会", "あ"], ["って", ""]], "b": "会う", "g": "treffen", "j": 5},
+        {"t": "、"},
+        {"t": "あいさつ", "g": "Begrüßung, sich vorstellen"},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Doch dann traf ich jeden Morgen denselben alten Mann, und wir begannen, uns zu grüßen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "七十さい", "r": "ななじゅうさい", "ruby": [["七十", "ななじゅう"], ["さい", ""]], "g": "70 Jahre alt"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "走っています", "r": "はしっています", "ruby": [["走", "はし"], ["っています", ""]], "b": "走る", "g": "rennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "明日", "r": "あす", "g": "morgen", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われる", "r": "いわれる", "ruby": [["言", "い"], ["われる", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "ruhen", "j": 5, "gr": "g2"},
+        {"t": "わけ", "g": "(わけにはいかない = man kann nicht einfach)", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "いきません", "b": "いく", "g": "(hin)gehen", "j": 2, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn er „Bis morgen“ sagt, kann ich nicht einfach aussetzen."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "ねむれる", "g": "schlafen können"},
+        {"t": "し", "g": "tun, machen"},
+        {"t": "、"},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "おいしく", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Jetzt schlafe ich nachts gut, und auch das Essen schmeckt besser."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようと思う",
+      "j": 4,
+      "de": "Verb (よう-Form) + と思う: vorhaben, etwas zu tun.",
+      "ex": "{早|はや}くねようと{思|おも}います。",
+      "exDe": "Ich will früh schlafen gehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜わけにはいかない",
+      "j": 3,
+      "de": "Verb + わけにはいかない: man kann nicht einfach … (aus Pflichtgefühl).",
+      "ex": "{約束|やくそく}があるので、{休|やす}むわけにはいきません。",
+      "exDe": "Ich habe eine Verabredung und kann nicht einfach fehlen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "走りはじめたころ、どうでしたか。",
+      "qDe": "Wie war es am Anfang?",
+      "options": ["すぐに走ることがだいすきになった", "朝起きられなくて、走らなかった", "足がつらくて、やめたくなった", "川の道が{分|わ}からなくて、こまった"],
+      "answer": 2,
+      "explain": "Satz 4: Die Beine taten weh.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Anfangs fiel es schwer.",
+          "ja": "はじめはたいへんでした。",
+          "stellen": []
+        },
+        {
+          "de": "Vom Verschlafen steht nichts da.",
+          "ja": "起きられないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Die Beine taten weh.",
+          "ja": "足がいたかったです。",
+          "stellen": [[3, "やめようかと思いました"]]
+        },
+        {
+          "de": "Der Weg war kein Problem.",
+          "ja": "道の問題はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "走るのを休まないのはなぜですか。",
+      "qDe": "Warum lässt die Person keinen Tag aus?",
+      "options": ["明日も会うと思っている人がいるから", "会社の人に走るように言われたから", "毎朝走るとお金がもらえるから", "川の道を通らないと駅へ行けないから"],
+      "answer": 0,
+      "explain": "Satz 7: Der alte Herr rechnet mit ihr.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: Der alte Herr rechnet mit ihr.",
+          "ja": "「また明日」と言われるからです。",
+          "stellen": [[6, "また明日"]]
+        },
+        {
+          "de": "Die Firma hat nichts damit zu tun.",
+          "ja": "会社の人は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Geld gibt es keines.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Bahnhof kommt nicht vor.",
+          "ja": "駅の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "つづけてよかったことは何ですか。",
+      "qDe": "Was hat es gebracht?",
+      "options": ["だれよりも足が{速|はや}くなった", "大きい大会で{一番|いちばん}になれた", "会社の仕事の時間が{短|みじか}くなった", "ねることも食事も前より楽しめる"],
+      "answer": 3,
+      "explain": "Satz 8: guter Schlaf und Appetit.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Der alte Herr läuft sogar länger.",
+          "ja": "{速|はや}くなったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Wettkampf kommt nicht vor.",
+          "ja": "大会はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Arbeitszeit ändert sich nicht.",
+          "ja": "仕事の時間の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: guter Schlaf und Appetit.",
+          "ja": "よくねむれて、ごはんがおいしいです。",
+          "stellen": [[7, "よくねむれる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「毎朝」の読み方はどれですか。",
+      "qDe": "Wie liest man 毎朝?",
+      "options": ["まいばん", "まいあさ", "まいしゅう", "こんや"],
+      "answer": 1,
+      "explain": "毎朝 liest man まいあさ.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "まいばん schreibt man 毎晩.",
+          "ja": "まいばんは毎晩です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 毎朝 liest man まいあさ.",
+          "ja": "毎朝（まいあさ）です。",
+          "stellen": [[4, "毎朝"]]
+        },
+        {
+          "de": "まいしゅう schreibt man 毎週.",
+          "ja": "まいしゅうは毎週です。",
+          "stellen": []
+        },
+        {
+          "de": "こんや schreibt man 今夜.",
+          "ja": "こんやは今夜です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

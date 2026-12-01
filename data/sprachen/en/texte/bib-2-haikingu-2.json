@@ -1,0 +1,120 @@
+{
+ "titel": "Invitation to a hike",
+ "woerter": {
+  "Wandern": "hiking",
+  "(Zugehörigkeit)": "(of)",
+  "Einladung": "invitation",
+  "Anna (Name)": "Anna (name)",
+  "an": "to",
+  "nächstes Mal": "next time",
+  "Sonntag": "Sunday",
+  "(Thema)": "(topic)",
+  "freie Zeit haben": "free",
+  "ist": "is",
+  "oder": "or",
+  "Firma": "company",
+  "Mensch, Person": "person",
+  "und": "and",
+  "Grün": "green",
+  "Berg": "mountain",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen, fahren": "to go",
+  "Sache; das, was …": "thing; the act of …",
+  "werden": "to become",
+  "(といっても = auch wenn man sagt)": "(といっても = although I say)",
+  "auch": "also",
+  "hoch": "high",
+  "weil": "because",
+  "zum ersten Mal": "for the first time",
+  "auch, selbst": "even",
+  "kein Problem": "no problem",
+  "Morgen": "morning",
+  "halb neun": "half past eight",
+  "Bahnhof": "station",
+  "Nordausgang": "north exit",
+  "sich versammeln": "to gather",
+  "Lunchbox (mitgebrachtes Essen)": "lunchbox (food brought from home)",
+  "Getränk": "drink",
+  "(Objekt)": "(object)",
+  "halten; 持ってくる = mitbringen": "to hold; 持ってくる = to bring",
+  "kommen": "to come",
+  "bitte": "please",
+  "Regen": "rain",
+  "(Subjekt)": "(subject)",
+  "fallen": "to fall",
+  "Absage": "cancellation",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "sieben Uhr": "seven o'clock",
+  "bis": "until",
+  "E-Mail": "email",
+  "benachrichtigen": "to inform",
+  "hingehen können": "to be able to go",
+  "wie": "how",
+  "Donnerstag": "Thursday",
+  "Antwort": "reply",
+  "Mai (Name)": "Mai (name)",
+  "als (Vergleich)": "than"
+ },
+ "fragen": [
+  {
+   "frage": "What is the email for?",
+   "erklaerung": "Sentence 3: an invitation to hike.",
+   "gruende": [
+    "Not about work hours.",
+    "Everyone brings their own lunch.",
+    "Correct: an invitation to hike.",
+    "No moving house."
+   ]
+  },
+  {
+   "frage": "What happens if it rains?",
+   "erklaerung": "Sentence 7: it is cancelled.",
+   "gruende": [
+    "No other mountain.",
+    "Correct: it is cancelled.",
+    "It is cancelled, not delayed.",
+    "No car."
+   ]
+  },
+  {
+   "frage": "What does Anna need to do?",
+   "erklaerung": "Sentence 8: reply by Thursday.",
+   "gruende": [
+    "No payment.",
+    "Seven is when notice is sent.",
+    "Saturday is not mentioned.",
+    "Correct: reply by Thursday."
+   ]
+  },
+  {
+   "frage": "How is 北口 read?",
+   "erklaerung": "北口 is read きたぐち.",
+   "gruende": [
+    "Correct: 北口 is read きたぐち.",
+    "にしぐち is written 西口.",
+    "ひがしぐち is written 東口.",
+    "みなみぐち is written 南口."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + ことになる: it has been decided that …",
+   "beispiel": "It's been settled that I'll move next month."
+  },
+  "g2": {
+   "bedeutung": "… といっても: although I say …",
+   "beispiel": "I say cooking, but it's only salad."
+  },
+  "g3": {
+   "bedeutung": "Clause + かどうか: whether or not",
+   "beispiel": "I don't know yet whether I'll go."
+  }
+ },
+ "saetze": {
+  "2": "I'm going hiking on Mount Midori with people from my company.",
+  "4": "We're meeting at the north exit of the station at 8:30 in the morning.",
+  "6": "If it rains, it's cancelled, and I'll let you know by email by seven.",
+  "7": "Please reply by Thursday whether you can come."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "titel": "Giving up my seat",
+ "woerter": {
+  "Zug": "train",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Sitzplatz": "seat",
+  "(Objekt)": "(object)",
+  "weitergeben, überlassen": "to pass on",
+  "Gespräch": "talk",
+  "gestern": "yesterday",
+  "(Zugehörigkeit)": "(of)",
+  "Heimkehr": "return home",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "sich setzen": "to sit",
+  "Buch": "book",
+  "lesen": "to read",
+  "als Nächstes": "next",
+  "Bahnhof": "station",
+  "groß": "big",
+  "Paket": "parcel",
+  "tragen, dabeihaben": "to carry",
+  "ältere Dame": "old lady",
+  "(Subjekt)": "(subject)",
+  "einsteigen, fahren mit": "to ride",
+  "kommen": "to come",
+  "bitte": "please",
+  "und": "and",
+  "sagen": "to say",
+  "Anfang": "beginning",
+  "(Thema)": "(topic)",
+  "kein Problem": "no problem",
+  "ist": "is",
+  "(Nachdruck)": "(emphasis)",
+  "ablehnen": "to decline",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "aussteigen": "to get off",
+  "aus": "from",
+  "froh": "happy",
+  "(für mich) tun": "to do (for me)",
+  "Wahrheit; ほんとうは = eigentlich": "truth; ほんとうは = actually",
+  "ich": "I",
+  "bis": "until",
+  "noch": "more",
+  "dreißig Minuten": "thirty minutes",
+  "auch": "also",
+  "da sein, haben": "to have",
+  "Stoßzeit": "rush hour",
+  "Zeit": "time",
+  "(Vergangenheit)": "(past)",
+  "weil": "because",
+  "stehen": "to stand",
+  "ein wenig": "a little",
+  "mühsam": "hard",
+  "Zuhause": "home",
+  "trinken": "to drink",
+  "Kakao": "cocoa",
+  "immer": "always",
+  "als (Vergleich)": "than",
+  "lecker": "tasty"
+ },
+ "fragen": [
+  {
+   "frage": "Did she sit down right away?",
+   "erklaerung": "Sentence 3: at first she declined.",
+   "gruende": [
+    "She answered first.",
+    "She sat in the end.",
+    "Correct: at first she declined.",
+    "Not immediately."
+   ]
+  },
+  {
+   "frage": "Was it true that they got off next?",
+   "erklaerung": "Sentence 5: there were still 30 minutes.",
+   "gruende": [
+    "Their station was much further.",
+    "Correct: there were still 30 minutes.",
+    "It was not their station.",
+    "No transfer is mentioned."
+   ]
+  },
+  {
+   "frage": "What was it like back home?",
+   "erklaerung": "Sentence 7: the cocoa tasted better.",
+   "gruende": [
+    "Sleeping is not mentioned.",
+    "Nothing was lost.",
+    "No phone call.",
+    "Correct: the cocoa tasted better."
+   ]
+  },
+  {
+   "frage": "How is 電車 read?",
+   "erklaerung": "電車 is read でんしゃ.",
+   "gruende": [
+    "Correct: 電車 is read でんしゃ.",
+    "でんき is written 電気.",
+    "でんわ is written 電話.",
+    "じてんしゃ is written 自転車."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Passive: something is done to someone",
+   "beispiel": "I was praised by the teacher."
+  },
+  "g2": {
+   "bedeutung": "Adjective stem + そうに: looking …",
+   "beispiel": "The children are playing happily."
+  }
+ },
+ "saetze": {
+  "0": "On my way home yesterday, I was sitting on the train reading a book.",
+  "2": "When I said, \"Please,\" she first declined, saying, \"I'm fine.\"",
+  "4": "Actually, it was still thirty minutes to my station.",
+  "6": "The cocoa I drank at home tasted better than usual."
+ }
+}

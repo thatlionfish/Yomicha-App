@@ -1,0 +1,291 @@
+{
+  "id": "bib-2-karaoke-2",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Zum ersten Mal Karaoke",
+  "title": [
+    {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "カラオケ", "g": "Karaoke"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "カラオケ", "g": "Karaoke"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "歌", "r": "うた", "g": "Lied", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "下手", "r": "へた", "g": "ungeschickt", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "zuhören", "j": 5, "gr": "g1"},
+        {"t": "だけ", "g": "nur", "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g1"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich singe schlecht, deshalb wollte ich anfangs nur zuhören."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "(ところが = jedoch)", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "歌", "r": "うた", "g": "Lied", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけて", "r": "みつけて", "ruby": [["見", "み"], ["つけて", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "、"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5, "gr": "g2"},
+        {"t": "しまいました", "b": "しまう", "g": "(ungewollt) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch mein Freund fand ein Lied aus meinem Land und hat es einfach eingegeben."
+    },
+    {
+      "tokens": [
+        {"t": "どきどき", "g": "Herzklopfen haben", "j": 2},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "マイク", "g": "Mikrofon", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たたいて", "b": "たたく", "g": "klopfen", "j": 3},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "歌っている", "r": "うたっている", "ruby": [["歌", "うた"], ["っている", ""]], "b": "歌う", "g": "singen", "j": 5},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "だんだん", "g": "allmählich", "j": 5},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "schön", "j": 5},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Während ich sang, machte es mir allmählich Spaß."
+    },
+    {
+      "tokens": [
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "もう", "g": "noch (ein)", "j": 5},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "！"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "びっくり", "g": "Überraschung"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "、"},
+        {"t": "のど", "g": "Kehle", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いたく", "g": "weh", "j": 1},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "三時間", "r": "さんじかん", "g": "drei Stunden"},
+        {"t": "も", "g": "auch"},
+        {"t": "歌いました", "r": "うたいました", "ruby": [["歌", "うた"], ["いました", ""]], "b": "歌う", "g": "singen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜つもりだ",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + つもりだ: beabsichtigen.",
+      "ex": "{夏|なつ}に{帰|かえ}るつもりです。",
+      "exDe": "Ich habe vor, im Sommer heimzufahren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てしまう",
+      "j": 4,
+      "de": "Verb (て-Form) + しまう: ganz fertig – oder leider passiert.",
+      "ex": "さいふをわすれてしまいました。",
+      "exDe": "Ich habe leider mein Portemonnaie vergessen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はじめ、この人はどうするつもりでしたか。",
+      "qDe": "Was hatte die Person zuerst vor?",
+      "options": ["{自分|じぶん}は歌わないでいる", "国の歌を{一番|いちばん}に歌う", "早めに一人で帰る", "みんなの歌をえらぶ"],
+      "answer": 0,
+      "explain": "Satz 2: nur zuhören.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: nur zuhören.",
+          "ja": "聞くだけのつもりでした。",
+          "stellen": [[1, "聞くだけ"]]
+        },
+        {
+          "de": "Selbst singen wollte sie nicht.",
+          "ja": "歌うつもりはありませんでした。",
+          "stellen": []
+        },
+        {
+          "de": "Früh gehen war nicht geplant.",
+          "ja": "帰るとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lieder auszusuchen war nicht der Plan.",
+          "ja": "えらぶとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "歌うことになったのはなぜですか。",
+      "qDe": "Warum kam es doch zum Singen?",
+      "options": ["もともと歌がとくいだから", "店の人にたのまれたから", "じゃんけんでまけたから", "友人に{曲|きょく}をえらばれたから"],
+      "answer": 3,
+      "explain": "Satz 3: Eine befreundete Person wählte das Lied.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Die Person hält sich für unbegabt.",
+          "ja": "歌は下手だと言っています。",
+          "stellen": []
+        },
+        {
+          "de": "Das Personal kommt nicht vor.",
+          "ja": "店の人は出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Spiel kommt nicht vor.",
+          "ja": "じゃんけんはしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Eine befreundete Person wählte das Lied.",
+          "ja": "友だちが歌を入れました。",
+          "stellen": [[2, "入れてしまいました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "歌っている間に、気もちはどうかわりましたか。",
+      "qDe": "Wie änderte sich die Stimmung?",
+      "options": ["はずかしくてやめたくなった", "だんだんねむくなってきた", "おもしろいと{感|かん}じてきた", "国に帰りたくなってきた"],
+      "answer": 2,
+      "explain": "Satz 5: Es machte nach und nach Spaß.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Gegenteil geschah.",
+          "ja": "楽しくなりました。",
+          "stellen": []
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Es machte nach und nach Spaß.",
+          "ja": "楽しくなってきました。",
+          "stellen": [[4, "楽しくなってきました"]]
+        },
+        {
+          "de": "Heimweh wird nicht erwähnt.",
+          "ja": "帰りたいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「下手」の読み方はどれですか。",
+      "qDe": "Wie liest man 下手?",
+      "options": ["じょうず", "へた", "きらい", "にがて"],
+      "answer": 1,
+      "explain": "下手 liest man へた.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "じょうず schreibt man 上手.",
+          "ja": "じょうずは上手です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 下手 liest man へた.",
+          "ja": "下手（へた）です。",
+          "stellen": [[1, "下手"]]
+        },
+        {
+          "de": "きらい schreibt man 嫌い.",
+          "ja": "きらいは嫌いです。",
+          "stellen": []
+        },
+        {
+          "de": "にがて schreibt man 苦手.",
+          "ja": "にがては苦手です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

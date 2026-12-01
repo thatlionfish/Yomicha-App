@@ -1,0 +1,321 @@
+{
+  "id": "bib-3-hatsupan-3",
+  "date": "2026-11-27",
+  "topic": "geschichte",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Mein erstes Brot",
+  "title": [
+    {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+    {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+    {"t": "パン", "g": "Brot", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5, "gr": "g1"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5, "gr": "g1"},
+        {"t": "とおり", "g": "so wie", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "材料", "r": "ざいりょう", "g": "Zutaten", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まぜて", "b": "まぜる", "g": "mischen", "j": 2},
+        {"t": "、"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde", "j": 5},
+        {"t": "待った", "r": "まった", "ruby": [["待", "ま"], ["った", ""]], "b": "待つ", "g": "warten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich habe die Zutaten so vermischt, wie es im Buch stand, und eine Stunde gewartet."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g2"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "きじ", "g": "Teig", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "ならなかった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch der Teig ging fast gar nicht auf."
+    },
+    {
+      "tokens": [
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "祖母", "r": "そぼ", "g": "Großmutter", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "でしょう", "b": "です", "g": "wohl (Vermutung)"},
+        {"t": "。"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "所", "r": "ところ", "g": "Ort, Stelle", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "、"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "待ち", "r": "まち", "ruby": [["待", "ま"], ["ち", ""]], "b": "待つ", "g": "warten", "j": 5},
+        {"t": "なさい", "b": "なさる", "g": "(Aufforderung)", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich besorgt meine Großmutter anrief, sagte sie: „Dein Zimmer ist wohl kalt. Stell ihn an einen warmen Ort und warte noch ein bisschen.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "とおり", "g": "so wie", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "一時間後", "r": "いちじかんご", "g": "eine Stunde später", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "二倍", "r": "にばい", "g": "doppelt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なっていた", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich das tat, war er nach einer Stunde doppelt so groß."
+    },
+    {
+      "tokens": [
+        {"t": "オーブン", "g": "Ofen"},
+        {"t": "から", "g": "aus"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ほかほか", "g": "schön warm, dampfend"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "悪かった", "r": "わるかった", "ruby": [["悪", "わる"], ["かった", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Das dampfend warme Brot aus dem Ofen sah zwar nicht schön aus, duftete aber herrlich."
+    },
+    {
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "分かった", "r": "わかった", "ruby": [["分", "わ"], ["かった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich habe verstanden, dass es wichtiger ist, genau zu beobachten, was vor einem geschieht, als auf die Uhr zu schauen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とおりに",
+      "j": 3,
+      "de": "„genau so, wie …“.",
+      "ex": "{先生|せんせい}の{言|い}うとおりにする。",
+      "exDe": "Ich mache es, wie die Lehrkraft sagt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ところが",
+      "j": 3,
+      "de": "„doch dann (unerwartet)“.",
+      "ex": "{晴|は}れると{思|おも}った。ところが{雨|あめ}だった。",
+      "exDe": "Ich dachte, es wird sonnig. Doch es regnete."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が祖母に電話をしたのはなぜか。",
+      "qDe": "Warum rief die Person die Großmutter an?",
+      "options": ["時間がたっても、きじがふくらまなかったから。", "{焼|や}けたパンの形が悪かったから。", "{材料|ざいりょう}の買い方が{分|わ}からなかったから。", "オーブンが動かなかったから。"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: Der Teig ging nicht auf.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "„Nicht größer werden“ heißt: nicht aufgehen.",
+          "ja": "きじが大きくならなくて、心配でした。",
+          "stellen": [[2, "ほとんど大きくならなかった"]]
+        },
+        {
+          "de": "Die Form sah man erst nach dem Backen.",
+          "ja": "電話はパンを{焼|や}く前です。",
+          "stellen": [[5, "形は悪かった"]]
+        },
+        {
+          "de": "Die Zutaten waren schon gemischt.",
+          "ja": "{材料|ざいりょう}はもうまぜていました。",
+          "stellen": [[1, "材料をまぜて"]]
+        },
+        {
+          "de": "Der Ofen funktionierte.",
+          "ja": "オーブンの{故障|こしょう}はありません。",
+          "stellen": [[5, "オーブンから出てきた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "祖母は、何が原因だと考えたか。",
+      "qDe": "Was hielt die Großmutter für die Ursache?",
+      "options": ["待つ時間が長すぎたこと。", "オーブンが古すぎること。", "{材料|ざいりょう}をまぜすぎたこと。", "部屋の{温度|おんど}が{低|ひく}いこと。"],
+      "answer": 3,
+      "explain": "Satz 4: Das Zimmer ist wohl zu kalt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Sie riet, noch länger zu warten.",
+          "ja": "もっと待つように言いました。",
+          "stellen": [[3, "もう少し待ちなさい"]]
+        },
+        {
+          "de": "Der Ofen kommt in ihrem Rat nicht vor.",
+          "ja": "オーブンの話はしていません。",
+          "stellen": []
+        },
+        {
+          "de": "Zum Mischen sagte sie nichts.",
+          "ja": "まぜ方の話はしていません。",
+          "stellen": []
+        },
+        {
+          "de": "„Zimmer kalt“ heißt niedrige Temperatur.",
+          "ja": "部屋が寒いと言いました。",
+          "stellen": [[3, "部屋が寒いのでしょう"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "できたパンは、どうだったか。",
+      "qDe": "Wie war das fertige Brot?",
+      "options": ["あまり大きくならず、においも悪かった。", "見た目はよくなかったが、{香|かお}りはよかった。", "本の写真と同じように、きれいにできた。", "形はきれいだったが、かたくて食べられなかった。"],
+      "answer": 1,
+      "explain": "Satz 6: schlechte Form, sehr guter Duft.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Der Teig wurde doppelt so groß und das Brot roch gut.",
+          "ja": "{二倍|にばい}の大きさになりました。",
+          "stellen": [[4, "二倍の大きさ"]]
+        },
+        {
+          "de": "Aussehen und Duft sind beide richtig umschrieben.",
+          "ja": "形は悪いですが、いいにおいでした。",
+          "stellen": [[5, "形は悪かったが、とてもいいにおい"]]
+        },
+        {
+          "de": "Von einem Foto steht nichts da.",
+          "ja": "写真の話はありません。",
+          "stellen": [[5, "形は悪かった"]]
+        },
+        {
+          "de": "Die Form war nicht schön.",
+          "ja": "形はよくありませんでした。",
+          "stellen": [[5, "形は悪かった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この経験で、{筆者|ひっしゃ}はどんなことが{分|わ}かったか。",
+      "qDe": "Was hat die Person gelernt?",
+      "options": ["料理は、上手な人にまかせたほうがよい。", "本のとおりにすれば、いつでも{成功|せいこう}する。", "決まった時間より、実際の{状態|じょうたい}を見ることが大事だ。", "パンは、寒い所でゆっくり作るほうがよい。"],
+      "answer": 2,
+      "explain": "Satz 7: Wichtiger als die Uhr ist, hinzusehen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Person hat selbst weitergemacht.",
+          "ja": "人にまかせる話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nach Buch allein klappte es nicht.",
+          "ja": "本のとおりでも、失敗しそうでした。",
+          "stellen": [[2, "大きくならなかった"]]
+        },
+        {
+          "de": "„Uhr“ wird zu „feste Zeit“, „vor Augen“ zu „tatsächlicher Zustand“.",
+          "ja": "時計より、様子を見ることが大切です。",
+          "stellen": [[6, "時計よりも、目の前の様子をよく見る"]]
+        },
+        {
+          "de": "Wärme half dem Teig.",
+          "ja": "あたたかい所がよかったです。",
+          "stellen": [[3, "あたたかい所に置いて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

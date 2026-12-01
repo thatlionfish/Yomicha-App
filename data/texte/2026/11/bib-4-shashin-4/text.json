@@ -1,0 +1,348 @@
+{
+  "id": "bib-4-shashin-4",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Zeit ohne Fotos",
+  "title": [
+    {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "とらない", "b": "とる", "g": "(Foto) machen", "j": 5},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "美しい", "r": "うつくしい", "ruby": [["美", "うつく"], ["しい", ""]], "g": "schön", "j": 4},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出会う", "r": "であう", "ruby": [["出会", "であ"], ["う", ""]], "g": "begegnen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "向けたく", "r": "むけたく", "ruby": [["向", "む"], ["けたく", ""]], "b": "向ける", "g": "richten (auf)", "j": 3},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "思い出す", "r": "おもいだす", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["す", ""]], "g": "sich erinnern", "j": 4},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "残して", "r": "のこして", "ruby": [["残", "のこ"], ["して", ""]], "b": "残す", "g": "festhalten", "j": 3},
+        {"t": "おきたい", "b": "おく", "g": "(vorsorglich) tun", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Weil man möglichst viel festhalten will, um sich später zu erinnern."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "以前", "r": "いぜん", "g": "vorher, früher", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "何百枚", "r": "なんびゃくまい", "g": "Hunderte (Fotos)"},
+        {"t": "も", "g": "auch"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とっていた", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch ich habe früher Hunderte Fotos an einem Tag gemacht."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "帰って", "r": "かえって", "ruby": [["帰", "かえ"], ["って", ""]], "b": "帰る", "g": "heimkommen", "j": 5},
+        {"t": "アルバム", "g": "Album", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見直して", "r": "みなおして", "ruby": [["見直", "みなお"], ["して", ""]], "b": "見直す", "g": "noch einmal ansehen", "j": 2},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とった", "b": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5, "bg": "verstehen"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch beim Durchsehen des Albums zu Hause waren viele dabei, bei denen ich nicht wusste, wo sie entstanden waren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "通して", "r": "とおして", "ruby": [["通", "とお"], ["して", ""]], "b": "通す", "g": "durch … hindurch", "j": 3},
+        {"t": "見ていた", "r": "みていた", "ruby": [["見", "み"], ["ていた", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場", "r": "ば", "g": "Ort", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "音", "r": "おと", "g": "Ton", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "におい", "g": "Duft, Geruch", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ほとんど", "g": "fast (alles)", "j": 4},
+        {"t": "覚えていなかった", "r": "おぼえていなかった", "ruby": [["覚", "おぼ"], ["えていなかった", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil ich alles durch den Bildschirm gesehen hatte, erinnerte ich mich kaum an die Geräusche und Gerüche dort."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "着いて", "r": "ついて", "ruby": [["着", "つ"], ["いて", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "十分間", "r": "じゅっぷんかん", "g": "zehn Minuten lang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カメラ", "g": "Kamera", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出さない", "r": "ださない", "ruby": [["出", "だ"], ["さない", ""]], "b": "出す", "g": "herausholen", "j": 5, "bg": "herausnehmen, hinaustun"},
+        {"t": "と", "g": "und"},
+        {"t": "決めている", "r": "きめている", "ruby": [["決", "き"], ["めている", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb habe ich neuerdings beschlossen, nach der Ankunft zehn Minuten lang keine Kamera hervorzuholen."
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "ながめ", "b": "ながめる", "g": "betrachten", "j": 3},
+        {"t": "、"},
+        {"t": "一番", "r": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "残したい", "r": "のこしたい", "ruby": [["残", "のこ"], ["したい", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "場面", "r": "ばめん", "g": "Szene", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とる", "g": "(Foto) machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Erst schaue ich mit eigenen Augen in Ruhe und fotografiere dann nur die Szene, die ich am liebsten behalten will."
+    },
+    {
+      "tokens": [
+        {"t": "枚数", "r": "まいすう", "g": "Anzahl (der Bilder)", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "deutlich", "j": 5},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)", "j": 5},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Flaches)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "冷たさ", "r": "つめたさ", "ruby": [["冷", "つめ"], ["たさ", ""]], "g": "Kälte", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "思い出せるように", "r": "おもいだせるように", "ruby": [["思", "おも"], ["い", ""], ["出", "だ"], ["せるように", ""]], "b": "思い出せる", "g": "sich erinnern können", "gr": "g2"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es sind viel weniger Bilder, aber bei jedem einzelnen erinnere ich mich sogar daran, wie kalt der Wind an dem Tag war."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ために",
+      "j": 4,
+      "de": "Zweck: „um zu“.",
+      "ex": "{留学|りゅうがく}するために、{勉強|べんきょう}する。",
+      "exDe": "Ich lerne, um im Ausland zu studieren."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "j": 3,
+      "de": "„nun (können)“: Veränderung.",
+      "ex": "{泳|およ}げるようになった。",
+      "exDe": "Ich kann jetzt schwimmen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "以前、{筆者|ひっしゃ}が写真をたくさんとっていたのは、どんな考えからだと言えるか。",
+      "qDe": "Warum fotografierte die Person früher so viel?",
+      "options": ["高いカメラを買ったので、使わなければ{損|そん}だと思った。", "写真を仕事で使うことになっていた。", "後で{振|ふ}り{返|かえ}れるように、多く残しておきたかった。", "友だちに送って、ほめてもらいたかった。"],
+      "answer": 2,
+      "explain": "Satz 2: um sich später zu erinnern, möglichst viel festhalten.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Vom Preis der Kamera steht nichts da.",
+          "ja": "カメラの値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Beruflich fotografiert die Person nicht.",
+          "ja": "仕事の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Um sich zu erinnern, viel festhalten“ ist umschrieben.",
+          "ja": "後で思い出すために、多く残したかったのです。",
+          "stellen": [[1, "後で思い出すために"], [1, "多く残しておきたい"]]
+        },
+        {
+          "de": "Ums Verschicken geht es nicht.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "音やにおいを覚えていなかった理由は何か。",
+      "qDe": "Warum fehlten Erinnerungen an Geräusche und Gerüche?",
+      "options": ["旅行の間、ずっと体の具合が悪かったから。", "写真を見直す時間が、まったくなかったから。", "旅先は静かで、何のにおいもしなかったから。", "カメラの画面ばかり見て、その場を味わっていなかったから。"],
+      "answer": 3,
+      "explain": "Satz 5: Alles wurde durch den Bildschirm gesehen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Krankheit kommt nicht vor.",
+          "ja": "病気の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Fotos wurden angesehen.",
+          "ja": "写真は見直しました。",
+          "stellen": [[3, "見直してみる"]]
+        },
+        {
+          "de": "Dass es dort still war, steht nicht da.",
+          "ja": "旅先の様子が原因ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Durch den Bildschirm sehen“ ist umschrieben.",
+          "ja": "画面を通して見ていたからです。",
+          "stellen": [[4, "画面を通して見ていた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、{筆者|ひっしゃ}はどのように写真をとっているか。",
+      "qDe": "Wie fotografiert die Person heute?",
+      "options": ["しばらく目で見てから、特に残したい場面を選んでとる。", "着いたらすぐに、できるだけ多くとる。", "旅行には、カメラを持って行かないことにしている。", "{十分間|じゅうふんかん}だけとって、その後はしまう。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: erst zehn Minuten schauen, dann nur das Wichtigste.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Reihenfolge und Auswahl stimmen.",
+          "ja": "まず目で見て、一番の場面だけとります。",
+          "stellen": [[6, "まず自分の目でゆっくりながめ"]]
+        },
+        {
+          "de": "Genau das vermeidet die Person jetzt.",
+          "ja": "最初の{十分|じゅうふん}はとりません。",
+          "stellen": [[5, "カメラを出さない"]]
+        },
+        {
+          "de": "Die Kamera ist dabei.",
+          "ja": "カメラは持って行きます。",
+          "stellen": [[5, "カメラを出さない"]]
+        },
+        {
+          "de": "Die zehn Minuten sind gerade ohne Kamera.",
+          "ja": "{十分間|じゅうふんかん}は、とらない時間です。",
+          "stellen": [[5, "十分間はカメラを出さない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}が伝えたいことは何か。",
+      "qDe": "Was will der Text sagen?",
+      "options": ["旅の思い出は、写真がなければ何も残らない。", "写真は数を{減|へ}らしても、よく見てとれば{記憶|きおく}が{豊|ゆた}かに残る。", "{記録|きろく}は多ければ多いほど、後で役に立つ。", "美しい景色は、{機械|きかい}のほうが正しく覚えている。"],
+      "answer": 1,
+      "explain": "Satz 8: weniger Bilder, aber lebendigere Erinnerung.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Dass ohne Foto nichts bleibt, steht nicht da.",
+          "ja": "写真だけが思い出ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Zahl sank, aber sogar der Wind ist erinnerbar“ ist umschrieben.",
+          "ja": "{枚数|まいすう}は{減|へ}っても、よく思い出せます。",
+          "stellen": [[7, "枚数は大きく減ったが"], [7, "風の冷たさまで思い出せる"]]
+        },
+        {
+          "de": "Viele Bilder halfen gerade nicht.",
+          "ja": "多くとった時は、覚えていませんでした。",
+          "stellen": [[3, "分からないもの"]]
+        },
+        {
+          "de": "Die Person traut eher den eigenen Augen.",
+          "ja": "{自分|じぶん}の目で見ることを大切にしています。",
+          "stellen": [[6, "自分の目で"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

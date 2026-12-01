@@ -1,0 +1,99 @@
+{
+ "titel": "The morning bakery",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit)": "(of)",
+  "Brot": "bread",
+  "Laden": "shop",
+  "Haus, Zuhause": "house, home",
+  "Nähe; 〜のちかく = in der Nähe von …": "near; 〜のちかく = near …",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "klein": "small",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "sieben Uhr": "seven o'clock",
+  "aus": "from",
+  "geöffnet sein": "to be open",
+  "am meisten": "most",
+  "beliebt": "popular",
+  "(Thema)": "(topic)",
+  "Melonen-Brötchen (süß)": "melon bun",
+  "ist": "is",
+  "neun Uhr": "nine o'clock",
+  "etwa um": "around",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "heute": "today",
+  "früh": "early",
+  "aufstehen": "to get up",
+  "zwei": "two",
+  "kaufen": "to buy",
+  "ein": "one",
+  "(meine) Mutter": "(my) mother",
+  "geben (an andere)": "to give (to others)",
+  "sehr": "very",
+  "süß": "sweet",
+  "lecker": "tasty",
+  "Kaffee": "coffee",
+  "und": "and",
+  "zusammen": "together",
+  "essen": "to eat"
+ },
+ "fragen": [
+  {
+   "frage": "When does the shop open?",
+   "erklaerung": "Sentence 2: from seven.",
+   "gruende": [
+    "Not six.",
+    "By nine the bread is gone.",
+    "Not noon.",
+    "Correct: seven in the morning."
+   ]
+  },
+  {
+   "frage": "What happens to the melon bread by nine?",
+   "erklaerung": "Sentence 4: sold out.",
+   "gruende": [
+    "No discount.",
+    "Correct: none are left.",
+    "No new batch.",
+    "Size is not mentioned."
+   ]
+  },
+  {
+   "frage": "What will the writer do with the bread?",
+   "erklaerung": "Sentences 5 and 6: bought two and gives one to Mum.",
+   "gruende": [
+    "One is given away.",
+    "Mum gets only one.",
+    "Correct: one each.",
+    "No friend."
+   ]
+  },
+  {
+   "frage": "How is 二つ read?",
+   "erklaerung": "二つ is read ふたつ.",
+   "gruende": [
+    "Correct: ふたつ means two.",
+    "ひとつ is one.",
+    "みっつ is three.",
+    "よっつ is four."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "もう + negative: not any more",
+   "beispiel": "I have no money left."
+  },
+  "g2": {
+   "bedeutung": "Person + にあげる: to give to someone",
+   "beispiel": "I give my sister a pen."
+  }
+ },
+ "saetze": {
+  "1": "It's open from seven in the morning.",
+  "3": "By around nine, they're already gone.",
+  "4": "Today I got up early and bought two.",
+  "5": "I'll give one to my mother."
+ }
+}

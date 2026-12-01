@@ -1,0 +1,105 @@
+{
+ "titel": "My Japanese class",
+ "woerter": {
+  "Japanisch": "Japanese",
+  "Klasse, Kurs": "class, course",
+  "ich": "I",
+  "jetzt": "now",
+  "Schule": "school",
+  "gehen": "to go",
+  "verschiedene": "various",
+  "Land": "country",
+  "Mensch, Person": "person",
+  "zehn Personen": "ten people",
+  "da sein (Menschen)": "to be there (people)",
+  "Lehrerin, Lehrer": "teacher",
+  "freundlich, lieb": "kind, friendly",
+  "weiblich, Frau": "female, woman",
+  "Unterricht": "lesson, class",
+  "jeden Tag": "every day",
+  "am Vormittag": "in the morning",
+  "stattfinden, geben": "to take place, there is",
+  "Montag": "Monday",
+  "klein": "small",
+  "Test": "test",
+  "gestern": "yesterday",
+  "alles": "everything",
+  "können, schaffen": "can, to manage",
+  "nach": "to",
+  "Vietnam": "Vietnam",
+  "kommen": "to come",
+  "Freund, Freundin": "friend",
+  "Mittag": "midday",
+  "Essen, Mahlzeit": "meal, food",
+  "essen": "to eat",
+  "sprechen": "to speak",
+  "weil": "because",
+  "gut": "well",
+  "Übung": "practice",
+  "werden": "to become"
+ },
+ "fragen": [
+  {
+   "frage": "When are the lessons?",
+   "erklaerung": "Sentence 4: 毎日、午前中に – every day in the morning, so before noon.",
+   "gruende": [
+    "There are no evening lessons – class is in the morning.",
+    "“Every day before noon” restates 毎日、午前中に.",
+    "Monday is the extra test day; lessons are every day.",
+    "Wrong time of day: it is the morning, not the early evening."
+   ]
+  },
+  {
+   "frage": "Which statement about the tests is true?",
+   "erklaerung": "Sentence 6: きのうのテストは、ぜんぶできました – yesterday everything was right.",
+   "gruende": [
+    "Lessons are daily; the test is on Mondays.",
+    "The test is called small (小さい), not long.",
+    "ぜんぶできました means everything was managed, so no mistakes.",
+    "There was a test yesterday."
+   ]
+  },
+  {
+   "frage": "Why is lunch with a friend good practice?",
+   "erklaerung": "Sentence 8: 日本語で話すので – because they speak Japanese.",
+   "gruende": [
+    "The person from Vietnam is a friend, not a teacher.",
+    "日本語で話す – they use Japanese over lunch.",
+    "The language being practised is Japanese, not Vietnamese.",
+    "Nothing is said about test answers."
+   ]
+  },
+  {
+   "frage": "How do you read 先生?",
+   "erklaerung": "先生 is read せんせい (teacher).",
+   "gruende": [
+    "The い at the end is missing.",
+    "The parts are swapped: せん comes first, then せい.",
+    "先 = せん, 生 = せい: せんせい.",
+    "さき is how 先 is read on its own."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + います: something that is currently going on regularly.",
+   "beispiel": "My older brother works at a bank."
+  },
+  "g2": {
+   "bedeutung": "Reason + ので: “because …, so …”.",
+   "beispiel": "It’s close, so I walk."
+  },
+  "g3": {
+   "bedeutung": "Noun + になる: become something.",
+   "beispiel": "My younger brother has become a university student."
+  }
+ },
+ "saetze": {
+  "2": "The teacher is a kind woman.",
+  "3": "Classes are every day in the morning.",
+  "4": "On Mondays there is also a short test.",
+  "5": "On yesterday's test, I could answer everything.",
+  "6": "After class, I have lunch with a friend from Vietnam.",
+  "7": "We talk in Japanese, so it's good practice."
+ }
+}

@@ -1,0 +1,359 @@
+{
+  "id": "bib-4-kashigasa-4",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 4,
+  "titleDe": "Aushang: Leihschirme",
+  "title": [
+    {"t": "貸し出し用", "r": "かしだしよう", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["し", ""], ["用", "よう"]], "g": "zum Verleihen"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "かさ", "g": "Schirm", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "へ", "g": "an"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "当館", "r": "とうかん", "g": "unser Haus"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "一日", "r": "ついたち", "say": "ついたち", "g": "der Erste (des Monats)", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "貸し出し", "r": "かしだし", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["し", ""]], "g": "Verleih", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "始めます", "r": "はじめます", "ruby": [["始", "はじ"], ["めます", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ab dem Ersten nächsten Monats verleiht unser Haus Schirme an alle, die von plötzlichem Regen überrascht werden."
+    },
+    {
+      "tokens": [
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "立て", "r": "たて", "ruby": [["立", "た"], ["て", ""]], "g": "Ständer", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "legen, stellen", "j": 5, "gr": "g2"},
+        {"t": "あり", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "テープ", "g": "Klebeband", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "目印", "r": "めじるし", "g": "Erkennungszeichen", "j": 2},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Schirme stehen im Schirmständer neben dem Eingang und sind an blauem Klebeband zu erkennen."
+    },
+    {
+      "tokens": [
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4, "gr": "g3"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "日付", "r": "ひづけ", "g": "Datum", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "利用者", "r": "りようしゃ", "g": "Benutzer"},
+        {"t": "カード", "g": "Karte, Ausweis", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn Sie einen nutzen, tragen Sie bitte das Datum und die Nummer Ihres Ausweises in das Heft am Empfang ein."
+    },
+    {
+      "tokens": [
+        {"t": "料金", "r": "りょうきん", "g": "Fahrpreis, Gebühr", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "かかりません", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Es kostet nichts."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "zurückgeben", "gr": "g1"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g1"},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "以内", "r": "いない", "g": "innerhalb", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bitte geben Sie ihn innerhalb einer Woche zurück."
+    },
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "閉まっている", "r": "しまっている", "ruby": [["閉", "し"], ["まっている", ""]], "b": "閉まる", "g": "zu sein, schließen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "入口", "r": "いりぐち", "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "返却用", "r": "へんきゃくよう", "g": "für die Rückgabe"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "箱", "r": "はこ", "g": "Kasten", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立てて", "r": "たてて", "ruby": [["立", "た"], ["てて", ""]], "b": "立てる", "g": "aufrecht hinstellen", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Außerhalb der Öffnungszeiten stellen Sie ihn bitte neben den Rückgabekasten draußen am Eingang."
+    },
+    {
+      "tokens": [
+        {"t": "こわれた", "b": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "お持ち", "r": "おもち", "ruby": [["お", ""], ["持", "も"], ["ち", ""]], "g": "halten; お持ちください = bitte bringen"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Auch wenn er kaputtgegangen ist, bringen Sie ihn bitte so zum Empfang."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使わなく", "r": "つかわなく", "ruby": [["使", "つか"], ["わなく", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご寄付", "r": "ごきふ", "ruby": [["ご", ""], ["寄付", "きふ"]], "g": "Spende"},
+        {"t": "も", "g": "auch"},
+        {"t": "受け付けています", "r": "うけつけています", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["けています", ""]], "b": "受け付ける", "g": "annehmen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Außerdem nehmen wir Spenden von Schirmen an, die Sie zu Hause nicht mehr benutzen."
+    },
+    {
+      "tokens": [
+        {"t": "くわしく", "b": "くわしい", "g": "ausführlich; くわしくは = Näheres", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "職員", "r": "しょくいん", "g": "Angestellte", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おたずね", "g": "Anfrage"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "お〜いただく",
+      "j": 3,
+      "de": "お返しいただく: dass Sie zurückgeben (höflich).",
+      "ex": "しばらくお{待|ま}ちいただくことになります。",
+      "exDe": "Sie werden eine Weile warten müssen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てある",
+      "j": 4,
+      "de": "てある: ist (hingestellt) worden.",
+      "ex": "{机|つくえ}に{地図|ちず}が{置|お}いてある。",
+      "exDe": "Auf dem Tisch liegt eine Karte bereit."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "場合は: falls …",
+      "ex": "{休|やす}む{場合|ばあい}は{電話|でんわ}してください。",
+      "exDe": "Falls Sie fehlen, rufen Sie bitte an."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせで一番伝えたいことは何か。",
+      "qDe": "Was will der Aushang vor allem mitteilen?",
+      "options": ["古いかさをすてる場所が変わること", "雨の日は図書館が早く閉まること", "雨の日に使えるかさを借りられるようになること", "入口のかさ立てが使えなくなること"],
+      "answer": 2,
+      "explain": "Satz 2: Ab nächstem Monat gibt es Leihschirme.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Um Entsorgung geht es nicht.",
+          "ja": "すてる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Öffnungszeiten ändern sich nicht.",
+          "ja": "閉まる時間の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt かさの貸し出しを始めます.",
+          "ja": "かさを借りられるようになります。",
+          "stellen": [[1, "かさの貸し出しを始めます"]]
+        },
+        {
+          "de": "Der Ständer wird gerade genutzt.",
+          "ja": "かさ立ては使います。",
+          "stellen": [[2, "かさ立てに置いてあり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かさを借りるとき、利用者がすることはどれか。",
+      "qDe": "Was muss man beim Ausleihen tun?",
+      "options": ["受付で、料金をはらって青いテープをもらう", "職員に電話して、かさを予約する", "{返却用|へんきゃくよう}の箱に、利用者カードを入れる", "受付で、日にちとカード番号を記入する"],
+      "answer": 3,
+      "explain": "Satz 4: Datum und Ausweisnummer ins Heft schreiben.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Es kostet nichts.",
+          "ja": "お金はいりません。",
+          "stellen": [[4, "料金はかかりません"]]
+        },
+        {
+          "de": "Eine Reservierung kommt nicht vor.",
+          "ja": "予約の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Der Kasten dient nur als Ort für die Rückgabe.",
+          "ja": "カードは入れません。",
+          "stellen": [[6, "返却用の箱"]]
+        },
+        {
+          "de": "Umschreibt 日付と利用者カードの番号を書く.",
+          "ja": "日付と番号を書きます。",
+          "stellen": [[3, "日付と利用者カードの番号を書いて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "図書館が閉まっている時間にかさを返したい人は、どうするか。",
+      "qDe": "Wie gibt man außerhalb der Öffnungszeiten zurück?",
+      "options": ["外に置かれた{返却|へんきゃく}箱のわきへ、まっすぐ置く", "次に開く日まで、返さずに待つしかない", "{返却用|へんきゃくよう}の箱の中に、たたんで入れる", "中のかさ立てに、{自分|じぶん}で戻しに行く"],
+      "answer": 0,
+      "explain": "Satz 7: neben den Rückgabekasten draußen stellen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Umschreibt 返却用の箱の横に立てて.",
+          "ja": "箱の横に立てます。",
+          "stellen": [[6, "返却用の箱の横に立てて"]]
+        },
+        {
+          "de": "Es gibt eine Möglichkeit draußen.",
+          "ja": "外で返せます。",
+          "stellen": [[6, "入口の外"]]
+        },
+        {
+          "de": "Er soll neben den Kasten, nicht hinein.",
+          "ja": "中ではなく横です。",
+          "stellen": [[6, "箱の横"]]
+        },
+        {
+          "de": "Bei geschlossenem Haus kommt man nicht hinein.",
+          "ja": "閉まっている時は外に置きます。",
+          "stellen": [[6, "入口の外"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容と合っているのはどれか。",
+      "qDe": "Was stimmt mit dem Aushang überein?",
+      "options": ["かさは、一か月の間、借りたままでよい", "こわしてしまったかさも、受付に持っていく", "家で余ったかさは、受け取ってもらえない", "こわれたかさは、{自分|じぶん}で直してから返す"],
+      "answer": 1,
+      "explain": "Satz 8: Auch kaputte Schirme zur Theke bringen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Die Frist ist eine Woche.",
+          "ja": "一週間以内に返します。",
+          "stellen": [[5, "一週間以内"]]
+        },
+        {
+          "de": "Umschreibt こわれた場合も … 受付までお持ちください.",
+          "ja": "こわれても受付に持っていきます。",
+          "stellen": [[7, "こわれた場合も、そのまま受付まで"]]
+        },
+        {
+          "de": "Spenden werden angenommen.",
+          "ja": "寄付できます。",
+          "stellen": [[8, "ご寄付も受け付けています"]]
+        },
+        {
+          "de": "Man bringt sie so, wie sie ist.",
+          "ja": "そのまま持っていきます。",
+          "stellen": [[7, "そのまま"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

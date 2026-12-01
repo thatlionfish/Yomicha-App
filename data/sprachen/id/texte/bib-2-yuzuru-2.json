@@ -1,0 +1,119 @@
+{
+ "titel": "Memberikan tempat duduk",
+ "woerter": {
+  "Zug": "kereta",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Sitzplatz": "kursi",
+  "(Objekt)": "(objek)",
+  "weitergeben, überlassen": "memberikan",
+  "Gespräch": "cerita",
+  "gestern": "kemarin",
+  "(Zugehörigkeit)": "(dari)",
+  "Heimkehr": "pulang",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "sich setzen": "duduk",
+  "Buch": "buku",
+  "lesen": "membaca",
+  "als Nächstes": "selanjutnya",
+  "Bahnhof": "stasiun",
+  "groß": "besar",
+  "Paket": "paket",
+  "tragen, dabeihaben": "membawa",
+  "ältere Dame": "nenek",
+  "(Subjekt)": "(subjek)",
+  "einsteigen, fahren mit": "naik (kendaraan)",
+  "kommen": "datang",
+  "bitte": "tolong",
+  "und": "dan",
+  "sagen": "berkata",
+  "Anfang": "awal",
+  "(Thema)": "(topik)",
+  "kein Problem": "tidak apa-apa",
+  "ist": "adalah",
+  "(Nachdruck)": "(penegasan)",
+  "ablehnen": "menolak",
+  "dort; そこで = deshalb": "situ; そこで = maka",
+  "aussteigen": "turun",
+  "aus": "dari",
+  "froh": "senang",
+  "(für mich) tun": "melakukan (untukku)",
+  "Wahrheit; ほんとうは = eigentlich": "sebenarnya",
+  "ich": "aku",
+  "bis": "sampai",
+  "noch": "masih",
+  "dreißig Minuten": "tiga puluh menit",
+  "auch": "juga",
+  "da sein, haben": "ada",
+  "Stoßzeit": "jam sibuk",
+  "Zeit": "waktu",
+  "(Vergangenheit)": "(lampau)",
+  "weil": "karena",
+  "stehen": "berdiri",
+  "ein wenig": "sedikit",
+  "mühsam": "berat",
+  "Zuhause": "rumah",
+  "trinken": "minum",
+  "Kakao": "cokelat panas",
+  "immer": "selalu",
+  "als (Vergleich)": "daripada",
+  "lecker": "enak"
+ },
+ "fragen": [
+  {
+   "frage": "Apakah ia langsung duduk?",
+   "erklaerung": "Kalimat 3: awalnya menolak.",
+   "gruende": [
+    "Ia menjawab dulu.",
+    "Akhirnya duduk.",
+    "Benar: awalnya menolak.",
+    "Tidak langsung."
+   ]
+  },
+  {
+   "frage": "Benarkah ia segera turun?",
+   "erklaerung": "Kalimat 5: masih 30 menit lagi.",
+   "gruende": [
+    "Stasiunnya masih jauh.",
+    "Benar: masih 30 menit lagi.",
+    "Bukan stasiunnya.",
+    "Tidak pindah kereta."
+   ]
+  },
+  {
+   "frage": "Bagaimana setelah di rumah?",
+   "erklaerung": "Kalimat 7: cokelatnya lebih enak.",
+   "gruende": [
+    "Tidur tidak disebut.",
+    "Tidak kehilangan.",
+    "Tidak menelepon.",
+    "Benar: cokelatnya lebih enak."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 電車?",
+   "erklaerung": "電車 dibaca でんしゃ.",
+   "gruende": [
+    "Benar: 電車 dibaca でんしゃ.",
+    "でんき ditulis 電気.",
+    "でんわ ditulis 電話.",
+    "じてんしゃ ditulis 自転車."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk pasif: dikenai tindakan",
+   "beispiel": "Saya dipuji guru."
+  },
+  "g2": {
+   "bedeutung": "Akar kata sifat + そうに: tampak …",
+   "beispiel": "Anak-anak bermain dengan gembira."
+  }
+ },
+ "saetze": {
+  "0": "Kemarin saat pulang, saya duduk di kereta sambil membaca buku.",
+  "2": "Saat saya berkata “Silakan”, awalnya dia menolak, “Tidak apa-apa.”",
+  "4": "Sebenarnya, sampai stasiun saya masih ada tiga puluh menit.",
+  "6": "Cokelat panas yang saya minum di rumah terasa lebih enak dari biasanya."
+ }
+}

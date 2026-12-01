@@ -1,0 +1,122 @@
+{
+ "titel": "Bersih-bersih besar akhir tahun",
+ "woerter": {
+  "dies": "ini",
+  "Jahr": "tahun",
+  "Ende": "akhir",
+  "Großputz": "bersih-bersih besar",
+  "Dezember": "bulan Desember",
+  "bei uns zu Hause": "rumah kami",
+  "Familie": "keluarga",
+  "alle": "semua",
+  "tun, machen": "melakukan",
+  "dieses Jahr": "tahun ini",
+  "Mutter": "ibu",
+  "Fenster": "jendela",
+  "Vorhang": "tirai",
+  "Vater": "ayah",
+  "Klimaanlage": "AC",
+  "ich": "saya",
+  "jüngere Schwester": "adik perempuan",
+  "wir selbst; unsere eigenen": "kami sendiri",
+  "selbst": "sendiri",
+  "(Mehrzahl)": "(jamak)",
+  "Zimmer": "kamar",
+  "sauber, schön": "bersih",
+  "Sache; 〜ことになる = es ergibt sich, dass": "hal; 〜ことになる = diputuskan bahwa",
+  "werden": "menjadi",
+  "alt": "lama",
+  "Manga": "komik",
+  "finden": "menemukan",
+  "sofort": "langsung",
+  "lesen": "membaca",
+  "anfangen": "mulai",
+  "(leider) …": "(terlanjur) …",
+  "jedes Mal dann": "setiap kali itu",
+  "dieser": "itu",
+  "Mal; 〜たびに = jedes Mal wenn": "kali; 〜たびに = setiap kali",
+  "Ermahnung, Hinweis": "teguran",
+  "ermahnen": "menegur",
+  "Mittag": "siang",
+  "Kochen, Gericht": "masakan, memasak",
+  "Zeit": "waktu",
+  "nicht (vorhanden)": "tidak ada",
+  "weil": "karena",
+  "Pizza": "piza",
+  "bestellen, bitten": "memesan",
+  "(für uns) tun": "(melakukan) untuk kami",
+  "früher Abend": "sore hari",
+  "sehen": "melihat",
+  "sehr": "sangat",
+  "Gefühl; 気持ちがいい = angenehm": "perasaan; 気持ちがいい = nyaman",
+  "gut": "baik",
+  "damit": "dengan ini",
+  "Stimmung": "suasana hati",
+  "neu": "baru",
+  "empfangen, begrüßen": "menyambut",
+  "empfangen können": "bisa menyambut",
+  "es sieht so aus, als ob": "tampaknya"
+ },
+ "fragen": [
+  {
+   "frage": "Apa tugas ayah tahun ini?",
+   "erklaerung": "Kalimat 2: ayah mengurus AC.",
+   "gruende": [
+    "Jendela tugas ibu.",
+    "父がエアコン, dengan きれいにする di akhir kalimat.",
+    "Kamar dibersihkan sendiri oleh kakak beradik.",
+    "Tidak ada yang memasak; mereka memesan piza."
+   ]
+  },
+  {
+   "frage": "そのたびに merujuk pada saat apa?",
+   "erklaerung": "Kalimat 3 dan 4: setiap kali adik mulai membaca.",
+   "gruende": [
+    "読み出す sama artinya dengan 読みはじめる.",
+    "Ibu tidak ada di paragraf ini.",
+    "Yang membaca adik; “saya” menegurnya.",
+    "Tidak ada soal ayah masuk."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan makan siang hari itu?",
+   "erklaerung": "Kalimat 5: ibu memesan piza.",
+   "gruende": [
+    "Tidak ada waktu memasak.",
+    "Mereka tidak makan di luar.",
+    "Sama dengan ピザをたのんで.",
+    "Mereka makan piza."
+   ]
+  },
+  {
+   "frage": "Ungkapan mana yang sama artinya dengan 読みはじめて?",
+   "erklaerung": "〜はじめる dan 〜出す sama-sama berarti “mulai”.",
+   "gruende": [
+    "〜終わる berarti “selesai”.",
+    "〜つづける berarti “terus”.",
+    "〜出す: mulai melakukan.",
+    "〜なおす berarti “mengulang”."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Batang kata kerja + はじめる: mulai melakukan.",
+   "beispiel": "Hujan mulai turun."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ことになる: sudah diputuskan.",
+   "beispiel": "Sudah diputuskan saya akan ke Kyoto bulan depan."
+  },
+  "g3": {
+   "bedeutung": "Batang kata kerja + そうだ: “sepertinya …”.",
+   "beispiel": "Sepertinya pekerjaan ini selesai hari ini."
+  }
+ },
+ "saetze": {
+  "1": "Tahun ini, ibu membersihkan jendela dan gorden, ayah AC, serta saya dan adik kamar masing-masing.",
+  "2": "Begitu menemukan komik lama, adik perempuan saya langsung membacanya.",
+  "3": "Setiap kali itu, saya harus menegurnya.",
+  "4": "Siang hari tidak ada waktu memasak, jadi ibu memesan piza."
+ }
+}

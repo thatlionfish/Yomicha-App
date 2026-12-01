@@ -1,0 +1,134 @@
+{
+ "titel": "I've moved",
+ "woerter": {
+  "Umzug": "moving house",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Yumi (Name)": "Yumi (name)",
+  "gesund, munter": "well, healthy",
+  "ist": "is",
+  "oder": "or",
+  "plötzlich": "sudden",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "kalt": "cold",
+  "werden": "to become",
+  "(Subjekt)": "(subject)",
+  "Erkältung": "cold (illness)",
+  "und so weiter": "and so on",
+  "(ein Instrument) spielen": "to play (an instrument)",
+  "実は = in Wahrheit": "実は = actually",
+  "(Thema)": "(topic)",
+  "letzten Monat": "last month",
+  "Bahnhof": "station",
+  "Nordseite": "north side",
+  "es gibt, sein": "there is, to be",
+  "Wohnung (im Mietshaus)": "flat, apartment",
+  "umziehen": "to move house",
+  "vor; vorher": "before; in front",
+  "Zimmer": "room",
+  "als (Vergleich)": "than",
+  "ein wenig": "a little",
+  "eng, klein": "small, cramped",
+  "nach Süden gelegen": "south-facing",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "tagsüber": "daytime",
+  "sehr": "very",
+  "hell": "bright",
+  "gehen, laufen": "to walk",
+  "drei Minuten": "three minutes",
+  "Ort, Stelle": "place",
+  "Bibliothek": "library",
+  "auch": "also",
+  "gefallen": "to like",
+  "Gepäck": "luggage",
+  "endlich": "at last",
+  "aufgeräumt sein": "to be put in order",
+  "weil": "because",
+  "unbedingt": "by all means",
+  "zu Besuch kommen": "to visit",
+  "kommen": "to come",
+  "bitte": "please",
+  "diesen Monat": "this month",
+  "Wochenende": "weekend",
+  "wenn es um … geht": "if it's",
+  "der zwanzigste": "the twentieth",
+  "außer": "except",
+  "wann; いつでも = jederzeit": "when; いつでも = any time",
+  "auch, selbst": "even",
+  "in Ordnung": "fine",
+  "ankommen": "to arrive",
+  "Zeit": "time",
+  "(Objekt)": "(object)",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "Ausgang": "exit",
+  "bis": "until",
+  "empfangen, begrüßen": "to welcome",
+  "gehen": "to go",
+  "E-Mail": "email",
+  "Antwort": "reply",
+  "Freude": "pleasure",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main point of the e-mail?",
+   "erklaerung": "Sentences 3 and 6: a move and an invitation.",
+   "gruende": [
+    "The cold is only a question about the reader.",
+    "The things are already unpacked.",
+    "No book is mentioned.",
+    "It combines the move and invitation."
+   ]
+  },
+  {
+   "frage": "What is the new room like?",
+   "erklaerung": "Sentence 4: a bit smaller but bright.",
+   "gruende": [
+    "The library is a three-minute walk away.",
+    "It is on the north side of the station.",
+    "It restates small but bright.",
+    "Size and light are reversed."
+   ]
+  },
+  {
+   "frage": "When is not suitable for a visit?",
+   "erklaerung": "Sentence 7: any weekend except the twentieth.",
+   "gruende": [
+    "That day is excluded.",
+    "Daytime only describes the light.",
+    "Next month is not mentioned.",
+    "Those weekends are fine."
+   ]
+  },
+  {
+   "frage": "What will the writer do if told the arrival time?",
+   "erklaerung": "Sentence 8: will meet at the ticket gate.",
+   "gruende": [
+    "Cooking is not mentioned.",
+    "It restates meeting at the gate.",
+    "The meeting place is the station.",
+    "No airport is mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "なら: if it's.",
+   "beispiel": "I'm free if it's the afternoon."
+  },
+  "g2": {
+   "bedeutung": "てくれれば: if you … for me.",
+   "beispiel": "If you tell me early, I'll help."
+  }
+ },
+ "saetze": {
+  "1": "It has suddenly turned cold; I hope you haven't caught a cold.",
+  "2": "Actually, last month I moved to an apartment on the north side of the station.",
+  "3": "It's a bit smaller than my old place, but it faces south and is very bright during the day.",
+  "4": "I also like that there's a library three minutes' walk away.",
+  "5": "I've finally finished unpacking, so do come and visit.",
+  "6": "On weekends this month, any day is fine except the 20th.",
+  "7": "If you tell me when you'll arrive at the station, I'll meet you at the exit."
+ }
+}

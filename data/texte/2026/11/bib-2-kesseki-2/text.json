@@ -1,0 +1,305 @@
+{
+  "id": "bib-2-kesseki-2",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "Absage für die Lerngruppe",
+  "title": [
+    {"t": "勉強会", "r": "べんきょうかい", "g": "Lerngruppe"},
+    {"t": "を"},
+    {"t": "休みます", "r": "やすみます", "ruby": [["休", "やす"], ["みます", ""]], "b": "休む", "g": "fehlen; sich ausruhen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "木村", "r": "きむら", "g": "Kimura (Familienname)"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "、"},
+        {"t": "こんにちは", "g": "guten Tag", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "ミラ", "g": "Mira (Name)"}, {"t": "です"}, {"t": "。"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "の"},
+        {"t": "勉強会", "r": "べんきょうかい", "g": "Lerngruppe"},
+        {"t": "を"},
+        {"t": "休ませて", "r": "やすませて", "ruby": [["休", "やす"], ["ませて", ""]], "b": "休む", "g": "fehlen; sich ausruhen", "j": 5, "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Entschuldigen Sie, aber ich möchte morgen beim Lerntreffen fehlen."
+    },
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の"},
+        {"t": "夜", "r": "よる", "g": "Nacht, Abend", "j": 5},
+        {"t": "から"},
+        {"t": "ねつ", "g": "Fieber", "j": 4},
+        {"t": "が"},
+        {"t": "あって", "b": "ある", "g": "es gibt; (Fieber) haben", "j": 5},
+        {"t": "、"},
+        {"t": "のど", "g": "Hals", "j": 4},
+        {"t": "も"},
+        {"t": "赤く", "r": "あかく", "ruby": [["赤", "あか"], ["く", ""]], "b": "赤い", "g": "rot", "j": 5},
+        {"t": "なっています", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "けさ", "g": "heute Morgen", "j": 5},
+        {"t": "病院", "r": "びょういん", "g": "Krankenhaus, Praxis", "j": 5},
+        {"t": "に"},
+        {"t": "行ったら", "r": "いったら", "ruby": [["行", "い"], ["ったら", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "、"},
+        {"t": "三日", "r": "みっか", "g": "drei Tage", "j": 5},
+        {"t": "ぐらい", "g": "etwa"},
+        {"t": "は"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "休むように", "r": "やすむように", "ruby": [["休", "やす"], ["むように", ""]], "b": "休む", "g": "fehlen; sich ausruhen", "j": 5, "gr": "g2"},
+        {"t": "言われました", "r": "いわれました", "ruby": [["言", "い"], ["われました", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich heute Morgen im Krankenhaus war, wurde mir gesagt, ich solle mich etwa drei Tage zu Hause ausruhen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "宿題", "r": "しゅくだい", "g": "Hausaufgabe", "j": 5},
+        {"t": "の"},
+        {"t": "作文", "r": "さくぶん", "g": "Aufsatz", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch (nicht)", "j": 5},
+        {"t": "終わっていません", "r": "おわっていません", "ruby": [["終", "お"], ["わっていません", ""]], "b": "終わる", "g": "fertig werden"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Der Aufsatz, den wir als Hausaufgabe haben, ist noch nicht fertig."
+    },
+    {
+      "tokens": [
+        {"t": "ねつ", "g": "Fieber", "j": 4},
+        {"t": "が"},
+        {"t": "下がって", "r": "さがって", "ruby": [["下", "さ"], ["がって", ""]], "b": "下がる", "g": "sinken"},
+        {"t": "から"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "、"},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で"},
+        {"t": "送ります", "r": "おくります", "ruby": [["送", "おく"], ["ります", ""]], "b": "送る", "g": "schicken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich schreibe ihn, wenn das Fieber gesunken ist, und schicke ihn bis Freitag per E-Mail."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それから", "g": "außerdem", "j": 5},
+        {"t": "、"},
+        {"t": "アンナさん", "g": "Anna (Name)"},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "じしょ", "g": "Wörterbuch", "j": 5},
+        {"t": "を"},
+        {"t": "かえす", "g": "zurückgeben", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "つたえて", "b": "つたえる", "g": "ausrichten", "j": 4, "gr": "g3"},
+        {"t": "いただけない", "b": "いただける", "g": "(höflich) bekommen können", "gr": "g3"},
+        {"t": "でしょう", "b": "です", "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Könnten Sie Anna außerdem ausrichten, dass ich das Wörterbuch erst nächste Woche zurückgebe?"
+    },
+    {
+      "tokens": [
+        {"t": "よろしく", "g": "bitte (Schlussformel)", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "(bescheiden) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜（さ）せてください",
+      "j": 4,
+      "de": "Kausativ-て + ください: um Erlaubnis bitten („lassen Sie mich …“).",
+      "ex": "{今日|きょう}は{早|はや}く{帰|かえ}らせてください。",
+      "exDe": "Bitte lassen Sie mich heute früher gehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ように言う",
+      "j": 4,
+      "de": "Wörterbuchform + ように言う: jemandem sagen, er oder sie solle etwas tun.",
+      "ex": "{母|はは}に{早|はや}く{起|お}きるように{言|い}われました。",
+      "exDe": "Meine Mutter hat gesagt, ich soll früh aufstehen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ていただけないでしょうか",
+      "j": 4,
+      "de": "Sehr höfliche Bitte: „Könnten Sie vielleicht …?“",
+      "ex": "もう{一度|いちど}{言|い}っていただけないでしょうか。",
+      "exDe": "Könnten Sie das bitte noch einmal sagen?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールでいちばんつたえたいことは何ですか。",
+      "qDe": "Was ist die wichtigste Mitteilung dieser E-Mail?",
+      "options": ["作文の書き方を教えてほしいこと", "あした勉強会に行けないこと", "病院がある町を知らせること", "じしょを貸してほしいこと"],
+      "answer": 1,
+      "explain": "Satz 3: Mira bittet, morgen fehlen zu dürfen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Nach dem Schreiben fragt Mira nicht; der Aufsatz ist nur noch nicht fertig.",
+          "ja": "書き方は聞いていません。",
+          "stellen": [[5, "作文は、まだ終わっていません"]]
+        },
+        {
+          "de": "勉強会に行けない umschreibt 勉強会を休ませてください.",
+          "ja": "勉強会を休みたいというメールです。",
+          "stellen": [[2, "勉強会を休ませてください"]]
+        },
+        {
+          "de": "Das Krankenhaus kommt nur vor, weil Mira dort war.",
+          "ja": "病院へ行った話は、りゆうです。",
+          "stellen": [[4, "けさ病院に行ったら"]]
+        },
+        {
+          "de": "Mira will ein Wörterbuch zurückgeben, nicht leihen.",
+          "ja": "じしょはかえす物です。",
+          "stellen": [[7, "じしょをかえすのは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "作文はどうしますか。",
+      "qDe": "Was passiert mit dem Aufsatz?",
+      "options": ["あした先生にわたす", "アンナさんに書いてもらう", "元気になった後で仕上げて送る", "もう書いたので、今送る"],
+      "answer": 2,
+      "explain": "Satz 7: erst wenn das Fieber gesunken ist.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Morgen fehlt Mira, und fertig ist der Aufsatz nicht.",
+          "ja": "あしたは行きません。",
+          "stellen": [[5, "まだ終わっていません"]]
+        },
+        {
+          "de": "Anna soll nur etwas ausgerichtet bekommen.",
+          "ja": "アンナさんは書きません。",
+          "stellen": [[7, "アンナさんに"]]
+        },
+        {
+          "de": "元気になった後で仕上げて送る sagt dasselbe wie ねつが下がってから書いて…送ります.",
+          "ja": "ねつが下がってから書きます。",
+          "stellen": [[6, "ねつが下がってから書いて"]]
+        },
+        {
+          "de": "Der Aufsatz ist noch nicht geschrieben.",
+          "ja": "まだ書き終わっていません。",
+          "stellen": [[5, "まだ終わっていません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "先生は、アンナさんに何をつたえますか。",
+      "qDe": "Was soll die Lehrkraft Anna ausrichten?",
+      "options": ["じしょは来週かえすこと", "じしょをあした持って来ること", "作文を金曜日までに出すこと", "来週の勉強会も休むこと"],
+      "answer": 0,
+      "explain": "Satz 8: Das Wörterbuch kommt erst nächste Woche zurück.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Genau das steht in der Bitte.",
+          "ja": "かえすのは来週になります。",
+          "stellen": [[7, "じしょをかえすのは来週になる"]]
+        },
+        {
+          "de": "Morgen kann Mira nicht kommen, und Anna soll nichts mitbringen.",
+          "ja": "あしたではありません。",
+          "stellen": [[7, "来週になる"]]
+        },
+        {
+          "de": "Freitag ist Miras eigene Frist für den Aufsatz.",
+          "ja": "金曜日はミラさんの作文の話です。",
+          "stellen": [[6, "金曜日までに"]]
+        },
+        {
+          "de": "Von einem Fehlen nächste Woche ist nicht die Rede.",
+          "ja": "来週休むとは書いてありません。",
+          "stellen": [[7, "来週"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「休ませてください」の意味はどれですか。",
+      "qDe": "Was bedeutet „休ませてください“?",
+      "options": ["先生も休んでほしい", "休むのをやめてほしい", "休むことをゆるしてほしい", "休む{場所|ばしょ}を教えてほしい"],
+      "answer": 2,
+      "explain": "休ませてください = bitte erlauben Sie mir zu fehlen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das wäre 休んでください – dann ruht die andere Person.",
+          "ja": "休むのは「わたし」です。",
+          "stellen": [[2, "休ませて"]]
+        },
+        {
+          "de": "Mira will ja gerade fehlen.",
+          "ja": "ミラさんは休みたいです。",
+          "stellen": [[2, "休ませてください"]]
+        },
+        {
+          "de": "〜させてください bittet um Erlaubnis.",
+          "ja": "休んでもいいと言ってほしいです。",
+          "stellen": [[2, "休ませてください"]]
+        },
+        {
+          "de": "Nach einem Ort wird nicht gefragt.",
+          "ja": "場所は聞いていません。",
+          "stellen": [[2, "休ませて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

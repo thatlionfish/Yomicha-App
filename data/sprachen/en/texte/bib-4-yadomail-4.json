@@ -1,0 +1,144 @@
+{
+ "titel": "Email from an inn: confirming the booking",
+ "woerter": {
+  "Ihre Reservierung": "your reservation",
+  "Inhalt": "content",
+  "(Zugehörigkeit)": "(of)",
+  "Prüfung": "check",
+  "Herr/Frau Aoki": "Mr/Ms Aoki",
+  "dieser": "this",
+  "jedes Mal wenn": "every time",
+  "(Thema)": "(topic)",
+  "unser Haus": "this library",
+  "(Objekt)": "(object)",
+  "bitte": "please",
+  "danke": "thank you",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "Mai": "May",
+  "der 3.": "the 3rd",
+  "aus": "from",
+  "eine Übernachtung": "one night's stay",
+  "Erwachsene": "adult",
+  "zwei Personen (höflich)": "two guests (polite)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "annehmen (bescheiden)": "to accept (humble)",
+  "tun, machen": "to do",
+  "sein (bescheiden)": "to be (humble)",
+  "Abendessen": "dinner",
+  "Nachmittag": "p.m.",
+  "sechs Uhr": "six o'clock",
+  "und": "and",
+  "halb acht": "half past seven",
+  "zwei": "two",
+  "Zeit": "time",
+  "auswählen": "to choose",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "Ihre Mühe": "your trouble",
+  "ist": "is",
+  "(Subjekt)": "(subject)",
+  "(ご都合のよい = Ihnen passend)": "(ご都合のよい = convenient for you)",
+  "gut": "good",
+  "April": "April",
+  "der 25.": "the 25th",
+  "bis": "until",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "E-Mail": "email",
+  "an": "to",
+  "Antwort": "reply",
+  "mitteilen": "to inform",
+  "(お知らせ = mitteilen)": "(お知らせ = to inform)",
+  "Antwort (höflich)": "reply (polite)",
+  "nicht; es gibt nicht": "not; there is not",
+  "Fall": "case",
+  "Bereitstellung": "preparation",
+  "tun (bescheiden)": "to do (humble)",
+  "außerdem": "additionally",
+  "mehrere freie Tage am Stück": "consecutive holidays",
+  "Zeitraum, Zwischenraum": "period, between",
+  "Bahnhofsvorplatz": "area in front of the station",
+  "Weg": "road",
+  "sehr": "very",
+  "sich drängen": "to get crowded",
+  "Auto": "car",
+  "kommen, gehen (ehrerbietig)": "to come, go (honorific)",
+  "etwas früher": "early",
+  "Abfahrt": "departure",
+  "empfehlen (höflich)": "to recommend (humble)",
+  "Bahnhof": "station",
+  "Gebühr": "fee",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "Bus": "bus",
+  "auch": "also",
+  "weil": "because",
+  "Benutzung (höflich)": "use (polite)",
+  "bei Gelegenheit": "on the occasion",
+  "ankommen": "to arrive",
+  "Treffen (höflich)": "meeting (humble)",
+  "können": "can, to be able",
+  "Tag": "day",
+  "Herz, Gemüt": "mind, heart",
+  "als (Vergleich)": "than",
+  "Warten (höflich)": "waiting (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is Aoki asked to report in the reply?",
+   "erklaerung": "Sentence 4: the preferred dinner time.",
+   "gruende": [
+    "The number of guests is already fixed.",
+    "The reply is about the preferred dinner time.",
+    "Nobody asks whether they drive.",
+    "The length of stay is already confirmed."
+   ]
+  },
+  {
+   "frage": "What happens without a reply by 25 April?",
+   "erklaerung": "Sentence 5: dinner will be prepared at 7:30.",
+   "gruende": [
+    "7:30 is the later of the two times.",
+    "Cancellation is not mentioned.",
+    "It is the later time, not the earlier one.",
+    "Dinner is still prepared."
+   ]
+  },
+  {
+   "frage": "What are drivers advised to do?",
+   "erklaerung": "Sentences 6 and 7: leave early because of crowds.",
+   "gruende": [
+    "Drivers are not told to switch to the bus.",
+    "It is bus users who report a time.",
+    "Leaving with time to spare restates leaving early.",
+    "Changing the date is not suggested."
+   ]
+  },
+  {
+   "frage": "Which matches the email?",
+   "erklaerung": "Sentence 8: the bus is free.",
+   "gruende": [
+    "Only one night is booked.",
+    "There are two times to choose from.",
+    "The reply is by email.",
+    "'Without paying' restates 'free of charge'."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "お…いただけます: you may (polite).",
+   "beispiel": "You can also apply on the day."
+  },
+  "g2": {
+   "bedeutung": "際は: when (formal).",
+   "beispiel": "Please watch your step when you leave."
+  }
+ },
+ "saetze": {
+  "1": "We have your booking for one night from May 3rd for two adults.",
+  "2": "For dinner, you may choose between two times: 6:00 and 7:30 p.m.",
+  "3": "We are sorry to trouble you, but please reply to this email with your preferred time by April 25th.",
+  "4": "If we do not hear from you, we will prepare it for 7:30.",
+  "5": "Please note that the road in front of the station is very crowded during the holidays.",
+  "6": "If you are coming by car, we recommend setting out early.",
+  "7": "There is also a free bus from the station, so if you wish to use it, please tell us your arrival time."
+ }
+}

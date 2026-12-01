@@ -1,0 +1,55 @@
+{
+ "titel": "Notice from the bakery",
+ "woerter": {
+  "Laden": "shop",
+  "von; (Zugehörigkeit)": "of; (belonging)",
+  "Mitteilung": "notice, announcement",
+  "immer": "always",
+  "danke": "thank you",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "morgen": "tomorrow",
+  "Ruhetag, geschlossen": "day off, closed",
+  "übermorgen": "the day after tomorrow",
+  "ab, von": "from",
+  "neu": "new",
+  "Brot, Gebäck": "bread, pastry",
+  "verkaufen": "to sell",
+  "Erdbeere": "strawberry",
+  "und": "and",
+  "Matcha (Pulvertee)": "matcha (powdered tea)",
+  "Morgen": "morning",
+  "Abend": "evening",
+  "bis": "until",
+  "geöffnet sein": "to be open",
+  "unbedingt, gern": "by all means, please",
+  "kommen": "to come",
+  "bitte": "please"
+ },
+ "fragen": [
+  {
+   "frage": "How is the shop tomorrow?",
+   "erklaerung": "Sentence 2: あしたはおみせがやすみです – it is closed tomorrow.",
+   "gruende": [
+    "あしたはおみせがやすみです – the shop is closed tomorrow.",
+    "Being open until evening applies to opening days; tomorrow the shop is closed.",
+    "Nothing says it opens at noon – tomorrow it stays closed all day.",
+    "やすみ (closed day) looks like やすい (cheap). Nothing is said about lower prices."
+   ]
+  },
+  {
+   "frage": "Which bread is new?",
+   "erklaerung": "Sentence 4: いちごのパンと、まっちゃのパンです – strawberry and matcha bread.",
+   "gruende": [
+    "Neither cheese bread nor curry bread appears in the notice.",
+    "Only half right: strawberry bread is correct, but the second one is matcha bread, not cheese.",
+    "Only half right: matcha bread is correct, but the other one is strawberry, not curry.",
+    "The notice says exactly this: いちごのパンと、まっちゃのパンです."
+   ]
+  }
+ ],
+ "saetze": {
+  "1": "The shop is closed tomorrow.",
+  "3": "They are strawberry bread and matcha bread.",
+  "4": "The shop is open from morning until night."
+ }
+}

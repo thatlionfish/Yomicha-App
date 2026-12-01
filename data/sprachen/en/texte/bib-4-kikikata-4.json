@@ -1,0 +1,149 @@
+{
+ "titel": "Changing how you listen",
+ "woerter": {
+  "Art zuzuhören": "way of listening",
+  "(Objekt)": "(object)",
+  "ändern": "to change",
+  "Freund, Freundin": "friend",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Kummer, Sorge": "worry",
+  "um Rat fragen": "to ask for advice",
+  "tun, machen": "to do",
+  "und": "and",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "sofort, gleich": "right away",
+  "Lösung": "solution",
+  "(Zugehörigkeit)": "(of)",
+  "Methode": "method",
+  "überlegen": "to think",
+  "(ganz, leider) tun": "to end up doing",
+  "Angewohnheit": "habit",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "役に立つ = nützlich sein": "役に立つ = to be of use",
+  "stehen": "to stand",
+  "sagen": "to say",
+  "Gefühl": "feeling",
+  "aus": "from",
+  "so": "like this",
+  "machen": "to make",
+  "gut": "good",
+  "eins nach dem anderen": "one after another",
+  "Meinung": "opinion",
+  "Punkt, Stelle": "point, place",
+  "Antwort": "reply",
+  "haben wollen": "to want",
+  "わけだ = so kommt es, dass": "わけだ = so, that means",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "nicht; es gibt nicht": "not; there is not",
+  "sprechen": "to speak",
+  "während (gleichzeitig)": "while",
+  "man selbst, eigen": "oneself, own",
+  "Gedanke": "thought",
+  "ordnen": "to sort out",
+  "nur": "only",
+  "のである = es ist nämlich so": "のである = the fact is",
+  "seitdem, danach": "after that",
+  "zuerst": "first",
+  "Ende": "end",
+  "bis": "until",
+  "Gespräch": "talk",
+  "fragen, hören": "to ask, hear",
+  "Sache; das, was …": "thing; the act of …",
+  "tat, machte": "did",
+  "Gegenüber": "the other person",
+  "kurz": "short",
+  "umformulieren": "to rephrase",
+  "verstehen; wissen": "to understand",
+  "Punkt": "point",
+  "Frage": "question",
+  "finden": "to find",
+  "erleichtert, klar": "refreshed, clear",
+  "Gesicht": "face",
+  "heimgehen": "to go home",
+  "(hin)gehen": "to go",
+  "viele": "many",
+  "werden": "to become",
+  "Ratschlag": "advice",
+  "nötig": "necessary",
+  "Zeit, wenn": "time, when",
+  "auch": "also",
+  "das": "that",
+  "verlangen, bitten um": "to ask for",
+  "auch, selbst": "even",
+  "spät": "late",
+  "schweigen": "to keep quiet",
+  "was": "what",
+  "nicht tun": "not to do",
+  "denken": "to think",
+  "verstehen": "to understand"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer keep giving opinions before?",
+   "erklaerung": "Sentence 2: out of a wish to help.",
+   "gruende": [
+    "It restates wanting to be useful.",
+    "No wish to end the talk is stated.",
+    "The writer's own worries are not mentioned.",
+    "The friend did not want answers."
+   ]
+  },
+  {
+   "frage": "What had the friend wanted?",
+   "erklaerung": "Sentence 4: to sort out thoughts by talking.",
+   "gruende": [
+    "That is exactly what the friend did not want.",
+    "It restates organising thoughts while talking.",
+    "This does not appear.",
+    "The friend wanted to talk."
+   ]
+  },
+  {
+   "frage": "What often happened to the other person afterwards?",
+   "erklaerung": "Sentence 7: finding an answer alone and leaving relieved.",
+   "gruende": [
+    "The effect is the opposite.",
+    "This is not stated.",
+    "It restates finding the answer and looking relieved.",
+    "No dislike of questions appears."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentences 8 and 9: listening is itself help.",
+   "gruende": [
+    "Advice is sometimes needed when asked for.",
+    "The text advises listening to the end first.",
+    "Unclear points are asked about.",
+    "It restates that silent listening is not doing nothing."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "わけではない: it is not that …",
+   "beispiel": "It's not that I dislike cooking."
+  },
+  "g2": {
+   "bedeutung": "ことにする: to decide to.",
+   "beispiel": "I decided to walk every morning."
+  },
+  "g3": {
+   "bedeutung": "てからでもおそくない: it is soon enough after …",
+   "beispiel": "It's soon enough to decide after checking."
+  }
+ },
+ "saetze": {
+  "0": "When friends confided their worries, I had a habit of immediately thinking up solutions.",
+  "1": "Wanting to help, I'd offer one opinion after another: \"You should do this.\"",
+  "2": "But then one friend told me, \"I'm not looking for answers.\"",
+  "3": "My friend had only wanted to sort out their own thoughts while talking.",
+  "4": "Since then, I make a point of hearing people out first.",
+  "5": "I briefly restate what they said and ask only about what I don't understand.",
+  "6": "Then, more often than not, they find the answer themselves and go home looking relieved.",
+  "7": "There are times advice is needed, but it's soon enough once it's asked for.",
+  "8": "I don't think listening quietly is the same as doing nothing."
+ }
+}

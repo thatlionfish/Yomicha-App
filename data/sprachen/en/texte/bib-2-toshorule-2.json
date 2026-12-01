@@ -1,0 +1,109 @@
+{
+ "titel": "Notice: using the library",
+ "woerter": {
+  "Bibliothek": "library",
+  "(Zugehörigkeit)": "(of)",
+  "Gebrauch": "how to use",
+  "Buch": "book",
+  "(Thema)": "(topic)",
+  "eine Person": "one person",
+  "zehn (Bücher)": "ten (books)",
+  "bis": "until",
+  "ausleihen": "to borrow",
+  "(macht aus Verb ein Nomen)": "(turns a verb into a noun)",
+  "(Subjekt)": "(subject)",
+  "ausleihen können": "can borrow",
+  "zwei Wochen": "two weeks",
+  "ist": "is",
+  "andere": "other",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "Vormerkung": "reservation",
+  "machen": "to make",
+  "noch": "more",
+  "einmal": "once",
+  "nur": "only",
+  "länger": "longer",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "leise": "quiet",
+  "bitte": "please",
+  "Essen": "food",
+  "Laden": "shop",
+  "Getränke": "drinks",
+  "unten": "downstairs",
+  "Pausenraum": "break room",
+  "Bitte": "request",
+  "(Objekt)": "(object)",
+  "beschmutzen": "to dirty",
+  "verlieren": "to lose",
+  "wenn": "when",
+  "Empfang": "front desk",
+  "Montag": "Monday",
+  "geschlossen": "closed",
+  "Tag": "day",
+  "können": "can",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "mitteilen": "to inform",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "How long can you borrow books?",
+   "erklaerung": "Sentence 2: two weeks.",
+   "gruende": [
+    "One week is wrong.",
+    "Sentence 2.",
+    "Three weeks is wrong.",
+    "Ten is the number of books."
+   ]
+  },
+  {
+   "frage": "Which books can be renewed?",
+   "erklaerung": "Sentence 3: if nobody has reserved it.",
+   "gruende": [
+    "More than ten is never allowed.",
+    "Newness does not matter.",
+    "It is closed on Mondays.",
+    "It restates that nobody has reserved it."
+   ]
+  },
+  {
+   "frage": "What is allowed?",
+   "erklaerung": "Sentence 5: eating in the break room.",
+   "gruende": [
+    "That is where it is allowed.",
+    "Only in the break room.",
+    "Quiet is required.",
+    "Closed on Mondays."
+   ]
+  },
+  {
+   "frage": "What is 休館日?",
+   "erklaerung": "休 rest + 館 building: closing day.",
+   "gruende": [
+    "Nothing to do with selling.",
+    "Nobody can come.",
+    "The building is closed.",
+    "Not stated."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + り: doing things like …",
+   "beispiel": "I do things like reading and writing."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことができる: can …",
+   "beispiel": "You can swim here."
+  }
+ },
+ "saetze": {
+  "0": "Each person can borrow up to ten books.",
+  "1": "The loan period is two weeks.",
+  "2": "Books no one else has reserved can be renewed just once.",
+  "3": "Please be quiet inside the library.",
+  "4": "Please eat and drink in the break room downstairs.",
+  "6": "The library is closed on Mondays."
+ }
+}

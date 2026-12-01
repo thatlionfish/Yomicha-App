@@ -1,0 +1,265 @@
+{
+  "id": "bib-1-souji1-1",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Putzen am Sonntag",
+  "title": [
+    {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "そうじ", "g": "Putzen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そうじ", "g": "Putzen", "j": 5},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "あけます", "b": "あける", "g": "öffnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Zuerst öffne ich das Fenster."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "ゆか", "g": "Fußboden", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber", "j": 5},
+        {"t": "します", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Dann mache ich den Boden sauber."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "や", "g": "und"},
+        {"t": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "かたづけます", "b": "かたづける", "g": "aufräumen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich räume auch Bücher und Kleidung auf."
+    },
+    {
+      "tokens": [
+        {"t": "すきな", "b": "すき", "g": "Lieblings-", "j": 5},
+        {"t": "おんがく", "g": "Musik", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞き", "r": "きき", "ruby": [["聞", "き"], ["き", ""]], "b": "聞く", "g": "fragen", "j": 5, "gr": "g1"},
+        {"t": "ながら", "g": "während", "gr": "g1"},
+        {"t": "する", "g": "machen", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "たのしい", "g": "schön", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn ich dabei meine Lieblingsmusik höre, macht es Spaß."
+    },
+    {
+      "tokens": [
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "おわります", "b": "おわる", "g": "fertig sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Nach etwa zwei Stunden bin ich fertig."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese, jene", "j": 5},
+        {"t": "あと", "g": "nach", "j": 5},
+        {"t": "、"},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のんで", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "休みます", "r": "やすみます", "ruby": [["休", "やす"], ["みます", ""]], "b": "休む", "g": "ausruhen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Danach trinke ich Kaffee und ruhe mich aus."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "気もち", "r": "きもち", "ruby": [["気", "き"], ["もち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "Verbstamm + ながら: während man …",
+      "ex": "{歌|うた}いながら{料理|りょうり}します。",
+      "exDe": "Ich koche und singe dabei."
+    },
+    {
+      "id": "g2",
+      "pattern": "まず",
+      "j": 4,
+      "de": "まず…、それから…: erst …, dann …",
+      "ex": "まず{手|て}を{洗|あら}います。",
+      "exDe": "Zuerst wasche ich mir die Hände."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "そうじで、はじめにすることは何ですか。",
+      "qDe": "Was kommt zuerst?",
+      "options": ["まどをひらくこと", "ゆかをきれいにすること", "コーヒーをのむこと", "ふくをかうこと"],
+      "answer": 0,
+      "explain": "Satz 2: Fenster öffnen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Satz 2: まず、まどをあけます.",
+          "ja": "まどをあけます。",
+          "stellen": [[1, "まず、まどをあけます"]]
+        },
+        {
+          "de": "Das kommt danach.",
+          "ja": "ゆかは後です。",
+          "stellen": [[2, "それから、ゆかを"]]
+        },
+        {
+          "de": "Das ist der Schluss.",
+          "ja": "コーヒーはさいごです。",
+          "stellen": [[6, "コーヒー"]]
+        },
+        {
+          "de": "Gekauft wird nichts.",
+          "ja": "かう話はありません。",
+          "stellen": [[3, "ふく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "そうじはどのくらいかかりますか。",
+      "qDe": "Wie lange dauert es?",
+      "options": ["{三十分|さんじゅうふん}", "一日中", "およそ二時かん", "{五分|ごふん}"],
+      "answer": 2,
+      "explain": "Satz 6: etwa zwei Stunden.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "30 Minuten stimmen nicht.",
+          "ja": "三{十分|じゅうぶん}ではありません。",
+          "stellen": [[5, "二時間"]]
+        },
+        {
+          "de": "Nicht den ganzen Tag.",
+          "ja": "一日中ではありません。",
+          "stellen": [[5, "二時間"]]
+        },
+        {
+          "de": "Umschreibt 二時間ぐらい.",
+          "ja": "二時間ぐらいです。",
+          "stellen": [[5, "二時間ぐらい"]]
+        },
+        {
+          "de": "Fünf Minuten stimmen nicht.",
+          "ja": "{五分|ごふん}ではありません。",
+          "stellen": [[5, "二時間"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "そうじをたのしくするために、何をしますか。",
+      "qDe": "Was macht das Putzen schön?",
+      "options": ["友だちと電話する", "テレビを見る", "あまい{物|もの}を食べる", "気に入った{音楽|おんがく}をかける"],
+      "answer": 3,
+      "explain": "Satz 5: Lieblingsmusik hören.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Telefonieren kommt nicht vor.",
+          "ja": "電話はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Fernsehen kommt nicht vor.",
+          "ja": "テレビはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Süßes kommt nicht vor.",
+          "ja": "あまい{物|もの}はでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt すきなおんがくを聞きながら.",
+          "ja": "すきなおんがくを聞きます。",
+          "stellen": [[4, "すきなおんがくを聞きながら"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「かたづけます」の{意味|いみ}に{近|ちか}いのはどれですか。",
+      "qDe": "Was bedeutet „かたづけます“?",
+      "options": ["{物|もの}をたくさんかいます", "{物|もの}を{元|もと}のところにもどします", "{物|もの}をよごします", "{物|もの}をあげます"],
+      "answer": 1,
+      "explain": "かたづける = aufräumen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das heißt einkaufen.",
+          "ja": "かう意味ではありません。",
+          "stellen": [[3, "かたづけます"]]
+        },
+        {
+          "de": "かたづける: Dinge an ihren Platz räumen.",
+          "ja": "きれいにしまう、という意味です。",
+          "stellen": [[3, "かたづけます"]]
+        },
+        {
+          "de": "Das heißt schmutzig machen.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[3, "かたづけます"]]
+        },
+        {
+          "de": "Das heißt verschenken.",
+          "ja": "あげる意味ではありません。",
+          "stellen": [[3, "かたづけます"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

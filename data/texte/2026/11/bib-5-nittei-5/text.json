@@ -1,0 +1,372 @@
+{
+  "id": "bib-5-nittei-5",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 5,
+  "titleDe": "E-Mail: Termin verschieben",
+  "title": [
+    {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日程変更", "r": "にっていへんこう", "g": "Terminänderung"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "中村様", "r": "なかむらさま", "g": "Herr/Frau Nakamura (höflich)"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "大変", "r": "たいへん", "g": "sehr", "j": 5},
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "Unterstützung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Midori (Firmenname)", "j": 5},
+        {"t": "デザイン", "g": "Design", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "佐藤", "r": "さとう", "g": "Sato (Name)", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "火曜日", "r": "かようび", "say": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おりました", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "件", "r": "けん", "g": "Angelegenheit", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "いたしました", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich melde mich wegen der für nächsten Dienstag geplanten Besprechung."
+    },
+    {
+      "tokens": [
+        {"t": "誠", "r": "まこと", "g": "wirklich, aufrichtig", "j": 1, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "勝手", "r": "かって", "g": "eigennützig", "j": 1, "gr": "g1"},
+        {"t": "ながら", "g": "während (gleichzeitig)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "出張", "r": "しゅっちょう", "g": "Dienstreise", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "b": "決まる", "g": "feststehen", "j": 4},
+        {"t": "、"},
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "お伺い", "r": "おうかがい", "ruby": [["お", ""], ["伺", "うかが"], ["い", ""]], "g": "Besuch (bescheiden)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "難しく", "r": "むずかしく", "ruby": [["難", "むずか"], ["しく", ""]], "b": "難しい", "g": "schwierig", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Leider wurde kurzfristig eine Dienstreise unseres Zuständigen angesetzt, sodass ein Besuch an dem Tag schwierig ist."
+    },
+    {
+      "tokens": [
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "都合", "r": "つごう", "g": "Umstände, Zeitplan", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご迷惑", "r": "ごめいわく", "ruby": [["ご", ""], ["迷惑", "めいわく"]], "g": "Unannehmlichkeit (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "深く", "r": "ふかく", "ruby": [["深", "ふか"], ["く", ""]], "b": "深い", "g": "tief", "j": 4},
+        {"t": "おわび", "g": "Entschuldigung"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wir bitten aufrichtig um Entschuldigung für die Umstände, die wir Ihnen damit bereiten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "つきまし", "b": "つく", "g": "(つきましては = deshalb)", "j": 5, "gr": "g2"},
+        {"t": "ては", "gr": "g2"},
+        {"t": "、"},
+        {"t": "木曜日", "r": "もくようび", "g": "Donnerstag", "j": 5},
+        {"t": "か"},
+        {"t": "金曜日", "r": "きんようび", "say": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "日程", "r": "にってい", "g": "Zeitplan", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "変更", "r": "へんこう", "g": "Änderung", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "可能", "r": "かのう", "g": "möglich", "j": 3},
+        {"t": "でしょう", "b": "です", "g": "ist"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wäre es daher möglich, den Termin auf Donnerstag- oder Freitagnachmittag zu verlegen?"
+    },
+    {
+      "tokens": [
+        {"t": "ご都合", "r": "ごつごう", "ruby": [["ご", ""], ["都合", "つごう"]], "g": "Ihr Zeitplan"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "合わない", "r": "あわない", "ruby": [["合", "あ"], ["わない", ""]], "b": "合う", "g": "passen", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出張先", "r": "しゅっちょうさき", "g": "Ort der Dienstreise"},
+        {"t": "から", "g": "aus"},
+        {"t": "オンライン", "g": "online", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Falls das nicht passt, kann unser Zuständiger auch online von der Dienstreise aus teilnehmen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "、"},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "前日", "r": "ぜんじつ", "g": "Vortag"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "In diesem Fall schicken wir die Besprechungsunterlagen bis zum Vortag per E-Mail."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お忙しい", "r": "おいそがしい", "ruby": [["お", ""], ["忙", "いそが"], ["しい", ""]], "g": "beschäftigt (höflich)", "gr": "g3"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g3"},
+        {"t": "恐れ入ります", "r": "おそれいります", "ruby": [["恐", "おそ"], ["れ", ""], ["入", "い"], ["ります", ""]], "b": "恐れ入る", "g": "恐れ入ります = entschuldigen Sie", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "今週中", "r": "こんしゅうちゅう", "g": "noch diese Woche"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "と", "g": "und"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Entschuldigen Sie die Mühe in Ihrer geschäftigen Zeit; über eine Antwort noch in dieser Woche würden wir uns freuen."
+    },
+    {
+      "tokens": [
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "申し上げます", "r": "もうしあげます", "ruby": [["申", "もう"], ["し", ""], ["上", "あ"], ["げます", ""]], "b": "申し上げる", "g": "sagen, ausdrücken (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ながら（誠に勝手ながら）",
+      "j": 2,
+      "de": "ながら: obwohl; 誠に勝手ながら = so eigenmächtig es ist.",
+      "ex": "{残念|ざんねん}ながら、{今回|こんかい}は{参加|さんか}できません。",
+      "exDe": "Leider kann ich diesmal nicht teilnehmen."
+    },
+    {
+      "id": "g2",
+      "pattern": "つきましては",
+      "j": 2,
+      "de": "つきましては: deshalb, in dieser Sache (förmlich).",
+      "ex": "つきましては、ご{都合|つごう}をお{知|し}らせください。",
+      "exDe": "Bitte teilen Sie uns daher mit, wann es Ihnen passt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ところ（お忙しいところ）",
+      "j": 2,
+      "de": "ところ: in einem Moment, in dem …",
+      "ex": "お{休|やす}みのところ、{失礼|しつれい}いたします。",
+      "exDe": "Entschuldigen Sie die Störung an Ihrem freien Tag."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで一番伝えたいことは何か。",
+      "qDe": "Was will die E-Mail vor allem sagen?",
+      "options": ["{出張|しゅっちょう}に一緒に来てもらいたい", "資料を今週中に送ってもらいたい", "会う約束を別の日にしてもらいたい", "担当者を変えることを認めてもらいたい"],
+      "answer": 2,
+      "explain": "Satz 4 bis 7: Der Termin am Dienstag geht nicht, deshalb die Bitte um einen anderen Tag.",
+      "evidence": [3, 6],
+      "why": [
+        {
+          "de": "Die Dienstreise macht nur die Betreuungsperson.",
+          "ja": "{出張|しゅっちょう}するのは担当者だけです。",
+          "stellen": [[4, "担当者の出張"]]
+        },
+        {
+          "de": "Die Unterlagen schickt die Absenderseite selbst.",
+          "ja": "資料は{佐藤|さとう}さんの会社が送ります。",
+          "stellen": [[8, "お送りいたします"]]
+        },
+        {
+          "de": "Umschreibt 日程を変更していただく.",
+          "ja": "日程を変更してほしい、と同じです。",
+          "stellen": [[6, "日程を変更していただく"]]
+        },
+        {
+          "de": "Ein Wechsel der Betreuungsperson kommt nicht vor.",
+          "ja": "担当者を変える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "当日行けなくなったのはなぜか。",
+      "qDe": "Warum kann man an dem Tag nicht kommen?",
+      "options": ["相手の会社の都合が悪くなったから", "担当者が急に遠くへ仕事で行くことになったから", "資料の準備が間に合わないから", "担当者の体の具合が悪いから"],
+      "answer": 1,
+      "explain": "Satz 5: Die Dienstreise der Betreuungsperson wurde kurzfristig beschlossen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die Gründe liegen auf der Absenderseite.",
+          "ja": "理由は{佐藤|さとう}さんの会社の都合です。",
+          "stellen": [[5, "こちらの都合"]]
+        },
+        {
+          "de": "Umschreibt 担当者の出張が急に決まり.",
+          "ja": "{出張|しゅっちょう}が急に決まった、と同じです。",
+          "stellen": [[4, "担当者の出張が急に決まり"]]
+        },
+        {
+          "de": "Die Unterlagen sind nicht das Problem.",
+          "ja": "資料が理由ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von Krankheit steht nichts da.",
+          "ja": "病気の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "木曜日も金曜日も都合が悪い場合、どんな方法があると言っているか。",
+      "qDe": "Was wird vorgeschlagen, falls Donnerstag und Freitag nicht gehen?",
+      "options": ["仕事で出かけている人が、インターネットを使って加わる", "{佐藤|さとう}さんが一人で相手の会社へ行く", "打ち合わせをやめて、メールだけで済ませる", "打ち合わせを来月まで延ばす"],
+      "answer": 0,
+      "explain": "Satz 8: Die Betreuungsperson kann von unterwegs online teilnehmen.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Umschreibt 出張先からオンラインで参加する.",
+          "ja": "オンラインで参加する、と同じです。",
+          "stellen": [[7, "出張先からオンラインで参加する"]]
+        },
+        {
+          "de": "Ein Besuch allein wird nicht angeboten.",
+          "ja": "一人で行くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Per E-Mail kommen nur die Unterlagen.",
+          "ja": "メールで送るのは資料です。",
+          "stellen": [[8, "資料は前日までにメールで"]]
+        },
+        {
+          "de": "Der nächste Monat wird nicht genannt.",
+          "ja": "来月の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールを受け取った人は、何をするように求められているか。",
+      "qDe": "Worum wird die Empfängerseite gebeten?",
+      "options": ["打ち合わせの前日までに資料を作ること", "{出張|しゅっちょう}の予定を知らせること", "担当者に直接電話をすること", "今週のうちに返事をすること"],
+      "answer": 3,
+      "explain": "Satz 10: Eine Antwort noch in dieser Woche.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Die Unterlagen kommen vom Absender.",
+          "ja": "資料は送る側が用意します。",
+          "stellen": [[8, "資料は前日までに"]]
+        },
+        {
+          "de": "Die Dienstreise ist auf der Absenderseite.",
+          "ja": "{出張|しゅっちょう}は{佐藤|さとう}さんの会社の話です。",
+          "stellen": [[4, "担当者の出張"]]
+        },
+        {
+          "de": "Ein Anruf wird nicht verlangt.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 今週中にお返事をいただけますと幸いです.",
+          "ja": "今週中に返事をしてほしい、と同じです。",
+          "stellen": [[9, "今週中にお返事を"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

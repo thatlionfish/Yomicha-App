@@ -1,0 +1,141 @@
+{
+  "id": "bib-0-bus-0",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Eine Busfahrt",
+  "title": [
+    {"t": "バス", "g": "Bus", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "たび", "g": "Reise", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "に", "g": "in, auf"},
+        {"t": "のりました", "b": "のる", "g": "einsteigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から", "g": "aus, durch"},
+        {"t": "うみ", "g": "Meer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "みえます", "b": "みえる", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Durch das Fenster sieht man das Meer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "となり", "g": "neben", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "おばあさん", "g": "ältere Dame", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あめ", "g": "Bonbon", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "くれました", "b": "くれる", "g": "(mir) geben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die alte Frau neben mir hat mir ein Bonbon gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "」"},
+        {"t": "と", "g": "(Zitat)"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "たのしい", "g": "schön", "j": 5},
+        {"t": "たび", "g": "Reise", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "まどからなにがみえますか。",
+      "qDe": "Was sieht man durchs Fenster?",
+      "options": ["やま", "まち", "うみ", "こうえん"],
+      "answer": 2,
+      "explain": "Satz 2: うみがみえます。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Berge kommen nicht vor.",
+          "ja": "やまはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Stadt kommt nicht vor.",
+          "ja": "まちはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2: うみがみえます.",
+          "ja": "「うみがみえます」とあります。",
+          "stellen": [[1, "うみがみえます"]]
+        },
+        {
+          "de": "Ein Park kommt nicht vor.",
+          "ja": "こうえんはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おばあさんはなにをくれましたか。",
+      "qDe": "Was hat die alte Dame gegeben?",
+      "options": ["あめ", "おちゃ", "はな", "きっぷ"],
+      "answer": 0,
+      "explain": "Satz 3: あめをくれました。",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: あめをくれました.",
+          "ja": "「あめをくれました」とあります。",
+          "stellen": [[2, "あめをくれました"]]
+        },
+        {
+          "de": "Tee kommt nicht vor.",
+          "ja": "おちゃはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Blumen kommen nicht vor.",
+          "ja": "はなはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Fahrkarte kommt nicht vor.",
+          "ja": "きっぷはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

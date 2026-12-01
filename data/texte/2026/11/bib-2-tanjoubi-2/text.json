@@ -1,0 +1,295 @@
+{
+  "id": "bib-2-tanjoubi-2",
+  "date": "2026-11-27",
+  "topic": "fest",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Eine heimliche Feier",
+  "title": [
+    {"t": "ないしょ", "g": "Geheimnis, heimlich", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "パーティー", "g": "Party, Feier", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "マリアさん", "g": "Maria (Name)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "たんじょう", "g": "Geburt; たんじょうび = Geburtstag", "j": 3},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ないしょ", "g": "Geheimnis, heimlich", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パーティー", "g": "Party, Feier", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Meine Aufgabe ist es, den Kuchen zu bestellen."
+    },
+    {
+      "tokens": [
+        {"t": "マリアさん", "g": "Maria (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いちご", "g": "Erdbeere"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "きらい", "g": "nicht mögen", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "チョコレート", "g": "Schokolade"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ケーキ", "g": "Kuchen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Weil Maria keine Erdbeeren mag, nehmen wir einen Schokoladenkuchen."
+    },
+    {
+      "tokens": [
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Tanaka (Familienname)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "教室", "r": "きょうしつ", "g": "Klassenzimmer", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かざる", "g": "schmücken", "j": 4},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ふうせん", "g": "Luftballon", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "(持ってくる = mitbringen)", "j": 5},
+        {"t": "きます", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "プレゼント", "g": "Geschenk", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "(お金を出す = Geld beisteuern)", "j": 5},
+        {"t": "、"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "本人", "r": "ほんにん", "g": "die Person selbst", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "知られないように", "r": "しられないように", "ruby": [["知", "し"], ["られないように", ""]], "b": "知る", "g": "erfahren, mitbekommen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "気", "r": "き", "g": "(気をつける = aufpassen)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つけなければ", "b": "つける", "g": "(気をつける = aufpassen)", "j": 5, "gr": "g3"},
+        {"t": "なりません", "b": "なる", "g": "werden", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wir müssen aufpassen, dass sie selbst nichts davon erfährt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + ことにする: sich entschließen zu …",
+      "ex": "{毎日|まいにち}{歩|ある}くことにしました。",
+      "exDe": "Ich habe beschlossen, jeden Tag zu gehen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ように",
+      "j": 4,
+      "de": "Verb + ように: damit (nicht) …",
+      "ex": "わすれないように、メモします。",
+      "exDe": "Ich notiere es, damit ich es nicht vergesse."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なければならない",
+      "j": 4,
+      "de": "Verb (なければ) + ならない: müssen.",
+      "ex": "{薬|くすり}を{飲|の}まなければなりません。",
+      "exDe": "Ich muss Medizin nehmen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この人は何をするかかりですか。",
+      "qDe": "Wofür ist die Person zuständig?",
+      "options": ["ケーキをたのむこと", "教室をきれいにかざること", "プレゼントをえらぶこと", "マリアさんをよびに行くこと"],
+      "answer": 0,
+      "explain": "Satz 3: den Kuchen bestellen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Richtig: den Kuchen bestellen.",
+          "ja": "ケーキを注文します。",
+          "stellen": [[2, "ケーキを注文"]]
+        },
+        {
+          "de": "Das übernimmt Tanaka.",
+          "ja": "田中さんの仕事です。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht ihr zugeschrieben.",
+          "ja": "この人の仕事ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Abholen kommt nicht vor.",
+          "ja": "よびに行く話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "チョコレートのケーキにするのはなぜですか。",
+      "qDe": "Warum Schokoladenkuchen?",
+      "options": ["チョコレートが{一番|いちばん}安いから", "田中さんが食べたいから", "いちごが{好|す}きではないから", "いちごは店にないから"],
+      "answer": 2,
+      "explain": "Satz 4: Maria mag keine Erdbeeren.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Der Preis spielt keine Rolle.",
+          "ja": "ねだんの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Tanakas Wunsch ist nicht der Grund.",
+          "ja": "田中さんのためではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Maria mag keine Erdbeeren.",
+          "ja": "いちごがきらいだからです。",
+          "stellen": [[3, "いちごがきらい"]]
+        },
+        {
+          "de": "Am Angebot liegt es nicht.",
+          "ja": "店の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "パーティーについて正しいのはどれですか。",
+      "qDe": "Was stimmt über die Feier?",
+      "options": ["マリアさんが{自分|じぶん}で考えた。", "{主役|しゅやく}はまだ知らない。", "先生がお金をぜんぶ出した。", "今週の金曜日にもう終わった。"],
+      "answer": 1,
+      "explain": "Satz 7: Maria soll nichts erfahren.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Klasse plant sie.",
+          "ja": "クラスのみんなで{決|き}めました。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Maria soll nichts erfahren.",
+          "ja": "知られないようにします。",
+          "stellen": [[6, "知られないように"]]
+        },
+        {
+          "de": "Alle legen zusammen.",
+          "ja": "みんなでお金を出しました。",
+          "stellen": []
+        },
+        {
+          "de": "Sie kommt erst nächste Woche.",
+          "ja": "来週の金曜日です。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「仕事」の読み方はどれですか。",
+      "qDe": "Wie liest man 仕事?",
+      "options": ["しあい", "ようじ", "かじ", "しごと"],
+      "answer": 3,
+      "explain": "仕事 liest man しごと.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "しあい schreibt man 試合.",
+          "ja": "しあいは試合です。",
+          "stellen": []
+        },
+        {
+          "de": "ようじ schreibt man 用事.",
+          "ja": "ようじは用事です。",
+          "stellen": []
+        },
+        {
+          "de": "かじ schreibt man 家事.",
+          "ja": "かじは家事です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 仕事 liest man しごと.",
+          "ja": "仕事（しごと）です。",
+          "stellen": [[2, "仕事"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,161 @@
+{
+ "titel": "Leaflet: a roadside station",
+ "woerter": {
+  "Raststation mit Markt": "roadside station",
+  "Yūyake (Name, Abendrot)": "Yuyake (name, sunset glow)",
+  "an": "to",
+  "willkommen": "welcome",
+  "(Thema)": "(topic)",
+  "Auto": "car",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Reise": "trip",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Mensch, Person": "person",
+  "(Subjekt)": "(subject)",
+  "kurze Rast": "short rest",
+  "für, zum Zweck": "for, in order to",
+  "(Zugehörigkeit)": "(of)",
+  "Ort": "place",
+  "ist": "is",
+  "Parkplatz": "parking lot",
+  "und": "and",
+  "Toilette": "toilet",
+  "ein Jahr": "one year",
+  "durch … hindurch": "to see through",
+  "24 Stunden": "24 hours",
+  "Benutzung (höflich)": "use (polite)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(ご利用になれます = Sie können nutzen)": "(ご利用になれます = you can use)",
+  "Hofverkauf": "farm stand",
+  "aus der Gegend": "local",
+  "Bauernfamilie": "farmer",
+  "jeden Morgen": "every morning",
+  "abgeben, melden": "to hand in",
+  "Gemüse": "vegetables",
+  "(Partikel: und)": "(particle: and)",
+  "Obst": "fruit",
+  "erschwinglich": "reasonable",
+  "Preis": "price",
+  "Verkauf": "sale",
+  "Öffnung, Betrieb": "business",
+  "Vormittag": "a.m.",
+  "neun Uhr": "nine o'clock",
+  "aus": "from",
+  "Nachmittag": "p.m.",
+  "sechs Uhr": "six o'clock",
+  "bis": "until",
+  "Winter": "winter",
+  "Zeitraum, Zwischenraum": "period, between",
+  "fünf Uhr": "five o'clock",
+  "schließen": "to close",
+  "Gaststätte, Kantine": "eatery",
+  "beliebt": "popular",
+  "Speisekarte": "menu",
+  "Pilze": "mushrooms",
+  "benutzen": "to use",
+  "Udon-Nudeln": "udon noodles",
+  "Anzahl": "number of times",
+  "Grenze": "limit",
+  "es gibt, sein": "there is, to be",
+  "früher Nachmittag": "early afternoon",
+  "ausverkauft sein": "to sell out",
+  "Sache; das, was …": "thing; the act of …",
+  "auch": "also",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "jeden Monat": "every month",
+  "zweite(r)": "second",
+  "Sonntag": "Sunday",
+  "selbst gemacht": "handmade",
+  "Miso-Paste": "miso paste",
+  "Mitmach-": "hands-on",
+  "Kurs": "class",
+  "anbieten": "to hold",
+  "Teilnahme": "participation",
+  "Wunsch": "wish",
+  "Person (höflich)": "person (polite)",
+  "vor; vorher": "before; in front",
+  "Woche": "week",
+  "Freitag": "Friday",
+  "Anruf": "phone call",
+  "Anfrage, Anmeldung": "application",
+  "bitte": "please",
+  "außerdem; wieder": "also; again",
+  "starker Regen": "heavy rain",
+  "starker Schneefall": "heavy snow",
+  "bei Gelegenheit": "on the occasion",
+  "Straße": "street",
+  "Lage": "situation",
+  "Eingang": "entrance",
+  "Bildschirm": "screen",
+  "Mitteilung": "notice",
+  "Mitte, Inneres": "inside, middle",
+  "lang": "long",
+  "ruhen": "to rest",
+  "können": "can, to be able",
+  "Zelt": "tent",
+  "anbringen": "to attach",
+  "bitte unterlassen": "please refrain"
+ },
+ "fragen": [
+  {
+   "frage": "What can be used at any time all year?",
+   "erklaerung": "Sentence 2: parking and toilets.",
+   "gruende": [
+    "The shop has set hours.",
+    "The eatery is not always available.",
+    "Parking and toilets are open round the clock.",
+    "The class is monthly."
+   ]
+  },
+  {
+   "frage": "What is true of the shop in winter?",
+   "erklaerung": "Sentence 4: it closes an hour earlier in winter.",
+   "gruende": [
+    "It closes at five instead of six.",
+    "No change to opening time is stated.",
+    "No limit to fruit only is stated.",
+    "The shop stays open."
+   ]
+  },
+  {
+   "frage": "How do you join the miso class?",
+   "erklaerung": "Sentence 8: phone by Friday of the week before.",
+   "gruende": [
+    "Signing up on the day is too late.",
+    "The screen shows road information.",
+    "Letters are not mentioned.",
+    "It restates calling in the preceding week."
+   ]
+  },
+  {
+   "frage": "Which matches the leaflet?",
+   "erklaerung": "Sentence 10: resting in cars is fine but tents are not.",
+   "gruende": [
+    "Tents are not allowed.",
+    "It restates resting in the car but no tents.",
+    "It can sell out.",
+    "A screen at the entrance shows it."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "を通して: throughout.",
+   "beispiel": "This region is warm all year round."
+  },
+  "g2": {
+   "bedeutung": "ご遠慮ください: please refrain.",
+   "beispiel": "Please refrain from eating and drinking inside."
+  }
+ },
+ "saetze": {
+  "1": "The parking lot and toilets are available 24 hours a day all year round.",
+  "3": "Hours are 9 a.m. to 6 p.m., but we close at 5 p.m. in winter.",
+  "5": "As quantities are limited, it may sell out after midday.",
+  "6": "On the second Sunday of each month, we hold a hands-on class in making homemade miso.",
+  "7": "To join, please apply by phone by the Friday of the preceding week.",
+  "8": "During heavy rain or snow, road conditions are shown on the screen at the entrance.",
+  "9": "You may take long rests in your car, but please refrain from pitching tents."
+ }
+}

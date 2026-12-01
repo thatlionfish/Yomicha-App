@@ -1,0 +1,120 @@
+{
+ "titel": "I go to driving school",
+ "woerter": {
+  "Auto": "car",
+  "(Zugehörigkeit)": "(of)",
+  "Schule": "school",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "regelmäßig hingehen": "to attend",
+  "dieses Jahr": "this year",
+  "Sommer": "summer",
+  "anfangen": "to start",
+  "Mittag": "midday",
+  "(Thema)": "(topic)",
+  "Firma": "company",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "weil": "because",
+  "Nacht": "night",
+  "Klasse": "class",
+  "gehen": "to go",
+  "Verkehr": "traffic",
+  "Regeln": "rules",
+  "Buch": "book",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Lernen": "study",
+  "tun, machen": "to do",
+  "schwierig": "difficult",
+  "Sprache, Worte": "words, language",
+  "viele": "many",
+  "Autofahren": "driving",
+  "Übung": "practice",
+  "Anfang": "beginning",
+  "Lenkrad": "steering wheel",
+  "(Objekt)": "(object)",
+  "halten": "to hold",
+  "Hand": "hand",
+  "zittern": "to tremble",
+  "Lehrerin, Lehrer": "teacher",
+  "in Ruhe": "unhurriedly",
+  "gut": "good",
+  "ist": "is",
+  "(Nachdruck)": "(emphasis)",
+  "und": "and",
+  "(何回でも = beliebig oft)": "(何回でも = any number of times)",
+  "auch": "also",
+  "sagen": "to say",
+  "(für mich) tun": "to do (for me)",
+  "letzte Woche": "last week",
+  "endlich": "at last",
+  "draußen": "outside",
+  "Weg": "road",
+  "laufen": "to run",
+  "Sache; das, was …": "thing; the act of …",
+  "können, schaffen": "can, to manage",
+  "können": "can, to be able",
+  "werden": "to become",
+  "Familie": "family",
+  "Meer": "sea",
+  "an": "to",
+  "mitnehmen": "to take along",
+  "gehen, fahren": "to go"
+ },
+ "fragen": [
+  {
+   "frage": "When does the writer go to driving school?",
+   "erklaerung": "Sentence 2: the evening class after work.",
+   "gruende": [
+    "Not on days off.",
+    "Correct: the evening class after work.",
+    "At noon they are at work.",
+    "Daytime is taken by work."
+   ]
+  },
+  {
+   "frage": "How was the start of practice?",
+   "erklaerung": "Sentence 4: their hands were shaking.",
+   "gruende": [
+    "It was not easy.",
+    "Sleepiness is not mentioned.",
+    "The teacher was kind.",
+    "Correct: their hands were shaking."
+   ]
+  },
+  {
+   "frage": "What is the plan after getting a licence?",
+   "erklaerung": "Sentence 7: taking the family to the sea.",
+   "gruende": [
+    "Correct: taking the family to the sea.",
+    "Not a job plan.",
+    "Not alone, not mountains.",
+    "No wish to teach."
+   ]
+  },
+  {
+   "frage": "How is 会社 read?",
+   "erklaerung": "会社 is read かいしゃ.",
+   "gruende": [
+    "かいじょう is written 会場.",
+    "しゃかい is written 社会.",
+    "Correct: 会社 is read かいしゃ.",
+    "かいぎ is written 会議."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + くれる: someone does something for me",
+   "beispiel": "My brother took a photo for me."
+  },
+  "g2": {
+   "bedeutung": "た-form + ら: when / if …",
+   "beispiel": "I'll call when I get to the station."
+  }
+ },
+ "saetze": {
+  "1": "I work during the day, so I attend night classes.",
+  "3": "In driving practice, at first my hands shook on the steering wheel.",
+  "6": "Once I can drive, I want to take my family to the sea."
+ }
+}

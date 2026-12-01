@@ -1,0 +1,50 @@
+{
+ "titel": "On the train",
+ "woerter": {
+  "Zug": "train",
+  "(Zugehörigkeit)": "(of)",
+  "innen, in": "inside",
+  "Morgen": "morning",
+  "(Thema)": "(topic)",
+  "voll sein": "to be crowded",
+  "Tür": "door",
+  "Nähe; 〜のちかく = in der Nähe von …": "near; 〜のちかく = near …",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "stehen": "to stand",
+  "Fenster": "window",
+  "aus": "from",
+  "Meer": "sea",
+  "(Subjekt)": "(subject)",
+  "zu sehen sein": "to be visible",
+  "als Nächstes": "next",
+  "Minato (Name)": "Minato (name)",
+  "Bahnhof": "station",
+  "ist": "is"
+ },
+ "fragen": [
+  {
+   "frage": "What can be seen from the window?",
+   "erklaerung": "Sentence 3: the sea.",
+   "gruende": [
+    "No mountains.",
+    "No river.",
+    "No town.",
+    "Correct: the sea."
+   ]
+  },
+  {
+   "frage": "How is the morning train?",
+   "erklaerung": "Sentence 1: crowded.",
+   "gruende": [
+    "It is not empty.",
+    "Correct: it is crowded.",
+    "It is not stopped.",
+    "Darkness is not mentioned."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "The morning train is crowded.",
+  "2": "You can see the sea from the window."
+ }
+}

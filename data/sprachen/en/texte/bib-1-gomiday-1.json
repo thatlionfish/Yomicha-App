@@ -1,0 +1,99 @@
+{
+ "titel": "Notice: rubbish days",
+ "woerter": {
+  "Müll": "rubbish",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "Mitteilung": "notice",
+  "Sie alle": "everyone",
+  "an": "to",
+  "brennen": "to burn",
+  "(Thema)": "(topic)",
+  "Montag": "Monday",
+  "Donnerstag": "Thursday",
+  "ist": "is",
+  "PET-Flasche": "plastic bottle",
+  "Mittwoch": "Wednesday",
+  "Morgen": "morning",
+  "acht Uhr": "eight o'clock",
+  "bis": "until",
+  "hinausstellen": "to put out",
+  "bitte": "please",
+  "der Tag davor": "the day before",
+  "Abend": "evening",
+  "Beutel": "bag",
+  "Supermarkt": "supermarket",
+  "kaufen können": "can be bought",
+  "verstehen": "to understand",
+  "wenn": "when",
+  "Telefon": "telephone",
+  "machen": "to make",
+  "von nun an": "from now on",
+  "auch": "also",
+  "(Grußformel)": "(set phrase)",
+  "Bitte": "request",
+  "(Partikel: und, mit, Zitat)": "(particle: and, with, quote)",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)"
+ },
+ "fragen": [
+  {
+   "frage": "When is burnable rubbish put out?",
+   "erklaerung": "Sentence 2: Monday and Thursday.",
+   "gruende": [
+    "Wednesday is for bottles.",
+    "Friday is not listed.",
+    "Wednesday is for bottles.",
+    "Sentence 2 names both days."
+   ]
+  },
+  {
+   "frage": "What is not allowed?",
+   "erklaerung": "Sentence 5: not the night before.",
+   "gruende": [
+    "Sentence 5 forbids it.",
+    "That is what is asked.",
+    "That is fine.",
+    "Asking is welcome."
+   ]
+  },
+  {
+   "frage": "What should one do if unsure?",
+   "erklaerung": "Sentence 7: phone.",
+   "gruende": [
+    "That is where bags are sold.",
+    "Sentence 7: please phone.",
+    "That is forbidden.",
+    "That is not suggested."
+   ]
+  },
+  {
+   "frage": "Which sentence uses までに correctly?",
+   "erklaerung": "までに marks a deadline.",
+   "gruende": [
+    "Sleeping has no deadline here.",
+    "Duration needs まで without に.",
+    "A deadline: return by Friday.",
+    "A destination takes まで."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Time + までに: by …",
+   "beispiel": "Please come by nine."
+  },
+  "g2": {
+   "bedeutung": "ない-form + でください: please don't …",
+   "beispiel": "Please don't eat here."
+  }
+ },
+ "saetze": {
+  "1": "Burnable garbage is collected on Mondays and Thursdays.",
+  "2": "Plastic bottles are on Wednesdays.",
+  "3": "Please put it out by eight in the morning.",
+  "4": "Please do not put it out the night before.",
+  "5": "Garbage bags can be bought at the supermarket.",
+  "6": "If you're unsure, please call."
+ }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "bib-2-henpin-2",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "email",
+  "stufe": 2,
+  "titleDe": "E-Mail: Falsche Größe",
+  "title": [
+    {"t": "サイズ", "g": "Größe", "j": 1},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "ちがう", "g": "falsch sein", "j": 5},
+    {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みなと", "g": "Minato (Name)", "j": 4},
+        {"t": "洋服店", "r": "ようふくてん", "g": "Bekleidungsgeschäft"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みなさま", "g": "Sie alle"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "シャツ", "g": "Hemd", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
+        {"t": "した", "b": "する", "g": "machen", "j": 5, "bg": "tun, machen"},
+        {"t": "川田", "r": "かわだ", "say": "かわだ", "g": "Kawada (Name)"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Mein Name ist Kawata, ich habe letzte Woche im Internet ein blaues Hemd bestellt."
+    },
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "にもつ", "g": "Paket", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "とどきました", "b": "とどく", "g": "ankommen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ちがいました", "b": "ちがう", "g": "falsch sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Gestern ist das Paket angekommen, aber die Größe war falsch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "M", "b": "m", "g": "M"},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3, "gr": "g1"},
+        {"t": "した", "b": "する", "g": "machen", "j": 5, "gr": "g1", "bg": "tun, machen"},
+        {"t": "のに", "g": "obwohl", "gr": "g1"},
+        {"t": "、"},
+        {"t": "入っていた", "r": "はいっていた", "ruby": [["入", "はい"], ["っていた", ""]], "b": "入る", "g": "enthalten sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "L", "b": "l", "g": "L"},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich hatte Größe M bestellt, aber drin war Größe L."
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "着たい", "r": "きたい", "ruby": [["着", "き"], ["たい", ""]], "b": "着る", "g": "anziehen", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
+        {"t": "今週中", "r": "こんしゅうちゅう", "g": "noch diese Woche"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "こうかん", "g": "Umtausch", "j": 3, "gr": "g2"},
+        {"t": "して", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "いただけない", "b": "いただける", "g": "(höflich) bekommen können", "gr": "g2"},
+        {"t": "でしょう", "b": "です", "g": "ist", "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich möchte es auf der Reise nächsten Monat tragen. Könnten Sie es daher möglichst noch diese Woche umtauschen?"
+    },
+    {
+      "tokens": [
+        {"t": "とどいた", "b": "とどく", "g": "ankommen", "j": 3},
+        {"t": "シャツ", "g": "Hemd", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch nicht", "j": 5},
+        {"t": "使っていません", "r": "つかっていません", "ruby": [["使", "つか"], ["っていません", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Das gelieferte Hemd habe ich noch nicht benutzt."
+    },
+    {
+      "tokens": [
+        {"t": "よろしく", "g": "(Grußformel)", "j": 3},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のに",
+      "j": 4,
+      "de": "Satz + のに: obwohl …",
+      "ex": "{勉強|べんきょう}したのに、できませんでした。",
+      "exDe": "Obwohl ich gelernt habe, ging es nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただけないでしょうか",
+      "j": 4,
+      "de": "て-Form + いただけないでしょうか: höfliche Bitte.",
+      "ex": "{教|おし}えていただけないでしょうか。",
+      "exDe": "Könnten Sie es mir erklären?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "川田さんがメールを書いたのは、何のためですか。",
+      "qDe": "Wozu schreibt Kawada?",
+      "options": ["新しいシャツをもう{一枚|いちまい}買うため", "お金を{返|かえ}してもらうため", "ほしいサイズの物にかえてもらうため", "にもつがとどかないと知らせるため"],
+      "answer": 2,
+      "explain": "Satz 5: Umtausch.",
+      "evidence": [2, 4],
+      "why": [
+        {
+          "de": "Gekauft wird nichts Zusätzliches.",
+          "ja": "買い足すのではありません。",
+          "stellen": [[1, "注文した"]]
+        },
+        {
+          "de": "Geld wird nicht verlangt.",
+          "ja": "{返金|へんきん}の話はありません。",
+          "stellen": [[4, "こうかん"]]
+        },
+        {
+          "de": "Umschreibt こうかん.",
+          "ja": "シャツをこうかんしてほしいのです。",
+          "stellen": [[4, "こうかんしていただけないでしょうか"]]
+        },
+        {
+          "de": "Es ist angekommen.",
+          "ja": "とどいています。",
+          "stellen": [[2, "にもつがとどきました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "何がまちがっていましたか。",
+      "qDe": "Was war falsch?",
+      "options": ["大きいほうのシャツがとどいた", "色が青ではなかった", "シャツがよごれていた", "シャツが{二枚|にまい}入っていた"],
+      "answer": 0,
+      "explain": "Satz 4: L statt M.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "L ist größer als M.",
+          "ja": "LはMより大きいです。",
+          "stellen": [[3, "入っていたのはLサイズでした"]]
+        },
+        {
+          "de": "Die Farbe wird nicht bemängelt.",
+          "ja": "色の問題ではありません。",
+          "stellen": [[1, "青いシャツ"]]
+        },
+        {
+          "de": "Flecken kommen nicht vor.",
+          "ja": "よごれは書いていません。",
+          "stellen": [[5, "まだ使っていません"]]
+        },
+        {
+          "de": "Die Anzahl ist kein Thema.",
+          "ja": "{数|すう}の話はありません。",
+          "stellen": [[3, "入っていたのは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今週中にこうかんしてほしいのは、なぜですか。",
+      "qDe": "Warum bis Ende der Woche?",
+      "options": ["今週の仕事で使うから", "来週から店が休みになるから", "友だちにあげるから", "旅行に持って行って着たいから"],
+      "answer": 3,
+      "explain": "Satz 5: Die Reise nächsten Monat.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Nicht für die Arbeit.",
+          "ja": "仕事ではありません。",
+          "stellen": [[4, "旅行で"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "店の休みは書いていません。",
+          "stellen": [[4, "今週中"]]
+        },
+        {
+          "de": "Die Person will es selbst tragen.",
+          "ja": "{自分|じぶん}で着ます。",
+          "stellen": [[4, "着たい"]]
+        },
+        {
+          "de": "Umschreibt 旅行で着たい.",
+          "ja": "旅行で着たいからです。",
+          "stellen": [[4, "来月の旅行で着たいので"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「できれば」の意味はどれですか。",
+      "qDe": "Was heißt „できれば“?",
+      "options": ["{必|かなら}ず", "もし{可能|かのう}なら", "もうすぐ", "たとえば"],
+      "answer": 1,
+      "explain": "できれば = wenn möglich.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre „unbedingt“.",
+          "ja": "強い言い方ではありません。",
+          "stellen": [[4, "できれば"]]
+        },
+        {
+          "de": "Eine höfliche Einschränkung.",
+          "ja": "できたら、という意味です。",
+          "stellen": [[4, "できれば"]]
+        },
+        {
+          "de": "Das ist eine Zeitangabe.",
+          "ja": "時間の意味ではありません。",
+          "stellen": [[4, "できれば"]]
+        },
+        {
+          "de": "Das heißt zum Beispiel.",
+          "ja": "れいの意味ではありません。",
+          "stellen": [[4, "できれば"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

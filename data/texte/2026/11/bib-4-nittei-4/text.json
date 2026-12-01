@@ -1,0 +1,383 @@
+{
+  "id": "bib-4-nittei-4",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 4,
+  "titleDe": "E-Mail: Bitte um Terminverschiebung",
+  "title": [
+    {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+    {"t": "日程変更", "r": "にっていへんこう", "g": "Terminänderung"},
+    {"t": "の"},
+    {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "北川", "r": "きたがわ", "g": "Kitagawa (Name)"},
+        {"t": "デザイン", "g": "Design", "j": 3},
+        {"t": "　"},
+        {"t": "山田様", "r": "やまださま", "g": "Yamada (Name)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "Unterstützung (Grußformel)"},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ひかり", "g": "Hikari (Name)", "j": 4},
+        {"t": "社", "r": "しゃ", "g": "Firma", "j": 2},
+        {"t": "の"},
+        {"t": "小川", "r": "おがわ", "g": "Ogawa (Name)"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "火曜日", "r": "かようび", "g": "Dienstag", "j": 5},
+        {"t": "の"},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "に"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "、"},
+        {"t": "ご相談", "r": "ごそうだん", "ruby": [["ご", ""], ["相談", "そうだん"]], "g": "Rücksprache (höflich)"},
+        {"t": "したい", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache", "j": 4},
+        {"t": "が"},
+        {"t": "ございます", "b": "ござる", "g": "sein (sehr höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich möchte mit Ihnen wegen unserer Besprechung nächsten Dienstag sprechen."
+    },
+    {
+      "tokens": [
+        {"t": "実", "r": "じつ", "g": "実は = nämlich", "j": 1},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "印刷", "r": "いんさつ", "g": "Druck", "j": 3},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の"},
+        {"t": "都合", "r": "つごう", "g": "Umstände, Zeitplan", "j": 4},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "の"},
+        {"t": "見本", "r": "みほん", "g": "Muster", "j": 2},
+        {"t": "が"},
+        {"t": "とどく", "g": "ankommen", "j": 3},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "木曜日", "r": "もくようび", "g": "Donnerstag", "j": 5},
+        {"t": "に"},
+        {"t": "変わりました", "r": "かわりました", "ruby": [["変", "か"], ["わりました", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wegen der Druckerei trifft das Musterexemplar des Buches nämlich erst am Donnerstag ein."
+    },
+    {
+      "tokens": [
+        {"t": "見本", "r": "みほん", "g": "Muster", "j": 2, "gr": "g2"},
+        {"t": "が", "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "まま", "g": "ohne dass sich etwas ändert", "j": 4, "gr": "g2"},
+        {"t": "お会い", "r": "おあい", "ruby": [["お", ""], ["会", "あ"], ["い", ""]], "g": "Treffen (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "表紙", "r": "ひょうし", "g": "Einband", "j": 2},
+        {"t": "の"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "を"},
+        {"t": "確認", "r": "かくにん", "g": "Prüfung", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "こと", "g": "Sache", "j": 4},
+        {"t": "が"},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn wir uns ohne Muster treffen, können Sie die Farbe des Umschlags nicht prüfen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "勝手", "r": "かって", "g": "eigennützig", "j": 1},
+        {"t": "な", "b": "だ"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "で"},
+        {"t": "申しわけ", "r": "もうしわけ", "ruby": [["申", "もう"], ["しわけ", ""]], "g": "申しわけございません = es tut mir leid", "j": 3},
+        {"t": "ございません", "b": "ござる", "g": "sein (sehr höflich)"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "打ち合わせ", "r": "うちあわせ", "ruby": [["打", "う"], ["ち", ""], ["合", "あ"], ["わせ", ""]], "g": "Besprechung", "j": 2},
+        {"t": "を"},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "に"},
+        {"t": "変えて", "r": "かえて", "ruby": [["変", "か"], ["えて", ""]], "b": "変える", "g": "verlegen", "j": 4, "gr": "g1"},
+        {"t": "いただけない", "b": "いただける", "g": "erhalten dürfen", "gr": "g1"},
+        {"t": "でしょう", "b": "です", "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Entschuldigen Sie daher die eigenmächtige Bitte: Könnten wir die Besprechung auf Freitag verlegen?"
+    },
+    {
+      "tokens": [
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "以降", "r": "いこう", "g": "ab", "j": 2},
+        {"t": "でし", "b": "です"},
+        {"t": "たら", "b": "た"},
+        {"t": "何時", "r": "なんじ", "say": "なんじ", "g": "welche Uhrzeit; 何時でも = jederzeit"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "うかがえます", "b": "うかがえる", "g": "vorbeikommen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Am Freitag kann ich ab ein Uhr nachmittags zu jeder Zeit zu Ihnen kommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ご都合", "r": "ごつごう", "ruby": [["ご", ""], ["都合", "つごう"]], "g": "Ihr Zeitplan"},
+        {"t": "が"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "ungünstig", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "の"},
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "か"},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "かまいません", "b": "かまう", "g": "かまいません = macht nichts", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Falls das nicht passt, ginge auch Montag oder Mittwoch der Woche darauf."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "ページ", "g": "Seite", "j": 5},
+        {"t": "の"},
+        {"t": "ならべ方", "r": "ならべかた", "ruby": [["ならべ", ""], ["方", "かた"]], "g": "Anordnung"},
+        {"t": "に"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "の"},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "予定", "r": "よてい", "g": "Plan", "j": 4, "gr": "g3"},
+        {"t": "どおり", "g": "wie (geplant)", "gr": "g3"},
+        {"t": "今週中", "r": "こんしゅうちゅう", "g": "noch diese Woche"},
+        {"t": "に"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Die Unterlagen zur Anordnung der Seiten schicke ich übrigens wie geplant noch diese Woche per E-Mail."
+    },
+    {
+      "tokens": [
+        {"t": "お忙しい", "r": "おいそがしい", "ruby": [["お", ""], ["忙", "いそが"], ["しい", ""]], "g": "beschäftigt (höflich)"},
+        {"t": "ところ", "g": "Zeitpunkt", "j": 5},
+        {"t": "恐れ入ります", "r": "おそれいります", "ruby": [["恐", "おそ"], ["れ", ""], ["入", "い"], ["ります", ""]], "b": "恐れ入る", "g": "恐れ入ります = entschuldigen Sie", "j": 1},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "ご返事", "r": "ごへんじ", "ruby": [["ご", ""], ["返事", "へんじ"]], "g": "Antwort"},
+        {"t": "を"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Verzeihen Sie die Mühe in Ihrer geschäftigen Zeit; ich freue mich auf Ihre Antwort."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ていただけないでしょうか",
+      "j": 3,
+      "de": "て-Form + いただけないでしょうか: sehr höfliche Bitte.",
+      "ex": "{資料|しりょう}を{送|おく}っていただけないでしょうか。",
+      "exDe": "Könnten Sie mir die Unterlagen schicken?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないまま",
+      "j": 3,
+      "de": "ない + まま: ohne dass etwas da/geschehen ist.",
+      "ex": "{朝|あさ}ご{飯|はん}を{食|た}べないまま{出|で}かけた。",
+      "exDe": "Ich ging ohne Frühstück los."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜どおり",
+      "j": 3,
+      "de": "Nomen + どおり: genau wie …",
+      "ex": "{予定|よてい}どおりに{始|はじ}まった。",
+      "exDe": "Es begann wie geplant."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで一番伝えたいことは何か。",
+      "qDe": "Was will die E-Mail vor allem?",
+      "options": ["会う日をおそくしてもらいたい", "{印刷|いんさつ}する会社を変えてもらいたい", "表紙の色を新しく考えてもらいたい", "ページのならべ方を今日中に決めてもらいたい"],
+      "answer": 0,
+      "explain": "Satz 7: Verlegung auf Freitag.",
+      "evidence": [3, 6],
+      "why": [
+        {
+          "de": "Umschreibt 打ち合わせを金曜日に変えて (später als Dienstag).",
+          "ja": "金曜日に変えてほしいのです。",
+          "stellen": [[6, "打ち合わせを金曜日に変えていただけないでしょうか"]]
+        },
+        {
+          "de": "Die Druckerei wird nicht gewechselt.",
+          "ja": "会社を変える話ではありません。",
+          "stellen": [[4, "印刷会社の都合"]]
+        },
+        {
+          "de": "Die Farbe soll nur geprüft werden.",
+          "ja": "色は確認するだけです。",
+          "stellen": [[5, "表紙の色を確認していただく"]]
+        },
+        {
+          "de": "Die Unterlagen schickt Ogawa selbst.",
+          "ja": "資料は小川さんが送ります。",
+          "stellen": [[9, "資料は、予定どおり今週中にメールでお送りします"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "打ち合わせを変えたい理由は何か。",
+      "qDe": "Warum soll verschoben werden?",
+      "options": ["小川さんが火曜日に別の会社へ行くから", "山田さんが火曜日は忙しいと言ったから", "確かめてもらう品物が、約束の日までに手に入らないから", "ページのならべ方の資料がまだできていないから"],
+      "answer": 2,
+      "explain": "Sätze 5 und 6: Ohne Muster kann die Farbe nicht geprüft werden.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Ein anderer Termin kommt nicht vor.",
+          "ja": "別の予定の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Yamada hat noch nichts gesagt.",
+          "ja": "山田さんはまだ返事していません。",
+          "stellen": [[10, "ご返事をお待ちしております"]]
+        },
+        {
+          "de": "Umschreibt 見本がとどくのが木曜日に変わりました.",
+          "ja": "見本が木曜日に{届|とど}くからです。",
+          "stellen": [[4, "見本がとどくのが木曜日に変わりました"]]
+        },
+        {
+          "de": "Die Unterlagen kommen planmäßig.",
+          "ja": "資料は予定どおりです。",
+          "stellen": [[9, "予定どおり今週中に"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "金曜日について、小川さんはどう言っているか。",
+      "qDe": "Was sagt Ogawa über Freitag?",
+      "options": ["午前中だけ行くことができる", "一時ちょうどにしか行けない", "山田さんに会社まで来てほしい", "昼を過ぎれば、どの時間でも訪ねられる"],
+      "answer": 3,
+      "explain": "Satz 8: ab 13 Uhr jederzeit.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es ist ab Nachmittag.",
+          "ja": "午後一時からです。",
+          "stellen": [[7, "午後一時以降"]]
+        },
+        {
+          "de": "Jede Zeit nach eins geht.",
+          "ja": "一時より後ならいつでもいいです。",
+          "stellen": [[7, "何時でもうかがえます"]]
+        },
+        {
+          "de": "Ogawa kommt zu Yamada.",
+          "ja": "小川さんがうかがいます。",
+          "stellen": [[7, "うかがえます"]]
+        },
+        {
+          "de": "Umschreibt 午後一時以降でしたら何時でも.",
+          "ja": "午後一時より後ならいつでも行けます。",
+          "stellen": [[7, "午後一時以降でしたら何時でもうかがえます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山田さんが金曜日に会えない場合、どうなるか。",
+      "qDe": "Was, wenn Freitag nicht passt?",
+      "options": ["打ち合わせは、メールだけで行われる", "金曜日より後の週の初めか中ごろに、会う日を相談できる", "元の火曜日に、見本なしで会うことになる", "次の月まで、打ち合わせはしない"],
+      "answer": 1,
+      "explain": "Satz 9: Montag oder Mittwoch in der Woche danach.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Per Mail kommen nur die Unterlagen.",
+          "ja": "メールは資料の話です。",
+          "stellen": [[9, "メールでお送りします"]]
+        },
+        {
+          "de": "Umschreibt その次の週の月曜日か水曜日でもかまいません.",
+          "ja": "その次の週でもいいです。",
+          "stellen": [[8, "その次の週の月曜日か水曜日でもかまいません"]]
+        },
+        {
+          "de": "Davon rät die Mail ab.",
+          "ja": "見本がないと確認できません。",
+          "stellen": [[5, "見本がないままお会いしても"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

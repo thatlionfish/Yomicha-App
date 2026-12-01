@@ -1,0 +1,50 @@
+{
+  "id": "bib-0-map-0",
+  "date": "2026-11-24",
+  "topic": "reisen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Stadtplan",
+  "title": [
+    {"t": "タウン", "g": "Stadt"},
+    {"t": "マップ", "g": "Karte, Plan"}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "ホテル", "g": "Hotel", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "レストラン", "g": "Restaurant", "j": 5}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "カフェ", "g": "Café"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "コンビニ", "g": "Minimarkt (Konbini)"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "デパート", "g": "Kaufhaus", "j": 5}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "スーパー", "g": "Supermarkt", "j": 4}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "トイレ", "g": "Toilette", "j": 5}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "バスターミナル", "g": "Busbahnhof"}],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

@@ -1,0 +1,263 @@
+{
+  "id": "bib-1-haisha-1",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Beim Zahnarzt",
+  "title": [
+    {"t": "は", "g": "Zahn; (Thema)"},
+    {"t": "いしゃさん", "g": "Arzt, Ärztin"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "ずきずき", "g": "pochend (Schmerz)"},
+        {"t": "して", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "、"},
+        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いたく", "g": "weh", "j": 1},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Gestern Abend begann mein Zahn pochend wehzutun."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "いしゃさん", "g": "Arzt, Ärztin"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Deshalb bin ich heute zum Zahnarzt gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
+        {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "「"},
+        {"t": "あまい", "g": "süß", "j": 5},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べすぎ", "r": "たべすぎ", "ruby": [["食", "た"], ["べすぎ", ""]], "g": "zu viel essen", "gr": "g1"},
+        {"t": "です", "g": "ist", "gr": "g1"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "いわれました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "„Sie essen zu viele Süßigkeiten“, wurde mir gesagt."
+    },
+    {
+      "tokens": [
+        {"t": "これから", "g": "ab jetzt", "j": 4},
+        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "よく", "g": "gründlich", "j": 5},
+        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "みがきます", "b": "みがく", "g": "putzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Von jetzt an putze ich jeden Tag gründlich die Zähne."
+    },
+    {
+      "tokens": [
+        {"t": "チョコレート", "g": "Schokolade"},
+        {"t": "も", "g": "auch"},
+        {"t": "すこし", "g": "ein bisschen", "j": 5},
+        {"t": "休みます", "r": "やすみます", "ruby": [["休", "やす"], ["みます", ""]], "b": "休む", "g": "pausieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Auch von Schokolade mache ich etwas Pause."
+    },
+    {
+      "tokens": [
+        {"t": "ミルクティー", "g": "Milchtee"},
+        {"t": "も", "g": "auch"},
+        {"t": "さとう", "g": "Zucker", "j": 5, "gr": "g2"},
+        {"t": "なし", "g": "ohne", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "します", "b": "する", "g": "machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch den Milchtee trinke ich ohne Zucker."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜すぎ",
+      "j": 4,
+      "de": "Verbstamm + すぎ: zu viel …",
+      "ex": "{飲|の}みすぎです。",
+      "exDe": "Das ist zu viel getrunken."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なしにする",
+      "j": 4,
+      "de": "Nomen + なし: ohne …",
+      "ex": "{朝|あさ}ごはんなしで{出|で}ました。",
+      "exDe": "Ich ging ohne Frühstück."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどうしてはいしゃさんに行きましたか。",
+      "qDe": "Warum ging „ich“ zum Zahnarzt?",
+      "options": ["おなかがいたくなったから", "はがいたくなったから", "あたらしい先生に{会|あ}いたいから", "チョコレートをかいたいから"],
+      "answer": 1,
+      "explain": "Satz 1: Zahnschmerzen.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Bauchweh kommt nicht vor.",
+          "ja": "おなかではありません。",
+          "stellen": [[0, "はがいたく"]]
+        },
+        {
+          "de": "Sätze 1 und 2: Schmerzen, deshalb zum Arzt.",
+          "ja": "はがいたくなりました。",
+          "stellen": [[0, "はがいたくなりました"]]
+        },
+        {
+          "de": "Das ist kein Grund.",
+          "ja": "りゆうは、はのいたみです。",
+          "stellen": [[0, "はがいたく"]]
+        },
+        {
+          "de": "Schokolade will „ich“ gerade lassen.",
+          "ja": "チョコレートは休みます。",
+          "stellen": [[5, "チョコレートもすこし休みます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "先生は「わたし」に何といいましたか。",
+      "qDe": "Was sagte die Ärztin?",
+      "options": ["よくねなさい、といいました", "水をたくさんのみなさい、といいました", "ははとてもきれいです、といいました", "あまい{物|もの}をたくさん食べている、といいました"],
+      "answer": 3,
+      "explain": "Satz 4: zu viel Süßes.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Schlaf kommt nicht vor.",
+          "ja": "ねる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wasser kommt nicht vor.",
+          "ja": "水の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gelobt wurde nicht.",
+          "ja": "ほめていません。",
+          "stellen": [[3, "食べすぎです"]]
+        },
+        {
+          "de": "Umschreibt おかしを食べすぎ.",
+          "ja": "おかしを食べすぎだといいました。",
+          "stellen": [[3, "あまいおかしを食べすぎです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はこれから何をしますか。",
+      "qDe": "Was will „ich“ künftig tun?",
+      "options": ["はをよくみがきます", "毎日はいしゃさんに行きます", "さとうをもっとつかいます", "チョコレートをたくさん食べます"],
+      "answer": 0,
+      "explain": "Satz 5: gründlich putzen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Satz 5: よくはをみがきます.",
+          "ja": "はをみがきます。",
+          "stellen": [[4, "よくはをみがきます"]]
+        },
+        {
+          "de": "Jeden Tag hingehen steht nicht da.",
+          "ja": "毎日行くとは書いていません。",
+          "stellen": [[4, "毎日"]]
+        },
+        {
+          "de": "Das Gegenteil: ohne Zucker.",
+          "ja": "さとうなしにします。",
+          "stellen": [[6, "さとうなし"]]
+        },
+        {
+          "de": "Schokolade wird reduziert.",
+          "ja": "すこし休みます。",
+          "stellen": [[5, "すこし休みます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「さとうなし」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „さとうなし“?",
+      "options": ["さとうをたくさん入れます", "さとうをかいます", "さとうを入れません", "さとうがすきです"],
+      "answer": 2,
+      "explain": "なし = ohne.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das Gegenteil.",
+          "ja": "はんたいの意味です。",
+          "stellen": [[6, "さとうなし"]]
+        },
+        {
+          "de": "Kaufen heißt es nicht.",
+          "ja": "かう意味ではありません。",
+          "stellen": [[6, "さとうなし"]]
+        },
+        {
+          "de": "なし: kein Zucker.",
+          "ja": "さとうを入れない、という意味です。",
+          "stellen": [[6, "さとうなし"]]
+        },
+        {
+          "de": "Es sagt nichts über Vorlieben.",
+          "ja": "すきという意味ではありません。",
+          "stellen": [[6, "さとうなし"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,344 @@
+{
+  "id": "bib-3-ekiben-3",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Die Wahl der Bahnhofs-Lunchbox",
+  "title": [
+    {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+    {"t": "の"},
+    {"t": "べんとう", "g": "Lunchbox", "j": 3},
+    {"t": "を"},
+    {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "auswählen", "j": 4},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "の"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "で", "b": "だ"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "で"},
+        {"t": "売っている", "r": "うっている", "ruby": [["売", "う"], ["っている", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "べんとう", "g": "Lunchbox", "j": 3},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Auf langen Zugreisen freue ich mich am meisten auf die Bento, die am Bahnhof verkauft werden."
+    },
+    {
+      "tokens": [
+        {"t": "出発", "r": "しゅっぱつ", "g": "Abfahrt", "j": 4},
+        {"t": "より"},
+        {"t": "早めに", "r": "はやめに", "ruby": [["早", "はや"], ["めに", ""]], "b": "早め", "g": "etwas früher"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "に"},
+        {"t": "着いて", "r": "ついて", "ruby": [["着", "つ"], ["いて", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "を"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "ぶらぶら", "g": "gemächlich umherschlendernd", "j": 1},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "地元", "r": "じもと", "g": "aus der Gegend", "j": 1},
+        {"t": "の"},
+        {"t": "肉", "r": "にく", "g": "Fleisch", "j": 5},
+        {"t": "を"},
+        {"t": "使った", "r": "つかった", "ruby": [["使", "つか"], ["った", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "の"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "が"},
+        {"t": "のった", "b": "のる", "g": "obenauf liegen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "、"},
+        {"t": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "が"},
+        {"t": "中心", "r": "ちゅうしん", "g": "Hauptsache", "j": 3},
+        {"t": "の"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "も"},
+        {"t": "みりょく", "g": "Reiz", "j": 3},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ob mit Fleisch aus der Gegend, mit Meeresfisch obenauf oder vor allem mit Gemüse der Saison – jedes hat seinen Reiz."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "箱", "r": "ばこ", "g": "Schachtel", "j": 5},
+        {"t": "を"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の"},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "まで"},
+        {"t": "入っているような", "r": "はいっているような", "ruby": [["入", "はい"], ["っているような", ""]], "b": "入る", "g": "enthalten sein", "j": 5, "gr": "g1"},
+        {"t": "気", "r": "き", "g": "Gefühl", "j": 4, "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn ich die Schachtel öffne, habe ich das Gefühl, dass sogar die Landschaft der Gegend darin steckt."
+    },
+    {
+      "tokens": [
+        {"t": "コンビニ", "g": "Minimarkt"},
+        {"t": "で"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5, "gr": "g2"},
+        {"t": "し", "gr": "g2"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も"},
+        {"t": "かからない", "b": "かかる", "g": "brauchen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Im Konbini zu kaufen ist billiger und kostet auch keine Zeit."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "迷う", "r": "まよう", "ruby": [["迷", "まよ"], ["う", ""]], "g": "sich nicht entscheiden können", "j": 3, "gr": "g3"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5, "gr": "g3"},
+        {"t": "を", "gr": "g3"},
+        {"t": "ふくめて", "b": "ふくめる", "g": "einschließen", "j": 3, "gr": "g3"},
+        {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思っている", "r": "おもっている", "ruby": [["思", "おも"], ["っている", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Trotzdem gehört für mich auch die Zeit des Überlegens zur Reise."
+    },
+    {
+      "tokens": [
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "を"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ながら"},
+        {"t": "はし", "g": "Essstäbchen", "j": 5},
+        {"t": "を"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "行き先", "r": "いきさき", "ruby": [["行", "い"], ["き", ""], ["先", "さき"]], "g": "Reiseziel"},
+        {"t": "に"},
+        {"t": "着く", "r": "つく", "ruby": [["着", "つ"], ["く", ""]], "g": "ankommen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を"},
+        {"t": "訪れた", "r": "おとずれた", "ruby": [["訪", "おとず"], ["れた", ""]], "b": "訪れる", "g": "besuchen", "j": 1},
+        {"t": "気分", "r": "きぶん", "g": "Gefühl", "j": 4},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn ich aus dem Fenster schaue und mit den Stäbchen esse, fühle ich mich schon vor der Ankunft, als hätte ich den Ort besucht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ような気がする",
+      "j": 3,
+      "de": "Satz + ような気がする: es kommt mir vor, als …",
+      "ex": "{前|まえ}に{来|き}たような{気|き}がする。",
+      "exDe": "Mir ist, als wäre ich schon einmal hier gewesen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜し",
+      "j": 4,
+      "de": "Satz + し: außerdem (Gründe aufzählen).",
+      "ex": "{近|ちか}いし、{安|やす}い。",
+      "exDe": "Es ist nah und außerdem billig."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜をふくめて",
+      "j": 3,
+      "de": "Nomen + をふくめて: einschließlich …",
+      "ex": "{先生|せんせい}をふくめて{十人|じゅうにん}だ。",
+      "exDe": "Mit der Lehrkraft sind es zehn."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "旅の中で「私」がいちばん楽しみにしていることは何か。",
+      "qDe": "Worauf freut sich „ich“ am meisten?",
+      "options": ["窓の外の景色を写真にとること", "コンビニで安く買い物をすること", "乗る前に買える食事", "{目的地|もくてきち}の店で食事をすること"],
+      "answer": 2,
+      "explain": "Satz 1: die Lunchbox vom Bahnhof.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Fotografiert wird nicht.",
+          "ja": "写真の話はありません。",
+          "stellen": [[6, "窓の外を見ながら"]]
+        },
+        {
+          "de": "Das ist nur der Vergleich.",
+          "ja": "コンビニはくらべる例です。",
+          "stellen": [[4, "コンビニで買うほうが安い"]]
+        },
+        {
+          "de": "Umschreibt 駅で売っているべんとう.",
+          "ja": "駅で買うべんとうです。",
+          "stellen": [[0, "駅で売っているべんとう"]]
+        },
+        {
+          "de": "Gegessen wird im Zug.",
+          "ja": "電車の中で食べます。",
+          "stellen": [[6, "行き先に着く前から"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その土地の景色まで入っているような気がする」とは、どういうことか。",
+      "qDe": "Was bedeutet, die Landschaft sei mit in der Schachtel?",
+      "options": ["中の食べ物から、その地方の様子が感じられるということ", "ふたに景色の写真がはってあるということ", "箱の中に小さい絵が一まい入っているということ", "窓からの景色が箱にうつるということ"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: Regionale Zutaten lassen an die Gegend denken.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Fisch, Fleisch, Gemüse der Region stehen für den Ort.",
+          "ja": "食べ物でその地方を感じます。",
+          "stellen": [[2, "地元の肉を使ったもの"]]
+        },
+        {
+          "de": "Ein Foto auf dem Deckel kommt nicht vor.",
+          "ja": "写真の話ではありません。",
+          "stellen": [[3, "箱を開けると"]]
+        },
+        {
+          "de": "Wörtlich ist das nicht gemeint.",
+          "ja": "本当の絵ではありません。",
+          "stellen": [[3, "ような気がする"]]
+        },
+        {
+          "de": "Spiegelungen kommen nicht vor.",
+          "ja": "うつる話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "コンビニについて、本文で{述|の}べられていることはどれか。",
+      "qDe": "Was sagt der Text über Minimärkte?",
+      "options": ["駅の店よりおいしいものが多い", "駅の中にはないことが多い", "地元の{材料|ざいりょう}を使っている", "費用も時間も少なくてすむ"],
+      "answer": 3,
+      "explain": "Satz 5: billiger und schneller.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Zum Geschmack steht nichts da.",
+          "ja": "味はくらべていません。",
+          "stellen": []
+        },
+        {
+          "de": "Zur Lage steht nichts da.",
+          "ja": "場所の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Regionales wird beim Bahnhof genannt.",
+          "ja": "地元の物は駅のべんとうです。",
+          "stellen": [[2, "地元の肉"]]
+        },
+        {
+          "de": "Umschreibt 安いし、時間もかからない.",
+          "ja": "安くて早いと書いています。",
+          "stellen": [[4, "安いし、時間もかからない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["旅では、できるだけ時間を{節約|せつやく}するのがよい", "何を食べるか考えることも、旅の楽しさの一部だ", "べんとうは{目的地|もくてきち}に着いてから食べるべきだ", "町を知るには、実際に長く住む必要がある"],
+      "answer": 1,
+      "explain": "Sätze 6 und 7: Das Aussuchen gehört zur Reise.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Gerade das Zögern gehört dazu.",
+          "ja": "迷う時間も旅だと言っています。",
+          "stellen": [[5, "迷う時間をふくめて旅"]]
+        },
+        {
+          "de": "Umschreibt 迷う時間をふくめて旅.",
+          "ja": "選ぶ時間も旅の一部です。",
+          "stellen": [[5, "迷う時間をふくめて旅だと思っている"]]
+        },
+        {
+          "de": "Gegessen wird unterwegs.",
+          "ja": "電車の中で食べます。",
+          "stellen": [[6, "はしを動かすと"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

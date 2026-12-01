@@ -1,0 +1,102 @@
+{
+ "titel": "Left on the train",
+ "woerter": {
+  "(Elektro-)Zug": "(electric) train",
+  "vergessene Sache": "forgotten item",
+  "gestern": "yesterday",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "Tasche": "bag",
+  "vergessen": "to forget, to leave behind",
+  "Buch": "book",
+  "Kamera": "camera",
+  "darin sein": "to be inside",
+  "ich": "I",
+  "Bahnhof": "station",
+  "Mensch; えきの人 = Bahnpersonal": "person; えきの人 = station staff",
+  "erzählen, sprechen": "to tell, to talk",
+  "was für ein": "what kind of",
+  "fragen": "to ask",
+  "schwarz": "black",
+  "klein": "small",
+  "weiß": "white",
+  "Katze": "cat",
+  "Schlüsselanhänger": "key ring",
+  "(vorhanden) sein; hier: dran sein": "to be there; here: to be attached",
+  "sagen": "to say",
+  "Telefon": "telephone",
+  "電話をかける = anrufen": "電話をかける = to make a phone call",
+  "ein wenig": "a little",
+  "danach": "after, later",
+  "drei (Stück)": "three (things)",
+  "weiter vorn; 三つ先 = drei (Halte) weiter": "further on; 三つ先 = three stops further",
+  "herausfinden, verstehen": "to find out, to understand",
+  "einsteigen, fahren mit": "to get on, to ride",
+  "holen": "to fetch",
+  "gehen": "to go",
+  "Sache": "thing",
+  "alles": "everything"
+ },
+ "fragen": [
+  {
+   "frage": "Which one is “my” bag?",
+   "erklaerung": "Sentence 5: black and small, with a white cat key ring.",
+   "gruende": [
+    "The bag is not big but small.",
+    "Colours swapped: the bag is black, the cat white.",
+    "Black, small and with a white cat key ring – exactly how “I” describe it.",
+    "Neither colour nor size is right, and there is a key ring on it."
+   ]
+  },
+  {
+   "frage": "Where was the bag?",
+   "erklaerung": "Sentence 7: 三つ先のえき – three stations further on.",
+   "gruende": [
+    "“I” only asked there – the bag was somewhere else.",
+    "“I” left the bag on the train, not at home.",
+    "三つ先のえき means a station three stops further on.",
+    "No shop appears in the text."
+   ]
+  },
+  {
+   "frage": "How did “I” get the bag back?",
+   "erklaerung": "Sentence 8: I went there by train and fetched it.",
+   "gruende": [
+    "The station staff only made a call; they did not bring anything.",
+    "No friends are mentioned.",
+    "The bag did not come by post – “I” picked it up myself.",
+    "“I” took the train there and fetched it."
+   ]
+  },
+  {
+   "frage": "How do you read 電車?",
+   "erklaerung": "電車 is read でんしゃ (train).",
+   "gruende": [
+    "電 = でん, 車 = しゃ: でんしゃ.",
+    "The first syllable is voiced: でん, not てん.",
+    "Here 車 is read しゃ without voicing.",
+    "くるま is 車 on its own (car); in 電車 it is read しゃ."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Question word before a noun: “what kind of …?”",
+   "beispiel": "What kind of music do you like?"
+  },
+  "g2": {
+   "bedeutung": "い-adjective without い + くて: links two qualities.",
+   "beispiel": "This place is cheap and tasty."
+  },
+  "g3": {
+   "bedeutung": "Verb stem + に行く: to go in order to do something.",
+   "beispiel": "I am going to return the book."
+  }
+ },
+ "saetze": {
+  "0": "Yesterday I left my bag on the train.",
+  "4": "I said, \"It's a small black bag. It has a white cat key chain.\"",
+  "5": "The station worker made a phone call.",
+  "6": "A little later, it turned out the bag was at a station three stops ahead.",
+  "7": "I took the train and went to pick it up."
+ }
+}

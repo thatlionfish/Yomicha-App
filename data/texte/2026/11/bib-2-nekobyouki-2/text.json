@@ -1,0 +1,286 @@
+{
+  "id": "bib-2-nekobyouki-2",
+  "date": "2026-11-26",
+  "topic": "natur",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Als die Katze krank war",
+  "title": [
+    {"t": "ねこ", "g": "Katze", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ミミ", "g": "Mimi (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ふだん", "g": "sonst", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "よく", "g": "oft", "j": 5},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Unsere Katze Mimi frisst normalerweise gut."
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "ところが = doch, aber", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "きのう", "g": "gestern", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "食べません", "r": "たべません", "ruby": [["食", "た"], ["べません", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Gestern aber hat sie seit dem Morgen nichts gefressen."
+    },
+    {
+      "tokens": [
+        {"t": "しんぱい", "g": "Sorge"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "動物病院", "r": "どうぶつびょういん", "g": "Tierklinik"},
+        {"t": "へ", "g": "an"},
+        {"t": "つれて", "b": "つれる", "g": "mitnehmen", "j": 4},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich machte mir Sorgen und brachte sie zur Tierklinik in der Nähe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Ärztin, Arzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "おなか", "g": "Bauch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "しらべて", "b": "しらべる", "g": "untersuchen", "j": 4, "gr": "g1"},
+        {"t": "から", "g": "von, aus, ab; weil", "gr": "g1"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "かぜ", "g": "Erkältung", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よう", "g": "offenbar", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Tierarzt untersuchte ihren Bauch und sagte: „Es sieht nach einer Erkältung aus.“"
+    },
+    {
+      "tokens": [
+        {"t": "くすり", "g": "Medizin", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もらって", "b": "もらう", "g": "bekommen", "j": 4},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あたたかく", "b": "あたたかい", "g": "warm", "j": 5},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "ねかせました", "b": "ねかせる", "g": "schlafen legen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wir bekamen Medizin und haben sie zu Hause warm schlafen lassen."
+    },
+    {
+      "tokens": [
+        {"t": "今朝", "r": "けさ", "g": "heute früh", "j": 5},
+        {"t": "、"},
+        {"t": "ミミ", "g": "Mimi (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ごはん", "g": "Futter; Mahlzeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Heute Morgen hat Mimi die Hälfte ihres Futters gefressen."
+    },
+    {
+      "tokens": [
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "bald", "j": 5},
+        {"t": "元気", "r": "げんき", "g": "gesund", "j": 5},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "ほしい", "g": "てほしい = ich wünsche", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich hoffe, sie wird bald wieder gesund."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "て-Form + から: erst …, dann …",
+      "ex": "{手|て}を{洗|あら}ってから{食|た}べます。",
+      "exDe": "Erst Hände waschen, dann essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てほしい",
+      "j": 4,
+      "de": "て-Form + ほしい: ich wünsche, dass …",
+      "ex": "{早|はや}く{春|はる}になってほしい。",
+      "exDe": "Ich wünsche mir bald Frühling."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」が病院へ行ったのは、なぜですか。",
+      "qDe": "Warum ging „ich“ zur Klinik?",
+      "options": ["ミミが外でけがをしたから", "ミミがごはんを{全然|ぜんぜん}食べなかったから", "くすりを買いに行きたかったから", "ミミがたくさん食べすぎたから"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: Die Katze fraß nichts.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Eine Verletzung kommt nicht vor.",
+          "ja": "けがではありません。",
+          "stellen": [[2, "しんぱいになって"]]
+        },
+        {
+          "de": "Umschreibt 何も食べなかった.",
+          "ja": "何も食べなかったからです。",
+          "stellen": [[1, "朝から何も食べませんでした"]]
+        },
+        {
+          "de": "Die Medizin gab es erst dort.",
+          "ja": "くすりは後でもらいました。",
+          "stellen": [[4, "くすりをもらって"]]
+        },
+        {
+          "de": "Zu viel war es nicht.",
+          "ja": "食べなかったのです。",
+          "stellen": [[0, "よく食べます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "先生は何と言いましたか。",
+      "qDe": "Was sagte die Tierärztin oder der Tierarzt?",
+      "options": ["もう元気だ", "大きい病気だ", "食べすぎだ", "かぜかもしれない"],
+      "answer": 3,
+      "explain": "Satz 4: offenbar eine Erkältung.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Sie ist noch nicht gesund.",
+          "ja": "まだ元気ではありません。",
+          "stellen": [[6, "元気になってほしい"]]
+        },
+        {
+          "de": "Nur eine Erkältung.",
+          "ja": "かぜです。",
+          "stellen": [[3, "かぜ"]]
+        },
+        {
+          "de": "Das passt nicht.",
+          "ja": "食べていません。",
+          "stellen": [[1, "食べませんでした"]]
+        },
+        {
+          "de": "Umschreibt かぜのようです.",
+          "ja": "かぜのようです。",
+          "stellen": [[3, "かぜのようですね"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今朝のミミはどうでしたか。",
+      "qDe": "Wie ging es Mimi heute früh?",
+      "options": ["少し食べられるようになった", "{全部|ぜんぶ}食べて、外へ出た", "まだ何も食べなかった", "また病院へ行った"],
+      "answer": 0,
+      "explain": "Satz 6: die halbe Portion gefressen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Hälfte ist ein Fortschritt.",
+          "ja": "{半分|はんぶん}食べました。",
+          "stellen": [[5, "ごはんを半分食べました"]]
+        },
+        {
+          "de": "Nur die Hälfte.",
+          "ja": "{半分|はんぶん}だけです。",
+          "stellen": [[5, "半分"]]
+        },
+        {
+          "de": "Sie hat gefressen.",
+          "ja": "食べました。",
+          "stellen": [[5, "半分食べました"]]
+        },
+        {
+          "de": "Ein zweiter Besuch kommt nicht vor.",
+          "ja": "行っていません。",
+          "stellen": [[5, "今朝"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ところが」の使い方が正しいのはどれですか。",
+      "qDe": "Welcher Satz benutzt „ところが“ richtig?",
+      "options": ["雨だ。ところが、かさをさす。", "おなかがすいた。ところが、食べよう。", "{晴|は}れていた。ところが、急に雨がふった。", "朝起きた。ところが、{顔|かお}をあらった。"],
+      "answer": 2,
+      "explain": "ところが: unerwartete Wendung.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Das ist die erwartbare Folge.",
+          "ja": "当たり前の結果です。",
+          "stellen": [[1, "ところが"]]
+        },
+        {
+          "de": "Hier passt „also“.",
+          "ja": "「だから」が合います。",
+          "stellen": [[1, "ところが"]]
+        },
+        {
+          "de": "Unerwarteter Umschwung.",
+          "ja": "思っていなかったことがつづきます。",
+          "stellen": [[1, "ところが"]]
+        },
+        {
+          "de": "Eine normale Reihenfolge.",
+          "ja": "ふつうの順番です。",
+          "stellen": [[1, "ところが"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

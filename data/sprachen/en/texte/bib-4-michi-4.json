@@ -1,0 +1,151 @@
+{
+ "titel": "Walking without a map",
+ "woerter": {
+  "Karte": "map",
+  "sehen": "to see",
+  "gehen, laufen": "to walk",
+  "unbekannt": "unfamiliar",
+  "Stadt": "town",
+  "besuchen": "to visit",
+  "ich": "I",
+  "Smartphone": "smartphone",
+  "sich verlassen auf": "to rely on",
+  "Sache; das, was …": "thing; the act of …",
+  "viel, zahlreich": "many",
+  "anzeigen": "to show",
+  "Weg": "way",
+  "vorangehen": "to proceed",
+  "gehen, fahren": "to go",
+  "Ort": "place",
+  "sicher": "certain",
+  "ankommen": "to arrive",
+  "たところ = als ich …": "たところ = when I …",
+  "nachdem": "after",
+  "zurückblicken": "to look back",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "unterwegs": "on the way",
+  "was": "what",
+  "es gibt, sein": "there is, to be",
+  "fast (nichts)": "hardly",
+  "sich erinnern": "to remember",
+  "weil": "because",
+  "Bildschirm": "screen",
+  "nur": "only",
+  "deshalb; だからこそ = gerade deshalb": "so; だからこそ = precisely because of that",
+  "selbstverständlich": "natural",
+  "かもしれない = vielleicht": "かもしれない = maybe",
+  "letzten Monat": "last month",
+  "Reise": "trip",
+  "Unterkunft": "inn",
+  "Gepäck": "luggage",
+  "abstellen": "to put down",
+  "öffnen": "to open",
+  "schmal": "narrow",
+  "ansteigender Weg": "sloping path",
+  "hinaufgehen": "to climb",
+  "alt": "old",
+  "Brot": "bread",
+  "Laden": "shop",
+  "jener, dieser": "that",
+  "weiter vorn": "beyond",
+  "Meer": "sea",
+  "zu sehen sein": "to be visible",
+  "道に迷う = sich verlaufen": "道に迷う = to get lost",
+  "Fischladen": "fish shop",
+  "älterer Herr": "middle-aged man",
+  "fragen": "to ask",
+  "Gegend": "area",
+  "Mensch, Person": "person",
+  "Schrein": "shrine",
+  "zeigen, verraten": "to tell",
+  "(für mich) tun": "to do (for me)",
+  "Plan": "plan",
+  "tun, machen": "to do",
+  "mehrere": "several",
+  "hingehen können": "to be able to go",
+  "それでも = trotzdem": "それでも = even so",
+  "diesmal": "this time",
+  "dies": "this",
+  "welcher": "which",
+  "Reiseziel": "travel destination",
+  "deutlich": "clearly",
+  "sich erinnern können": "to be able to recall",
+  "es eilig haben": "to hurry",
+  "Tag": "day",
+  "ein wenig": "a little",
+  "Umweg": "detour",
+  "Freiheit": "freedom",
+  "bewahren": "to keep",
+  "(vorsorglich) tun": "to do in advance",
+  "kennen, wissen": "to know",
+  "gewunden, in Schlangenlinien": "winding",
+  "(Partikel: auf diese Weise)": "(particle: in this way)",
+  "tun; sein": "to do; to be"
+ },
+ "fragen": [
+  {
+   "frage": "What is perhaps only natural?",
+   "erklaerung": "Sentences 3 and 4: not remembering the way.",
+   "gruende": [
+    "That is not what is meant.",
+    "With the map one did not get lost.",
+    "It restates not remembering what was along the way.",
+    "The battery is not mentioned."
+   ]
+  },
+  {
+   "frage": "What happened on the day without a map?",
+   "erklaerung": "Sentence 7: a man at a fish shop told the writer about a local shrine.",
+   "gruende": [
+    "It restates the man at the fish shop sharing a shrine only locals visit.",
+    "Nobody took the writer back.",
+    "Not all planned places were reached.",
+    "Nothing is bought or cooked."
+   ]
+  },
+  {
+   "frage": "How does the writer feel about this trip?",
+   "erklaerung": "Sentences 8 and 9: some places missed, but more vividly remembered.",
+   "gruende": [
+    "Sentence 9 says “even so”.",
+    "This one is remembered better.",
+    "Fear is not mentioned.",
+    "It restates missing places yet remembering it clearly."
+   ]
+  },
+  {
+   "frage": "What is the main point?",
+   "erklaerung": "Sentence 10: leaving room for detours.",
+   "gruende": [
+    "The text does not go that far.",
+    "It restates keeping the freedom to take detours on unhurried days.",
+    "Rather the opposite.",
+    "Asking was just one experience."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "た-form + ところ: when I … (it turned out).",
+   "beispiel": "When I called the shop, it was closed."
+  },
+  "g2": {
+   "bedeutung": "ない-stem + ずに: without doing …",
+   "beispiel": "I went out without an umbrella."
+  },
+  "g3": {
+   "bedeutung": "Noun + しか + negative: only …",
+   "beispiel": "This shop takes only cash."
+  }
+ },
+ "saetze": {
+  "1": "If you follow the route shown, you're sure to reach where you want to go.",
+  "2": "Yet looking back afterwards, I could hardly remember what had been along the way.",
+  "3": "Perhaps that's only natural, since all I'd been looking at was the screen.",
+  "5": "Climbing a narrow winding slope, I came to an old bakery, and beyond it I could see the sea.",
+  "6": "When I got lost and asked the man at the fish shop, he told me about a shrine that only locals visit.",
+  "7": "I didn't make it to some of the places I'd planned.",
+  "8": "Even so, I recall this town more clearly than any other place I've traveled.",
+  "9": "On unhurried days, I want to leave myself the freedom to take a little detour."
+ }
+}

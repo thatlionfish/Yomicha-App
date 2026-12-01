@@ -1,0 +1,132 @@
+{
+ "titel": "Making time for breakfast",
+ "woerter": {
+  "Frühstück": "breakfast",
+  "(Objekt)": "(object)",
+  "essen": "to eat",
+  "Zeit": "time",
+  "allein": "alone",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Alltag, Leben": "daily life",
+  "anfangen": "to start",
+  "aus": "from",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "(Foto) machen": "to take (a photo)",
+  "Sache; das, was …": "thing; the act of …",
+  "(Subjekt)": "(subject)",
+  "viel, zahlreich": "many",
+  "ein wenig": "a little",
+  "auch, selbst": "even",
+  "lang": "long",
+  "schlafen gehen": "to go to bed",
+  "jedoch": "however",
+  "am Vormittag": "in the morning",
+  "(Zugehörigkeit)": "(of)",
+  "Unterricht": "class",
+  "Kopf; 頭がいい = klug": "head; 頭がいい = clever",
+  "gedankenverloren": "idly, absent-mindedly",
+  "tun, machen": "to do",
+  "Bauch": "stomach",
+  "Ton": "sound",
+  "Gefühl; 気になる = beschäftigen": "feeling; 気になる = to bother",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "auch": "also",
+  "es gibt, sein": "there is, to be",
+  "Freund, Freundin": "friend",
+  "empfehlen": "to recommend",
+  "zuerst": "first",
+  "Banane": "banana",
+  "ein Stück (Banane)": "one (banana)",
+  "das": "that",
+  "nur": "only",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "fünf Minuten": "five minutes",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "eine Woche": "one week",
+  "so sehr, dass": "to the extent that",
+  "(Zeit) vergehen": "to pass (time)",
+  "und": "and",
+  "Morgen": "morning",
+  "Konzentration": "concentration",
+  "können": "to be able to",
+  "werden": "to become",
+  "jetzt": "now",
+  "vor; vorher": "before; in front",
+  "Abend, Nacht": "evening, night",
+  "Suppe": "soup",
+  "machen, kochen": "to make",
+  "(vorher) tun": "to do in advance",
+  "Tag": "day",
+  "hoch": "high",
+  "Ziel": "goal",
+  "(音を立てる = klingen)": "(音を立てる = to make a sound)",
+  "als (Vergleich)": "than",
+  "klein": "small",
+  "Seite; ほうがいい = es ist besser": "side; ほうがいい = had better",
+  "andauern": "to continue",
+  "knurrend (Magen)": "growling (stomach)",
+  "klingen, knurren": "to sound, to growl"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer skip breakfast?",
+   "erklaerung": "Sentence 2: wanted to sleep as long as possible.",
+   "gruende": [
+    "They did get hungry.",
+    "Money is not mentioned.",
+    "It restates wanting more sleep.",
+    "Shops are not mentioned."
+   ]
+  },
+  {
+   "frage": "What happened when they skipped breakfast?",
+   "erklaerung": "Sentence 3: a foggy head in morning classes.",
+   "gruende": [
+    "Illness is not mentioned.",
+    "No scolding is mentioned.",
+    "They did not go home.",
+    "It restates the foggy head."
+   ]
+  },
+  {
+   "frage": "What did the writer do first?",
+   "erklaerung": "Sentences 4 and 5: started with one banana.",
+   "gruende": [
+    "The friend only recommended it.",
+    "It restates eating a banana.",
+    "Getting up an hour earlier is not mentioned.",
+    "Soup came later."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 8: starting small lasts longer.",
+   "gruende": [
+    "It restates starting small.",
+    "Cooking is not required.",
+    "Unrealistic goals are advised against.",
+    "Cutting sleep is not advised."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ようになる: come to be able to.",
+   "beispiel": "I can get up early now."
+  },
+  "g2": {
+   "bedeutung": "ようだ: it seems.",
+   "beispiel": "It seems cold outside."
+  }
+ },
+ "saetze": {
+  "0": "Since I started living alone, I often went without breakfast.",
+  "1": "That was because I wanted to sleep even a little longer.",
+  "2": "But in morning classes my head was foggy, and I was sometimes self-conscious about my growling stomach.",
+  "3": "On a friend's advice, I began by just eating one banana.",
+  "4": "That alone takes less than five minutes.",
+  "6": "Now there are days when I make soup the night before.",
+  "7": "It seems that starting small lasts longer than setting high goals."
+ }
+}

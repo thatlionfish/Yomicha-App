@@ -1,0 +1,155 @@
+{
+  "id": "bib-0-memo-0",
+  "date": "2026-11-25",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 0,
+  "titleDe": "Ein Zettel für Yuki",
+  "title": [
+    {"t": "ユキさん", "g": "Yuki (Name)"},
+    {"t": "へ", "g": "an, für"},
+    {"t": "の", "g": "von; (Zugehörigkeit)"},
+    {"t": "メモ", "g": "Notiz", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "ユキさん", "g": "Yuki (Name)"},
+        {"t": "へ", "g": "an, für"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "に"},
+        {"t": "いきます", "b": "いく", "g": "gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "れいぞうこ", "g": "Kühlschrank", "j": 5},
+        {"t": "に"},
+        {"t": "プリン", "g": "Pudding (Karamellpudding)"},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "da sein, geben (Dinge)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Im Kühlschrank ist ein Pudding."
+    },
+    {
+      "tokens": [
+        {"t": "よかったら", "b": "よい", "g": "wenn du magst", "j": 5},
+        {"t": "、"},
+        {"t": "たべて", "b": "たべる", "g": "essen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "außerdem, danach", "j": 5},
+        {"t": "、"},
+        {"t": "ねこ", "g": "Katze", "j": 5},
+        {"t": "に"},
+        {"t": "ごはん", "g": "Futter; Mahlzeit", "j": 5},
+        {"t": "を"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "machen; おねがいします = ich bitte darum", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Und bitte gib der Katze ihr Futter."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ミラ", "g": "Mira (Name)"},
+        {"t": "より", "g": "von (Absender)"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "れいぞうこに、なにがありますか。",
+      "qDe": "Was ist im Kühlschrank?",
+      "options": ["ケーキ", "プリン", "ミルク", "サラダ"],
+      "answer": 1,
+      "explain": "Satz 4: れいぞうこにプリンがあります – ein Pudding.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Kuchen steht nicht auf dem Zettel. Im Kühlschrank ist Pudding.",
+          "ja": "ケーキはありません。プリンがあります。",
+          "stellen": [[3, "プリンがあります"]]
+        },
+        {
+          "de": "れいぞうこにプリンがあります – genau das steht da.",
+          "ja": "れいぞうこにプリンがあります。",
+          "stellen": [[3, "プリンがあります"]]
+        },
+        {
+          "de": "Von Milch ist nicht die Rede.",
+          "ja": "ミルクはでてきません。プリンです。",
+          "stellen": [[3, "プリンがあります"]]
+        },
+        {
+          "de": "Ein Salat wird nicht erwähnt.",
+          "ja": "サラダはでてきません。プリンです。",
+          "stellen": [[3, "プリンがあります"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ミラさんは、なにをおねがいしましたか。",
+      "qDe": "Worum bittet Mira?",
+      "options": ["そうじ", "かいもの", "ねこのごはん", "せんたく"],
+      "answer": 2,
+      "explain": "Satz 6: ねこにごはんをおねがいします – die Katze füttern.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Um Putzen bittet der Zettel nicht.",
+          "ja": "そうじはおねがいしていません。",
+          "stellen": [[5, "ねこにごはんをおねがいします"]]
+        },
+        {
+          "de": "Einkaufen steht nicht auf dem Zettel.",
+          "ja": "かいものはおねがいしていません。",
+          "stellen": [[5, "ねこにごはんをおねがいします"]]
+        },
+        {
+          "de": "ねこにごはんをおねがいします – die Katze soll ihr Futter bekommen.",
+          "ja": "ねこにごはんをあげてほしいです。",
+          "stellen": [[5, "ねこにごはんをおねがいします"]]
+        },
+        {
+          "de": "Von Wäsche ist nicht die Rede.",
+          "ja": "せんたくはでてきません。ねこのごはんです。",
+          "stellen": [[5, "ねこにごはんをおねがいします"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

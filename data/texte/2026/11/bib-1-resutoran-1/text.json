@@ -1,0 +1,255 @@
+{
+  "id": "bib-1-resutoran-1",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Arbeit im Restaurant",
+  "title": [
+    {"t": "レストラン", "g": "Restaurant", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "しごと", "g": "Arbeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "三回", "r": "さんかい", "g": "dreimal"},
+        {"t": "、"},
+        {"t": "レストラン", "g": "Restaurant", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "はたらいています", "b": "はたらく", "g": "arbeiten", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Ich arbeite dreimal pro Woche in einem Restaurant."
+    },
+    {
+      "tokens": [
+        {"t": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "から", "g": "aus"},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Arbeitszeit ist von fünf Uhr nachmittags bis neun Uhr."
+    },
+    {
+      "tokens": [
+        {"t": "おきゃくさん", "g": "Gast"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "hinausstellen", "j": 5},
+        {"t": "、"},
+        {"t": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はこびます", "b": "はこぶ", "g": "tragen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich bringe den Gästen Wasser und trage das Essen."
+    },
+    {
+      "tokens": [
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おぼえる", "g": "sich merken", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大へん", "r": "たいへん", "ruby": [["大", "たい"], ["へん", ""]], "g": "anstrengend", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es war mühsam, mir die Namen auf der Speisekarte zu merken."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しごと", "g": "Arbeit", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "ごはん", "g": "Reis, Essen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "j": 5,
+      "de": "Verb (て-Form) + いる: etwas läuft gerade oder regelmäßig.",
+      "ex": "{兄|あに}は{銀行|ぎんこう}ではたらいています。",
+      "exDe": "Mein Bruder arbeitet bei einer Bank."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜の後で",
+      "j": 5,
+      "de": "Nomen + の後で: nach …",
+      "ex": "じゅぎょうの{後|あと}で{会|あ}いましょう。",
+      "exDe": "Treffen wir uns nach dem Unterricht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この人はいっしゅうかんになんかいはたらきますか。",
+      "qDe": "Wie oft pro Woche?",
+      "options": ["いっかい", "さんかい", "ごかい", "きゅうかい"],
+      "answer": 1,
+      "explain": "Satz 1: dreimal.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Einmal steht nicht da.",
+          "ja": "いっかいではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: dreimal.",
+          "ja": "{週|しゅう}に{三回|さんかい}です。",
+          "stellen": [[0, "週に三回"]]
+        },
+        {
+          "de": "Fünf ist die Uhrzeit.",
+          "ja": "五は時間です。",
+          "stellen": []
+        },
+        {
+          "de": "Neun ist die Uhrzeit.",
+          "ja": "九は時間です。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "しごとは何をしますか。",
+      "qDe": "Was gehört zur Arbeit?",
+      "options": ["りょうりをつくります。", "さらをあらうだけです。", "メニューをつくります。", "{食|た}べ{物|もの}や水を{持|も}って行きます。"],
+      "answer": 3,
+      "explain": "Satz 3: Wasser servieren und Speisen tragen.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Gekocht wird nicht.",
+          "ja": "つくるしごとではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Spülen kommt nicht vor.",
+          "ja": "さらの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Namen werden gelernt, nicht geschrieben.",
+          "ja": "おぼえるだけです。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Wasser servieren und Speisen tragen.",
+          "ja": "りょうりをはこびます。",
+          "stellen": [[2, "りょうりをはこびます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめ、何が大へんでしたか。",
+      "qDe": "Was war anfangs schwer?",
+      "options": ["{料理|りょうり}の名前をおぼえること", "あさ{早|はや}く{起|お}きること", "日本語でてがみを書くこと", "お金を{数|かぞ}えること"],
+      "answer": 0,
+      "explain": "Satz 4: die Namen auf der Karte.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: die Namen auf der Karte.",
+          "ja": "メニューの名前です。",
+          "stellen": [[3, "メニューの名前"]]
+        },
+        {
+          "de": "Gearbeitet wird abends.",
+          "ja": "しごとはゆうがたです。",
+          "stellen": []
+        },
+        {
+          "de": "Briefe kommen nicht vor.",
+          "ja": "てがみはありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geld kommt nicht vor.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「九時」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 九時?",
+      "options": ["きゅうじつ", "くがつ", "くじ", "ここのつ"],
+      "answer": 2,
+      "explain": "九時 liest man くじ.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "きゅうじつ schreibt man 休日.",
+          "ja": "きゅうじつは休日です。",
+          "stellen": []
+        },
+        {
+          "de": "くがつ schreibt man 九月.",
+          "ja": "くがつは九月です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 九時 liest man くじ.",
+          "ja": "九時（くじ）です。",
+          "stellen": [[1, "九時"]]
+        },
+        {
+          "de": "ここのつ schreibt man 九つ.",
+          "ja": "ここのつは九つです。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

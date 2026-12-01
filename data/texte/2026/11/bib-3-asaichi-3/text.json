@@ -1,0 +1,349 @@
+{
+  "id": "bib-3-asaichi-3",
+  "date": "2026-11-27",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Der Morgenmarkt auf Reisen",
+  "title": [
+    {"t": "旅先", "r": "たびさき", "g": "Reiseziel"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "朝市", "r": "あさいち", "g": "Morgenmarkt"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "schnell", "j": 5},
+        {"t": "起きて", "r": "おきて", "ruby": [["起", "お"], ["きて", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "朝市", "r": "あさいち", "g": "Morgenmarkt"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のぞく", "g": "reinschauen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn ich verreise, stehe ich immer früher auf als sonst und schaue auf dem Morgenmarkt vorbei."
+    },
+    {
+      "tokens": [
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝ごはん", "r": "あさごはん", "ruby": [["朝", "あさ"], ["ごはん", ""]], "g": "Frühstück", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "市場", "r": "しじょう", "g": "Markt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "出ている", "r": "でている", "ruby": [["出", "で"], ["ている", ""]], "b": "出る", "g": "sich zeigen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn das Hotelfrühstück ist zwar auch lecker, aber auf dem Markt zeigt sich das Leben der Stadt, wie es ist."
+    },
+    {
+      "tokens": [
+        {"t": "台", "r": "だい", "g": "Verkaufstisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "(の上に = auf)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "はたけ", "g": "Feld", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "とれた", "b": "とれる", "g": "geerntet werden", "j": 3},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "ぴかぴか", "g": "glänzend", "j": 2, "say": "ピカピカ"},
+        {"t": "した", "b": "する", "g": "tun; sein", "j": 5},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ならんでいる", "b": "ならぶ", "g": "aufgereiht sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auf den Tischen liegen Gemüse von den Feldern der Umgebung und glänzende Fische, die ich noch nie gesehen habe."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "訪れた", "r": "おとずれた", "ruby": [["訪", "おとず"], ["れた", ""]], "b": "訪れる", "g": "besuchen", "j": 1},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "食べ方", "r": "たべかた", "ruby": [["食", "た"], ["べ", ""], ["方", "かた"]], "g": "essen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "たずねた", "b": "たずねる", "g": "fragen", "j": 4, "gr": "g2"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "煮て", "r": "にて", "ruby": [["煮", "に"], ["て", ""]], "b": "煮る", "g": "kochen, schmoren", "j": 3},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一番", "r": "いちばん", "g": "am meisten", "j": 5},
+        {"t": "だ"},
+        {"t": "と", "g": "und"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich in einer Stadt, die ich letzten Monat besuchte, eine Verkäuferin fragte, wie man es isst, erklärte sie mir, gekocht sei es am besten."
+    },
+    {
+      "tokens": [
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "heimgehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "できなかった", "b": "できる", "g": "können", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "有名な", "r": "ゆうめいな", "ruby": [["有名", "ゆうめい"], ["な", ""]], "b": "有名", "g": "berühmt", "j": 5},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "も", "g": "auch"},
+        {"t": "強く", "r": "つよく", "ruby": [["強", "つよ"], ["く", ""]], "b": "強い", "g": "stark", "j": 5},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich konnte es nicht kaufen und mitnehmen, aber dieses Gespräch ist mir stärker in Erinnerung geblieben als der Anblick berühmter Gebäude."
+    },
+    {
+      "tokens": [
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "調べれば", "r": "しらべれば", "ruby": [["調", "しら"], ["べれば", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "、"},
+        {"t": "名物", "r": "めいぶつ", "g": "Spezialität", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "分かる", "r": "わかる", "ruby": [["分", "わ"], ["かる", ""]], "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mit dem Smartphone findet man die Spezialitäten sofort heraus."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "交わす", "r": "かわす", "ruby": [["交", "か"], ["わす", ""]], "g": "wechseln (Worte)", "j": 1},
+        {"t": "楽しさ", "r": "たのしさ", "ruby": [["楽", "たの"], ["しさ", ""]], "g": "macht Freude"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "みなければ", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g3"},
+        {"t": "味わえない", "r": "あじわえない", "ruby": [["味", "あじ"], ["わえない", ""]], "b": "味わえる", "g": "erleben können", "gr": "g3"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Doch die Freude, mit den Menschen vor Ort zu reden, kann man nur erleben, wenn man hinfährt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにしている",
+      "j": 3,
+      "de": "„ich habe es mir zur Gewohnheit gemacht, …“.",
+      "ex": "{毎朝|まいあさ}{歩|ある}くことにしている。",
+      "exDe": "Ich gehe grundsätzlich jeden Morgen zu Fuß."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たところ",
+      "j": 3,
+      "de": "„als ich … tat, (kam heraus)“.",
+      "ex": "{駅|えき}で{聞|き}いたところ、すぐに{分|わ}かった。",
+      "exDe": "Als ich am Bahnhof fragte, war es sofort klar."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なければ〜ない",
+      "j": 3,
+      "de": "„ohne … nicht“.",
+      "ex": "{食|た}べてみなければ、{分|わ}からない。",
+      "exDe": "Ohne es zu probieren, weiß man es nicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が旅先で朝市をのぞくのは、なぜか。",
+      "qDe": "Warum besucht der Verfasser auf Reisen den Morgenmarkt?",
+      "options": ["ホテルの食事がおいしくないから。", "その町の人がどう暮らしているかが{分|わ}かるから。", "安いおみやげをたくさん買えるから。", "有名な建物が市場の近くにあるから。"],
+      "answer": 1,
+      "explain": "Satz 2: Auf dem Markt zeigt sich der Alltag der Stadt.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Satz 2 nennt das Hotelfrühstück lecker.",
+          "ja": "ホテルの朝ごはんもおいしいです。",
+          "stellen": [[1, "朝ごはんもおいしい"]]
+        },
+        {
+          "de": "Das umschreibt „der Alltag der Stadt zeigt sich dort“.",
+          "ja": "町の生活が見えるからです。",
+          "stellen": [[1, "町の生活がそのまま出ている"]]
+        },
+        {
+          "de": "Von billigen Mitbringseln ist keine Rede.",
+          "ja": "おみやげの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gebäude wird nur zum Vergleich erwähnt.",
+          "ja": "建物は理由ではありません。",
+          "stellen": [[4, "有名な建物"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "店の女性は、{筆者|ひっしゃ}に何を教えたか。",
+      "qDe": "Was erklärte die Verkäuferin?",
+      "options": ["どの{畑|はたけ}で{野菜|やさい}を作っているかということ。", "町の有名な建物への行き方。", "魚を家まで持って帰る方法。", "どう料理して味わうのがよいかということ。"],
+      "answer": 3,
+      "explain": "Satz 4: wie man es am besten isst.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Nach Feldern wurde nicht gefragt.",
+          "ja": "{畑|はたけ}の場所は聞いていません。",
+          "stellen": [[2, "近くのはたけ"]]
+        },
+        {
+          "de": "Um den Weg ging es nicht.",
+          "ja": "道の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Mitnehmen konnte man nichts.",
+          "ja": "持って帰ることはできませんでした。",
+          "stellen": [[4, "買って帰ることはできなかった"]]
+        },
+        {
+          "de": "„Am besten gekocht“ ist ihre Antwort auf die Frage nach der Zubereitung.",
+          "ja": "おいしい食べ方を教えました。",
+          "stellen": [[3, "食べ方をたずねた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その会話について、{筆者|ひっしゃ}はどう感じたか。",
+      "qDe": "Wie empfand der Verfasser das Gespräch?",
+      "options": ["魚が買えなかったので、残念な思い出になった。", "言葉がむずかしくて、よく{分|わ}からなかった。", "名所を見た経験より、忘れられないものになった。", "時間がかかり、予定がおくれてしまった。"],
+      "answer": 2,
+      "explain": "Satz 5: Es blieb stärker im Gedächtnis als die Sehenswürdigkeit.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Der Ton ist positiv.",
+          "ja": "会話はよい思い出です。",
+          "stellen": [[4, "心に残った"]]
+        },
+        {
+          "de": "Verständnisprobleme werden nicht genannt.",
+          "ja": "{分|わ}からなかったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „blieb stärker im Herzen“.",
+          "ja": "建物を見たことより心に残りました。",
+          "stellen": [[4, "強く心に残った"]]
+        },
+        {
+          "de": "Von Verspätung steht nichts da.",
+          "ja": "予定の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が一番言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["地元の人と話すおもしろさは、現地でしか経験できない。", "旅行の前に、名物をよく調べておくべきだ。", "朝市では、必ず何か買って帰ったほうがよい。", "旅では、有名な場所を多く回ることが大切だ。"],
+      "answer": 0,
+      "explain": "Satz 7: Gespräche vor Ort muss man selbst erleben.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "行かないと会話の楽しさは{分|わ}かりません。",
+          "stellen": [[6, "行ってみなければ味わえない"]]
+        },
+        {
+          "de": "Nachschlagen genügt laut dem Text gerade nicht.",
+          "ja": "調べるだけでは足りません。",
+          "stellen": [[5, "調べれば"]]
+        },
+        {
+          "de": "Kaufen wird nicht verlangt.",
+          "ja": "買わなくてもよい思い出になりました。",
+          "stellen": [[4, "買って帰ることはできなかった"]]
+        },
+        {
+          "de": "Das Gespräch war wichtiger als das Gebäude.",
+          "ja": "有名な場所より会話が心に残りました。",
+          "stellen": [[4, "有名な建物を見たことよりも"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

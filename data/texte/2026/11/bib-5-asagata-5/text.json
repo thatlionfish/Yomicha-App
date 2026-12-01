@@ -1,0 +1,397 @@
+{
+  "id": "bib-5-asagata-5",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Morgenmensch oder Nachtmensch",
+  "title": [
+    {"t": "朝型", "r": "あさがた", "g": "Morgenmensch"},
+    {"t": "と", "g": "und"},
+    {"t": "夜型", "r": "よるがた", "g": "Nachtmensch"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "早起き", "r": "はやおき", "ruby": [["早起", "はやお"], ["き", ""]], "g": "frühes Aufstehen"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "繰り返し", "r": "くりかえし", "ruby": [["繰", "く"], ["り", ""], ["返", "かえ"], ["し", ""]], "b": "繰り返す", "g": "wiederholt", "j": 3},
+        {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "生まれ持った", "r": "うまれもった", "ruby": [["生", "う"], ["まれ", ""], ["持", "も"], ["った", ""]], "b": "生まれ持つ", "g": "von Geburt an haben"},
+        {"t": "体質", "r": "たいしつ", "g": "Veranlagung"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "左右", "r": "さゆう", "g": "(を左右する = beeinflussen)", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "されている", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Neuere Forschung nimmt jedoch an, dass auch die angeborene Veranlagung mitbestimmt, ob man ein Morgen- oder Abendmensch ist."
+    },
+    {
+      "tokens": [
+        {"t": "夜型", "r": "よるがた", "g": "Nachtmensch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "早起き", "r": "はやおき", "ruby": [["早起", "はやお"], ["き", ""]], "g": "frühes Aufstehen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "昼間", "r": "ひるま", "g": "tagsüber", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "眠く", "r": "ねむく", "ruby": [["眠", "ねむ"], ["く", ""]], "b": "眠い", "g": "müde, schläfrig", "j": 4},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "かえって", "g": "im Gegenteil", "j": 2},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "能率", "r": "のうりつ", "g": "Leistung, Effizienz", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "下がる", "r": "さがる", "ruby": [["下", "さ"], ["がる", ""]], "g": "sinken", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zwingen sich Abendmenschen dauerhaft zum Frühaufstehen, werden sie tagsüber müde und arbeiten mitunter sogar weniger effizient."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "とは", "g": "(とはいえ = auch wenn)", "gr": "g2"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "始まる", "r": "はじまる", "ruby": [["始", "はじ"], ["まる", ""]], "g": "beginnen", "j": 5},
+        {"t": "時刻", "r": "じこく", "g": "Uhrzeit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "都合", "r": "つごう", "g": "Umstände, Zeitplan", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "変えられる", "r": "かえられる", "ruby": [["変", "か"], ["えられる", ""]], "b": "変える", "g": "ändern", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Allerdings lässt sich der Beginn von Schule oder Arbeit nicht nach den Bedürfnissen eines Einzelnen ändern."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "役立つ", "r": "やくだつ", "ruby": [["役立", "やくだ"], ["つ", ""]], "g": "hilfreich sein"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時計", "r": "とけい", "g": "Uhr", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "調整", "r": "ちょうせい", "g": "Anpassung", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "工夫", "r": "くふう", "g": "Kniff, Idee", "j": 2},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "たとえば", "g": "zum Beispiel", "j": 4},
+        {"t": "、"},
+        {"t": "起きたら", "r": "おきたら", "ruby": [["起", "お"], ["きたら", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "カーテン", "g": "Vorhang", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けて", "r": "あけて", "ruby": [["開", "あ"], ["けて", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "浴びる", "r": "あびる", "ruby": [["浴", "あ"], ["びる", ""]], "g": "(Licht) abbekommen, baden in", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zum Beispiel öffnet man gleich nach dem Aufstehen die Vorhänge und nimmt das Morgenlicht auf."
+    },
+    {
+      "tokens": [
+        {"t": "寝る", "r": "ねる", "ruby": [["寝", "ね"], ["る", ""]], "g": "schlafen gehen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Vor dem Schlafen schaut man kürzer auf den Smartphone-Bildschirm."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "早起き", "r": "はやおき", "ruby": [["早起", "はやお"], ["き", ""]], "g": "frühes Aufstehen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まねる", "g": "nachahmen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "傾向", "r": "けいこう", "g": "Tendenz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "wissen, kennen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wichtig ist wohl nicht, Frühaufsteher zu imitieren, sondern die Neigungen des eigenen Körpers zu kennen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "置くように", "r": "おくように", "ruby": [["置", "お"], ["くように", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Nutzung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Legt man dann schwierige Aufgaben in die Zeit, in der man sich konzentrieren kann, lässt sich derselbe Tag ganz anders nutzen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とされている",
+      "j": 2,
+      "de": "„es gilt, dass …“ – allgemein angenommene Aussage.",
+      "ex": "この{魚|さかな}は{冬|ふゆ}がおいしいとされている。",
+      "exDe": "Dieser Fisch gilt im Winter als besonders lecker."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜とはいえ",
+      "j": 2,
+      "de": "„auch wenn das so ist, …“.",
+      "ex": "{春|はる}とはいえ、まだ{寒|さむ}い。",
+      "exDe": "Es ist zwar Frühling, aber noch kalt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "夜型の人が{無理|むり}な早起きを続けると、どうなることがあるか。",
+      "qDe": "Was kann passieren, wenn Nachtmenschen sich zum Frühaufstehen zwingen?",
+      "options": ["体質が少しずつ変わって、自然に朝型の人になっていく。", "夜に眠れる時間が長くなって、昼間の調子がよくなる。", "日中の眠気が増して、仕事の{効率|こうりつ}が落ちてしまう。", "学校や会社の始まる時刻に、だんだん合わせやすくなる。"],
+      "answer": 2,
+      "explain": "Satz 3: tagsüber müde, die Arbeit geht schlechter.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Eine Umstellung der Veranlagung wird nicht behauptet.",
+          "ja": "体質が変わるとは書いてありません。",
+          "stellen": [[1, "生まれ持った体質"]]
+        },
+        {
+          "de": "Von besserer Verfassung steht nichts da, im Gegenteil.",
+          "ja": "よくなるとは書いてありません。",
+          "stellen": [[2, "昼間に眠くなり"]]
+        },
+        {
+          "de": "Das umschreibt Müdigkeit am Tag und sinkende Leistung.",
+          "ja": "昼に眠くなって、{能率|のうりつ}が下がるからです。",
+          "stellen": [[2, "能率が下がる"]]
+        },
+        {
+          "de": "Die Anpassung an feste Zeiten wird hier nicht als Folge genannt.",
+          "ja": "合わせやすくなる話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「体の時計を少しずつ{調整|ちょうせい}する工夫」の例として、合うものはどれか。",
+      "qDe": "Welches ist ein Beispiel, die innere Uhr zu verstellen?",
+      "options": ["目が覚めたら、まず外の明るさを部屋に取り入れる。", "寝る前に、スマートフォンで好きな番組を長く見る。", "朝にする予定の仕事を、すべて午後の時間に回す。", "休みの日は、昼過ぎまで眠って体を{十分|じゅうぶん}に休める。"],
+      "answer": 0,
+      "explain": "Satz 6: gleich nach dem Aufstehen Morgenlicht.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das entspricht „Vorhang öffnen und Morgenlicht abbekommen“.",
+          "ja": "朝の光を部屋に入れる例です。",
+          "stellen": [[5, "朝の光を浴びる"]]
+        },
+        {
+          "de": "Der Bildschirm soll vor dem Schlafen gerade kürzer genutzt werden.",
+          "ja": "寝る前の画面は短くします。",
+          "stellen": [[6, "画面を見る時間を短くする"]]
+        },
+        {
+          "de": "Eine Verlegung der Arbeit wird nicht genannt.",
+          "ja": "仕事を移す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Langes Ausschlafen kommt nicht vor.",
+          "ja": "昼まで寝る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「そのうえで」とは、どのようなことをしたうえでということか。",
+      "qDe": "Was geht dem „darauf aufbauend“ voraus?",
+      "options": ["早起きの人の生活を、そのまま{自分|じぶん}に取り入れたうえで。", "会社が始まる時刻を、{自分|じぶん}の希望で変えたうえで。", "毎朝カーテンを開ける習慣を、やめてみたうえで。", "体の個性がどのようなものかを、つかんだうえで。"],
+      "answer": 3,
+      "explain": "Satz 8: die eigene Veranlagung kennen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Nachahmen soll man gerade nicht.",
+          "ja": "まねることではないと言っています。",
+          "stellen": [[7, "まねることではなく"]]
+        },
+        {
+          "de": "Die Anfangszeiten lassen sich nicht einfach ändern.",
+          "ja": "時刻は変えられません。",
+          "stellen": [[3, "変えられるものではない"]]
+        },
+        {
+          "de": "Das Öffnen des Vorhangs wird empfohlen.",
+          "ja": "カーテンは開けるといいです。",
+          "stellen": [[5, "カーテンを開けて"]]
+        },
+        {
+          "de": "Gemeint ist: die eigene Neigung erkennen.",
+          "ja": "{自分|じぶん}の体の傾向を知ることです。",
+          "stellen": [[7, "自分の体の傾向を知る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["努力さえすれば、だれでも朝型の生活ができるようになる。", "{自分|じぶん}の性質に合わせて、時間の使い方を考えるとよい。", "夜型の人は、会社で働くことにあまり向いていない。", "早起きは体の負担になるので、やめたほうがよい。"],
+      "answer": 1,
+      "explain": "Sätze 8 und 9: die Zeit nach der eigenen Art nutzen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Der Text betont die angeborene Veranlagung.",
+          "ja": "体質も関係すると言っています。",
+          "stellen": [[1, "体質にも左右される"]]
+        },
+        {
+          "de": "Das umschreibt: anspruchsvolle Arbeit in die konzentrierten Stunden legen.",
+          "ja": "{自分|じぶん}に合う時間の使い方が大切です。",
+          "stellen": [[8, "集中できる時間に難しい作業を置く"]]
+        },
+        {
+          "de": "Ein solches Urteil fällt nicht.",
+          "ja": "向いていないとは言っていません。",
+          "stellen": []
+        },
+        {
+          "de": "Frühaufstehen wird nicht verworfen, nur der Zwang.",
+          "ja": "早起きをやめろとは言っていません。",
+          "stellen": [[2, "無理に早起きを続ける"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

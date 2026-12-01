@@ -1,0 +1,142 @@
+{
+ "titel": "Requesting a factory tour",
+ "woerter": {
+  "Werksbesichtigung": "factory tour",
+  "(Zugehörigkeit)": "(of)",
+  "Anfrage, Anmeldung": "application",
+  "Aoki (Name)": "Aoki (name)",
+  "Lebensmittel": "food",
+  "Besichtigung": "tour",
+  "zuständige Stelle": "person in charge",
+  "Sie alle (höflich)": "everyone (polite)",
+  "erstmals": "for the first time",
+  "E-Mail": "email",
+  "(Objekt)": "(object)",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "tun (bescheiden)": "to do (humble)",
+  "Grün": "green",
+  "Japanisch": "Japanese",
+  "Schule": "school",
+  "Lehrkraft": "teacher",
+  "tun, machen": "to do",
+  "sein (bescheiden)": "to be (humble)",
+  "Yamamoto (Name)": "Yamamoto (name)",
+  "und": "and",
+  "heißen (bescheiden)": "to be called (humble)",
+  "wir (bescheiden)": "we (humble)",
+  "Klasse": "class",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "jedes Jahr": "every year",
+  "Herbst": "autumn",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Studierende": "student",
+  "(Subjekt)": "(subject)",
+  "Stadt": "town",
+  "Firma": "company",
+  "besuchen": "to visit",
+  "Unterricht": "class",
+  "durchführen": "to carry out",
+  "dieses Jahr": "this year",
+  "Ihre Firma": "your company",
+  "Miso-Paste": "miso paste",
+  "Fabrik": "factory",
+  "bekommen (höflich)": "to receive (humble)",
+  "denken": "to think",
+  "kommen (bescheiden)": "to visit (humble)",
+  "Tag": "day",
+  "Oktober": "October",
+  "der Fünfzehnte": "the fifteenth",
+  "oder": "or",
+  "der Zweiundzwanzigste": "the twenty-second",
+  "am Vormittag": "in the morning",
+  "ist": "is",
+  "Teilnahme": "participation",
+  "zwanzig Personen": "twenty people",
+  "zwei Personen": "two people",
+  "alle": "all",
+  "einfach": "simple",
+  "Verständnis": "understanding",
+  "können": "can, to be able",
+  "Foto": "photo",
+  "(Foto) machen": "to take (a photo)",
+  "auch": "also",
+  "gut": "good",
+  "(かどうか = ob)": "(かどうか = whether)",
+  "wie": "how",
+  "zeigen, lehren": "to teach, show",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "dankbar, froh": "grateful",
+  "beschäftigt (höflich)": "busy (polite)",
+  "Moment, Lage": "moment, situation",
+  "恐れ入ります = entschuldigen Sie": "恐れ入ります = excuse me",
+  "Ende dieses Monats": "end of this month",
+  "bis": "until",
+  "Antwort (höflich)": "reply (polite)",
+  "bitte": "please",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main purpose of this e-mail?",
+   "erklaerung": "Sentence 5: asking to tour the miso factory.",
+   "gruende": [
+    "Nothing is ordered.",
+    "It restates requesting a tour.",
+    "It is not about jobs.",
+    "This is the first contact."
+   ]
+  },
+  {
+   "frage": "What kind of class is this?",
+   "erklaerung": "Sentence 4: every autumn students visit local companies.",
+   "gruende": [
+    "Cooking is not mentioned.",
+    "The students go to the company.",
+    "It restates the yearly visit.",
+    "Students attend too."
+   ]
+  },
+  {
+   "frage": "Which is correct about the visit?",
+   "erklaerung": "Sentence 6: two possible mornings.",
+   "gruende": [
+    "With teachers it is twenty-two.",
+    "They are asking about photos.",
+    "They understand simple Japanese.",
+    "Two dates, both in the morning."
+   ]
+  },
+  {
+   "frage": "What is expected by the end of the month?",
+   "erklaerung": "Sentence 10: a reply is requested by month's end.",
+   "gruende": [
+    "A reply is requested.",
+    "No fee is mentioned.",
+    "No photos are requested.",
+    "Names are not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "と申します: my name is (humble).",
+   "beispiel": "My name is Yamada."
+  },
+  "g2": {
+   "bedeutung": "いただければ幸いです: I would be grateful if.",
+   "beispiel": "I would be grateful for a reply."
+  }
+ },
+ "saetze": {
+  "1": "I am writing to you for the first time.",
+  "3": "Every autumn, our class holds a lesson in which students visit companies in town.",
+  "4": "This year we would like to tour your miso factory.",
+  "5": "We would like to visit on the morning of October 15th or 22nd.",
+  "6": "Twenty students and two teachers will take part.",
+  "7": "All the students can understand simple Japanese.",
+  "8": "We would also be grateful if you could tell us whether photography is permitted.",
+  "9": "We are sorry to trouble you when you are busy, but could we have your reply by the end of this month?"
+ }
+}

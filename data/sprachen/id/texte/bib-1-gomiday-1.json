@@ -1,0 +1,99 @@
+{
+ "titel": "Pengumuman: hari buang sampah",
+ "woerter": {
+  "Müll": "sampah",
+  "(Zugehörigkeit)": "(dari)",
+  "Tag": "hari",
+  "Mitteilung": "pemberitahuan",
+  "Sie alle": "semua",
+  "an": "untuk",
+  "brennen": "terbakar",
+  "(Thema)": "(topik)",
+  "Montag": "hari Senin",
+  "Donnerstag": "hari Kamis",
+  "ist": "adalah",
+  "PET-Flasche": "botol plastik",
+  "Mittwoch": "hari Rabu",
+  "Morgen": "pagi",
+  "acht Uhr": "jam delapan",
+  "bis": "sampai",
+  "hinausstellen": "mengeluarkan",
+  "bitte": "tolong",
+  "der Tag davor": "hari sebelumnya",
+  "Abend": "malam",
+  "Beutel": "kantong",
+  "Supermarkt": "pasar swalayan",
+  "kaufen können": "bisa dibeli",
+  "verstehen": "mengerti",
+  "wenn": "saat",
+  "Telefon": "telepon",
+  "machen": "membuat",
+  "von nun an": "mulai sekarang",
+  "auch": "juga",
+  "(Grußformel)": "(salam permohonan)",
+  "Bitte": "permohonan",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan sampah yang bisa dibakar dikeluarkan?",
+   "erklaerung": "Kalimat 2: Senin dan Kamis.",
+   "gruende": [
+    "Rabu untuk botol.",
+    "Bukan hari Jumat.",
+    "Rabu untuk botol.",
+    "Kalimat 2: kedua hari itu."
+   ]
+  },
+  {
+   "frage": "Apa yang tidak boleh?",
+   "erklaerung": "Kalimat 5: jangan malam sebelumnya.",
+   "gruende": [
+    "Kalimat 5 melarang.",
+    "Justru diminta.",
+    "Boleh.",
+    "Boleh bertanya."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan kalau tidak mengerti?",
+   "erklaerung": "Kalimat 7: menelepon.",
+   "gruende": [
+    "Swalayan untuk kantong.",
+    "Kalimat 7: menelepon.",
+    "Itu dilarang.",
+    "Bukan itu."
+   ]
+  },
+  {
+   "frage": "Kalimat mana yang memakai までに dengan benar?",
+   "erklaerung": "までに menandai batas waktu.",
+   "gruende": [
+    "Tidak cocok.",
+    "Untuk lama waktu pakai まで.",
+    "Batas waktu: sebelum Jumat.",
+    "Untuk tujuan pakai まで."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Waktu + までに: paling lambat …",
+   "beispiel": "Datanglah sebelum jam sembilan."
+  },
+  "g2": {
+   "bedeutung": "Bentuk ない + でください: jangan …",
+   "beispiel": "Jangan makan di sini."
+  }
+ },
+ "saetze": {
+  "1": "Sampah yang bisa dibakar hari Senin dan Kamis.",
+  "2": "Botol plastik hari Rabu.",
+  "3": "Harap keluarkan sebelum jam delapan pagi.",
+  "4": "Harap jangan keluarkan pada malam sebelumnya.",
+  "5": "Kantong sampah dapat dibeli di supermarket.",
+  "6": "Jika ada yang tidak jelas, silakan telepon."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "titel": "A snowy day",
+ "woerter": {
+  "Schnee": "snow",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "heute Morgen": "this morning",
+  "draußen": "outside",
+  "(Thema)": "(topic)",
+  "schneeweiß": "pure white",
+  "ist": "is",
+  "(Vergangenheit)": "(past)",
+  "(Subjekt)": "(subject)",
+  "viele": "many",
+  "fallen (Schnee)": "to fall (snow)",
+  "ich": "I",
+  "klein": "small",
+  "Daruma-Figur; ゆきだるま = Schneemann": "Daruma doll; ゆきだるま = snowman",
+  "(Objekt)": "(object)",
+  "machen": "to make",
+  "Hand": "hand",
+  "kalt": "cold",
+  "weil": "because",
+  "Kakao": "cocoa",
+  "trinken": "to drink"
+ },
+ "fragen": [
+  {
+   "frage": "What was made?",
+   "erklaerung": "Sentence 3: a snowman.",
+   "gruende": [
+    "Correct: a snowman.",
+    "No house.",
+    "No cake.",
+    "No boat."
+   ]
+  },
+  {
+   "frage": "Why was cocoa drunk?",
+   "erklaerung": "Sentence 4: cold hands.",
+   "gruende": [
+    "It was not hot.",
+    "Sleepiness is not mentioned.",
+    "Correct: the hands were cold.",
+    "Pain is not mentioned."
+   ]
+  }
+ ],
+ "saetze": {
+  "2": "I made a small snowman.",
+  "3": "My hands were cold, so I drank cocoa."
+ }
+}

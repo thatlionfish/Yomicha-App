@@ -1,0 +1,470 @@
+{
+  "id": "bib-7-kajibuntan-7",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Zwei Meinungen: Hausarbeit halbe-halbe?",
+  "title": [
+    {"t": "家事", "r": "かじ", "g": "Hausarbeit", "j": 3},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+    {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+    {"t": "分けるべき", "r": "わけるべき", "ruby": [["分", "わ"], ["けるべき", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "A", "b": "a", "g": "A"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "家事", "r": "かじ", "g": "Hausarbeit", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かかわらず", "b": "かかわる", "g": "(にもかかわらず = obwohl)", "j": 2},
+        {"t": "、"},
+        {"t": "できる限り", "r": "できるかぎり", "ruby": [["できる", ""], ["限", "かぎ"], ["り", ""]], "g": "so weit möglich"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "分ける", "r": "わける", "ruby": [["分", "わ"], ["ける", ""]], "g": "aufteilen", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "望ましい", "r": "のぞましい", "ruby": [["望", "のぞ"], ["ましい", ""]], "g": "wünschenswert", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Hausarbeit sollte meiner Ansicht nach, unabhängig von Berufstätigkeit, möglichst hälftig geteilt werden."
+    },
+    {
+      "tokens": [
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "かたよれば", "b": "かたよる", "g": "einseitig werden", "j": 2},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自由", "r": "じゆう", "g": "Freiheit", "j": 4},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "注ぐ", "r": "そそぐ", "ruby": [["注", "そそ"], ["ぐ", ""]], "g": "(力を注ぐ = sich verlegen auf)", "j": 3},
+        {"t": "機会", "r": "きかい", "g": "Gelegenheit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "差", "r": "さ", "g": "Unterschied", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "生まれる", "r": "うまれる", "ruby": [["生", "う"], ["まれる", ""]], "g": "entstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "気づいた", "r": "きづいた", "ruby": [["気", "き"], ["づいた", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やる", "g": "(Wasser) geben, gießen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "決め方", "r": "きめかた", "ruby": [["決", "き"], ["め", ""], ["方", "かた"]], "g": "Art zu entscheiden"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "公平", "r": "こうへい", "g": "gerecht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "気づく", "r": "きづく", "ruby": [["気", "き"], ["づく", ""]], "g": "bemerken", "j": 3},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "同じに", "r": "おなじに", "ruby": [["同", "おな"], ["じに", ""]], "b": "同じ", "g": "gleich", "j": 5},
+        {"t": "なりやすい", "g": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Regel „Wer es bemerkt, macht es“ wirkt gerecht, doch tatsächlich ist es leicht immer dieselbe Person, die es bemerkt."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "アイロン", "g": "Bügeleisen"},
+        {"t": "がけ", "b": "がける", "g": "(アイロンがけ = Bügeln)", "j": 1},
+        {"t": "、"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "掃除", "r": "そうじ", "g": "Fegen, Reinigung", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "リスト", "g": "Liste"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書き出し", "r": "かきだし", "ruby": [["書", "か"], ["き", ""], ["出", "だ"], ["し", ""]], "b": "書き出す", "g": "aufschreiben"},
+        {"t": "、"},
+        {"t": "担当", "r": "たんとう", "g": "zuständig", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Daher ist es gut, Aufgaben wie Kochen, Bügeln oder Toilettenputzen aufzulisten und die Zuständigkeit sichtbar zu machen."
+    },
+    {
+      "tokens": [
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "比べれば", "r": "くらべれば", "ruby": [["比", "くら"], ["べれば", ""]], "b": "比べる", "g": "vergleichen", "j": 4},
+        {"t": "、"},
+        {"t": "感情的", "r": "かんじょうてき", "g": "emotional"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "言い争い", "r": "いいあらそい", "ruby": [["言", "い"], ["い", ""], ["争", "あらそ"], ["い", ""]], "g": "Streit"},
+        {"t": "も", "g": "auch"},
+        {"t": "減る", "r": "へる", "ruby": [["減", "へ"], ["る", ""]], "g": "abnehmen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Vergleicht man in Zahlen, dürften auch emotionale Streitereien weniger werden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "B", "b": "b", "g": "B"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "分担", "r": "ぶんたん", "g": "Aufteilen", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "異論", "r": "いろん", "g": "Einwand", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "こだわる", "g": "festhalten an", "j": 1},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dass die Aufteilung wichtig ist, bestreite ich nicht, aber man muss meiner Meinung nach nicht auf die Zahl „die Hälfte“ beharren."
+    },
+    {
+      "tokens": [
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "得意", "r": "とくい", "g": "gut (darin)", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "家庭ごと", "r": "かていごと", "ruby": [["家庭", "かてい"], ["ごと", ""]], "g": "je Haushalt", "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "時期", "r": "じき", "g": "Zeit, Saison", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Denn Arbeitszeiten und Stärken unterscheiden sich von Haushalt zu Haushalt und je nach Lebensphase stark."
+    },
+    {
+      "tokens": [
+        {"t": "回数", "r": "かいすう", "g": "Anzahl", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "そろえる", "g": "vollzählig bereitstellen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取られる", "r": "とられる", "ruby": [["取", "と"], ["られる", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "事情", "r": "じじょう", "g": "Umstände", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思いやる", "r": "おもいやる", "ruby": [["思", "おも"], ["いやる", ""]], "g": "Rücksicht nehmen"},
+        {"t": "ゆとり", "g": "Spielraum", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "失われかねない", "r": "うしなわれかねない", "ruby": [["失", "うしな"], ["われかねない", ""]], "b": "失う", "g": "könnte verloren gehen", "gr": "g1", "bg": "verlieren"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Ist man damit beschäftigt, die Anzahl anzugleichen, geht womöglich der Spielraum verloren, auf die Lage des anderen Rücksicht zu nehmen."
+    },
+    {
+      "tokens": [
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "していない", "b": "する", "g": "machen", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "お互い", "r": "おたがい", "ruby": [["お", ""], ["互", "たが"], ["い", ""]], "g": "einander", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "確かめ合う", "r": "たしかめあう", "ruby": [["確", "たし"], ["かめ", ""], ["合", "あ"], ["う", ""]], "g": "gegenseitig prüfen"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Wichtig ist meiner Meinung nach, ab und zu gegenseitig auszusprechen und zu prüfen, ob sich auch keiner übernimmt."
+    },
+    {
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思って", "r": "おもって", "ruby": [["思", "おも"], ["って", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "割合", "r": "わりあい", "g": "Verhältnis", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "六", "r": "ろく", "g": "sechs", "j": 5},
+        {"t": "対", "r": "たい", "g": "zu (Verhältnis)", "j": 3},
+        {"t": "四", "r": "よん", "g": "vier", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "七対", "r": "ななたい", "g": "sieben zu"},
+        {"t": "三", "r": "さん", "g": "drei", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "かまわない", "b": "かまう", "g": "かまわない = ist in Ordnung", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Wenn beide eine Form gut finden, ist es egal, ob das Verhältnis 6 zu 4 oder 7 zu 3 ist."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かねない",
+      "j": 2,
+      "de": "„könnte (zu Schlechtem) führen“.",
+      "ex": "うわさは{誤解|ごかい}を{生|う}みかねない。",
+      "exDe": "Gerüchte können Missverständnisse erzeugen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ごとに",
+      "j": 3,
+      "de": "„je …, in jedem …“.",
+      "ex": "{国|くに}ごとに{法律|ほうりつ}が{違|ちが}う。",
+      "exDe": "Jedes Land hat andere Gesetze."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "Aが担当を目に見える形にするのがよいと考えるのは、どんな問題があるからか。",
+      "qDe": "Welches Problem will A durch sichtbare Zuständigkeit lösen?",
+      "options": ["{項目|こうもく}が多すぎると、料理がおいしくなくなるという問題。", "気づいた者がするやり方では、負担が一人に集まりがちな問題。", "掃除の道具が、家庭によって違うという問題。", "仕事が忙しい人ほど、家事を好むという問題。"],
+      "answer": 1,
+      "explain": "Satz 4: Sonst bemerkt immer dieselbe Person die Arbeit.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das Essen ist kein Thema.",
+          "ja": "料理の味の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Wer es bemerkt, ist immer derselbe.",
+          "ja": "気づく人がいつも同じになるからです。",
+          "stellen": [[3, "気づく側がいつも同じに"]]
+        },
+        {
+          "de": "Geräte kommen nicht vor.",
+          "ja": "道具の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "そのような話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが{半分|はんぶん}という数字にこだわらなくてよいと考える理由はどれか。",
+      "qDe": "Warum muss es laut B nicht halbe-halbe sein?",
+      "options": ["家事は、本来一人でするのが最も早いから。", "数字で比べると、かならず{自分|じぶん}が損をするから。", "{分担|ぶんたん}そのものが、家庭には必要ないから。", "各家庭の状況や、時期による違いが大きいから。"],
+      "answer": 3,
+      "explain": "Satz 9: Arbeitszeiten und Stärken unterscheiden sich.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "B hält das Teilen für wichtig.",
+          "ja": "{分担|ぶんたん}は大切だと言っています。",
+          "stellen": [[7, "分担が大切だという点に異論はない"]]
+        },
+        {
+          "de": "Von Nachteilen ist keine Rede.",
+          "ja": "損の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil steht im Text.",
+          "ja": "{分担|ぶんたん}は必要です。",
+          "stellen": [[7, "分担が大切"]]
+        },
+        {
+          "de": "Das umschreibt unterschiedliche Umstände je Haushalt und Zeit.",
+          "ja": "家庭や時期で違うからです。",
+          "stellen": [[8, "家庭ごとに、また時期によって"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "AとBの意見が{一致|いっち}しているのは、どの点か。",
+      "qDe": "Worin stimmen A und B überein?",
+      "options": ["家事は、一人だけに任せないほうがよい。", "担当は、必ず表にして数えるべきである。", "割合は、七対三が最も公平である。", "言い争いは、話し合っても減らない。"],
+      "answer": 0,
+      "explain": "Sätze 2 und 8: Beide halten das Aufteilen für richtig.",
+      "evidence": [1, 7],
+      "why": [
+        {
+          "de": "Beide wollen eine Aufteilung.",
+          "ja": "二人とも{分担|ぶんたん}に賛成です。",
+          "stellen": [[7, "分担が大切だという点に異論はない"]]
+        },
+        {
+          "de": "Eine Liste will nur A.",
+          "ja": "表にするのはAの意見です。",
+          "stellen": [[4, "目に見える形"]]
+        },
+        {
+          "de": "7 zu 3 ist nur Bs Beispiel dafür, dass vieles in Ordnung ist.",
+          "ja": "割合は決まっていません。",
+          "stellen": [[11, "七対三でもかまわない"]]
+        },
+        {
+          "de": "Das behauptet keiner.",
+          "ja": "そのような意見はありません。",
+          "stellen": [[5, "言い争いも減る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "Bが最も大切だと考えていることは何か。",
+      "qDe": "Was ist B am wichtigsten?",
+      "options": ["家事の回数を、正確に同じにすること。", "得意な人が、すべての家事を引き受けること。", "互いに負担が大きすぎないかを、話して確認すること。", "一度決めた{分|わ}け{方|かた}を、決して変えないこと。"],
+      "answer": 2,
+      "explain": "Satz 11: regelmäßig prüfen, ob sich niemand überfordert.",
+      "evidence": [10],
+      "why": [
+        {
+          "de": "Davor warnt B gerade.",
+          "ja": "回数にこだわるのはよくないと言っています。",
+          "stellen": [[9, "回数をそろえることに気を取られると"]]
+        },
+        {
+          "de": "Alles einer Person zu geben schlägt B nicht vor.",
+          "ja": "一人に任せる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das gegenseitige Nachfragen.",
+          "ja": "{無理|むり}がないかを確かめ合うことです。",
+          "stellen": [[10, "言葉にして確かめ合う"]]
+        },
+        {
+          "de": "Starrheit wird nicht verlangt.",
+          "ja": "ときどき確かめるのが大切です。",
+          "stellen": [[10, "ときどき"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

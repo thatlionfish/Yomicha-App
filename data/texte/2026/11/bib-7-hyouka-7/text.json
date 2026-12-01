@@ -1,0 +1,451 @@
+{
+  "id": "bib-7-hyouka-7",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Arbeit, die in keiner Zahl auftaucht",
+  "title": [
+    {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "表れない", "r": "あらわれない", "ruby": [["表", "あらわ"], ["れない", ""]], "b": "表れる", "g": "sich zeigen"},
+    {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "際", "r": "さい", "g": "bei Gelegenheit", "j": 3},
+        {"t": "、"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "説得力", "r": "せっとくりょく", "g": "Überzeugungskraft"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn in Firmen Arbeit beurteilt wird, haben Zahlen große Überzeugungskraft."
+    },
+    {
+      "tokens": [
+        {"t": "売り上げ", "r": "うりあげ", "ruby": [["売", "う"], ["り", ""], ["上", "あ"], ["げ", ""]], "g": "Umsatz", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "処理", "r": "しょり", "g": "Bearbeitung", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "件数", "r": "けんすう", "g": "Anzahl der Fälle"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "、"},
+        {"t": "測れる", "r": "はかれる", "ruby": [["測", "はか"], ["れる", ""]], "g": "messbar sein"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "基準", "r": "きじゅん", "g": "Maßstab", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer; だれか = jemand", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "公平", "r": "こうへい", "g": "gerecht", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "映る", "r": "うつる", "ruby": [["映", "うつ"], ["る", ""]], "g": "erscheinen", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Denn nimmt man Messbares wie Umsatz oder bearbeitete Fälle als Maßstab, wirkt das in aller Augen gerecht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "職場", "r": "しょくば", "g": "Arbeitsplatz", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "表れにくい", "r": "あらわれにくい", "ruby": [["表", "あらわ"], ["れにくい", ""]], "g": "sich zeigen"},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いくつ", "g": "mehrere", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am Arbeitsplatz gibt es jedoch viele Leistungen, die sich schwer in Zahlen zeigen."
+    },
+    {
+      "tokens": [
+        {"t": "新しく", "r": "あたらしく", "ruby": [["新", "あたら"], ["しく", ""]], "b": "新しい", "g": "neu", "j": 5},
+        {"t": "入った", "r": "はいった", "ruby": [["入", "はい"], ["った", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "乗る", "r": "のる", "ruby": [["乗", "の"], ["る", ""]], "g": "(相談に乗る = beraten)", "j": 5},
+        {"t": "、"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "気づいて", "r": "きづいて", "ruby": [["気", "き"], ["づいて", ""]], "b": "気づく", "g": "bemerken"},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "、"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "対立", "r": "たいりつ", "g": "Gegensatz", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "仲間", "r": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り持つ", "r": "とりもつ", "ruby": [["取", "と"], ["り", ""], ["持", "も"], ["つ", ""]], "g": "vermitteln"},
+        {"t": "と", "g": "und"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Etwa Neuen mit Rat zur Seite stehen, ein defektes Werkzeug bemerken und richten oder zwischen zerstrittenen Kollegen vermitteln."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "行い", "r": "おこない", "ruby": [["行", "おこな"], ["い", ""]], "g": "Tun", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "成果", "r": "せいか", "g": "Ergebnis", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "されない", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "なくなれば", "b": "なくなる", "g": "verschwinden", "j": 4},
+        {"t": "チーム", "g": "Team", "j": 3},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たちまち", "g": "im Nu", "j": 2},
+        {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
+        {"t": "動かなく", "r": "うごかなく", "ruby": [["動", "うご"], ["かなく", ""]], "b": "動く", "g": "sich bewegen", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Dergleichen wird nicht als Ergebnis erfasst, doch fehlt es, läuft das ganze Team sofort nicht mehr rund."
+    },
+    {
+      "tokens": [
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "社員", "r": "しゃいん", "g": "Mitarbeitende"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "ばかり", "g": "nur"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "選ぶように", "r": "えらぶように", "ruby": [["選", "えら"], ["ぶように", ""]], "b": "選ぶ", "g": "wählen", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "当然", "r": "とうぜん", "g": "selbstverständlich", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "成り行き", "r": "なりゆき", "ruby": [["成", "な"], ["り", ""], ["行", "ゆ"], ["き", ""]], "g": "Lauf der Dinge"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bewertet man Menschen nur nach Zahlen, ist es wohl die logische Folge, dass Beschäftigte nur noch Arbeit wählen, die Zahlen bringt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "か"},
+        {"t": "と", "g": "und"},
+        {"t": "いって", "b": "いう", "g": "(かといって = andererseits)", "j": 5},
+        {"t": "、"},
+        {"t": "評価", "r": "ひょうか", "g": "Bewertung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "上司", "r": "じょうし", "g": "Vorgesetzte", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "印象", "r": "いんしょう", "g": "Eindruck", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "任せる", "r": "まかせる", "ruby": [["任", "まか"], ["せる", ""]], "g": "überlassen", "j": 3},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "いかない", "b": "いく", "g": "(わけにもいかない = geht auch nicht)", "j": 2, "gr": "g1", "bg": "gehen"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "個人", "r": "こじん", "g": "Einzelperson", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "好み", "r": "このみ", "ruby": [["好", "この"], ["み", ""]], "g": "Vorlieben", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入り込む", "r": "はいりこむ", "ruby": [["入", "はい"], ["り", ""], ["込", "こ"], ["む", ""]], "g": "sich einschleichen"},
+        {"t": "おそれ", "g": "Gefahr", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Denn dann steigt die Gefahr, dass persönliche Vorlieben einfließen."
+    },
+    {
+      "tokens": [
+        {"t": "結局", "r": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "、"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "判断", "r": "はんだん", "g": "Urteil", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "データ", "g": "Daten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "b": "考える", "g": "Gedanke", "j": 4},
+        {"t": "、"},
+        {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "拾えない", "r": "ひろえない", "ruby": [["拾", "ひろ"], ["えない", ""]], "b": "拾える", "g": "nicht erfassen können", "bg": "aufheben können"},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "意識", "r": "いしき", "g": "Bewusstsein; 意識して = bewusst", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "見よう", "r": "みよう", "ruby": [["見", "み"], ["よう", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "努力", "r": "どりょく", "g": "Bemühung", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねる", "r": "かさねる", "ruby": [["重", "かさ"], ["ねる", ""]], "g": "wiederholen", "j": 3, "gr": "g2"},
+        {"t": "ほか", "g": "andere", "j": 5, "gr": "g2"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Letztlich bleibt nur, Zahlen als eine Entscheidungsgrundlage unter anderen zu sehen und sich immer wieder bewusst um das zu bemühen, was sie nicht erfassen."
+    },
+    {
+      "tokens": [
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "やり方", "r": "やりかた", "ruby": [["やり", ""], ["方", "かた"]], "g": "Methode"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "手間", "r": "てま", "g": "Mühe, Aufwand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いやがる", "b": "いる", "g": "scheuen", "j": 5},
+        {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "、"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "働き手", "r": "はたらきて", "ruby": [["働", "はたら"], ["き", ""], ["手", "て"]], "g": "Arbeitskraft"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "失って", "r": "うしなって", "ruby": [["失", "うしな"], ["って", ""]], "b": "失う", "g": "verlieren", "j": 3},
+        {"t": "いくように", "b": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "思われて", "r": "おもわれて", "ruby": [["思", "おも"], ["われて", ""]], "b": "思う", "g": "denken", "j": 4, "gr": "g3"},
+        {"t": "ならない", "b": "なる", "g": "(てならない = unweigerlich)", "j": 5, "gr": "g3", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Es ist eine aufwendige Methode, doch ich kann mich des Eindrucks nicht erwehren, dass gerade Firmen, die diesen Aufwand scheuen, wichtige Kräfte verlieren."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけにもいかない",
+      "j": 2,
+      "de": "„kann man auch nicht einfach …“.",
+      "ex": "{頼|たの}まれたので、{断|ことわ}るわけにもいかない。",
+      "exDe": "Da man mich bat, kann ich auch nicht ablehnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ほかない",
+      "j": 2,
+      "de": "„es bleibt nichts anderes übrig, als“.",
+      "ex": "{自分|じぶん}でやるほかない。",
+      "exDe": "Mir bleibt nur, es selbst zu tun."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てならない",
+      "j": 2,
+      "de": "„ich kann nicht anders, als … zu empfinden“.",
+      "ex": "{将来|しょうらい}が{心配|しんぱい}でならない。",
+      "exDe": "Ich mache mir große Sorgen um die Zukunft."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "数字が強い説得力を持つのは、なぜか。",
+      "qDe": "Warum überzeugen Zahlen so stark?",
+      "options": ["数字を見れば、仕事の質がすべて{分|わ}かるから。", "{上司|じょうし}の長い経験を、正確に反映できるから。", "社員が、{自分|じぶん}で簡単に数字を増やせるから。", "同じ物差しで測るので、不公平がないように見えるから。"],
+      "answer": 3,
+      "explain": "Satz 2: Messbare Maßstäbe wirken auf alle gerecht.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Satz 3 sagt, dass vieles darin nicht auftaucht.",
+          "ja": "数字に出ない働きがあります。",
+          "stellen": [[2, "表れにくい働き"]]
+        },
+        {
+          "de": "Die Erfahrung der Vorgesetzten ist hier nicht gemeint.",
+          "ja": "{上司|じょうし}の経験の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das wäre kein Grund für Überzeugungskraft.",
+          "ja": "そのような理由は書かれていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „messbar und für alle gerecht“.",
+          "ja": "公平に見えるからです。",
+          "stellen": [[1, "公平に映る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「こうした行い」とは、どのようなものか。",
+      "qDe": "Was ist mit „solchem Tun“ gemeint?",
+      "options": ["売り上げを大きく伸ばすための、特別な活動。", "成績には残らないが、周りの人や仕事を支える行動。", "{自分|じぶん}の成果を、{上司|じょうし}に{分|わ}かりやすく報告すること。", "処理した件数を、まちがいなく記録しておくこと。"],
+      "answer": 1,
+      "explain": "Satz 4: helfen, reparieren, vermitteln.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Umsatz ist gerade das Messbare.",
+          "ja": "売り上げは数字で測れるものです。",
+          "stellen": [[1, "売り上げ"]]
+        },
+        {
+          "de": "Das fasst Satz 4 und 5 zusammen.",
+          "ja": "記録されないが、皆を助ける働きです。",
+          "stellen": [[3, "相談に乗る"], [4, "成果として記録されない"]]
+        },
+        {
+          "de": "Berichten kommt nicht vor.",
+          "ja": "報告の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Auch das ist nicht gemeint.",
+          "ja": "件数の記録のことではありません。",
+          "stellen": [[1, "処理した件数"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "当然の成り行きだろう、とあるが、何がそうなのか。",
+      "qDe": "Was ist laut Text eine natürliche Folge?",
+      "options": ["働く人が、記録に残る業務を優先するようになること。", "社員どうしで相談し合う機会が、急に増えること。", "{評価|ひょうか}の{結果|けっか}が、{上司|じょうし}の好みによって決まること。", "数字を使わない{評価|ひょうか}の方法が、広く{普及|ふきゅう}すること。"],
+      "answer": 0,
+      "explain": "Satz 6: Man wählt nur noch zahlenwirksame Aufgaben.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 6.",
+          "ja": "数字になる仕事を選ぶようになることです。",
+          "stellen": [[5, "数字になる仕事ばかりを選ぶ"]]
+        },
+        {
+          "de": "Eher das Gegenteil wäre zu erwarten.",
+          "ja": "相談が増えるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das ist die Gefahr der anderen Methode.",
+          "ja": "それは印象で{評価|ひょうか}する場合の問題です。",
+          "stellen": [[7, "個人の好み"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そのような予想はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Ansicht des Textes?",
+      "options": ["公平さを{保|たも}つには、数字による{評価|ひょうか}だけにするべきだ。", "数字は不正確なので、{評価|ひょうか}の材料にしてはならない。", "数字に頼りきらず、見えにくい{貢献|こうけん}にも目を向け続ける必要がある。", "手間のかかる{評価|ひょうか}は、会社にとって時間のむだである。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: Zahlen nur als ein Baustein; Unsichtbares bewusst sehen.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 6 zeigt die Folgen davon.",
+          "ja": "数字だけの{評価|ひょうか}には問題があります。",
+          "stellen": [[5, "数字だけで人を評価すれば"]]
+        },
+        {
+          "de": "Zahlen bleiben ein Baustein.",
+          "ja": "数字も材料の一つです。",
+          "stellen": [[8, "データの一つと考え"]]
+        },
+        {
+          "de": "Das umschreibt Satz 9.",
+          "ja": "数字以外の働きも見ようとすることが大切です。",
+          "stellen": [[8, "数字では拾えないものを意識して見ようとする"]]
+        },
+        {
+          "de": "Satz 10 warnt davor, die Mühe zu scheuen.",
+          "ja": "手間をいやがると人を失います。",
+          "stellen": [[9, "手間をいやがる会社ほど"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

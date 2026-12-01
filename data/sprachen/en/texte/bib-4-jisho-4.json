@@ -1,0 +1,148 @@
+{
+ "titel": "The effort of looking words up",
+ "woerter": {
+  "Wörterbuch": "dictionary",
+  "nachschlagen": "to look up",
+  "Mühe": "hardship",
+  "Fremdsprache": "foreign language",
+  "Satz": "sentence",
+  "Übersetzung": "translation",
+  "App": "app",
+  "benutzen": "to use",
+  "sofort, gleich": "right away",
+  "Bedeutung": "meaning",
+  "verstehen": "to understand",
+  "Zeit(alter)": "age",
+  "werden": "to become",
+  "Arbeit": "work",
+  "es eilig haben": "to be in a hurry",
+  "Zeit, wenn": "time, when",
+  "dies": "this",
+  "hilfreich sein": "to be a help",
+  "Werkzeug": "tool",
+  "nicht; es gibt nicht": "not; there is not",
+  "jedoch": "however",
+  "Sprache, Wörter": "language",
+  "lernen wollen": "to want to learn",
+  "Fall": "case",
+  "Bequemlichkeit": "convenience",
+  "unmittelbar": "directly",
+  "Kraft, Fähigkeit": "ability",
+  "führen zu": "to lead to",
+  "とは限らない = nicht unbedingt": "とは限らない = not necessarily",
+  "ich": "I",
+  "Student": "student",
+  "Zeit": "time",
+  "unbekannt": "unfamiliar",
+  "Vokabel": "word",
+  "begegnen": "to come across",
+  "jedes Mal wenn": "every time",
+  "gesucht": "sought",
+  "Wort": "word",
+  "suchen": "to search",
+  "während": "while",
+  "benachbart": "neighbouring",
+  "Beispielsatz": "example sentence",
+  "目に入る = ins Auge fallen": "目に入る = to catch the eye",
+  "hineinkommen": "to enter",
+  "mehrere": "several",
+  "hinausgehen, abfahren; auftauchen": "to leave; to turn up",
+  "passen": "to fit",
+  "welches": "which",
+  "man selbst, eigen": "oneself, own",
+  "Urteil": "judgement",
+  "tun, machen": "to do",
+  "brauchen, kosten (Zeit, Geld)": "to take (time, money)",
+  "wie man hört": "they say",
+  "sich merken": "to remember",
+  "jetzt": "now",
+  "auch, selbst": "even",
+  "vergessen": "to forget",
+  "natürlich": "of course",
+  "gut": "good",
+  "Methode": "method",
+  "sagen": "to say",
+  "わけではない = heißt nicht, dass": "わけではない = doesn't mean",
+  "Antwort": "answer",
+  "sehen": "to see",
+  "vor; vorher": "before; in front",
+  "Vermutung": "guess",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "wichtig": "important",
+  "Neuheit": "newness",
+  "Kopf": "head",
+  "anstrengen": "to put to work",
+  "lassen, bewahren": "to leave",
+  "begrenzen": "to limit",
+  "kennen, wissen": "to know",
+  "jedes Mal einzeln": "one by one, every single time"
+ },
+ "fragen": [
+  {
+   "frage": "What does the writer think of translation apps?",
+   "erklaerung": "Sentences 2 and 3: useful in a hurry, not necessarily for learning.",
+   "gruende": [
+    "Errors are not mentioned.",
+    "It restates being helpful but not necessarily helping learning.",
+    "That is exactly what is doubted.",
+    "It is rather the opposite."
+   ]
+  },
+  {
+   "frage": "What happened when the writer used a dictionary?",
+   "erklaerung": "Sentence 5: neighbouring words and examples caught the eye.",
+   "gruende": [
+    "Failing to find words is not mentioned.",
+    "となり refers to the neighbouring word.",
+    "The examples even caught the eye.",
+    "It restates seeing neighbouring words and examples too."
+   ]
+  },
+  {
+   "frage": "What does the writer suggest when using an app?",
+   "erklaerung": "Sentence 9: guess before looking.",
+   "gruende": [
+    "It restates guessing the meaning before seeing the answer.",
+    "Comparing apps is not mentioned.",
+    "Writing it out is not suggested.",
+    "No such rule is given."
+   ]
+  },
+  {
+   "frage": "What is the main point?",
+   "erklaerung": "Sentence 10: what matters is time to use one's own head.",
+   "gruende": [
+    "Sentence 8 says otherwise.",
+    "Newness is not what matters.",
+    "It restates keeping time to think for oneself.",
+    "Effort helped memory."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + とは限らない: not necessarily …",
+   "beispiel": "Expensive things are not necessarily good."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + たびに: every time …",
+   "beispiel": "Every time I see this photo, I remember the trip."
+  },
+  "g3": {
+   "bedeutung": "Clause + というわけではない: it's not that …",
+   "beispiel": "It's not that I dislike it."
+  }
+ },
+ "saetze": {
+  "1": "When you're rushed at work, no tool is more helpful.",
+  "2": "But if you want to learn a language, convenience doesn't necessarily translate into ability.",
+  "3": "As a student, I looked up each unfamiliar word in the dictionary every single time.",
+  "4": "While searching for the word you want, neighboring words and example sentences catch your eye too.",
+  "6": "It took time, but I still haven't forgotten the words I learned with such effort.",
+  "7": "Of course, the dictionary isn't the only good method.",
+  "8": "Even with an app, you can try guessing the meaning before looking at the answer.",
+  "9": "Isn't what matters not how new the tool is, but leaving time for your own mind to work?"
+ }
+}

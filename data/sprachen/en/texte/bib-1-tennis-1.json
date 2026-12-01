@@ -1,0 +1,107 @@
+{
+ "titel": "I started tennis",
+ "woerter": {
+  "Tennis": "tennis",
+  "(Objekt)": "(object)",
+  "anfangen": "to start",
+  "dieses Jahr": "this year",
+  "(Zugehörigkeit)": "(of)",
+  "April": "April",
+  "aus": "from",
+  "jeder, jede": "every",
+  "Woche": "week",
+  "Samstag": "Saturday",
+  "Morgen": "morning",
+  "Park": "park",
+  "Platz (Tennis)": "court",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Übung": "practice",
+  "tun, machen": "to do",
+  "Lehrerin, Lehrer": "teacher",
+  "(Thema)": "(topic)",
+  "Firma": "company",
+  "ältere Kollegin, älterer Kollege": "senior colleague",
+  "Herr/Frau Yamamoto": "Mr/Ms Yamamoto",
+  "ist": "is",
+  "Anfang": "beginning",
+  "Ball": "ball",
+  "(Subjekt)": "(subject)",
+  "überhaupt (nicht)": "(not) at all",
+  "treffen": "to hit",
+  "(Vergangenheit)": "(past)",
+  "jetzt": "now",
+  "manchmal": "sometimes",
+  "Ballwechsel": "rally",
+  "können": "can, to be able",
+  "Körper": "body",
+  "bewegen": "to move",
+  "danach": "after",
+  "Dusche": "shower",
+  "Gefühl": "feeling",
+  "gut": "good",
+  "nächsten Monat": "next month",
+  "Wettkampf": "match",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "auch": "also",
+  "teilnehmen": "to take part",
+  "(てみたい = möchte gern)": "(てみたい = would like to)"
+ },
+ "fragen": [
+  {
+   "frage": "When is tennis played?",
+   "erklaerung": "Sentence 2: Saturday mornings.",
+   "gruende": [
+    "Not Sunday night.",
+    "Not every day.",
+    "Correct: Saturday mornings.",
+    "Not Friday."
+   ]
+  },
+  {
+   "frage": "Who is Yamamoto?",
+   "erklaerung": "Sentence 3: a senior colleague who teaches.",
+   "gruende": [
+    "Not a university friend.",
+    "Correct: a senior colleague who teaches.",
+    "The park is only the place.",
+    "No shop appears."
+   ]
+  },
+  {
+   "frage": "How is it now?",
+   "erklaerung": "Sentence 5: rallies sometimes work now.",
+   "gruende": [
+    "That was only at first.",
+    "There is no quitting.",
+    "That is not claimed.",
+    "Correct: rallies sometimes work now."
+   ]
+  },
+  {
+   "frage": "How is 今年 read?",
+   "erklaerung": "今年 is read ことし.",
+   "gruende": [
+    "Correct: 今年 is read ことし.",
+    "きょう is written 今日.",
+    "こんげつ is written 今月.",
+    "らいねん is written 来年."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + ができる: can do …",
+   "beispiel": "My mother can cook."
+  },
+  "g2": {
+   "bedeutung": "Verb (て-form) + みる: to try …ing",
+   "beispiel": "I'll try these clothes on."
+  }
+ },
+ "saetze": {
+  "0": "I started playing tennis in April this year.",
+  "1": "Every Saturday morning I practice on the court in the park.",
+  "2": "My teacher is Yamamoto, a senior colleague from my company.",
+  "4": "Now I can sometimes keep up a rally."
+ }
+}

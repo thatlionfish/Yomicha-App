@@ -1,0 +1,385 @@
+{
+  "id": "bib-5-shimekiri-5",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "meinung",
+  "stufe": 5,
+  "titleDe": "Die Abgabefrist als Verbündete",
+  "title": [
+    {"t": "締め切り", "r": "しめきり", "ruby": [["締", "し"], ["め", ""], ["切", "き"], ["り", ""]], "g": "Abgabefrist", "j": 2},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "味方", "r": "みかた", "g": "Verbündeter", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "する", "g": "tun, machen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "宿題", "r": "しゅくだい", "g": "Hausaufgabe", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "レポート", "g": "Bericht", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "締め切り", "r": "しめきり", "ruby": [["締", "し"], ["め", ""], ["切", "き"], ["り", ""]], "g": "Abgabefrist", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "直前", "r": "ちょくぜん", "g": "kurz davor", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ようやく", "g": "endlich", "j": 2},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つく", "g": "(気がつく = bemerken)", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Viele setzen sich erst kurz vor der Frist endlich an Hausaufgaben oder Berichte."
+    },
+    {
+      "tokens": [
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "たっぷり", "g": "reichlich", "j": 3},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "はず", "g": "müsste eigentlich", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "、"},
+        {"t": "結局", "r": "けっきょく", "g": "am Ende", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "最後", "r": "さいご", "g": "Ende", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あわてて", "b": "あわてる", "g": "in Hast", "j": 3},
+        {"t": "仕上げる", "r": "しあげる", "ruby": [["仕上", "しあ"], ["げる", ""]], "g": "fertigstellen", "j": 1},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Obwohl reichlich Zeit gewesen wäre, stellt man sie am Ende in der letzten Nacht hastig fertig."
+    },
+    {
+      "tokens": [
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "長ければ", "r": "ながければ", "ruby": [["長", "なが"], ["ければ", ""]], "b": "長い", "g": "lang", "j": 5, "gr": "g1"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5, "gr": "g1"},
+        {"t": "ほど", "g": "so sehr, dass", "gr": "g1"},
+        {"t": "、"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "それに", "g": "(それによって = dadurch)", "j": 4},
+        {"t": "合わせて", "r": "あわせて", "ruby": [["合", "あ"], ["わせて", ""]], "b": "合わせる", "g": "(に合わせて = entsprechend)", "j": 3},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "なりやすい", "g": "werden"},
+        {"t": "と", "g": "und"},
+        {"t": "も", "g": "auch"},
+        {"t": "言われる", "r": "いわれる", "ruby": [["言", "い"], ["われる", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Man sagt auch: Je mehr Zeit zur Verfügung steht, desto leichter dehnt sich die Arbeit entsprechend aus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "締め切り", "r": "しめきり", "ruby": [["締", "し"], ["め", ""], ["切", "き"], ["り", ""]], "g": "Abgabefrist", "j": 2},
+        {"t": "自体", "r": "じたい", "g": "an sich", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "わけ", "g": "(わけではない = es ist nicht so, dass)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Frist selbst ist nicht das Übel."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "性質", "r": "せいしつ", "g": "Beschaffenheit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "逆", "r": "ぎゃく", "g": "Gegenteil", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "すれば", "b": "する", "g": "machen", "j": 5},
+        {"t": "、"},
+        {"t": "締め切り", "r": "しめきり", "ruby": [["締", "し"], ["め", ""], ["切", "き"], ["り", ""]], "g": "Abgabefrist", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "敵", "r": "てき", "g": "Feind", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "味方", "r": "みかた", "g": "Verbündeter", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Nutzt man diese Eigenschaft umgekehrt, wird die Frist vom Feind zum Verbündeten."
+    },
+    {
+      "tokens": [
+        {"t": "具体的", "r": "ぐたいてき", "g": "konkret"},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "課題", "r": "かだい", "g": "Aufgabe, Problem", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "分け", "r": "わけ", "ruby": [["分", "わ"], ["け", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
+        {"t": "、"},
+        {"t": "それぞれ", "g": "jeweilig", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決める", "r": "きめる", "ruby": [["決", "き"], ["める", ""]], "g": "entscheiden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Konkret teilt man eine große Aufgabe in kleine Teile und setzt für jeden selbst eine Frist."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いうように", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
+        {"t": "形", "r": "かたち", "g": "Form", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Gut ist eine Form mit sichtbarem Ende, etwa: „Bis acht Uhr heute drei Quellen lesen.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "あまりに", "b": "あまり", "g": "allzu", "j": 5},
+        {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "スケジュール", "g": "Zeitplan", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立てる", "r": "たてる", "ruby": [["立", "た"], ["てる", ""]], "g": "(音を立てる = klingen)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "守れない", "r": "まもれない", "ruby": [["守", "まも"], ["れない", ""]], "b": "守れる", "g": "schützen können"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "続き", "r": "つづき", "ruby": [["続", "つづ"], ["き", ""]], "b": "続く", "g": "anhalten", "j": 4},
+        {"t": "、"},
+        {"t": "やる気", "r": "やるき", "ruby": [["やる", ""], ["気", "き"]], "g": "Motivation"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "失いかねない", "r": "うしないかねない", "ruby": [["失", "うしな"], ["いかねない", ""]], "b": "失う", "g": "verlieren", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "合った", "r": "あった", "ruby": [["合", "あ"], ["った", ""]], "b": "合う", "g": "passen", "j": 4},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "締め切り", "r": "しめきり", "ruby": [["締", "し"], ["め", ""], ["切", "き"], ["り", ""]], "g": "Abgabefrist", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "重ねる", "r": "かさねる", "ruby": [["重", "かさ"], ["ねる", ""]], "g": "wiederholen; 回を重ねる = Mal um Mal", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "こそ", "g": "gerade, eben"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "完成", "r": "かんせい", "g": "Fertigstellung", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "確かな", "r": "たしかな", "ruby": [["確", "たし"], ["かな", ""]], "b": "確か", "g": "verlässlich", "j": 4},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Gerade das Aneinanderreihen kleiner Fristen, die zur eigenen Kraft passen, ist der sichere Weg zur Fertigstellung."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ば〜ほど",
+      "j": 3,
+      "de": "„je …, desto …“.",
+      "ex": "{読|よ}めば{読|よ}むほど{面白|おもしろ}い。",
+      "exDe": "Je mehr man liest, desto spannender wird es."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜かねない",
+      "j": 2,
+      "de": "„könnte durchaus (zu etwas Schlechtem) führen“.",
+      "ex": "{無理|むり}をすると、{病気|びょうき}になりかねない。",
+      "exDe": "Wenn man sich übernimmt, kann man krank werden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{締|し}め{切|き}りの直前にならないと始められない人は、どうなることが多いか。",
+      "qDe": "Wie ergeht es denen, die erst kurz vor der Frist anfangen?",
+      "options": ["時間が足りないので、毎日少しずつ進めるようになる。", "{余裕|よゆう}があったのに、最後になって急いで終わらせる。", "早く書き終えるが、何度も直して{提出|ていしゅつ}が遅れる。", "友人に手伝ってもらい、予定より早く終えてしまう。"],
+      "answer": 1,
+      "explain": "Satz 2: Trotz viel Zeit wird in der letzten Nacht gehetzt.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Tägliches Vorarbeiten tun sie gerade nicht.",
+          "ja": "少しずつ進めていません。",
+          "stellen": [[0, "直前になってようやく"]]
+        },
+        {
+          "de": "Das umschreibt: genug Zeit gehabt und doch in der letzten Nacht gehetzt.",
+          "ja": "時間があったのに、最後にあわてます。",
+          "stellen": [[1, "最後の夜にあわてて仕上げる"]]
+        },
+        {
+          "de": "Wiederholtes Überarbeiten kommt nicht vor.",
+          "ja": "何度も直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Hilfe von Freunden wird nicht erwähnt.",
+          "ja": "友だちの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「この性質」とは、どのような性質か。",
+      "qDe": "Welche „Eigenart“ ist gemeint?",
+      "options": ["期限が近づくと、体の調子が悪くなりやすいという性質。", "大きな課題ほど、早く終わらせたくなるという性質。", "与えられた時間が多いと、仕事もその{分|ぶん}だけ延びるという性質。", "{自分|じぶん}で決めた予定は、守る必要がないと考える性質。"],
+      "answer": 2,
+      "explain": "Satz 3: Arbeit dehnt sich auf die verfügbare Zeit aus.",
+      "evidence": [2, 4],
+      "why": [
+        {
+          "de": "Vom Befinden ist nicht die Rede.",
+          "ja": "体の調子の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil: Große Aufgaben werden hinausgeschoben.",
+          "ja": "早くしたくなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: je mehr Zeit, desto länger dauert die Arbeit.",
+          "ja": "時間が長いと、作業も長くなる性質です。",
+          "stellen": [[2, "作業もそれに合わせて長くなりやすい"]]
+        },
+        {
+          "de": "Über die Verbindlichkeit eigener Pläne sagt der Satz nichts.",
+          "ja": "予定を守らなくていいとは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が{勧|すす}めている方法はどれか。",
+      "qDe": "Welche Methode wird empfohlen?",
+      "options": ["課題を細かく区切り、一つずつに{目標|もくひょう}の時刻を置く。", "先生に相談して、{締|し}め{切|き}りを一週間遅らせてもらう。", "最後の夜に力を出せるように、体力を残しておく。", "いちばん難しい{部分|ぶぶん}を、最初の日にすべて終える。"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: aufteilen und je eine eigene Frist setzen.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt Aufteilen und eigene Fristen.",
+          "ja": "小さく{分|わ}けて、期限を決めます。",
+          "stellen": [[5, "それぞれに自分で期限を決める"]]
+        },
+        {
+          "de": "Eine Verlängerung wird nicht vorgeschlagen.",
+          "ja": "{締|し}め{切|き}りを延ばす話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade die Nachtschicht soll vermieden werden.",
+          "ja": "最後の夜に頼る方法ではありません。",
+          "stellen": [[1, "最後の夜にあわてて"]]
+        },
+        {
+          "de": "Eine solche Reihenfolge wird nicht genannt.",
+          "ja": "順番の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が最も言いたいことは何か。",
+      "qDe": "Was will der Verfasser vor allem sagen?",
+      "options": ["{締|し}め{切|き}りは人のやる気を下げるので、なくすほうがよい。", "時間は長ければ長いほど、質の高いものができあがる。", "予定は立てないで、その日の{気分|きぶん}で進めるのが一番だ。", "実行できる短い区切りを一つずつ積んでいくことが大切である。"],
+      "answer": 3,
+      "explain": "Satz 9: passende kleine Fristen aneinanderreihen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Der Text sagt, Fristen seien nicht schlecht.",
+          "ja": "{締|し}め{切|き}りは悪くないと言っています。",
+          "stellen": [[3, "悪いわけではない"]]
+        },
+        {
+          "de": "Viel Zeit führt laut Text nur zu längerer Arbeit.",
+          "ja": "よい物になるとは言っていません。",
+          "stellen": [[2, "長くなりやすい"]]
+        },
+        {
+          "de": "Der Verfasser empfiehlt gerade Planung.",
+          "ja": "期限を決めることを{勧|すす}めています。",
+          "stellen": [[5, "期限を決める"]]
+        },
+        {
+          "de": "Das umschreibt den Schlusssatz.",
+          "ja": "小さな{締|し}め{切|き}りを重ねることが大切です。",
+          "stellen": [[8, "小さな締め切りを重ねる"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

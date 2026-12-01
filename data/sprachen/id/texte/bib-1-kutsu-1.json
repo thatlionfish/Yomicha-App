@@ -1,0 +1,97 @@
+{
+ "titel": "Sepatu baru",
+ "woerter": {
+  "neu": "baru",
+  "Schuhe": "sepatu",
+  "Samstag": "hari Sabtu",
+  "(meine) Mutter": "ibu(ku)",
+  "Kaufhaus": "toserba",
+  "gehen, fahren": "pergi",
+  "ich": "aku",
+  "alt (Dinge)": "usang, lama",
+  "werden": "menjadi",
+  "Anfang, zuerst": "awal, pertama-tama",
+  "rot": "merah",
+  "(Schuhe) anziehen": "memakai (sepatu)",
+  "ausprobieren (〜てみる)": "mencoba (〜てみる)",
+  "niedlich, hübsch": "lucu, manis",
+  "ein wenig": "sedikit",
+  "klein": "kecil",
+  "als Nächstes": "selanjutnya",
+  "weiß": "putih",
+  "Turnschuhe": "sepatu kets",
+  "Größe": "ukuran",
+  "genau": "pas, tepat",
+  "gut": "dengan baik",
+  "Preis": "harga",
+  "billig, günstig": "murah",
+  "weil": "karena",
+  "das, diese": "itu",
+  "kaufen": "membeli",
+  "morgen": "besok",
+  "Schule": "sekolah"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa mereka pergi ke toserba?",
+   "erklaerung": "Kalimat 2: わたしのくつがふるくなったからです – sepatu yang lama sudah usang.",
+   "gruende": [
+    "Ulang tahun tidak disebut sama sekali.",
+    "Tas tidak disebut; yang dibahas sepatu.",
+    "“Sepatu yang sekarang tidak baru” sama artinya dengan くつがふるくなった.",
+    "Putih adalah warna sepatu kets, bukan baju."
+   ]
+  },
+  {
+   "frage": "Mengapa sepatu merah tidak dibeli?",
+   "erklaerung": "Kalimat 4: すこし小さかったです – ukurannya tidak pas.",
+   "gruende": [
+    "Teks tidak menyebut harga sepatu merah.",
+    "すこし小さかった berarti ukurannya tidak pas.",
+    "“Aku” menganggap sepatu merah itu lucu (かわいかった).",
+    "Tidak ada bagian di mana ibu melarang."
+   ]
+  },
+  {
+   "frage": "Sepatu seperti apa yang dibeli?",
+   "erklaerung": "Kalimat 5 dan 6: sepatu kets putih yang harganya murah.",
+   "gruende": [
+    "Sepatu merah memang lucu, tetapi kekecilan.",
+    "Hanya setengah benar: putih memang betul, tetapi harganya murah, bukan mahal.",
+    "Sepatu hitam tidak ada.",
+    "Putih (白いスニーカー) dan murah (やすかった) – “tidak mahal” artinya sama."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 学校?",
+   "erklaerung": "学校 dibaca がっこう (sekolah).",
+   "gruende": [
+    "がく dan こう menyatu menjadi がっこう dengan っ kecil.",
+    "学校 dibaca がっこう.",
+    "Bunyi panjang う di akhir hilang.",
+    "Bunyi awalnya bersuara: が, bukan か."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Memberi alasan untuk kalimat sebelumnya (“karena …”).",
+   "beispiel": "Saya tidur cepat, karena besok ada ujian."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + みる: mencoba melakukan sesuatu.",
+   "beispiel": "Saya mencoba masakan ini."
+  },
+  "g3": {
+   "bedeutung": "Alasan + ので: “karena …, jadi …” (sopan dan lugas).",
+   "beispiel": "Karena hujan, saya di rumah saja."
+  }
+ },
+ "saetze": {
+  "1": "Karena sepatu saya sudah usang.",
+  "3": "Sepatunya lucu, tetapi agak kekecilan.",
+  "4": "Berikutnya saya mencoba sepatu kets putih.",
+  "5": "Ukurannya pas dan harganya murah, jadi saya membelinya.",
+  "6": "Mulai besok saya pergi ke sekolah dengan sepatu baru."
+ }
+}

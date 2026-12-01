@@ -1,0 +1,458 @@
+{
+  "id": "bib-7-jouhou-7",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "meinung",
+  "stufe": 7,
+  "titleDe": "Umgang mit Gesundheitsinformationen",
+  "title": [
+    {"t": "健康", "r": "けんこう", "g": "Gesundheit", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+    {"t": "と", "g": "und"},
+    {"t": "向き合う", "r": "むきあう", "ruby": [["向", "む"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "sich widmen"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "食品", "r": "しょくひん", "g": "Lebensmittel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "とれば", "b": "とる", "g": "zu sich nehmen", "j": 5},
+        {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "防げる", "r": "ふせげる", "ruby": [["防", "ふせ"], ["げる", ""]], "g": "verhindern können"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "いった", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "裏付け", "r": "うらづけ", "ruby": [["裏付", "うらづ"], ["け", ""]], "g": "Beleg"},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "体験談", "r": "たいけんだん", "g": "Erfahrungsbericht"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "データ", "g": "Daten", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "示されている", "r": "しめされている", "ruby": [["示", "しめ"], ["されている", ""]], "b": "示す", "g": "zeigen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "信じたく", "r": "しんじたく", "ruby": [["信", "しん"], ["じたく", ""]], "b": "信ずる", "g": "glauben wollen", "j": 2},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Werden zur Stütze Erfahrungsberichte oder Daten gezeigt, möchte man es unwillkürlich glauben."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "効果", "r": "こうか", "g": "Wirkung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あった", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "と", "g": "und"},
+        {"t": "いって", "b": "いう", "g": "からといって = bloß weil", "j": 5},
+        {"t": "、"},
+        {"t": "他", "r": "ほか", "g": "andere", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "当てはまる", "r": "あてはまる", "ruby": [["当", "あ"], ["てはまる", ""]], "g": "zutreffen", "j": 2},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "とは限らない = nicht unbedingt", "j": 3, "bg": "begrenzen"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Doch dass etwas bei einer Person gewirkt hat, heißt nicht unbedingt, dass es auch auf andere zutrifft."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "、"},
+        {"t": "少人数", "r": "しょうにんずう", "g": "wenige Personen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "短い", "r": "みじかい", "ruby": [["短", "みじか"], ["い", ""]], "g": "kurz", "j": 5},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "調べた", "r": "しらべた", "ruby": [["調", "しら"], ["べた", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "大勢", "r": "おおぜい", "g": "viele Menschen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長年", "r": "ながねん", "g": "lange Jahre"},
+        {"t": "追った", "r": "おった", "ruby": [["追", "お"], ["った", ""]], "b": "追う", "g": "verfolgen", "j": 3},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "確かさ", "r": "たしかさ", "ruby": [["確", "たし"], ["かさ", ""]], "g": "Verlässlichkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まちまちで", "b": "まちまち", "g": "unterschiedlich", "j": 1},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auch Studien sind unterschiedlich verlässlich, von der kurzen Untersuchung kleiner Gruppen bis zur jahrelangen Begleitung vieler Menschen."
+    },
+    {
+      "tokens": [
+        {"t": "しかも", "g": "zudem", "j": 3},
+        {"t": "、"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "事柄", "r": "ことがら", "g": "Sache", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "同時", "r": "どうじ", "g": "gleichzeitig", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見られた", "r": "みられた", "ruby": [["見", "み"], ["られた", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "他方", "r": "たほう", "g": "das andere", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "原因", "r": "げんいん", "g": "Ursache", "j": 4},
+        {"t": "だ"},
+        {"t": "とは", "g": "とは限らない = nicht unbedingt"},
+        {"t": "言えない", "r": "いえない", "ruby": [["言", "い"], ["えない", ""]], "b": "言える", "g": "sagen können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Zudem lässt sich allein daraus, dass zwei Dinge zugleich beobachtet wurden, nicht sagen, eines sei die Ursache des anderen."
+    },
+    {
+      "tokens": [
+        {"t": "朝食", "r": "ちょうしょく", "g": "Frühstück"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "とる", "g": "(朝食をとる = frühstücken)", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "健康", "r": "けんこう", "g": "Gesundheit", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "も", "g": "auch", "gr": "g2"},
+        {"t": "、"},
+        {"t": "規則", "r": "きそく", "g": "Vorschrift", "j": 4},
+        {"t": "正しい", "r": "ただしい", "ruby": [["正", "ただ"], ["しい", ""]], "g": "richtig", "j": 4},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "全体", "r": "ぜんたい", "g": "Gesamtheit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "もたらしている", "b": "もたらす", "g": "bringen", "j": 1},
+        {"t": "可能性", "r": "かのうせい", "g": "Möglichkeit"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Denn selbst wenn viele Frühstücker gesund sind, kann die insgesamt regelmäßige Lebensweise das gute Ergebnis bewirken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen", "j": 3},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "対象", "r": "たいしょう", "g": "Gegenstand", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "調べた", "r": "しらべた", "ruby": [["調", "しら"], ["べた", ""]], "b": "調べる", "g": "untersuchen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめる", "r": "たしかめる", "ruby": [["確", "たし"], ["かめる", ""]], "g": "nachprüfen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer Informationen empfängt, kann prüfen, an welchen Personen und auf welche Weise untersucht wurde."
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein(es)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "食品", "r": "しょくひん", "g": "Lebensmittel", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "方法", "r": "ほうほう", "g": "Methode", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "手", "r": "て", "g": "(手を出す = zugreifen)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "見方", "r": "みかた", "g": "Sichtweise", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探して", "r": "さがして", "ruby": [["探", "さが"], ["して", ""]], "b": "探す", "g": "suchen", "j": 4},
+        {"t": "みたい", "b": "みる", "g": "(てみたい = möchte gern)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Und bevor man gleich zu einem einzelnen Lebensmittel oder Verfahren greift, sollte man nach anderen Sichtweisen suchen."
+    },
+    {
+      "tokens": [
+        {"t": "確かな", "r": "たしかな", "ruby": [["確", "たし"], ["かな", ""]], "b": "確か", "g": "verlässlich", "j": 4},
+        {"t": "知識", "r": "ちしき", "g": "Wissen", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "たいてい", "g": "meistens", "j": 4},
+        {"t": "地味で", "r": "じみで", "ruby": [["地味", "じみ"], ["で", ""]], "b": "地味", "g": "unscheinbar", "j": 3},
+        {"t": "、"},
+        {"t": "劇的な", "r": "げきてきな", "ruby": [["劇的", "げきてき"], ["な", ""]], "b": "劇的", "g": "dramatisch"},
+        {"t": "効き目", "r": "ききめ", "ruby": [["効", "き"], ["き", ""], ["目", "め"]], "g": "Wirkung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "くれない", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Gesichertes Wissen ist meist unspektakulär und verspricht keine dramatische Wirkung."
+    },
+    {
+      "tokens": [
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "こそ"},
+        {"t": "、"},
+        {"t": "派手", "r": "はで", "g": "grell, auffällig", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出会った", "r": "であった", "ruby": [["出会", "であ"], ["った", ""]], "b": "出会う", "g": "begegnen", "j": 3},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いったん", "g": "erst einmal", "j": 2},
+        {"t": "立ち止まる", "r": "たちどまる", "ruby": [["立", "た"], ["ち", ""], ["止", "ど"], ["まる", ""]], "g": "innehalten", "j": 2},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten; お持ちください = bitte bringen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "越した", "r": "こした", "ruby": [["越", "こ"], ["した", ""]], "b": "越す", "g": "(に越したことはない = am besten)", "j": 3, "gr": "g3"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Gerade deshalb gibt es nichts Besseres als die Gewohnheit, bei reißerischen Worten kurz innezuhalten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にしても",
+      "j": 2,
+      "de": "„auch was … betrifft“.",
+      "ex": "{費用|ひよう}にしても、{場所|ばしょ}によって{大|おお}きく{違|ちが}う。",
+      "exDe": "Auch die Kosten unterscheiden sich je nach Ort stark."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜としても",
+      "j": 2,
+      "de": "„selbst wenn“.",
+      "ex": "{本当|ほんとう}だとしても、{驚|おどろ}かない。",
+      "exDe": "Selbst wenn es stimmt, wundert es mich nicht."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜に越したことはない",
+      "j": 1,
+      "de": "„es ist immer das Beste, wenn“.",
+      "ex": "{早|はや}く{準備|じゅんび}するに{越|こ}したことはない。",
+      "exDe": "Früh vorbereiten ist immer das Beste."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "つい信じたくなるのは、どのようなときか。",
+      "qDe": "Wann glaubt man die Geschichten leicht?",
+      "options": ["その食品を、{自分|じぶん}が毎日食べているとき。", "医者から、直接その方法をすすめられたとき。", "体の調子が悪くなって、不安になったとき。", "個人の経験や調査の数字が、一緒に{添|そ}えられているとき。"],
+      "answer": 3,
+      "explain": "Satz 2: wenn Erfahrungsberichte oder Daten dabeistehen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Der eigene Verzehr wird nicht genannt.",
+          "ja": "{自分|じぶん}が食べている話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ärzte kommen nicht vor.",
+          "ja": "医者の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "病気の不安は理由に{挙|あ}げられていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 2.",
+          "ja": "体験の話やデータが付いているときです。",
+          "stellen": [[1, "体験談やデータ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "朝食の例は、何を説明するために{挙|あ}げられているか。",
+      "qDe": "Was soll das Frühstücksbeispiel zeigen?",
+      "options": ["朝食を毎日とれば、だれでも必ず{健康|けんこう}になること。", "並んで起きていることが、原因と{結果|けっか}の関係とは限らないこと。", "朝食を抜く人は、重い病気になりやすいこと。", "少ない人数を調べた研究は、すべて誤りであること。"],
+      "answer": 1,
+      "explain": "Sätze 5 und 6: Gleichzeitigkeit ist noch keine Ursache.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Gerade das wird bezweifelt.",
+          "ja": "ほかの理由があるかもしれません。",
+          "stellen": [[5, "生活全体が"]]
+        },
+        {
+          "de": "Das umschreibt Satz 5.",
+          "ja": "一緒に見られても、原因とは言えないことです。",
+          "stellen": [[4, "原因だとは言えない"]]
+        },
+        {
+          "de": "Über das Auslassen wird nichts gesagt.",
+          "ja": "抜く場合の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Verlässlichkeit schwankt; falsch sind sie nicht zwingend.",
+          "ja": "全部まちがいだとは言っていません。",
+          "stellen": [[3, "確かさはまちまち"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "情報を受け取る側には、何ができると述べられているか。",
+      "qDe": "Was können Empfänger tun?",
+      "options": ["調べた相手や、調査のやり方を確認してみること。", "体験談がたくさんある方法を、優先して選ぶこと。", "よいと聞いた食品を、すぐに{自分|じぶん}で試してみること。", "研究の{結果|けっか}は、どれも信じないようにすること。"],
+      "answer": 0,
+      "explain": "Satz 7: prüfen, wer wie untersucht wurde.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "対象と調べ方を確かめることです。",
+          "stellen": [[6, "どのように調べたのか"]]
+        },
+        {
+          "de": "Viele Berichte sind kein Beleg.",
+          "ja": "体験談はだれにでも当てはまるわけではありません。",
+          "stellen": [[2, "当てはまるとは限らない"]]
+        },
+        {
+          "de": "Satz 8 rät vom schnellen Zugreifen ab.",
+          "ja": "手を出す前に考えます。",
+          "stellen": [[7, "すぐ手を出す前に"]]
+        },
+        {
+          "de": "Pauschales Misstrauen wird nicht empfohlen.",
+          "ja": "信じるなとは言っていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うものはどれか。",
+      "qDe": "Was entspricht der Ansicht des Textes?",
+      "options": ["確かな知識は、いつも{劇的|げきてき}な効果を教えてくれる。", "{健康|けんこう}についての情報は、見ないようにするのが一番だ。", "大げさな表現を見たときほど、落ち着いて確かめるのがよい。", "個人の体験談は、大きな研究の{結果|けっか}より信頼できる。"],
+      "answer": 2,
+      "explain": "Sätze 9 und 10: Bei großen Versprechen innehalten.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Satz 9 sagt das Gegenteil.",
+          "ja": "確かな知識は地味です。",
+          "stellen": [[8, "約束してはくれない"]]
+        },
+        {
+          "de": "Prüfen, nicht meiden.",
+          "ja": "{避|さ}けるのではなく、確かめます。",
+          "stellen": [[6, "確かめること"]]
+        },
+        {
+          "de": "Das umschreibt Satz 10.",
+          "ja": "目立つ言葉には、一度止まって考えます。",
+          "stellen": [[9, "いったん立ち止まる"]]
+        },
+        {
+          "de": "Satz 3 schränkt Einzelfälle ein.",
+          "ja": "一人の効果は他の人に当てはまるとは限りません。",
+          "stellen": [[2, "ある人に効果があったから"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

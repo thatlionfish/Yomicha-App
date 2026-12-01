@@ -1,0 +1,105 @@
+{
+ "titel": "Kelas bahasa Jepang",
+ "woerter": {
+  "Japanisch": "bahasa Jepang",
+  "Klasse, Kurs": "kelas",
+  "ich": "aku",
+  "jetzt": "sekarang",
+  "Schule": "sekolah",
+  "gehen": "pergi",
+  "verschiedene": "berbagai",
+  "Land": "negara",
+  "Mensch, Person": "orang",
+  "zehn Personen": "sepuluh orang",
+  "da sein (Menschen)": "ada (orang)",
+  "Lehrerin, Lehrer": "guru",
+  "freundlich, lieb": "ramah, baik hati",
+  "weiblich, Frau": "perempuan",
+  "Unterricht": "pelajaran",
+  "jeden Tag": "setiap hari",
+  "am Vormittag": "pada pagi hari",
+  "stattfinden, geben": "diadakan, ada",
+  "Montag": "hari Senin",
+  "klein": "kecil",
+  "Test": "ujian",
+  "gestern": "kemarin",
+  "alles": "semua",
+  "können, schaffen": "bisa, berhasil",
+  "nach": "ke",
+  "Vietnam": "Vietnam",
+  "kommen": "datang",
+  "Freund, Freundin": "teman",
+  "Mittag": "siang",
+  "Essen, Mahlzeit": "makanan, masakan",
+  "essen": "makan",
+  "sprechen": "berbicara",
+  "weil": "karena",
+  "gut": "dengan baik",
+  "Übung": "latihan",
+  "werden": "menjadi"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan pelajarannya?",
+   "erklaerung": "Kalimat 4: 毎日、午前中に – setiap hari pada pagi hari, jadi sebelum siang.",
+   "gruende": [
+    "Tidak ada pelajaran malam – pelajarannya pagi.",
+    "“Setiap hari sebelum siang” sama dengan 毎日、午前中に.",
+    "Senin adalah hari tambahan ujian; pelajarannya setiap hari.",
+    "Waktunya salah: pagi hari, bukan sore."
+   ]
+  },
+  {
+   "frage": "Pernyataan mana tentang ujian yang benar?",
+   "erklaerung": "Kalimat 6: きのうのテストは、ぜんぶできました – kemarin semuanya bisa dijawab.",
+   "gruende": [
+    "Yang tiap hari pelajarannya; ujiannya hari Senin.",
+    "Ujiannya disebut kecil (小さい), bukan panjang.",
+    "ぜんぶできました berarti semua bisa, jadi tanpa kesalahan.",
+    "Kemarin justru ada ujian."
+   ]
+  },
+  {
+   "frage": "Mengapa makan siang bersama teman menjadi latihan yang baik?",
+   "erklaerung": "Kalimat 8: 日本語で話すので – karena mereka berbicara bahasa Jepang.",
+   "gruende": [
+    "Orang dari Vietnam itu teman, bukan guru.",
+    "日本語で話す – mereka memakai bahasa Jepang saat makan.",
+    "Yang dilatih bahasa Jepang, bukan bahasa Vietnam.",
+    "Jawaban ujian tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 先生?",
+   "erklaerung": "先生 dibaca せんせい (guru).",
+   "gruende": [
+    "Huruf い di akhir hilang.",
+    "Urutannya terbalik: せん dulu, baru せい.",
+    "先 = せん, 生 = せい: せんせい.",
+    "さき adalah bacaan 先 bila berdiri sendiri."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + います: kegiatan yang sedang rutin dilakukan.",
+   "beispiel": "Kakak laki-laki saya bekerja di bank."
+  },
+  "g2": {
+   "bedeutung": "Alasan + ので: “karena …, jadi …”.",
+   "beispiel": "Karena dekat, saya berjalan kaki."
+  },
+  "g3": {
+   "bedeutung": "Kata benda + になる: menjadi sesuatu.",
+   "beispiel": "Adik laki-laki saya sudah menjadi mahasiswa."
+  }
+ },
+ "saetze": {
+  "2": "Gurunya seorang wanita yang ramah.",
+  "3": "Pelajaran ada setiap hari pada pagi hari.",
+  "4": "Setiap Senin juga ada tes kecil.",
+  "5": "Pada tes kemarin, saya bisa mengerjakan semuanya.",
+  "6": "Setelah pelajaran, saya makan siang dengan teman dari Vietnam.",
+  "7": "Kami berbicara dalam bahasa Jepang, jadi itu latihan yang bagus."
+ }
+}

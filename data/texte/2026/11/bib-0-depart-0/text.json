@@ -1,0 +1,52 @@
+{
+  "id": "bib-0-depart-0",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Im Kaufhaus",
+  "title": [{"t": "デパート", "g": "Kaufhaus", "j": 5}],
+  "sentences": [
+    {
+      "tokens": [{"t": "レストラン", "g": "Restaurant", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "カフェ", "g": "Café"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "インテリア", "g": "Einrichtung"}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "スポーツ", "g": "Sport", "j": 5}],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [{"t": "キッチン", "g": "Küche"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "レディース", "g": "Damenabteilung"}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "メンズ", "g": "Herrenabteilung"}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "アクセサリー", "g": "Schmuck, Accessoires", "j": 4}],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [{"t": "コスメ", "g": "Kosmetik"}],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

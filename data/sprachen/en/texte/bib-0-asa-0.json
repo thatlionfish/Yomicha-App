@@ -1,0 +1,58 @@
+{
+ "titel": "A morning walk",
+ "woerter": {
+  "Morgen": "morning",
+  "(Zugehörigkeit; Nominalisierung)": "(possessive; nominaliser)",
+  "Spaziergang": "walk",
+  "ich": "I",
+  "(Thema)": "(topic)",
+  "gehen": "to walk",
+  "(Subjekt)": "(subject)",
+  "mögen": "to like",
+  "sechs Uhr": "six o'clock",
+  "um": "at",
+  "Bett": "bed",
+  "aus": "from",
+  "herauskommen": "to get out",
+  "Fluss": "river",
+  "Nähe": "beside",
+  "an": "at",
+  "Dehnübungen": "stretching",
+  "(Objekt)": "(object)",
+  "machen": "to do",
+  "danach": "after that",
+  "Brot": "bread",
+  "kaufen": "to buy",
+  "Frühstück": "breakfast",
+  "sehr": "very",
+  "lecker": "tasty"
+ },
+ "fragen": [
+  {
+   "frage": "What time does “I” get out of bed?",
+   "erklaerung": "Sentence 2: at six.",
+   "gruende": [
+    "Seven is not stated.",
+    "Nine is not stated.",
+    "Sentence 2: six o'clock.",
+    "Ten is not stated."
+   ]
+  },
+  {
+   "frage": "What does “I” do by the river?",
+   "erklaerung": "Sentence 3: stretching.",
+   "gruende": [
+    "Sentence 3: stretching.",
+    "That happens afterwards.",
+    "No sleeping is mentioned.",
+    "Reading is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {},
+ "saetze": {
+  "1": "I get out of bed at six.",
+  "2": "I stretch by the river.",
+  "3": "After that, I buy bread."
+ }
+}

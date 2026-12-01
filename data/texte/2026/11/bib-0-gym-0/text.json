@@ -1,0 +1,50 @@
+{
+  "id": "bib-0-gym-0",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Im Fitnessstudio",
+  "title": [{"t": "フィットネスジム", "g": "Fitnessstudio"}],
+  "sentences": [
+    {
+      "tokens": [{"t": "プール", "g": "Schwimmbecken", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "ヨガ", "g": "Yoga"}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "ダンス", "g": "Tanz", "j": 3}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "マシン", "g": "Geräte"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "サウナ", "g": "Sauna"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "シャワー", "g": "Dusche", "j": 5}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [{"t": "ロッカー", "g": "Spind", "j": 2}],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "レンタル", "g": "Verleih"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

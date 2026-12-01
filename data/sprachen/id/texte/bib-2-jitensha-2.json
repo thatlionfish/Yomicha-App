@@ -1,0 +1,125 @@
+{
+ "titel": "Membeli sepeda bekas",
+ "woerter": {
+  "alt, gebraucht": "lama, bekas",
+  "Fahrrad": "sepeda",
+  "kaufen": "membeli",
+  "Schule": "sekolah",
+  "bis": "sampai",
+  "zu Fuß gehen": "berjalan kaki",
+  "eine Stunde": "satu jam",
+  "(Zeit) brauchen": "memakan (waktu)",
+  "weil, da": "karena",
+  "Sache; 〜ことにする = sich entschließen": "hal; 〜ことにする = memutuskan untuk",
+  "machen; 〜ことにする = sich entschließen": "melakukan; 〜ことにする = memutuskan untuk",
+  "neu": "baru",
+  "teuer": "mahal",
+  "Bahnhof": "stasiun",
+  "in der Nähe": "di dekat sini",
+  "Laden": "toko",
+  "ansehen": "melihat-lihat",
+  "blau": "biru",
+  "schwarz": "hitam",
+  "(vorhanden) sein": "ada",
+  "von zweien: der/die …e": "di antara dua: yang …",
+  "Farbe": "warna",
+  "schön": "cantik, bagus",
+  "ich": "aku",
+  "ein wenig": "sedikit",
+  "groß": "besar",
+  "zu sehr sein": "terlalu",
+  "Körper": "tubuh",
+  "genau": "pas",
+  "gut passend": "cocok, baik",
+  "Preis": "harga",
+  "2000 Yen": "2000 yen",
+  "günstig": "murah",
+  "Mensch; 店の人 = Verkäufer": "orang; 店の人 = penjaga toko",
+  "Licht, Lampe": "lampu",
+  "weil": "karena",
+  "austauschen": "mengganti",
+  "(vorsorglich) tun": "melakukan (lebih dulu)",
+  "sagen": "berkata",
+  "nächster": "berikutnya",
+  "Tag": "hari",
+  "abholen": "mengambil",
+  "gehen": "pergi",
+  "Klingel": "bel",
+  "werden": "menjadi",
+  "jetzt": "sekarang",
+  "fünfzehn Minuten": "lima belas menit",
+  "ankommen": "sampai, tiba",
+  "morgens": "pagi",
+  "früher": "dulu, sebelumnya",
+  "als; mehr als": "daripada",
+  "in Ruhe": "dengan santai",
+  "können; ゆっくりできる = sich Zeit lassen können": "bisa; ゆっくりできる = bisa bersantai"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa “aku” memilih sepeda hitam?",
+   "erklaerung": "Kalimat 4 dan 5: yang biru terlalu besar; yang hitam pas dan 2000 yen lebih murah.",
+   "gruende": [
+    "“Aku” menyukai warna sepeda yang biru.",
+    "Ukurannya pas dan harganya lebih murah – itu ada di dua kalimat tentang sepeda.",
+    "Sepeda biru masih ada di toko.",
+    "Kedua sepeda itu bekas."
+   ]
+  },
+  {
+   "frage": "Bagaimana keadaan sepeda keesokan harinya?",
+   "erklaerung": "Kalimat 6 dan 7: lampunya dijanjikan diganti, dan belnya juga baru.",
+   "gruende": [
+    "ベルも: selain lampu yang dijanjikan, belnya juga baru.",
+    "Warna baru tidak disebut.",
+    "Ban tidak muncul dalam teks.",
+    "Penjaga toko memang akan mengganti lampunya."
+   ]
+  },
+  {
+   "frage": "Apa yang berubah setelah membeli sepeda?",
+   "erklaerung": "Kalimat 1 dan 8: dulu satu jam jalan kaki, sekarang 15 menit.",
+   "gruende": [
+    "Sebaliknya: pagi hari sekarang lebih santai.",
+    "Berjalan kaki adalah yang dulu dilakukan “aku”.",
+    "Dari satu jam menjadi lima belas menit – perjalanan ke sekolah jauh lebih singkat.",
+    "Satu jam adalah waktu dulu saat berjalan kaki."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 歩く?",
+   "erklaerung": "歩く dibaca あるく (berjalan).",
+   "gruende": [
+    "Tidak ada kata はしく di sini; berlari adalah 走る（はしる）.",
+    "歩く = あるく.",
+    "Bunyi tengahnya る, bukan ら.",
+    "ほ adalah bacaan on (seperti pada 散歩); kata kerjanya dibaca あるく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk kamus + ことにする: memutuskan untuk melakukan sesuatu.",
+   "beispiel": "Saya memutuskan untuk lari setiap pagi."
+  },
+  "g2": {
+   "bedeutung": "Batang + すぎる: “terlalu …”.",
+   "beispiel": "Kemarin saya makan terlalu banyak."
+  },
+  "g3": {
+   "bedeutung": "Bentuk て + おく: melakukan sesuatu lebih dulu.",
+   "beispiel": "Sebelum pesta, saya beli minuman dulu."
+  }
+ },
+ "saetze": {
+  "0": "Berjalan kaki ke sekolah butuh satu jam, jadi saya memutuskan membeli sepeda.",
+  "1": "Sepeda baru mahal, jadi saya melihat sepeda bekas di toko dekat stasiun.",
+  "2": "Di toko ada yang biru dan yang hitam.",
+  "3": "Yang biru warnanya bagus, tetapi agak terlalu besar untuk saya.",
+  "4": "Yang hitam pas dengan badan saya, dan harganya juga lebih murah dua ribu yen.",
+  "5": "Penjaga toko berkata, “Lampunya sudah tua, jadi akan saya ganti dengan yang baru.”",
+  "6": "Ketika saya mengambilnya keesokan hari, belnya juga sudah baru.",
+  "7": "Sekarang saya sampai di sekolah dalam lima belas menit.",
+  "8": "Pagi hari saya jadi bisa lebih santai daripada dulu."
+ }
+}

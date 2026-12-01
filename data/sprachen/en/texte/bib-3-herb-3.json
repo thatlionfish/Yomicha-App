@@ -1,0 +1,141 @@
+{
+ "titel": "Herbs by the window",
+ "woerter": {
+  "Fenster": "window",
+  "(Zugehörigkeit)": "(of)",
+  "Nähe": "nearby",
+  "Kräuter": "herbs",
+  "Frühling": "spring",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "klein": "small",
+  "(Objekt)": "(object)",
+  "ein": "one",
+  "kaufen": "to buy",
+  "Küche": "kitchen",
+  "legen, stellen": "to put",
+  "Essen, Gericht": "cooking, dish",
+  "benutzbar sein": "can be used",
+  "bequem": "convenient",
+  "und": "and",
+  "denken": "to think",
+  "aus": "from",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "es gibt, sein": "there is, to be",
+  "Anfang": "beginning",
+  "(うちは = solange, anfangs)": "(うちは = while, at first)",
+  "(Thema)": "(topic)",
+  "jeden Tag": "every day",
+  "viel": "much",
+  "Wasser": "water",
+  "(Wasser) geben, gießen": "to give (water), to water",
+  "(Subjekt)": "(subject)",
+  "zwei Wochen": "two weeks",
+  "so sehr, dass": "to the extent that",
+  "Blatt": "leaf",
+  "Farbe": "colour",
+  "schlecht": "bad",
+  "werden": "to become",
+  "kommen": "to come",
+  "Blumenladen": "flower shop",
+  "Mensch, Person": "person",
+  "um Rat fragen": "to ask for advice",
+  "tun, machen": "to do",
+  "Wurzel": "root",
+  "schwach werden": "to weaken",
+  "wohl": "probably",
+  "sagen": "to say",
+  "Erde": "soil",
+  "trocken werden": "to dry",
+  "tat, machte": "did",
+  "Moment, Lage": "moment, situation",
+  "ein wenig": "somewhat",
+  "jeweils; 一つずつ = einen nach dem anderen": "each; 一つずつ = one by one",
+  "neu": "new",
+  "hinausgehen": "to go out",
+  "Pflege": "care",
+  "machen": "to make",
+  "gut": "good",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "nicht; es gibt nicht": "not; there is not",
+  "Gegenüber": "the other person",
+  "Zustand": "condition",
+  "oft; gut": "often; well",
+  "sehen": "to see",
+  "nötig": "necessary",
+  "(必要な分 = so viel wie nötig)": "(必要な分 = as much as needed)",
+  "nur": "only",
+  "(手を貸す = helfen)": "(手を貸す = to help)",
+  "Sache; das, was …": "thing; the act of …",
+  "wichtig": "important",
+  "so ein, solch": "such",
+  "ich": "I",
+  "zeigen, lehren": "to teach, show",
+  "(für mich) tun": "to do (for me)",
+  "allmählich": "gradually"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer buy the herbs?",
+   "erklaerung": "Sentence 2: to use them in cooking.",
+   "gruende": [
+    "Decoration was not the aim.",
+    "It restates using them for cooking.",
+    "The florist came later.",
+    "No gift is mentioned."
+   ]
+  },
+  {
+   "frage": "Why did the leaves probably lose colour?",
+   "erklaerung": "Sentences 3 and 4: overwatering weakened the roots.",
+   "gruende": [
+    "It restates overwatering harming the roots.",
+    "Light is not blamed.",
+    "The plant was watered daily.",
+    "The pot is not the issue."
+   ]
+  },
+  {
+   "frage": "Why did new leaves appear?",
+   "erklaerung": "Sentence 5: watering only after the soil dried.",
+   "gruende": [
+    "Water was reduced.",
+    "It was not handed over.",
+    "It restates watering only when dry.",
+    "Cutting leaves is not mentioned."
+   ]
+  },
+  {
+   "frage": "What did the herbs teach the writer?",
+   "erklaerung": "Sentence 7: watch closely and help only as much as needed.",
+   "gruende": [
+    "Sentence 6 rejects this.",
+    "Leaving it to experts is not the lesson.",
+    "Care is still needed.",
+    "It restates giving only the needed help."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "うちは: while, during.",
+   "beispiel": "While young, I want to try many things."
+  },
+  "g2": {
+   "bedeutung": "ようにする: make sure to.",
+   "beispiel": "I try to go to bed early."
+  },
+  "g3": {
+   "bedeutung": "ば〜ほど: the more …, the more ….",
+   "beispiel": "The more you read, the better it gets."
+  }
+ },
+ "saetze": {
+  "0": "In spring I bought a small herb plant and put it near the kitchen window.",
+  "1": "That was because I thought it would be handy to use in cooking.",
+  "2": "At first I watered it heavily every day, but after about two weeks the leaves gradually started to discolor.",
+  "3": "When I consulted someone at a flower shop, they said the roots were probably weakened from overwatering.",
+  "4": "Once I started watering only after the soil dried, new leaves slowly appeared.",
+  "5": "Apparently, more care isn't always better.",
+  "6": "What matters is watching closely and lending a hand only as much as needed."
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "titel": "Reading online ratings",
+ "woerter": {
+  "Stern": "star",
+  "(Zugehörigkeit)": "(of)",
+  "Anzahl": "number of times",
+  "(Objekt)": "(object)",
+  "deuten": "to interpret",
+  "Netz": "net",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "Einkauf": "shopping",
+  "tun, machen": "to do",
+  "Zeit, wenn": "time, when",
+  "(Partikel: und)": "(particle: and)",
+  "Benutzer": "user",
+  "Eindruck": "impression",
+  "Anhaltspunkt": "reference",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Mensch, Person": "person",
+  "(Thema)": "(topic)",
+  "viel, zahlreich": "many",
+  "tatsächlich": "actually",
+  "benutzen": "to use",
+  "Stimme": "voice",
+  "Laden": "shop",
+  "Werbung": "advertising",
+  "als (Vergleich)": "than",
+  "auch": "also",
+  "Vertrauen": "trust",
+  "können": "can, to be able",
+  "empfinden": "to feel",
+  "aus": "from",
+  "es gibt, sein": "there is, to be",
+  "jedoch": "however",
+  "Durchschnitt": "average",
+  "Punktzahl": "score",
+  "nur": "only",
+  "sehen": "to see",
+  "Urteil": "judgement",
+  "etwas": "something",
+  "gefährlich": "dangerous",
+  "und": "and",
+  "sagen": "to say",
+  "(ざるを得ない = müssen)": "(ざるを得ない = have to)",
+  "schreiben": "to write",
+  "äußerst": "extremely",
+  "Zufriedenheit": "satisfaction",
+  "tat, machte": "did",
+  "oder": "or",
+  "stark": "strong",
+  "Unzufriedenheit, Klage": "dissatisfaction, complaints",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring",
+  "oft einseitig": "tends to be skewed",
+  "außerdem; wieder": "also; again",
+  "Anzahl der Fälle": "number of cases",
+  "(Subjekt)": "(subject)",
+  "wenig": "few",
+  "einige Personen": "a few people",
+  "Meinung": "opinion",
+  "groß; 大きくちがう = sehr verschieden": "big; 大きくちがう = very different",
+  "steigen und fallen": "to go up and down",
+  "Mitte, Inneres": "inside, middle",
+  "Preisnachlass": "discount",
+  "und so weiter": "and so on",
+  "Service, Zugabe": "service",
+  "Gegenleistung": "exchange",
+  "hoch": "high",
+  "Bewertung": "evaluation",
+  "verlangen, bitten um": "to ask for",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Beachtung": "attention",
+  "Höhe": "height",
+  "Text": "text",
+  "Inhalt": "content",
+  "was für ein": "what a",
+  "Ziel": "aim",
+  "was": "what",
+  "in Verlegenheit sein": "to be troubled",
+  "konkret": "concrete",
+  "man selbst, eigen": "oneself, own",
+  "Fall": "case",
+  "zutreffen": "to apply",
+  "überlegen": "to think",
+  "Sache; das, was …": "thing; the act of …",
+  "andere Menschen": "others",
+  "letztlich nur": "only, strictly",
+  "Ergebnis, Schlussfolgerung": "conclusion",
+  "nicht; es gibt nicht": "not; there is not",
+  "Ende": "end",
+  "nötig": "necessary",
+  "wichtig; 大切にする = schätzen": "precious; 大切にする = to cherish",
+  "deutlich": "considerably",
+  "(vorher) tun": "to do in advance",
+  "weil": "because",
+  "einseitig sein": "to be one-sided"
+ },
+ "fragen": [
+  {
+   "frage": "Why do people rely on user reviews?",
+   "erklaerung": "Sentence 2: they feel more trustworthy than advertising.",
+   "gruende": [
+    "No shop guarantee is mentioned.",
+    "It restates feeling more reliable than ads.",
+    "Price is not discussed.",
+    "No vouchers for reading exist."
+   ]
+  },
+  {
+   "frage": "Which reason is NOT given?",
+   "erklaerung": "Sentences 4 to 6 name extremes, few votes and discount deals.",
+   "gruende": [
+    "The bias toward strong feelings is mentioned.",
+    "The effect of few reviews is mentioned.",
+    "Shops trading discounts for ratings are mentioned.",
+    "No official rule appears anywhere."
+   ]
+  },
+  {
+   "frage": "What deserves more attention than the score?",
+   "erklaerung": "Sentence 8: purpose and specific troubles.",
+   "gruende": [
+    "It restates checking whether the details apply to you.",
+    "Dates are not mentioned.",
+    "Length is not a criterion.",
+    "Fame of the writer is not discussed."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentences 9 and 10: reviews are clues; know your own priorities.",
+   "gruende": [
+    "Reviews are not dismissed entirely.",
+    "Choosing by score is warned against.",
+    "It restates using reviews as hints and knowing your criteria.",
+    "Writing reviews is not demanded."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "ざるを得ない: cannot help but.",
+   "beispiel": "One cannot help admitting it."
+  },
+  "g2": {
+   "bedeutung": "あくまで: only, strictly.",
+   "beispiel": "This is only my opinion."
+  }
+ },
+ "saetze": {
+  "0": "When shopping online, many people consult star ratings and user comments.",
+  "1": "That's because the voices of actual users seem more trustworthy than a store's advertising.",
+  "2": "However, judging solely by the average score is, one has to say, somewhat risky.",
+  "3": "Those who write reviews tend to be either very satisfied or strongly dissatisfied.",
+  "4": "Also, when reviews are few, a handful of opinions can swing the score widely.",
+  "5": "Some shops are even said to request high ratings in exchange for discounts or other perks.",
+  "6": "So what deserves attention is not how high the score is but what the written comments say.",
+  "7": "If they specify the purpose of use and the problems encountered, you can judge whether it applies to you.",
+  "8": "Others' evaluations are only clues, not conclusions.",
+  "9": "What you ultimately need is to be clear about what matters to you."
+ }
+}

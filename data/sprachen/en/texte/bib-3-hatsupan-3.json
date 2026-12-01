@@ -1,0 +1,131 @@
+{
+ "titel": "My first bread",
+ "woerter": {
+  "erstmals": "for the first time",
+  "machen, kochen": "to make",
+  "Brot": "bread",
+  "freier Tag, Ferien": "day off, holiday",
+  "(Zugehörigkeit)": "(of)",
+  "Tag": "day",
+  "man selbst, eigen": "oneself, own",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Objekt)": "(object)",
+  "Buch": "book",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "schreiben": "to write",
+  "es gibt, sein": "there is, to be",
+  "so wie": "just as",
+  "Zutaten": "ingredients",
+  "mischen": "to mix",
+  "eine Stunde": "one hour",
+  "warten": "to wait",
+  "Moment, Lage": "moment, situation",
+  "(Subjekt)": "(subject)",
+  "Teig": "dough",
+  "(Thema)": "(topic)",
+  "fast (alles)": "almost",
+  "groß; 大きくちがう = sehr verschieden": "big; 大きくちがう = very different",
+  "werden": "to become",
+  "Sorge": "worry",
+  "Großmutter": "grandmother",
+  "Anruf": "phone call",
+  "tun, machen": "to do",
+  "und": "and",
+  "Zimmer": "room",
+  "kalt": "cold",
+  "wohl (Vermutung)": "probably",
+  "warm": "warm",
+  "Ort, Stelle": "place",
+  "legen, stellen": "to put",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "ein wenig": "a little",
+  "(Aufforderung)": "(command)",
+  "sagen": "to say",
+  "jener, dieser": "that",
+  "eine Stunde später": "one hour later",
+  "doppelt": "double",
+  "Größe": "size",
+  "Ofen": "oven",
+  "aus": "from",
+  "hinausgehen": "to go out",
+  "kommen": "to come",
+  "Form": "form",
+  "schlecht": "bad",
+  "sehr": "very",
+  "gut": "good",
+  "Duft, Geruch": "smell",
+  "tat, machte": "did",
+  "wichtig": "important",
+  "Uhr": "o'clock",
+  "als (Vergleich)": "than",
+  "auch": "also",
+  "Augen": "eyes",
+  "vor; vorher": "before; in front",
+  "Zustand": "condition",
+  "oft; gut": "often; well",
+  "sehen": "to see",
+  "Sache; das, was …": "thing; the act of …",
+  "verstehen; wissen": "to understand",
+  "schön warm, dampfend": "nice and warm"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer phone their grandmother?",
+   "erklaerung": "Sentences 3 and 4: the dough did not rise.",
+   "gruende": [
+    "It restates that the dough did not grow.",
+    "The call came before baking.",
+    "The ingredients were already mixed.",
+    "The oven worked."
+   ]
+  },
+  {
+   "frage": "What did the grandmother think was the cause?",
+   "erklaerung": "Sentence 4: the room is probably cold.",
+   "gruende": [
+    "She told the writer to wait longer.",
+    "The oven is not part of her advice.",
+    "She said nothing about mixing.",
+    "It restates the cold room."
+   ]
+  },
+  {
+   "frage": "What was the finished bread like?",
+   "erklaerung": "Sentence 6: poor shape but a lovely smell.",
+   "gruende": [
+    "The dough doubled and the bread smelled good.",
+    "It restates shape and smell.",
+    "No photo is mentioned.",
+    "The shape was not good."
+   ]
+  },
+  {
+   "frage": "What did the writer learn?",
+   "erklaerung": "Sentence 7: watching the actual state matters more than the clock.",
+   "gruende": [
+    "Leaving it to others is not suggested.",
+    "Following the book alone did not work.",
+    "It restates watching rather than the clock.",
+    "Warmth helped."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "とおりに: just as.",
+   "beispiel": "I do as the teacher says."
+  },
+  "g2": {
+   "bedeutung": "ところが: however, unexpectedly.",
+   "beispiel": "I expected sun. However, it rained."
+  }
+ },
+ "saetze": {
+  "1": "I mixed the ingredients just as the book said and waited an hour.",
+  "2": "However, the dough hardly rose at all.",
+  "3": "Worried, I phoned my grandmother, who said, \"Your room must be cold. Put it somewhere warm and wait a bit longer.\"",
+  "4": "When I did as she said, an hour later it had doubled in size.",
+  "5": "The warm bread fresh from the oven was misshapen but smelled wonderful.",
+  "6": "I learned that what matters, more than the clock, is watching closely what's in front of you."
+ }
+}

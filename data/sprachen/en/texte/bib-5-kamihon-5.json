@@ -1,0 +1,159 @@
+{
+ "titel": "Paper and screen",
+ "woerter": {
+  "Papier": "paper",
+  "und": "and",
+  "Bildschirm": "screen",
+  "zwei": "two",
+  "(Zugehörigkeit)": "(of)",
+  "Lesen": "reading",
+  "Elektronik, elektronisch": "electronic",
+  "Bücher": "books",
+  "(Subjekt)": "(subject)",
+  "sich verbreiten": "to spread",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(につれ = je mehr …, desto)": "(につれ = as …)",
+  "Buch": "book",
+  "(Thema)": "(topic)",
+  "beide": "either, both",
+  "Gestalt, Aufzug": "figure, appearance",
+  "(Objekt)": "(object)",
+  "ausschalten": "to switch off",
+  "weil": "because",
+  "nicht; es gibt nicht": "not; there is not",
+  "oder": "or",
+  "sagen": "to say",
+  "Mensch, Person": "person",
+  "sein, da sein": "to be",
+  "freilich": "certainly",
+  "Hunderte von Bänden": "hundreds of books",
+  "auch": "also",
+  "mitnehmen können": "can be carried",
+  "oben, auf": "on, top",
+  "Schrift": "handwriting",
+  "Größe": "size",
+  "bis": "until",
+  "ändern": "to change",
+  "Bequemlichkeit": "convenience",
+  "Nachahmung; まねができない = kann nicht mithalten": "imitation",
+  "können": "can, to be able",
+  "tun, machen": "to do",
+  "Umstellen": "moving",
+  "viel, zahlreich": "many",
+  "ganz besonders": "especially",
+  "hilfreich sein": "to be a help",
+  "Werkzeug": "tool",
+  "wohl": "probably",
+  "ich": "I",
+  "selbst": "oneself",
+  "Reise": "trip",
+  "bei Gelegenheit": "on the occasion",
+  "Tablet": "tablet",
+  "ein (Fahrzeug)": "one (vehicle)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "Sache; das, was …": "thing; the act of …",
+  "一方で = andererseits": "一方で = on the other hand",
+  "wie oft auch": "many times",
+  "noch einmal lesen": "to reread",
+  "doch, eben": "after all",
+  "griffbereit, bei sich": "at hand",
+  "legen, stellen": "to put",
+  "werden": "to become",
+  "Seite": "page",
+  "Dicke": "thickness",
+  "wo": "where",
+  "lesen": "to read",
+  "verstehen; wissen": "to understand",
+  "Randnotiz": "notes written in",
+  "(Partikel: und)": "(particle: and)",
+  "Knick": "crease",
+  "damals": "at that time",
+  "man selbst, eigen": "oneself, own",
+  "bleiben, übrig sein": "to remain",
+  "nach Jahren wieder": "for the first time in years",
+  "veranstalten": "to hold",
+  "Mitte, Inneres": "inside, middle",
+  "vergessen": "to forget",
+  "Gedanke": "thought",
+  "Wiedersehen": "reunion",
+  "selten": "rare",
+  "das heißt": "in other words",
+  "gleich": "same",
+  "Inhalt": "content",
+  "tragen, transportieren": "to carry",
+  "geben": "to give",
+  "Erfahrung": "experience",
+  "sich unterscheiden": "to differ",
+  "es gibt, sein": "there is, to be",
+  "welches von beiden": "either",
+  "überlegen sein": "to be superior",
+  "streiten": "to compete",
+  "als (Vergleich)": "than",
+  "Ziel": "aim",
+  "(に応じて = je nach)": "(に応じて = according to)",
+  "wählen": "to choose",
+  "gut": "good"
+ },
+ "fragen": [
+  {
+   "frage": "Which strength of e-books is mentioned?",
+   "erklaerung": "Sentence 2: hundreds portable, adjustable text size.",
+   "gruende": [
+    "That is a strength of paper.",
+    "It restates carrying many and resizing text.",
+    "Notes are mentioned for paper books.",
+    "Automatic updating is not mentioned."
+   ]
+  },
+  {
+   "frage": "What does the writer usually do when travelling?",
+   "erklaerung": "Sentence 3: gets by with one tablet.",
+   "gruende": [
+    "On trips the writer mostly takes the device.",
+    "Buying books on the road is not mentioned.",
+    "The writer does read.",
+    "One device is enough, which restates the sentence."
+   ]
+  },
+  {
+   "frage": "What does 'my past self remains' mean?",
+   "erklaerung": "Sentences 5 and 6: marks show what one thought then.",
+   "gruende": [
+    "Notes and folds bring back past thoughts.",
+    "Photos are not mentioned.",
+    "It is not about publishing one's writing.",
+    "Durability is not discussed."
+   ]
+  },
+  {
+   "frage": "Which matches the writer's view?",
+   "erklaerung": "Sentence 8: choose by purpose.",
+   "gruende": [
+    "That is only other people's opinion.",
+    "The text refuses to rank them.",
+    "It restates choosing according to purpose.",
+    "The writer uses both."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "につれ: as …, along with.",
+   "beispiel": "As the town grew, cars increased too."
+  },
+  "g2": {
+   "bedeutung": "に応じて: according to.",
+   "beispiel": "We choose the room according to the number of people."
+  }
+ },
+ "saetze": {
+  "0": "As e-books spread, some say paper books will eventually disappear.",
+  "1": "Certainly, the convenience of carrying hundreds of books and even changing the font size is something paper can't match, and it must be a great help to people who travel a lot.",
+  "2": "I myself often get by with a single tablet when traveling.",
+  "4": "The thickness of the pages shows how far you've read, and your notes and dog-ears preserve who you were at the time.",
+  "5": "It's not unusual to open a book after several years and meet again a thought you had forgotten.",
+  "6": "In other words, though both carry the same content, they give the reader different experiences.",
+  "7": "Rather than arguing over which is superior, shouldn't we simply choose according to our purpose?"
+ }
+}

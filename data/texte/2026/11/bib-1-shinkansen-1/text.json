@@ -1,0 +1,264 @@
+{
+  "id": "bib-1-shinkansen-1",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Reise mit dem Shinkansen",
+  "title": [
+    {"t": "しんかんせん", "g": "Shinkansen (Schnellzug)", "j": 2},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "りょこう", "g": "Reise", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "おおさか", "g": "Osaka"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "とうきょう", "g": "Tokio", "gr": "g1"},
+        {"t": "から", "g": "von, aus, ab; weil", "gr": "g1"},
+        {"t": "しんかんせん", "g": "Shinkansen (Schnellzug)", "j": 2},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "半", "r": "はん", "g": "halb", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Von Tokio aus dauert es mit dem Shinkansen zweieinhalb Stunden."
+    },
+    {
+      "tokens": [
+        {"t": "きっぷ", "g": "Fahrkarte", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Fahrkarte habe ich im Internet gekauft."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "窓", "r": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "そば", "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "せき", "g": "Sitzplatz", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よければ", "b": "よい", "g": "gut", "j": 5},
+        {"t": "、"},
+        {"t": "ふじ", "g": "Fuji (Name)"},
+        {"t": "山", "r": "さん", "g": "Berg", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bei gutem Wetter sieht man den Fuji."
+    },
+    {
+      "tokens": [
+        {"t": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "べんとう", "g": "Lunchbox", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べたい", "r": "たべたい", "ruby": [["食", "た"], ["べたい", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ホテル", "g": "Hotel", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Hotel ist vor dem Bahnhof."
+    },
+    {
+      "tokens": [
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "たのしみ", "g": "Vorfreude", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜から",
+      "j": 5,
+      "de": "Ort + から: von … aus.",
+      "ex": "{東京|とうきょう}から{来|き}ました。",
+      "exDe": "Ich komme aus Tokio."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たい",
+      "j": 5,
+      "de": "Verbstamm + たい: möchte …",
+      "ex": "{水|みず}が{飲|の}みたいです。",
+      "exDe": "Ich möchte Wasser trinken."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "とうきょうからおおさかまで、どのくらいかかりますか。",
+      "qDe": "Wie lange dauert die Fahrt?",
+      "options": ["二時間", "十二時間半", "二時間半", "{三十分|さんじゅうふん}"],
+      "answer": 2,
+      "explain": "Satz 2: 2,5 Stunden.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Es fehlt die halbe Stunde.",
+          "ja": "半もあります。",
+          "stellen": [[1, "二時間半"]]
+        },
+        {
+          "de": "Zwölfeinhalb Stunden stimmen nicht.",
+          "ja": "十二時間半ではありません。",
+          "stellen": [[1, "二時間半"]]
+        },
+        {
+          "de": "Satz 2: 二時間半.",
+          "ja": "二時間半です。",
+          "stellen": [[1, "二時間半"]]
+        },
+        {
+          "de": "30 Minuten stimmen nicht.",
+          "ja": "三{十分|じゅうぶん}ではありません。",
+          "stellen": [[1, "二時間半"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "きっぷはどうやってかいましたか。",
+      "qDe": "Wie wurde die Karte gekauft?",
+      "options": ["ネットでかいました", "えきでかいました", "ホテルでかいました", "友だちにもらいました"],
+      "answer": 0,
+      "explain": "Satz 3: über das Internet.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Satz 3: インターネットでかいました.",
+          "ja": "インターネットでかいました。",
+          "stellen": [[2, "インターネットでかいました"]]
+        },
+        {
+          "de": "Am Bahnhof nicht.",
+          "ja": "えきではありません。",
+          "stellen": [[2, "インターネット"]]
+        },
+        {
+          "de": "Im Hotel nicht.",
+          "ja": "ホテルではありません。",
+          "stellen": [[6, "ホテル"]]
+        },
+        {
+          "de": "Ein Geschenk war es nicht.",
+          "ja": "もらったのではありません。",
+          "stellen": [[2, "かいました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "天気がよいと、何が見えますか。",
+      "qDe": "Was sieht man bei gutem Wetter?",
+      "options": ["うみ", "ホテル", "おおさかのお{城|しろ}", "ふじ山"],
+      "answer": 3,
+      "explain": "Satz 5: den Fuji.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das Meer kommt nicht vor.",
+          "ja": "うみはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Hotel steht am Bahnhof.",
+          "ja": "ホテルはえきの前です。",
+          "stellen": [[6, "ホテルはえきの前"]]
+        },
+        {
+          "de": "Eine Burg kommt nicht vor.",
+          "ja": "おしろはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 5: ふじ山が見えます.",
+          "ja": "ふじ山が見えます。",
+          "stellen": [[4, "ふじ山が見えます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「見えます」の{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „見えます“?",
+      "options": ["見に行きます", "{目|め}に入ります", "見せます", "見たいです"],
+      "answer": 1,
+      "explain": "見える = zu sehen sein.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das wäre „ansehen gehen“.",
+          "ja": "行く意味はありません。",
+          "stellen": [[4, "見えます"]]
+        },
+        {
+          "de": "見える: etwas ist sichtbar.",
+          "ja": "見ることができる、という意味です。",
+          "stellen": [[4, "見えます"]]
+        },
+        {
+          "de": "Das wäre „zeigen“.",
+          "ja": "見せる意味ではありません。",
+          "stellen": [[4, "見えます"]]
+        },
+        {
+          "de": "Das wäre ein Wunsch.",
+          "ja": "「たい」はありません。",
+          "stellen": [[4, "見えます"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

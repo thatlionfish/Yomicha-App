@@ -1,0 +1,146 @@
+{
+ "titel": "The day I forgot my bag",
+ "woerter": {
+  "Tasche": "bag",
+  "(Objekt)": "(object)",
+  "vergessen": "to forget",
+  "Tag": "day",
+  "Einkauf": "shopping",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen, fahren": "to go",
+  "Zeit, wenn": "time, when",
+  "(Thema)": "(topic)",
+  "Stoff, Tuch": "cloth",
+  "(Zugehörigkeit)": "(of)",
+  "bekommen, haben": "to come to have",
+  "tun, machen": "to do",
+  "Moment, Lage": "moment, situation",
+  "(Subjekt)": "(subject)",
+  "neulich": "the other day",
+  "das": "that",
+  "so, wie es ist": "as it is",
+  "immer": "always",
+  "Laden": "shop",
+  "hineingehen, eintreten": "to enter",
+  "(ganz, leider) tun": "to end up doing",
+  "Beutel, Tüte": "bag",
+  "kaufen": "to buy",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "Sache; das, was …": "thing; the act of …",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "gering": "slight",
+  "Geld": "money",
+  "auch, selbst": "even",
+  "(なんとなく = irgendwie)": "(なんとなく = somehow)",
+  "und": "and",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "(もったいない = schade drum)": "(もったいない = a waste)",
+  "nicht; es gibt nicht": "not; there is not",
+  "dort; そこで = deshalb": "there; そこで = so",
+  "Hand": "hand",
+  "tragen können": "to be able to carry",
+  "Anteil": "portion",
+  "nur": "only",
+  "tat, machte": "did",
+  "Korb": "basket",
+  "hineintun": "to put in",
+  "vor; vorher": "before; in front",
+  "wirklich": "truly",
+  "heute": "today",
+  "nötig": "necessary",
+  "wohl": "probably",
+  "oder": "or",
+  "überlegen": "to think",
+  "werden": "to become",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "wählen": "to choose",
+  "Süßigkeiten": "sweets",
+  "(Partikel: und)": "(particle: and)",
+  "Getränk": "drink",
+  "ursprünglich": "original",
+  "Ort": "place",
+  "zurücklegen": "to put back",
+  "übrig bleiben": "to be left over",
+  "Brot": "bread",
+  "Ei": "egg",
+  "Milch": "milk",
+  "(Vergangenheit)": "(past)",
+  "Zuhause": "home",
+  "heimkommen": "to come home",
+  "untersuchen": "to check",
+  "jener, dieser": "that",
+  "drei": "three",
+  "Reste": "leftovers",
+  "genügend": "sufficiently",
+  "Mahlzeit": "meal",
+  "machen können": "can make",
+  "unpraktisch": "inconvenient",
+  "Ereignis": "event",
+  "man selbst, eigen": "oneself, own",
+  "Art einzukaufen": "way of buying",
+  "überdenken": "to rethink",
+  "Anlass": "occasion",
+  "weil": "because",
+  "es gibt, sein": "there is, to be"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer not buy a bag?",
+   "erklaerung": "Sentence 3: even a small sum felt wasteful.",
+   "gruende": [
+    "Bags are for sale.",
+    "No friend appears.",
+    "It restates feeling the money would be wasted.",
+    "The writer does shop."
+   ]
+  },
+  {
+   "frage": "What was the result of buying only what one could carry?",
+   "erklaerung": "Sentence 6: the usual extras stayed in the shop.",
+   "gruende": [
+    "Usual sweets and drinks were put back.",
+    "No sore hands are mentioned.",
+    "No second trip occurs.",
+    "Only basics were bought."
+   ]
+  },
+  {
+   "frage": "What are 'those three'?",
+   "erklaerung": "Sentence 6: milk, eggs and bread.",
+   "gruende": [
+    "Cooked-ahead food is not mentioned.",
+    "Nothing was given free.",
+    "Those stayed in the shop.",
+    "It means milk, eggs and bread from the sentence before."
+   ]
+  },
+  {
+   "frage": "What is the writer's point?",
+   "erklaerung": "Sentence 8: the inconvenience prompted a rethink.",
+   "gruende": [
+    "Buying bags is not recommended.",
+    "It restates the final sentence.",
+    "Shopping lists are not mentioned.",
+    "A second bag is not suggested."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "まま: leaving something as it is.",
+   "beispiel": "I fell asleep with my glasses on."
+  },
+  "g2": {
+   "bedeutung": "ことにする: decide to.",
+   "beispiel": "I decided to walk every morning."
+  }
+ },
+ "saetze": {
+  "2": "I could simply buy a bag, but even that small amount somehow seemed a waste.",
+  "3": "So I decided to buy only what I could carry in my hands.",
+  "4": "Then I started asking myself, before putting anything in the basket, \"Do I really need this today?\"",
+  "5": "After putting back the sweets and drinks I'd normally pick, only bread, eggs and milk were left.",
+  "6": "When I checked at home, those three plus leftovers were plenty to make a meal.",
+  "7": "An inconvenient mishap became a chance to rethink how I shop."
+ }
+}

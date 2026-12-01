@@ -1,0 +1,109 @@
+{
+ "titel": "Email untuk Ibu",
+ "woerter": {
+  "(meine) Mutter": "ibu(ku)",
+  "an": "untuk",
+  "(Zugehörigkeit)": "(dari)",
+  "E-Mail": "email",
+  "Mutter": "ibu",
+  "(おげんきですか = wie geht es?)": "(おげんきですか = apa kabar?)",
+  "ist": "adalah",
+  "oder": "atau",
+  "hier bei uns": "di sini",
+  "(Thema)": "(topik)",
+  "jeden Tag": "setiap hari",
+  "gut": "enak, harum",
+  "Wetter": "cuaca",
+  "letzte Woche": "minggu lalu",
+  "aus": "dari",
+  "Bahnhof": "stasiun",
+  "vor; vorher": "di depan; sebelum",
+  "Café": "kafe",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "Nebenjob": "kerja paruh waktu",
+  "(Objekt)": "(objek)",
+  "tun, machen": "melakukan",
+  "Laden": "toko",
+  "Mensch, Person": "orang",
+  "alle": "semua",
+  "freundlich, lieb": "ramah, baik hati",
+  "August": "Agustus",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(hin)gehen": "pergi",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = satu minggu)",
+  "freier Tag, Ferien": "hari libur",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "jener, dieser": "itu",
+  "(時には = manchmal)": "(waktu itu)",
+  "nach Hause kommen": "pulang",
+  "lecker": "enak",
+  "Süßigkeiten": "camilan manis",
+  "kaufen": "membeli",
+  "außerdem; wieder": "lagi",
+  "Anruf": "telepon",
+  "Ihre Gesundheit": "kesehatan Anda",
+  "(気をつける = aufpassen)": "(気をつける = berhati-hati)",
+  "befestigen": "memasang",
+  "bitte": "tolong",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya"
+ },
+ "fragen": [
+  {
+   "frage": "Sekarang penulis sedang apa?",
+   "erklaerung": "Kalimat 3: kerja paruh waktu di kafe.",
+   "gruende": [
+    "Mengajar tidak disebut.",
+    "Benar: ia bekerja paruh waktu di kafe.",
+    "Stasiun hanya menunjukkan lokasi.",
+    "Itu bukan toko ibu."
+   ]
+  },
+  {
+   "frage": "Kapan penulis pulang?",
+   "erklaerung": "Kalimat 5: saat libur seminggu di bulan Agustus.",
+   "gruende": [
+    "Minggu lalu adalah awal kerja.",
+    "Tidak disebut tiap minggu.",
+    "Benar: pada libur bulan Agustus.",
+    "Januari tidak disebut."
+   ]
+  },
+  {
+   "frage": "Orang di toko seperti apa?",
+   "erklaerung": "Kalimat 4: baik hati.",
+   "gruende": [
+    "Tidak disebut menakutkan.",
+    "Pendiam tidak disebut.",
+    "Usia tidak disebut.",
+    "Benar: semuanya baik."
+   ]
+  },
+  {
+   "frage": "Bagaimana membaca 毎日?",
+   "erklaerung": "毎日 dibaca まいにち.",
+   "gruende": [
+    "Benar: まいにち artinya setiap hari.",
+    "まいあさ adalah setiap pagi.",
+    "いちにち adalah satu hari.",
+    "まいばん adalah setiap malam."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata kerja (bentuk て) + いる: sedang / rutin",
+   "beispiel": "Kakak saya bekerja di bank."
+  },
+  "g2": {
+   "bedeutung": "Klausa + から: karena",
+   "beispiel": "Karena tidak ada waktu, saya buru-buru."
+  }
+ },
+ "saetze": {
+  "1": "Di sini cuacanya cerah setiap hari.",
+  "2": "Sejak minggu lalu saya kerja paruh waktu di kafe depan stasiun.",
+  "3": "Semua orang di sana ramah.",
+  "4": "Bulan Agustus saya libur seminggu, jadi saya akan pulang."
+ }
+}

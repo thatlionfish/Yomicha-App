@@ -1,0 +1,122 @@
+{
+ "titel": "How to put out rubbish",
+ "woerter": {
+  "(in について) über": "(in について) about",
+  "über, zu": "about",
+  "bisher": "until now",
+  "bitte": "please",
+  "Müll": "rubbish",
+  "Art, etwas hinauszustellen": "way of putting out",
+  "Wohnhaus, Mietshaus": "block of flats",
+  "alle (höflich)": "everyone",
+  "Mitteilung": "notice",
+  "mitteilen": "to inform",
+  "tun, machen": "to do",
+  "nächsten Monat": "next month",
+  "der Erste (des Monats)": "the first (of the month)",
+  "Plastik": "plastic",
+  "hinausstellen": "to put out",
+  "Wochentag": "day of the week",
+  "sich ändern": "to change",
+  "jetzt": "now",
+  "Dienstag": "Tuesday",
+  "von nun an": "from now on",
+  "Freitag": "Friday",
+  "werden": "to become",
+  "Morgen": "morning",
+  "halb neun": "half past eight",
+  "acht": "eight",
+  "Uhr": "o'clock",
+  "halb": "half",
+  "bis spätestens": "by (no later than)",
+  "Inneres": "inside",
+  "nachdem": "after",
+  "zu sehen sein": "to be visible",
+  "Beutel, Tüte": "bag",
+  "hineintun": "to put in",
+  "der Tag davor": "the day before",
+  "vorher": "before",
+  "Tag": "day",
+  "Nacht, Abend": "night",
+  "Vogel": "bird",
+  "öffnen": "to open",
+  "Sache; 〜ことがある = manchmal": "thing; 〜ことがある = sometimes",
+  "es gibt; vorkommen": "there is; to happen",
+  "weil": "because",
+  "lassen, aufhören": "to stop, to refrain",
+  "schmutzig werden": "to get dirty",
+  "Ding": "thing",
+  "Wasser": "water",
+  "waschen": "to wash",
+  "verstehen": "to understand",
+  "nebenan": "next door",
+  "Haus": "house",
+  "wohnen": "to live",
+  "Vermieterin, Vermieter": "landlord, landlady",
+  "Yamashita (Familienname)": "Yamashita (family name)",
+  "fragen": "to ask"
+ },
+ "fragen": [
+  {
+   "frage": "From next month, when do you put out plastic rubbish?",
+   "erklaerung": "Sentences 3 and 4: the new day is Friday, in the morning by 8:30.",
+   "gruende": [
+    "Tuesday was the old day.",
+    "Thursday night would be the evening before – exactly what you must not do.",
+    "The new day is Friday, and you put it out in the morning.",
+    "It must be out by 8:30 a.m.; the evening is too late."
+   ]
+  },
+  {
+   "frage": "Why must you not put rubbish out the evening before?",
+   "erklaerung": "Sentence 5: birds sometimes open the bags.",
+   "gruende": [
+    "It restates 鳥がふくろを開けることがあります.",
+    "Whether anyone is asleep is not mentioned.",
+    "Rain is not mentioned.",
+    "Dark roads are not mentioned."
+   ]
+  },
+  {
+   "frage": "What do you do with dirty items?",
+   "erklaerung": "Sentence 6: rinse with water first, then put it in.",
+   "gruende": [
+    "A separate bag is not required.",
+    "Tuesday no longer applies, and nothing goes in unwashed.",
+    "You only go to the landlord with questions.",
+    "きれいにしてから restates 水であらったあとで."
+   ]
+  },
+  {
+   "frage": "What does 八時半までに mean?",
+   "erklaerung": "までに = by that time at the latest.",
+   "gruende": [
+    "After 8:30 is too late.",
+    "までに: at that time or earlier.",
+    "Earlier is fine too.",
+    "“From 8:30” would be 八時半から."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + について: “about …”.",
+   "beispiel": "I will talk about Japanese culture."
+  },
+  "g2": {
+   "bedeutung": "Time + までに: by that time at the latest.",
+   "beispiel": "Please come back by five."
+  },
+  "g3": {
+   "bedeutung": "Dictionary form + ことがある: “it sometimes happens that …”.",
+   "beispiel": "In winter the trains sometimes stop."
+  }
+ },
+ "saetze": {
+  "2": "It has been Tuesday, but from now on it will be Friday.",
+  "3": "Please put it out in a see-through bag by 8:30 in the morning.",
+  "4": "Please don't put it out the night before, because birds may open the bags.",
+  "5": "Please rinse dirty items with water before putting them in.",
+  "6": "If you have questions, please ask the landlord, Yamashita, who lives next door."
+ }
+}

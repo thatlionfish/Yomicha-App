@@ -1,0 +1,367 @@
+{
+  "id": "bib-3-misoshiru-3",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Misosuppe ist nicht gleich Misosuppe",
+  "title": [
+    {"t": "地方", "r": "ちほう", "g": "Region", "j": 3},
+    {"t": "で"},
+    {"t": "ちがう", "g": "anders sein", "j": 5},
+    {"t": "みそ汁", "r": "みそしる", "ruby": [["みそ", ""], ["汁", "しる"]], "g": "Misosuppe"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みそ汁", "r": "みそしる", "ruby": [["みそ", ""], ["汁", "しる"]], "g": "Misosuppe"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "飲まれる", "r": "のまれる", "ruby": [["飲", "の"], ["まれる", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "スープ", "g": "Suppe", "j": 3},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "毎日", "r": "まいにち", "g": "täglich", "j": 5},
+        {"t": "の"},
+        {"t": "ように", "b": "よう", "g": "wie; ように = wie", "j": 4},
+        {"t": "口", "r": "くち", "g": "口にする = zu sich nehmen", "j": 5},
+        {"t": "に"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "は"},
+        {"t": "地方", "r": "ちほう", "g": "Region", "j": 3, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "よって", "b": "よる", "g": "によって = je nach", "j": 5, "gr": "g1"},
+        {"t": "かなり", "g": "ziemlich", "j": 3},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まず", "g": "zunächst", "j": 4},
+        {"t": "、"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "の"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "や"},
+        {"t": "あまさ", "g": "Süße"},
+        {"t": "が"},
+        {"t": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zunächst unterscheiden sich Farbe und Süße des verwendeten Misos."
+    },
+    {
+      "tokens": [
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "地方", "r": "ちほう", "g": "Region", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "しおからい", "g": "salzig", "j": 2},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "、"},
+        {"t": "西", "r": "にし", "g": "Westen", "j": 5},
+        {"t": "の"},
+        {"t": "地方", "r": "ちほう", "g": "Region", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "白くて", "r": "しろくて", "ruby": [["白", "しろ"], ["くて", ""]], "b": "白い", "g": "weiß", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "あまい", "g": "süß", "j": 5},
+        {"t": "みそ", "g": "Miso-Paste", "j": 4},
+        {"t": "が"},
+        {"t": "好まれる", "r": "このまれる", "ruby": [["好", "この"], ["まれる", ""]], "b": "好む", "g": "beliebt sein", "j": 3, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In kalten Gegenden bevorzugt man angeblich salziges rotes Miso, im Westen helles, leicht süßes Miso."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "に"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "も"},
+        {"t": "さまざまで", "b": "さまざま", "g": "vielfältig", "j": 3},
+        {"t": "、"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "や"},
+        {"t": "かい", "g": "Muscheln", "j": 5},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "の"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel", "j": 5},
+        {"t": "所", "r": "ところ", "g": "Ort", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "きのこ", "g": "Pilze"},
+        {"t": "を"},
+        {"t": "よく", "g": "oft; gut", "j": 5},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Auch die Einlagen sind vielfältig: Am Meer nimmt man oft Fisch und Muscheln, in bergigen Gegenden Pilze."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "に"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "一人", "r": "ひとり", "g": "allein", "j": 5},
+        {"t": "で"},
+        {"t": "暮らし", "r": "くらし", "ruby": [["暮", "く"], ["らし", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が"},
+        {"t": "アパート", "g": "Wohnung", "j": 5},
+        {"t": "で"},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "kochen", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "みそ汁", "r": "みそしる", "ruby": [["みそ", ""], ["汁", "しる"]], "g": "Misosuppe"},
+        {"t": "を"},
+        {"t": "飲んで", "r": "のんで", "ruby": [["飲", "の"], ["んで", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "おどろいた", "b": "おどろく", "g": "staunen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich nach Studienbeginn anfing, allein zu leben, trank ich bei Freunden in der Wohnung eine Misosuppe und staunte."
+    },
+    {
+      "tokens": [
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "と"},
+        {"t": "まったく", "g": "ganz und gar", "j": 3},
+        {"t": "ちがっていた", "b": "ちがう", "g": "anders sein", "j": 5},
+        {"t": "から"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Denn sie schmeckte völlig anders als bei mir zu Hause."
+    },
+    {
+      "tokens": [
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "の"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "土地", "r": "とち", "g": "Gegend", "j": 3, "gr": "g3"},
+        {"t": "や", "gr": "g3"},
+        {"t": "家ごと", "r": "いえごと", "ruby": [["家", "いえ"], ["ごと", ""]], "g": "Zuhause", "gr": "g3"},
+        {"t": "の"},
+        {"t": "形", "r": "かたち", "g": "Art, Form", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と"},
+        {"t": "知って", "r": "しって", "ruby": [["知", "し"], ["って", ""]], "b": "知る", "g": "erfahren", "j": 5},
+        {"t": "、"},
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Essen", "j": 5},
+        {"t": "の"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "schön, unterhaltsam", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Seit ich weiß, dass selbst ein Gericht mit demselben Namen je nach Gegend und Familie eigene Formen hat, rede ich gern über Essen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "Nomen + によって: je nach …",
+      "ex": "{国|くに}によって、{習慣|しゅうかん}がちがう。",
+      "exDe": "Je nach Land sind die Sitten verschieden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜という",
+      "j": 3,
+      "de": "Satz + という: man sagt, dass …",
+      "ex": "この{村|むら}の{米|こめ}はおいしいという。",
+      "exDe": "Der Reis aus diesem Dorf soll gut sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ごと",
+      "j": 3,
+      "de": "Nomen + ごと: jede(s) … für sich.",
+      "ex": "クラスごとに{写真|しゃしん}をとる。",
+      "exDe": "Es wird klassenweise fotografiert."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "地方によるちがいとして、本文で{述|の}べられていないものはどれか。",
+      "qDe": "Welcher regionale Unterschied wird NICHT genannt?",
+      "options": ["みその色", "みそのあまさ", "中に入れる食べ物", "みそ{汁|しる}を飲む時間"],
+      "answer": 3,
+      "explain": "Von der Essenszeit steht nichts da.",
+      "evidence": [2, 3, 4],
+      "why": [
+        {
+          "de": "Wird genannt: Farbe.",
+          "ja": "色がちがうと書いています。",
+          "stellen": [[2, "みその色やあまさ"]]
+        },
+        {
+          "de": "Wird genannt: Süße.",
+          "ja": "あまさがちがうと書いています。",
+          "stellen": [[2, "みその色やあまさ"]]
+        },
+        {
+          "de": "Wird genannt: Einlagen.",
+          "ja": "入れる物がちがいます。",
+          "stellen": [[4, "中に入れる物もさまざま"]]
+        },
+        {
+          "de": "Über die Uhrzeit steht nichts im Text.",
+          "ja": "時間の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "海の近くの地方で、みそ{汁|しる}によく入れるのは、どんな物か。",
+      "qDe": "Was kommt am Meer oft in die Suppe?",
+      "options": ["山でとれる食べ物", "水の中でとれる食べ物", "肉を使った食べ物", "あまいくだもの"],
+      "answer": 1,
+      "explain": "Satz 5: Fisch und Muscheln.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die gehören zu den Bergregionen.",
+          "ja": "山のきのこは山の地方です。",
+          "stellen": [[4, "山の多い所ではきのこ"]]
+        },
+        {
+          "de": "Fisch und Muscheln kommen aus dem Wasser.",
+          "ja": "魚やかいです。",
+          "stellen": [[4, "海の近くでは魚やかい"]]
+        },
+        {
+          "de": "Fleisch kommt nicht vor.",
+          "ja": "肉の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Obst kommt nicht vor.",
+          "ja": "くだものは出てきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がおどろいたのは、なぜか。",
+      "qDe": "Warum war die schreibende Person überrascht?",
+      "options": ["友だちの一ぱいが、育った家で飲んでいたものと大きくちがったから", "友だちが料理できることを知らなかったから", "友だちがみそを使わずに作ったから", "一人で暮らすのが初めてだったから"],
+      "answer": 0,
+      "explain": "Sätze 6 und 7: Der Geschmack war ganz anders als zu Hause.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Umschreibt 自分の家の味とまったくちがっていた.",
+          "ja": "家の味とちがったからです。",
+          "stellen": [[6, "自分の家の味とまったくちがっていた"]]
+        },
+        {
+          "de": "Das Kochen selbst war nicht das Erstaunliche.",
+          "ja": "味がおどろきの理由です。",
+          "stellen": [[6, "味とまったくちがっていた"]]
+        },
+        {
+          "de": "Es war Misosuppe, also mit Miso.",
+          "ja": "みそ{汁|しる}でした。",
+          "stellen": [[5, "作ってくれたみそ汁"]]
+        },
+        {
+          "de": "Das Alleinleben ist nur der Zeitpunkt.",
+          "ja": "それは理由ではありません。",
+          "stellen": [[5, "一人で暮らし始めたころ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung?",
+      "options": ["みそ{汁|しる}は、どこでも同じ味にするべきだ", "{自分|じぶん}の家のみそ{汁|しる}が、いちばんおいしい", "地方や家庭のちがいを知ると、会話の楽しみがふえる", "若い人は、みそ{汁|しる}を作らなくなった"],
+      "answer": 2,
+      "explain": "Satz 8: Unterschiede kennen macht Gespräche schön.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Vielfalt wird begrüßt.",
+          "ja": "ちがいを楽しんでいます。",
+          "stellen": [[7, "土地や家ごとの形がある"]]
+        },
+        {
+          "de": "Eine Rangfolge wird nicht gemacht.",
+          "ja": "どれが一番かは書いていません。",
+          "stellen": [[6, "自分の家の味"]]
+        },
+        {
+          "de": "Umschreibt 話をするのが楽しくなった.",
+          "ja": "食べ物の話が楽しくなりました。",
+          "stellen": [[7, "食べ物の話をするのが楽しくなった"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "若い人の話ではありません。",
+          "stellen": [[5, "友だちがアパートで作ってくれた"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

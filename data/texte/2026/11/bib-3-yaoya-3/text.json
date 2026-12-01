@@ -1,0 +1,315 @@
+{
+  "id": "bib-3-yaoya-3",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Im Gemüseladen nachfragen",
+  "title": [
+    {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen", "j": 5},
+    {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取った", "r": "とった", "ruby": [["取", "と"], ["った", ""]], "b": "取る", "g": "年を取る = alt werden", "j": 5},
+        {"t": "夫婦", "r": "ふうふ", "g": "Ehepaar", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "やっている", "b": "やる", "g": "(Laden) führen", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In der Nachbarschaft gibt es einen kleinen Gemüseladen, den ein älteres Ehepaar führt."
+    },
+    {
+      "tokens": [
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "品物", "r": "しなもの", "g": "Waren", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "種類", "r": "しゅるい", "g": "Art", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ならんでいる", "b": "ならぶ", "g": "aufgereiht sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Auswahl ist kleiner als im Supermarkt, aber es liegt immer frische Ware aus."
+    },
+    {
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "みどり色", "r": "みどりいろ", "ruby": [["みどり", ""], ["色", "いろ"]], "g": "grün"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見つけた", "r": "みつけた", "ruby": [["見", "み"], ["つけた", ""]], "b": "見つける", "g": "entdecken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "どう", "g": "wie", "j": 5, "gr": "g1"},
+        {"t": "やって", "b": "やる", "g": "(やってくる = kommen)", "j": 5, "gr": "g1"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "と", "g": "und"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "おくさん", "g": "Ehefrau (des Inhabers)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "仕方", "r": "しかた", "g": "Art und Weise; 仕方がない = nichts zu machen", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, lehren", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "(für mich) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als ich fragte, wie man es isst, erklärte mir die Frau gleich zwei Zubereitungsarten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "とおり", "g": "so wie", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "バター", "g": "Butter", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "やいて", "b": "やく", "g": "braten", "j": 4},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "ずっと", "g": "viel (mehr); die ganze Zeit", "j": 3},
+        {"t": "おいしかった", "b": "おいしい", "g": "lecker", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als ich es wie beschrieben in Butter briet, schmeckte es viel besser als erwartet."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "以来", "r": "いらい", "g": "seitdem", "j": 3},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "するように", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Seitdem frage ich immer nach, wenn es ein unbekanntes Gemüse gibt."
+    },
+    {
+      "tokens": [
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ついで", "g": "(ついでに) bei der Gelegenheit", "j": 2, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "広がる", "r": "ひろがる", "ruby": [["広", "ひろ"], ["がる", ""]], "g": "sich ausbreiten", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おもしろい", "g": "interessant", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es ist schön, dass sich der Speiseplan zu Hause allein durch ein kleines Gespräch beim Einkaufen erweitert."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜どうやって〜のか",
+      "j": 3,
+      "de": "„wie … denn“ (indirekte Frage).",
+      "ex": "どうやって{作|つく}るのか{知|し}りたい。",
+      "exDe": "Ich möchte wissen, wie man das macht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ついでに",
+      "j": 3,
+      "de": "„bei der Gelegenheit …“.",
+      "ex": "{散歩|さんぽ}のついでにパンを{買|か}う。",
+      "exDe": "Beim Spaziergang kaufe ich gleich Brot."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このやさいの店は、どんな店か。",
+      "qDe": "Was ist das für ein Laden?",
+      "options": ["若い人が最近始めた、料理の店だ。", "大きくて、何でも安く売っている。", "めずらしいやさいだけを売っている。", "品の数は多くないが、{新鮮|しんせん}なやさいがある。"],
+      "answer": 3,
+      "explain": "Satz 2: weniger Auswahl, aber frisch.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Er gehört einem älteren Ehepaar.",
+          "ja": "年を取った夫婦の店です。",
+          "stellen": [[0, "年を取った夫婦"]]
+        },
+        {
+          "de": "Der Laden ist klein.",
+          "ja": "小さな店です。",
+          "stellen": [[0, "小さなやさいの店"]]
+        },
+        {
+          "de": "Dass es nur Seltenes gibt, steht nicht da.",
+          "ja": "めずらしいやさいだけではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Wenig Sorten, neue Ware“ ist umschrieben.",
+          "ja": "種類は少ないですが、新しいです。",
+          "stellen": [[1, "種類は少ないが、いつも新しい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "おくさんは、何をしてくれたか。",
+      "qDe": "Was tat die Ladenbesitzerin?",
+      "options": ["料理を作って、家まで持って来てくれた。", "やさいの食べ方を、二通り説明してくれた。", "やさいを二つ、ただでくれた。", "バターを安く売ってくれた。"],
+      "answer": 1,
+      "explain": "Satz 4: zwei Zubereitungsarten erklärt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Geliefert wurde nichts.",
+          "ja": "家へ持って来た話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Zwei Zubereitungen“ ist umschrieben.",
+          "ja": "料理の仕方を二つ教えました。",
+          "stellen": [[3, "料理の仕方を二つも教えて"]]
+        },
+        {
+          "de": "Die Zwei bezieht sich auf die Rezepte.",
+          "ja": "二つは料理の仕方の数です。",
+          "stellen": [[3, "仕方を二つ"]]
+        },
+        {
+          "de": "Butter wird nicht dort gekauft.",
+          "ja": "バターを買う話はありません。",
+          "stellen": [[4, "バターでやいて"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "バターでやいたやさいは、どうだったか。",
+      "qDe": "Wie schmeckte es?",
+      "options": ["考えていたよりも、はるかに味がよかった。", "かたくて、食べるのが大変だった。", "味はよかったが、もう作りたくないと思った。", "思ったとおり、あまりおいしくなかった。"],
+      "answer": 0,
+      "explain": "Satz 5: viel besser als gedacht.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "„Viel besser als gedacht“ ist umschrieben.",
+          "ja": "思ったよりおいしかったです。",
+          "stellen": [[4, "思ったよりずっとおいしかった"]]
+        },
+        {
+          "de": "Von Härte steht nichts da.",
+          "ja": "かたさの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Seitdem fragt die Person gern nach.",
+          "ja": "それからも楽しんでいます。",
+          "stellen": [[5, "必ず質問するように"]]
+        },
+        {
+          "de": "Es schmeckte gut.",
+          "ja": "おいしかったと書いてあります。",
+          "stellen": [[4, "おいしかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がおもしろいと感じているのは、どんなことか。",
+      "qDe": "Was findet die Person interessant?",
+      "options": ["夫婦が、毎日違う服を着ていること。", "スーパーより、いつも値段が安いこと。", "{短|みじか}い会話から、家で食べる料理が増えること。", "知らないやさいが、すぐに売れてしまうこと。"],
+      "answer": 2,
+      "explain": "Satz 7: Ein kurzes Gespräch erweitert den Speiseplan.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Kleidung kommt nicht vor.",
+          "ja": "服の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Preise werden nicht verglichen.",
+          "ja": "値段の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "„Menü wird breiter“ wird zu „mehr Gerichte“.",
+          "ja": "少し話すと、料理が増えます。",
+          "stellen": [[6, "少し話すだけで、家のメニューが広がる"]]
+        },
+        {
+          "de": "Vom schnellen Ausverkauf steht nichts da.",
+          "ja": "売れる速さの話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

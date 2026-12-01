@@ -1,0 +1,398 @@
+{
+  "id": "bib-5-wasureru-5",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 5,
+  "titleDe": "Wozu das Vergessen gut ist",
+  "title": [
+    {"t": "忘れる", "r": "わすれる", "ruby": [["忘", "わす"], ["れる", ""]], "g": "vergessen", "j": 5},
+    {"t": "こと", "g": "Sache; das, was …", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "こなかっ", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "、"},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "忘れかけ", "r": "わすれかけ", "ruby": [["忘", "わす"], ["れかけ", ""]], "b": "忘れかける", "g": "beinahe vergessen"},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "もの忘れ", "r": "ものわすれ", "ruby": [["もの", ""], ["忘", "わす"], ["れ", ""]], "g": "Vergesslichkeit"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
+        {"t": "なくしたい", "b": "なくす", "g": "verlieren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3, "gr": "g1"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "脳", "r": "のう", "g": "Gehirn", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "忘れる", "r": "わすれる", "ruby": [["忘", "わす"], ["れる", ""]], "g": "vergessen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "欠かせない", "r": "かかせない", "ruby": [["欠", "か"], ["かせない", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "働き", "r": "はたらき", "ruby": [["働", "はたら"], ["き", ""]], "g": "Funktion", "j": 3},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Dabei soll das Vergessen für das Gehirn auch eine unverzichtbare Funktion sein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "耳", "r": "みみ", "g": "Ohr; 耳をすます = lauschen", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "非常に", "r": "ひじょうに", "ruby": [["非常", "ひじょう"], ["に", ""]], "b": "非常", "g": "äußerst", "j": 3},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Informationen, die über Augen und Ohren hereinkommen, sind schon an einem einzigen Tag sehr zahlreich."
+    },
+    {
+      "tokens": [
+        {"t": "もし", "g": "falls", "j": 4},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "強さ", "r": "つよさ", "ruby": [["強", "つよ"], ["さ", ""]], "g": "Stärke"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "残ったら", "r": "のこったら", "ruby": [["残", "のこ"], ["ったら", ""]], "b": "残る", "g": "bleiben", "j": 4},
+        {"t": "、"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "探し出す", "r": "さがしだす", "ruby": [["探", "さが"], ["し", ""], ["出", "だ"], ["す", ""]], "g": "herausfinden, suchen"},
+        {"t": "のに", "g": "um zu; obwohl"},
+        {"t": "苦労", "r": "くろう", "g": "Mühe", "j": 3},
+        {"t": "するだろう", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bliebe das alles wie in einem Computer gleich stark erhalten, hätte man Mühe, das Wichtige herauszufinden."
+    },
+    {
+      "tokens": [
+        {"t": "いらない", "b": "いる", "g": "unnötig", "j": 5},
+        {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "薄れて", "r": "うすれて", "ruby": [["薄", "うす"], ["れて", ""]], "b": "薄れる", "g": "verblassen"},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "から", "g": "aus", "gr": "g2"},
+        {"t": "こそ", "g": "gerade, eben", "gr": "g2"},
+        {"t": "、"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "記憶", "r": "きおく", "g": "Gedächtnis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り出しやすく", "r": "とりだしやすく", "ruby": [["取", "と"], ["り", ""], ["出", "だ"], ["しやすく", ""]], "b": "取り出しやすい", "g": "leicht abrufbar"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Gerade weil unnötige Informationen verblassen, lassen sich nötige Erinnerungen leichter abrufen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "つらい", "g": "mühsam", "j": 3},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "細かい", "r": "こまかい", "ruby": [["細", "こま"], ["かい", ""]], "g": "genau, klein", "j": 4},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ぼやけて", "b": "ぼやける", "g": "verschwimmen", "j": 1},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守る", "r": "まもる", "ruby": [["守", "まも"], ["る", ""]], "g": "schützen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "つながる", "g": "führen zu", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Auch dass die Einzelheiten schmerzlicher Ereignisse verschwimmen, hilft, die Seele zu schützen."
+    },
+    {
+      "tokens": [
+        {"t": "もちろん", "g": "selbstverständlich", "j": 4},
+        {"t": "、"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "差し支える", "r": "さしつかえる", "ruby": [["差", "さ"], ["し", ""], ["支", "つか"], ["える", ""]], "g": "stören, behindern", "j": 1},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "変化", "r": "へんか", "g": "Wandel", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "、"},
+        {"t": "早めに", "r": "はやめに", "ruby": [["早", "はや"], ["めに", ""]], "b": "早め", "g": "etwas früher"},
+        {"t": "専門家", "r": "せんもんか", "g": "Fachleute"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "相談", "r": "そうだん", "g": "um Rat fragen", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "ほう", "g": "Seite; ほうがいい = es ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Treten freilich Veränderungen auf, die den Alltag beeinträchtigen, sollte man früh Fachleute zurate ziehen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "ささい", "g": "geringfügig"},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "度忘れ", "r": "どわすれ", "ruby": [["度忘", "どわす"], ["れ", ""]], "g": "kurzer Aussetzer", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "すぎる", "g": "zu (sehr)", "j": 4},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Sich über jedes kleine Entfallen zu sorgen ist aber wohl nicht nötig."
+    },
+    {
+      "tokens": [
+        {"t": "覚えられない", "r": "おぼえられない", "ruby": [["覚", "おぼ"], ["えられない", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "残念がる", "r": "ざんねんがる", "ruby": [["残念", "ざんねん"], ["がる", ""]], "g": "bedauern"},
+        {"t": "より", "g": "(〜より = statt)"},
+        {"t": "、"},
+        {"t": "メモ", "g": "Notiz", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "覚えて", "r": "おぼえて", "ruby": [["覚", "おぼ"], ["えて", ""]], "b": "覚える", "g": "sich merken", "j": 5},
+        {"t": "おきたい", "b": "おく", "g": "(vorsorglich) tun", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使いたい", "r": "つかいたい", "ruby": [["使", "つか"], ["いたい", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Statt zu bedauern, was ich mir nicht merken kann, möchte ich mit Hilfe von Notizen meine Zeit dem widmen, was ich wirklich behalten will."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に違いない",
+      "j": 2,
+      "de": "„sicherlich, ganz bestimmt“.",
+      "ex": "あの{人|ひと}は{学生|がくせい}に{違|ちが}いない。",
+      "exDe": "Die Person studiert bestimmt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜からこそ",
+      "j": 2,
+      "de": "„gerade weil“.",
+      "ex": "{家族|かぞく}だからこそ、{言|い}えないこともある。",
+      "exDe": "Gerade weil es die Familie ist, bleibt manches ungesagt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "いらない情報が薄れることには、どんな利点があるか。",
+      "qDe": "Welchen Nutzen hat das Verblassen?",
+      "options": ["目や耳から入る情報の量が、少なくなる。", "人の名前を、一度聞くだけで覚えられる。", "つらい経験を、細かく思い出せるようになる。", "大切なことを、すぐに引き出せるようになる。"],
+      "answer": 3,
+      "explain": "Satz 6: Wichtiges lässt sich leichter abrufen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Menge der eingehenden Reize ändert sich nicht.",
+          "ja": "入る量は変わりません。",
+          "stellen": [[3, "非常に多い"]]
+        },
+        {
+          "de": "Das wird nicht behauptet.",
+          "ja": "一度で覚える話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade die Details verschwimmen.",
+          "ja": "細かい{部分|ぶぶん}はぼやけます。",
+          "stellen": [[6, "細かい部分がぼやけて"]]
+        },
+        {
+          "de": "Das umschreibt: Nötiges ist leichter hervorzuholen.",
+          "ja": "必要な{記憶|きおく}を取り出しやすくなります。",
+          "stellen": [[5, "必要な記憶を取り出しやすくなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「そのすべて」とは、何を指すか。",
+      "qDe": "Worauf bezieht sich „all das“?",
+      "options": ["これまでにした約束の内容の全部。", "感覚を通して受け取る、多くの知らせ。", "忘れてしまった人の名前の{一覧|いちらん}。", "専門家に相談した回数の合計。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: alle über Augen und Ohren eingehenden Informationen.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Von Verabredungen ist hier nicht die Rede.",
+          "ja": "約束の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Informationen über Augen und Ohren.",
+          "ja": "目や耳から入る情報のことです。",
+          "stellen": [[3, "目や耳から入る情報"]]
+        },
+        {
+          "de": "Namen sind nur das Beispiel am Anfang.",
+          "ja": "名前の話は最初の例です。",
+          "stellen": []
+        },
+        {
+          "de": "Das wäre sinnlos im Zusammenhang.",
+          "ja": "相談の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "専門家への相談がすすめられているのは、どんな場合か。",
+      "qDe": "Wann soll man Fachleute aufsuchen?",
+      "options": ["日常の暮らしに困るような{異変|いへん}が現れた場合。", "有名な人の名前が、{一瞬|いっしゅん}出てこなかった場合。", "つらい出来事を、少しずつ忘れていく場合。", "覚えたいことが、急に増えてしまった場合。"],
+      "answer": 0,
+      "explain": "Satz 8: wenn der Alltag beeinträchtigt wird.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das umschreibt Veränderungen, die den Alltag stören.",
+          "ja": "生活に困る変化があるときです。",
+          "stellen": [[7, "生活に差し支えるほど"]]
+        },
+        {
+          "de": "Kleine Aussetzer sind gerade kein Anlass.",
+          "ja": "度忘れは気にしすぎなくていいです。",
+          "stellen": [[8, "ささいな度忘れ"]]
+        },
+        {
+          "de": "Das gilt als schützend.",
+          "ja": "それは心を守ります。",
+          "stellen": [[6, "心を守る"]]
+        },
+        {
+          "de": "Mehr Lernstoff ist kein Grund.",
+          "ja": "覚えたいことが増える話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者が言いたいことは何か。",
+      "qDe": "Was will der Verfasser sagen?",
+      "options": ["もの忘れは、どんな場合も病気のしるしである。", "努力すれば、何も忘れない頭を作ることができる。", "忘れることを恐れすぎず、大事なことに力を向けたい。", "覚える情報を増やすほど、生活は豊かになる。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 10: Vergessen ist nützlich; die Zeit lieber Wichtigem widmen.",
+      "evidence": [2, 8, 9],
+      "why": [
+        {
+          "de": "Der Text unterscheidet harmlose Lücken von ernsten.",
+          "ja": "全部が病気ではありません。",
+          "stellen": [[8, "気にしすぎる必要はない"]]
+        },
+        {
+          "de": "Perfektes Gedächtnis wird nicht angestrebt.",
+          "ja": "忘れることも必要です。",
+          "stellen": [[2, "欠かせない働き"]]
+        },
+        {
+          "de": "Das fasst den Schluss zusammen.",
+          "ja": "気にしすぎず、大切なことに時間を使います。",
+          "stellen": [[9, "本当に覚えておきたいことに時間を使いたい"]]
+        },
+        {
+          "de": "Mehr Information wird nicht empfohlen.",
+          "ja": "情報を増やせとは言っていません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

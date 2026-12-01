@@ -1,0 +1,283 @@
+{
+  "id": "bib-1-curry-1",
+  "date": "2026-11-26",
+  "topic": "essen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Das Sonntagscurry",
+  "title": [
+    {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+    {"t": "の"},
+    {"t": "カレー", "g": "Curry", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "は"},
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "が"},
+        {"t": "ごはん", "g": "Essen, Mahlzeit", "j": 5},
+        {"t": "を"},
+        {"t": "つくる", "g": "machen, kochen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Bei uns ist der Sonntag der Tag, an dem mein Vater kocht."
+    },
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "てつだいました", "b": "てつだう", "g": "helfen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Letzte Woche habe ich auch geholfen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が"},
+        {"t": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "を"},
+        {"t": "小さく", "r": "ちいさく", "ruby": [["小", "ちい"], ["さく", ""]], "b": "小さい", "g": "klein", "j": 5},
+        {"t": "きって", "b": "きる", "g": "schneiden", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "が"},
+        {"t": "にく", "g": "Fleisch", "j": 5},
+        {"t": "を"},
+        {"t": "やきました", "b": "やく", "g": "braten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich habe das Gemüse klein geschnitten, und mein Vater hat das Fleisch gebraten."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を"},
+        {"t": "入れました", "r": "いれました", "ruby": [["入", "い"], ["れました", ""]], "b": "入れる", "g": "hineingeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "できた", "b": "できる", "g": "fertig werden", "j": 5},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "からい", "g": "scharf", "j": 5},
+        {"t": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das fertige Curry schmeckte ein bisschen scharf."
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いって", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "、"},
+        {"t": "二はい", "r": "にはい", "ruby": [["二", "に"], ["はい", ""]], "g": "zwei Teller (voll)", "gr": "g2"},
+        {"t": "も", "gr": "g2"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Aber meine Mutter sagte „Lecker“ und aß sogar zwei Teller."
+    },
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "サラダ", "g": "Salat", "j": 4},
+        {"t": "も"},
+        {"t": "つくりたい", "b": "つくる", "g": "machen, kochen", "j": 5, "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nächste Woche möchte ich auch einen Salat machen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜て",
+      "j": 5,
+      "de": "て-Form: verbindet zwei Handlungen („… und …“).",
+      "ex": "{朝|あさ}{起|お}きて、{顔|かお}をあらいます。",
+      "exDe": "Morgens stehe ich auf und wasche mir das Gesicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜も（かず）",
+      "j": 4,
+      "de": "Zahl + も: betont, dass es viel ist („sogar zwei Teller“).",
+      "ex": "コーヒーを{三|さん}ばいも{飲|の}みました。",
+      "exDe": "Ich habe sogar drei Tassen Kaffee getrunken."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たいです",
+      "j": 5,
+      "de": "Verbstamm + たい: „ich möchte …“.",
+      "ex": "{日本|にほん}へ{行|い}きたいです。",
+      "exDe": "Ich möchte nach Japan reisen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はカレーをつくるとき、何をしましたか。",
+      "qDe": "Was hat „ich“ beim Curry-Kochen gemacht?",
+      "options": ["にくをやいた", "さらをあらった", "やさいをきった", "サラダをつくった"],
+      "answer": 2,
+      "explain": "Satz 3: わたしがやさいを小さくきって – ich habe das Gemüse geschnitten.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Vertauschte Person: Das Fleisch hat der Vater gebraten.",
+          "ja": "にくをやいたのは父です。",
+          "stellen": [[2, "父がにくをやきました"]]
+        },
+        {
+          "de": "Vom Abwaschen steht nichts im Text.",
+          "ja": "さらのことは書いてありません。",
+          "stellen": [[2, "やさいを小さくきって"]]
+        },
+        {
+          "de": "わたしがやさいを小さくきって – das Gemüse klein zu schneiden war meine Aufgabe.",
+          "ja": "「わたし」はやさいをきりました。",
+          "stellen": [[2, "わたしがやさいを小さくきって"]]
+        },
+        {
+          "de": "Salat gab es noch nicht – den will „ich“ erst nächste Woche machen.",
+          "ja": "サラダは{来週|らいしゅう}つくりたいものです。",
+          "stellen": [[6, "来週は、サラダも"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "母はカレーをどう{思|おも}いましたか。",
+      "qDe": "Wie fand die Mutter das Curry?",
+      "options": ["とてもおいしいと{思|おも}った", "からくて食べられないと{思|おも}った", "あまくてよくないと{思|おも}った", "つめたくなっていると{思|おも}った"],
+      "answer": 0,
+      "explain": "Satz 6: „おいしい“ und 二はいも食べました – es hat ihr sehr geschmeckt.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Sie sagte おいしい und aß sogar zwei Teller davon.",
+          "ja": "母は「おいしい」といって、二はい食べました。",
+          "stellen": [[5, "二はいも食べました"]]
+        },
+        {
+          "de": "Etwas scharf war das Curry, aber die Mutter hat zwei Teller gegessen.",
+          "ja": "すこしからいあじでしたが、母は食べました。",
+          "stellen": [[4, "すこしからい"], [5, "二はいも食べました"]]
+        },
+        {
+          "de": "Süß war es nicht, sondern etwas scharf – und es hat ihr geschmeckt.",
+          "ja": "あまくありません。すこしからいあじでした。",
+          "stellen": [[4, "すこしからい"]]
+        },
+        {
+          "de": "Von kaltem Essen ist nicht die Rede.",
+          "ja": "つめたいとは書いてありません。",
+          "stellen": [[5, "「おいしい」"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この「わたし」のうちでは、{日曜日|にちようび}はだれがりょうりをしますか。",
+      "qDe": "Wer kocht bei dieser Familie sonntags?",
+      "options": ["母", "「わたし」", "父", "母と「わたし」"],
+      "answer": 2,
+      "explain": "Satz 1: 日曜日は父がごはんをつくる日です – sonntags kocht der Vater.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Die Mutter kocht hier nicht – sie isst und lobt das Curry.",
+          "ja": "母はカレーを食べた人です。",
+          "stellen": [[5, "母は「おいしい」"]]
+        },
+        {
+          "de": "„Ich“ habe nur letzte Woche mitgeholfen.",
+          "ja": "「わたし」は{先週|せんしゅう}てつだいました。",
+          "stellen": [[1, "わたしもてつだいました"]]
+        },
+        {
+          "de": "日曜日は父がごはんをつくる日です – der Sonntag ist der Kochtag des Vaters.",
+          "ja": "{日曜日|にちようび}は父がごはんをつくります。",
+          "stellen": [[0, "父がごはんをつくる日"]]
+        },
+        {
+          "de": "Die Mutter wird beim Kochen gar nicht erwähnt.",
+          "ja": "母はりょうりをしていません。",
+          "stellen": [[0, "父がごはんをつくる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「父」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 父?",
+      "options": ["はは", "ちち", "あに", "あね"],
+      "answer": 1,
+      "explain": "父 liest man ちち (der eigene Vater).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "はは ist die Mutter (母).",
+          "ja": "「はは」は「母」です。",
+          "stellen": [[0, "父"]]
+        },
+        {
+          "de": "父 liest man ちち, wenn man vom eigenen Vater spricht.",
+          "ja": "「父」は「ちち」と読みます。",
+          "stellen": [[0, "父"]]
+        },
+        {
+          "de": "あに ist der ältere Bruder.",
+          "ja": "「あに」はおにいさんのことです。",
+          "stellen": [[0, "父"]]
+        },
+        {
+          "de": "あね ist die ältere Schwester.",
+          "ja": "「あね」はおねえさんのことです。",
+          "stellen": [[0, "父"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,329 @@
+{
+  "id": "bib-3-me-3",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Pausen für die Augen",
+  "title": [
+    {"t": "目", "r": "め", "g": "Augen", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "休める", "r": "やすめる", "ruby": [["休", "やす"], ["める", ""]], "g": "ausruhen", "j": 1},
+    {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "見ている", "r": "みている", "ruby": [["見", "み"], ["ている", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "つかれて", "b": "つく", "g": "müde sein", "j": 5},
+        {"t": "、"},
+        {"t": "文字", "r": "もじ", "g": "Schrift", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "はっきり", "g": "deutlich", "j": 4},
+        {"t": "見えなく", "r": "みえなく", "ruby": [["見", "み"], ["えなく", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "集中", "r": "しゅうちゅう", "g": "Konzentration", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "閉じる", "r": "とじる", "ruby": [["閉", "と"], ["じる", ""]], "g": "schließen", "j": 3},
+        {"t": "回数", "r": "かいすう", "g": "Anzahl", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわきやすく", "b": "かわきやすい", "g": "leicht trocken werden"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5, "gr": "g1"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn man auf den Bildschirm konzentriert ist, blinzelt man seltener, und die Augen trocknen offenbar leichter aus."
+    },
+    {
+      "tokens": [
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "休める", "r": "やすめる", "ruby": [["休", "やす"], ["める", ""]], "g": "ausruhen", "j": 1},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "ときどき", "g": "manchmal", "j": 5},
+        {"t": "遠く", "r": "とおく", "ruby": [["遠", "とお"], ["く", ""]], "g": "Ferne", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "sehen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "sagen; 〜と言われている = man sagt, dass …", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Um die Augen zu erholen, soll es gut sein, ab und zu in die Ferne zu schauen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "山", "r": "やま", "g": "Berg", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "hoch", "j": 5},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一分", "r": "いっぷん", "say": "いっぷん", "g": "eine Minute", "j": 5},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "ながめる", "g": "betrachten", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ich betrachte einmal pro Stunde etwa eine Minute lang die Berge oder hohe Gebäude vor dem Fenster."
+    },
+    {
+      "tokens": [
+        {"t": "忘れないように", "r": "わすれないように", "ruby": [["忘", "わす"], ["れないように", ""]], "b": "忘れる", "g": "damit man nicht vergisst", "j": 5, "gr": "g2", "bg": "vergessen"},
+        {"t": "、"},
+        {"t": "机", "r": "つくえ", "g": "Tisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "タイマー", "g": "Wecker", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "置いた", "r": "おいた", "ruby": [["置", "お"], ["いた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Damit ich es nicht vergesse, habe ich einen kleinen Timer auf den Schreibtisch gestellt."
+    },
+    {
+      "tokens": [
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "めんどう", "g": "lästig", "j": 3},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "目", "r": "め", "g": "Augen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
+        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えた", "r": "ふえた", "ruby": [["増", "ふ"], ["えた", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Zuerst fand ich es lästig, aber seit ich dabeibleibe, gibt es mehr Tage, an denen meine Augen auch abends noch entspannt sind."
+    },
+    {
+      "tokens": [
+        {"t": "席", "r": "せき", "g": "Platz", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "立って", "r": "たって", "ruby": [["立", "た"], ["って", ""]], "b": "立つ", "g": "aufstehen", "j": 5},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3},
+        {"t": "きっかけ", "g": "Anlass", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜そうだ（伝聞）",
+      "j": 3,
+      "de": "Gehörtes: „… soll …“.",
+      "ex": "{明日|あした}は{雨|あめ}が{降|ふ}るそうだ。",
+      "exDe": "Morgen soll es regnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないように／〜ように",
+      "j": 3,
+      "de": "Zweck: „damit (nicht)“.",
+      "ex": "{遅|おく}れないように、{早|はや}く{出|で}た。",
+      "exDe": "Ich ging früh los, um nicht zu spät zu kommen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "目がかわきやすくなるのは、なぜだと考えられるか。",
+      "qDe": "Warum werden die Augen leicht trocken?",
+      "options": ["画面の光で、部屋の空気が熱くなるから。", "遠くの物を見る時間が長すぎるから。", "画面に気を取られると、まばたきが{減|へ}るから。", "一時間に一回、目を閉じて休むから。"],
+      "answer": 2,
+      "explain": "Satz 2: Beim Konzentrieren schließt man die Augen seltener.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von warmer Luft steht nichts da.",
+          "ja": "部屋の熱さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "In die Ferne zu sehen hilft den Augen.",
+          "ja": "遠くを見ることは、目にいいことです。",
+          "stellen": [[2, "遠くを見るとよい"]]
+        },
+        {
+          "de": "„Augen seltener schließen“ heißt weniger blinzeln.",
+          "ja": "画面を見ていると、目を閉じる回数が{減|へ}ります。",
+          "stellen": [[1, "目を閉じる回数が少なくなり"]]
+        },
+        {
+          "de": "Solche Pausen sind nicht die Ursache.",
+          "ja": "原因は画面に集中することです。",
+          "stellen": [[1, "画面に集中していると"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{机|つくえ}の上にタイマーを置いたのは、何のためか。",
+      "qDe": "Wozu dient der Timer?",
+      "options": ["朝、起きる時間を知るため。", "目を休める時間を、忘れないようにするため。", "仕事を一時間で終わらせるため。", "目を閉じる回数を数えるため。"],
+      "answer": 1,
+      "explain": "Sätze 4 und 5: Er erinnert an die stündliche Pause.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Vom Aufstehen am Morgen ist keine Rede.",
+          "ja": "起きる時間の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das verbindet die Gewohnheit mit „nicht vergessen“.",
+          "ja": "休むことを忘れないためです。",
+          "stellen": [[4, "忘れないように"]]
+        },
+        {
+          "de": "Die Arbeit soll nicht in einer Stunde enden.",
+          "ja": "仕事の終わりの話ではありません。",
+          "stellen": [[3, "一時間に一回"]]
+        },
+        {
+          "de": "Gezählt wird nichts.",
+          "ja": "回数を数えるとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この習慣を続けた{結果|けっか}、どうなったか。",
+      "qDe": "Was brachte die Gewohnheit?",
+      "options": ["仕事をする時間が、とても長くなった。", "めんどうになって、すぐにやめてしまった。", "文字が見えにくい日が、前より増えた。", "夕方になっても、目があまりつかれない日が多くなった。"],
+      "answer": 3,
+      "explain": "Satz 6: Auch abends sind die Augen öfter entspannt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Zur Arbeitszeit steht nichts da.",
+          "ja": "仕事の長さの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Lästig war es nur am Anfang, die Person machte weiter.",
+          "ja": "やめないで、続けました。",
+          "stellen": [[5, "続けてみると"]]
+        },
+        {
+          "de": "Das Gegenteil trifft zu.",
+          "ja": "目は楽になりました。",
+          "stellen": [[5, "目が楽な日"]]
+        },
+        {
+          "de": "„Augen entspannt“ wird zu „wenig müde“.",
+          "ja": "目が楽な日が増えました。",
+          "stellen": [[5, "目が楽な日が増えた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が目を休めるためにしていることはどれか。",
+      "qDe": "Was tut die Person für ihre Augen?",
+      "options": ["決まった間をおいて、はなれた所にある物を見る。", "スマートフォンの画面を、前より明るくする。", "昼休みに一時間、目を閉じて寝る。", "目の薬を、一時間に一回使う。"],
+      "answer": 0,
+      "explain": "Satz 4: stündlich eine Minute auf Berge oder hohe Gebäude schauen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "„Jede Stunde“ und „Berge, Gebäude“ sind umschrieben.",
+          "ja": "一時間に一回、遠い物を見ます。",
+          "stellen": [[3, "一時間に一回"], [3, "一分ほどながめる"]]
+        },
+        {
+          "de": "Die Helligkeit wird nicht erwähnt.",
+          "ja": "画面の明るさの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Mittagsschlaf kommt nicht vor.",
+          "ja": "寝るとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Augentropfen kommen nicht vor.",
+          "ja": "薬の話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

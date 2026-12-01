@@ -1,0 +1,143 @@
+{
+ "titel": "Notice: umbrellas to borrow",
+ "woerter": {
+  "zum Verleihen": "for lending",
+  "(Zugehörigkeit)": "(of)",
+  "Schirm": "umbrella",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "über, wegen": "about",
+  "Bibliothek": "library",
+  "(Objekt)": "(object)",
+  "Benutzung": "use",
+  "tun, machen": "to do",
+  "Sie alle (höflich)": "everyone (polite)",
+  "an": "to",
+  "Mitteilung": "notice",
+  "unser Haus": "this library",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "nächsten Monat": "next month",
+  "der Erste (des Monats)": "the first (of the month)",
+  "aus": "from",
+  "plötzlich": "sudden",
+  "Regen": "rain",
+  "in Verlegenheit sein": "to be in trouble",
+  "Person (höflich)": "person (polite)",
+  "für, zum Zweck": "for, in order to",
+  "Verleih": "lending",
+  "anfangen": "to start",
+  "Eingang": "entrance",
+  "Seite, neben": "side, beside",
+  "Ständer": "stand",
+  "legen, stellen": "to put",
+  "es gibt, sein": "there is, to be",
+  "blau": "blue",
+  "Klebeband": "tape",
+  "(Subjekt)": "(subject)",
+  "Erkennungszeichen": "mark",
+  "ist": "is",
+  "Fall": "case",
+  "Empfang, Theke": "front desk",
+  "Heft": "notebook",
+  "Datum": "date",
+  "und": "and",
+  "Benutzer": "user",
+  "Karte, Ausweis": "card",
+  "Nummer": "number",
+  "schreiben": "to write",
+  "bitte": "please",
+  "Fahrpreis, Gebühr": "fare, fee",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "zurückgeben": "to return",
+  "bekommen (höflich)": "to receive (humble)",
+  "Frist": "deadline",
+  "eine Woche": "one week",
+  "innerhalb": "within",
+  "zu sein, schließen": "to close",
+  "Zeit": "time",
+  "draußen": "outside",
+  "für die Rückgabe": "for returns",
+  "Kasten": "box",
+  "aufrecht hinstellen": "to stand up",
+  "kaputtgehen": "to break",
+  "auch": "also",
+  "so, wie es ist": "as it is",
+  "bis": "until",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring",
+  "außerdem; wieder": "also; again",
+  "Zuhause": "home",
+  "benutzen": "to use",
+  "werden": "to become",
+  "Spende": "donation",
+  "annehmen": "to accept",
+  "ausführlich; くわしくは = Näheres": "detailed; くわしくは = for details",
+  "Angestellte": "staff",
+  "Anfrage": "enquiry"
+ },
+ "fragen": [
+  {
+   "frage": "What is the main point of the notice?",
+   "erklaerung": "Sentence 2: umbrella lending starts next month.",
+   "gruende": [
+    "It is not about disposal.",
+    "Opening hours do not change.",
+    "It restates the start of umbrella lending.",
+    "The stand is in use."
+   ]
+  },
+  {
+   "frage": "What must a borrower do?",
+   "erklaerung": "Sentence 4: write the date and card number in the notebook.",
+   "gruende": [
+    "There is no fee.",
+    "No booking is mentioned.",
+    "The box only marks the return spot.",
+    "It restates writing date and card number."
+   ]
+  },
+  {
+   "frage": "How do you return it when the library is closed?",
+   "erklaerung": "Sentence 7: stand it next to the return box outside.",
+   "gruende": [
+    "It restates standing it beside the box.",
+    "There is a way to return it outside.",
+    "It goes beside, not inside the box.",
+    "You cannot go in when it is closed."
+   ]
+  },
+  {
+   "frage": "Which agrees with the notice?",
+   "erklaerung": "Sentence 8: bring broken ones to the desk too.",
+   "gruende": [
+    "The limit is one week.",
+    "It restates bringing broken ones to the desk.",
+    "Donations are accepted.",
+    "You bring it as it is."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "お返しいただく: that you kindly return.",
+   "beispiel": "You will have to wait a while."
+  },
+  "g2": {
+   "bedeutung": "てある: has been (put) there.",
+   "beispiel": "A map has been put on the desk."
+  },
+  "g3": {
+   "bedeutung": "場合は: in case …",
+   "beispiel": "If you will be absent, please call."
+  }
+ },
+ "saetze": {
+  "1": "From the 1st of next month, this library will begin lending umbrellas to those caught in sudden rain.",
+  "2": "The umbrellas are in the stand beside the entrance, marked with blue tape.",
+  "3": "To borrow one, please write the date and your library card number in the notebook at the desk.",
+  "4": "There is no charge.",
+  "5": "Please return it within one week.",
+  "6": "When the library is closed, please stand it beside the return box outside the entrance.",
+  "7": "Even if it gets broken, please bring it to the desk as it is.",
+  "8": "We also accept donations of umbrellas you no longer use at home."
+ }
+}

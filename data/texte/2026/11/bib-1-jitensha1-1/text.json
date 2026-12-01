@@ -1,0 +1,271 @@
+{
+  "id": "bib-1-jitensha1-1",
+  "date": "2026-11-27",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mit dem Rad zur Schule",
+  "title": [
+    {"t": "じてんしゃ", "g": "Fahrrad", "j": 5},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+    {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+    {"t": "へ", "g": "an"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今月", "r": "こんげつ", "g": "diesen Monat", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "行っています", "r": "いっています", "ruby": [["行", "い"], ["っています", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のっていました", "b": "のる", "g": "einsteigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früher bin ich mit dem Bus gefahren."
+    },
+    {
+      "tokens": [
+        {"t": "じてんしゃ", "g": "Fahrrad", "j": 5, "gr": "g1"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mit dem Fahrrad dauert es etwa fünfzehn Minuten."
+    },
+    {
+      "tokens": [
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "はしる", "g": "rennen", "j": 5, "gr": "g2"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "気もち", "r": "きもち", "ruby": [["気", "き"], ["もち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Auf dem Weg am Fluss zu fahren fühlt sich sehr gut an."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あぶない", "g": "gefährlich", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Regentage sind gefährlich, deshalb nehme ich dann den Bus."
+    },
+    {
+      "tokens": [
+        {"t": "ヘルメット", "g": "Helm"},
+        {"t": "も", "g": "auch"},
+        {"t": "わすれません", "b": "わすれる", "g": "vergessen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "かえり", "g": "Rückweg", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "大へん", "r": "たいへん", "ruby": [["大", "たい"], ["へん", ""]], "g": "anstrengend", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "うんどう", "g": "Bewegung, Sport"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "これから", "g": "von nun an", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "つづけます", "b": "つづける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜だと",
+      "j": 4,
+      "de": "Nomen + だと: wenn es … ist; mit …",
+      "ex": "{電車|でんしゃ}だと{十分|じゅっぷん}です。",
+      "exDe": "Mit der Bahn sind es zehn Minuten."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のは・のも",
+      "j": 4,
+      "de": "Verb + の: macht aus dem Satz ein Nomen („das …“).",
+      "ex": "{歌|うた}うのは{楽|たの}しいです。",
+      "exDe": "Singen macht Spaß."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "前は何で学校へ行っていましたか。",
+      "qDe": "Womit fuhr die Person früher?",
+      "options": ["電車", "車", "バス", "じてんしゃ"],
+      "answer": 2,
+      "explain": "Satz 2: mit dem Bus.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Eine Bahn kommt nicht vor.",
+          "ja": "電車ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Auto kommt nicht vor.",
+          "ja": "車ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: mit dem Bus.",
+          "ja": "バスでした。",
+          "stellen": [[1, "バスにのっていました"]]
+        },
+        {
+          "de": "Das Rad ist erst seit diesem Monat dran.",
+          "ja": "じてんしゃは今月からです。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "じてんしゃで{何分|なんふん}ぐらいかかりますか。",
+      "qDe": "Wie lange dauert die Fahrt?",
+      "options": ["{五分|ごふん}", "{十五分|じゅうごふん}", "{三十分|さんじゅうふん}", "一時間"],
+      "answer": 1,
+      "explain": "Satz 3: etwa 15 Minuten.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Fünf Minuten steht nicht da.",
+          "ja": "{五分|ごふん}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: etwa 15 Minuten.",
+          "ja": "{十五分|じゅうごふん}ぐらいです。",
+          "stellen": [[2, "十五分ぐらい"]]
+        },
+        {
+          "de": "30 Minuten steht nicht da.",
+          "ja": "三{十分|じゅうぶん}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Stunde steht nicht da.",
+          "ja": "一時間ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の日はどうしますか。",
+      "qDe": "Was ist an Regentagen?",
+      "options": ["ヘルメットをかぶって{走|はし}ります。", "学校を休みます。", "川の{道|みち}を{歩|ある}きます。", "じてんしゃに{乗|の}りません。"],
+      "answer": 3,
+      "explain": "Satz 5: Dann nimmt die Person den Bus.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Bei Regen wird nicht geradelt.",
+          "ja": "雨の日はバスです。",
+          "stellen": []
+        },
+        {
+          "de": "Fehlen wird nicht erwähnt.",
+          "ja": "休みません。",
+          "stellen": []
+        },
+        {
+          "de": "Zu Fuß geht die Person nicht.",
+          "ja": "{歩|ある}くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Dann nimmt die Person den Bus.",
+          "ja": "バスにします。",
+          "stellen": [[4, "バスにします"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「川」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 川?",
+      "options": ["かわ", "やま", "そら", "いけ"],
+      "answer": 0,
+      "explain": "川 liest man かわ.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Richtig: 川 liest man かわ.",
+          "ja": "川（かわ）です。",
+          "stellen": [[3, "川"]]
+        },
+        {
+          "de": "やま schreibt man 山.",
+          "ja": "やまは山です。",
+          "stellen": []
+        },
+        {
+          "de": "そら schreibt man 空.",
+          "ja": "そらは空です。",
+          "stellen": []
+        },
+        {
+          "de": "いけ schreibt man 池.",
+          "ja": "いけは池です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

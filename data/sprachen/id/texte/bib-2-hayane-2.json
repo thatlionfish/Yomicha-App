@@ -1,0 +1,119 @@
+{
+ "titel": "Tidur lebih awal",
+ "woerter": {
+  "dieser": "itu",
+  "Grund; そのため = deshalb": "sebab; そのため = karena itu",
+  "sogar in": "bahkan di",
+  "früh": "awal, cepat",
+  "schlafen gehen": "tidur",
+  "Leben, Alltag": "kehidupan sehari-hari",
+  "früher; vor": "dulu; sebelum",
+  "Nacht, Abend": "malam",
+  "spät": "larut, terlambat",
+  "Smartphone": "ponsel pintar",
+  "schauen": "melihat",
+  "deshalb": "karena itu",
+  "Morgen": "pagi",
+  "aufstehen": "bangun",
+  "schwer, mühsam": "berat, susah",
+  "Unterrichtsraum": "ruang kelas",
+  "müde, schläfrig": "mengantuk",
+  "letzten Monat": "bulan lalu",
+  "eine Stunde": "satu jam",
+  "Stunde": "jam",
+  "werden": "menjadi",
+  "Küche": "dapur",
+  "hinlegen": "menaruh",
+  "Sache; 〜ことにする = beschließen": "hal; 〜ことにする = memutuskan",
+  "tun, machen": "melakukan",
+  "stattdessen": "sebagai gantinya",
+  "Ersatz; 代わりに = stattdessen": "pengganti; 代わりに = sebagai ganti",
+  "Buch": "buku",
+  "lesen": "membaca",
+  "leicht": "ringan",
+  "Dehnübungen": "peregangan",
+  "Anfang": "awal",
+  "drei Tage": "tiga hari",
+  "nicht (vorhanden)": "tidak ada",
+  "denken, finden": "berpikir, merasa",
+  "aber": "tetapi",
+  "eine Woche": "satu minggu",
+  "etwa": "kira-kira",
+  "als (Vergleich)": "daripada",
+  "schlafen können": "bisa tidur",
+  "so dass; 〜ようになる = nun können": "agar; 〜ようになる = menjadi bisa",
+  "〜ようになる = nun können": "〜ようになる = menjadi bisa",
+  "jetzt": "sekarang",
+  "Frühstück": "sarapan",
+  "in Ruhe": "dengan santai",
+  "essen": "makan",
+  "aus dem Haus gehen": "berangkat",
+  "am Einnicken": "terkantuk-kantuk",
+  "so sehr, dass": "sampai-sampai"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa dulu bangun pagi terasa berat?",
+   "erklaerung": "Kalimat 1 dan 2: melihat ponsel sampai larut.",
+   "gruende": [
+    "Peregangan baru dilakukan belakangan, malam hari.",
+    "Membaca buku baru setelah perubahan.",
+    "がめん (layar) di sini berarti ponsel.",
+    "Makan malam hari tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan sekarang satu jam sebelum tidur?",
+   "erklaerung": "Kalimat 4: membaca dan peregangan ringan.",
+   "gruende": [
+    "読書 berarti membaca buku, 体を動かす peregangan.",
+    "Di dapur hanya ponselnya yang ditaruh.",
+    "Ponselnya sudah disimpan.",
+    "Keluar rumah baru pagi hari."
+   ]
+  },
+  {
+   "frage": "Bagaimana kehidupannya berubah?",
+   "erklaerung": "Kalimat 6 dan 7: tidur lebih awal, sarapan dengan santai.",
+   "gruende": [
+    "Rasa bosan hanya di hari-hari awal.",
+    "Sama dengan 朝ご飯をゆっくり食べて.",
+    "Justru sekarang sarapan dengan santai.",
+    "Sekarang tidur lebih awal."
+   ]
+  },
+  {
+   "frage": "Apa arti ねられるようになりました?",
+   "erklaerung": "〜ようになる menunjukkan perubahan: sekarang bisa.",
+   "gruende": [
+    "Tidak ada arti keharusan.",
+    "Potensial + ようになる: dulu tidak, sekarang bisa.",
+    "Tidak ada yang memberi izin.",
+    "Bukan soal niat atau pengalaman."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk た + り: menyebut contoh beberapa kegiatan.",
+   "beispiel": "Pada hari libur saya bersih-bersih, belanja, dan sebagainya."
+  },
+  "g2": {
+   "bedeutung": "A より: “daripada A” dalam perbandingan.",
+   "beispiel": "Hari ini lebih panas daripada kemarin."
+  },
+  "g3": {
+   "bedeutung": "Bentuk kamus (sering potensial) + ようになる: perubahan, sekarang bisa.",
+   "beispiel": "Sekarang saya sudah bisa membaca sedikit kanji."
+  }
+ },
+ "saetze": {
+  "0": "Dulu saya melihat ponsel sampai larut malam.",
+  "1": "Akibatnya, susah bangun pagi, dan di kelas pun saya mengantuk sampai terkantuk-kantuk.",
+  "2": "Sejak bulan lalu, satu jam sebelum tidur saya menaruh ponsel di dapur.",
+  "3": "Sebagai gantinya, saya membaca buku atau melakukan peregangan ringan.",
+  "4": "Tiga hari pertama, saya merasa tidak ada yang bisa dilakukan.",
+  "5": "Tetapi setelah kira-kira seminggu, saya bisa tidur lebih cepat dari sebelumnya.",
+  "6": "Sekarang saya sarapan dengan santai sebelum berangkat."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "titel": "Notice: pool rules",
+ "woerter": {
+  "Schwimmbad": "pool",
+  "(Zugehörigkeit)": "(of)",
+  "Regeln": "rules",
+  "Badekappe": "swim cap",
+  "(entlang; Objekt)": "(along; object)",
+  "aufsetzen": "to wear (on head)",
+  "bitte": "please",
+  "Nähe": "side",
+  "rennen": "to run",
+  "Handtuch": "towel",
+  "(Thema)": "(topic)",
+  "Theke": "counter",
+  "an, bei": "at",
+  "ausleihen": "to borrow",
+  "Zeit": "hours",
+  "neun Uhr": "nine o'clock",
+  "von": "from",
+  "acht Uhr": "eight o'clock",
+  "bis": "until"
+ },
+ "fragen": [
+  {
+   "frage": "What is not allowed?",
+   "erklaerung": "Sentence 2: no running.",
+   "gruende": [
+    "Sentence 2: please do not run.",
+    "Wearing a cap is required.",
+    "Borrowing is fine.",
+    "It is open at nine."
+   ]
+  },
+  {
+   "frage": "Where do you borrow towels?",
+   "erklaerung": "Sentence 3: at the counter.",
+   "gruende": [
+    "You don't borrow in the water.",
+    "No shop is mentioned.",
+    "Sentence 3: at the counter.",
+    "Home is not mentioned."
+   ]
+  }
+ ],
+ "grammatik": {},
+ "saetze": {
+  "0": "Please wear a cap.",
+  "1": "Please do not run beside the pool.",
+  "2": "Towels can be rented at the counter.",
+  "3": "Opening hours are from nine to eight."
+ }
+}

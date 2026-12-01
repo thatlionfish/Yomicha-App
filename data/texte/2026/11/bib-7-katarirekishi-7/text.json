@@ -1,0 +1,492 @@
+{
+  "id": "bib-7-katarirekishi-7",
+  "date": "2026-11-27",
+  "topic": "kultur",
+  "type": "essay",
+  "stufe": 7,
+  "titleDe": "Wer erzählt die Geschichte der Stadt?",
+  "title": [
+    {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "歴史", "r": "れきし", "g": "Geschichte", "j": 4},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "だれ", "g": "wer", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "語る", "r": "かたる", "ruby": [["語", "かた"], ["る", ""]], "g": "erzählen", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "か", "g": "oder"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "歴史", "r": "れきし", "g": "Geschichte", "j": 4},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "いう", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "、"},
+        {"t": "石", "r": "いし", "g": "Stein", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "モニュメント", "g": "Denkmal"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "刻まれた", "r": "きざまれた", "ruby": [["刻", "きざ"], ["まれた", ""]], "b": "刻む", "g": "einritzen", "j": 2},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめられた", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "年表", "r": "ねんぴょう", "g": "Zeittafel"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "思い浮かべる", "r": "おもいうかべる", "ruby": [["思", "おも"], ["い", ""], ["浮", "う"], ["かべる", ""]], "g": "sich vorstellen"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "多いだろう", "r": "おおいだろう", "ruby": [["多", "おお"], ["いだろう", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "登場", "r": "とうじょう", "g": "Auftreten", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "橋", "r": "はし", "g": "Brücke", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かけた", "b": "かける", "g": "(橋をかける = eine Brücke bauen)", "j": 5},
+        {"t": "役人", "r": "やくにん", "g": "Beamte", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開いた", "r": "ひらいた", "ruby": [["開", "ひら"], ["いた", ""]], "b": "開く", "g": "veranstalten", "j": 5},
+        {"t": "商人", "r": "しょうにん", "g": "Kaufleute", "j": 3},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dort treten Beamte auf, die eine Brücke bauen ließen, oder Kaufleute, die große Läden eröffneten."
+    },
+    {
+      "tokens": [
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "暮らした", "r": "くらした", "ruby": [["暮", "く"], ["らした", ""]], "b": "暮らす", "g": "leben", "j": 3},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大半", "r": "たいはん", "g": "der größte Teil", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "経験", "r": "けいけん", "g": "Erfahrung", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "残されていない", "r": "のこされていない", "ruby": [["残", "のこ"], ["されていない", ""]], "b": "残す", "g": "bewahren", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Solche Aufzeichnungen sind wichtig, doch von den meisten, die in der Stadt lebten, sind weder Namen noch Erlebnisse erhalten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "資料館", "r": "しりょうかん", "g": "Heimatmuseum"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "数年", "r": "すうねん", "g": "einige Jahre"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "思い出", "r": "おもいで", "ruby": [["思", "おも"], ["い", ""], ["出", "で"]], "g": "Erinnerung", "j": 3},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞き取る", "r": "ききとる", "ruby": [["聞", "き"], ["き", ""], ["取", "と"], ["る", ""]], "g": "sich erzählen lassen"},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "続けている", "r": "つづけている", "ruby": [["続", "つづ"], ["けている", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "市場", "r": "しじょう", "g": "Markt", "j": 1},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "魚", "r": "さかな", "g": "Fisch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "売っていた", "r": "うっていた", "ruby": [["売", "う"], ["っていた", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "女性", "r": "じょせい", "g": "Frau", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あふれた", "b": "あふれる", "g": "überquellen", "j": 2},
+        {"t": "呼び声", "r": "よびごえ", "ruby": [["呼", "よ"], ["び", ""], ["声", "ごえ"]], "g": "Ruf"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "語った", "r": "かたった", "ruby": [["語", "かた"], ["った", ""]], "b": "語る", "g": "erzählen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Eine Frau, die auf dem Markt Fisch verkauft hatte, erzählte von den Rufen, die morgens die Straße erfüllten."
+    },
+    {
+      "tokens": [
+        {"t": "工場", "r": "こうじょう", "g": "Fabrik", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "働いていた", "r": "はたらいていた", "ruby": [["働", "はたら"], ["いていた", ""]], "b": "働く", "g": "arbeiten", "j": 5},
+        {"t": "男性", "r": "だんせい", "g": "Mann", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "昼休み", "r": "ひるやすみ", "ruby": [["昼休", "ひるやす"], ["み", ""]], "g": "Mittagspause", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "仲間", "r": "なかま", "g": "Gefährten", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "将来", "r": "しょうらい", "g": "Zukunft", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "論じ合った", "r": "ろんじあった", "ruby": [["論", "ろん"], ["じ", ""], ["合", "あ"], ["った", ""]], "b": "論じ合う", "g": "diskutieren"},
+        {"t": "裏庭", "r": "うらにわ", "g": "Hinterhof"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "話した", "r": "はなした", "ruby": [["話", "はな"], ["した", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ein Mann, der in der Fabrik gearbeitet hatte, berichtete vom Hinterhof, wo er in der Mittagspause mit Kollegen über die Zukunft stritt."
+    },
+    {
+      "tokens": [
+        {"t": "どれ", "g": "welches", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "年表", "r": "ねんぴょう", "g": "Zeittafel"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "こない", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Alles kleine Begebenheiten, die in keiner Zeittafel stehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "もっとも", "g": "allerdings", "j": 4},
+        {"t": "、"},
+        {"t": "個人", "r": "こじん", "g": "Einzelperson", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "記憶", "r": "きおく", "g": "Gedächtnis", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "思い違い", "r": "おもいちがい", "ruby": [["思", "おも"], ["い", ""], ["違", "ちが"], ["い", ""]], "g": "Irrtum"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "美しく", "r": "うつくしく", "ruby": [["美", "うつく"], ["しく", ""]], "b": "美しい", "g": "schön", "j": 4},
+        {"t": "整えられた", "r": "ととのえられた", "ruby": [["整", "ととの"], ["えられた", ""]], "b": "整える", "g": "verschönern, in Ordnung bringen", "j": 1},
+        {"t": "部分", "r": "ぶぶん", "g": "Teil", "j": 3},
+        {"t": "も", "g": "auch"},
+        {"t": "含まれる", "r": "ふくまれる", "ruby": [["含", "ふく"], ["まれる", ""]], "b": "含む", "g": "enthalten sein", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "担当者", "r": "たんとうしゃ", "g": "zuständige Person"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "出来事", "r": "できごと", "g": "Ereignis", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "複数", "r": "ふくすう", "g": "mehrere", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たずね", "b": "たずねる", "g": "fragen", "j": 4},
+        {"t": "、"},
+        {"t": "当時", "r": "とうじ", "g": "damals", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "写真", "r": "しゃしん", "g": "Foto", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "照らし合わせている", "r": "てらしあわせている", "ruby": [["照", "て"], ["らし", ""], ["合", "あ"], ["わせている", ""]], "b": "照らし合わせる", "g": "abgleichen", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Deshalb befragen die Zuständigen mehrere Personen zum selben Ereignis und gleichen es mit damaligen Fotos und Geschäftsbüchern ab."
+    },
+    {
+      "tokens": [
+        {"t": "食い違い", "r": "くいちがい", "ruby": [["食", "く"], ["い", ""], ["違", "ちが"], ["い", ""]], "g": "Widerspruch"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "見つかった", "r": "みつかった", "ruby": [["見", "み"], ["つかった", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "どちら", "g": "welches von beiden", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "消す", "r": "けす", "ruby": [["消", "け"], ["す", ""]], "g": "ausschalten", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "両方", "r": "りょうほう", "g": "beides", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "記録", "r": "きろく", "g": "Aufzeichnung", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "残す", "r": "のこす", "ruby": [["残", "のこ"], ["す", ""]], "g": "bewahren", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Auch bei Widersprüchen löschen sie keine Version, sondern bewahren beide auf."
+    },
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
+        {"t": "見えていた", "r": "みえていた", "ruby": [["見", "み"], ["えていた", ""]], "b": "見える", "g": "zu sehen sein", "j": 4},
+        {"t": "景色", "r": "けしき", "g": "Landschaft", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "自体", "r": "じたい", "g": "an sich", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "当時", "r": "とうじ", "g": "damals", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "様子", "r": "ようす", "g": "Zustand", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "伝えている", "r": "つたえている", "ruby": [["伝", "つた"], ["えている", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "から", "g": "aus"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Denn dass jeder eine andere Landschaft sah, vermittelt selbst schon, wie die Stadt damals war."
+    },
+    {
+      "tokens": [
+        {"t": "歴史", "r": "れきし", "g": "Geschichte", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一部", "r": "いちぶ", "g": "Teil"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "専門家", "r": "せんもんか", "g": "Fachleute"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "決定", "r": "けってい", "g": "Entscheidung", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "考えず", "r": "かんがえず", "ruby": [["考", "かんが"], ["えず", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "、"},
+        {"t": "さまざまな", "b": "さまざま", "g": "vielfältig", "j": 3},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "重なる", "r": "かさなる", "ruby": [["重", "かさ"], ["なる", ""]], "g": "sich häufen", "j": 3},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "開いて", "r": "ひらいて", "ruby": [["開", "ひら"], ["いて", ""]], "b": "開く", "g": "aufschlagen", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "活動", "r": "かつどう", "g": "Tätigkeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "意味", "r": "いみ", "g": "Bedeutung, Sinn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だろう", "b": "だ", "g": "wohl"},
+        {"t": "。"}
+      ],
+      "audio": "s12.mp3",
+      "de": "Die Bedeutung dieser Arbeit liegt wohl darin, Geschichte nicht als Beschluss weniger Fachleute zu sehen, sondern als offenen Ort, an dem sich viele Stimmen überlagern."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜というと",
+      "j": 2,
+      "de": "„denkt man an …“.",
+      "ex": "{夏|なつ}というと、{花火|はなび}を{思|おも}い{出|だ}す。",
+      "exDe": "Beim Sommer denke ich an Feuerwerk."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と照らし合わせる",
+      "j": 2,
+      "de": "„abgleichen mit“.",
+      "ex": "{答|こた}えを{資料|しりょう}と{照|て}らし{合|あ}わせる。",
+      "exDe": "Man gleicht die Antwort mit den Unterlagen ab."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "これまでの町の記録の問題点として、筆者が{指摘|してき}しているのは何か。",
+      "qDe": "Was fehlt den bisherigen Aufzeichnungen?",
+      "options": ["役人や商人の名前が、まったく書かれていないこと。", "年表の日付に、まちがいが非常に多いこと。", "ふつうの住民の多くの暮らしが、書き残されていないこと。", "{記念碑|きねんひ}が古くなり、読めなくなっていること。"],
+      "answer": 2,
+      "explain": "Satz 3: Die meisten Bewohner hinterließen nichts.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Gerade diese kommen vor.",
+          "ja": "役人や商人は登場します。",
+          "stellen": [[1, "役人や、大きな店を開いた商人"]]
+        },
+        {
+          "de": "Fehler in Daten werden nicht genannt.",
+          "ja": "日付の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: Namen und Erlebnisse der meisten fehlen.",
+          "ja": "ほとんどの人の経験が残っていないからです。",
+          "stellen": [[2, "町で暮らした人の大半は"]]
+        },
+        {
+          "de": "Verwitterung ist kein Thema.",
+          "ja": "{記念碑|きねんひ}がこわれる話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "聞き取りで語られた内容は、どのようなものか。",
+      "qDe": "Was wird erzählt?",
+      "options": ["毎日の生活の中の、記録に残りにくい場面。", "町を代表する大事件の、正確な日付。", "有名な役人の、生まれから亡くなるまで。", "資料館を建てるのにかかった費用。"],
+      "answer": 0,
+      "explain": "Sätze 5 bis 7: Rufe am Markt, Gespräche im Hinterhof.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Das umschreibt Alltagsszenen abseits der Chronik.",
+          "ja": "年表に{載|の}らない小さな出来事です。",
+          "stellen": [[6, "年表には出てこない小さな出来事"]]
+        },
+        {
+          "de": "Große Ereignisse sind nicht gemeint.",
+          "ja": "大事件の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Biografien von Beamten kommen nicht vor.",
+          "ja": "役人の一生の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Baukosten werden nicht erwähnt.",
+          "ja": "費用の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{証言|しょうげん}に違いがあったとき、担当者はどうしているか。",
+      "qDe": "Wie geht man mit Widersprüchen um?",
+      "options": ["年が上の人の話だけを、正しいものとして採用する。", "どちらも信用できないと判断して、捨てる。", "多数決で、残す内容を一つに決める。", "一方を{削|けず}らず、食い違ったまま両方を{保存|ほぞん}する。"],
+      "answer": 3,
+      "explain": "Satz 10: Beide werden festgehalten.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Das Alter entscheidet nicht.",
+          "ja": "年の順ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Verworfen wird nichts.",
+          "ja": "消さないのです。",
+          "stellen": [[9, "どちらかを消すのではなく"]]
+        },
+        {
+          "de": "Eine Abstimmung gibt es nicht.",
+          "ja": "多数決の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt das Bewahren beider Fassungen.",
+          "ja": "両方を記録に残します。",
+          "stellen": [[9, "両方を記録に残す"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["歴史は、専門家が一つの正しい形にまとめるべきだ。", "多様な立場の声を集めることに、歴史を考える{価値|かち}がある。", "個人の思い出は誤りが多いので、記録に値しない。", "年表に{載|の}らない出来事は、忘れてもかまわない。"],
+      "answer": 1,
+      "explain": "Satz 12: Geschichte als Raum vieler Stimmen öffnen.",
+      "evidence": [10, 11],
+      "why": [
+        {
+          "de": "Gerade das wird abgelehnt.",
+          "ja": "専門家だけが決めるのではありません。",
+          "stellen": [[11, "一部の専門家が決定するものと考えず"]]
+        },
+        {
+          "de": "Das umschreibt die Offenheit für viele Stimmen.",
+          "ja": "さまざまな声を集めることが大切です。",
+          "stellen": [[11, "さまざまな声が重なる場"]]
+        },
+        {
+          "de": "Trotz Irrtümern werden sie genutzt.",
+          "ja": "確かめながら使っています。",
+          "stellen": [[8, "照らし合わせて"]]
+        },
+        {
+          "de": "Gerade sie will das Projekt retten.",
+          "ja": "小さな出来事も残します。",
+          "stellen": [[6, "小さな出来事"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

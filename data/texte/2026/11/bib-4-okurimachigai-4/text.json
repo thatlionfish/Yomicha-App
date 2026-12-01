@@ -1,0 +1,353 @@
+{
+  "id": "bib-4-okurimachigai-4",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 4,
+  "titleDe": "E-Mail: Falsche Ware geschickt",
+  "title": [
+    {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "送り", "r": "おくり", "ruby": [["送", "おく"], ["り", ""]], "g": "Versand"},
+    {"t": "まちがい", "g": "Fehler", "j": 3},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [{"t": "山田様", "r": "やまださま", "g": "Yamada (Name)"}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "たび", "g": "このたび = diesmal", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "当店", "r": "とうてん", "g": "unser Geschäft"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "いただき", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "、"},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "sein (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ごれんらく", "g": "Nachricht (höflich)"},
+        {"t": "いただいた", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "件", "r": "けん", "g": "Angelegenheit", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確認", "r": "かくにん", "g": "Überprüfung", "j": 3, "gr": "g1"},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "ところ", "g": "Punkt, Stelle", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5, "gr": "g2"},
+        {"t": "コップ", "g": "Becher, Glas", "j": 5, "gr": "g2"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コップ", "g": "Becher, Glas", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "していた", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かりました", "r": "わかりました", "ruby": [["分", "わ"], ["かりました", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Bei der Prüfung Ihres Anliegens haben wir festgestellt, dass wir Ihnen statt einer blauen Tasse eine grüne geschickt haben."
+    },
+    {
+      "tokens": [
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "まちがい", "g": "Fehler", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "ごめいわく", "g": "Unannehmlichkeit (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "申しわけ", "r": "もうしわけ", "ruby": [["申", "もう"], ["しわけ", ""]], "g": "申しわけございません = bitte verzeihen Sie", "j": 3},
+        {"t": "ございません", "b": "ござる", "g": "sein (höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wir entschuldigen uns für die Umstände, die Ihnen durch unseren Fehler entstanden sind."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "正しい", "r": "ただしい", "ruby": [["正", "ただ"], ["しい", ""]], "g": "richtig", "j": 4},
+        {"t": "商品", "r": "しょうひん", "g": "Ware", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本日", "r": "ほんじつ", "g": "heute (förmlich)"},
+        {"t": "発送", "r": "はっそう", "g": "Versand", "j": 2},
+        {"t": "いたしました", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Die richtige Ware haben wir heute verschickt."
+    },
+    {
+      "tokens": [
+        {"t": "あさって", "g": "übermorgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "im Laufe des Vormittags"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "とどく", "g": "ankommen", "j": 3},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お手元", "r": "おてもと", "ruby": [["お", ""], ["手元", "てもと"]], "g": "bei Ihnen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コップ", "g": "Becher, Glas", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "箱", "r": "はこ", "g": "Kasten", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "、"},
+        {"t": "配達", "r": "はいたつ", "g": "Zustellung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "係", "r": "かかり", "g": "zuständige Stelle", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "者", "r": "もの", "g": "Person, Wesen", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おわたし", "g": "Übergabe; おわたしください = bitte geben Sie mit"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bitte legen Sie die grüne Tasse in denselben Karton und übergeben Sie ihn dem Zusteller."
+    },
+    {
+      "tokens": [
+        {"t": "送料", "r": "そうりょう", "g": "Versandkosten", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "当店", "r": "とうてん", "g": "unser Geschäft"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お支払い", "r": "おしはらい", "ruby": [["お", ""], ["支払", "しはら"], ["い", ""]], "g": "Zahlung (höflich)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Sämtliche Versandkosten trägt unser Geschäft."
+    },
+    {
+      "tokens": [
+        {"t": "おわび", "g": "Entschuldigung", "gr": "g3"},
+        {"t": "と", "g": "und", "gr": "g3"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "次回", "r": "じかい", "g": "nächstes Mal"},
+        {"t": "使える", "r": "つかえる", "ruby": [["使", "つか"], ["える", ""]], "g": "benutzbar sein", "j": 1},
+        {"t": "クーポン", "g": "Gutschein"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Als Entschuldigung senden wir Ihnen einen Gutschein für das nächste Mal."
+    },
+    {
+      "tokens": [
+        {"t": "ご不明", "r": "ごふめい", "ruby": [["ご", ""], ["不明", "ふめい"]], "g": "unklar (höflich)"},
+        {"t": "な", "b": "だ"},
+        {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ございましたら", "b": "ござる", "g": "sein (höflich)"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お返事", "r": "おへんじ", "ruby": [["お", ""], ["返事", "へんじ"]], "g": "Antwort (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"},
+        {"t": "たんとう", "g": "zuständig", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "者", "r": "もの", "g": "Person, Wesen", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "うけたまわります", "b": "うけたまわる", "g": "entgegennehmen (höflich)", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜たところ",
+      "j": 3,
+      "de": "たところ: als wir …, zeigte sich.",
+      "ex": "{調|しら}べたところ、{原因|げんいん}が{分|わ}かりました。",
+      "exDe": "Beim Nachsehen fanden wir die Ursache."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ではなく",
+      "j": 3,
+      "de": "ではなく: nicht …, sondern.",
+      "ex": "{今日|きょう}ではなく、{明日|あした}{行|い}きます。",
+      "exDe": "Ich gehe nicht heute, sondern morgen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜として",
+      "j": 3,
+      "de": "として: als.",
+      "ex": "お{礼|れい}としてお{菓子|かし}を{送|おく}った。",
+      "exDe": "Zum Dank habe ich Süßigkeiten geschickt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールで一番伝えたいことは何か。",
+      "qDe": "Was will die E-Mail vor allem mitteilen?",
+      "options": ["注文を取り消してほしいので、返事がほしいこと", "コップの値段が変わったので、追加の料金が必要なこと", "誤って別の品を送ったことをわび、正しい品を出したこと", "新しい色のコップが発売されたこと"],
+      "answer": 2,
+      "explain": "Satz 4 und 5: Entschuldigung und Versand der richtigen Ware.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Von einer Stornierung ist nicht die Rede.",
+          "ja": "取り消しの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es entstehen keine Zusatzkosten.",
+          "ja": "お金は店がはらいます。",
+          "stellen": [[7, "送料は、すべて当店でお支払いします"]]
+        },
+        {
+          "de": "Fasst Entschuldigung und 本日発送 zusammen.",
+          "ja": "まちがいをあやまり、正しい物を送りました。",
+          "stellen": [[4, "正しい商品は、本日発送いたしました"]]
+        },
+        {
+          "de": "Neue Farben werden nicht beworben.",
+          "ja": "新しい商品の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "山田さんにとどいたのは、どんな物だったか。",
+      "qDe": "Was war bei Yamada angekommen?",
+      "options": ["注文とちがう色のコップ", "こわれた青いコップ", "数が一つ足りないコップのセット", "ほかの客が使ったコップ"],
+      "answer": 0,
+      "explain": "Satz 3: eine grüne statt einer blauen Tasse.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Umschreibt 青いコップではなく、みどりのコップ.",
+          "ja": "色がちがいました。",
+          "stellen": [[2, "青いコップではなく、みどりのコップ"]]
+        },
+        {
+          "de": "Von Bruch ist nicht die Rede.",
+          "ja": "こわれたとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Anzahl ist kein Thema.",
+          "ja": "数の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gebrauchte Ware kommt nicht vor.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みどりのコップは、どうすればよいか。",
+      "qDe": "Was soll mit der grünen Tasse geschehen?",
+      "options": ["{自分|じぶん}で送料をはらって、店に{郵送|ゆうそう}する", "次に店へ行くとき、持っていく", "返さずに、そのまま使い続ける", "箱につめて、商品を持ってきた配達の人に返す"],
+      "answer": 3,
+      "explain": "Satz 7: in denselben Karton legen und dem Boten mitgeben.",
+      "evidence": [4, 6],
+      "why": [
+        {
+          "de": "Die Kosten trägt das Geschäft.",
+          "ja": "{自分|じぶん}ではらいません。",
+          "stellen": [[7, "送料は、すべて当店でお支払いします"]]
+        },
+        {
+          "de": "Ein Besuch im Laden ist nicht verlangt.",
+          "ja": "店に行くとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie soll zurückgegeben werden.",
+          "ja": "配達の人にわたします。",
+          "stellen": [[6, "おわたしください"]]
+        },
+        {
+          "de": "Umschreibt 同じ箱に入れて、配達の係の者におわたしください.",
+          "ja": "箱に入れて配達の人にわたします。",
+          "stellen": [[6, "同じ箱に入れて、配達の係の者におわたしください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "店がおわびのためにするのは、どんなことか。",
+      "qDe": "Was tut das Geschäft als Wiedergutmachung?",
+      "options": ["今回の代金をすべて返す", "次の買い物で使える{券|けん}を送る", "みどりのコップを{無料|むりょう}でもう一つ付ける", "たんとうの人が家まであやまりに行く"],
+      "answer": 1,
+      "explain": "Satz 9: ein Gutschein für den nächsten Einkauf.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Eine Rückzahlung wird nicht angeboten.",
+          "ja": "お金を返すとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 次回使えるクーポン.",
+          "ja": "次に使えるクーポンを送ります。",
+          "stellen": [[8, "次回使えるクーポン"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Hausbesuch kommt nicht vor.",
+          "ja": "家に行く話はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

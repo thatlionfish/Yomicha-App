@@ -1,0 +1,111 @@
+{
+ "titel": "Looking after a friend's dog",
+ "woerter": {
+  "Freund, Freundin": "friend",
+  "(Zugehörigkeit)": "(of)",
+  "Hund": "dog",
+  "(Objekt)": "(object)",
+  "in Obhut nehmen": "to look after",
+  "letzte Woche": "last week",
+  "eine Woche": "one week",
+  "Name": "name",
+  "(Thema)": "(topic)",
+  "Momo (Name)": "Momo (name)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "drei Jahre alt": "three years old",
+  "weiß": "white",
+  "ist": "is",
+  "Morgen": "morning",
+  "und": "and",
+  "Abend": "evening",
+  "Nähe": "nearby",
+  "Park": "park",
+  "bis": "until",
+  "Spaziergang": "walk",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen": "to go",
+  "laufen": "to run",
+  "(Subjekt)": "(subject)",
+  "sehr gern mögen": "to love",
+  "ich": "I",
+  "(何回でも = beliebig oft)": "(何回でも = any number of times)",
+  "auch": "also",
+  "ziehen": "to pull",
+  "Nacht": "night",
+  "Sofa": "sofa",
+  "unten": "below",
+  "leise": "quiet",
+  "schlafen": "to sleep",
+  "empfangen, begrüßen": "to welcome",
+  "kommen": "to come",
+  "Zeit, wenn": "time, when",
+  "froh": "happy",
+  "anspringen": "to jump at",
+  "Zimmer": "room",
+  "plötzlich": "sudden",
+  "weit": "spacious",
+  "werden": "to become",
+  "ein wenig": "a little",
+  "wehmütig": "sad",
+  "friedlich (schlafen)": "(sleeping) soundly",
+  "(Partikel: auf diese Weise)": "(particle: in this way)"
+ },
+ "fragen": [
+  {
+   "frage": "How was Momo on walks?",
+   "erklaerung": "Sentence 4: Momo ran and pulled.",
+   "gruende": [
+    "Momo loved running.",
+    "No other dogs.",
+    "Sleeping was at night.",
+    "Correct: Momo ran and pulled."
+   ]
+  },
+  {
+   "frage": "What did Momo do at pick-up?",
+   "erklaerung": "Sentence 6: Momo jumped up happily.",
+   "gruende": [
+    "Correct: Momo jumped up happily.",
+    "Under the sofa was at night.",
+    "Momo was glad.",
+    "Momo looked happy."
+   ]
+  },
+  {
+   "frage": "How does the writer feel now?",
+   "erklaerung": "Sentence 7: a bit lonely.",
+   "gruende": [
+    "The room feels bigger.",
+    "They miss the dog.",
+    "Correct: a bit lonely.",
+    "No homesickness."
+   ]
+  },
+  {
+   "frage": "How is 公園 read?",
+   "erklaerung": "公園 is read こうえん.",
+   "gruende": [
+    "こうじょう is written 工場.",
+    "Correct: 公園 is read こうえん.",
+    "びょういん is written 病院.",
+    "どうぶつえん is written 動物園."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Adjective stem + そうに: looking …",
+   "beispiel": "The children are playing happily."
+  },
+  "g2": {
+   "bedeutung": "Clause + ようだ: it seems …",
+   "beispiel": "It seems cold outside."
+  }
+ },
+ "saetze": {
+  "2": "In the morning and evening I walked her to the nearby park.",
+  "3": "Momo loves running, and she pulled me along many times.",
+  "5": "When my friend came to pick her up, Momo jumped up on her happily.",
+  "6": "The room suddenly seems bigger, and I feel a bit lonely."
+ }
+}

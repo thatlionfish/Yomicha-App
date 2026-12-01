@@ -1,0 +1,111 @@
+{
+ "titel": "At the cinema",
+ "woerter": {
+  "Kino": "cinema",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen": "to go",
+  "Sonntag": "Sunday",
+  "(Zugehörigkeit)": "(of)",
+  "Nachmittag": "p.m.",
+  "Freund, Freundin": "friend",
+  "und": "and",
+  "sehen": "to see",
+  "(Thema)": "(topic)",
+  "Amerika, USA": "USA, America",
+  "Tier": "animal",
+  "Film": "film",
+  "ist": "is",
+  "beginnen": "to begin",
+  "vor; vorher": "before; in front",
+  "Popcorn": "popcorn",
+  "Cola": "cola",
+  "(Objekt)": "(object)",
+  "kaufen": "to buy",
+  "Japanisch": "Japanese",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(ではなくて = nicht …, sondern)": "(ではなくて = not … but)",
+  "Englisch": "English",
+  "(Vergangenheit)": "(past)",
+  "Schrift": "handwriting",
+  "(Subjekt)": "(subject)",
+  "klein": "small",
+  "weil": "because",
+  "lesen": "to read",
+  "ein wenig": "a little",
+  "mühsam": "hard",
+  "auch, selbst": "even",
+  "Ende": "end",
+  "Hund": "dog",
+  "Zuhause": "home",
+  "heimgehen": "to go home",
+  "Zeit, wenn": "time, when",
+  "Tränen": "tears",
+  "hinausgehen": "to go out",
+  "als Nächstes": "next",
+  "verstehen; wissen": "to understand",
+  "werden": "to become",
+  "Heimweg": "way home",
+  "jener, dieser": "that",
+  "über, wegen": "about",
+  "lang": "long",
+  "erzählen, sprechen": "to tell, to talk"
+ },
+ "fragen": [
+  {
+   "frage": "What was the film about?",
+   "erklaerung": "Sentence 2: a film about animals.",
+   "gruende": [
+    "No car trip.",
+    "Not about a school.",
+    "Correct: a film about animals.",
+    "Not about cooking."
+   ]
+  },
+  {
+   "frage": "What was difficult?",
+   "erklaerung": "Sentence 5: the small letters.",
+   "gruende": [
+    "Correct: the small letters.",
+    "Sitting is not mentioned.",
+    "Buying was no problem.",
+    "Finding it was not an issue."
+   ]
+  },
+  {
+   "frage": "What is the goal for next time?",
+   "erklaerung": "Sentence 7: to understand without subtitles.",
+   "gruende": [
+    "Watching it again is not mentioned.",
+    "Moving is not mentioned.",
+    "The dog is only in the film.",
+    "Correct: to understand without subtitles."
+   ]
+  },
+  {
+   "frage": "How is 映画館 read?",
+   "erklaerung": "映画館 is read えいがかん.",
+   "gruende": [
+    "としょかん is written 図書館.",
+    "Correct: 映画館 is read えいがかん.",
+    "びじゅつかん is written 美術館.",
+    "たいいくかん is written 体育館."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Clause + ので: because, since",
+   "beispiel": "Since it's raining, I'm staying home."
+  },
+  "g2": {
+   "bedeutung": "Verb + ようになる: to come to (be able to) …",
+   "beispiel": "I can read kanji now."
+  }
+ },
+ "saetze": {
+  "0": "On Sunday afternoon I went to the movies with a friend.",
+  "1": "What we saw was an American movie about an animal.",
+  "4": "The text was small, so it was a bit hard to read.",
+  "6": "Next time, I want to understand it without looking at the text."
+ }
+}

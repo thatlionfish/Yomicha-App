@@ -1,0 +1,103 @@
+{
+ "titel": "Bersih-bersih hari Minggu",
+ "woerter": {
+  "Sonntag": "hari Minggu",
+  "(Zugehörigkeit)": "(dari)",
+  "Putzen": "bersih-bersih",
+  "(Thema)": "(topik)",
+  "Zimmer": "ruangan",
+  "(Objekt)": "(objek)",
+  "machen": "membuat",
+  "Tag": "hari",
+  "ist": "adalah",
+  "zuerst": "pertama",
+  "Fenster": "jendela",
+  "öffnen": "membuka",
+  "danach": "setelah, nanti",
+  "Fußboden": "lantai",
+  "sauber": "bersih",
+  "Buch": "buku",
+  "und": "dan",
+  "Kleidung": "pakaian",
+  "auch": "juga",
+  "aufräumen": "merapikan",
+  "Lieblings-": "kesukaan",
+  "Musik": "musik",
+  "fragen": "bertanya",
+  "während": "sambil",
+  "schön": "menyenangkan",
+  "zwei Stunden": "dua jam",
+  "ungefähr": "sekitar",
+  "fertig sein": "selesai",
+  "diese, jene": "itu, tersebut",
+  "nach": "sesudah",
+  "Kaffee": "kopi",
+  "trinken": "minum",
+  "ausruhen": "beristirahat",
+  "sehr": "sangat",
+  "gut": "enak, harum",
+  "Gefühl": "perasaan",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang dilakukan pertama?",
+   "erklaerung": "Kalimat 2: membuka jendela.",
+   "gruende": [
+    "Kalimat 2.",
+    "Lantai setelahnya.",
+    "Kopi di akhir.",
+    "Tidak membeli."
+   ]
+  },
+  {
+   "frage": "Berapa lama?",
+   "erklaerung": "Kalimat 6: sekitar dua jam.",
+   "gruende": [
+    "Bukan 30 menit.",
+    "Bukan seharian.",
+    "Sekitar dua jam.",
+    "Bukan lima menit."
+   ]
+  },
+  {
+   "frage": "Apa yang membuat bersih-bersih menyenangkan?",
+   "erklaerung": "Kalimat 5: mendengarkan musik.",
+   "gruende": [
+    "Telepon tidak disebut.",
+    "TV tidak disebut.",
+    "Makanan manis tidak disebut.",
+    "Mendengarkan musik kesukaan."
+   ]
+  },
+  {
+   "frage": "Apa arti かたづけます?",
+   "erklaerung": "かたづける = merapikan.",
+   "gruende": [
+    "Artinya membeli.",
+    "Mengembalikan barang ke tempatnya.",
+    "Artinya mengotori.",
+    "Artinya memberi."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Akar kata kerja + ながら: sambil …",
+   "beispiel": "Saya memasak sambil bernyanyi."
+  },
+  "g2": {
+   "bedeutung": "まず: pertama-tama.",
+   "beispiel": "Pertama saya cuci tangan."
+  }
+ },
+ "saetze": {
+  "1": "Pertama, saya membuka jendela.",
+  "2": "Lalu saya membersihkan lantai.",
+  "3": "Saya juga merapikan buku dan pakaian.",
+  "4": "Menyenangkan kalau dilakukan sambil mendengarkan musik kesukaan.",
+  "5": "Selesai dalam kira-kira dua jam.",
+  "6": "Setelah itu, saya beristirahat sambil minum kopi."
+ }
+}

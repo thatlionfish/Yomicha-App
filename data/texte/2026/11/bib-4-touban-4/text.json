@@ -1,0 +1,354 @@
+{
+  "id": "bib-4-touban-4",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Samstags kocht das Kind",
+  "title": [
+    {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+    {"t": "係", "r": "かかり", "g": "zuständige Stelle", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わが家", "r": "わがや", "ruby": [["わが", ""], ["家", "や"]], "g": "unser Zuhause"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "上", "r": "うえ", "g": "älter (上の子 = das ältere Kind)", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子", "r": "こ", "g": "Kind", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "十歳", "r": "じゅっさい", "g": "zehn Jahre alt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
+        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "最初", "r": "さいしょ", "g": "Anfang, zuerst", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "野菜", "r": "やさい", "g": "Gemüse", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "大きさ", "r": "おおきさ", "ruby": [["大", "おお"], ["きさ", ""]], "g": "Größe"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ばらばらで", "b": "ばらばら", "g": "ungleich, durcheinander"},
+        {"t": "、"},
+        {"t": "できあがる", "g": "fertig werden", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
+        {"t": "も", "g": "auch"},
+        {"t": "かかった", "b": "かかる", "g": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Beim ersten Curry waren die Gemüsestücke verschieden groß, und bis es fertig war, dauerte es ganze zwei Stunden."
+    },
+    {
+      "tokens": [
+        {"t": "親", "r": "おや", "g": "Eltern", "j": 4},
+        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "つい", "g": "unwillkürlich", "j": 3},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出したく", "r": "だしたく", "ruby": [["出", "だ"], ["したく", ""]], "b": "出す", "g": "(手を出す = eingreifen)", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Als Eltern möchte man am liebsten eingreifen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "聞かれる", "r": "きかれる", "ruby": [["聞", "き"], ["かれる", ""]], "b": "聞く", "g": "gefragt werden", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "口", "r": "くち", "g": "Mund", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出さない", "r": "ださない", "ruby": [["出", "だ"], ["さない", ""]], "b": "出す", "g": "(口を出さない = nicht dreinreden)", "j": 5, "bg": "herausnehmen, hinaustun"},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
+        {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Doch unsere familiäre Abmachung lautet, sich nicht einzumischen, bis man gefragt wird."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あれ", "g": "jenes", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "一年たち", "r": "いちねんたち", "ruby": [["一年", "いちねん"], ["たち", ""]], "g": "ein Jahr verging"},
+        {"t": "、"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "冷ぞう庫", "r": "れいぞうこ", "ruby": [["冷", "れい"], ["ぞう", ""], ["庫", "こ"]], "g": "Kühlschrank", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "、"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, kochen", "j": 5},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "考えられるように", "r": "かんがえられるように", "ruby": [["考", "かんが"], ["えられるように", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Seitdem ist ein Jahr vergangen, und das Kind kann inzwischen mit einem Blick in den Kühlschrank überlegen, was es kocht."
+    },
+    {
+      "tokens": [
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "「"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "und"},
+        {"t": "言われる", "r": "いわれる", "ruby": [["言", "い"], ["われる", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "(何より = mehr als alles)", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "うれしいらしい", "b": "うれしい", "g": "froh", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "こげた", "b": "こげる", "g": "anbrennen", "j": 2},
+        {"t": "おかず", "g": "Beilage, Gericht", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "のる", "g": "daraufliegen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "それでも = trotzdem", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "、"},
+        {"t": "任せる", "r": "まかせる", "ruby": [["任", "まか"], ["せる", ""]], "g": "überlassen", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "育たない", "r": "そだたない", "ruby": [["育", "そだ"], ["たない", ""]], "b": "育つ", "g": "wachsen", "j": 3},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "と", "g": "und"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Trotzdem gibt es meiner Ansicht nach Fähigkeiten, die nur wachsen, wenn man etwas anvertraut."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになっている",
+      "j": 3,
+      "de": "„es ist so geregelt, dass …“.",
+      "ex": "この{寮|りょう}では、{十時|じゅうじ}に{寝|ね}ることになっている。",
+      "exDe": "In diesem Wohnheim ist um zehn Uhr Schlafenszeit."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜としては",
+      "j": 3,
+      "de": "„als … (aus dieser Rolle heraus)“.",
+      "ex": "{先生|せんせい}としては、{質問|しつもん}してもらえるとうれしい。",
+      "exDe": "Als Lehrkraft freue ich mich über Fragen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "土曜日の料理について、家族が決めた約束はどれか。",
+      "qDe": "Welche Abmachung gilt samstags?",
+      "options": ["子どもが助けを求めるまで、親は意見を言わない。", "子どもが作っている間、親は家の外で待っている。", "失敗してしまったときは、親が初めから作り直す。", "毎週、前の週と同じ料理を子どもが作る。"],
+      "answer": 0,
+      "explain": "Satz 5: nicht dreinreden, bis man gefragt wird.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Das umschreibt: erst reden, wenn man gefragt wird.",
+          "ja": "聞かれるまで、親は何も言いません。",
+          "stellen": [[4, "聞かれるまでは口を出さない"]]
+        },
+        {
+          "de": "Die Eltern müssen nicht hinausgehen.",
+          "ja": "外で待つとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Neu kochen kommt nicht vor.",
+          "ja": "作り直す話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Wiederholte Gerichte sind keine Regel.",
+          "ja": "同じ料理という約束はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「つい手を出したくなる」とは、どういうことか。",
+      "qDe": "Was heißt „man möchte unwillkürlich eingreifen“?",
+      "options": ["できた料理を、すぐに食べてみたくなるということ。", "子どもの失敗を、大きな声でしかりたくなるということ。", "時間のかかる様子を見ると、手伝いたくなるということ。", "{自分|じぶん}も別の料理を、同時に作りたくなるということ。"],
+      "answer": 2,
+      "explain": "Sätze 3 und 4: Weil es so lange dauert, will man helfen.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Es geht nicht ums Probieren.",
+          "ja": "食べる話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Schimpfen ist nicht gemeint.",
+          "ja": "しかるという意味ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "„手を出す“ meint hier mithelfen, weil alles so langsam geht.",
+          "ja": "見ていると、手伝いたくなるのです。",
+          "stellen": [[2, "二時間もかかった"]]
+        },
+        {
+          "de": "Parallel kochen ist nicht gemeint.",
+          "ja": "{自分|じぶん}の料理を作る話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "一年後の子どもの変化は、どれか。",
+      "qDe": "Was kann das Kind nach einem Jahr?",
+      "options": ["毎日の買い物を、一人で全部できるようになった。", "家にある{材料|ざいりょう}から、何を作るかを{自分|じぶん}で決められる。", "親よりも{短|みじか}い時間で、夕食を用意できるようになった。", "家族の好きな店を、{自分|じぶん}で調べられるようになった。"],
+      "answer": 1,
+      "explain": "Satz 6: aus dem Kühlschrankinhalt ein Gericht planen.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Einkaufen kommt nicht vor.",
+          "ja": "買い物の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt: in den Kühlschrank schauen und ein Gericht überlegen.",
+          "ja": "ある物を見て、料理を考えます。",
+          "stellen": [[5, "作る料理を考えられる"]]
+        },
+        {
+          "de": "Ein Zeitvergleich mit den Eltern fehlt.",
+          "ja": "親より早いとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Restaurants spielen keine Rolle.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が言いたいことは何か。",
+      "qDe": "Was will der Verfasser sagen?",
+      "options": ["子どもの料理は、早く上手になるように教えるべきだ。", "家の仕事は、親がまとめてするほうがうまくいく。", "料理を覚えるには、{専門|せんもん}の教室に通う必要がある。", "{自分|じぶん}でやらせてみなければ、{身|み}につかないものがある。"],
+      "answer": 3,
+      "explain": "Satz 9: Manche Fähigkeit wächst nur durch Überlassen.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Tempo ist nicht das Anliegen.",
+          "ja": "早く上手にという話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil wird vertreten.",
+          "ja": "子どもに任せることが大切です。",
+          "stellen": [[8, "任せること"]]
+        },
+        {
+          "de": "Kochschulen werden nicht erwähnt.",
+          "ja": "教室の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das sagt mit anderen Worten, dass Kraft nur durch Anvertrauen wächst.",
+          "ja": "任せることで力が育つと言っています。",
+          "stellen": [[8, "任せることでしか育たない力"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

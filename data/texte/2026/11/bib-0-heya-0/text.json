@@ -1,0 +1,169 @@
+{
+  "id": "bib-0-heya-0",
+  "date": "2026-11-25",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Mein Zimmer",
+  "title": [
+    {"t": "わたし", "g": "ich", "j": 5},
+    {"t": "の", "g": "von; (Zugehörigkeit)"},
+    {"t": "へや", "g": "Zimmer", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "は"},
+        {"t": "せまい", "g": "eng, klein", "j": 5},
+        {"t": "です"},
+        {"t": "が", "g": "aber"},
+        {"t": "、"},
+        {"t": "あかるい", "g": "hell", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mein Zimmer ist klein, aber hell."
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "ベッド", "g": "Bett", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "つくえ", "g": "Schreibtisch", "j": 5},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "da sein, geben (Dinge)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "カーテン", "g": "Vorhang", "j": 4},
+        {"t": "は"},
+        {"t": "みどりいろ", "say": "緑色", "g": "grün"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "つくえ", "g": "Schreibtisch", "j": 5},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "ちいさい", "g": "klein", "j": 5},
+        {"t": "はな", "g": "Blume", "j": 5},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "da sein, geben (Dinge)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を"},
+        {"t": "のみ", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "ほん", "g": "Buch", "j": 5},
+        {"t": "を"},
+        {"t": "よみます", "b": "よむ", "g": "lesen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Abends trinke ich Tee und lese dabei ein Buch."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "この", "g": "dieser, diese", "j": 5},
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が"},
+        {"t": "だいすき", "g": "sehr gern haben", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "わたしのへやは、どんなへやですか。",
+      "qDe": "Wie ist das Zimmer?",
+      "options": ["ひろくて、くらい", "ひろくて、あかるい", "ちいさくて、くらい", "ちいさくて、あかるい"],
+      "answer": 3,
+      "explain": "Satz 1: せまいですが、あかるいです – eng, also klein, aber hell.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Beides ist vertauscht: Das Zimmer ist eng statt weit und hell statt dunkel.",
+          "ja": "へやはひろくないです。くらくもないです。",
+          "stellen": [[0, "せまいですが、あかるい"]]
+        },
+        {
+          "de": "Nur halb richtig: hell stimmt, aber das Zimmer ist eng (せまい), nicht weit.",
+          "ja": "あかるいはあっています。でも、ひろくないです。せまいです。",
+          "stellen": [[0, "せまいですが、あかるい"]]
+        },
+        {
+          "de": "Nur halb richtig: klein stimmt, aber das Zimmer ist hell (あかるい), nicht dunkel.",
+          "ja": "ちいさいはあっています。でも、くらくないです。あかるいです。",
+          "stellen": [[0, "あかるい"]]
+        },
+        {
+          "de": "せまい bedeutet eng, also klein – und hell (あかるい) steht wörtlich da.",
+          "ja": "「せまい」は「ちいさい」とだいたいおなじです。へやはあかるいです。",
+          "stellen": [[0, "せまいですが、あかるい"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "よるは、なにをしますか。",
+      "qDe": "Was macht „ich“ abends?",
+      "options": ["ほんをよむ", "テレビをみる", "てがみをかく", "コーヒーをつくる"],
+      "answer": 0,
+      "explain": "Satz 5: おちゃをのみながら、ほんをよみます – liest beim Teetrinken.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "ほんをよみます – abends wird beim Teetrinken gelesen.",
+          "ja": "よるは、おちゃをのみながら、ほんをよみます。",
+          "stellen": [[4, "ほんをよみます"]]
+        },
+        {
+          "de": "Ein Fernseher kommt im Text nicht vor.",
+          "ja": "テレビはでてきません。ほんをよみます。",
+          "stellen": [[4, "ほんをよみます"]]
+        },
+        {
+          "de": "Von Briefen steht nichts da – abends wird gelesen, nicht geschrieben.",
+          "ja": "てがみはかきません。ほんをよみます。",
+          "stellen": [[4, "ほんをよみます"]]
+        },
+        {
+          "de": "Getrunken wird Tee (おちゃ), nicht Kaffee, und vom Zubereiten ist nicht die Rede.",
+          "ja": "コーヒーではありません。おちゃをのんで、ほんをよみます。",
+          "stellen": [[4, "おちゃをのみながら"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

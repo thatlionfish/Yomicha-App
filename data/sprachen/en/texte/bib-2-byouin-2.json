@@ -1,0 +1,111 @@
+{
+ "titel": "Notice: New hours at the clinic",
+ "woerter": {
+  "Sakura (Name der Praxis)": "Sakura (name of the clinic)",
+  "Krankenhaus, Arztpraxis": "hospital, clinic",
+  "von; ab": "from",
+  "Mitteilung": "notice",
+  "immer": "always",
+  "kommen": "to come",
+  "(höflich) bekommen; 〜ていただく = dass Sie …": "(humble) to receive; 〜ていただく = that you kindly …",
+  "danke": "thank you",
+  "(höflich) ist": "(polite) is",
+  "Dezember": "December",
+  "Anmeldung, Empfang": "reception",
+  "Zeit": "time",
+  "sich ändern": "to change",
+  "vormittags": "morning (a.m.)",
+  "halb neun": "half past eight",
+  "halb zwölf": "half past eleven",
+  "bis": "until",
+  "nachmittags": "afternoon",
+  "zwei Uhr": "two o’clock",
+  "fünf Uhr": "five o’clock",
+  "Samstag": "Saturday",
+  "Sonntag": "Sunday",
+  "geschlossen": "closed",
+  "Erkältung": "cold (illness)",
+  "sich anstecken": "to catch, to spread to",
+  "drinnen; 〜の中 = in …": "inside; 〜の中 = in …",
+  "Maske": "mask",
+  "machen; (Maske) tragen": "to do; to wear (a mask)",
+  "bitte (…)": "please (…)",
+  "Fieber": "fever",
+  "haben (Fieber)": "to have (a fever)",
+  "(höflich) Person": "(polite) person",
+  "Eingang": "entrance",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "rechts": "right",
+  "Tür": "door",
+  "hineingehen": "to enter",
+  "verstehen, wissen": "to understand, to know",
+  "Sache": "thing",
+  "Telefon": "telephone",
+  "fragen, hören": "to ask",
+  "verstehen": "to understand"
+ },
+ "fragen": [
+  {
+   "frage": "What changes from December?",
+   "erklaerung": "Sentence 2: うけつけの時間がかわります – the reception hours.",
+   "gruende": [
+    "No move is mentioned – what changes is the reception time.",
+    "うけつけの時間 means the hours when patients are received and can be seen.",
+    "The phone is only mentioned for questions, not as a change.",
+    "The notice says nothing about new doctors."
+   ]
+  },
+  {
+   "frage": "By when must you arrive on Saturdays?",
+   "erklaerung": "Sentences 3 and 4: closed on Saturday afternoon; in the morning reception is until 11:30.",
+   "gruende": [
+    "Saturday afternoon is closed, and the morning reception runs until 11:30.",
+    "Two o’clock starts the afternoon session on other days – there is none on Saturdays.",
+    "Five o’clock applies only to days with an afternoon session, not Saturday.",
+    "Only the afternoon is closed – Saturday morning is open."
+   ]
+  },
+  {
+   "frage": "What should people with a fever do?",
+   "erklaerung": "Sentence 6: use the door on the right instead of the entrance.",
+   "gruende": [
+    "The usual entrance is exactly what people with a fever should not use.",
+    "The opposite: masks are to be worn inside.",
+    "入り口ではなく、右のドアから means a different door from the entrance.",
+    "Calling is for questions; people with a fever may come in through the right-hand door."
+   ]
+  },
+  {
+   "frage": "How do you read 電話?",
+   "erklaerung": "電話 is read でんわ (telephone).",
+   "gruende": [
+    "電 = でん, 話 = わ: でんわ (telephone).",
+    "It is written and said わ – は stands for that sound only as a particle.",
+    "The first part is voiced: でん, not てん.",
+    "電 is right, but 話 is read わ here; でんか is a different word, such as 電化."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "て-form + いただく: polite “that you (kindly) …” – common in thanks: 〜ていただき、ありがとうございます.",
+   "beispiel": "Thank you very much for explaining it to me."
+  },
+  "g2": {
+   "bedeutung": "ない-form + ように: “so that … not”.",
+   "beispiel": "I write it down so that I don’t forget."
+  },
+  "g3": {
+   "bedeutung": "Condition: “if …” (ある → あれば).",
+   "beispiel": "If I have time, I’ll go."
+  }
+ },
+ "saetze": {
+  "1": "From December, our reception hours will change.",
+  "2": "Mornings are 8:30 to 11:30, and afternoons 2:00 to 5:00.",
+  "3": "We are closed Saturday afternoons and Sundays.",
+  "4": "Please wear a mask inside the hospital so that colds do not spread.",
+  "5": "If you have a fever, please come in through the door on the right, not the main entrance.",
+  "6": "If you have any questions, please ask by phone."
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "titel": "Kerja paruh waktu pertama",
+ "woerter": {
+  "zum ersten Mal": "pertama kali",
+  "(Zugehörigkeit)": "(dari)",
+  "Nebenjob": "kerja paruh waktu",
+  "letzten Monat": "bulan lalu",
+  "Brot": "roti",
+  "Laden": "toko",
+  "(Objekt)": "(objek)",
+  "machen": "membuat",
+  "Arbeit": "pekerjaan",
+  "(Thema)": "(topik)",
+  "Samstag": "hari Sabtu",
+  "Morgen": "pagi",
+  "nur": "hanya",
+  "ist": "adalah",
+  "aufreihen": "menata",
+  "Kasse": "kasir",
+  "auch": "juga",
+  "Anfang, zuerst": "awal, pertama-tama",
+  "(Subjekt)": "(subjek)",
+  "schwierig": "sulit",
+  "aber": "tetapi",
+  "Mensch; えきの人 = Bahnpersonal": "orang; えきの人 = petugas stasiun",
+  "freundlich, lieb": "ramah, baik hati",
+  "erklären": "mengajarkan",
+  "(für mich) tun": "melakukan (untukku)",
+  "heimgehen": "pulang",
+  "wenn": "saat",
+  "warm": "hangat",
+  "bekommen": "menerima",
+  "Familie": "keluarga",
+  "sich freuen": "senang",
+  "von, aus, ab; weil": "dari, mulai; karena",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan kerjanya?",
+   "erklaerung": "Kalimat 2: Sabtu pagi.",
+   "gruende": [
+    "Bukan Minggu malam.",
+    "Sabtu pagi.",
+    "Bukan setiap hari.",
+    "Bukan sore."
+   ]
+  },
+  {
+   "frage": "Apa yang sulit pada awalnya?",
+   "erklaerung": "Kalimat 4: kasir.",
+   "gruende": [
+    "“パンを作ること” tidak ada di teks.",
+    "“そうじ” tidak ada di teks.",
+    "Kalimat 4: kasir.",
+    "“電話” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Apa yang didapat saat pulang?",
+   "erklaerung": "Kalimat 6: roti hangat.",
+   "gruende": [
+    "Mendapat roti hangat.",
+    "Gaji tidak disebut.",
+    "Yang ditata roti.",
+    "Tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa arti よろこんでいます?",
+   "erklaerung": "よろこぶ = senang.",
+   "gruende": [
+    "Artinya marah.",
+    "Artinya tidur.",
+    "Artinya bekerja.",
+    "Merasa senang."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kata benda + だけ: hanya …",
+   "beispiel": "Saya libur hanya hari Minggu."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + くれる: seseorang melakukan untukku.",
+   "beispiel": "Ibu membantuku."
+  }
+ },
+ "saetze": {
+  "1": "Saya bekerja hanya pada Sabtu pagi.",
+  "2": "Saya menata roti dan juga menjaga kasir.",
+  "3": "Awalnya mesin kasir itu sulit.",
+  "5": "Waktu pulang, saya mendapat roti hangat.",
+  "6": "Keluarga saya juga senang."
+ }
+}

@@ -1,0 +1,281 @@
+{
+  "id": "bib-2-inuazukari-2",
+  "date": "2026-11-27",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ich habe einen Hund gehütet",
+  "title": [
+    {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "あずかりました", "b": "あずかる", "g": "in Obhut nehmen", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "あずかりました", "b": "あずかる", "g": "in Obhut nehmen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "モモ", "g": "Momo (Name)"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "三さい", "r": "さんさい", "ruby": [["三", "さん"], ["さい", ""]], "g": "drei Jahre alt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "さんぽ", "g": "Spaziergang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Morgens und abends bin ich mit ihr bis zum Park in der Nähe spazieren gegangen."
+    },
+    {
+      "tokens": [
+        {"t": "モモ", "g": "Momo (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "走る", "r": "はしる", "ruby": [["走", "はし"], ["る", ""]], "g": "laufen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "だいすきで", "b": "だいすき", "g": "sehr gern mögen", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "何回", "r": "なんかい", "g": "(何回でも = beliebig oft)"},
+        {"t": "も", "g": "auch"},
+        {"t": "ひっぱられました", "b": "ひっぱる", "g": "ziehen", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Momo liebt es zu rennen, und sie hat mich immer wieder mitgezerrt."
+    },
+    {
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ソファー", "g": "Sofa", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "すやすや", "g": "friedlich (schlafen)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "しずかに", "b": "しずか", "g": "leise", "j": 5},
+        {"t": "ねていました", "b": "ねる", "g": "schlafen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "むかえ", "b": "むかえる", "g": "empfangen, begrüßen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "来た", "r": "きた", "ruby": [["来", "き"], ["た", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "モモ", "g": "Momo (Name)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "うれしそうに", "b": "うれしい", "g": "froh", "j": 4, "gr": "g1"},
+        {"t": "とびつきました", "b": "とびつく", "g": "anspringen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als meine Freundin sie abholen kam, sprang Momo sie freudig an."
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "急", "r": "きゅう", "g": "plötzlich", "j": 4},
+        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "広く", "r": "ひろく", "ruby": [["広", "ひろ"], ["く", ""]], "b": "広い", "g": "weit", "j": 5, "gr": "g2"},
+        {"t": "なったようで", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "さびしい", "g": "wehmütig", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Zimmer wirkt plötzlich größer, und ich fühle mich ein bisschen einsam."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜そうに",
+      "j": 4,
+      "de": "Adjektiv-Stamm + そうに: sieht … aus (beim Tun).",
+      "ex": "{子|こ}どもがたのしそうにあそんでいます。",
+      "exDe": "Die Kinder spielen sichtlich vergnügt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようだ",
+      "j": 4,
+      "de": "Satz + ようだ: es scheint, als ob …",
+      "ex": "{外|そと}は{寒|さむ}いようです。",
+      "exDe": "Draußen scheint es kalt zu sein."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "さんぽのとき、モモはどうでしたか。",
+      "qDe": "Wie war Momo beim Spaziergang?",
+      "options": ["すぐにつかれて、止まってしまった", "ほかの犬をこわがって、動かなかった", "{公園|こうえん}に着くと、いつもねてしまった", "元気に走って、先へ行こうとした"],
+      "answer": 3,
+      "explain": "Satz 4: Momo zog kräftig an der Leine.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Momo war voller Energie.",
+          "ja": "走るのがだいすきです。",
+          "stellen": []
+        },
+        {
+          "de": "Andere Hunde kommen nicht vor.",
+          "ja": "ほかの犬の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Geschlafen wurde nachts daheim.",
+          "ja": "ねたのは夜です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Momo zog kräftig an der Leine.",
+          "ja": "走ってひっぱりました。",
+          "stellen": [[3, "ひっぱられました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "友だちが来たとき、モモは何をしましたか。",
+      "qDe": "Was tat Momo beim Abholen?",
+      "options": ["よろこんで、友だちにとんでいった", "ソファーの下に入って、出なかった", "友だちを知らないような{顔|かお}をした", "大きい{声|こえ}で{何回|なんかい}もおこった"],
+      "answer": 0,
+      "explain": "Satz 6: Momo sprang freudig an.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: Momo sprang freudig an.",
+          "ja": "うれしそうにとびつきました。",
+          "stellen": [[5, "とびつきました"]]
+        },
+        {
+          "de": "Versteckt hat sich Momo nicht.",
+          "ja": "下でねたのは夜です。",
+          "stellen": []
+        },
+        {
+          "de": "Momo erkannte die Person gleich.",
+          "ja": "よろこんでいました。",
+          "stellen": []
+        },
+        {
+          "de": "Böse war Momo nicht.",
+          "ja": "うれしそうでした。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今、この人はどんな気もちですか。",
+      "qDe": "Wie fühlt sich die Person jetzt?",
+      "options": ["へやがせまくなって、こまっている", "もう犬は見たくないと思っている", "モモがいなくて、つまらなく{感|かん}じる", "早く{自分|じぶん}の国へ帰りたいと思う"],
+      "answer": 2,
+      "explain": "Satz 7: Ohne Momo ist es einsam.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Wohnung wirkt eher weiter.",
+          "ja": "広くなったようです。",
+          "stellen": []
+        },
+        {
+          "de": "Abneigung steht nicht da.",
+          "ja": "さびしいと言っています。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: Ohne Momo ist es einsam.",
+          "ja": "少しさびしいです。",
+          "stellen": [[6, "少しさびしい"]]
+        },
+        {
+          "de": "Heimweh kommt nicht vor.",
+          "ja": "国の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{公園|こうえん}」の読み方はどれですか。",
+      "qDe": "Wie liest man 公園?",
+      "options": ["こうじょう", "こうえん", "びょういん", "どうぶつえん"],
+      "answer": 1,
+      "explain": "公園 liest man こうえん.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "こうじょう schreibt man 工場.",
+          "ja": "こうじょうは工場です。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 公園 liest man こうえん.",
+          "ja": "公園（こうえん）です。",
+          "stellen": [[2, "公園"]]
+        },
+        {
+          "de": "びょういん schreibt man 病院.",
+          "ja": "びょういんは病院です。",
+          "stellen": []
+        },
+        {
+          "de": "どうぶつえん schreibt man 動物園.",
+          "ja": "どうぶつえんは動物園です。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

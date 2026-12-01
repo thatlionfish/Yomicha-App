@@ -1,0 +1,105 @@
+{
+ "titel": "Rencana libur musim panas",
+ "woerter": {
+  "Sommerferien": "libur musim panas",
+  "(Zugehörigkeit)": "(dari)",
+  "Plan": "rencana",
+  "schon": "sudah",
+  "sofort, bald": "segera",
+  "ist": "adalah",
+  "Juli": "Juli",
+  "Ende": "akhir",
+  "Heimat, Land": "negara",
+  "Freund, Freundin": "teman",
+  "(Subjekt)": "(subjek)",
+  "Japan": "Jepang",
+  "kommen": "datang",
+  "zusammen": "bersama",
+  "Meer": "laut",
+  "gehen": "pergi",
+  "Absicht": "rencana",
+  "August": "Agustus",
+  "(Thema)": "(topik)",
+  "Fest": "festival",
+  "Sommerkimono": "yukata",
+  "(Objekt)": "(objek)",
+  "ausprobieren": "mencoba",
+  "danach": "setelah, nanti",
+  "(meine) Mutter": "ibu(ku)",
+  "Anruf": "telepon",
+  "machen": "membuat",
+  "schön": "indah",
+  "Ferien": "libur",
+  "werden": "menjadi",
+  "gut": "enak, harum",
+  "(Zustimmung)": "(ya)",
+  "jetzt": "sekarang",
+  "sehr": "sangat",
+  "Vorfreude": "menantikan",
+  "auch": "juga",
+  "(in かいに行く) kaufen gehen": "(dalam かいに行く) pergi membeli",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "von, aus, ab; weil": "dari, mulai; karena"
+ },
+ "fragen": [
+  {
+   "frage": "Siapa yang datang akhir Juli?",
+   "erklaerung": "Kalimat 2: teman dari negara asal.",
+   "gruende": [
+    "“日本の先生” tidak ada di teks.",
+    "“とうきょうの人” tidak ada di teks.",
+    "Kalimat 2: teman dari negara asal.",
+    "“日本の友だち” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Mereka berencana ke mana?",
+   "erklaerung": "Kalimat 3: ke laut.",
+   "gruende": [
+    "Kalimat 3: ke laut.",
+    "“山” tidak ada di teks.",
+    "“こうえん” tidak ada di teks.",
+    "“ゆうえんち” tidak ada di teks."
+   ]
+  },
+  {
+   "frage": "Apa yang ingin dicoba pada bulan Agustus?",
+   "erklaerung": "Kalimat 4: memakai yukata di festival.",
+   "gruende": [
+    "Laut untuk bulan Juli.",
+    "Menelepon, bukan menulis surat.",
+    "Gunung tidak disebut.",
+    "Kalimat 4."
+   ]
+  },
+  {
+   "frage": "Apa arti もうすぐ?",
+   "erklaerung": "もうすぐ = sebentar lagi.",
+   "gruende": [
+    "Itu berarti sudah lama.",
+    "Dalam waktu dekat.",
+    "Itu berarti setiap hari.",
+    "Itu berarti sama sekali."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk kamus + つもり: berencana.",
+   "beispiel": "Tahun depan saya berencana ke Jepang."
+  },
+  "g2": {
+   "bedeutung": "Bentuk て + みたい: ingin mencoba.",
+   "beispiel": "Saya ingin mencoba sushi."
+  }
+ },
+ "saetze": {
+  "0": "Sebentar lagi libur musim panas.",
+  "1": "Akhir Juli, teman dari negara saya datang ke Jepang.",
+  "2": "Kami berencana pergi ke laut bersama.",
+  "3": "Bulan Agustus saya ingin mencoba memakai yukata di festival.",
+  "4": "Lalu saya akan menelepon ibu."
+ }
+}

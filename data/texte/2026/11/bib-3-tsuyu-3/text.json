@@ -1,0 +1,362 @@
+{
+  "id": "bib-3-tsuyu-3",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Freude im Regenmonat",
+  "title": [
+    {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+    {"t": "の"},
+    {"t": "月", "r": "つき", "g": "Monat", "j": 4},
+    {"t": "の"},
+    {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "六月", "r": "ろくがつ", "g": "Juni"},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が"},
+        {"t": "続く", "r": "つづく", "ruby": [["続", "つづ"], ["く", ""]], "g": "andauern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn der Juni kommt, regnet es Tag für Tag."
+    },
+    {
+      "tokens": [
+        {"t": "せんたく物", "r": "せんたくもの", "ruby": [["せんたく", ""], ["物", "もの"]], "g": "Wäsche"},
+        {"t": "が"},
+        {"t": "かわかない", "b": "かわく", "g": "trocknen", "j": 4},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "losgehen", "j": 5},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "めんどう", "g": "lästig", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "時期", "r": "じき", "g": "Zeit, Jahreszeit", "j": 3},
+        {"t": "が"},
+        {"t": "きらい", "g": "nicht mögen", "j": 5},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Wäsche trocknet nicht, und Ausgehen ist lästig, deshalb sagen viele, sie mögen diese Zeit nicht."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "以前", "r": "いぜん", "g": "früher", "j": 3},
+        {"t": "は"},
+        {"t": "そう", "g": "so", "j": 5},
+        {"t": "だっ", "b": "だ"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "レイン", "g": "Regen-"},
+        {"t": "ブーツ", "g": "Stiefel; レインブーツ = Gummistiefel", "j": 1},
+        {"t": "を"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "say": "かって", "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "から"},
+        {"t": "気持ち", "r": "きもち", "ruby": [["気持", "きも"], ["ち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "が"},
+        {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Früher ging es mir auch so, doch seit ich letztes Jahr Regenstiefel gekauft habe, denke ich anders."
+    },
+    {
+      "tokens": [
+        {"t": "ぬれて", "b": "ぬれる", "g": "nass werden", "j": 4},
+        {"t": "も"},
+        {"t": "困らない", "r": "こまらない", "ruby": [["困", "こま"], ["らない", ""]], "b": "困る", "g": "Probleme haben", "j": 5},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "水たまり", "r": "みずたまり", "ruby": [["水", "みず"], ["たまり", ""]], "g": "Pfütze"},
+        {"t": "を"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "さえ", "g": "sogar", "gr": "g1"},
+        {"t": "楽しく", "r": "たのしく", "ruby": [["楽", "たの"], ["しく", ""]], "b": "楽しい", "g": "fröhlich", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn Nasswerden nichts ausmacht, macht sogar das Laufen durch Pfützen Spaß."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "は"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "、"},
+        {"t": "ベンチ", "g": "Bank", "j": 3},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "花", "r": "はな", "g": "Blume", "j": 5},
+        {"t": "が"},
+        {"t": "いつも", "g": "sonst, immer", "j": 5},
+        {"t": "より"},
+        {"t": "あざやかに", "b": "あざやか", "g": "leuchtend, kräftig", "j": 1},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "aussehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Im Park ist an Regentagen wenig los, und die Blumen bei den Bänken wirken leuchtender als sonst."
+    },
+    {
+      "tokens": [
+        {"t": "かさ", "g": "Schirm", "j": 5},
+        {"t": "に"},
+        {"t": "当たる", "r": "あたる", "ruby": [["当", "あ"], ["たる", ""]], "g": "auftreffen", "j": 3},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "音", "r": "おと", "g": "Geräusch", "j": 4},
+        {"t": "を"},
+        {"t": "聞き", "r": "きき", "ruby": [["聞", "き"], ["き", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
+        {"t": "ながら"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "gehen, laufen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "不思議", "r": "ふしぎ", "g": "seltsam; 不思議と = merkwürdigerweise", "j": 3},
+        {"t": "と"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "が"},
+        {"t": "落ち着いて", "r": "おちついて", "ruby": [["落", "お"], ["ち", ""], ["着", "つ"], ["いて", ""]], "b": "落ち着く", "g": "zur Ruhe kommen", "gr": "g2"},
+        {"t": "くる", "g": "kommen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn ich beim Gehen dem Regen auf dem Schirm lausche, werde ich seltsam ruhig."
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "を"},
+        {"t": "変える", "r": "かえる", "ruby": [["変", "か"], ["える", ""]], "g": "ändern", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は"},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "過ごし方なら", "r": "すごしかたなら", "ruby": [["過", "す"], ["ごし", ""], ["方", "かた"], ["なら", ""]], "b": "過ごし方", "g": "wie man die Zeit verbringt", "gr": "g3"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で"},
+        {"t": "選べる", "r": "えらべる", "ruby": [["選", "えら"], ["べる", ""]], "g": "wählen können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Wetter kann man nicht ändern, aber wie man die Zeit verbringt, kann man selbst wählen."
+    },
+    {
+      "tokens": [
+        {"t": "いやだ", "b": "いや", "g": "unangenehm", "j": 5},
+        {"t": "と"},
+        {"t": "思っていた", "r": "おもっていた", "ruby": [["思", "おも"], ["っていた", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "用意", "r": "ようい", "g": "Vorbereitung", "j": 4},
+        {"t": "を"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "だけ"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Freude", "j": 4},
+        {"t": "に"},
+        {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "の"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Auch etwas, das man unangenehm fand, kann sich mit ein wenig Vorbereitung in eine Freude verwandeln."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜さえ",
+      "j": 3,
+      "de": "Nomen/Wörterbuchform + のさえ: sogar …",
+      "ex": "{忙|いそが}しくて、{寝|ね}る{時間|じかん}さえない。",
+      "exDe": "Ich habe so viel zu tun, dass mir sogar die Zeit zum Schlafen fehlt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくる",
+      "j": 4,
+      "de": "て-Form + くる: eine Veränderung setzt ein.",
+      "ex": "だんだん{暖|あたた}かくなってきた。",
+      "exDe": "Es ist allmählich wärmer geworden."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なら",
+      "j": 4,
+      "de": "Nomen + なら: was … angeht (dagegen).",
+      "ex": "{肉|にく}は{食|た}べないが、{魚|さかな}なら{食|た}べる。",
+      "exDe": "Fleisch esse ich nicht, Fisch dagegen schon."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この時期がきらいだと言う人がいる理由として、本文にあるのはどれか。",
+      "qDe": "Welcher Grund wird dafür genannt, dass manche diese Zeit nicht mögen?",
+      "options": ["道がこんで、電車がおくれるから", "服がなかなかかわかず、外出もいやになるから", "食べ物がすぐに悪くなるから", "公園に人が多くなるから"],
+      "answer": 1,
+      "explain": "Satz 2: Wäsche trocknet nicht, Ausgehen ist lästig.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Verkehr kommt nicht vor.",
+          "ja": "電車の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt かわかないし、出かけるのもめんどう.",
+          "ja": "かわかないし、出かけるのがめんどうだからです。",
+          "stellen": [[1, "せんたく物がかわかないし、出かけるのもめんどう"]]
+        },
+        {
+          "de": "Essen wird nicht erwähnt.",
+          "ja": "食べ物の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bei Regen ist es im Park gerade leer.",
+          "ja": "公園は人が少ないです。",
+          "stellen": [[4, "公園は人が少なく"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の気持ちが変わったきっかけは何か。",
+      "qDe": "Was hat die Einstellung verändert?",
+      "options": ["友だちに公園へ連れていってもらったこと", "新しいかさをプレゼントしてもらったこと", "雨の日がだんだん少なくなったこと", "ぬれても平気なくつを手に入れたこと"],
+      "answer": 3,
+      "explain": "Sätze 3 und 4: Mit Gummistiefeln stört Nässe nicht mehr.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Von Freunden ist nicht die Rede.",
+          "ja": "友だちは出てきません。",
+          "stellen": []
+        },
+        {
+          "de": "Geschenkt wurde kein Schirm.",
+          "ja": "かさをもらったのではありません。",
+          "stellen": [[5, "かさに当たる雨の音"]]
+        },
+        {
+          "de": "Der Regen hält an.",
+          "ja": "雨の日は続きます。",
+          "stellen": [[0, "雨の日が続く"]]
+        },
+        {
+          "de": "Umschreibt レインブーツを買ってから.",
+          "ja": "レインブーツを買ったからです。",
+          "stellen": [[2, "レインブーツを買ってから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の中を歩くとき、{筆者|ひっしゃ}はどんな感じがするか。",
+      "qDe": "Wie fühlt sich ein Spaziergang im Regen an?",
+      "options": ["雨の音で、気持ちがしずかになる", "音がうるさくて、落ち着かない", "人が多くて、つかれてしまう", "花が見えなくて、さびしく思う"],
+      "answer": 0,
+      "explain": "Satz 6: Das Geräusch beruhigt.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt 心が落ち着いてくる.",
+          "ja": "心が落ち着きます。",
+          "stellen": [[5, "心が落ち着いてくる"]]
+        },
+        {
+          "de": "Genau umgekehrt.",
+          "ja": "音で落ち着きます。",
+          "stellen": [[5, "雨の音を聞きながら歩くと"]]
+        },
+        {
+          "de": "Es sind wenige Menschen da.",
+          "ja": "人は少ないです。",
+          "stellen": [[4, "人が少なく"]]
+        },
+        {
+          "de": "Die Blumen wirken sogar kräftiger.",
+          "ja": "花はよく見えます。",
+          "stellen": [[4, "花がいつもよりあざやかに見える"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}で{筆者|ひっしゃ}がいちばん言いたいことは何か。",
+      "qDe": "Was ist die Hauptaussage?",
+      "options": ["雨の多い月は、外に出ないほうがよい", "天気は、考え方しだいで変えられる", "少しのじゅんびで、苦手なことも楽しめる場合がある", "楽しむためには、高い道具がたくさん必要だ"],
+      "answer": 2,
+      "explain": "Sätze 7 und 8: Vorbereitung macht Ungeliebtes schön.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Der Text lädt gerade zum Hinausgehen ein.",
+          "ja": "{筆者|ひっしゃ}は歩くのを楽しんでいます。",
+          "stellen": [[3, "歩くのさえ楽しくなる"]]
+        },
+        {
+          "de": "Das Wetter lässt sich nicht ändern.",
+          "ja": "天気は変えられません。",
+          "stellen": [[6, "天気を変えることはできない"]]
+        },
+        {
+          "de": "Umschreibt 用意をするだけで楽しみに変わる.",
+          "ja": "用意をすれば楽しくなることがあります。",
+          "stellen": [[7, "少し用意をするだけで、楽しみに変わることがある"]]
+        },
+        {
+          "de": "Nur ein wenig Vorbereitung genügt.",
+          "ja": "少しの用意でいいです。",
+          "stellen": [[7, "少し用意をするだけで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

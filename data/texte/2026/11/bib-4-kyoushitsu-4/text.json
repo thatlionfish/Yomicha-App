@@ -1,0 +1,375 @@
+{
+  "id": "bib-4-kyoushitsu-4",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "infoblatt",
+  "stufe": 4,
+  "titleDe": "Aushang: Abendkurse der Stadt",
+  "title": [
+    {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+    {"t": "の"},
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+    {"t": "の"},
+    {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり市", "r": "みどりし", "ruby": [["みどり", ""], ["市", "し"]], "g": "Midori-shi (erfunden)"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "仕事帰り", "r": "しごとがえり", "ruby": [["仕事帰", "しごとがえ"], ["り", ""]], "g": "nach der Arbeit", "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "の"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "を"},
+        {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "anbieten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の"},
+        {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei", "j": 5},
+        {"t": "の"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一", "r": "いち", "g": "eins", "j": 5},
+        {"t": "、"},
+        {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "。"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "の"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag, abends", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "から"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "材料代", "r": "ざいりょうだい", "g": "Materialkosten"},
+        {"t": "が"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "五百円", "r": "ごひゃくえん", "g": "500 Yen"},
+        {"t": "かかります", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Erstens: Kochkurs. Jeden Montag ab sieben Uhr abends; für Zutaten fallen 500 Yen pro Mal an."
+    },
+    {
+      "tokens": [
+        {"t": "二", "r": "に", "g": "zwei", "j": 5},
+        {"t": "、"},
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "。"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "に"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "に"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "stattfinden lassen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Zweitens: Computerkurs. Er findet alle zwei Wochen mittwochs statt."
+    },
+    {
+      "tokens": [
+        {"t": "パソコン", "g": "Computer", "j": 4},
+        {"t": "を"},
+        {"t": "持っていない", "r": "もっていない", "ruby": [["持", "も"], ["っていない", ""]], "b": "持つ", "g": "besitzen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "で"},
+        {"t": "貸し出します", "r": "かしだします", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["します", ""]], "b": "貸し出す", "g": "verleihen"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wer keinen Computer hat, bekommt im Kurs einen geliehen."
+    },
+    {
+      "tokens": [
+        {"t": "三", "r": "さん", "g": "drei", "j": 5},
+        {"t": "、"},
+        {"t": "手話", "r": "しゅわ", "g": "Gebärdensprache"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "。"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "の"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "も"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Drittens: Gebärdensprachkurs. Jeden Freitag, auch Anfänger können teilnehmen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
+        {"t": "の"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は"},
+        {"t": "かかりません", "b": "かかる", "g": "kosten", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "教科書", "r": "きょうかしょ", "g": "Lehrbuch", "j": 3},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs", "j": 5},
+        {"t": "も"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Unterricht ist kostenlos, bei manchen Kursen muss jedoch ein Lehrbuch gekauft werden."
+    },
+    {
+      "tokens": [
+        {"t": "申し込み", "r": "もうしこみ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung", "j": 1},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "か"},
+        {"t": "市役所", "r": "しやくしょ", "g": "Rathaus"},
+        {"t": "の"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "で"},
+        {"t": "受け付けます", "r": "うけつけます", "ruby": [["受", "う"], ["け", ""], ["付", "つ"], ["けます", ""]], "b": "受け付ける", "g": "annehmen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "定員", "r": "ていいん", "g": "Teilnehmerzahl", "j": 2},
+        {"t": "を"},
+        {"t": "こえた", "b": "こえる", "g": "überschreiten", "j": 3, "gr": "g3"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "、"},
+        {"t": "くじ", "g": "Los", "j": 1},
+        {"t": "で"},
+        {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+        {"t": "を"},
+        {"t": "決めます", "r": "きめます", "ruby": [["決", "き"], ["めます", ""]], "b": "決める", "g": "bestimmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Übersteigt die Zahl der Anmeldungen die Plätze, entscheidet das Los."
+    },
+    {
+      "tokens": [
+        {"t": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche", "gr": "g2"},
+        {"t": "以内", "r": "いない", "g": "innerhalb", "j": 4, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のために",
+      "j": 4,
+      "de": "Nomen + のために: für …",
+      "ex": "{子|こ}どものために{本|ほん}を{買|か}う。",
+      "exDe": "Ich kaufe ein Buch für das Kind."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜以内に",
+      "j": 3,
+      "de": "Zeitraum + 以内に: innerhalb von …",
+      "ex": "{三日|みっか}{以内|いない}に{返事|へんじ}をください。",
+      "exDe": "Antworten Sie bitte innerhalb von drei Tagen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜場合は",
+      "j": 3,
+      "de": "Satz + 場合は: falls …",
+      "ex": "{遅|おく}れる{場合|ばあい}は、{電話|でんわ}してください。",
+      "exDe": "Rufen Sie an, falls Sie sich verspäten."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "料理教室に参加する場合、お金はどうなるか。",
+      "qDe": "Was kostet der Kochkurs?",
+      "options": ["何も払わなくてよい", "勉強の料金はいらないが、毎回、{食材|しょくざい}の費用を払う", "一回五百円の{授業料|じゅぎょうりょう}だけを払う", "一か月に一度、五百円を払う"],
+      "answer": 1,
+      "explain": "Sätze 3 und 7: keine Gebühr, aber 500 Yen Material pro Mal.",
+      "evidence": [2, 6],
+      "why": [
+        {
+          "de": "Die Zutaten kosten.",
+          "ja": "{材料代|ざいりょうだい}がかかります。",
+          "stellen": [[2, "材料代が一回五百円かかります"]]
+        },
+        {
+          "de": "Gebührenfrei, aber Zutaten kosten.",
+          "ja": "{材料|ざいりょう}のお金を毎回払います。",
+          "stellen": [[2, "材料代が一回五百円"], [6, "授業のお金はかかりません"]]
+        },
+        {
+          "de": "Die 500 Yen sind Materialkosten, Unterricht ist frei.",
+          "ja": "{授業|じゅぎょう}のお{金|かね}はかかりません。",
+          "stellen": [[6, "授業のお金はかかりません"]]
+        },
+        {
+          "de": "Bezahlt wird pro Mal.",
+          "ja": "一回ごとに払います。",
+          "stellen": [[2, "一回五百円"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "パソコンを持っていない人は、どうすればよいか。",
+      "qDe": "Was tun ohne eigenen Computer?",
+      "options": ["教室で借りて使う", "{自分|じぶん}で一台買ってから行く", "ほかの教室に変える", "市役所へ行って受け取る"],
+      "answer": 0,
+      "explain": "Satz 5: Er wird geliehen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Umschreibt 教室で貸し出します.",
+          "ja": "教室で貸してもらえます。",
+          "stellen": [[4, "教室で貸し出します"]]
+        },
+        {
+          "de": "Kaufen muss man nicht.",
+          "ja": "買わなくてもいいです。",
+          "stellen": [[4, "貸し出します"]]
+        },
+        {
+          "de": "Das ist nicht nötig.",
+          "ja": "パソコン教室に出られます。",
+          "stellen": [[4, "貸し出します"]]
+        },
+        {
+          "de": "Verliehen wird im Kurs.",
+          "ja": "教室で借ります。",
+          "stellen": [[4, "教室で"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "毎週は行われないのは、どの教室か。",
+      "qDe": "Welcher Kurs findet nicht wöchentlich statt?",
+      "options": ["料理の教室", "手話の教室", "どの教室も毎週行われる", "パソコンの教室"],
+      "answer": 3,
+      "explain": "Satz 4: alle zwei Wochen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Er ist jeden Montag.",
+          "ja": "毎週月曜日です。",
+          "stellen": [[2, "毎週月曜日"]]
+        },
+        {
+          "de": "Er ist jeden Freitag.",
+          "ja": "毎週金曜日です。",
+          "stellen": [[5, "毎週金曜日"]]
+        },
+        {
+          "de": "Der Computerkurs nicht.",
+          "ja": "パソコン教室はちがいます。",
+          "stellen": [[3, "二週間に一度"]]
+        },
+        {
+          "de": "Er findet nur alle zwei Wochen statt.",
+          "ja": "二週間に一回です。",
+          "stellen": [[3, "二週間に一度"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "申し込みが多すぎた場合、どうなるか。",
+      "qDe": "Was, wenn sich zu viele anmelden?",
+      "options": ["早く申し込んだ人から入れる", "教室を二つに{分|わ}けて行う", "運によって、参加できる人が決まる", "仕事のある人が先に選ばれる"],
+      "answer": 2,
+      "explain": "Satz 9: Das Los entscheidet.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Die Reihenfolge zählt nicht.",
+          "ja": "くじです。",
+          "stellen": [[8, "くじで"]]
+        },
+        {
+          "de": "Kurse werden nicht geteilt.",
+          "ja": "{分|わ}けるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt くじで参加者を決める.",
+          "ja": "くじで決まります。",
+          "stellen": [[8, "くじで参加者を決めます"]]
+        },
+        {
+          "de": "Eine Bevorzugung gibt es nicht.",
+          "ja": "仕事で選びません。",
+          "stellen": [[8, "くじで"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

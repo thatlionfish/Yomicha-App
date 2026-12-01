@@ -1,0 +1,265 @@
+{
+  "id": "bib-1-konbini-1",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Der Laden am Morgen",
+  "title": [
+    {"t": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "コンビニ", "g": "Minimarkt (Konbini)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "まい", "g": "jeder, jede", "j": 1},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "おにぎり", "g": "Reisbällchen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei (Stück)", "j": 5},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "、"},
+        {"t": "おちゃ", "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一本", "r": "いっぽん", "g": "eine (Flasche)"},
+        {"t": "買います", "r": "かいます", "ruby": [["買", "か"], ["います", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich kaufe zwei Reisbällchen und eine Flasche Tee."
+    },
+    {
+      "tokens": [
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "えがお", "g": "Lächeln", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Person an der Kasse lächelt immer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "「"},
+        {"t": "おはようございます", "g": "Guten Morgen"},
+        {"t": "。"},
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "さむい", "g": "kalt", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "ね", "g": "(Satzende) nicht wahr", "gr": "g2"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "いいます", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "„Guten Morgen. Heute ist es wieder kalt, nicht wahr?“, sagt sie."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "そう", "g": "so; そうですね = ja, stimmt", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "」"},
+        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "いいます", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みじかい", "g": "kurz", "j": 5},
+        {"t": "話", "r": "はなし", "g": "Gespräch; 話をする = sich unterhalten", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "うれしい", "g": "froh", "j": 4},
+        {"t": "気もち", "r": "きもち", "ruby": [["気", "き"], ["もち", ""]], "g": "Gefühl", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es ist nur ein kurzes Gespräch, aber es macht mich froh."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のります", "b": "のる", "g": "einsteigen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜も",
+      "j": 5,
+      "de": "Nomen + も: auch …",
+      "ex": "わたしも{行|い}きます。",
+      "exDe": "Ich gehe auch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ね",
+      "j": 5,
+      "de": "Satzende ね: Bitte um Zustimmung.",
+      "ex": "いい{天気|てんき}ですね。",
+      "exDe": "Schönes Wetter, nicht wahr?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」は何をかいますか。",
+      "qDe": "Was kauft „ich“?",
+      "options": ["パンとコーヒー", "おにぎりとおちゃ", "おにぎりを一つだけ", "ジュースを二本"],
+      "answer": 1,
+      "explain": "Satz 2: zwei Onigiri und eine Flasche Tee.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Brot und Kaffee kommen nicht vor.",
+          "ja": "パンとコーヒーではありません。",
+          "stellen": [[1, "おにぎり"]]
+        },
+        {
+          "de": "Satz 2 nennt beides.",
+          "ja": "二つのおにぎりと一本のおちゃです。",
+          "stellen": [[1, "おにぎりを二つと、おちゃを一本"]]
+        },
+        {
+          "de": "Es sind zwei und dazu Tee.",
+          "ja": "二つとおちゃです。",
+          "stellen": [[1, "二つと"]]
+        },
+        {
+          "de": "Saft kommt nicht vor.",
+          "ja": "ジュースはでてきません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "レジの人は、どんな人ですか。",
+      "qDe": "Wie ist die Person an der Kasse?",
+      "options": ["いつもいそがしい人", "あまり話さない人", "コンビニの外にいる人", "いつもわらっている人"],
+      "answer": 3,
+      "explain": "Satz 3: lächelt immer.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Hektik wird nicht erwähnt.",
+          "ja": "いそがしいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Person spricht jeden Morgen.",
+          "ja": "{朝|あさ}のあいさつを{言|い}います。",
+          "stellen": [[3, "といいます"]]
+        },
+        {
+          "de": "Sie ist an der Kasse.",
+          "ja": "レジの人です。",
+          "stellen": [[2, "レジの人"]]
+        },
+        {
+          "de": "Umschreibt いつもえがお.",
+          "ja": "いつもえがおの人です。",
+          "stellen": [[2, "いつもえがおです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "みじかい話をして、「わたし」はどんな気もちになりますか。",
+      "qDe": "Wie fühlt sich „ich“ nach dem kurzen Gespräch?",
+      "options": ["うれしくなります", "さむくなります", "ねむくなります", "かなしくなります"],
+      "answer": 0,
+      "explain": "Satz 6: froh.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt うれしい気もちになる.",
+          "ja": "うれしい気もちになります。",
+          "stellen": [[5, "うれしい気もちになります"]]
+        },
+        {
+          "de": "Kalt ist es nur draußen.",
+          "ja": "さむいのは天気の話です。",
+          "stellen": [[3, "今日もさむい"]]
+        },
+        {
+          "de": "Müdigkeit kommt nicht vor.",
+          "ja": "ねむいとは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Gegenteil.",
+          "ja": "かなしくありません。",
+          "stellen": [[5, "うれしい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「えがお」と{同|おな}じ{意味|いみ}はどれですか。",
+      "qDe": "Was bedeutet „えがお“?",
+      "options": ["おこったかお", "ねているかお", "わらったかお", "白いかお"],
+      "answer": 2,
+      "explain": "えがお = lachendes Gesicht.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Das wäre ein wütendes Gesicht.",
+          "ja": "おこるかおではありません。",
+          "stellen": [[2, "えがお"]]
+        },
+        {
+          "de": "Das wäre ein schlafendes Gesicht.",
+          "ja": "ねるかおではありません。",
+          "stellen": [[2, "えがお"]]
+        },
+        {
+          "de": "えがお ist ein lächelndes Gesicht.",
+          "ja": "わらっているかおのことです。",
+          "stellen": [[2, "えがお"]]
+        },
+        {
+          "de": "Mit der Farbe hat es nichts zu tun.",
+          "ja": "色の話ではありません。",
+          "stellen": [[2, "えがお"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

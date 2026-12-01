@@ -1,0 +1,139 @@
+{
+ "titel": "Notice: work in the park",
+ "woerter": {
+  "Park": "park",
+  "(Zugehörigkeit)": "(of)",
+  "Bauarbeiten": "construction work",
+  "Mitteilung": "notice",
+  "Aoyama (Name)": "Aoyama (name)",
+  "(Objekt)": "(object)",
+  "Benutzung (höflich)": "use (polite)",
+  "Sie alle (höflich)": "everyone (polite)",
+  "an": "to",
+  "nächstes Jahr": "next year",
+  "Januar": "January",
+  "der zehnte": "the tenth",
+  "aus": "from",
+  "Ende Februar": "end of February",
+  "bis": "until",
+  "im Park": "inside the park",
+  "Toilette": "toilet",
+  "und": "and",
+  "Trinken (Wasser)": "water drinking",
+  "Platz": "place",
+  "neu": "new",
+  "tun, machen": "to do",
+  "durchführen": "to carry out",
+  "Zeit": "time",
+  "(Thema)": "(topic)",
+  "Vormittag": "a.m.",
+  "neun Uhr": "nine o'clock",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "Plan, Vorhaben": "plan",
+  "Sonntag": "Sunday",
+  "freier Tag, Feiertag": "holiday",
+  "ausruhen, pausieren": "to rest",
+  "Zeitraum, Zwischenraum": "period, between",
+  "Nordseite": "north side",
+  "Eingang": "entrance",
+  "Benutzung": "use",
+  "können": "can, to be able",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "hineingehen, eintreten": "to enter",
+  "Fall": "case",
+  "Südseite": "south side",
+  "außerdem; wieder": "also; again",
+  "Ostseite": "east side",
+  "benutzen": "to use",
+  "bitte": "please",
+  "Nähe": "nearby",
+  "vorläufig": "temporary",
+  "Sache, Ding": "thing",
+  "Bereitstellen": "preparation",
+  "für Kinder": "for children",
+  "Spielplatz": "play area",
+  "Sportplatz": "sports ground",
+  "dies": "this",
+  "wie": "as",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "außerdem, übrigens": "also, note that",
+  "starker Regen": "heavy rain",
+  "und so weiter": "and so on",
+  "(Subjekt)": "(subject)",
+  "sich verändern": "to change",
+  "Sache; das, was …": "thing; the act of …",
+  "es gibt, sein": "there is, to be",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "Mithilfe (höflich)": "cooperation (polite)",
+  "Bitte": "request",
+  "tun (bescheiden)": "to do (humble)"
+ },
+ "fragen": [
+  {
+   "frage": "What is the notice about?",
+   "erklaerung": "Sentence 2: toilets and fountains are being renewed.",
+   "gruende": [
+    "The park stays open.",
+    "No event appears.",
+    "No fee is mentioned.",
+    "It restates work renewing toilets and fountains."
+   ]
+  },
+  {
+   "frage": "How do you enter during the work?",
+   "erklaerung": "Sentences 5 and 6: use the south or east entrance.",
+   "gruende": [
+    "The north entrance is closed.",
+    "This is not stated.",
+    "It restates the south or east entrance.",
+    "There is no such time limit."
+   ]
+  },
+  {
+   "frage": "What can still be used as usual?",
+   "erklaerung": "Sentence 8: the play area and sports ground.",
+   "gruende": [
+    "Those are what is being renewed.",
+    "It restates the play area and ground.",
+    "It cannot be used.",
+    "There are restrictions."
+   ]
+  },
+  {
+   "frage": "Which agrees with the notice?",
+   "erklaerung": "Sentence 9: heavy rain may change the schedule.",
+   "gruende": [
+    "It restates the schedule possibly changing in heavy rain.",
+    "Work stops on Sundays.",
+    "A temporary toilet is provided.",
+    "It ends at the end of February."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "から〜まで: from … to.",
+   "beispiel": "I work from Monday to Friday."
+  },
+  "g2": {
+   "bedeutung": "どおり: as.",
+   "beispiel": "We left as planned."
+  },
+  "g3": {
+   "bedeutung": "ことがある: may happen.",
+   "beispiel": "The bus is sometimes late."
+  }
+ },
+ "saetze": {
+  "1": "From January 10th to the end of February next year, work will be done to replace the toilets and drinking fountains in the park.",
+  "2": "Work is scheduled from 9 a.m. to 5 p.m.",
+  "3": "No work will be done on Sundays and holidays.",
+  "4": "The north entrance cannot be used during the work.",
+  "5": "To enter the park, please use the south or east entrance.",
+  "6": "Temporary toilets will be provided near the south entrance.",
+  "7": "The children's play area and the sports ground remain available as before.",
+  "8": "Please note that the schedule may change in case of heavy rain, for example."
+ }
+}

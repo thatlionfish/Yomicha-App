@@ -1,0 +1,418 @@
+{
+  "id": "bib-6-yukikaki-6",
+  "date": "2026-11-27",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 6,
+  "titleDe": "Schneeräumen verbindet",
+  "title": [
+    {"t": "雪かき", "r": "ゆきかき", "ruby": [["雪", "ゆき"], ["かき", ""]], "g": "Schneeräumen"},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "つなぐ", "g": "halten (Hand)", "j": 3},
+    {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel, zahlreich", "j": 5},
+        {"t": "地域", "r": "ちいき", "g": "Gegend", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "雪かき", "r": "ゆきかき", "ruby": [["雪", "ゆき"], ["かき", ""]], "g": "Schneeräumen"},
+        {"t": "から", "g": "aus"},
+        {"t": "始まる", "r": "はじまる", "ruby": [["始", "はじ"], ["まる", ""]], "g": "beginnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "若い", "r": "わかい", "ruby": [["若", "わか"], ["い", ""]], "g": "jung", "j": 5},
+        {"t": "世代", "r": "せだい", "g": "Generation", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "高齢", "r": "こうれい", "g": "hohes Alter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "とって", "b": "とる", "g": "にとって = für", "j": 5},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "負担", "r": "ふたん", "g": "Belastung", "j": 1},
+        {"t": "と", "g": "und"},
+        {"t": "なっている", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In Orten mit wenigen Jüngeren ist diese Arbeit für ältere Bewohner eine große Last."
+    },
+    {
+      "tokens": [
+        {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "長時間", "r": "ちょうじかん", "g": "lange Zeit"},
+        {"t": "運び", "r": "はこび", "ruby": [["運", "はこ"], ["び", ""]], "b": "運ぶ", "g": "tragen, transportieren", "j": 4},
+        {"t": "続ければ", "r": "つづければ", "ruby": [["続", "つづ"], ["ければ", ""]], "b": "続ける", "g": "weitermachen", "j": 4},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "痛める", "r": "いためる", "ruby": [["痛", "いた"], ["める", ""]], "g": "verletzen", "j": 3},
+        {"t": "危険", "r": "きけん", "g": "gefährlich", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wer lange schweren Schnee schleppt, riskiert auch körperliche Schäden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "町", "r": "まち", "say": "まち", "g": "Stadt", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Zuhause", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "地図", "r": "ちず", "g": "Karte", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "まとめ", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "、"},
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "ボランティア", "g": "Freiwillige"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分担", "r": "ぶんたん", "g": "Aufteilen", "j": 1},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "手伝う", "r": "てつだう", "ruby": [["手伝", "てつだ"], ["う", ""]], "g": "helfen", "j": 4},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作った", "r": "つくった", "ruby": [["作", "つく"], ["った", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In einem Ort erfasste man Häuser, in denen die Arbeit schwerfällt, auf einer Karte und schuf ein System, bei dem Nachbarn und Freiwillige sich die Hilfe teilen."
+    },
+    {
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "高校生", "r": "こうこうせい", "g": "Oberschüler", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "初め", "r": "はじめ", "ruby": [["初", "はじ"], ["め", ""]], "g": "Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "シャベル", "g": "Schaufel"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung"},
+        {"t": "も", "g": "auch"},
+        {"t": "分からなかった", "r": "わからなかった", "ruby": [["分", "わ"], ["からなかった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "お年寄り", "r": "おとしより", "ruby": [["お", ""], ["年寄", "としよ"], ["り", ""]], "g": "ältere Menschen"},
+        {"t": "から", "g": "aus"},
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "質", "r": "しつ", "g": "Qualität", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "応じた", "r": "おうじた", "ruby": [["応", "おう"], ["じた", ""]], "b": "応ずる", "g": "(に応じて = je nach)", "j": 2, "gr": "g1"},
+        {"t": "運び方", "r": "はこびかた", "ruby": [["運", "はこ"], ["び", ""], ["方", "かた"]], "g": "Art zu tragen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "教わる", "r": "おそわる", "ruby": [["教", "おそ"], ["わる", ""]], "g": "beigebracht bekommen", "j": 3},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "すっかり", "g": "ganz und gar", "j": 4},
+        {"t": "上達", "r": "じょうたつ", "g": "Fortschritt", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Doch während ihnen ältere Menschen beibrachten, wie man je nach Schneeart räumt, wurden sie richtig gut."
+    },
+    {
+      "tokens": [
+        {"t": "作業", "r": "さぎょう", "g": "Arbeit", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "温かい", "r": "あたたかい", "ruby": [["温", "あたた"], ["かい", ""]], "g": "warm", "j": 3},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲み", "r": "のみ", "ruby": [["飲", "の"], ["み", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "昔", "r": "むかし", "g": "früher", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "聞く", "r": "きく", "ruby": [["聞", "き"], ["く", ""]], "g": "fragen, hören", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "そう", "g": "wie man hört", "j": 5},
+        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nach der Arbeit sollen sie manchmal bei heißem Tee Geschichten von früheren Wintern hören."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "支える", "r": "ささえる", "ruby": [["支", "ささ"], ["える", ""]], "g": "stützen", "j": 3},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "支えられる", "r": "ささえられる", "ruby": [["支", "ささ"], ["えられる", ""]], "b": "支える", "g": "stützen", "j": 3},
+        {"t": "側", "r": "がわ", "g": "Seite", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "区別", "r": "くべつ", "g": "Unterscheidung", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "こう", "g": "so", "j": 4},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "場面", "r": "ばめん", "g": "Szene", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あいまいに", "b": "あいまい", "g": "vage", "j": 2},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Unterscheidung zwischen Helfenden und denen, denen geholfen wird, verschwimmt in solchen Momenten."
+    },
+    {
+      "tokens": [
+        {"t": "とは", "g": "とは限らない = nicht unbedingt", "gr": "g2"},
+        {"t": "いえ", "b": "いう", "g": "sagen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "善意", "r": "ぜんい", "g": "guter Wille"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "頼る", "r": "たよる", "ruby": [["頼", "たよ"], ["る", ""]], "g": "sich verlassen auf", "j": 3},
+        {"t": "仕組み", "r": "しくみ", "ruby": [["仕組", "しく"], ["み", ""]], "g": "Prinzip", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "担い手", "r": "にないて", "ruby": [["担", "にな"], ["い", ""], ["手", "て"]], "g": "Träger, Nachwuchs"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "減れば", "r": "へれば", "ruby": [["減", "へ"], ["れば", ""]], "b": "減る", "g": "abnehmen", "j": 3},
+        {"t": "続かなく", "r": "つづかなく", "ruby": [["続", "つづ"], ["かなく", ""]], "b": "続く", "g": "anhalten", "j": 4},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "しまう", "g": "(ganz, leider) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ein System, das nur auf gutem Willen beruht, lässt sich jedoch nicht fortführen, wenn die Träger weniger werden."
+    },
+    {
+      "tokens": [
+        {"t": "行政", "r": "ぎょうせい", "g": "Verwaltung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "道具", "r": "どうぐ", "g": "Werkzeug", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "貸し出し", "r": "かしだし", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["し", ""]], "g": "Verleih", "j": 2},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "保険", "r": "ほけん", "g": "Versicherung", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "後押し", "r": "あとおし", "ruby": [["後押", "あとお"], ["し", ""]], "g": "Unterstützung"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "欠かせないだろう", "r": "かかせないだろう", "ruby": [["欠", "か"], ["かせないだろう", ""]], "b": "欠かせる", "g": "unverzichtbar"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Unverzichtbar ist wohl auch, dass die Verwaltung Geräte verleiht und Versicherungen bereitstellt und so die Kraft der Bewohner stützt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に応じた",
+      "j": 2,
+      "de": "„entsprechend (+ Nomen)“.",
+      "ex": "{年齢|ねんれい}に{応|おう}じた{料金|りょうきん}です。",
+      "exDe": "Der Preis richtet sich nach dem Alter."
+    },
+    {
+      "id": "g2",
+      "pattern": "とはいえ",
+      "j": 2,
+      "de": "„allerdings“.",
+      "ex": "{春|はる}になった。とはいえ、{朝|あさ}は{寒|さむ}い。",
+      "exDe": "Es ist Frühling – morgens ist es trotzdem kalt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "雪かきが高齢の住民にとって負担なのは、なぜか。",
+      "qDe": "Warum belastet das Räumen die Älteren?",
+      "options": ["道具を売る店が、町からなくなってしまったから。", "重い物を長く運ぶため、体をこわすおそれがあるから。", "若い人に、作業を任せることが禁じられているから。", "雪の質を調べる知識が、まったくないから。"],
+      "answer": 1,
+      "explain": "Sätze 2 und 3: schwere, lange Arbeit mit Verletzungsgefahr.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Geschäfte werden nicht erwähnt.",
+          "ja": "店の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die körperliche Gefahr durch schweren Schnee.",
+          "ja": "重い雪を運ぶと、体を痛める危険があるからです。",
+          "stellen": [[2, "体を痛める危険"]]
+        },
+        {
+          "de": "Ein Verbot gibt es nicht.",
+          "ja": "禁止の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Gerade die Älteren kennen den Schnee gut.",
+          "ja": "お年寄りはよく知っています。",
+          "stellen": [[5, "お年寄りから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "町が作った仕組みは、どのようなものか。",
+      "qDe": "Was hat der Ort eingerichtet?",
+      "options": ["雪を溶かす機械を、各家庭に配る制度。", "高校生だけが、毎朝すべての家を回る当番。", "手助けが必要な家を{整理|せいり}し、{手分|てわ}けして支える形。", "雪かきができない人に、引っ越しをすすめる計画。"],
+      "answer": 2,
+      "explain": "Satz 4: Karte der bedürftigen Häuser und geteilte Hilfe.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Maschinen werden nicht verteilt.",
+          "ja": "機械の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nicht nur Oberschüler helfen.",
+          "ja": "近所の人やボランティアも参加します。",
+          "stellen": [[3, "近所の人やボランティア"]]
+        },
+        {
+          "de": "Das umschreibt Karte und aufgeteilte Unterstützung.",
+          "ja": "地図にまとめて、{分担|ぶんたん}して手伝います。",
+          "stellen": [[3, "地図にまとめ"]]
+        },
+        {
+          "de": "Umzug wird nicht empfohlen.",
+          "ja": "引っ越しの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「区別はあいまいになっていく」とは、どういうことか。",
+      "qDe": "Warum verschwimmt die Grenze?",
+      "options": ["手伝う人も{知恵|ちえ}や楽しみを受け取り、互いに与え合うこと。", "だれが雪をかいたのか、後で{分|わ}からなくなること。", "高齢者が、若者の{分|ぶん}まで作業をするようになること。", "ボランティアの人数を、正確に数えられなくなること。"],
+      "answer": 0,
+      "explain": "Sätze 6 bis 8: Auch die Helfenden lernen und empfangen.",
+      "evidence": [5, 6, 7],
+      "why": [
+        {
+          "de": "Helfende lernen Technik und hören Geschichten – Geben und Nehmen.",
+          "ja": "手伝う側も学んだり、話を聞いたりします。",
+          "stellen": [[5, "運び方を教わる"]]
+        },
+        {
+          "de": "Es geht nicht um Zuordnung der Arbeit.",
+          "ja": "作業した人の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Älteren übernehmen die Arbeit nicht.",
+          "ja": "高齢者が全部するのではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Zahlen sind nicht gemeint.",
+          "ja": "人数の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "筆者の考えに合うのはどれか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["雪の問題は、行政がすべて引き受ければ解決する。", "住民の{善意|ぜんい}があれば、公の{支援|しえん}は必要ない。", "高校生の参加は、危険なのでやめるほうがよい。", "助け合いを続けるには、{公的|こうてき}な支えも必要だ。"],
+      "answer": 3,
+      "explain": "Sätze 9 und 10: Ehrenamt braucht Rückhalt durch die Verwaltung.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Die Kraft der Anwohner bleibt wichtig.",
+          "ja": "住民の力を助けると言っています。",
+          "stellen": [[9, "住民の力を後押し"]]
+        },
+        {
+          "de": "Allein auf guten Willen zu bauen reicht nicht.",
+          "ja": "{善意|ぜんい}だけでは続きません。",
+          "stellen": [[8, "善意だけに頼る仕組み"]]
+        },
+        {
+          "de": "Vom Verzicht auf Jugendliche ist keine Rede.",
+          "ja": "やめるとは言っていません。",
+          "stellen": [[5, "すっかり上達した"]]
+        },
+        {
+          "de": "Das umschreibt: Verwaltung soll mit Gerät und Versicherung helfen.",
+          "ja": "行政の後押しも大切です。",
+          "stellen": [[9, "行政が道具の貸し出しや保険を用意し"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

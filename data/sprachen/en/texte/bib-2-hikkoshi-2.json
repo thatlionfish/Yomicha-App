@@ -1,0 +1,116 @@
+{
+ "titel": "The new flat",
+ "woerter": {
+  "namens": "called",
+  "tun, machen": "to do",
+  "neu": "new",
+  "Wohnung (im Mietshaus)": "flat, apartment",
+  "letzten Monat": "last month",
+  "Bahnhof": "station",
+  "Nähe": "nearby",
+  "umziehen": "to move (house)",
+  "Zimmer": "room",
+  "eng, klein": "small, cramped",
+  "Fenster": "window",
+  "groß": "big",
+  "hell": "bright",
+  "Tag": "day",
+  "früher Abend": "early evening",
+  "nebenan": "next door",
+  "Haus": "house",
+  "Begrüßung, sich vorstellen": "greeting",
+  "gehen": "to go",
+  "herauskommen": "to come out",
+  "kommen": "to come",
+  "Tanaka (Familienname)": "Tanaka (family name)",
+  "Herr, Frau": "Mr., Ms.",
+  "Frau": "woman",
+  "Mensch, Person": "person",
+  "Müll": "rubbish",
+  "hinausstellen": "to put out",
+  "Wochentag": "day of the week",
+  "billig": "cheap",
+  "Supermarkt": "supermarket",
+  "Weg": "way, road",
+  "sagen, zeigen": "to tell, to show",
+  "(für mich) tun": "to do (for me)",
+  "kennen": "to know",
+  "Stadt, Ort": "town",
+  "Sorge; besorgt": "worry; worried",
+  "sprechen": "to talk",
+  "sprechen können": "to be able to talk",
+  "entstehen; (jemanden) gewinnen": "to come to have",
+  "Erleichterung; beruhigt": "relief; relieved",
+  "nächstes Mal": "next time",
+  "Heimatland": "home country",
+  "Süßigkeiten": "sweets",
+  "mitnehmen, tragen": "to take, to carry",
+  "wieder": "again",
+  "Absicht": "intention",
+  "kennen, wissen": "to know"
+ },
+ "fragen": [
+  {
+   "frage": "What is the new room like?",
+   "erklaerung": "Sentence 2: small, but with a big window and bright.",
+   "gruende": [
+    "The room is not spacious – it is cramped.",
+    "Cramped is right, but it is not dark.",
+    "小さい says the same as せまい, and it is bright.",
+    "The flat is near the station, not far."
+   ]
+  },
+  {
+   "frage": "What did Tanaka tell “me”?",
+   "erklaerung": "Sentence 5: the rubbish days and the way to a cheap supermarket.",
+   "gruende": [
+    "ごみをすてる日 restates the rubbish days, 買い物に行くときの道 the way to the supermarket.",
+    "Tanaka said nothing about the station or trains.",
+    "Sweets only come up at the end, as a gift.",
+    "Nothing is said about cleaning or sorting."
+   ]
+  },
+  {
+   "frage": "Why did “I” feel relieved?",
+   "erklaerung": "Sentence 6: now there is someone to talk to.",
+   "gruende": [
+    "Living near the station is not the reason.",
+    "聞ける知りあいが近くにいる restates 話せる人ができて.",
+    "There is no visit from home.",
+    "The town is still unfamiliar."
+   ]
+  },
+  {
+   "frage": "How do you read 夕方?",
+   "erklaerung": "夕方 is read ゆうがた (early evening).",
+   "gruende": [
+    "In 夕方, かた becomes がた.",
+    "ゆう + がた.",
+    "ゆかた is a light summer kimono.",
+    "The on readings do not fit here."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "A という B: “a B called A”.",
+   "beispiel": "Do you know a shop called “Sakura”?"
+  },
+  "g2": {
+   "bedeutung": "て-form + くれる: someone does something for me.",
+   "beispiel": "A friend helped me."
+  },
+  "g3": {
+   "bedeutung": "Dictionary form + つもり: “I plan to …”.",
+   "beispiel": "I plan to go to Japan next year."
+  }
+ },
+ "saetze": {
+  "0": "Last month I moved into an apartment near the station.",
+  "1": "The room is small, but the windows are big and it's bright.",
+  "2": "On the evening I moved in, I went next door to say hello.",
+  "4": "Tanaka told me which days to put out the garbage and the way to a cheap supermarket.",
+  "5": "I was anxious in an unfamiliar town, but I felt relieved to have someone to talk to.",
+  "6": "I plan to visit again soon with some sweets from my country."
+ }
+}

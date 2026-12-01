@@ -1,0 +1,93 @@
+{
+ "titel": "Email: Mau nonton film?",
+ "woerter": {
+  "Film; えいがに行く = ins Kino gehen": "film; えいがに行く = pergi nonton film",
+  "gehen": "pergi",
+  "Mira (Name)": "Mira (nama)",
+  "hallo, guten Tag": "halo, selamat siang",
+  "nächstes Mal, demnächst": "lain kali, berikutnya",
+  "freier Tag": "hari libur",
+  "Tag": "hari",
+  "zusammen; いっしょに = zusammen": "bersama; いっしょに = bersama-sama",
+  "sehen, schauen": "menonton",
+  "Bahnhof": "stasiun",
+  "vor; 〜の前 = vor …": "depan; 〜の前 = di depan …",
+  "groß": "besar",
+  "Kino": "bioskop",
+  "es gibt, sich befinden": "ada",
+  "nachmittags": "siang/sore hari",
+  "zwei Uhr": "pukul dua",
+  "kommen": "datang",
+  "bitte (…)": "tolong (…)",
+  "danach; 〜のあとで = nach …": "sesudah; 〜のあとで = sesudah …",
+  "Café": "kafe",
+  "Kuchen": "kue",
+  "essen": "makan",
+  "was für ein": "yang bagaimana",
+  "Antwort": "balasan",
+  "Yuki (Name)": "Yuki (nama)",
+  "von (am Briefende)": "dari (di akhir surat)"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang terutama ingin Yuki sampaikan lewat email ini?",
+   "erklaerung": "Kalimat 2: いっしょにえいがを見ませんか – ajakan nonton film.",
+   "gruende": [
+    "えいがを見ませんか adalah ajakannya – seluruh email membahas hal itu.",
+    "Tidak ada soal bekerja di bioskop.",
+    "Yuki ingin makan kue setelah film, bukan membuatnya.",
+    "Justru sebaliknya: stasiun adalah tempat bertemu."
+   ]
+  },
+  {
+   "frage": "Di mana mereka bertemu?",
+   "erklaerung": "Kalimat 4: 午後二時に、えきの前に来てください – di depan stasiun.",
+   "gruende": [
+    "Bioskopnya dekat stasiun, tetapi bertemunya di depan stasiun, bukan di dalam bioskop.",
+    "午後二時に、えきの前に来てください – bertemunya di depan stasiun.",
+    "Kafe baru dikunjungi setelah film.",
+    "Rumah Mira tidak disebut."
+   ]
+  },
+  {
+   "frage": "Apa yang mereka lakukan sesudah film?",
+   "erklaerung": "Kalimat 5: カフェでケーキを食べましょう – makan kue di kafe.",
+   "gruende": [
+    "Stasiun didatangi sebelum film, yaitu untuk bertemu.",
+    "えいがのあとで、カフェでケーキを食べましょう – setelahnya makan kue di kafe.",
+    "Tidak ada soal pulang – yang diusulkan adalah kafe.",
+    "TV tidak disebut; yang dibahas film di bioskop."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 大きい?",
+   "erklaerung": "大きい dibaca おおきい (besar).",
+   "gruende": [
+    "大きい memakai お panjang: おおきい.",
+    "お harus panjang: おお, bukan hanya お.",
+    "だい adalah bacaan 大 dalam kata seperti 大学, bukan dalam kata sifat 大きい.",
+    "たい muncul dalam kata seperti 大切; di sini dibaca おお."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Ajakan: “Mau … tidak?”.",
+   "beispiel": "Mau minum teh bersama?"
+  },
+  "g2": {
+   "bedeutung": "Kata benda + のあとで: “sesudah …”.",
+   "beispiel": "Sesudah kerja aku pergi belanja."
+  },
+  "g3": {
+   "bedeutung": "“Ayo …”: usulan yang ramah.",
+   "beispiel": "Ayo istirahat sebentar."
+  }
+ },
+ "saetze": {
+  "1": "Maukah menonton film bersama di hari libur berikutnya?",
+  "2": "Di depan stasiun ada bioskop besar.",
+  "3": "Datanglah ke depan stasiun jam dua siang.",
+  "4": "Setelah film, mari makan kue di kafe."
+ }
+}

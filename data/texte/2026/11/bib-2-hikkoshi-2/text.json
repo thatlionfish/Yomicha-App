@@ -1,0 +1,305 @@
+{
+  "id": "bib-2-hikkoshi-2",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Die neue Wohnung",
+  "title": [
+    {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+    {"t": "アパート", "g": "Wohnung (im Mietshaus)", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "アパート", "g": "Wohnung (im Mietshaus)", "j": 5},
+        {"t": "に"},
+        {"t": "ひっこしました", "b": "ひっこす", "g": "umziehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Letzten Monat bin ich in eine Wohnung in Bahnhofsnähe gezogen."
+    },
+    {
+      "tokens": [
+        {"t": "へや", "g": "Zimmer", "j": 5},
+        {"t": "は"},
+        {"t": "せまい", "g": "eng, klein", "j": 5},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "が"},
+        {"t": "大きくて", "r": "おおきくて", "ruby": [["大", "おお"], ["きくて", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "明るい", "r": "あかるい", "ruby": [["明", "あか"], ["るい", ""]], "g": "hell", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Zimmer ist klein, aber die Fenster sind groß und es ist hell."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ひっこした", "b": "ひっこす", "g": "umziehen", "j": 4},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の"},
+        {"t": "夕方", "r": "ゆうがた", "g": "früher Abend", "j": 5},
+        {"t": "、"},
+        {"t": "となり", "g": "nebenan", "j": 5},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Haus", "j": 5},
+        {"t": "へ"},
+        {"t": "あいさつ", "g": "Begrüßung, sich vorstellen"},
+        {"t": "に"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am Abend des Umzugstags bin ich nach nebenan gegangen, um mich vorzustellen."
+    },
+    {
+      "tokens": [
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "herauskommen", "j": 5},
+        {"t": "きた", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Tanaka (Familienname)"},
+        {"t": "と", "gr": "g1"},
+        {"t": "いう", "g": "namens", "j": 5, "gr": "g1"},
+        {"t": "女", "r": "おんな", "g": "Frau", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "田中さん", "r": "たなかさん", "ruby": [["田中", "たなか"], ["さん", ""]], "g": "Tanaka (Familienname)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "を"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "hinausstellen", "j": 5},
+        {"t": "曜日", "r": "ようび", "g": "Wochentag", "j": 3},
+        {"t": "や"},
+        {"t": "、"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "まで"},
+        {"t": "の"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "sagen, zeigen", "j": 5, "gr": "g2"},
+        {"t": "くれました", "b": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Frau Tanaka hat mir erklärt, an welchen Tagen man den Müll hinausstellt und wie man zu einem günstigen Supermarkt kommt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "町", "r": "まち", "g": "Stadt, Ort", "j": 5},
+        {"t": "で"},
+        {"t": "心ぱい", "r": "しんぱい", "ruby": [["心", "しん"], ["ぱい", ""]], "g": "Sorge; besorgt"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "話せる", "r": "はなせる", "ruby": [["話", "はな"], ["せる", ""]], "g": "sprechen können"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "できて", "b": "できる", "g": "entstehen; (jemanden) gewinnen", "j": 5},
+        {"t": "安心", "r": "あんしん", "g": "Erleichterung; beruhigt", "j": 4},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich war in der unbekannten Stadt unsicher, aber jetzt bin ich beruhigt, weil ich jemanden habe, mit dem ich reden kann."
+    },
+    {
+      "tokens": [
+        {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
+        {"t": "、"},
+        {"t": "国", "r": "くに", "g": "Heimatland", "j": 5},
+        {"t": "の"},
+        {"t": "おかし", "g": "Süßigkeiten", "j": 5},
+        {"t": "を"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "mitnehmen, tragen", "j": 5},
+        {"t": "、"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5, "gr": "g3"},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Demnächst will ich noch einmal hingehen und Süßigkeiten aus meiner Heimat mitbringen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜という",
+      "j": 4,
+      "de": "A という B: „ein B namens A“.",
+      "ex": "「さくら」という{店|みせ}を{知|し}っていますか。",
+      "exDe": "Kennst du den Laden namens „Sakura“?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれる",
+      "j": 4,
+      "de": "て-Form + くれる: Jemand tut etwas für mich.",
+      "ex": "{友|とも}だちが{手伝|てつだ}ってくれました。",
+      "exDe": "Ein Freund hat mir geholfen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜つもりです",
+      "j": 4,
+      "de": "Wörterbuchform + つもり: „ich habe vor, … zu …“.",
+      "ex": "{来年|らいねん}、{日本|にほん}へ{行|い}くつもりです。",
+      "exDe": "Nächstes Jahr habe ich vor, nach Japan zu reisen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "新しいへやは、どんなへやですか。",
+      "qDe": "Wie ist das neue Zimmer?",
+      "options": ["広くて、明るいへや", "せまくて、くらいへや", "小さいが、明るいへや", "広いが、駅からとおいへや"],
+      "answer": 2,
+      "explain": "Satz 2: eng, aber mit großem, hellem Fenster.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Geräumig ist das Zimmer nicht – es ist eng.",
+          "ja": "へやは広くありません。",
+          "stellen": [[1, "せまいですが"]]
+        },
+        {
+          "de": "Eng stimmt, aber dunkel ist es nicht.",
+          "ja": "へやは明るいです。",
+          "stellen": [[1, "明るいです"]]
+        },
+        {
+          "de": "小さい sagt dasselbe wie せまい, und hell ist es auch.",
+          "ja": "せまいですが、明るいへやです。",
+          "stellen": [[1, "せまいですが、まどが大きくて明るい"]]
+        },
+        {
+          "de": "Die Wohnung liegt nah am Bahnhof, nicht weit weg.",
+          "ja": "駅の近くです。",
+          "stellen": [[0, "駅の近く"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "田中さんは、何を教えてくれましたか。",
+      "qDe": "Was hat Tanaka erklärt?",
+      "options": ["ごみをすてる日と、買い物に行くときの道", "駅へ行く道と、電車の時間", "おかしの作り方と、安い店", "へやのそうじの仕方と、ごみの{分|わ}け{方|かた}"],
+      "answer": 0,
+      "explain": "Satz 5: die Mülltage und der Weg zum günstigen Supermarkt.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "ごみをすてる日 umschreibt ごみを出す曜日, 買い物に行くときの道 den Weg zum Supermarkt.",
+          "ja": "ごみの曜日とスーパーへの道です。",
+          "stellen": [[4, "ごみを出す曜日や、安いスーパーまでの道"]]
+        },
+        {
+          "de": "Vom Bahnhof und von Zügen hat Tanaka nichts erzählt.",
+          "ja": "電車の話はしていません。",
+          "stellen": [[4, "安いスーパーまでの道"]]
+        },
+        {
+          "de": "Süßigkeiten kommen erst am Ende vor, als Mitbringsel.",
+          "ja": "おかしの作り方は聞いていません。",
+          "stellen": [[6, "国のおかし"]]
+        },
+        {
+          "de": "Vom Putzen und Trennen steht nichts im Text.",
+          "ja": "そうじの話は書いてありません。",
+          "stellen": [[4, "ごみを出す曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「安心しました」とあるが、それはどうしてですか。",
+      "qDe": "Warum war „ich“ erleichtert?",
+      "options": ["駅の近くに住むことができたから", "こまったときに聞ける知りあいが近くにいるから", "国の友だちが会いに来たから", "町の道をぜんぶおぼえたから"],
+      "answer": 1,
+      "explain": "Satz 6: Nun gibt es jemanden, mit dem man reden kann.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Die Lage am Bahnhof ist nicht der Grund für die Erleichterung.",
+          "ja": "駅のことはりゆうではありません。",
+          "stellen": [[0, "駅の近く"]]
+        },
+        {
+          "de": "聞ける知りあいが近くにいる umschreibt 話せる人ができて.",
+          "ja": "話せる人ができたからです。",
+          "stellen": [[5, "話せる人ができて"]]
+        },
+        {
+          "de": "Von Besuch aus der Heimat ist nicht die Rede.",
+          "ja": "国の友だちは来ていません。",
+          "stellen": [[6, "国のおかし"]]
+        },
+        {
+          "de": "Der Ort ist noch fremd; alle Wege kennt „ich“ nicht.",
+          "ja": "町はまだよく知りません。",
+          "stellen": [[5, "知らない町"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「夕方」の読み方はどれですか。",
+      "qDe": "Wie liest man 夕方?",
+      "options": ["ゆうかた", "ゆうがた", "ゆかた", "せきほう"],
+      "answer": 1,
+      "explain": "夕方 liest man ゆうがた (früher Abend).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Im Wort 夕方 wird かた zu がた.",
+          "ja": "「かた」は「がた」になります。",
+          "stellen": [[2, "夕方"]]
+        },
+        {
+          "de": "ゆう + がた.",
+          "ja": "「夕方」は「ゆうがた」と読みます。",
+          "stellen": [[2, "夕方"]]
+        },
+        {
+          "de": "ゆかた ist ein leichter Sommerkimono.",
+          "ja": "「ゆかた」は夏の着物です。",
+          "stellen": [[2, "夕方"]]
+        },
+        {
+          "de": "Die on-Lesungen passen hier nicht.",
+          "ja": "「せきほう」とは読みません。",
+          "stellen": [[2, "夕方"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

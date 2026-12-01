@@ -1,0 +1,344 @@
+{
+  "id": "bib-3-orei-3",
+  "date": "2026-11-26",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 3,
+  "titleDe": "E-Mail: Dank an die Gastfamilie",
+  "title": [
+    {"t": "ホームステイ", "g": "Homestay"},
+    {"t": "の"},
+    {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "石田さん", "r": "いしださん", "ruby": [["石田", "いしだ"], ["さん", ""]], "g": "Ishida (Name)"},
+        {"t": "、"},
+        {"t": "ご家族", "r": "ごかぞく", "ruby": [["ご", ""], ["家族", "かぞく"]], "g": "Ihre Familie"},
+        {"t": "の"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "の"},
+        {"t": "ホームステイ", "g": "Homestay"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "本当", "r": "ほんとう", "g": "wirklich", "j": 5},
+        {"t": "に"},
+        {"t": "お世話", "r": "おせわ", "ruby": [["お", ""], ["世話", "せわ"]], "g": "Fürsorge"},
+        {"t": "に"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Vielen herzlichen Dank für die zwei Wochen, in denen ich bei Ihnen zu Gast sein durfte."
+    },
+    {
+      "tokens": [
+        {"t": "昨日", "r": "きのう", "g": "gestern", "j": 5},
+        {"t": "の"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "無事に", "r": "ぶじに", "ruby": [["無事", "ぶじ"], ["に", ""]], "b": "無事", "g": "wohlbehalten", "j": 3},
+        {"t": "国", "r": "くに", "g": "Heimatland", "j": 5},
+        {"t": "に"},
+        {"t": "着きました", "r": "つきました", "ruby": [["着", "つ"], ["きました", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
+        {"t": "が"},
+        {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
+        {"t": "話せず", "r": "はなせず", "ruby": [["話", "はな"], ["せず", ""]], "b": "話せる", "g": "sprechen können"},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "毎晩", "r": "まいばん", "g": "jeden Abend", "j": 5},
+        {"t": "の"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "で"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "を"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "zuhören", "j": 5, "gr": "g1"},
+        {"t": "くださった", "b": "くださる", "g": "(freundlicherweise) tun", "j": 4, "gr": "g1"},
+        {"t": "おかげ", "g": "dank", "j": 4, "gr": "g1"},
+        {"t": "で", "b": "だ", "gr": "g1"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "自信", "r": "じしん", "g": "Selbstvertrauen", "j": 4},
+        {"t": "が"},
+        {"t": "つきました", "b": "つく", "g": "(自信がつく) gewinnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Anfangs machte ich mir Sorgen, weil ich nicht gut Japanisch sprach, aber da Sie mir beim Abendessen immer in Ruhe zugehört haben, wuchs mein Selbstvertrauen nach und nach."
+    },
+    {
+      "tokens": [
+        {"t": "お母さん", "r": "おかあさん", "ruby": [["お", ""], ["母", "かあ"], ["さん", ""]], "g": "Mutter", "j": 5},
+        {"t": "に"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "beibringen", "j": 5, "gr": "g2"},
+        {"t": "いただいた", "b": "いただく", "g": "bekommen (bescheiden)", "j": 4, "gr": "g2"},
+        {"t": "カレー", "g": "Curry", "j": 5},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "今度", "r": "こんど", "g": "nächste(s)", "j": 4},
+        {"t": "の"},
+        {"t": "週末", "r": "しゅうまつ", "g": "Wochenende"},
+        {"t": "に"},
+        {"t": "両親", "r": "りょうしん", "g": "Eltern", "j": 5},
+        {"t": "に"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "kochen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das Curry, das mir die Mutter Ihrer Familie beigebracht hat, will ich nächstes Wochenende für meine Eltern kochen."
+    },
+    {
+      "tokens": [
+        {"t": "写真", "r": "しゃしん", "g": "Fotos", "j": 5},
+        {"t": "を"},
+        {"t": "まとめました", "b": "まとめる", "g": "zusammenstellen", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "と"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich habe die Fotos zusammengestellt und schicke sie mit dieser E-Mail."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "は"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "が"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "いつか", "g": "irgendwann", "j": 5},
+        {"t": "夏", "r": "なつ", "g": "Sommer", "j": 5},
+        {"t": "に"},
+        {"t": "ぜひ", "g": "unbedingt", "j": 4},
+        {"t": "遊び", "r": "あそび", "ruby": [["遊", "あそ"], ["び", ""]], "b": "遊ぶ", "g": "zu Besuch kommen", "j": 5},
+        {"t": "に"},
+        {"t": "いらして", "b": "いらしゃる", "g": "kommen (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "(freundlicherweise) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Hier ist der Winter lang, kommen Sie deshalb unbedingt einmal im Sommer zu Besuch."
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "を"},
+        {"t": "ご案内", "r": "ごあんない", "ruby": [["ご", ""], ["案内", "あんない"]], "g": "Führung (bescheiden)"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "の"},
+        {"t": "を"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Vorfreude", "j": 4},
+        {"t": "に"},
+        {"t": "しています", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Ich freue mich darauf, Ihnen meine Stadt zu zeigen."
+    },
+    {
+      "tokens": [
+        {"t": "寒く", "r": "さむく", "ruby": [["寒", "さむ"], ["く", ""]], "b": "寒い", "g": "kalt", "j": 5},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "お体", "r": "おからだ", "ruby": [["お", ""], ["体", "からだ"]], "g": "Ihre Gesundheit"},
+        {"t": "を"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "大切にする = achtgeben", "j": 5, "gr": "g3"},
+        {"t": "なさって", "b": "なさる", "g": "tun (höflich)", "j": 4, "gr": "g3"},
+        {"t": "ください", "b": "くださる", "g": "(freundlicherweise) tun", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜おかげで",
+      "j": 3,
+      "de": "Satz + おかげで: dank …",
+      "ex": "{手伝|てつだ}ってくれたおかげで、{早|はや}く{終|お}わった。",
+      "exDe": "Dank deiner Hilfe war es schnell fertig."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ていただいた",
+      "j": 3,
+      "de": "て-Form + いただく: ich durfte (höflich) empfangen.",
+      "ex": "{先生|せんせい}に{直|なお}していただいた。",
+      "exDe": "Die Lehrkraft hat es mir korrigiert."
+    },
+    {
+      "id": "g3",
+      "pattern": "お〜になる・なさる",
+      "j": 3,
+      "de": "Höflichkeitsform: なさってください.",
+      "ex": "ゆっくりなさってください。",
+      "exDe": "Machen Sie es sich bequem."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このメールを書いた一番の{目的|もくてき}は何か。",
+      "qDe": "Was ist der wichtigste Zweck?",
+      "options": ["{泊|と}めてもらったことへの{感謝|かんしゃ}を伝えるため", "次のホームステイを申しこむため", "忘れ物をさがしてもらうため", "料理の作り方をたずねるため"],
+      "answer": 0,
+      "explain": "Satz 2: Dank für den Homestay.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Umschreibt お世話になりました.",
+          "ja": "お礼を言うためです。",
+          "stellen": [[1, "本当にお世話になりました"]]
+        },
+        {
+          "de": "Eine neue Anmeldung kommt nicht vor.",
+          "ja": "申しこみではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Etwas Vergessenes kommt nicht vor.",
+          "ja": "忘れ物の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das Rezept wurde schon gelernt.",
+          "ja": "もう教えてもらいました。",
+          "stellen": [[4, "教えていただいたカレー"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "日本語に自信がついたのは、なぜか。",
+      "qDe": "Wodurch wuchs das Selbstvertrauen?",
+      "options": ["日本語の学校に毎日通ったから", "国で長く勉強してきたから", "夕食のとき、家の人が時間をかけて耳をかたむけてくれたから", "友だちと毎晩電話で話したから"],
+      "answer": 2,
+      "explain": "Satz 4: Geduldiges Zuhören beim Essen.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Eine Schule kommt nicht vor.",
+          "ja": "学校の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt ゆっくり話を聞いてくださった.",
+          "ja": "家の人がゆっくり聞いてくれたからです。",
+          "stellen": [[3, "毎晩の食事でゆっくり話を聞いてくださったおかげで"]]
+        },
+        {
+          "de": "Telefonate kommen nicht vor.",
+          "ja": "電話の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "カレーについて、書いた人はどうするつもりか。",
+      "qDe": "Was ist mit dem Curry geplant?",
+      "options": ["石田さんの家へ送る", "今度の日本旅行で、また食べさせてもらう", "写真にとって、メールに付ける", "週の終わりに、{自分|じぶん}の父と母のために料理する"],
+      "answer": 3,
+      "explain": "Satz 5: für die Eltern kochen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Geschickt werden Fotos.",
+          "ja": "送るのは写真です。",
+          "stellen": [[5, "写真をまとめました"]]
+        },
+        {
+          "de": "Eine neue Japanreise ist nicht erwähnt.",
+          "ja": "旅行の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Die Fotos sind eine andere Sache.",
+          "ja": "写真は別の話です。",
+          "stellen": [[5, "写真をまとめましたので"]]
+        },
+        {
+          "de": "Umschreibt 週末に両親に作る.",
+          "ja": "週末に両親に作ります。",
+          "stellen": [[4, "今度の週末に両親に作るつもり"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "書いた人が石田さんの家族にすすめていることは何か。",
+      "qDe": "Wozu wird eingeladen?",
+      "options": ["冬の長い国へ、雪を見に来ること", "{暖|あたた}かい時期に、{自分|じぶん}の国を訪れること", "もう一度ホームステイの学生を受け入れること", "日本の町を{案内|あんない}してもらうこと"],
+      "answer": 1,
+      "explain": "Satz 7: im Sommer zu Besuch kommen.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Empfohlen wird der Sommer.",
+          "ja": "夏に来てほしいと書いています。",
+          "stellen": [[6, "夏にぜひ"]]
+        },
+        {
+          "de": "Umschreibt 夏に遊びにいらしてください.",
+          "ja": "夏に遊びに来てほしいのです。",
+          "stellen": [[6, "いつか夏にぜひ遊びにいらしてください"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは書いていません。",
+          "stellen": []
+        },
+        {
+          "de": "Führen will die schreibende Person.",
+          "ja": "{案内|あんない}するのは書いた人です。",
+          "stellen": [[7, "ご案内するのを楽しみ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

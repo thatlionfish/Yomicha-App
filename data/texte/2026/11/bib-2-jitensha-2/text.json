@@ -1,0 +1,349 @@
+{
+  "id": "bib-2-jitensha-2",
+  "date": "2026-11-26",
+  "topic": "einkaufen",
+  "type": "essay",
+  "stufe": 2,
+  "titleDe": "Ein gebrauchtes Fahrrad",
+  "title": [
+    {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt, gebraucht", "j": 5},
+    {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+    {"t": "を"},
+    {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "歩く", "r": "あるく", "ruby": [["歩", "ある"], ["く", ""]], "g": "zu Fuß gehen", "j": 5},
+        {"t": "と"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "かかる", "g": "(Zeit) brauchen", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことにする = sich entschließen", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "しました", "b": "する", "g": "machen; 〜ことにする = sich entschließen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Weil es zu Fuß eine Stunde bis zur Schule dauert, habe ich beschlossen, ein Fahrrad zu kaufen."
+    },
+    {
+      "tokens": [
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "高い", "r": "たかい", "ruby": [["高", "たか"], ["い", ""]], "g": "teuer", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "in der Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "で"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt, gebraucht", "j": 5},
+        {"t": "の"},
+        {"t": "を"},
+        {"t": "見ました", "r": "みました", "ruby": [["見", "み"], ["ました", ""]], "b": "見る", "g": "ansehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Neue sind teuer, deshalb habe ich mir in einem Laden am Bahnhof gebrauchte angesehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "の"},
+        {"t": "と"},
+        {"t": "黒い", "r": "くろい", "ruby": [["黒", "くろ"], ["い", ""]], "g": "schwarz", "j": 5},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "ありました", "b": "ある", "g": "(vorhanden) sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Im Laden gab es ein blaues und ein schwarzes."
+    },
+    {
+      "tokens": [
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "ほう", "g": "von zweien: der/die …e", "j": 3},
+        {"t": "は"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "が"},
+        {"t": "きれい", "g": "schön", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "大き", "r": "おおき", "ruby": [["大", "おお"], ["き", ""]], "b": "大きい", "g": "groß", "j": 5, "gr": "g2"},
+        {"t": "すぎました", "b": "すぎる", "g": "zu sehr sein", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das blaue hatte eine schöne Farbe, war aber etwas zu groß für mich."
+    },
+    {
+      "tokens": [
+        {"t": "黒い", "r": "くろい", "ruby": [["黒", "くろ"], ["い", ""]], "g": "schwarz", "j": 5},
+        {"t": "ほう", "g": "von zweien: der/die …e", "j": 3},
+        {"t": "は"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "に"},
+        {"t": "ちょうど", "g": "genau", "j": 5},
+        {"t": "よくて", "b": "よい", "g": "gut passend", "j": 5},
+        {"t": "、"},
+        {"t": "ねだん", "g": "Preis", "j": 4},
+        {"t": "も"},
+        {"t": "二千円", "r": "にせんえん", "g": "2000 Yen"},
+        {"t": "安かった", "r": "やすかった", "ruby": [["安", "やす"], ["かった", ""]], "b": "安い", "g": "günstig", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Das schwarze passte genau zu meiner Größe und war auch zweitausend Yen billiger."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch; 店の人 = Verkäufer", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "ライト", "g": "Licht, Lampe"},
+        {"t": "が"},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt, gebraucht", "j": 5},
+        {"t": "から", "g": "weil"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "ライト", "g": "Licht, Lampe"},
+        {"t": "に"},
+        {"t": "かえて", "b": "かえる", "g": "austauschen", "j": 5, "gr": "g3"},
+        {"t": "おきます", "b": "おく", "g": "(vorsorglich) tun", "j": 5, "gr": "g3"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Der Verkäufer sagte: „Das Licht ist alt, ich tausche es gegen ein neues aus.“"
+    },
+    {
+      "tokens": [
+        {"t": "つぎ", "g": "nächster", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "取り", "r": "とり", "ruby": [["取", "と"], ["り", ""]], "b": "取る", "g": "abholen", "j": 5},
+        {"t": "に"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "ベル", "g": "Klingel", "j": 4},
+        {"t": "も"},
+        {"t": "新しく", "r": "あたらしく", "ruby": [["新", "あたら"], ["しく", ""]], "b": "新しい", "g": "neu", "j": 5},
+        {"t": "なっていました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als ich es am nächsten Tag abholte, war auch die Klingel neu."
+    },
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "は"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "十五分", "r": "じゅうごふん", "g": "fünfzehn Minuten"},
+        {"t": "で"},
+        {"t": "着きます", "r": "つきます", "ruby": [["着", "つ"], ["きます", ""]], "b": "着く", "g": "ankommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Jetzt bin ich in fünfzehn Minuten in der Schule."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "morgens", "j": 5},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "früher", "j": 5},
+        {"t": "より", "g": "als; mehr als"},
+        {"t": "ゆっくり", "g": "in Ruhe"},
+        {"t": "できるように", "b": "できる", "g": "können; ゆっくりできる = sich Zeit lassen können", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Morgens kann ich mir jetzt mehr Zeit lassen als früher."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにする",
+      "j": 4,
+      "de": "Grundform + ことにする: sich entschließen, etwas zu tun.",
+      "ex": "{毎朝|まいあさ}{走|はし}ることにしました。",
+      "exDe": "Ich habe beschlossen, jeden Morgen zu laufen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜すぎる",
+      "j": 4,
+      "de": "Stamm + すぎる: „zu …“.",
+      "ex": "きのうは{食|た}べすぎました。",
+      "exDe": "Gestern habe ich zu viel gegessen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "て-Form + おく: etwas im Voraus erledigen.",
+      "ex": "パーティーの{前|まえ}に、{飲|の}み{物|もの}を{買|か}っておきます。",
+      "exDe": "Vor der Feier kaufe ich schon einmal Getränke."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「わたし」はどうして黒い自転車にしましたか。",
+      "qDe": "Warum hat „ich“ das schwarze Fahrrad genommen?",
+      "options": ["色がいちばん{好|す}きだったから", "大きさがよくて、青いほうよりやすかったから", "青いほうはもう売れていたから", "一度も使われていない自転車だったから"],
+      "answer": 1,
+      "explain": "Satz 4 und 5: Das blaue war zu groß; das schwarze passte und war 2000 Yen billiger.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Schön fand „ich“ die Farbe des blauen Rades.",
+          "ja": "色がきれいだったのは、青い自転車です。",
+          "stellen": [[3, "青いほうは色がきれいでした"]]
+        },
+        {
+          "de": "Passende Größe und niedrigerer Preis – das steht in den zwei Sätzen über die Räder.",
+          "ja": "体にちょうどよくて、安かったからです。",
+          "stellen": [[3, "少し大きすぎました"], [4, "ちょうどよくて、ねだんも二千円安かった"]]
+        },
+        {
+          "de": "Das blaue stand noch im Laden.",
+          "ja": "青い自転車も店にありました。",
+          "stellen": [[2, "青いのと黒いのがありました"]]
+        },
+        {
+          "de": "Beide Räder waren gebraucht.",
+          "ja": "どちらも古い自転車でした。",
+          "stellen": [[1, "古いのを見ました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "つぎの日、自転車はどうなっていましたか。",
+      "qDe": "Wie war das Fahrrad am nächsten Tag?",
+      "options": ["ライトとベルが新しくなっていた", "色がちがう色になっていた", "タイヤだけが新しくなっていた", "ライトは古いままだった"],
+      "answer": 0,
+      "explain": "Satz 6 und 7: Das Licht wurde versprochen, und auch die Klingel war neu.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "ベルも: zusätzlich zum versprochenen Licht war auch die Klingel neu.",
+          "ja": "ライトのほかに、ベルも新しくなりました。",
+          "stellen": [[5, "新しいライトにかえておきます"], [6, "ベルも新しくなっていました"]]
+        },
+        {
+          "de": "Von neuer Farbe ist nicht die Rede.",
+          "ja": "色のことは書いてありません。",
+          "stellen": [[6, "ベルも"]]
+        },
+        {
+          "de": "Reifen kommen im Text nicht vor.",
+          "ja": "タイヤのことは書いてありません。",
+          "stellen": [[6, "ベルも新しくなって"]]
+        },
+        {
+          "de": "Das Licht wollte der Verkäufer ja austauschen.",
+          "ja": "ライトは新しいのになりました。",
+          "stellen": [[5, "ライトが古いから"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "自転車を買って、何がかわりましたか。",
+      "qDe": "Was hat sich durch das Fahrrad geändert?",
+      "options": ["朝、前より早く起きるようになった", "学校まで歩くことにした", "通う時間がずっとみじかくなった", "通うのに一時間かかるようになった"],
+      "answer": 2,
+      "explain": "Satz 1 und 8: früher eine Stunde zu Fuß, jetzt 15 Minuten.",
+      "evidence": [0, 7, 8],
+      "why": [
+        {
+          "de": "Im Gegenteil: Morgens bleibt jetzt mehr Ruhe.",
+          "ja": "朝はゆっくりできるようになりました。",
+          "stellen": [[8, "ゆっくりできるようになりました"]]
+        },
+        {
+          "de": "Zu Fuß ging „ich“ vorher.",
+          "ja": "今は自転車で行きます。",
+          "stellen": [[0, "自転車を買うことにしました"]]
+        },
+        {
+          "de": "Von einer Stunde auf fünfzehn Minuten – der Schulweg ist viel kürzer.",
+          "ja": "一時間が{十五分|じゅうごふん}になりました。",
+          "stellen": [[0, "一時間かかる"], [7, "十五分で着きます"]]
+        },
+        {
+          "de": "Eine Stunde dauerte es vorher zu Fuß.",
+          "ja": "一時間は、歩いたときの時間です。",
+          "stellen": [[0, "歩くと一時間かかる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「歩く」の読み方はどれですか。",
+      "qDe": "Wie liest man 歩く?",
+      "options": ["はしく", "あるく", "あらく", "ほく"],
+      "answer": 1,
+      "explain": "歩く liest man あるく (zu Fuß gehen).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Ein Wort はしく gibt es hier nicht; laufen (rennen) wäre 走る（はしる）.",
+          "ja": "「はしる」は「走る」です。",
+          "stellen": [[0, "歩く"]]
+        },
+        {
+          "de": "歩く = あるく.",
+          "ja": "「歩く」は「あるく」と読みます。",
+          "stellen": [[0, "歩く"]]
+        },
+        {
+          "de": "Die Mitte heißt る, nicht ら.",
+          "ja": "「あらく」ではありません。",
+          "stellen": [[0, "歩く"]]
+        },
+        {
+          "de": "ほ ist eine on-Lesung (wie in 散歩); das Verb liest man あるく.",
+          "ja": "「ほ」は「さんぽ」などの読み方です。",
+          "stellen": [[0, "歩く"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

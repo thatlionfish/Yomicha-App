@@ -1,0 +1,117 @@
+{
+ "titel": "Izin tidak ikut kelompok belajar",
+ "woerter": {
+  "(höflich) bekommen können": "(bentuk hormat) bisa menerima",
+  "Lerngruppe": "kelompok belajar",
+  "Lernen": "belajar",
+  "fehlen; sich ausruhen": "absen; beristirahat",
+  "Kimura (Familienname)": "Kimura (nama keluarga)",
+  "Lehrerin, Lehrer": "guru",
+  "guten Tag": "selamat siang",
+  "Mira (Name)": "Mira (nama)",
+  "Entschuldigung": "mohon maaf",
+  "es tut mir leid, aber": "maaf, tetapi",
+  "morgen": "besok",
+  "bitte": "tolong",
+  "gestern": "kemarin",
+  "Nacht, Abend": "malam",
+  "Fieber": "demam",
+  "es gibt; (Fieber) haben": "ada; (demam)",
+  "Hals": "tenggorokan",
+  "rot": "merah",
+  "werden": "menjadi",
+  "heute Morgen": "tadi pagi",
+  "Krankenhaus, Praxis": "rumah sakit, klinik",
+  "gehen": "pergi",
+  "drei Tage": "tiga hari",
+  "etwa": "kira-kira",
+  "Zuhause": "rumah",
+  "dass (etwas tun soll)": "agar",
+  "sagen": "berkata",
+  "Hausaufgabe": "pekerjaan rumah",
+  "Aufsatz": "karangan",
+  "noch (nicht)": "belum",
+  "fertig werden": "selesai",
+  "sinken": "turun",
+  "schreiben": "menulis",
+  "Freitag": "hari Jumat",
+  "bis spätestens": "paling lambat",
+  "E-Mail": "surel",
+  "schicken": "mengirim",
+  "außerdem": "selain itu",
+  "Anna (Name)": "Anna (nama)",
+  "Herr, Frau": "Saudara, Saudari",
+  "Wörterbuch": "kamus",
+  "zurückgeben": "mengembalikan",
+  "nächste Woche": "minggu depan",
+  "ausrichten": "menyampaikan",
+  "(höflich) bekommen": "(bentuk hormat) menerima",
+  "bitte (Schlussformel)": "mohon bantuannya",
+  "ich bitte höflich darum": "saya mohon",
+  "Bitte": "permohonan",
+  "(bescheiden) tun": "(bentuk hormat) melakukan"
+ },
+ "fragen": [
+  {
+   "frage": "Apa pesan utama surel ini?",
+   "erklaerung": "Kalimat 3: Mira minta izin tidak hadir besok.",
+   "gruende": [
+    "Mira tidak bertanya cara menulis; karangannya hanya belum selesai.",
+    "勉強会に行けない sama dengan 勉強会を休ませてください.",
+    "Rumah sakit hanya disebut karena Mira ke sana.",
+    "Mira mau mengembalikan kamus, bukan meminjam."
+   ]
+  },
+  {
+   "frage": "Bagaimana dengan karangannya?",
+   "erklaerung": "Kalimat 7: setelah demam turun.",
+   "gruende": [
+    "Besok Mira tidak hadir dan karangan belum selesai.",
+    "Anna hanya akan disampaikan pesan.",
+    "Sama artinya dengan ねつが下がってから書いて…送ります.",
+    "Karangannya belum selesai ditulis."
+   ]
+  },
+  {
+   "frage": "Apa yang harus disampaikan guru kepada Anna?",
+   "erklaerung": "Kalimat 8: kamus baru dikembalikan minggu depan.",
+   "gruende": [
+    "Itulah isi permintaannya.",
+    "Besok Mira tidak datang, dan Anna tidak perlu membawa apa-apa.",
+    "Jumat adalah tenggat Mira sendiri.",
+    "Tidak ada soal absen minggu depan."
+   ]
+  },
+  {
+   "frage": "Apa arti 休ませてください?",
+   "erklaerung": "休ませてください = izinkan saya tidak hadir.",
+   "gruende": [
+    "Itu 休んでください – orang lain yang beristirahat.",
+    "Mira justru ingin absen.",
+    "〜させてください meminta izin.",
+    "Tidak menanyakan tempat."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk kausatif て + ください: meminta izin (“izinkan saya …”).",
+   "beispiel": "Izinkan saya pulang lebih awal hari ini."
+  },
+  "g2": {
+   "bedeutung": "Bentuk kamus + ように言う: menyuruh seseorang melakukan sesuatu.",
+   "beispiel": "Ibu menyuruh saya bangun pagi."
+  },
+  "g3": {
+   "bedeutung": "Permintaan yang sangat sopan: “Bisakah Anda …?”",
+   "beispiel": "Bisakah Anda mengatakannya sekali lagi?"
+  }
+ },
+ "saetze": {
+  "2": "Mohon maaf, izinkan saya tidak hadir di kelompok belajar besok.",
+  "4": "Tadi pagi saya ke rumah sakit dan diminta beristirahat di rumah sekitar tiga hari.",
+  "5": "Karangan untuk PR belum selesai.",
+  "6": "Saya akan menulisnya setelah demam turun dan mengirimnya lewat email paling lambat Jumat.",
+  "7": "Selain itu, bisakah Anda menyampaikan kepada Anna bahwa kamusnya baru saya kembalikan minggu depan?"
+ }
+}

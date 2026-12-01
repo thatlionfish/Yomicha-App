@@ -1,0 +1,165 @@
+{
+ "titel": "Nature that needs tending",
+ "woerter": {
+  "Hand": "hand",
+  "(Objekt)": "(object)",
+  "hineintun": "to put in",
+  "schützen": "to protect",
+  "Natur": "nature",
+  "für, zum Zweck": "for, in order to",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "Mensch, Person": "person",
+  "(Subjekt)": "(subject)",
+  "(何も = nichts)": "(何も = nothing)",
+  "auch": "also",
+  "nicht tun": "not to do",
+  "(Zugehörigkeit)": "(of)",
+  "am meisten": "most",
+  "und": "and",
+  "überlegen": "to think",
+  "viel, zahlreich": "many",
+  "alles": "all of it",
+  "(自然 = Natur)": "(自然 = nature)",
+  "das": "that",
+  "zutreffen": "to apply",
+  "(わけではない = es ist nicht so, dass)": "(わけではない = it is not that)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "nicht; es gibt nicht": "not; there is not",
+  "Dorf": "village",
+  "Nähe": "nearby",
+  "Wald": "forest",
+  "früher": "long ago",
+  "Menschen": "people",
+  "Energie": "energy",
+  "(Partikel: und)": "(particle: and)",
+  "Feld": "field",
+  "Nährstoffe": "nutrients",
+  "erhalten": "to keep",
+  "Baum": "tree",
+  "schneiden": "to cut",
+  "Herbstlaub": "fallen leaves",
+  "sammeln": "to gather",
+  "tat, machte": "did",
+  "Ort": "place",
+  "es gibt, sein": "there is, to be",
+  "regelmäßig": "regular",
+  "Sache; das, was …": "thing; the act of …",
+  "Boden": "ground",
+  "bis": "until",
+  "Sonnenlicht": "sunlight",
+  "ankommen": "to arrive",
+  "vielfältig": "various",
+  "Pflanze": "plant",
+  "Insekt": "insect",
+  "leben": "to live",
+  "Bedingung": "condition",
+  "gegeben sein": "to be in place",
+  "Moment, Lage": "moment, situation",
+  "Alltag, Leben": "daily life",
+  "Wandel": "change",
+  "(とともに = zusammen mit)": "(とともに = along with)",
+  "benutzen": "to use",
+  "werden": "to become",
+  "Teil": "part",
+  "nur": "only",
+  "sich ausbreiten": "to spread",
+  "Mitte, Inneres": "inside, middle",
+  "dunkel": "dark",
+  "jener, dieser": "that",
+  "Ergebnis": "result",
+  "im Gegenteil": "on the contrary",
+  "sehen": "to see",
+  "Lebewesen": "living thing",
+  "sein, da sein": "to be",
+  "sagen": "to say",
+  "derzeit": "currently",
+  "vielerorts": "various places",
+  "Freiwillige": "volunteers",
+  "Pflege": "care",
+  "durchführen, tun": "to carry out",
+  "Landschaft": "scenery",
+  "wehmütig zurückdenken": "to feel nostalgic",
+  "Zutun, Eingreifen": "intervention",
+  "bestehen": "to exist",
+  "kommen": "to come",
+  "sich selbst überlassen": "to leave alone",
+  "(vorher) tun": "to do in advance",
+  "anderer": "another",
+  "Sache, Ding": "thing",
+  "an": "to",
+  "sich verändern": "to change",
+  "(ganz, leider) tun": "to end up doing",
+  "weil": "because",
+  "wichtig": "important",
+  "tun, machen": "to do",
+  "unbedingt": "by all means",
+  "gleich": "same"
+ },
+ "fragen": [
+  {
+   "frage": "How was the forest near the village used in the past?",
+   "erklaerung": "Sentence 3: to obtain energy and fertiliser.",
+   "gruende": [
+    "It restates obtaining energy and fertiliser.",
+    "People regularly worked there.",
+    "Keeping animals is not mentioned.",
+    "Visitors are not mentioned."
+   ]
+  },
+  {
+   "frage": "Why did some creatures actually disappear?",
+   "erklaerung": "Sentences 5 and 6: the unused forest became overgrown and dark.",
+   "gruende": [
+    "The problem came from not cutting.",
+    "It restates the forest going unused and turning dark.",
+    "Volunteers are not the cause.",
+    "Some plants actually flourished."
+   ]
+  },
+  {
+   "frage": "What does the writer think is behind the volunteers' work?",
+   "erklaerung": "Sentence 8: without human action this nature turns into something else.",
+   "gruende": [
+    "Sentence 7 says nostalgia is not the only reason.",
+    "Fuel is not today's purpose.",
+    "It contradicts the text.",
+    "It restates that left alone it changes."
+   ]
+  },
+  {
+   "frage": "What is the writer's main point?",
+   "erklaerung": "Sentences 2 and 9: some nature is protected precisely by tending it.",
+   "gruende": [
+    "The text refutes this.",
+    "No return to old ways is demanded.",
+    "It sums up that some nature needs involvement.",
+    "Cutting trees helped living things."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "かえって: on the contrary.",
+   "beispiel": "After the medicine I actually couldn't sleep."
+  },
+  "g2": {
+   "bedeutung": "があってこそ: only thanks to ….",
+   "beispiel": "I could continue only thanks to my family's help."
+  },
+  "g3": {
+   "bedeutung": "必ずしも〜ない: not necessarily.",
+   "beispiel": "Expensive things are not necessarily good."
+  }
+ },
+ "saetze": {
+  "1": "But that doesn't apply to all nature.",
+  "2": "Woods near villages were once places where people cut trees and gathered leaves for fuel and field fertilizer.",
+  "3": "Because people cut trees periodically, sunlight reached the ground, creating conditions where many plants and insects could live.",
+  "4": "But as lifestyles changed and the woods fell out of use, only certain plants spread and the interior grew dark.",
+  "5": "As a result, some creatures are said to have disappeared precisely because of this.",
+  "6": "Volunteers now tending woods in many places aren't doing so merely out of nostalgia for old scenery.",
+  "7": "Nature that has existed only thanks to human involvement turns into something else if left alone.",
+  "8": "Doing nothing and taking care of something aren't necessarily the same."
+ }
+}

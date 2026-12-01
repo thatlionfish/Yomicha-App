@@ -1,0 +1,157 @@
+{
+ "titel": "Email: request to move a visit",
+ "woerter": {
+  "Besuch": "visit",
+  "Tag": "day",
+  "Änderung": "revision",
+  "(Zugehörigkeit)": "(of)",
+  "Bitte": "request",
+  "Hikari (Name)": "Hikari (name)",
+  "Handelsfirma": "trading company",
+  "Herr/Frau Takahashi": "Mr/Ms Takahashi",
+  "immer": "always",
+  "besonders": "special",
+  "Wohlwollen (Geschäftsgruß)": "patronage",
+  "(Objekt)": "(object)",
+  "bekommen (höflich)": "to receive (humble)",
+  "herzlich": "deeply",
+  "Dank": "thanks",
+  "sagen, ausdrücken (bescheiden)": "to say, to express (humble)",
+  "Minato (Name)": "Minato (name)",
+  "Industrie": "industries",
+  "Ogawa (Name)": "Ogawa (name)",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(höflich) ist, gibt es": "(polite) is, there is",
+  "nächste Woche": "next week",
+  "Dienstag": "Tuesday",
+  "Nachmittag": "p.m.",
+  "zwei Uhr": "two o’clock",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Ihre Firma": "your company",
+  "an": "to",
+  "vorbeikommen (bescheiden)": "to visit (humble)",
+  "Zusage, Abmachung": "promise, agreement",
+  "sein (bescheiden)": "to be (humble)",
+  "(Subjekt)": "(subject)",
+  "Zeitplan": "schedule",
+  "tun, machen": "to do",
+  "Nachricht (höflich)": "message (polite)",
+  "tun (bescheiden)": "to do (humble)",
+  "実は = in Wahrheit": "実は = actually",
+  "(Thema)": "(topic)",
+  "unsere Firma": "our company",
+  "Fabrik": "factory",
+  "Anlage, Ausstattung": "equipment",
+  "Wartung, Prüfung": "inspection",
+  "plötzlich": "sudden",
+  "nötig": "necessary",
+  "und": "and",
+  "werden": "to become",
+  "ich": "I",
+  "dabei sein": "to be present",
+  "hier bei uns": "here",
+  "Umstände, Zeitplan": "circumstances",
+  "sehr": "very",
+  "peinlich, bedauerlich": "regrettable",
+  "denken": "to think",
+  "eigennützig": "selfish",
+  "heißen (bescheiden)": "to be called (humble)",
+  "gleich": "same",
+  "Woche": "week",
+  "Donnerstag": "Thursday",
+  "oder": "or",
+  "Freitag": "Friday",
+  "wie wäre es": "how about",
+  "ist": "is",
+  "Ihr Zeitplan": "your schedule",
+  "nicht bekommen, nicht passen": "not to suit",
+  "Fall": "case",
+  "die folgende Woche": "the following week",
+  "ab": "after",
+  "Ihr Wunsch": "your wish",
+  "Datum und Uhrzeit": "date and time",
+  "mehrere": "several",
+  "Mitteilung": "notice",
+  "erhalten dürfen (höflich)": "could receive (polite)",
+  "Anpassung": "adjustment",
+  "außerdem": "also",
+  "am selben Tag": "on the day",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring",
+  "Plan, Vorhaben": "plan",
+  "(höflich) sein": "(polite) to be",
+  "neues Produkt": "new product",
+  "ausführlich": "detailed",
+  "Unterlagen": "materials",
+  "weiter vorn; 三つ先 = drei (Halte) weiter": "further on; 三つ先 = three stops further",
+  "E-Mail": "email",
+  "mit, per (förmlich)": "by (formal)",
+  "Zusendung (bescheiden)": "sending (humble)",
+  "Beschäftigtsein (höflich)": "busy schedule (polite)",
+  "Moment, Lage": "moment, situation",
+  "Ihre Mühe": "your trouble",
+  "bereiten (höflich)": "to cause (humble)",
+  "bitte (förmlich)": "kindly",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "passen": "to suit, to match"
+ },
+ "fragen": [
+  {
+   "frage": "What is the purpose of the email?",
+   "erklaerung": "Sentence 3: to change the agreed visit date.",
+   "gruende": [
+    "It restates asking to reschedule the visit.",
+    "No order is cancelled.",
+    "The inspection concerns their own plant.",
+    "Payment is not mentioned."
+   ]
+  },
+  {
+   "frage": "Why must the plan change?",
+   "erklaerung": "Sentence 4: a sudden equipment check the sender must attend.",
+   "gruende": [
+    "Takahashi did not ask for this.",
+    "The materials are sent in advance.",
+    "It restates having to be present at the check.",
+    "No business trip is mentioned."
+   ]
+  },
+  {
+   "frage": "Which new date is proposed first?",
+   "erklaerung": "Sentence 6: Thursday or Friday afternoon of the same week.",
+   "gruende": [
+    "Tuesday is the day being cancelled.",
+    "The following week is only a fallback.",
+    "This week is not meant.",
+    "It restates the first suggestion."
+   ]
+  },
+  {
+   "frage": "Which matches the email?",
+   "erklaerung": "Sentence 8: materials will be emailed first.",
+   "gruende": [
+    "They come earlier by email.",
+    "It restates sending the materials ahead.",
+    "No visit from them is requested.",
+    "It is postponed, not cancelled."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "させていただきたく: wishing to be allowed to.",
+   "beispiel": "I am writing to ask to be absent today."
+  },
+  "g2": {
+   "bedeutung": "いただければ: if you would.",
+   "beispiel": "I would appreciate your reply."
+  }
+ },
+ "saetze": {
+  "2": "We had arranged to visit your company at 2 p.m. next Tuesday, and I am writing to request a change of schedule.",
+  "3": "An urgent equipment inspection is needed at our plant, and I must be present.",
+  "4": "I am truly sorry, as the matter is entirely on our side.",
+  "5": "If I may ask, would Thursday or Friday afternoon of the same week be convenient?",
+  "6": "If not, please let me know several dates you would prefer from the following week on, and I will arrange accordingly.",
+  "7": "I will send the detailed materials on the new product, which I had planned to bring, by email in advance."
+ }
+}

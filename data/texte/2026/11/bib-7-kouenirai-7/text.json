@@ -1,0 +1,428 @@
+{
+  "id": "bib-7-kouenirai-7",
+  "date": "2026-11-27",
+  "topic": "brief",
+  "type": "email",
+  "stufe": 7,
+  "titleDe": "Mail: Anfrage für einen Vortrag",
+  "title": [
+    {"t": "講演", "r": "こうえん", "g": "Vortrag", "j": 3},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ご依頼", "r": "ごいらい", "ruby": [["ご", ""], ["依頼", "いらい"]], "g": "Bitte (höflich)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり", "g": "Grün", "j": 5},
+        {"t": "大学", "r": "だいがく", "g": "Universität", "j": 5},
+        {"t": "　"},
+        {"t": "環境学部", "r": "かんきょうがくぶ", "g": "Fakultät für Umweltwissenschaften"},
+        {"t": "　"},
+        {"t": "田村", "r": "たむら", "g": "Tamura (Name)"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "突然", "r": "とつぜん", "g": "unvermittelt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "差し上げる", "r": "さしあげる", "ruby": [["差", "さ"], ["し", ""], ["上", "あ"], ["げる", ""]], "g": "(bescheiden) geben, senden", "j": 4},
+        {"t": "失礼", "r": "しつれい", "g": "(失礼いたしました = bitte verzeihen Sie)", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お許し", "r": "おゆるし", "ruby": [["お", ""], ["許", "ゆる"], ["し", ""]], "g": "verzeihen (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"},
+        {"t": "わかば", "g": "Wakaba (Name)"},
+        {"t": "市立", "r": "しりつ", "g": "Stadt", "j": 2},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行事", "r": "ぎょうじ", "g": "Veranstaltung", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "担当", "r": "たんとう", "g": "zuständig", "j": 3},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "森", "r": "もり", "g": "Wald", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "申します", "r": "もうします", "ruby": [["申", "もう"], ["します", ""]], "b": "申す", "g": "heißen (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "当館", "r": "とうかん", "g": "unser Haus"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "秋", "r": "あき", "g": "Herbst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "市民向け", "r": "しみんむけ", "ruby": [["市民向", "しみんむ"], ["け", ""]], "g": "für die Bürgerschaft", "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "講演会", "r": "こうえんかい", "g": "Vortragsabend"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開いて", "r": "ひらいて", "ruby": [["開", "ひら"], ["いて", ""]], "b": "開く", "g": "aufschlagen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Unser Haus veranstaltet jeden Herbst eine öffentliche Vortragsveranstaltung."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "身近な", "r": "みじかな", "ruby": [["身近", "みじか"], ["な", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+        {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "暮らす", "r": "くらす", "ruby": [["暮", "く"], ["らす", ""]], "g": "leben", "j": 3},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "」"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "テーマ", "g": "Thema", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "取り上げる", "r": "とりあげる", "ruby": [["取", "と"], ["り", ""], ["上", "あ"], ["げる", ""]], "g": "behandeln", "j": 3},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご著書", "r": "ごちょしょ", "ruby": [["ご", ""], ["著書", "ちょしょ"]], "g": "Ihr Buch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "拝読", "r": "はいどく", "g": "lesen (bescheiden)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "ぜひ", "g": "unbedingt", "j": 4},
+        {"t": "お話", "r": "おはなし", "ruby": [["お", ""], ["話", "はなし"]], "g": "Vortrag, Gespräch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うかがいたい", "b": "うかがう", "g": "kommen (bescheiden)", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "考えました", "r": "かんがえました", "ruby": [["考", "かんが"], ["えました", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Dieses Jahr haben wir das Thema „Eine Stadt, die mit vertrauten Lebewesen lebt“ gewählt, und nach der Lektüre Ihres Buches möchten wir Sie unbedingt hören."
+    },
+    {
+      "tokens": [
+        {"t": "日時", "r": "にちじ", "g": "Datum und Uhrzeit", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober"},
+        {"t": "九日", "r": "ここのか", "g": "der 9.", "j": 5},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "から", "g": "aus"},
+        {"t": "三時半", "r": "さんじはん", "g": "halb vier"},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "当館", "r": "とうかん", "g": "unser Haus"},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "集会室", "r": "しゅうかいしつ", "g": "Versammlungsraum"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Geplant ist Samstag, der 9. Oktober, von 14 bis 15:30 Uhr im Versammlungsraum in der zweiten Etage unseres Hauses."
+    },
+    {
+      "tokens": [
+        {"t": "参加者", "r": "さんかしゃ", "g": "Teilnehmende"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "小学生", "r": "しょうがくせい", "g": "Grundschulkind", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "親子", "r": "おやこ", "g": "Eltern und Kinder"},
+        {"t": "から", "g": "aus"},
+        {"t": "高齢", "r": "こうれい", "g": "hohes Alter"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "五十名", "r": "ごじゅうめい", "g": "50 Personen"},
+        {"t": "ほど", "g": "so sehr, dass"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見込んで", "r": "みこんで", "ruby": [["見込", "みこ"], ["んで", ""]], "b": "見込む", "g": "erwarten"},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お話", "r": "おはなし", "ruby": [["お", ""], ["話", "はなし"]], "g": "Vortrag, Gespräch"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "程度", "r": "ていど", "g": "ungefähr", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "残り", "r": "のこり", "ruby": [["残", "のこ"], ["り", ""]], "g": "Rest", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "あてたい", "b": "あてる", "g": "(an jemanden) richten", "j": 3, "gr": "g2"},
+        {"t": "と", "g": "und"},
+        {"t": "存じます", "r": "ぞんじます", "ruby": [["存", "ぞん"], ["じます", ""]], "b": "存ずる", "g": "(bescheiden) denken", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Vortrag sollte etwa eine Stunde dauern, die übrige Zeit möchten wir für Fragen nutzen."
+    },
+    {
+      "tokens": [
+        {"t": "お礼", "r": "おれい", "ruby": [["お", ""], ["礼", "れい"]], "g": "Dank", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "三万円", "r": "さんまんえん", "g": "30.000 Yen"},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "交通費", "r": "こうつうひ", "g": "Fahrtkosten"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "実費", "r": "じっぴ", "g": "tatsächliche Auslagen", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お支払い", "r": "おしはらい", "ruby": [["お", ""], ["支払", "しはら"], ["い", ""]], "g": "Zahlung (höflich)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Als Honorar zahlen wir 30 000 Yen sowie die tatsächlichen Fahrtkosten."
+    },
+    {
+      "tokens": [
+        {"t": "日程", "r": "にってい", "g": "Zeitplan", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご都合", "r": "ごつごう", "ruby": [["ご", ""], ["都合", "つごう"]], "g": "Ihr Zeitplan"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "合わない", "r": "あわない", "ruby": [["合", "あ"], ["わない", ""]], "b": "合う", "g": "nicht bekommen, nicht passen", "j": 4, "bg": "passen"},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "十月中", "r": "じゅうがつちゅう", "g": "im Laufe des Oktobers"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "調整", "r": "ちょうせい", "g": "Anpassung", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "可能", "r": "かのう", "g": "möglich", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Falls der Termin nicht passt, ist auch ein anderer Samstag im Oktober möglich."
+    },
+    {
+      "tokens": [
+        {"t": "ご多忙", "r": "ごたぼう", "ruby": [["ご", ""], ["多忙", "たぼう"]], "g": "Beschäftigtsein (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "恐れ入ります", "r": "おそれいります", "ruby": [["恐", "おそ"], ["れ", ""], ["入", "い"], ["ります", ""]], "b": "恐れ入る", "g": "恐れ入ります = entschuldigen Sie", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "六月", "r": "ろくがつ", "g": "Juni"},
+        {"t": "三十日", "r": "さんじゅうにち", "g": "der 30."},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "お引き受け", "r": "おひきうけ", "ruby": [["お", ""], ["引", "ひ"], ["き", ""], ["受", "う"], ["け", ""]], "g": "zusagen (höflich)"},
+        {"t": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "か", "g": "oder"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"},
+        {"t": "いただければ", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "幸い", "r": "さいわい", "ruby": [["幸", "さいわ"], ["い", ""]], "g": "dankbar, froh", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "存じます", "r": "ぞんじます", "ruby": [["存", "ぞん"], ["じます", ""]], "b": "存ずる", "g": "(bescheiden) denken", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Verzeihen Sie die Mühe in Ihrer geschäftigen Zeit; wir wären dankbar, bis zum 30. Juni zu erfahren, ob Sie zusagen können."
+    },
+    {
+      "tokens": [
+        {"t": "催し", "r": "もよおし", "ruby": [["催", "もよお"], ["し", ""]], "g": "Veranstaltung", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "くわしい", "g": "ausführlich; くわしくは = Näheres", "j": 3},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "付けて", "r": "つけて", "ruby": [["付", "つ"], ["けて", ""]], "b": "付ける", "g": "anbringen", "j": 3},
+        {"t": "お送り", "r": "おおくり", "ruby": [["お", ""], ["送", "おく"], ["り", ""]], "g": "Zusendung (bescheiden)"},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "お読み", "r": "およみ", "ruby": [["お", ""], ["読", "よ"], ["み", ""]], "g": "lesen (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Ausführliche Unterlagen zur Veranstaltung hängen an dieser E-Mail; bitte lesen Sie sie."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜向け",
+      "j": 2,
+      "de": "„für … gedacht“.",
+      "ex": "{初心者|しょしんしゃ}{向|む}けの{本|ほん}です。",
+      "exDe": "Ein Buch für Anfänger."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にあてる",
+      "j": 2,
+      "de": "„für … verwenden“.",
+      "ex": "{休|やす}みを{勉強|べんきょう}にあてる。",
+      "exDe": "Man nutzt die Pause zum Lernen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "森さんがこのメールを送った{目的|もくてき}は何か。",
+      "qDe": "Warum schreibt Mori?",
+      "options": ["市民に向けた{催|もよお}しで、話をしてもらうため。", "先生の本を、図書館に寄付してもらうため。", "大学の{授業|じゅぎょう}に、参加させてもらうため。", "生き物の調査を、図書館で行ってもらうため。"],
+      "answer": 0,
+      "explain": "Satz 4: Einladung als Vortragende.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das umschreibt die Bitte um einen Vortrag.",
+          "ja": "講演をお願いするためです。",
+          "stellen": [[3, "ぜひお話をうかがいたい"]]
+        },
+        {
+          "de": "Eine Spende wird nicht erbeten.",
+          "ja": "本の寄付の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Um Vorlesungsbesuch geht es nicht.",
+          "ja": "{授業|じゅぎょう}の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Untersuchung wird nicht verlangt.",
+          "ja": "調査の依頼ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "当日の時間の使い方は、どのように予定されているか。",
+      "qDe": "Wie ist die Zeit geplant?",
+      "options": ["講演が一時間半で、質問の時間はない。", "講演が三{十分|じゅうぶん}で、残り一時間が質問である。", "およそ一時間話した後、{三十分|さんじゅうふん}ほど質問を受ける。", "質問を先に受けてから、一時間話す。"],
+      "answer": 2,
+      "explain": "Sätze 5 und 7: 90 Minuten, davon eine Stunde Vortrag, Rest Fragen.",
+      "evidence": [4, 6],
+      "why": [
+        {
+          "de": "Es gibt eine Fragezeit.",
+          "ja": "質問の時間があります。",
+          "stellen": [[6, "残りの時間を質問に"]]
+        },
+        {
+          "de": "Die Verteilung ist umgekehrt.",
+          "ja": "お話が一時間です。",
+          "stellen": [[6, "お話は一時間程度"]]
+        },
+        {
+          "de": "Von 14 bis 15.30 Uhr: eine Stunde Vortrag, dann Fragen.",
+          "ja": "一時間半のうち、残りが質問です。",
+          "stellen": [[4, "午後二時から三時半まで"]]
+        },
+        {
+          "de": "Die Reihenfolge ist anders.",
+          "ja": "質問は後です。",
+          "stellen": [[6, "残りの時間"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "日にちの都合が悪い場合、どうできると書かれているか。",
+      "qDe": "Was, wenn der Termin nicht passt?",
+      "options": ["今年の講演は、中止になる。", "平日の夜に、変更することができる。", "代わりの人を、先生が探す必要がある。", "同じ月の、ほかの土曜日に移すことができる。"],
+      "answer": 3,
+      "explain": "Satz 9: ein anderer Samstag im Oktober.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Abgesagt wird nicht.",
+          "ja": "中止とは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Werktage werden nicht angeboten.",
+          "ja": "平日の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Vertretung wird nicht verlangt.",
+          "ja": "代わりの人の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Verschiebung auf einen anderen Samstag.",
+          "ja": "十月の別の土曜日にできます。",
+          "stellen": [[8, "十月中の別の土曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Mail?",
+      "options": ["お礼のお金に、交通費も含まれて三万円である。", "三万円の{謝礼|しゃれい}とは別に、移動にかかった費用が支払われる。", "返事の期限は、講演会の当日である。", "資料は、後日郵便で送られる。"],
+      "answer": 1,
+      "explain": "Satz 8: Honorar plus tatsächliche Fahrtkosten.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Die Fahrtkosten kommen extra.",
+          "ja": "交通費は別です。",
+          "stellen": [[7, "三万円と、交通費の実費"]]
+        },
+        {
+          "de": "Das umschreibt Honorar plus Auslagen.",
+          "ja": "{謝礼|しゃれい}と交通費の両方が出ます。",
+          "stellen": [[7, "交通費の実費をお支払い"]]
+        },
+        {
+          "de": "Die Frist ist der 30. Juni.",
+          "ja": "返事は六月三十日までです。",
+          "stellen": [[9, "六月三十日までに"]]
+        },
+        {
+          "de": "Die Unterlagen hängen an.",
+          "ja": "資料は{添付|てんぷ}されています。",
+          "stellen": [[10, "資料をメールに付けて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

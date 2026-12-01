@@ -1,0 +1,155 @@
+{
+ "titel": "Leaflet: join our reading circle",
+ "woerter": {
+  "Lesen": "reading",
+  "Treffen": "party",
+  "(Zugehörigkeit)": "(of)",
+  "Teilnehmende": "participants",
+  "Ausschreibung": "recruitment",
+  "Zentrum, Haupt-": "central",
+  "Bibliothek": "library",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Thema)": "(topic)",
+  "Monat": "month",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "einmal": "once",
+  "Buch": "book",
+  "über, wegen": "about",
+  "Freiheit": "freedom",
+  "sich unterhalten": "to talk together",
+  "(Objekt)": "(object)",
+  "anbieten": "to hold",
+  "jedes Mal": "every time",
+  "im Voraus": "in advance",
+  "beschließen": "to decide",
+  "ein Buch": "one book",
+  "lesen": "to read",
+  "aus": "from",
+  "Ansammlung": "collection",
+  "Eindruck": "impression",
+  "(Partikel: und)": "(particle: and)",
+  "Zweifel, Frage": "doubt, question",
+  "sich beraten": "to discuss",
+  "geschickt": "skilful",
+  "sprechen": "to speak",
+  "nötig": "necessary",
+  "nicht; ではなく = nicht …, sondern": "not; ではなく = not …, but",
+  "andere": "other",
+  "Mensch, Person": "person",
+  "Meinung": "opinion",
+  "in Ruhe, gründlich": "carefully",
+  "Ohr; 耳をすます = lauschen": "ear; 耳をすます = to listen closely",
+  "richten auf": "to direct toward",
+  "nur": "only",
+  "Teilnahme": "participation",
+  "auch": "also",
+  "Herz, Gemüt": "mind, heart",
+  "begrüßen": "welcome",
+  "tun, machen": "to do",
+  "nächstes Mal": "next time",
+  "Januar": "January",
+  "der 17.": "the 17th",
+  "Nachmittag": "p.m.",
+  "zwei Uhr": "two o’clock",
+  "zweite Etage": "second floor",
+  "Besprechungsraum": "meeting room",
+  "durchführen": "to carry out",
+  "behandeln": "to take up",
+  "Insel": "island",
+  "Alltag, Leben": "daily life",
+  "schildern": "to depict",
+  "kurz": "short",
+  "Roman": "novel",
+  "sammeln": "to gather",
+  "ist": "is",
+  "dieser": "this",
+  "fünf Bände": "five copies",
+  "bis": "until",
+  "verleihen": "to lend",
+  "(Subjekt)": "(subject)",
+  "Anzahl": "number of times",
+  "Grenze": "limit",
+  "es gibt, sein": "there is, to be",
+  "weil": "because",
+  "Wunsch": "wish",
+  "Person (höflich)": "person (polite)",
+  "frühzeitig": "early",
+  "Benutzung (höflich)": "use (polite)",
+  "bitte": "please",
+  "Teilnehmerzahl": "capacity",
+  "zwölf Personen": "twelve people",
+  "Anmeldung": "reservation",
+  "der zehnte": "the tenth",
+  "Theke": "counter",
+  "oder": "or",
+  "Webseite": "website",
+  "Bitte": "request",
+  "Teilnahmegebühr": "participation fee",
+  "kostenlos": "free of charge",
+  "erstmals": "for the first time",
+  "Benutzung": "use",
+  "Karte": "map",
+  "halten; お持ちください = bitte bringen": "to hold; お持ちください = please bring"
+ },
+ "fragen": [
+  {
+   "frage": "What happens at the reading circle?",
+   "erklaerung": "Sentence 2: read beforehand, then discuss.",
+   "gruende": [
+    "No reading aloud is described.",
+    "No one presents own writing.",
+    "It restates reading the same book and talking.",
+    "The book is decided in advance."
+   ]
+  },
+  {
+   "frage": "What if one is not good at speaking?",
+   "erklaerung": "Sentence 3: listening only is welcome.",
+   "gruende": [
+    "It restates that just listening is fine.",
+    "No written impressions are required.",
+    "No speaking course is required.",
+    "Speaking well is explicitly unnecessary."
+   ]
+  },
+  {
+   "frage": "What must someone who wants to join do?",
+   "erklaerung": "Sentence 7: apply at the desk or online by 10 January.",
+   "gruende": [
+    "An application is needed.",
+    "It restates applying at the desk or website in time.",
+    "The book can be borrowed.",
+    "Participation is free."
+   ]
+  },
+  {
+   "frage": "Which matches the leaflet?",
+   "erklaerung": "Sentence 6: lending copies are limited.",
+   "gruende": [
+    "Newcomers must bring the card.",
+    "There is a limit of twelve.",
+    "The book is already announced.",
+    "Only five copies for up to twelve people."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "について: about.",
+   "beispiel": "I look into the history of the town."
+  },
+  "g2": {
+   "bedeutung": "までに: by (deadline).",
+   "beispiel": "Please return it by Friday."
+  }
+ },
+ "saetze": {
+  "0": "The Central Library holds a monthly reading circle where people talk freely about books.",
+  "1": "Each time, participants read an agreed book beforehand, then meet to share impressions and questions.",
+  "2": "You needn't be a good speaker; those who simply wish to listen closely to others are warmly welcome too.",
+  "4": "The selection is a collection of short stories depicting island life.",
+  "5": "The library lends up to five copies of the book, but since numbers are limited, please borrow early if you want one.",
+  "6": "Places are limited to twelve; please apply at the counter or on the website by January 10th.",
+  "7": "Participation is free, but first-timers should bring their library card."
+ }
+}

@@ -1,0 +1,395 @@
+{
+  "id": "bib-6-entai-6",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 6,
+  "titleDe": "Aushang: Rückgabefristen einhalten",
+  "title": [
+    {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+    {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "お守り", "r": "おまもり", "ruby": [["お", ""], ["守", "まも"], ["り", ""]], "g": "(お守りください = bitte einhalten)"},
+    {"t": "ください", "b": "くださる", "g": "bitte", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市立", "r": "しりつ", "g": "Stadt", "j": 2},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "当館", "r": "とうかん", "g": "unser Haus"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ぎた", "r": "すぎた", "ruby": [["過", "す"], ["ぎた", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "最近", "r": "さいきん", "g": "neuerdings", "j": 4},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "おり", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "お待ち", "r": "おまち", "ruby": [["お", ""], ["待", "ま"], ["ち", ""]], "g": "Warten (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "おかけ", "g": "bereiten (höflich)"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In unserem Haus häufen sich zuletzt Medien, deren Rückgabefrist überschritten ist, was für die Wartenden Unannehmlichkeiten bedeutet."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "貸出期間", "r": "かしだしきかん", "g": "Leihfrist"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "雑誌", "r": "ざっし", "g": "Zeitschrift", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "、"},
+        {"t": "映像", "r": "えいぞう", "g": "Videobild", "j": 1},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Leihfrist beträgt für Bücher und Zeitschriften zwei Wochen, für Videos eine Woche."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "他", "r": "た", "g": "andere", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "予約", "r": "よやく", "g": "Anmeldung", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入っていない", "r": "はいっていない", "ruby": [["入", "はい"], ["っていない", ""]], "b": "入る", "g": "hineingehen, eintreten", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "b": "限る", "g": "äußerst", "j": 3, "gr": "g1"},
+        {"t": "、"},
+        {"t": "一回", "r": "いっかい", "g": "ein Mal"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "二週間", "r": "にしゅうかん", "g": "zwei Wochen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "延長", "r": "えんちょう", "g": "Verlängerung", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "可能", "r": "かのう", "g": "möglich", "j": 3},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Liegt keine andere Vorbestellung vor, ist einmal eine Verlängerung um zwei Wochen möglich."
+    },
+    {
+      "tokens": [
+        {"t": "延長", "r": "えんちょう", "g": "Verlängerung", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "、"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "、"},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "図書館", "r": "としょかん", "g": "Bibliothek", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "期限内", "r": "きげんない", "g": "innerhalb der Frist"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お手続き", "r": "おてつづき", "ruby": [["お", ""], ["手続", "てつづ"], ["き", ""]], "g": "Verfahren (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Beantragen Sie die Verlängerung innerhalb der Frist am Schalter, telefonisch oder auf der Website der Bibliothek."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "四月", "r": "しがつ", "g": "April", "gr": "g2"},
+        {"t": "一日", "r": "ついたち", "g": "ein Tag", "j": 5, "gr": "g2"},
+        {"t": "より", "g": "als (Vergleich)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "期限", "r": "きげん", "g": "Frist", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "十四日", "r": "じゅうよっか", "g": "der 14."},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "過ぎた", "r": "すぎた", "ruby": [["過", "す"], ["ぎた", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "返される", "r": "かえされる", "ruby": [["返", "かえ"], ["される", ""]], "b": "返す", "g": "zurückgeben", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "新たな", "r": "あらたな", "ruby": [["新", "あら"], ["たな", ""]], "b": "新た", "g": "neu", "j": 3},
+        {"t": "貸し出し", "r": "かしだし", "ruby": [["貸", "か"], ["し", ""], ["出", "だ"], ["し", ""]], "g": "Verleih", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "停止", "r": "ていし", "g": "Stillstand", "j": 2},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ab dem 1. April leihen wir Personen mit Medien, die mindestens 14 Tage überfällig sind, bis zur Rückgabe nichts Neues aus."
+    },
+    {
+      "tokens": [
+        {"t": "閉館中", "r": "へいかんちゅう", "g": "während geschlossen ist"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "正面", "r": "しょうめん", "g": "Vorderseite", "j": 2},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "横", "r": "よこ", "g": "Seite, neben", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "返す", "r": "かえす", "ruby": [["返", "かえ"], ["す", ""]], "g": "zurückgeben", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ポスト", "g": "Briefkasten, Rückgabekasten", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit", "j": 5},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "いただけます", "b": "いただける", "g": "erhalten dürfen (höflich)"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Während der Schließzeiten steht Ihnen der Rückgabekasten rechts oder links neben dem Haupteingang jederzeit zur Verfügung."
+    },
+    {
+      "tokens": [
+        {"t": "ただし", "g": "allerdings", "j": 2},
+        {"t": "、"},
+        {"t": "映像", "r": "えいぞう", "g": "Videobild", "j": 1},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "こわれる", "g": "kaputtgehen", "j": 4},
+        {"t": "おそれ", "g": "Gefahr", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "、"},
+        {"t": "必ず", "r": "かならず", "ruby": [["必", "かなら"], ["ず", ""]], "g": "unbedingt", "j": 4},
+        {"t": "開館", "r": "かいかん", "g": "Öffnung", "j": 2},
+        {"t": "時間内", "r": "じかんない", "g": "innerhalb der Zeit"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "へ", "g": "an"},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Videos bringen Sie jedoch wegen Bruchgefahr unbedingt während der Öffnungszeiten an den Schalter."
+    },
+    {
+      "tokens": [
+        {"t": "万一", "r": "まんいち", "g": "falls doch einmal", "j": 3},
+        {"t": "、"},
+        {"t": "資料", "r": "しりょう", "g": "Unterlagen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "なくされた", "b": "なくす", "g": "verlieren", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "お返し", "r": "おかえし", "ruby": [["お", ""], ["返", "かえ"], ["し", ""]], "g": "Gegengeschenk"},
+        {"t": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "できるだけ", "g": "so viel wie möglich", "j": 4},
+        {"t": "速やかに", "r": "すみやかに", "ruby": [["速", "すみ"], ["やかに", ""]], "b": "速やか", "g": "umgehend"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "お申し出", "r": "おもうしで", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["出", "で"]], "g": "sich melden"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Sollten Sie etwas verlieren, müssen Sie es eventuell neu kaufen und ersetzen, melden Sie sich daher möglichst rasch am Schalter."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に限り",
+      "j": 2,
+      "de": "„nur wenn / nur für“.",
+      "ex": "{会員|かいいん}に{限|かぎ}り、{無料|むりょう}です。",
+      "exDe": "Nur für Mitglieder kostenlos."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜より",
+      "j": 2,
+      "de": "förmlich „ab“.",
+      "ex": "{来月|らいげつ}より{営業|えいぎょう}{時間|じかん}を{変更|へんこう}します。",
+      "exDe": "Ab nächstem Monat ändern wir die Öffnungszeiten."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせが出されたのは、どんな問題があるからか。",
+      "qDe": "Welches Problem veranlasst den Aushang?",
+      "options": ["本がこわれて返される例が、多くなっている。", "予約の電話がつながりにくくなっている。", "期限内に戻らない本が増え、待つ人が困っている。", "返すためのポストに、ごみが入れられている。"],
+      "answer": 2,
+      "explain": "Satz 2: überfällige Medien nehmen zu.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von Schäden ist hier nicht die Rede.",
+          "ja": "こわれた本の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Telefonprobleme kommen nicht vor.",
+          "ja": "電話の問題はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Überfälliges und wartende Nutzer.",
+          "ja": "{返却|へんきゃく}が遅れる本が増えたからです。",
+          "stellen": [[1, "返す期限を過ぎた資料が最近増えて"]]
+        },
+        {
+          "de": "Müll im Rückgabekasten wird nicht erwähnt.",
+          "ja": "ごみの話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本の貸出期間を延ばせるのは、どんな場合か。",
+      "qDe": "Wann kann verlängert werden?",
+      "options": ["次に借りたいという申し込みがないとき。", "期限を過ぎてから、窓口で{謝|あやま}ったとき。", "映像の資料と、一緒に借りているとき。", "二回目以降の延長を、希望するとき。"],
+      "answer": 0,
+      "explain": "Satz 4: nur ohne Vormerkung, einmal.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Das umschreibt „keine andere Vormerkung“.",
+          "ja": "ほかに予約がない場合です。",
+          "stellen": [[3, "他に予約が入っていない場合に限り"]]
+        },
+        {
+          "de": "Verlängert werden muss innerhalb der Frist.",
+          "ja": "期限内に手続きします。",
+          "stellen": [[4, "期限内に"]]
+        },
+        {
+          "de": "Das spielt keine Rolle.",
+          "ja": "映像資料とは関係ありません。",
+          "stellen": []
+        },
+        {
+          "de": "Verlängern geht nur einmal.",
+          "ja": "延長は一回だけです。",
+          "stellen": [[3, "一回だけ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "四月以降、どうなると述べているか。",
+      "qDe": "Was gilt ab April?",
+      "options": ["返すのが遅れると、一日ごとに料金がかかる。", "二週間以上遅れた人は、返すまで次の本を借りられない。", "遅れた人の利用カードは、すぐに{無効|むこう}になる。", "期限を過ぎた本は、予約者の家へ送られる。"],
+      "answer": 1,
+      "explain": "Satz 6: ab zwei Wochen Verzug keine neuen Ausleihen bis zur Rückgabe.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Gebühren werden nicht erhoben.",
+          "ja": "料金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Sperre nach 14 Tagen bis zur Rückgabe.",
+          "ja": "{返却|へんきゃく}まで新しく借りられません。",
+          "stellen": [[5, "返されるまで新たな貸し出しを停止"]]
+        },
+        {
+          "de": "Die Karte wird nicht ungültig.",
+          "ja": "カードが使えなくなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Versand findet nicht statt.",
+          "ja": "送る話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの内容に合うものはどれか。",
+      "qDe": "Was stimmt laut Aushang?",
+      "options": ["閉館しているときは、本を返す方法がない。", "映像資料の貸出期間は、本より長い。", "なくした資料については、何もしなくてよい。", "映像の資料は、開いている時間に係へ渡す。"],
+      "answer": 3,
+      "explain": "Satz 8: Videos nur am Schalter.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Es gibt einen Rückgabekasten.",
+          "ja": "{返却|へんきゃく}ポストがあります。",
+          "stellen": [[6, "返すためのポストをいつでもご利用いただけます"]]
+        },
+        {
+          "de": "Sie ist kürzer.",
+          "ja": "映像資料は一週間です。",
+          "stellen": [[2, "映像資料が一週間"]]
+        },
+        {
+          "de": "Verlust muss gemeldet werden.",
+          "ja": "申し出る必要があります。",
+          "stellen": [[8, "速やかに窓口までお申し出ください"]]
+        },
+        {
+          "de": "Das umschreibt die Abgabe am Schalter während der Öffnung.",
+          "ja": "開館中に窓口へ返します。",
+          "stellen": [[7, "必ず開館時間内に窓口へ"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

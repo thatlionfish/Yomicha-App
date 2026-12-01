@@ -1,0 +1,307 @@
+{
+  "id": "bib-1-umi-1",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Mit dem Bus ans Meer",
+  "title": [
+    {"t": "バス", "g": "Bus", "j": 5},
+    {"t": "で"},
+    {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+    {"t": "へ"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "なつ", "g": "Sommer", "j": 5},
+        {"t": "、"},
+        {"t": "かぞく", "g": "Familie", "j": 5},
+        {"t": "で"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "へ"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "から"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "まで"},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "で"},
+        {"t": "一時間", "r": "いちじかん", "g": "eine Stunde"},
+        {"t": "半", "r": "はん", "g": "halb", "j": 5},
+        {"t": "かかりました", "b": "かかる", "g": "dauern", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Von zu Hause bis zum Meer dauerte es mit dem Bus anderthalb Stunden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まど", "g": "Fenster", "j": 5},
+        {"t": "から"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "が"},
+        {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "、"},
+        {"t": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "は"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß; laut", "j": 5},
+        {"t": "こえ", "g": "Stimme", "j": 5},
+        {"t": "で"},
+        {"t": "「"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "だ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Als man vom Fenster aus das Meer sah, rief meine kleine Schwester laut: „Das Meer!“"
+    },
+    {
+      "tokens": [
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5},
+        {"t": "の"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "すこし", "g": "ein wenig", "j": 5},
+        {"t": "つめたかった", "b": "つめたい", "g": "kalt", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "と"},
+        {"t": "およいで", "b": "およぐ", "g": "schwimmen", "j": 5},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "と"},
+        {"t": "いもうと", "g": "jüngere Schwester", "j": 5},
+        {"t": "は"},
+        {"t": "すな", "g": "Sand", "j": 4},
+        {"t": "で"},
+        {"t": "あそびました", "b": "あそぶ", "g": "spielen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ich bin mit meinem Vater geschwommen, und meine Mutter und meine Schwester haben im Sand gespielt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ひる", "g": "Mittag", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "みせ", "g": "Laden, Lokal", "j": 5},
+        {"t": "で"},
+        {"t": "アイスクリーム", "g": "Eis", "j": 3},
+        {"t": "を"},
+        {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Mittags haben wir in einem Laden Eis gegessen."
+    },
+    {
+      "tokens": [
+        {"t": "かえり", "g": "Rückweg", "j": 4},
+        {"t": "の"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "ねていました", "b": "ねる", "g": "schlafen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Im Bus auf der Rückfahrt haben alle geschlafen."
+    },
+    {
+      "tokens": [
+        {"t": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "なつ", "g": "Sommer", "j": 5},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜かかる",
+      "j": 5,
+      "de": "Zeit oder Geld + かかる: so lange dauern bzw. so viel kosten.",
+      "ex": "{駅|えき}まであるいて{十|じゅっ}{分|ぷん}かかります。",
+      "exDe": "Zu Fuß dauert es zehn Minuten bis zum Bahnhof."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と",
+      "j": 4,
+      "de": "Verb + と: „sobald …, dann …“.",
+      "ex": "{春|はる}になると、{花|はな}がさきます。",
+      "exDe": "Wenn es Frühling wird, blühen die Blumen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ていました",
+      "j": 5,
+      "de": "て-Form + いました: etwas war gerade im Gange.",
+      "ex": "{弟|おとうと}はテレビを{見|み}ていました。",
+      "exDe": "Mein Bruder hat gerade ferngesehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "うちから{海|うみ}まで、どのくらいかかりましたか。",
+      "qDe": "Wie lange dauerte die Fahrt ans Meer?",
+      "options": ["{三十分|さんじゅっぷん}", "一時間", "{九十分|きゅうじゅっぷん}", "二時間半"],
+      "answer": 2,
+      "explain": "Satz 2: 一時間半 – anderthalb Stunden sind 90 Minuten.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "30 Minuten sind viel zu kurz.",
+          "ja": "{三十分|さんじゅっぷん}ではありません。",
+          "stellen": [[1, "一時間半"]]
+        },
+        {
+          "de": "Hier fehlt die halbe Stunde.",
+          "ja": "「半」があるので、一時間より長いです。",
+          "stellen": [[1, "一時間半"]]
+        },
+        {
+          "de": "一時間半 sind dasselbe wie 90 Minuten.",
+          "ja": "一時間半は{九十分|きゅうじゅっぷん}です。",
+          "stellen": [[1, "一時間半"]]
+        },
+        {
+          "de": "Zweieinhalb Stunden wären eine Stunde zu viel.",
+          "ja": "二時間半ではなくて、一時間半です。",
+          "stellen": [[1, "一時間半"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{海|うみ}でおよいだのはだれですか。",
+      "qDe": "Wer ist im Meer geschwommen?",
+      "options": ["母といもうと", "かぞくのみんな", "「わたし」と父", "「わたし」といもうと"],
+      "answer": 2,
+      "explain": "Satz 5: わたしは父とおよいで – ich und der Vater.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Die beiden haben im Sand gespielt.",
+          "ja": "母といもうとはすなであそびました。",
+          "stellen": [[4, "母といもうとはすなであそびました"]]
+        },
+        {
+          "de": "Nicht alle: Mutter und Schwester blieben beim Sand.",
+          "ja": "みんなはおよいでいません。",
+          "stellen": [[4, "すなであそびました"]]
+        },
+        {
+          "de": "わたしは父とおよいで – ich bin mit dem Vater geschwommen.",
+          "ja": "「わたし」は父とおよぎました。",
+          "stellen": [[4, "わたしは父とおよいで"]]
+        },
+        {
+          "de": "Die Schwester war nicht im Wasser mit dabei – sie spielte im Sand.",
+          "ja": "いもうとはすなであそびました。",
+          "stellen": [[4, "母といもうとは"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "かえりのバスで、かぞくはどうしていましたか。",
+      "qDe": "Was tat die Familie auf der Rückfahrt?",
+      "options": ["アイスクリームを食べていた", "大きいこえで話していた", "まどから{海|うみ}を見ていた", "みんなねむっていた"],
+      "answer": 3,
+      "explain": "Satz 7: かえりのバスでは、みんなねていました – alle haben geschlafen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das Eis gab es mittags im Laden, nicht im Bus.",
+          "ja": "アイスクリームはひるに食べました。",
+          "stellen": [[5, "ひるには"]]
+        },
+        {
+          "de": "Laut gerufen hat die Schwester auf der Hinfahrt.",
+          "ja": "大きいこえは、行きのバスです。",
+          "stellen": [[2, "大きいこえで"]]
+        },
+        {
+          "de": "Das Meer am Fenster gehört zur Hinfahrt.",
+          "ja": "まどから{海|うみ}が見えたのは、行くときです。",
+          "stellen": [[2, "まどから海が見えると"]]
+        },
+        {
+          "de": "みんなねていました – alle schliefen; ねむる heißt auch schlafen.",
+          "ja": "かえりは、みんなねていました。",
+          "stellen": [[6, "みんなねていました"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「時間」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 時間?",
+      "options": ["じがん", "じかん", "しかん", "じけん"],
+      "answer": 1,
+      "explain": "時間 liest man じかん (Zeit, Stunden).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "間 bleibt hier stimmlos: かん, nicht がん.",
+          "ja": "「がん」ではなくて「かん」です。",
+          "stellen": [[1, "時間"]]
+        },
+        {
+          "de": "時 = じ, 間 = かん: じかん.",
+          "ja": "「時間」は「じかん」と読みます。",
+          "stellen": [[1, "時間"]]
+        },
+        {
+          "de": "時 ist stimmhaft: じ, nicht し.",
+          "ja": "はじめは「し」ではなくて「じ」です。",
+          "stellen": [[1, "時間"]]
+        },
+        {
+          "de": "じけん ist ein anderes Wort (事件, Vorfall).",
+          "ja": "「じけん」はべつのことばです。",
+          "stellen": [[1, "時間"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

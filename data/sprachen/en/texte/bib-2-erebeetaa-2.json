@@ -1,0 +1,114 @@
+{
+ "titel": "Notice: lift repairs",
+ "woerter": {
+  "Aufzug": "lift",
+  "Bauarbeiten": "construction work",
+  "(Zugehörigkeit)": "(of)",
+  "Mitteilung": "notice",
+  "Sie alle": "everyone",
+  "an": "to",
+  "ist": "is",
+  "nächsten Monat": "next month",
+  "der 5.": "the 5th",
+  "und": "and",
+  "der 6.": "the 6th",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Objekt)": "(object)",
+  "tun, machen": "to do",
+  "Zeit": "time",
+  "(Thema)": "(topic)",
+  "Vormittag": "a.m.",
+  "neun Uhr": "nine o'clock",
+  "aus": "from",
+  "Nachmittag": "p.m.",
+  "fünf Uhr": "five o'clock",
+  "bis": "until",
+  "jener, dieser": "that",
+  "Zeitraum, Zwischenraum": "period, between",
+  "benutzbar sein": "can be used",
+  "weil": "because",
+  "Treppe": "stairs",
+  "benutzen": "to use",
+  "bitte": "please",
+  "schwer": "heavy",
+  "Paket": "parcel",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "Person (höflich)": "person (polite)",
+  "der Tag davor": "the day before",
+  "tragen, transportieren": "to carry",
+  "hinlegen, stellen": "to put (down)",
+  "Fuß": "foot",
+  "schlecht": "bad",
+  "Erdgeschoss": "ground floor",
+  "Zimmer": "room",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "ruhen": "to rest",
+  "Sache; das, was …": "thing; the act of …",
+  "können": "can, to be able",
+  "Unannehmlichkeit": "inconvenience",
+  "bereiten (höflich)": "to cause (humble)",
+  "(Grußformel) mit freundlicher Bitte": "(set phrase) kindly",
+  "Bitte": "request",
+  "Wohnhaus (Eigentumswohnungen)": "apartment building",
+  "Vermieter": "landlord",
+  "als (Vergleich)": "than"
+ },
+ "fragen": [
+  {
+   "frage": "When is the work?",
+   "erklaerung": "Sentence 2: the 5th and 6th of next month.",
+   "gruende": [
+    "It is two days next month.",
+    "Nine is the hour.",
+    "Correct: the 5th and 6th of next month.",
+    "Not weekly."
+   ]
+  },
+  {
+   "frage": "What about heavy luggage?",
+   "erklaerung": "Sentence 5: move it beforehand.",
+   "gruende": [
+    "Correct: move it beforehand.",
+    "The workers are not asked.",
+    "The lift is out then.",
+    "The room is for resting."
+   ]
+  },
+  {
+   "frage": "What is offered to people with bad legs?",
+   "erklaerung": "Sentence 6: they can rest in a ground-floor room.",
+   "gruende": [
+    "The lift cannot be used.",
+    "No overnight stay.",
+    "No refund.",
+    "Correct: they can rest in a ground-floor room."
+   ]
+  },
+  {
+   "frage": "How is 工事 read?",
+   "erklaerung": "工事 is read こうじ.",
+   "gruende": [
+    "こうば is written 工場.",
+    "Correct: 工事 is read こうじ.",
+    "こうつう is written 交通.",
+    "ようじ is written 用事."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb (て-form) + おく: to do in advance",
+   "beispiel": "I'll book the hotel beforehand."
+  },
+  "g2": {
+   "bedeutung": "Dictionary form + ことができる: can …",
+   "beispiel": "You can rest here."
+  }
+ },
+ "saetze": {
+  "1": "There will be elevator construction work on the 5th and 6th of next month.",
+  "4": "If you have heavy items, please move them by the day before.",
+  "5": "Those who have trouble walking can rest in a room on the first floor."
+ }
+}

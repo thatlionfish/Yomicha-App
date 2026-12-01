@@ -1,0 +1,100 @@
+{
+ "titel": "At the post office",
+ "woerter": {
+  "Post": "mail",
+  "Amt; ゆうびんきょく = Postamt": "office; ゆうびんきょく = post office",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "heute": "today",
+  "(Zugehörigkeit)": "(of)",
+  "Nachmittag": "p.m.",
+  "an": "to",
+  "gehen": "to go",
+  "Land": "country",
+  "Freund, Freundin": "friend",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "klein": "small",
+  "Geschenk": "present",
+  "(Objekt)": "(object)",
+  "schicken": "to send",
+  "für, zum Zweck": "for, in order to",
+  "ist": "is",
+  "Mitte, Inneres": "inside, middle",
+  "(Thema)": "(topic)",
+  "Schokolade": "chocolate",
+  "und": "and",
+  "Brief": "letter",
+  "hineintun": "to put in",
+  "Mensch, Person": "person",
+  "(Subjekt)": "(subject)",
+  "(hin)gehen": "to go",
+  "(いっしゅうかん = eine Woche)": "(いっしゅうかん = one week)",
+  "ungefähr": "about",
+  "kosten": "to cost",
+  "sagen": "to say",
+  "Geld": "money",
+  "2000 Yen": "2000 yen",
+  "(Vergangenheit)": "(past)",
+  "sich freuen": "to be glad",
+  "gut": "good",
+  "Antwort": "reply",
+  "Vorfreude": "looking forward",
+  "tun, machen": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "Why did the writer go?",
+   "erklaerung": "Sentence 2: to send a present.",
+   "gruende": [
+    "No money is borrowed.",
+    "Correct: to send a present.",
+    "The friend is abroad.",
+    "The chocolate was only put inside."
+   ]
+  },
+  {
+   "frage": "What was put inside?",
+   "erklaerung": "Sentence 3: chocolate and a letter.",
+   "gruende": [
+    "No book.",
+    "No money inside.",
+    "No shirt.",
+    "Correct: chocolate and a letter."
+   ]
+  },
+  {
+   "frage": "How long will it take?",
+   "erklaerung": "Sentence 4: about a week.",
+   "gruende": [
+    "Correct: about a week.",
+    "Not two days.",
+    "Not a month.",
+    "Not today."
+   ]
+  },
+  {
+   "frage": "How is 友 read?",
+   "erklaerung": "友 is read とも.",
+   "gruende": [
+    "ちち is written 父.",
+    "はは is written 母.",
+    "Correct: 友 is read とも.",
+    "ひと is written 人."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dictionary form + ため: in order to …",
+   "beispiel": "I came to borrow books."
+  },
+  "g2": {
+   "bedeutung": "Clause + といい: I hope …",
+   "beispiel": "I hope it's sunny tomorrow."
+  }
+ },
+ "saetze": {
+  "1": "It was to send a small present to a friend back in my country.",
+  "2": "I put chocolate and a letter inside.",
+  "3": "The clerk said, \"It will take about a week.\""
+ }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "bib-0-lesson-0",
+  "date": "2026-11-26",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 0,
+  "titleDe": "Japanischstunde",
+  "title": [
+    {"t": "にほんご", "g": "Japanisch"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "レッスン", "g": "Unterrichtsstunde", "j": 1}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "にほんご", "g": "Japanisch"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ならっています", "b": "ならう", "g": "lernen (bei jemandem)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "レッスン", "g": "Unterrichtsstunde", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "オンライン", "g": "online", "j": 1},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Der Unterricht ist online."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "せんせい", "g": "Lehrkraft", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "サトウさん", "g": "Satō (Name)"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "クラス", "g": "Klasse", "j": 5},
+        {"t": "に", "g": "in"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ミラさん", "g": "Mira (Name)"},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "da sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "きょう", "g": "heute", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "カタカナ", "g": "Katakana"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "しました", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Heute habe ich Katakana gelernt."
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "レッスンはどんなレッスンですか。",
+      "qDe": "Was für ein Unterricht ist es?",
+      "options": ["がっこうのきょうしつ", "カフェ", "としょかん", "オンライン"],
+      "answer": 3,
+      "explain": "Satz 2: オンラインです。",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Ein Klassenzimmer in einer Schule steht nicht da.",
+          "ja": "きょうしつはでてきません。",
+          "stellen": [[1, "オンライン"]]
+        },
+        {
+          "de": "Ein Café kommt nicht vor.",
+          "ja": "カフェはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Bibliothek kommt nicht vor.",
+          "ja": "としょかんはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 2: レッスンはオンライン.",
+          "ja": "「レッスンはオンラインです」とあります。",
+          "stellen": [[1, "オンラインです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "きょう、なにをべんきょうしましたか。",
+      "qDe": "Was wurde heute gelernt?",
+      "options": ["ひらがな", "カタカナ", "すうじ", "りょうり"],
+      "answer": 1,
+      "explain": "Satz 5: カタカナをべんきょうしました。",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Hiragana steht nicht da.",
+          "ja": "ひらがなはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Satz 5: カタカナ.",
+          "ja": "「カタカナをべんきょうしました」とあります。",
+          "stellen": [[4, "カタカナをべんきょうしました"]]
+        },
+        {
+          "de": "Zahlen kommen nicht vor.",
+          "ja": "すうじはでてきません。",
+          "stellen": []
+        },
+        {
+          "de": "Kochen kommt nicht vor.",
+          "ja": "りょうりはでてきません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

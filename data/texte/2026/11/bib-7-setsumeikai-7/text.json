@@ -1,0 +1,457 @@
+{
+  "id": "bib-7-setsumeikai-7",
+  "date": "2026-11-27",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 7,
+  "titleDe": "Aushang: Bürgerversammlung zum Parkumbau",
+  "title": [
+    {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+    {"t": "改修", "r": "かいしゅう", "g": "Umbau", "j": 1},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "関する", "r": "かんする", "ruby": [["関", "かん"], ["する", ""]], "g": "betreffend", "j": 3},
+    {"t": "住民", "r": "じゅうみん", "g": "Anwohner", "j": 3},
+    {"t": "説明会", "r": "せつめいかい", "g": "Infotreffen"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "開園", "r": "かいえん", "g": "Parkeröffnung"},
+        {"t": "から", "g": "aus"},
+        {"t": "三十年", "r": "さんじゅうねん", "g": "30 Jahre"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "経過", "r": "けいか", "g": "Verstreichen", "j": 1},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "「"},
+        {"t": "ひがし", "g": "Higashi (Name, Osten)", "j": 5},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "」"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "改修", "r": "かいしゅう", "g": "Umbau", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "計画", "r": "けいかく", "g": "Plan", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "案", "r": "あん", "g": "Einfall, Vorschlag", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "まとまりました", "b": "まとまる", "g": "(まとまった = größer, zusammenhängend)", "j": 3},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お住まい", "r": "おすまい", "ruby": [["お", ""], ["住", "す"], ["まい", ""]], "g": "wohnend (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ご意見", "r": "ごいけん", "ruby": [["ご", ""], ["意見", "いけん"]], "g": "Meinung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "うかがう", "g": "kommen (bescheiden)", "j": 4},
+        {"t": "説明会", "r": "せつめいかい", "g": "Infotreffen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "通り", "r": "とおり", "ruby": [["通", "とお"], ["り", ""]], "g": "Straße", "j": 4},
+        {"t": "開催", "r": "かいさい", "g": "Veranstaltung", "j": 1},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "第一回", "r": "だいいっかい", "g": "erster Termin"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五月", "r": "ごがつ", "g": "Mai"},
+        {"t": "十五日", "r": "じゅうごにち", "g": "der Fünfzehnte"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "ひがし", "g": "Higashi (Name, Osten)", "j": 5},
+        {"t": "会館", "r": "かいかん", "g": "Gemeindehaus", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "二階", "r": "にかい", "g": "zweite Etage"},
+        {"t": "会議室", "r": "かいぎしつ", "g": "Besprechungsraum", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Der erste Termin ist Samstag, der 15. Mai, ab 10 Uhr im Sitzungsraum in der zweiten Etage des Higashi-Gemeindehauses."
+    },
+    {
+      "tokens": [
+        {"t": "第二回", "r": "だいにかい", "g": "zweiter Termin"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "五月", "r": "ごがつ", "g": "Mai"},
+        {"t": "十九日", "r": "じゅうくにち", "g": "der 19."},
+        {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "会場", "r": "かいじょう", "g": "Veranstaltungsraum", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der zweite ist Mittwoch, der 19. Mai, ab 19 Uhr am selben Ort."
+    },
+    {
+      "tokens": [
+        {"t": "内容", "r": "ないよう", "g": "Inhalt", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いずれ", "g": "beide", "j": 3, "gr": "g1"},
+        {"t": "も", "g": "auch", "gr": "g1"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "ご都合", "r": "ごつごう", "ruby": [["ご", ""], ["都合", "つごう"]], "g": "Ihr Zeitplan"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "回", "r": "かい", "g": "Kurstermin", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "お越し", "r": "おこし", "ruby": [["お", ""], ["越", "こ"], ["し", ""]], "g": "Kommen (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "事前", "r": "じぜん", "g": "vorher", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "申し込み", "r": "もうしこみ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "不要", "r": "ふよう", "g": "unnötig", "j": 1},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "手話", "r": "しゅわ", "g": "Gebärdensprache"},
+        {"t": "通訳", "r": "つうやく", "g": "Dolmetschen", "j": 3},
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "お子様", "r": "おこさま", "ruby": [["お", ""], ["子様", "こさま"]], "g": "Ihr Kind"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "預かり", "r": "あずかり", "ruby": [["預", "あず"], ["かり", ""]], "g": "Betreuung"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "希望", "r": "きぼう", "g": "Wunsch", "j": 3},
+        {"t": "される", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "開催日", "r": "かいさいび", "g": "Veranstaltungstag"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "十日", "r": "とおか", "g": "der zehnte", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "課", "r": "か", "g": "Abteilung", "j": 3},
+        {"t": "へ", "g": "an"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご連絡", "r": "ごれんらく", "ruby": [["ご", ""], ["連絡", "れんらく"]], "g": "Nachricht (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Eine Voranmeldung ist nicht nötig; wer jedoch Gebärdensprachdolmetschen oder Kinderbetreuung wünscht, ruft bitte bis zehn Tage vor dem Termin beim Parkamt an."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "主な", "r": "おもな", "ruby": [["主", "おも"], ["な", ""]], "g": "hauptsächlich"},
+        {"t": "変更点", "r": "へんこうてん", "g": "Änderungspunkt"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "遊具", "r": "ゆうぐ", "g": "Spielgerät"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "入れ替え", "r": "いれかえ", "ruby": [["入", "い"], ["れ", ""], ["替", "か"], ["え", ""]], "g": "Austausch"},
+        {"t": "、"},
+        {"t": "段差", "r": "だんさ", "g": "Stufe"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "通路", "r": "つうろ", "g": "Weg", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "整備", "r": "せいび", "g": "Herrichten", "j": 2},
+        {"t": "、"},
+        {"t": "夜間", "r": "やかん", "g": "Nacht", "j": 2},
+        {"t": "照明", "r": "しょうめい", "g": "Beleuchtung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "増設", "r": "ぞうせつ", "g": "zusätzlicher Einbau"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "三点", "r": "さんてん", "g": "drei Punkte"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "十月", "r": "じゅうがつ", "g": "Oktober"},
+        {"t": "から", "g": "aus"},
+        {"t": "翌年", "r": "よくねん", "g": "das folgende Jahr"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "まで", "g": "bis"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見込んで", "r": "みこんで", "ruby": [["見込", "みこ"], ["んで", ""]], "b": "見込む", "g": "erwarten", "gr": "g2"},
+        {"t": "おり", "b": "おる", "g": "sein (bescheiden)", "j": 4, "gr": "g2"},
+        {"t": "、"},
+        {"t": "期間中", "r": "きかんちゅう", "g": "während des Zeitraums"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "北側", "r": "きたがわ", "g": "Nordseite"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できません", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Die Bauarbeiten dürften von Oktober bis Februar des Folgejahres dauern; währenddessen kann die nördliche Hälfte des Parks nicht genutzt werden."
+    },
+    {
+      "tokens": [
+        {"t": "当日", "r": "とうじつ", "g": "am selben Tag", "j": 2},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "できない", "b": "できる", "g": "können", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "五月", "r": "ごがつ", "g": "Mai"},
+        {"t": "末日", "r": "まつじつ", "g": "letzter Tag"},
+        {"t": "まで", "g": "bis"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "から", "g": "aus"},
+        {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "送る", "r": "おくる", "ruby": [["送", "おく"], ["る", ""]], "g": "schicken", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wer am Termin nicht teilnehmen kann, kann bis Ende Mai über die Website der Stadt Stellung nehmen."
+    },
+    {
+      "tokens": [
+        {"t": "いただいた", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "ご意見", "r": "ごいけん", "ruby": [["ご", ""], ["意見", "いけん"]], "g": "Meinung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "内容ごと", "r": "ないようごと", "ruby": [["内容", "ないよう"], ["ごと", ""]], "g": "nach Inhalt"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "整理", "r": "せいり", "g": "ordnen", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "市", "r": "し", "g": "Stadt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "考え方", "r": "かんがえかた", "ruby": [["考", "かんが"], ["え", ""], ["方", "かた"]], "g": "Denkweise"},
+        {"t": "と", "g": "und"},
+        {"t": "あわせて", "b": "あわせる", "g": "(あわせて = zugleich)", "j": 3},
+        {"t": "七月", "r": "しちがつ", "g": "Juli"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "公表", "r": "こうひょう", "g": "Veröffentlichung", "j": 2},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Die eingegangenen Meinungen werden nach Inhalt geordnet und im Juli zusammen mit der Haltung der Stadt veröffentlicht."
+    },
+    {
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "駐車場", "r": "ちゅうしゃじょう", "g": "Parkplatz", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありません", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Bitte nutzen Sie Bahn, Bus oder Ähnliches, da es keine Parkplätze gibt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "いずれも",
+      "j": 2,
+      "de": "„beide / alle gleichermaßen“.",
+      "ex": "{二|ふた}つの{案|あん}はいずれもよい。",
+      "exDe": "Beide Vorschläge sind gut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜を見込む",
+      "j": 2,
+      "de": "„voraussichtlich, einplanen“.",
+      "ex": "{完成|かんせい}は{春|はる}を{見込|みこ}んでいます。",
+      "exDe": "Mit der Fertigstellung rechnen wir im Frühling."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "平日の夜しか時間がない人は、いつの説明会に参加できるか。",
+      "qDe": "Wann kann jemand kommen, der nur werktags abends Zeit hat?",
+      "options": ["五月十五日の午前", "五月十五日の午後", "五月十九日の午後", "七月の公表の日"],
+      "answer": 2,
+      "explain": "Satz 4: Mittwoch, 19. Mai, 19 Uhr.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das ist ein Samstagvormittag.",
+          "ja": "土曜日の午前です。",
+          "stellen": [[2, "土曜日の午前十時"]]
+        },
+        {
+          "de": "Am 15. gibt es nachmittags nichts.",
+          "ja": "その時間の回はありません。",
+          "stellen": [[2, "午前十時"]]
+        },
+        {
+          "de": "Mittwochabend passt.",
+          "ja": "水曜日の夜の回です。",
+          "stellen": [[3, "水曜日の午後七時"]]
+        },
+        {
+          "de": "Im Juli werden nur Ergebnisse veröffentlicht.",
+          "ja": "七月は意見の公表です。",
+          "stellen": [[9, "七月に公表"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "事前に電話で連絡する必要があるのは、どんな人か。",
+      "qDe": "Wer muss vorher anrufen?",
+      "options": ["説明会の間、子どもを預かってほしい人。", "二回の説明会の両方に出たい人。", "車を使って会場に来たい人。", "公園の{改修|かいしゅう}に反対の意見がある人。"],
+      "answer": 0,
+      "explain": "Satz 6: wer Gebärdensprachdolmetschen oder Kinderbetreuung wünscht.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Das fällt unter die vorübergehende Kinderbetreuung.",
+          "ja": "子どもを預けたい人は連絡します。",
+          "stellen": [[5, "お子様の一時預かり"]]
+        },
+        {
+          "de": "Eine Anmeldung zur Teilnahme ist nicht nötig.",
+          "ja": "参加の申し込みはいりません。",
+          "stellen": [[5, "事前の申し込みは不要"]]
+        },
+        {
+          "de": "Parkplätze gibt es ohnehin nicht.",
+          "ja": "駐車場はありません。",
+          "stellen": [[10, "駐車場がありません"]]
+        },
+        {
+          "de": "Meinungen braucht man nicht anzumelden.",
+          "ja": "意見は当日かホームページです。",
+          "stellen": [[8, "ホームページから意見を"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "工事の期間中、公園はどうなるか。",
+      "qDe": "Wie ist der Park während der Bauzeit nutzbar?",
+      "options": ["全体が{閉鎖|へいさ}され、入れなくなる。", "夜の間だけ、使えなくなる。", "遊具のある場所だけ、毎日開いている。", "北の{部分|ぶぶん}の{半分|はんぶん}が、使えない{状態|じょうたい}になる。"],
+      "answer": 3,
+      "explain": "Satz 8: Die nördliche Hälfte ist gesperrt.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Nur die Hälfte ist betroffen.",
+          "ja": "全部ではありません。",
+          "stellen": [[7, "北側半分"]]
+        },
+        {
+          "de": "Um Tageszeiten geht es nicht.",
+          "ja": "夜だけの話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nirgends.",
+          "ja": "遊具の場所の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt die Sperrung der Nordhälfte.",
+          "ja": "北側の{半分|はんぶん}が使えません。",
+          "stellen": [[7, "北側半分を利用できません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "説明会に参加できない人が意見を伝えるには、どうすればよいか。",
+      "qDe": "Wie äußern sich Abwesende?",
+      "options": ["七月の公表の後で、公園課に手紙を出す。", "五月の終わりまでに、市のサイトから送信する。", "{開催日|かいさいび}の十日前までに、会場へ行く。", "工事が始まってから、作業の人に直接話す。"],
+      "answer": 1,
+      "explain": "Satz 9: bis Ende Mai über die Website.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Dann ist es zu spät.",
+          "ja": "期限は五月末です。",
+          "stellen": [[8, "五月末日まで"]]
+        },
+        {
+          "de": "Das umschreibt die Online-Eingabe bis Monatsende.",
+          "ja": "ホームページから五月末まで送れます。",
+          "stellen": [[8, "市のホームページから意見を送る"]]
+        },
+        {
+          "de": "Die Zehn-Tage-Frist gilt für Dolmetschen und Betreuung.",
+          "ja": "十日前は預かりなどの期限です。",
+          "stellen": [[5, "開催日の十日前まで"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そのような方法はありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

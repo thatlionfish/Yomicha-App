@@ -1,0 +1,293 @@
+{
+  "id": "bib-1-matsuri-1",
+  "date": "2026-11-26",
+  "topic": "jahreszeit",
+  "type": "essay",
+  "stufe": 1,
+  "titleDe": "Das Sommerfest",
+  "title": [
+    {"t": "なつ", "g": "Sommer", "j": 5},
+    {"t": "まつり", "g": "Fest", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "八月", "r": "はちがつ", "g": "August"},
+        {"t": "の"},
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "うち", "g": "Zuhause", "j": 5},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "で"},
+        {"t": "まつり", "g": "Fest", "j": 3},
+        {"t": "が"},
+        {"t": "ありました", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Anfang August gab es in der Nähe unseres Hauses ein Fest."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ルームメイト", "g": "Mitbewohnerin"},
+        {"t": "の"},
+        {"t": "リサさん", "g": "Risa (Name)"},
+        {"t": "と"},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich bin mit meiner Mitbewohnerin Lisa hingegangen."
+    },
+    {
+      "tokens": [
+        {"t": "リサさん", "g": "Risa (Name)"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ゆかた", "g": "Yukata (leichter Sommerkimono)", "j": 2},
+        {"t": "を"},
+        {"t": "きる", "g": "anziehen, tragen", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Lisa trug zum ersten Mal einen Yukata."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まつり", "g": "Fest", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "食べもの", "r": "たべもの", "ruby": [["食", "た"], ["べもの", ""]], "g": "Essen, Speisen", "j": 5},
+        {"t": "の"},
+        {"t": "みせ", "g": "Stand, Laden", "j": 5},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "ありました", "b": "ある", "g": "stattfinden, geben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zu zweit", "j": 5},
+        {"t": "で"},
+        {"t": "やきそば", "g": "gebratene Nudeln"},
+        {"t": "を"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "、"},
+        {"t": "ジュース", "g": "Saft", "j": 3},
+        {"t": "を"},
+        {"t": "のみました", "b": "のむ", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wir haben beide gebratene Nudeln gegessen und Saft getrunken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr"},
+        {"t": "に", "gr": "g2"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "、"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "に"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "はなび", "g": "Feuerwerk", "j": 2},
+        {"t": "が"},
+        {"t": "上がりました", "r": "あがりました", "ruby": [["上", "あ"], ["がりました", ""]], "b": "上がる", "g": "aufsteigen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Um acht Uhr stieg über dem Fluss ein großes Feuerwerk auf."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "も"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "来ましょう", "r": "きましょう", "ruby": [["来", "き"], ["ましょう", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g3"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "二人", "r": "ふたり", "g": "zu zweit", "j": 5},
+        {"t": "で"},
+        {"t": "やくそく", "g": "Versprechen", "j": 4},
+        {"t": "しました", "b": "する", "g": "machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "„Lass uns nächstes Jahr wieder zusammen kommen“, haben wir uns versprochen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のが",
+      "j": 4,
+      "de": "Verb + の: macht aus einem Verb ein Nomen („das Anziehen“).",
+      "ex": "{本|ほん}を{読|よ}むのがすきです。",
+      "exDe": "Ich lese gern Bücher."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜になると",
+      "j": 4,
+      "de": "Zeit + になると: „als es … wurde“ bzw. „wenn es … wird“.",
+      "ex": "{五時|ごじ}になると、{店|みせ}がしまります。",
+      "exDe": "Um fünf Uhr schließt der Laden."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ましょう",
+      "j": 5,
+      "de": "Verbstamm + ましょう: freundlicher Vorschlag („lass uns …“).",
+      "ex": "いっしょに{帰|かえ}りましょう。",
+      "exDe": "Lass uns zusammen nach Hause gehen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "はなびは何時ごろに上がりましたか。",
+      "qDe": "Um wie viel Uhr stieg das Feuerwerk auf?",
+      "options": ["六時", "八時", "九時", "十時"],
+      "answer": 1,
+      "explain": "Satz 6: 八時になると – um acht Uhr.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Sechs Uhr kommt im Text nicht vor.",
+          "ja": "六時は出てきません。",
+          "stellen": [[5, "八時になると"]]
+        },
+        {
+          "de": "八時になると、はなびが上がりました – um acht ging es los.",
+          "ja": "はなびは八時に上がりました。",
+          "stellen": [[5, "八時になると"]]
+        },
+        {
+          "de": "Neun Uhr wird nicht genannt.",
+          "ja": "九時ではありません。",
+          "stellen": [[5, "八時になると"]]
+        },
+        {
+          "de": "Zehn Uhr ist falsch; im Text steht acht.",
+          "ja": "十時ではなくて、八時です。",
+          "stellen": [[5, "八時"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リサさんについて、{正|ただ}しいものはどれですか。",
+      "qDe": "Was stimmt über Risa?",
+      "options": ["まつりでやきそばを{売|う}った", "ゆかたをきたのは、このときがさいしょだ", "「わたし」のいもうとだ", "はなびを見ないでかえった"],
+      "answer": 1,
+      "explain": "Satz 3: ゆかたをきるのがはじめてでした – sie trug zum ersten Mal einen Yukata.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Gebratene Nudeln hat sie gegessen, nicht verkauft.",
+          "ja": "リサさんはやきそばを食べました。",
+          "stellen": [[4, "やきそばを食べて"]]
+        },
+        {
+          "de": "はじめて und さいしょ bedeuten beide: zum ersten Mal.",
+          "ja": "ゆかたをきるのがはじめてでした。",
+          "stellen": [[2, "ゆかたをきるのがはじめて"]]
+        },
+        {
+          "de": "Sie ist die Mitbewohnerin (ルームメイト), keine Schwester.",
+          "ja": "リサさんはルームメイトです。",
+          "stellen": [[1, "ルームメイトのリサさん"]]
+        },
+        {
+          "de": "Vom früheren Heimgehen steht nichts da – am Ende verabreden sich beide fürs nächste Jahr.",
+          "ja": "かえったとは書いてありません。",
+          "stellen": [[6, "二人でやくそくしました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "二人は、来年どうするつもりですか。",
+      "qDe": "Was haben die beiden nächstes Jahr vor?",
+      "options": ["べつべつのまつりに行く", "まつりのみせではたらく", "また二人でまつりに行く", "川でいっしょにおよぐ"],
+      "answer": 2,
+      "explain": "Satz 7: 来年もいっしょに来ましょう – sie wollen wieder zusammen hingehen.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das Gegenteil: Sie wollen zusammen kommen.",
+          "ja": "べつべつではなくて、いっしょです。",
+          "stellen": [[6, "いっしょに来ましょう"]]
+        },
+        {
+          "de": "Vom Arbeiten an einem Stand ist nicht die Rede.",
+          "ja": "はたらくとは書いてありません。",
+          "stellen": [[6, "来ましょう"]]
+        },
+        {
+          "de": "いっしょに来ましょう und やくそく: Sie verabreden sich wieder zum Fest.",
+          "ja": "来年もいっしょにまつりに行きます。",
+          "stellen": [[6, "来年もいっしょに来ましょう"]]
+        },
+        {
+          "de": "Am Fluss stieg das Feuerwerk auf; geschwommen wird nicht.",
+          "ja": "川は、はなびが見えたところです。",
+          "stellen": [[5, "川の上に"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「八月」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 八月?",
+      "options": ["はちがつ", "はちげつ", "やつき", "はっがつ"],
+      "answer": 0,
+      "explain": "八月 liest man はちがつ (August).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Monatsnamen enden auf がつ: はちがつ.",
+          "ja": "「八月」は「はちがつ」と読みます。",
+          "stellen": [[0, "八月"]]
+        },
+        {
+          "de": "げつ liest man 月 z. B. in 月曜日, nicht bei Monatsnamen.",
+          "ja": "「げつ」は「月曜日（げつようび）」の読み方です。",
+          "stellen": [[0, "八月"]]
+        },
+        {
+          "de": "や und つき sind andere Lesungen der beiden Zeichen.",
+          "ja": "月の名前は「がつ」です。",
+          "stellen": [[0, "八月"]]
+        },
+        {
+          "de": "はち wird vor がつ nicht verkürzt.",
+          "ja": "小さい「っ」はつかいません。",
+          "stellen": [[0, "八月"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

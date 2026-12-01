@@ -1,0 +1,369 @@
+{
+  "id": "bib-4-teiden-4",
+  "date": "2026-11-26",
+  "topic": "alltag",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Die Nacht ohne Strom",
+  "title": [
+    {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+    {"t": "が"},
+    {"t": "消えた", "r": "きえた", "ruby": [["消", "き"], ["えた", ""]], "b": "消える", "g": "ausgehen", "j": 5},
+    {"t": "夜", "r": "よる", "g": "Nacht", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
+        {"t": "の"},
+        {"t": "台風", "r": "たいふう", "g": "Taifun", "j": 4},
+        {"t": "の"},
+        {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "町中", "r": "まちじゅう", "g": "die ganze Stadt"},
+        {"t": "の"},
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "が"},
+        {"t": "三時間", "r": "さんじかん", "g": "drei Stunden"},
+        {"t": "ほど"},
+        {"t": "消えた", "r": "きえた", "ruby": [["消", "き"], ["えた", ""]], "b": "消える", "g": "ausgehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "も"},
+        {"t": "エアコン", "g": "Klimaanlage"},
+        {"t": "も"},
+        {"t": "使えず", "r": "つかえず", "ruby": [["使", "つか"], ["えず", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "、"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の"},
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "も"},
+        {"t": "残り", "r": "のこり", "ruby": [["残", "のこ"], ["り", ""]], "g": "Rest", "j": 3},
+        {"t": "少なかった", "r": "すくなかった", "ruby": [["少", "すく"], ["なかった", ""]], "b": "少ない", "g": "wenig", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Fernseher und Klimaanlage gingen nicht, und auch der Akku des Smartphones war fast leer."
+    },
+    {
+      "tokens": [
+        {"t": "しかたなく", "b": "しかたない", "g": "notgedrungen", "gr": "g1"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "三人", "r": "さんにん", "g": "drei Personen"},
+        {"t": "で"},
+        {"t": "ろうそく", "g": "Kerze", "j": 2},
+        {"t": "を"},
+        {"t": "一本", "r": "いっぽん", "g": "eine (Kerze)"},
+        {"t": "立てて", "r": "たてて", "ruby": [["立", "た"], ["てて", ""]], "b": "立てる", "g": "aufstellen", "j": 4},
+        {"t": "、"},
+        {"t": "テーブル", "g": "Tisch", "j": 5},
+        {"t": "に"},
+        {"t": "すわった", "b": "すわる", "g": "sich setzen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Notgedrungen zündeten wir zu dritt eine Kerze an und setzten uns an den Tisch."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "は"},
+        {"t": "不安", "r": "ふあん", "g": "Sorge, Angst", "j": 3},
+        {"t": "そうだった", "b": "そう", "g": "wie man hört", "j": 4},
+        {"t": "娘", "r": "むすめ", "g": "Tochter", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "暗い", "r": "くらい", "ruby": [["暗", "くら"], ["い", ""]], "g": "dunkel", "j": 5},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "で"},
+        {"t": "話している", "r": "はなしている", "ruby": [["話", "はな"], ["している", ""]], "b": "話す", "g": "sprechen", "j": 5, "gr": "g2"},
+        {"t": "うち", "g": "während", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "笑い", "r": "わらい", "ruby": [["笑", "わら"], ["い", ""]], "b": "笑う", "g": "lachen", "j": 4},
+        {"t": "出した", "r": "だした", "ruby": [["出", "だ"], ["した", ""]], "b": "出す", "g": "hinausstellen, herausgeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Meine Tochter, die anfangs ängstlich wirkte, begann beim Reden im Dunkeln zu lachen."
+    },
+    {
+      "tokens": [
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の"},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "、"},
+        {"t": "夫", "r": "おっと", "g": "Ehemann", "j": 4},
+        {"t": "の"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "の"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "の"},
+        {"t": "話", "r": "はなし", "g": "Gespräch", "j": 5},
+        {"t": "、"},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "hinfahren", "j": 5},
+        {"t": "みたい", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ふだん", "g": "sonst, gewöhnlich", "j": 3},
+        {"t": "は"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "を"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ながら"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "を"},
+        {"t": "していて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "こんなに", "b": "こんな", "g": "so sehr", "j": 5},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "は"},
+        {"t": "なかった", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sonst schauen wir beim Essen auf Bildschirme und reden nie so lange."
+    },
+    {
+      "tokens": [
+        {"t": "明かり", "r": "あかり", "ruby": [["明", "あ"], ["かり", ""]], "g": "Licht", "j": 3},
+        {"t": "が"},
+        {"t": "ついた", "b": "つく", "g": "気がつく = bemerken", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "娘", "r": "むすめ", "g": "Tochter", "j": 4},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "もう", "g": "schon; もう一度 = noch einmal", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "が"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言った", "r": "いった", "ruby": [["言", "い"], ["った", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Als das Licht wieder anging, sagte meine Tochter: „Es hätte ruhig noch etwas so bleiben können.“"
+    },
+    {
+      "tokens": [
+        {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
+        {"t": "な", "b": "だ"},
+        {"t": "生活", "r": "せいかつ", "g": "Alltag, Leben", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "wissen, kennen", "j": 5, "bg": "kennen, wissen"},
+        {"t": "うち", "g": "während", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "向き合う", "r": "むきあう", "ruby": [["向", "む"], ["き", ""], ["合", "あ"], ["う", ""]], "g": "einander zuwenden"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を"},
+        {"t": "うばっている", "b": "うばう", "g": "rauben", "j": 3},
+        {"t": "の"},
+        {"t": "か", "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "しれない", "b": "しれる", "g": "かもしれない = vielleicht", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "以来", "r": "いらい", "g": "seitdem", "j": 3},
+        {"t": "、"},
+        {"t": "わが家", "r": "わがや", "ruby": [["わが", ""], ["家", "や"]], "g": "unser Zuhause"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "月", "r": "つき", "g": "Monat", "j": 4},
+        {"t": "に"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "、"},
+        {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
+        {"t": "の"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "に"},
+        {"t": "電気", "r": "でんき", "g": "Strom, Licht", "j": 5},
+        {"t": "を"},
+        {"t": "消して", "r": "けして", "ruby": [["消", "け"], ["して", ""]], "b": "消す", "g": "ausschalten", "j": 5},
+        {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Seitdem probieren wir einmal im Monat, nach dem Abendessen das Licht auszuschalten."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "しかたなく",
+      "j": 3,
+      "de": "しかたなく: weil nichts anderes übrig bleibt.",
+      "ex": "しかたなく、{歩|ある}いて{帰|かえ}った。",
+      "exDe": "Notgedrungen ging ich zu Fuß heim."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜うちに",
+      "j": 3,
+      "de": "〜ているうちに: während man …, geschieht etwas.",
+      "ex": "{聞|き}いているうちに、{眠|ねむ}くなった。",
+      "exDe": "Beim Zuhören wurde ich müde."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "Satz + かもしれない: vielleicht …",
+      "ex": "{明日|あした}は{雨|あめ}かもしれない。",
+      "exDe": "Morgen regnet es vielleicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "電気が消えた夜、家族はどのように過ごしたか。",
+      "qDe": "Wie verbrachte die Familie den Abend?",
+      "options": ["早くふとんに入って眠った", "スマホで映画を見て過ごした", "車で明るい町へ出かけた", "小さな明かりのそばで、会話を楽しんだ"],
+      "answer": 3,
+      "explain": "Sätze 3 und 4: Kerze, Tisch, Gespräche.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Geschlafen wurde nicht.",
+          "ja": "話していました。",
+          "stellen": [[3, "話しているうちに"]]
+        },
+        {
+          "de": "Der Handyakku war fast leer.",
+          "ja": "スマホはあまり使えません。",
+          "stellen": [[1, "スマホの電気も残り少なかった"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "出かけていません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Kerze und lange Gespräche.",
+          "ja": "ろうそくのそばで話しました。",
+          "stellen": [[2, "ろうそくを一本立てて"], [3, "話しているうちに笑い出した"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "娘が「このままがよかった」と言ったのは、なぜだと考えられるか。",
+      "qDe": "Warum wollte die Tochter, dass es so bleibt?",
+      "options": ["暗いほうが、よく眠れるから", "家族とゆっくり話せる時間が楽しかったから", "電気を使わないと、お金がかからないから", "テレビを見るのがきらいだから"],
+      "answer": 1,
+      "explain": "Sätze 4 bis 7: Das lange Gespräch war schön.",
+      "evidence": [3, 5, 6],
+      "why": [
+        {
+          "de": "Vom Schlaf ist nicht die Rede.",
+          "ja": "眠る話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Sie lachte und man sprach so lange wie sonst nie.",
+          "ja": "家族と話すのが楽しかったからです。",
+          "stellen": [[3, "笑い出した"], [5, "こんなに長く話すことはなかった"]]
+        },
+        {
+          "de": "Geld spielt keine Rolle.",
+          "ja": "お金の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das steht nirgends.",
+          "ja": "テレビがきらいとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ふだんの家族の食事は、どのようだったか。",
+      "qDe": "Wie waren die Mahlzeiten sonst?",
+      "options": ["画面に気を取られて、あまり長くは話していなかった", "毎晩、ろうそくを使っていた", "夫が一人で料理を作っていた", "毎晩、遅くまで話していた"],
+      "answer": 0,
+      "explain": "Satz 6: mit Blick auf Bildschirme, wenig Gespräch.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Umschreibt 画面を見ながら食事.",
+          "ja": "画面を見て、あまり話しませんでした。",
+          "stellen": [[5, "画面を見ながら食事をしていて"]]
+        },
+        {
+          "de": "Die Kerze gab es erst beim Stromausfall.",
+          "ja": "ろうそくは台風の夜です。",
+          "stellen": [[2, "ろうそく"]]
+        },
+        {
+          "de": "Wer kocht, steht nicht da.",
+          "ja": "料理の話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "So lange sprach man sonst nie.",
+          "ja": "長くは話していませんでした。",
+          "stellen": [[5, "こんなに長く話すことはなかった"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "その夜の後、この家族はどうしているか。",
+      "qDe": "Was macht die Familie seitdem?",
+      "options": ["電気をまったく使わない生活に変えた", "台風の前に、ろうそくをたくさん買っている", "毎月、わざと明かりのない時間を作っている", "テレビを家からなくした"],
+      "answer": 2,
+      "explain": "Satz 9: einmal im Monat bewusst ohne Licht.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Nur einmal im Monat.",
+          "ja": "毎日ではありません。",
+          "stellen": [[8, "月に一度"]]
+        },
+        {
+          "de": "Vorräte kommen nicht vor.",
+          "ja": "買う話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt 月に一度電気を消してみる.",
+          "ja": "月に一回、電気を消します。",
+          "stellen": [[8, "月に一度、夕食の後に電気を消してみる"]]
+        },
+        {
+          "de": "Das steht nicht da.",
+          "ja": "テレビをなくしたとは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,157 @@
+{
+  "id": "bib-0-oshirase-0",
+  "date": "2026-11-25",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 0,
+  "titleDe": "Aushang der Bäckerei",
+  "title": [
+    {"t": "おみせ", "g": "Laden"},
+    {"t": "の", "g": "von; (Zugehörigkeit)"},
+    {"t": "おしらせ", "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "ありがとう", "g": "danke", "j": 3},
+        {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あした", "g": "morgen", "j": 5},
+        {"t": "は"},
+        {"t": "おみせ", "g": "Laden"},
+        {"t": "が"},
+        {"t": "やすみ", "g": "Ruhetag, geschlossen", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Morgen hat der Laden geschlossen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あさって", "g": "übermorgen", "j": 5},
+        {"t": "から", "g": "ab, von"},
+        {"t": "、"},
+        {"t": "あたらしい", "g": "neu", "j": 5},
+        {"t": "パン", "g": "Brot, Gebäck", "j": 5},
+        {"t": "を"},
+        {"t": "うります", "b": "うる", "g": "verkaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いちご", "g": "Erdbeere"},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot, Gebäck", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "まっちゃ", "g": "Matcha (Pulvertee)"},
+        {"t": "の", "g": "von; (Zugehörigkeit)"},
+        {"t": "パン", "g": "Brot, Gebäck", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es sind Erdbeerbrot und Matcha-Brot."
+    },
+    {
+      "tokens": [
+        {"t": "おみせ", "g": "Laden"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "あさ", "g": "Morgen", "j": 5},
+        {"t": "から", "g": "ab, von"},
+        {"t": "よる", "g": "Abend", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "あいています", "b": "あく", "g": "geöffnet sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der Laden ist von morgens bis abends geöffnet."
+    },
+    {
+      "tokens": [
+        {"t": "ぜひ", "g": "unbedingt, gern", "j": 4},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "あした、おみせはどうですか。",
+      "qDe": "Wie ist es morgen mit dem Laden?",
+      "options": ["やすみです", "よるまであいています", "ひるからです", "やすくなります"],
+      "answer": 0,
+      "explain": "Satz 2: あしたはおみせがやすみです – morgen ist geschlossen.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "あしたはおみせがやすみです – morgen hat der Laden zu.",
+          "ja": "あしたは、おみせがやすみです。",
+          "stellen": [[1, "あしたはおみせがやすみです"]]
+        },
+        {
+          "de": "Die Öffnung bis abends gilt für die offenen Tage; morgen ist Ruhetag.",
+          "ja": "「よるまで」は、あいているひのことです。あしたはやすみです。",
+          "stellen": [[1, "やすみです"], [4, "よるまであいています"]]
+        },
+        {
+          "de": "Von einer Öffnung ab Mittag steht nichts da – morgen bleibt der Laden ganz zu.",
+          "ja": "ひるからではありません。あしたはやすみです。",
+          "stellen": [[1, "やすみです"]]
+        },
+        {
+          "de": "やすみ (Ruhetag) sieht ähnlich aus wie やすい (billig). Von günstigeren Preisen ist nicht die Rede.",
+          "ja": "「やすみ」と「やすい」はちがいます。やすくなるとはかいてありません。",
+          "stellen": [[1, "やすみです"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "あたらしいパンは、どれですか。",
+      "qDe": "Welches Gebäck ist neu?",
+      "options": ["チーズのパンとカレーのパン", "いちごのパンとチーズのパン", "まっちゃのパンとカレーのパン", "いちごのパンとまっちゃのパン"],
+      "answer": 3,
+      "explain": "Satz 4: いちごのパンと、まっちゃのパンです – Erdbeer- und Matcha-Gebäck.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Käse- und Currybrot kommen im Aushang nicht vor.",
+          "ja": "チーズのパンもカレーのパンもでてきません。",
+          "stellen": [[3, "いちごのパンと、まっちゃのパン"]]
+        },
+        {
+          "de": "Nur halb richtig: Erdbeerbrot stimmt, aber das zweite ist Matcha-Brot, nicht Käse.",
+          "ja": "いちごはあっています。でも、チーズではなくて、まっちゃです。",
+          "stellen": [[3, "いちごのパンと、まっちゃのパン"]]
+        },
+        {
+          "de": "Nur halb richtig: Matcha-Brot stimmt, aber das andere ist Erdbeerbrot, nicht Curry.",
+          "ja": "まっちゃはあっています。でも、カレーではなくて、いちごです。",
+          "stellen": [[3, "いちごのパンと、まっちゃのパン"]]
+        },
+        {
+          "de": "Genau das steht da: いちごのパンと、まっちゃのパンです.",
+          "ja": "ほんぶんに「いちごのパンと、まっちゃのパンです」とあります。",
+          "stellen": [[3, "いちごのパンと、まっちゃのパン"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

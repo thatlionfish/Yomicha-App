@@ -1,0 +1,61 @@
+{
+  "id": "bib-0-super-0",
+  "date": "2026-11-27",
+  "topic": "einkaufen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Supermarkt",
+  "title": [{"t": "スーパー", "g": "Supermarkt", "j": 4}],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "、"},
+        {"t": "キャベツ", "g": "Kohl"},
+        {"t": "、"},
+        {"t": "レタス", "g": "Salat (Kopfsalat)"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "バナナ", "g": "Banane"},
+        {"t": "、"},
+        {"t": "オレンジ", "g": "Orange"},
+        {"t": "、"},
+        {"t": "メロン", "g": "Melone"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "パン", "g": "Brot", "j": 5},
+        {"t": "、"},
+        {"t": "バター", "g": "Butter", "j": 5},
+        {"t": "、"},
+        {"t": "チーズ", "g": "Käse", "j": 3},
+        {"t": "、"},
+        {"t": "ミルク", "g": "Milch", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ビール", "g": "Bier", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "ワイン", "g": "Wein", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "こちら", "g": "hier bei uns", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

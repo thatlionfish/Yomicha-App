@@ -1,0 +1,102 @@
+{
+ "titel": "Notice: The library is closing for the holidays",
+ "woerter": {
+  "Bibliothek": "library",
+  "Mitteilung": "notice",
+  "von, ab": "from",
+  "alle (Anrede)": "everyone (greeting)",
+  "an (Empfänger)": "to (recipient)",
+  "Dezember": "December",
+  "der 29.": "the 29th",
+  "Januar": "January",
+  "der 3.": "the 3rd",
+  "bis": "until",
+  "geschlossen": "closed",
+  "Buch": "book",
+  "der 28.": "the 28th",
+  "zurückgeben": "to return",
+  "bitte (…)": "please (…)",
+  "während; 休みの間 = während der Schließzeit": "during; 休みの間 = while closed",
+  "Tür": "door",
+  "rechts": "right",
+  "sich befinden": "to be located",
+  "Briefkasten, Rückgabekasten": "return box",
+  "hineinlegen, einwerfen": "to put in",
+  "der 4.": "the 4th",
+  "vormittags": "morning (a.m.)",
+  "zehn Uhr": "ten o’clock",
+  "nachmittags": "afternoon",
+  "sechs Uhr": "six o’clock",
+  "geöffnet sein": "to be open",
+  "neu": "new",
+  "viele": "many",
+  "hereinkommen, neu dazukommen": "to come in, to arrive",
+  "Computer": "computer",
+  "Raum, Zimmer": "room",
+  "benutzen können": "can be used",
+  "bitte": "please",
+  "gut, freundlich": "well, kindly",
+  "Bitte": "request",
+  "machen, tun": "to do"
+ },
+ "fragen": [
+  {
+   "frage": "When is the library closed?",
+   "erklaerung": "Sentence 2: 十二月二十九日から一月三日まで – from 29 December to 3 January.",
+   "gruende": [
+    "The first day is wrong: on the 28th it is still open, and books are due by then.",
+    "十二月二十九日から一月三日まで – exactly the period in the notice.",
+    "The last day is wrong: on January 4th the library is open again.",
+    "From January 4th it is open again – the opposite of a holiday."
+   ]
+  },
+  {
+   "frage": "What do you do with books while it is closed?",
+   "erklaerung": "Sentence 4: ドアの右にあるポストに本を入れてください – put them in the return box to the right of the door.",
+   "gruende": [
+    "ドアの右にあるポストに本を入れてください – put books in the box beside the door.",
+    "Nothing says to keep books at home – they go into the box.",
+    "No counter is mentioned; during the holidays the library is closed.",
+    "The books do not go to the station."
+   ]
+  },
+  {
+   "frage": "What can be used from 4 January?",
+   "erklaerung": "Sentence 7: パソコンのへやも、一月四日からつかえます.",
+   "gruende": [
+    "パソコンのへやも、一月四日からつかえます – the computer room can be used from then.",
+    "The return box is for the holiday period, not from January 4th.",
+    "There is no cinema in the notice.",
+    "No café is mentioned."
+   ]
+  },
+  {
+   "frage": "How do you read 図書館?",
+   "erklaerung": "図書館 is read としょかん (library).",
+   "gruende": [
+    "図 = と, 書 = しょ, 館 = かん: としょかん.",
+    "Here 書 is short: しょ, not しょう.",
+    "In this word 図 is read と, not ず (ず is as in 地図 ちず).",
+    "The よ is small: しょ is one beat, しよ would be two."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "“from … to …” (time or place).",
+   "beispiel": "I work from Monday to Friday."
+  },
+  "g2": {
+   "bedeutung": "て-form + ください: polite request.",
+   "beispiel": "Please sit here."
+  }
+ },
+ "saetze": {
+  "0": "This is a notice from the library to everyone.",
+  "1": "The library is closed from December 29th to January 3rd.",
+  "2": "Please return your books by December 28th.",
+  "3": "While we're closed, please put books in the box to the right of the door.",
+  "4": "From January 4th, we're open from 10 a.m. to 6 p.m.",
+  "6": "The computer room is also available from January 4th."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "titel": "Banyak waktu di bandara",
+ "woerter": {
+  "Flughafen": "bandara",
+  "an": "untuk",
+  "Zeit": "masa",
+  "(Subjekt)": "(subjek)",
+  "übrig sein": "tersisa",
+  "Tag": "hari",
+  "Heimatland": "negara asal",
+  "heimkehren": "pulang",
+  "ich": "aku",
+  "(Thema)": "(topik)",
+  "Abflug": "keberangkatan",
+  "(Zugehörigkeit)": "(dari)",
+  "drei Stunden": "tiga jam",
+  "vor": "sebelum",
+  "ankommen": "sampai",
+  "Ort": "tempat",
+  "Wetter": "cuaca",
+  "schlecht": "buruk",
+  "Flugzeug": "pesawat",
+  "zwei Stunden": "dua jam",
+  "sich verspäten": "terlambat",
+  "(macht aus Verb ein Nomen)": "(mengubah kata kerja menjadi kata benda)",
+  "werden": "menjadi",
+  "Anfang, zuerst": "awal, pertama-tama",
+  "enttäuscht": "kecewa",
+  "machen": "membuat",
+  "aber": "tetapi",
+  "(Objekt)": "(objek)",
+  "gehen": "berjalan",
+  "ausprobieren (〜てみる)": "mencoba (〜てみる)",
+  "interessant": "menarik",
+  "Laden": "toko",
+  "viele": "banyak",
+  "da sein, haben": "ada",
+  "Dachterrasse": "atap",
+  "hinausgehen": "keluar",
+  "fliegen": "terbang",
+  "in Ruhe": "santai",
+  "sehen": "melihat",
+  "Mitbringsel": "oleh-oleh",
+  "auswählen": "memilih",
+  "Japan": "Jepang",
+  "Süßigkeiten": "camilan",
+  "auch": "juga",
+  "kaufen": "membeli",
+  "warten": "menunggu",
+  "Art der Nutzung": "cara memakai",
+  "je nachdem": "tergantung",
+  "schön": "menyenangkan",
+  "erkennen": "menyadari",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "(Partikel: und, mit, Zitat)": "(partikel: dan, dengan, kutipan)",
+  "können": "bisa"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa pesawat terlambat?",
+   "erklaerung": "Kalimat 2: cuaca buruk.",
+   "gruende": [
+    "Tidak terkait.",
+    "Cuaca buruk.",
+    "Tidak rusak.",
+    "Belanja belakangan."
+   ]
+  },
+  {
+   "frage": "Apa yang dilakukan di atap?",
+   "erklaerung": "Kalimat 5: melihat pesawat.",
+   "gruende": [
+    "Hanya dibeli.",
+    "Tidak disebut.",
+    "Tidak tidur.",
+    "Melihat pesawat."
+   ]
+  },
+  {
+   "frage": "Apa yang disadari?",
+   "erklaerung": "Kalimat 7: menunggu bisa menyenangkan.",
+   "gruende": [
+    "Tergantung cara mengisinya.",
+    "Bukan selalu.",
+    "Tidak disarankan.",
+    "Dibeli di Jepang."
+   ]
+  },
+  {
+   "frage": "Apa arti がっかりしました?",
+   "erklaerung": "がっかり = kecewa.",
+   "gruende": [
+    "Bukan senang.",
+    "Bukan lega.",
+    "Merasa kecewa.",
+    "Bukan mengantuk."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + みると: ketika dicoba …",
+   "beispiel": "Ketika dicoba, ternyata enak."
+  },
+  "g2": {
+   "bedeutung": "Kata benda + しだいで: tergantung …",
+   "beispiel": "Tergantung cara berpikir."
+  }
+ },
+ "saetze": {
+  "0": "Pada hari pulang ke negara saya, saya tiba di bandara tiga jam sebelum keberangkatan.",
+  "1": "Namun, karena cuaca buruk, pesawat akan terlambat dua jam.",
+  "2": "Awalnya saya kecewa.",
+  "4": "Di atap, saya bisa santai melihat pesawat terbang.",
+  "5": "Saya memilih oleh-oleh dan juga membeli camilan Jepang.",
+  "6": "Saya jadi tahu bahwa waktu menunggu pun bisa menyenangkan, tergantung cara memakainya."
+ }
+}

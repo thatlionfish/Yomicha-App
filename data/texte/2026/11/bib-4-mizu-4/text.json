@@ -1,0 +1,366 @@
+{
+  "id": "bib-4-mizu-4",
+  "date": "2026-11-26",
+  "topic": "gesundheit",
+  "type": "essay",
+  "stufe": 4,
+  "titleDe": "Bevor der Durst kommt",
+  "title": [
+    {"t": "のど", "g": "Kehle", "j": 4},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "かわく", "g": "trocken werden, Durst bekommen", "j": 4},
+    {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "できている", "b": "できる", "g": "bestehen aus", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Mehr als die Hälfte des menschlichen Körpers besteht aus Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "あせ", "g": "Schweiß", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "息", "r": "いき", "g": "Atem", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
+        {"t": "外", "r": "そと", "g": "draußen", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "hinausgehen", "j": 5},
+        {"t": "いく", "g": "(hin)gehen", "j": 2},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "おぎなわなければ", "b": "おぎなう", "g": "ersetzen, nachfüllen", "j": 2, "gr": "g1"},
+        {"t": "ならない", "b": "なる", "g": "なければならない = muss", "j": 5, "gr": "g1", "bg": "werden"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wasser geht nach und nach als Schweiß oder Atem verloren, deshalb muss man es täglich ersetzen."
+    },
+    {
+      "tokens": [
+        {"t": "のど", "g": "Kehle", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "かわいた", "b": "かわく", "g": "trocken werden, Durst bekommen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "感じる", "r": "かんじる", "ruby": [["感", "かん"], ["じる", ""]], "g": "empfinden", "j": 3},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "すでに", "g": "bereits", "j": 3},
+        {"t": "足りなく", "r": "たりなく", "ruby": [["足", "た"], ["りなく", ""]], "b": "足りる", "g": "genügen", "j": 4},
+        {"t": "なり", "b": "なる", "g": "werden", "j": 5},
+        {"t": "始めている", "r": "はじめている", "ruby": [["始", "はじ"], ["めている", ""]], "b": "始める", "g": "anfangen", "j": 4},
+        {"t": "と", "g": "und"},
+        {"t": "いう", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wenn man Durst spürt, beginnt dem Körper angeblich bereits Wasser zu fehlen."
+    },
+    {
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "、"},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取った", "r": "とった", "ruby": [["取", "と"], ["った", ""]], "b": "取る", "g": "年を取る = alt werden", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "、"},
+        {"t": "遊び", "r": "あそび", "ruby": [["遊", "あそ"], ["び", ""]], "g": "Spiel", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "夢中", "r": "むちゅう", "g": "völlig vertieft", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "気づきにくい", "r": "きづきにくい", "ruby": [["気", "き"], ["づきにくい", ""]], "g": "schwer zu bemerken", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Besonders ältere Menschen und ins Spiel vertiefte Kinder bemerken es selbst schwer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "たくさん", "g": "viel", "j": 5},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "j": 5},
+        {"t": "、"},
+        {"t": "何回", "r": "なんかい", "g": "mehrmals"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "分けて", "r": "わけて", "ruby": [["分", "わ"], ["けて", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wichtig ist nicht, viel auf einmal zu trinken, sondern über viele Male verteilt."
+    },
+    {
+      "tokens": [
+        {"t": "起きた", "r": "おきた", "ruby": [["起", "お"], ["きた", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "、"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "おふろ", "g": "Bad", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前後", "r": "ぜんご", "g": "davor und danach", "j": 2},
+        {"t": "など", "g": "und so weiter"},
+        {"t": "、"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
+        {"t": "おく", "g": "(vorher) tun", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "忘れにくい", "r": "わすれにくい", "ruby": [["忘", "わす"], ["れにくい", ""]], "g": "vergessen"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Legt man feste Zeitpunkte fest, etwa nach dem Aufstehen, zum Essen und vor und nach dem Baden, vergisst man es seltener."
+    },
+    {
+      "tokens": [
+        {"t": "また", "g": "außerdem; wieder", "j": 5},
+        {"t": "、"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あせ", "g": "Schweiß", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "かかない", "b": "かく", "g": "あせをかく = schwitzen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "思いがちだ", "r": "おもいがちだ", "ruby": [["思", "おも"], ["いがちだ", ""]], "b": "思う", "g": "leicht denken", "gr": "g3", "bg": "denken, meinen"},
+        {"t": "が", "g": "(Subjekt)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "かわいた", "b": "かわく", "g": "trocken werden, Durst bekommen", "j": 4},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "失われやすい", "r": "うしなわれやすい", "ruby": [["失", "うしな"], ["われやすい", ""]], "b": "失う", "g": "verlieren"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Außerdem meint man leicht, im Winter nicht zu schwitzen, doch in trockenen Räumen geht leicht Wasser verloren."
+    },
+    {
+      "tokens": [
+        {"t": "机", "r": "つくえ", "g": "Schreibtisch", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben; より上 = darüber", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ボトル", "g": "Flasche"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "置く", "r": "おく", "ruby": [["置", "お"], ["く", ""]], "g": "legen, stellen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でも", "g": "auch, selbst", "j": 5},
+        {"t": "、"},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "回数", "r": "かいすう", "g": "Anzahl", "j": 2},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "von selbst", "j": 3},
+        {"t": "ふえるだろう", "b": "ふえる", "g": "zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Schon eine Flasche auf dem Schreibtisch dürfte dafür sorgen, dass man ganz von selbst öfter trinkt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜なければならない",
+      "j": 4,
+      "de": "なければならない: muss.",
+      "ex": "{九時|くじ}までに{行|い}かなければならない。",
+      "exDe": "Ich muss bis neun da sein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にくい",
+      "j": 4,
+      "de": "にくい: schwer zu …",
+      "ex": "この{字|じ}は{読|よ}みにくい。",
+      "exDe": "Die Schrift ist schwer zu lesen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜がちだ",
+      "j": 3,
+      "de": "がちだ: neigt dazu.",
+      "ex": "{冬|ふゆ}は{運動|うんどう}が{少|すく}なくなりがちだ。",
+      "exDe": "Im Winter bewegt man sich leicht zu wenig."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "水を毎日おぎなう必要があるのは、なぜか。",
+      "qDe": "Warum muss man täglich Wasser nachfüllen?",
+      "options": ["体の水は、一日ですべてなくなるから", "知らないうちにも、体からじわじわ失われるから", "水を飲むと、体が重くなるから", "食事には水がまったく入っていないから"],
+      "answer": 1,
+      "explain": "Satz 2: Es geht ständig verloren.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "So drastisch steht es nicht da.",
+          "ja": "全部なくなるとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Umschreibt あせや息として少しずつ外へ出ていく.",
+          "ja": "あせや息で水が出ていくからです。",
+          "stellen": [[1, "あせや息として少しずつ外へ出ていく"]]
+        },
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Über Wasser im Essen steht nichts da.",
+          "ja": "食事の水の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文によると、よい水の飲み方はどれか。",
+      "qDe": "Welche Trinkweise ist laut Text gut?",
+      "options": ["朝のうちに、一日{分|ぶん}をまとめて飲む", "のどがかわくまで、がまんしてから飲む", "あせをかいた日だけ、多めに飲む", "少しの{量|りょう}を、一日の中で何度も取る"],
+      "answer": 3,
+      "explain": "Satz 5: über den Tag verteilt.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Genau das wird abgelehnt.",
+          "ja": "一度にたくさん飲むのはよくないです。",
+          "stellen": [[4, "一度にたくさん飲むことではなく"]]
+        },
+        {
+          "de": "Dann fehlt schon Wasser.",
+          "ja": "かわく前に飲みます。",
+          "stellen": [[2, "足りなくなり始めている"]]
+        },
+        {
+          "de": "Auch im Winter geht Wasser verloren.",
+          "ja": "冬も必要です。",
+          "stellen": [[6, "水が失われやすい"]]
+        },
+        {
+          "de": "Umschreibt 何回にも分けて飲む.",
+          "ja": "何回にも{分|わ}けて飲みます。",
+          "stellen": [[4, "何回にも分けて飲む"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "冬について、本文の内容と合っているのはどれか。",
+      "qDe": "Was sagt der Text über den Winter?",
+      "options": ["あせが出ないようでも、{乾|かわ}いた室内では{水分|すいぶん}が{減|へ}りやすい", "冬はあせをかかないので、水はいらない", "冬のほうが、のどがかわいたことに早く気づく", "寒い日は、おふろの後に水を飲まないほうがよい"],
+      "answer": 0,
+      "explain": "Satz 7: In trockenen Räumen geht leicht Wasser verloren.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Umschreibt かわいた部屋では水が失われやすい.",
+          "ja": "かわいた部屋では水が出ていきやすいです。",
+          "stellen": [[6, "かわいた部屋では水が失われやすい"]]
+        },
+        {
+          "de": "Das ist der Irrtum, vor dem gewarnt wird.",
+          "ja": "それは思いちがいです。",
+          "stellen": [[6, "思いがちだが"]]
+        },
+        {
+          "de": "Ein solcher Vergleich fehlt.",
+          "ja": "くらべていません。",
+          "stellen": []
+        },
+        {
+          "de": "Vor und nach dem Bad wird empfohlen.",
+          "ja": "おふろの前後は飲むとよいです。",
+          "stellen": [[5, "おふろの前後"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がすすめている工夫は何か。",
+      "qDe": "Welchen Kniff empfiehlt die Person?",
+      "options": ["のどがかわいた回数をノートに書く", "子どもと年を取った人には、飲ませすぎない", "飲む時を決めたり、目につく所に飲み物を置いたりする", "部屋をあたためて、あせを多くかく"],
+      "answer": 2,
+      "explain": "Satz 6 und 8: feste Zeiten und eine Flasche in Sichtweite.",
+      "evidence": [5, 7],
+      "why": [
+        {
+          "de": "Notizen werden nicht erwähnt.",
+          "ja": "ノートの話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bei ihnen ist gerade Aufmerksamkeit nötig.",
+          "ja": "気づきにくい人たちです。",
+          "stellen": [[3, "自分では気づきにくい"]]
+        },
+        {
+          "de": "Fasst 時間を決めておく und 机の上にボトルを置く zusammen.",
+          "ja": "時間を決めて、ボトルを置きます。",
+          "stellen": [[7, "机の上にボトルを置く"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "そうは書いてありません。",
+          "stellen": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

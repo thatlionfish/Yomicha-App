@@ -1,0 +1,357 @@
+{
+  "id": "bib-3-hikitsugi-3",
+  "date": "2026-11-27",
+  "topic": "schule",
+  "type": "essay",
+  "stufe": 3,
+  "titleDe": "Das Übergabeheft",
+  "title": [
+    {"t": "引きつぎ", "r": "ひきつぎ", "ruby": [["引", "ひ"], ["きつぎ", ""]], "g": "Übergabe"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ノート", "g": "Heft", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "アルバイト", "g": "Nebenjob", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "引きつぎ", "r": "ひきつぎ", "ruby": [["引", "ひ"], ["きつぎ", ""]], "g": "Übergabe"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ノート", "g": "Heft", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In dem Laden, in dem ich jobbe, gibt es ein Übergabeheft."
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vorn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "働いた", "r": "はたらいた", "ruby": [["働", "はたら"], ["いた", ""]], "b": "働く", "g": "arbeiten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "伝えたい", "r": "つたえたい", "ruby": [["伝", "つた"], ["えたい", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wer vorher gearbeitet hat, schreibt dort auf, was die nächste Person wissen soll."
+    },
+    {
+      "tokens": [
+        {"t": "はじめ", "g": "Anfang", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ころ", "g": "Zeit (damals)", "j": 5},
+        {"t": "、"},
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "「"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "調子", "r": "ちょうし", "g": "Befinden", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "」"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ように", "b": "よう", "g": "wie", "j": 4},
+        {"t": "短く", "r": "みじかく", "ruby": [["短", "みじか"], ["く", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "書いていた", "r": "かいていた", "ruby": [["書", "か"], ["いていた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Am Anfang schrieb ich nur knapp, zum Beispiel: „Die Kasse spinnt.“"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "nächste", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "から", "g": "aus"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "おかしい", "g": "nicht in Ordnung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "分からなかった", "r": "わからなかった", "ruby": [["分", "わ"], ["からなかった", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "と", "g": "und"},
+        {"t": "言われた", "r": "いわれた", "ruby": [["言", "い"], ["われた", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Daraufhin sagte mir die nächste Person, sie habe nicht verstanden, was wie nicht stimmte."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "seitdem, danach", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつ", "g": "wann", "j": 5},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "起きて", "r": "おきて", "ruby": [["起", "お"], ["きて", ""]], "b": "起きる", "g": "aufstehen", "j": 5},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "か"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "順番", "r": "じゅんばん", "g": "Reihenfolge", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書くように", "r": "かくように", "ruby": [["書", "か"], ["くように", ""]], "b": "書く", "g": "schreiben", "j": 5, "gr": "g1"},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Seitdem schreibe ich der Reihe nach auf, wann was passiert ist und was ich getan habe."
+    },
+    {
+      "tokens": [
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "länger", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "聞き返さなくて", "r": "ききかえさなくて", "ruby": [["聞", "き"], ["き", ""], ["返", "かえ"], ["さなくて", ""]], "b": "聞き返す", "g": "nachfragen", "gr": "g2"},
+        {"t": "すむ", "g": "(なくてすむ = nicht müssen)", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Es wird etwas länger, aber wer es liest, muss nicht telefonisch nachfragen."
+    },
+    {
+      "tokens": [
+        {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "場", "r": "ば", "g": "Platz", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見ていない", "r": "みていない", "ruby": [["見", "み"], ["ていない", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だから", "g": "deshalb; だからこそ = gerade deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "分かっている", "r": "わかっている", "ruby": [["分", "わ"], ["かっている", ""]], "b": "分かる", "g": "verstehen; wissen", "j": 5},
+        {"t": "つもり", "g": "Absicht", "j": 4, "gr": "g3"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g3"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いけない", "g": "darf nicht", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "だ"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Gegenüber hat die Situation ja nicht gesehen, darum darf man nicht schreiben, als wäre alles klar."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "レポート", "g": "Bericht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
+        {"t": "役", "r": "やく", "g": "役に立つ = nützlich sein", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "立っている", "r": "たっている", "ruby": [["立", "た"], ["っている", ""]], "b": "立つ", "g": "(役に立つ = nützen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Diese Gewohnheit hilft mir auch, wenn ich Berichte für die Schule schreibe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようにしている",
+      "j": 3,
+      "de": "„ich achte darauf, dass“.",
+      "ex": "メモを{取|と}るようにしている。",
+      "exDe": "Ich achte darauf, mir Notizen zu machen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜なくてすむ",
+      "j": 3,
+      "de": "„nicht … müssen“.",
+      "ex": "{電車|でんしゃ}が{来|き}たので、{走|はし}らなくてすんだ。",
+      "exDe": "Der Zug kam, so musste ich nicht rennen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜つもりで",
+      "j": 3,
+      "de": "„in dem Glauben, dass“.",
+      "ex": "{分|わ}かったつもりでいた。",
+      "exDe": "Ich glaubte, es verstanden zu haben."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "引きつぎのノートは、何のためにあるか。",
+      "qDe": "Wozu gibt es das Übergabeheft?",
+      "options": ["働いた時間を、店に正しく報告するため。", "客の注文を、忘れないようにするため。", "後で働く人に、必要な情報を知らせるため。", "店で売れた品物の数を、数えるため。"],
+      "answer": 2,
+      "explain": "Satz 2: Infos für die nächste Schicht.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Arbeitszeiten werden nicht erwähnt.",
+          "ja": "時間の{記録|きろく}ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Bestellungen kommen nicht vor.",
+          "ja": "注文の話ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt „was man der nächsten Person mitteilen will“.",
+          "ja": "次の人に伝えるためです。",
+          "stellen": [[1, "次の人に伝えたいこと"]]
+        },
+        {
+          "de": "Davon steht nichts da.",
+          "ja": "売れた数の話はありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "はじめのころの{筆者|ひっしゃ}の書き方は、何が問題だったか。",
+      "qDe": "Was war am frühen Schreiben problematisch?",
+      "options": ["説明が足りず、くわしい様子が伝わらなかった。", "字がきたなくて、読むことができなかった。", "長く書きすぎて、読むのに時間がかかった。", "ノートに書くのを、いつも忘れていた。"],
+      "answer": 0,
+      "explain": "Sätze 3 und 4: zu knapp, die Lage blieb unklar.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das umschreibt „man verstand nicht, was wie nicht stimmte“.",
+          "ja": "{短|みじか}すぎて{分|わ}からなかったのです。",
+          "stellen": [[3, "分からなかった"]]
+        },
+        {
+          "de": "Die Handschrift wird nicht kritisiert.",
+          "ja": "字の問題ではありません。",
+          "stellen": []
+        },
+        {
+          "de": "Es war zu kurz.",
+          "ja": "{短|みじか}く書いていました。",
+          "stellen": [[2, "短く書いていた"]]
+        },
+        {
+          "de": "Geschrieben wurde ja.",
+          "ja": "書いてはいました。",
+          "stellen": [[2, "書いていた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "今の書き方のよい点は何か。",
+      "qDe": "Was ist der Vorteil der heutigen Notizen?",
+      "options": ["{短|みじか}い時間で、書き終えることができる。", "読んだ人が、{改|あらた}めて質問する必要がなくなる。", "次の人が、ノートを読まなくてもよくなる。", "店の{機械|きかい}が、こわれにくくなる。"],
+      "answer": 1,
+      "explain": "Satz 6: Rückrufe sind unnötig.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Es wird sogar länger.",
+          "ja": "少し長くなります。",
+          "stellen": [[5, "少し長くなる"]]
+        },
+        {
+          "de": "Das umschreibt „nicht telefonisch nachfragen müssen“.",
+          "ja": "電話で聞かなくてもよくなります。",
+          "stellen": [[5, "聞き返さなくてすむ"]]
+        },
+        {
+          "de": "Gelesen wird gerade.",
+          "ja": "読んで{分|わ}かるようにしています。",
+          "stellen": [[5, "読む人は"]]
+        },
+        {
+          "de": "Am Gerät ändern Notizen nichts.",
+          "ja": "{機械|きかい}の話ではありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が気づいたことは何か。",
+      "qDe": "Was ist klar geworden?",
+      "options": ["大事なことは、紙より電話で伝えるのがよい。", "相手も{分|わ}かっているはずなので、{短|みじか}くてよい。", "ノートの習慣は、仕事の場でしか使えない。", "様子を知らない人にも{分|わ}かるように書く必要がある。"],
+      "answer": 3,
+      "explain": "Satz 7: Der Leser kennt die Situation nicht.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Rückrufe sollen gerade unnötig werden.",
+          "ja": "電話をしなくてすむように書きます。",
+          "stellen": [[5, "電話で"]]
+        },
+        {
+          "de": "Genau davor warnt Satz 7.",
+          "ja": "{分|わ}かっているつもりで書いてはいけません。",
+          "stellen": [[6, "分かっているつもりで"]]
+        },
+        {
+          "de": "Satz 8: auch in der Schule nützlich.",
+          "ja": "学校でも役に立っています。",
+          "stellen": [[7, "学校のレポート"]]
+        },
+        {
+          "de": "Das umschreibt Satz 7.",
+          "ja": "相手は見ていないので、くわしく書きます。",
+          "stellen": [[6, "その場を見ていない"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

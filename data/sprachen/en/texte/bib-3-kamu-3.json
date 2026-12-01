@@ -1,0 +1,145 @@
+{
+ "titel": "Chewing well",
+ "woerter": {
+  "oft; gut": "often; well",
+  "kauen": "to chew",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "essen": "to eat",
+  "beschäftigt": "busy",
+  "Morgen": "morning",
+  "(Partikel: und)": "(particle: and)",
+  "Mittagessen": "lunch",
+  "(Zugehörigkeit)": "(of)",
+  "Zeit": "time",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "(Thema)": "(topic)",
+  "unwillkürlich": "without meaning to",
+  "es eilig haben": "to hurry",
+  "Mahlzeit": "meal",
+  "(Objekt)": "(object)",
+  "erledigt sein; auskommen": "to be done; to cost only",
+  "(ganz, leider) tun": "to end up doing",
+  "jedoch": "however",
+  "Sache; das, was …": "thing; the act of …",
+  "mehrere": "several",
+  "auch": "also",
+  "Vorteil": "advantage",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "und": "and",
+  "man sagt": "it is said",
+  "Lebensmittel": "food",
+  "genau, klein": "detailed",
+  "werden": "to become",
+  "Bauch": "stomach",
+  "Mitte, Inneres": "inside, middle",
+  "Verdauung": "digestion",
+  "tun, machen": "to do",
+  "außerdem; wieder": "also; again",
+  "(時間をかける = sich Zeit nehmen)": "(時間をかける = to take time)",
+  "wenig": "few",
+  "Menge": "quantity",
+  "auch, selbst": "even",
+  "Zufriedenheit": "satisfaction",
+  "Körper": "body",
+  "schon; もう一度 = noch einmal": "already; もう一度 = once more",
+  "genug": "enough",
+  "empfinden": "to feel",
+  "bis": "until",
+  "eine Weile": "for a while",
+  "brauchen, kosten (Zeit, Geld)": "to take, cost",
+  "aus": "from",
+  "(とはいえ = allerdings)": "(とはいえ = that said)",
+  "sagen": "to say",
+  "bei jedem Bissen": "with every bite",
+  "Anzahl": "number of times",
+  "zählen": "to count",
+  "während (gleichzeitig)": "while",
+  "macht Freude": "fun, enjoyable",
+  "Löffel": "spoon",
+  "Essstäbchen": "chopsticks",
+  "einmal": "once",
+  "legen, stellen": "to put",
+  "nächste": "next",
+  "Mund": "mouth",
+  "tragen, transportieren": "to carry",
+  "nur": "only",
+  "Schnelligkeit": "speed",
+  "von selbst": "naturally",
+  "langsam, locker": "slow",
+  "zuerst": "first",
+  "ein Tag": "one day",
+  "ein Mal": "one time",
+  "in Ruhe": "unhurriedly",
+  "genießen": "to savour",
+  "machen, kochen": "to make",
+  "(〜てみる) ausprobieren": "(〜てみる) to try",
+  "wie": "how",
+  "wohl": "probably"
+ },
+ "fragen": [
+  {
+   "frage": "Why does chewing well help digestion?",
+   "erklaerung": "Sentence 3: the food is broken into fine pieces.",
+   "gruende": [
+    "Temperature is not mentioned.",
+    "It restates the food becoming fine.",
+    "One tends to eat less.",
+    "Time of day is not the reason."
+   ]
+  },
+  {
+   "frage": "Why does eating slowly help you feel satisfied with less?",
+   "erklaerung": "Sentence 5: it takes a while for the body to feel full.",
+   "gruende": [
+    "Cooling food is not mentioned.",
+    "Conversation is not mentioned.",
+    "It restates the delayed sense of fullness.",
+    "Taste fading is not stated."
+   ]
+  },
+  {
+   "frage": "What method does the writer suggest?",
+   "erklaerung": "Sentence 7: put down the spoon or chopsticks between bites.",
+   "gruende": [
+    "Counting is called no fun.",
+    "Buying utensils is not suggested.",
+    "Water is not mentioned.",
+    "It restates putting utensils down."
+   ]
+  },
+  {
+   "frage": "What is the writer's proposal?",
+   "erklaerung": "Sentence 8: start with one slow meal a day.",
+   "gruende": [
+    "It restates sentence 8.",
+    "Strict counting is not advised.",
+    "Skipping meals is not proposed.",
+    "Break length is not the point."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "といわれる: it is said that.",
+   "beispiel": "This water is said to be good for you."
+  },
+  "g2": {
+   "bedeutung": "ごとに: every.",
+   "beispiel": "The price rises every year."
+  },
+  "g3": {
+   "bedeutung": "てはどうだろうか: how about.",
+   "beispiel": "How about taking a short break?"
+  }
+ },
+ "saetze": {
+  "0": "On busy mornings or at lunch, we tend to rush through our meals.",
+  "2": "When food is broken down finely, it's easier to digest.",
+  "3": "Also, eating slowly makes you feel satisfied more easily with less.",
+  "4": "That's because it takes a while for the body to feel it has had enough.",
+  "5": "That said, counting chews with every mouthful is no fun.",
+  "6": "Simply putting down your spoon or chopsticks before the next bite naturally slows you down.",
+  "7": "Why not start by making one meal a day a slow, savored one?"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "titel": "Kerja sambilanku yang baru",
+ "woerter": {
+  "Nebenjob, Aushilfsjob": "kerja sambilan",
+  "anfangen": "mulai",
+  "letzten Monat": "bulan lalu",
+  "Bahnhof": "stasiun",
+  "Nähe": "dekat",
+  "Brot": "roti",
+  "Laden": "toko",
+  "machen": "melakukan",
+  "Woche": "minggu",
+  "drei Tage": "tiga hari",
+  "Schule": "sekolah",
+  "zu Ende sein": "selesai",
+  "früher Abend": "petang",
+  "fünf Uhr": "pukul lima",
+  "acht Uhr": "pukul delapan",
+  "bis": "sampai",
+  "arbeiten": "bekerja",
+  "Arbeit, Aufgabe": "pekerjaan, tugas",
+  "aufreihen, einräumen": "menata",
+  "Kasse": "kasir",
+  "Geld": "uang",
+  "bekommen": "menerima",
+  "Sache; 〜ことです = besteht darin, …": "hal; 〜ことです = yaitu …",
+  "Anfang": "awal",
+  "Kunde, Kundin": "pelanggan",
+  "Japanisch": "bahasa Jepang",
+  "schnell": "cepat",
+  "gut": "dengan baik",
+  "verstehen": "mengerti",
+  "aber": "tetapi",
+  "Filialleiter, Filialleiterin": "kepala toko",
+  "freundlich": "ramah, dengan lembut",
+  "beibringen, erklären": "mengajari",
+  "(für mich) tun": "(melakukan untukku)",
+  "weil": "karena",
+  "jetzt": "sekarang",
+  "(nicht) sehr": "(tidak) begitu",
+  "Probleme haben": "kesulitan",
+  "schließen": "menutup",
+  "vor": "sebelum",
+  "übrig bleiben": "tersisa",
+  "billig": "murah",
+  "kaufen": "membeli",
+  "können": "bisa",
+  "froh, schön": "senang",
+  "nächsten Monat": "bulan depan",
+  "mehr": "lebih",
+  "lang": "lama, panjang",
+  "Zeit; Stunden": "waktu; jam",
+  "(versuchen)": "(mencoba)",
+  "denken": "berpikir"
+ },
+ "fragen": [
+  {
+   "frage": "Kapan aku bekerja sambilan?",
+   "erklaerung": "Kalimat 2: 週に三日、学校が終わってから – tiga kali seminggu sesudah sekolah.",
+   "gruende": [
+    "Bukan tiap hari dan bukan pagi: tiga hari seminggu, mulai sore.",
+    "“Tiga hari dalam seminggu, setelah sekolah” sama dengan 週に三日、学校が終わってから.",
+    "Akhir pekan tidak disebut – yang disebut tiga hari sepulang sekolah.",
+    "Urutannya terbalik: kerja baru dimulai setelah sekolah selesai."
+   ]
+  },
+  {
+   "frage": "Apa yang sulit pada awalnya?",
+   "erklaerung": "Kalimat 4: pelanggan berbicara cepat, jadi aku kurang mengerti.",
+   "gruende": [
+    "Menata roti bagian dari pekerjaan, tetapi tidak disebut sulit.",
+    "Pelanggan bicara cepat dan sulit dipahami – jadi yang sulit adalah menangkap ucapan mereka.",
+    "Menerima uang di kasir hanya disebut sebagai tugas, bukan masalah.",
+    "Bangun pagi tidak disebut – kerjanya sore sampai malam."
+   ]
+  },
+  {
+   "frage": "Mengapa sekarang hampir tidak ada kesulitan lagi?",
+   "erklaerung": "Kalimat 4 dan 5: awalnya sulit, tetapi kepala toko mengajari dengan ramah (やさしく).",
+   "gruende": [
+    "Teks tidak menyebut kelas bahasa Jepang.",
+    "“Menjelaskan dengan sabar” sama dengan 店長がやさしく教えてくれた – itulah alasannya (ので).",
+    "Pekerjaannya tidak jadi lebih mudah; yang menolong adalah diajari.",
+    "Teks tidak mengatakan pelanggannya berkurang."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 夕方?",
+   "erklaerung": "夕方 dibaca ゆうがた (petang).",
+   "gruende": [
+    "夕 = ゆう, 方 = がた: ゆうがた (sore menjelang malam).",
+    "Dalam kata ini 方 dibaca がた, bukan かた.",
+    "ほう adalah bacaan lain 方 untuk arah – di sini dibaca がた.",
+    "夕 dibaca ゆう; よる adalah bacaan huruf 夜."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk て + から: “sesudah …”, “… dulu, baru …”.",
+   "beispiel": "Aku makan sesudah mencuci tangan."
+  },
+  "g2": {
+   "bedeutung": "Alasan, netral dan sopan: “karena …”.",
+   "beispiel": "Karena hujan, aku tidak keluar."
+  },
+  "g3": {
+   "bedeutung": "Bentuk kamus + ことができる: “bisa …”.",
+   "beispiel": "Di sini orang bisa minum teh."
+  },
+  "g4": {
+   "bedeutung": "Bentuk て + みたい: “ingin mencoba …”.",
+   "beispiel": "Aku ingin mencoba memakai kimono."
+  }
+ },
+ "saetze": {
+  "1": "Saya bekerja tiga hari seminggu sepulang sekolah, dari jam lima sampai delapan malam.",
+  "2": "Tugas saya antara lain menata roti dan menerima pembayaran di kasir.",
+  "3": "Awalnya, bahasa Jepang para pelanggan cepat sekali sehingga saya kurang mengerti.",
+  "4": "Namun, manajer toko mengajari saya dengan ramah, jadi sekarang saya hampir tidak kesulitan."
+ }
+}

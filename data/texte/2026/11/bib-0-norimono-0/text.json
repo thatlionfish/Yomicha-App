@@ -1,0 +1,50 @@
+{
+  "id": "bib-0-norimono-0",
+  "date": "2026-11-26",
+  "topic": "reisen",
+  "type": "infoblatt",
+  "stufe": 0,
+  "titleDe": "Fahrzeuge",
+  "title": [{"t": "のりもの", "g": "Fahrzeug", "j": 4}],
+  "sentences": [
+    {
+      "tokens": [{"t": "バス", "g": "Bus", "j": 5}],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [{"t": "タクシー", "g": "Taxi", "j": 5}],
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [{"t": "モノレール", "g": "Einschienenbahn", "j": 2}],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [{"t": "フェリー", "g": "Fähre"}],
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ロープウェイ", "g": "Seilbahn"}],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [{"t": "レンタカー", "g": "Mietwagen", "j": 1}],
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "レンタル", "g": "Verleih"},
+        {"t": "サイクル", "g": "Fahrrad", "j": 1}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "シャトルバス", "g": "Pendelbus"}],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [],
+  "questions": [],
+  "sources": []
+}

@@ -1,0 +1,444 @@
+{
+  "id": "bib-6-churin-6",
+  "date": "2026-11-26",
+  "topic": "aushang",
+  "type": "aushang",
+  "stufe": 6,
+  "titleDe": "Mitteilung: neue Regeln für den Fahrradstellplatz",
+  "title": [
+    {"t": "駐輪場", "r": "ちゅうりんじょう", "say": "ちゅうりんじょう", "g": "Fahrradstellplatz"},
+    {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+    {"t": "ルール", "g": "Regeln", "j": 3},
+    {"t": "改定", "r": "かいてい", "g": "Änderung", "j": 1},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "居住者", "r": "きょじゅうしゃ", "g": "Bewohner"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "皆様", "r": "みなさま", "g": "Sie alle (höflich)"},
+        {"t": "へ", "g": "an"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "in letzter Zeit", "j": 4},
+        {"t": "、"},
+        {"t": "駐輪場", "r": "ちゅうりんじょう", "say": "ちゅうりんじょう", "g": "Fahrradstellplatz"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "置かれた", "r": "おかれた", "ruby": [["置", "お"], ["かれた", ""]], "b": "置く", "g": "legen, stellen", "j": 5},
+        {"t": "まま", "g": "so, wie es ist", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増え", "r": "ふえ", "ruby": [["増", "ふ"], ["え", ""]], "b": "増える", "g": "zunehmen", "j": 4},
+        {"t": "、"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "不足", "r": "ふそく", "g": "Mangel", "j": 3},
+        {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "ご意見", "r": "ごいけん", "ruby": [["ご", ""], ["意見", "いけん"]], "g": "Meinung", "gr": "g1"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "b": "多い", "g": "viele", "j": 5},
+        {"t": "いただいて", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "In letzter Zeit erreichen uns viele Hinweise, dass am Fahrradabstellplatz immer mehr stehen gelassene Räder den Platz knapp machen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "管理", "r": "かんり", "g": "Pflege, Verwaltung", "j": 3},
+        {"t": "組合", "r": "くみあい", "g": "Genossenschaft, Verband", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "話し合った", "r": "はなしあった", "ruby": [["話", "はな"], ["し", ""], ["合", "あ"], ["った", ""]], "b": "話し合う", "g": "beraten", "j": 3},
+        {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
+        {"t": "、"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "一日", "r": "ついたち", "g": "der Erste (Tag)", "j": 5},
+        {"t": "より", "g": "von (Absender)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "ルール", "g": "Regeln", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "改定", "r": "かいてい", "g": "Änderung", "j": 1},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Nach Beratung der Eigentümergemeinschaft werden daher die Nutzungsregeln zum 1. April geändert."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今後", "r": "こんご", "g": "künftig", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "駐輪場", "r": "ちゅうりんじょう", "say": "ちゅうりんじょう", "g": "Fahrradstellplatz"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "利用", "r": "りよう", "g": "Benutzung", "j": 4},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "すべて", "g": "alles", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "登録", "r": "とうろく", "g": "Registrierung", "j": 1},
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "貼り付け", "r": "はりつけ", "ruby": [["貼", "は"], ["り", ""], ["付", "つ"], ["け", ""]], "g": "Aufkleben"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "義務", "r": "ぎむ", "g": "Pflicht", "j": 3},
+        {"t": "づけます", "b": "づける", "g": "(義務づける = verpflichten)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一", "r": "いっ", "say": "いっ", "g": "eins", "j": 5},
+        {"t": "世帯", "r": "せたい", "g": "Haushalt", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "つき", "b": "つく", "g": "につき = pro", "j": 5, "gr": "g2"},
+        {"t": "二枚", "r": "にまい", "g": "zwei"},
+        {"t": "まで", "g": "bis"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "発行", "r": "はっこう", "g": "Ausgabe", "j": 3},
+        {"t": "し", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "三枚目", "r": "さんまいめ", "g": "das dritte Stück"},
+        {"t": "から", "g": "aus"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一枚あたり", "r": "いちまいあたり", "ruby": [["一枚", "いちまい"], ["あたり", ""]], "g": "eins"},
+        {"t": "年間", "r": "ねんかん", "g": "jährlich", "j": 3},
+        {"t": "千円", "r": "せんえん", "g": "1000 Yen"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料金", "r": "りょうきん", "g": "Gebühr", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "いただきます", "b": "いただく", "g": "bekommen (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Pro Haushalt werden bis zu zwei Aufkleber kostenlos ausgegeben, ab dem dritten kostet jeder 1000 Yen im Jahr."
+    },
+    {
+      "tokens": [
+        {"t": "申し込み", "r": "もうしこみ", "ruby": [["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung", "j": 1},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "二月", "r": "にがつ", "g": "Februar"},
+        {"t": "末日", "r": "まつじつ", "g": "letzter Tag"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "、"},
+        {"t": "所定", "r": "しょてい", "g": "vorgeschrieben", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "用紙", "r": "ようし", "g": "Formular", "j": 1},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "管理室", "r": "かんりしつ", "g": "Verwaltungsbüro"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Theke", "j": 4},
+        {"t": "箱", "r": "ばこ", "g": "Kasten", "j": 5},
+        {"t": "へ", "g": "an"},
+        {"t": "入れて", "r": "いれて", "ruby": [["入", "い"], ["れて", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Werfen Sie zur Anmeldung bis Ende Februar das vorgesehene Formular in den Kasten im Verwaltungsbüro."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "以降", "r": "いこう", "g": "ab", "j": 2},
+        {"t": "、"},
+        {"t": "シール", "g": "Aufkleber"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "警告", "r": "けいこく", "g": "Warnung", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "札", "r": "さつ", "say": "ふだ", "g": "Schild, Zettel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取り付けます", "r": "とりつけます", "ruby": [["取", "と"], ["り", ""], ["付", "つ"], ["けます", ""]], "b": "取り付ける", "g": "anbringen", "j": 1},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ab April bringen wir an Fahrrädern ohne Aufkleber einen Warnzettel an."
+    },
+    {
+      "tokens": [
+        {"t": "札", "r": "さつ", "say": "ふだ", "g": "Schild, Zettel", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "付けて", "r": "つけて", "ruby": [["付", "つ"], ["けて", ""]], "b": "付ける", "g": "anbringen", "j": 3},
+        {"t": "から", "g": "aus"},
+        {"t": "一か月", "r": "いっかげつ", "ruby": [["一", "いっ"], ["か", ""], ["月", "げつ"]], "g": "ein Monat"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "過ぎて", "r": "すぎて", "ruby": [["過", "す"], ["ぎて", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "持ち主", "r": "もちぬし", "ruby": [["持", "も"], ["ち", ""], ["主", "ぬし"]], "g": "Besitzer"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "申し出", "r": "もうしで", "ruby": [["申", "もう"], ["し", ""], ["出", "で"]], "g": "Meldung", "j": 1},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "anderer", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
+        {"t": "へ", "g": "an"},
+        {"t": "移動", "r": "いどう", "g": "Umstellen", "j": 3},
+        {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
+        {"t": "上", "r": "うえ", "g": "(した上で = nachdem)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "三か月間", "r": "さんかげつかん", "ruby": [["三", "さん"], ["か", ""], ["月間", "げつかん"]], "g": "drei Monate lang"},
+        {"t": "保管", "r": "ほかん", "g": "Verwahrung", "j": 1},
+        {"t": "いたします", "b": "いたす", "g": "tun (bescheiden)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Meldet sich einen Monat nach dem Anbringen niemand, werden sie an einen anderen Ort gebracht und drei Monate aufbewahrt."
+    },
+    {
+      "tokens": [
+        {"t": "保管", "r": "ほかん", "g": "Verwahrung", "j": 1},
+        {"t": "期間", "r": "きかん", "g": "Zeitraum", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "過ぎた", "r": "すぎた", "ruby": [["過", "す"], ["ぎた", ""]], "b": "過ぎる", "g": "vorbeigehen", "j": 4},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "処分", "r": "しょぶん", "g": "Entsorgung", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "対象", "r": "たいしょう", "g": "Gegenstand", "j": 3},
+        {"t": "と", "g": "und"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "ご注意", "r": "ごちゅうい", "ruby": [["ご", ""], ["注意", "ちゅうい"]], "g": "Achtung, Vorsicht"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Beachten Sie, dass Räder nach Ablauf der Aufbewahrungsfrist entsorgt werden können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "なお", "g": "außerdem", "j": 3},
+        {"t": "、"},
+        {"t": "使わなく", "r": "つかわなく", "ruby": [["使", "つか"], ["わなく", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ついて", "b": "つく", "g": "über, wegen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "三月中", "r": "さんがつちゅう", "g": "im Laufe des März"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "限り", "r": "かぎり", "ruby": [["限", "かぎ"], ["り", ""]], "b": "限る", "g": "(に限り = nur)", "j": 3, "gr": "g3"},
+        {"t": "、"},
+        {"t": "無料", "r": "むりょう", "g": "kostenlos", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "引き取ります", "r": "ひきとります", "ruby": [["引", "ひ"], ["き", ""], ["取", "と"], ["ります", ""]], "b": "引き取る", "g": "abholen"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Nicht mehr benutzte Fahrräder nehmen wir übrigens nur im März kostenlos zurück."
+    },
+    {
+      "tokens": [
+        {"t": "ご希望", "r": "ごきぼう", "ruby": [["ご", ""], ["希望", "きぼう"]], "g": "Ihr Wunsch"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "管理室", "r": "かんりしつ", "g": "Verwaltungsbüro"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "窓口", "r": "まどぐち", "g": "Schalter", "j": 2},
+        {"t": "まで", "g": "bis"},
+        {"t": "お申し出", "r": "おもうしで", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["出", "で"]], "g": "sich melden"},
+        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3",
+      "de": "Wer das wünscht, melde sich bitte am Schalter des Verwaltungsbüros."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とのご意見",
+      "j": 2,
+      "de": "„(die Meinung,) dass …“ – gibt Gehörtes höflich wieder.",
+      "ex": "{分|わ}かりにくいとのご{指摘|してき}をいただきました。",
+      "exDe": "Man hat uns darauf hingewiesen, dass es schwer verständlich sei."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜につき",
+      "j": 2,
+      "de": "„pro, je“.",
+      "ex": "お{一人|ひとり}につき、{一|ひと}つまでです。",
+      "exDe": "Pro Person höchstens eines."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜に限り",
+      "j": 2,
+      "de": "„nur …, ausschließlich“.",
+      "ex": "{本日|ほんじつ}に{限|かぎ}り、{半額|はんがく}です。",
+      "exDe": "Nur heute zum halben Preis."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "利用ルールを改定する理由は何か。",
+      "qDe": "Warum werden die Regeln geändert?",
+      "options": ["駐輪場で、自転車がぬすまれる事件が起きたから。", "新しい駐輪場を作るための費用が必要だから。", "住民の数が減り、利用する人が少なくなったから。", "放っておかれた自転車のせいで、置く所が足りないから。"],
+      "answer": 3,
+      "explain": "Satz 2: Liegengelassene Räder nehmen Platz weg.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Diebstahl wird nicht erwähnt.",
+          "ja": "ぬすまれた話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Ein Neubau ist nicht geplant.",
+          "ja": "新しく作る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Von weniger Bewohnern steht nichts da.",
+          "ja": "住民が減ったとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Das umschreibt Satz 2.",
+          "ja": "放置された自転車で場所が足りないからです。",
+          "stellen": [[1, "場所が不足している"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ある家庭が自転車を三台登録する場合、料金はどうなるか。",
+      "qDe": "Was kostet es, drei Räder eines Haushalts anzumelden?",
+      "options": ["三台{分|ぶん}として、毎年三千円を支払う。", "最初の一回だけ、千円を支払う。", "三台目の{分|ぶん}として、毎年千円を支払う。", "何台登録しても、料金はかからない。"],
+      "answer": 2,
+      "explain": "Satz 5: zwei frei, das dritte 1000 Yen im Jahr.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Zwei sind kostenlos.",
+          "ja": "二枚までは{無料|むりょう}です。",
+          "stellen": [[4, "二枚まで無料"]]
+        },
+        {
+          "de": "Die Gebühr gilt pro Jahr.",
+          "ja": "料金は年間です。",
+          "stellen": [[4, "年間千円"]]
+        },
+        {
+          "de": "Zwei Aufkleber sind gratis, ab dem dritten kostet jeder 1000 Yen jährlich.",
+          "ja": "二台は{無料|むりょう}で、一台{分|ぶん}だけ毎年お金がかかります。",
+          "stellen": [[4, "三枚目からは"]]
+        },
+        {
+          "de": "Ab dem dritten kostet es.",
+          "ja": "三枚目からは有料です。",
+          "stellen": [[4, "料金をいただきます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "四月以降、シールのない自転車はどうなるか。",
+      "qDe": "Was geschieht ab April mit Rädern ohne Aufkleber?",
+      "options": ["注意の札が付けられ、連絡がなければ後で移される。", "見つかったその日のうちに、{処分|しょぶん}される。", "管理組合が、持ち主の代わりにシールを{貼|は}る。", "持ち主に千円の{罰金|ばっきん}が{請求|せいきゅう}される。"],
+      "answer": 0,
+      "explain": "Sätze 7 bis 9: Warnschild, nach einem Monat umgestellt, drei Monate verwahrt, dann entsorgt.",
+      "evidence": [6, 7, 8],
+      "why": [
+        {
+          "de": "Das umschreibt Warnschild und Umstellen ohne Meldung.",
+          "ja": "札を付けて、申し出がないと移動します。",
+          "stellen": [[7, "別の場所へ移動した上で"]]
+        },
+        {
+          "de": "Erst Warnung, dann Verwahrung.",
+          "ja": "すぐには{処分|しょぶん}されません。",
+          "stellen": [[7, "三か月間保管"]]
+        },
+        {
+          "de": "Niemand klebt für den Besitzer auf.",
+          "ja": "代わりに{貼|は}る話はありません。",
+          "stellen": []
+        },
+        {
+          "de": "Eine Strafgebühr gibt es nicht.",
+          "ja": "{罰金|ばっきん}は書かれていません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "要らなくなった自転車を{無料|むりょう}で引き取ってもらいたい人は、どうすればよいか。",
+      "qDe": "Wie wird man ein altes Rad kostenlos los?",
+      "options": ["二月末までに、受付箱に自転車の{鍵|かぎ}を入れる。", "三月が終わるまでに、係の窓口に伝える。", "四月以降に、警告の札を{自分|じぶん}で付ける。", "自転車を別の場所に移して、三か月待つ。"],
+      "answer": 1,
+      "explain": "Sätze 10 und 11: im März beim Büro melden.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "In den Kasten gehören die Antragsformulare.",
+          "ja": "受付箱は申込用紙のためです。",
+          "stellen": [[5, "所定の用紙"]]
+        },
+        {
+          "de": "Gratis nur im März, Meldung am Schalter.",
+          "ja": "三月中に窓口に申し出ます。",
+          "stellen": [[9, "三月中に限り"]]
+        },
+        {
+          "de": "Das Schild bringt die Verwaltung an.",
+          "ja": "札は管理する側が付けます。",
+          "stellen": [[6, "札を取り付けます"]]
+        },
+        {
+          "de": "Das ist das Verfahren für nicht angemeldete Räder.",
+          "ja": "それは登録のない自転車の{扱|あつか}いです。",
+          "stellen": [[7, "三か月間保管"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

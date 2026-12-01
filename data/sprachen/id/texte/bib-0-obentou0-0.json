@@ -1,0 +1,48 @@
+{
+ "titel": "Bekal hari ini",
+ "woerter": {
+  "heute": "hari ini",
+  "(Zugehörigkeit)": "(dari)",
+  "Lunchbox (mitgebrachtes Essen)": "bekal makan",
+  "(Thema)": "(topik)",
+  "Sandwich": "roti lapis",
+  "ist": "adalah",
+  "Ei": "telur",
+  "und": "dan",
+  "Schinken": "ham",
+  "(Subjekt)": "(subjek)",
+  "hineingehen, enthalten sein": "masuk, terisi",
+  "rot": "merah",
+  "Tomate": "tomat",
+  "auch": "juga",
+  "es gibt, sein": "ada",
+  "Nachtisch": "pencuci mulut",
+  "Apfel": "apel"
+ },
+ "fragen": [
+  {
+   "frage": "Bekalnya apa?",
+   "erklaerung": "Kalimat 1: roti lapis.",
+   "gruende": [
+    "Bukan onigiri.",
+    "Bukan udon.",
+    "Benar: roti lapis.",
+    "Bukan kari."
+   ]
+  },
+  {
+   "frage": "Pencuci mulutnya apa?",
+   "erklaerung": "Kalimat 4: apel.",
+   "gruende": [
+    "Benar: apel.",
+    "Bukan kue.",
+    "Bukan puding.",
+    "Bukan pisang."
+   ]
+  }
+ ],
+ "saetze": {
+  "0": "Bekal hari ini adalah roti lapis.",
+  "3": "Pencuci mulutnya apel."
+ }
+}
