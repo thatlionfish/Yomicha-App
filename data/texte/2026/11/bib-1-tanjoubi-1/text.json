@@ -171,23 +171,27 @@
       "why": [
         {
           "de": "Die Einladung zur Feier ist der Kern – Ann soll kommen und Getränke mitbringen.",
-          "ja": "アンさんにパーティーに来てほしいです。",
-          "stellen": [[2, "パーティーをします"], [5, "もって来てくれませんか"]]
+          "ja": "アンさんにパーティーに{来|き}てほしいです。",
+          "stellen": [[2, "パーティーをします"], [5, "もって来てくれませんか"]],
+          "w": [["来る", "{来|く}る"]]
         },
         {
           "de": "Von Kuchen ist nicht die Rede; Rina macht Pizza und Salat selbst.",
-          "ja": "ケーキは出てきません。",
-          "stellen": [[4, "ピザとサラダをつくります"]]
+          "ja": "ケーキは{出|で}てきません。",
+          "stellen": [[4, "ピザとサラダをつくります"]],
+          "w": [["出る", "{出|で}る"]]
         },
         {
           "de": "Ein Umzug kommt nicht vor.",
-          "ja": "ひっこしは出てきません。",
-          "stellen": [[2, "パーティー"]]
+          "ja": "ひっこしは{出|で}てきません。",
+          "stellen": [[2, "パーティー"]],
+          "w": [["出る", "{出|で}る"]]
         },
         {
           "de": "Um Abholen bittet Rina nicht – sie erklärt den Weg.",
-          "ja": "むかえに来るとは書いてありません。",
-          "stellen": [[6, "えきから北へ"]]
+          "ja": "むかえに{来|く}るとは{書|か}いてありません。",
+          "stellen": [[6, "えきから北へ"]],
+          "w": [["来る", "{来|く}る"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -203,22 +207,26 @@
         {
           "de": "Pizza macht Rina selbst.",
           "ja": "ピザはリナさんがつくります。",
-          "stellen": [[4, "わたしはピザ"]]
+          "stellen": [[4, "わたしはピザ"]],
+          "w": []
         },
         {
           "de": "Auch den Salat macht Rina.",
           "ja": "サラダもリナさんがつくります。",
-          "stellen": [[4, "サラダをつくります"]]
+          "stellen": [[4, "サラダをつくります"]],
+          "w": []
         },
         {
           "de": "ジュース ist ein Getränk – genau darum bittet Rina.",
           "ja": "ジュースは「{飲|の}みもの」です。",
-          "stellen": [[5, "ジュースをもって来て"]]
+          "stellen": [[5, "ジュースをもって来て"]],
+          "w": [["飲みもの", "{飲|の}みもの", "Getränk", "drink"]]
         },
         {
           "de": "Ein Geschenk wird nicht erwähnt.",
-          "ja": "プレゼントのことは書いてありません。",
-          "stellen": [[5, "ジュース"]]
+          "ja": "プレゼントのことは{書|か}いてありません。",
+          "stellen": [[5, "ジュース"]],
+          "w": [["書く", "{書|か}く"]]
         }
       ]
     },
@@ -234,22 +242,26 @@
         {
           "de": "Vorbereitet wird die Feier von Rina; Ken soll nichts davon hören.",
           "ja": "じゅんびをするのはリナさんです。",
-          "stellen": [[3, "まだいわないでください"]]
+          "stellen": [[3, "まだいわないでください"]],
+          "w": []
         },
         {
           "de": "Wenn man ihm noch nichts sagen soll, weiß er noch nichts davon.",
           "ja": "ケンさんはまだしりません。",
-          "stellen": [[3, "ケンさんには、まだいわないでください"]]
+          "stellen": [[3, "ケンさんには、まだいわないでください"]],
+          "w": []
         },
         {
           "de": "Von Kens Arbeit steht nichts da.",
-          "ja": "ケンさんのしごとは出てきません。",
-          "stellen": [[1, "ケンさんのたんじょうび"]]
+          "ja": "ケンさんのしごとは{出|で}てきません。",
+          "stellen": [[1, "ケンさんのたんじょうび"]],
+          "w": [["土曜日", "{土曜日|どようび}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Die Pizza macht Rina, nicht Ken.",
           "ja": "ピザはリナさんがつくります。",
-          "stellen": [[4, "ピザとサラダをつくります"]]
+          "stellen": [[4, "ピザとサラダをつくります"]],
+          "w": []
         }
       ]
     },
@@ -265,22 +277,26 @@
         {
           "de": "みなみ ist der Süden (南).",
           "ja": "「みなみ」は「南」です。",
-          "stellen": [[6, "北"]]
+          "stellen": [[6, "北"]],
+          "w": [["南", "{南|みなみ}"]]
         },
         {
           "de": "ひがし ist der Osten (東).",
           "ja": "「ひがし」は「東」です。",
-          "stellen": [[6, "北"]]
+          "stellen": [[6, "北"]],
+          "w": [["東", "{東|ひがし}"]]
         },
         {
           "de": "にし ist der Westen (西).",
           "ja": "「にし」は「西」です。",
-          "stellen": [[6, "北"]]
+          "stellen": [[6, "北"]],
+          "w": [["西", "{西|にし}"]]
         },
         {
           "de": "北 liest man きた: Norden.",
           "ja": "「北」は「きた」と読みます。",
-          "stellen": [[6, "北"]]
+          "stellen": [[6, "北"]],
+          "w": [["北", "{北|きた}"], ["読む", "{読|よ}む"]]
         }
       ]
     }

@@ -148,23 +148,27 @@
       "why": [
         {
           "de": "Das ist der Rückreisetag.",
-          "ja": "四日はかえる日です。",
-          "stellen": []
+          "ja": "{四日|よんか}はかえる{日|ひ}です。",
+          "stellen": [],
+          "w": [["日", "{日|ひ}"]]
         },
         {
           "de": "Richtig: ab dem 25. Dezember.",
-          "ja": "二十五日からです。",
-          "stellen": [[0, "二十五日から"]]
+          "ja": "{二十五日|にじゅうごにち}からです。",
+          "stellen": [[0, "二十五日から"]],
+          "w": []
         },
         {
           "de": "Der 5. steht nicht da.",
-          "ja": "五日ではありません。",
-          "stellen": []
+          "ja": "{五日|いつか}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "November kommt nicht vor.",
-          "ja": "十一月ではありません。",
-          "stellen": []
+          "ja": "{十一月|じゅういちがつ}ではありません。",
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -180,22 +184,26 @@
         {
           "de": "Angeln kommt nicht vor.",
           "ja": "つりはしません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Tennis kommt nicht vor.",
           "ja": "テニスではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: zum ersten Mal Ski fahren.",
           "ja": "スキーをします。",
-          "stellen": [[3, "はじめてスキー"]]
+          "stellen": [[3, "はじめてスキー"]],
+          "w": []
         },
         {
           "de": "Kochen kommt nicht vor.",
           "ja": "りょうりはしません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -211,22 +219,26 @@
         {
           "de": "Ski steht nicht beim Abend.",
           "ja": "スキーは{夜|よる}ではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["夜", "{夜|よる}"]]
         },
         {
           "de": "Fernsehen kommt nicht vor.",
           "ja": "テレビはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["見る", "{見|み}る"]]
         },
         {
           "de": "Heim geht es erst im Januar.",
-          "ja": "かえるのは一月です。",
-          "stellen": []
+          "ja": "かえるのは{一月|いちがつ}です。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: ins Thermalbad des Hotels.",
-          "ja": "おんせんに入ります。",
-          "stellen": [[4, "おんせんに入ります"]]
+          "ja": "おんせんに{入|はい}ります。",
+          "stellen": [[4, "おんせんに入ります"]],
+          "w": [["入る", "{入|はい}る"]]
         }
       ]
     },
@@ -242,22 +254,26 @@
         {
           "de": "Richtig: 北 liest man きた.",
           "ja": "北（きた）です。",
-          "stellen": [[1, "北"]]
+          "stellen": [[1, "北"]],
+          "w": [["北", "{北|きた}"]]
         },
         {
           "de": "みなみ schreibt man 南.",
           "ja": "みなみは南です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["南", "{南|みなみ}"]]
         },
         {
           "de": "ひがし schreibt man 東.",
           "ja": "ひがしは東です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["東", "{東|ひがし}"]]
         },
         {
           "de": "にし schreibt man 西.",
           "ja": "にしは西です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["西", "{西|にし}"]]
         }
       ]
     }

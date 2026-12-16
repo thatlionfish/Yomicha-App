@@ -155,23 +155,27 @@
       "why": [
         {
           "de": "Januar steht nicht da.",
-          "ja": "一月ではありません。",
-          "stellen": []
+          "ja": "{一月|いちがつ}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Zwei meint die Waschtage.",
-          "ja": "二はせんたくの{回数|かいすう}です。",
-          "stellen": []
+          "ja": "{二|に}はせんたくの{回数|かいすう}です。",
+          "stellen": [],
+          "w": [["回数", "{回数|かいすう}"]]
         },
         {
           "de": "September steht nicht da.",
-          "ja": "九月ではありません。",
-          "stellen": []
+          "ja": "{九月|きゅうがつ}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: seit April.",
-          "ja": "四月からです。",
-          "stellen": [[0, "四月から"]]
+          "ja": "{四月|よんがつ}からです。",
+          "stellen": [[0, "四月から"]],
+          "w": []
         }
       ]
     },
@@ -186,23 +190,27 @@
       "why": [
         {
           "de": "Morgens wird gekocht, von Einsamkeit steht dort nichts.",
-          "ja": "あさはさびしいと書いてありません。",
-          "stellen": []
+          "ja": "あさはさびしいと{書|か}いてありません。",
+          "stellen": [],
+          "w": [["朝", "{朝|あさ}"], ["時間", "{時間|じかん}"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Richtig: abends.",
           "ja": "よるがさびしかったです。",
-          "stellen": [[4, "よるがすこしさびしかった"]]
+          "stellen": [[4, "よるがすこしさびしかった"]],
+          "w": [["夜", "{夜|よる}"], ["時間", "{時間|じかん}"]]
         },
         {
           "de": "Eine Schule kommt nicht vor.",
-          "ja": "学校はありません。",
-          "stellen": []
+          "ja": "{学校|がっこう}はありません。",
+          "stellen": [],
+          "w": [["昼", "{昼|ひる}"], ["学校", "{学校|がっこう}"]]
         },
         {
           "de": "Die Wäsche ist nur eine Aufgabe.",
-          "ja": "せんたくの話は{回数|かいすう}です。",
-          "stellen": []
+          "ja": "せんたくの{話|はなし}は{回数|かいすう}です。",
+          "stellen": [],
+          "w": [["時間", "{時間|じかん}"], ["話", "{話|はなし}"], ["回数", "{回数|かいすう}"]]
         }
       ]
     },
@@ -218,22 +226,26 @@
         {
           "de": "Richtig: Man gewöhnt sich ein.",
           "ja": "なれてきました。",
-          "stellen": [[5, "となりのへやの人と話す"]]
+          "stellen": [[5, "となりのへやの人と話す"]],
+          "w": []
         },
         {
           "de": "Von Rückkehr ist keine Rede.",
-          "ja": "かえるとは書いてありません。",
-          "stellen": []
+          "ja": "かえるとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Das Zimmer ist hell.",
           "ja": "へやはあかるいです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Mit der Nachbarschaft wird geredet.",
-          "ja": "となりの人と話します。",
-          "stellen": []
+          "ja": "となりの{人|ひと}と{話|はな}します。",
+          "stellen": [],
+          "w": [["話す", "{話|はな}す"], ["人", "{人|ひと}"]]
         }
       ]
     },
@@ -249,22 +261,26 @@
         {
           "de": "ふたり schreibt man 二人.",
           "ja": "ふたりは二人です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["二人", "{二人|ふたり}"]]
         },
         {
           "de": "Richtig: 一人 liest man ひとり.",
           "ja": "一人（ひとり）です。",
-          "stellen": [[0, "一人"]]
+          "stellen": [[0, "一人"]],
+          "w": [["一人", "{一人|ひとり}"]]
         },
         {
           "de": "いちにち schreibt man 一日.",
           "ja": "いちにちは一日です。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "ひとつ schreibt man 一つ.",
           "ja": "ひとつは一つです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     }

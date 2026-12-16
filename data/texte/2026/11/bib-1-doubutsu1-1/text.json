@@ -154,22 +154,29 @@
         {
           "de": "Eine Firma kommt nicht vor.",
           "ja": "かいしゃではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["人", "{人|ひと}"]]
         },
         {
           "de": "Die Familie kommt nicht vor.",
           "ja": "{家族|かぞく}ではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["家族", "{家族|かぞく}"]]
         },
         {
           "de": "Richtig: mit allen aus der Schule.",
-          "ja": "学校のみんなです。",
-          "stellen": [[0, "学校のみんな"]]
+          "ja": "{学校|がっこう}のみんなです。",
+          "stellen": [[0, "学校のみんな"]],
+          "w": [
+            ["学校", "{学校|がっこう}"],
+            ["人たち", "{人|ひと}たち", "Leute", "people"]
+          ]
         },
         {
           "de": "Allein war die Person nicht.",
-          "ja": "一人ではありません。",
-          "stellen": []
+          "ja": "{一人|ひとり}ではありません。",
+          "stellen": [],
+          "w": [["一人", "{一人|ひとり}"]]
         }
       ]
     },
@@ -185,22 +192,26 @@
         {
           "de": "Richtig: den großen Elefanten.",
           "ja": "ゾウが{好|す}きです。",
-          "stellen": [[3, "ゾウが好き"]]
+          "stellen": [[3, "ゾウが好き"]],
+          "w": [["好き", "{好|す}き"]]
         },
         {
           "de": "Der Panda ist am beliebtesten, aber nicht der Liebling.",
-          "ja": "パンダは人気があります。",
-          "stellen": []
+          "ja": "パンダは{人気|にんき}があります。",
+          "stellen": [],
+          "w": [["人気", "{人気|にんき}"]]
         },
         {
           "de": "Ein Löwe kommt nicht vor.",
           "ja": "ライオンはいません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Affen kommen nicht vor.",
           "ja": "さるはいません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -216,22 +227,26 @@
         {
           "de": "Ein Restaurant kommt nicht vor.",
           "ja": "レストランではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Ein Bus kommt nicht vor.",
           "ja": "バスではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["中", "{中|なか}"]]
         },
         {
           "de": "Gegessen wurde im Zoo.",
-          "ja": "どうぶつえんで食べました。",
-          "stellen": []
+          "ja": "どうぶつえんで{食|た}べました。",
+          "stellen": [],
+          "w": [["学校", "{学校|がっこう}"], ["食べる", "{食|た}べる"]]
         },
         {
           "de": "Richtig: unter einem Baum.",
-          "ja": "木の下です。",
-          "stellen": [[5, "木の下"]]
+          "ja": "{木|き}の{下|した}です。",
+          "stellen": [[5, "木の下"]],
+          "w": [["木", "{木|き}"], ["下", "{下|もと}"]]
         }
       ]
     },
@@ -247,22 +262,26 @@
         {
           "de": "みず schreibt man 水.",
           "ja": "みずは水です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["水", "{水|みず}"]]
         },
         {
           "de": "Richtig: 木 liest man き.",
           "ja": "木（き）です。",
-          "stellen": [[5, "木"]]
+          "stellen": [[5, "木"]],
+          "w": [["木", "{木|き}"]]
         },
         {
           "de": "ひ schreibt man 火.",
           "ja": "ひは火です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["火", "{火|ひ}"]]
         },
         {
           "de": "つち schreibt man 土.",
           "ja": "つちは土です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["土", "{土|つち}"]]
         }
       ]
     }

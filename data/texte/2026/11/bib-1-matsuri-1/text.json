@@ -175,23 +175,27 @@
       "why": [
         {
           "de": "Sechs Uhr kommt im Text nicht vor.",
-          "ja": "六時は出てきません。",
-          "stellen": [[5, "八時になると"]]
+          "ja": "{六時|ろくじ}は{出|で}てきません。",
+          "stellen": [[5, "八時になると"]],
+          "w": [["出る", "{出|で}る"]]
         },
         {
           "de": "八時になると、はなびが上がりました – um acht ging es los.",
-          "ja": "はなびは八時に上がりました。",
-          "stellen": [[5, "八時になると"]]
+          "ja": "はなびは{八時|はちじ}に{上|あ}がりました。",
+          "stellen": [[5, "八時になると"]],
+          "w": [["上がる", "{上|あ}がる"]]
         },
         {
           "de": "Neun Uhr wird nicht genannt.",
-          "ja": "九時ではありません。",
-          "stellen": [[5, "八時になると"]]
+          "ja": "{九時|きゅうじ}ではありません。",
+          "stellen": [[5, "八時になると"]],
+          "w": []
         },
         {
           "de": "Zehn Uhr ist falsch; im Text steht acht.",
-          "ja": "十時ではなくて、八時です。",
-          "stellen": [[5, "八時"]]
+          "ja": "{十時|じゅうじ}ではなくて、{八時|はちじ}です。",
+          "stellen": [[5, "八時"]],
+          "w": []
         }
       ]
     },
@@ -206,23 +210,27 @@
       "why": [
         {
           "de": "Gebratene Nudeln hat sie gegessen, nicht verkauft.",
-          "ja": "リサさんはやきそばを食べました。",
-          "stellen": [[4, "やきそばを食べて"]]
+          "ja": "リサさんはやきそばを{食|た}べました。",
+          "stellen": [[4, "やきそばを食べて"]],
+          "w": [["売る", "{売|う}る"], ["食べる", "{食|た}べる"]]
         },
         {
           "de": "はじめて und さいしょ bedeuten beide: zum ersten Mal.",
           "ja": "ゆかたをきるのがはじめてでした。",
-          "stellen": [[2, "ゆかたをきるのがはじめて"]]
+          "stellen": [[2, "ゆかたをきるのがはじめて"]],
+          "w": []
         },
         {
           "de": "Sie ist die Mitbewohnerin (ルームメイト), keine Schwester.",
           "ja": "リサさんはルームメイトです。",
-          "stellen": [[1, "ルームメイトのリサさん"]]
+          "stellen": [[1, "ルームメイトのリサさん"]],
+          "w": []
         },
         {
           "de": "Vom früheren Heimgehen steht nichts da – am Ende verabreden sich beide fürs nächste Jahr.",
-          "ja": "かえったとは書いてありません。",
-          "stellen": [[6, "二人でやくそくしました"]]
+          "ja": "かえったとは{書|か}いてありません。",
+          "stellen": [[6, "二人でやくそくしました"]],
+          "w": [["見る", "{見|み}る"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -238,22 +246,26 @@
         {
           "de": "Das Gegenteil: Sie wollen zusammen kommen.",
           "ja": "べつべつではなくて、いっしょです。",
-          "stellen": [[6, "いっしょに来ましょう"]]
+          "stellen": [[6, "いっしょに来ましょう"]],
+          "w": [["行く", "{行|い}く"]]
         },
         {
           "de": "Vom Arbeiten an einem Stand ist nicht die Rede.",
-          "ja": "はたらくとは書いてありません。",
-          "stellen": [[6, "来ましょう"]]
+          "ja": "はたらくとは{書|か}いてありません。",
+          "stellen": [[6, "来ましょう"]],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "いっしょに来ましょう und やくそく: Sie verabreden sich wieder zum Fest.",
-          "ja": "来年もいっしょにまつりに行きます。",
-          "stellen": [[6, "来年もいっしょに来ましょう"]]
+          "ja": "{来年|らいねん}もいっしょにまつりに{行|い}きます。",
+          "stellen": [[6, "来年もいっしょに来ましょう"]],
+          "w": [["二人", "{二人|ふたり}"], ["行く", "{行|い}く"], ["来年", "{来年|らいねん}"]]
         },
         {
           "de": "Am Fluss stieg das Feuerwerk auf; geschwommen wird nicht.",
-          "ja": "川は、はなびが見えたところです。",
-          "stellen": [[5, "川の上に"]]
+          "ja": "{川|かわ}は、はなびが{見|み}えたところです。",
+          "stellen": [[5, "川の上に"]],
+          "w": [["川", "{川|かわ}"], ["見える", "{見|み}える"]]
         }
       ]
     },
@@ -269,22 +281,29 @@
         {
           "de": "Monatsnamen enden auf がつ: はちがつ.",
           "ja": "「八月」は「はちがつ」と読みます。",
-          "stellen": [[0, "八月"]]
+          "stellen": [[0, "八月"]],
+          "w": [["読む", "{読|よ}む"]]
         },
         {
           "de": "げつ liest man 月 z. B. in 月曜日, nicht bei Monatsnamen.",
           "ja": "「げつ」は「月曜日（げつようび）」の読み方です。",
-          "stellen": [[0, "八月"]]
+          "stellen": [[0, "八月"]],
+          "w": [
+            ["月曜日", "{月曜日|げつようび}"],
+            ["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]
+          ]
         },
         {
           "de": "や und つき sind andere Lesungen der beiden Zeichen.",
           "ja": "月の名前は「がつ」です。",
-          "stellen": [[0, "八月"]]
+          "stellen": [[0, "八月"]],
+          "w": [["月", "{月|つき}"], ["名前", "{名前|なまえ}"]]
         },
         {
           "de": "はち wird vor がつ nicht verkürzt.",
           "ja": "小さい「っ」はつかいません。",
-          "stellen": [[0, "八月"]]
+          "stellen": [[0, "八月"]],
+          "w": [["小さい", "{小|ちい}さい"]]
         }
       ]
     }

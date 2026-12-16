@@ -103,22 +103,26 @@
         {
           "de": "Beides ist vertauscht: Momo ist weiß statt schwarz und klein statt groß.",
           "ja": "モモはくろくないです。おおきくもないです。しろくて、ちいさいねこです。",
-          "stellen": [[2, "しろくて、ちいさい"]]
+          "stellen": [[2, "しろくて、ちいさい"]],
+          "w": []
         },
         {
           "de": "Genau das steht im Text: しろくて、ちいさい – weiß und klein.",
           "ja": "ほんぶんに「しろくて、ちいさいねこです」とあります。",
-          "stellen": [[2, "しろくて、ちいさいねこです"]]
+          "stellen": [[2, "しろくて、ちいさいねこです"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: Weiß stimmt, aber Momo ist klein (ちいさい), nicht groß (おおきい).",
           "ja": "しろいのはただしいです。でも、モモはおおきくないです。ちいさいです。",
-          "stellen": [[2, "ちいさい"]]
+          "stellen": [[2, "ちいさい"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: Klein stimmt, aber Momo ist weiß (しろい), nicht schwarz (くろい).",
           "ja": "ちいさいのはただしいです。でも、モモはくろくないです。しろいです。",
-          "stellen": [[2, "しろくて"]]
+          "stellen": [[2, "しろくて"]],
+          "w": []
         }
       ]
     },
@@ -134,22 +138,26 @@
         {
           "de": "Ins Bett kommt Momo erst abends (よる). Tagsüber (ひる) schläft sie auf dem Sofa.",
           "ja": "ベッドにくるのは、よるです。ひるはソファーのうえです。",
-          "stellen": [[5, "よる、モモはわたしのベッドにきます"], [3, "ひるはソファーのうえ"]]
+          "stellen": [[5, "よる、モモはわたしのベッドにきます"], [3, "ひるはソファーのうえ"]],
+          "w": []
         },
         {
           "de": "Ein Tisch kommt im Text gar nicht vor.",
           "ja": "つくえのはなしは、ほんぶんにありません。",
-          "stellen": [[3, "ソファーのうえ"]]
+          "stellen": [[3, "ソファーのうえ"]],
+          "w": []
         },
         {
           "de": "ひるはソファーのうえでねています – tagsüber schläft sie auf dem Sofa.",
           "ja": "ほんぶんに「ひるはソファーのうえでねています」とあります。",
-          "stellen": [[3, "ひるはソファーのうえでねています"]]
+          "stellen": [[3, "ひるはソファーのうえでねています"]],
+          "w": []
         },
         {
           "de": "Draußen schläft Momo nicht – sie liegt zu Hause auf dem Sofa.",
           "ja": "モモはそとではなく、ソファーのうえでねています。",
-          "stellen": [[3, "ソファーのうえ"]]
+          "stellen": [[3, "ソファーのうえ"]],
+          "w": []
         }
       ]
     }

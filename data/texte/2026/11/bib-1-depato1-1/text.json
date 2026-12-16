@@ -148,23 +148,27 @@
       "why": [
         {
           "de": "Das Erdgeschoss steht nicht da.",
-          "ja": "一かいではありません。",
-          "stellen": []
+          "ja": "{一|いち}かいではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: im dritten Stock.",
-          "ja": "三かいです。",
-          "stellen": [[1, "三かい"]]
+          "ja": "{三|さん}かいです。",
+          "stellen": [[1, "三かい"]],
+          "w": []
         },
         {
           "de": "Fünf ist Teil des Preises.",
-          "ja": "五はねだんです。",
-          "stellen": []
+          "ja": "{五|ご}はねだんです。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Zwei meint die zwei Personen.",
-          "ja": "二は人の{数|かず}です。",
-          "stellen": []
+          "ja": "{二|に}は{人|ひと}の{数|かず}です。",
+          "stellen": [],
+          "w": [["人", "{人|ひと}"], ["数", "{数|かず}"]]
         }
       ]
     },
@@ -180,22 +184,26 @@
         {
           "de": "Das wäre der volle Preis, bezahlt wurde die Hälfte.",
           "ja": "{半分|はんぶん}になりました。",
-          "stellen": []
+          "stellen": [],
+          "w": [["半分", "{半分|はんぶん}"]]
         },
         {
           "de": "3000 steht nicht da.",
-          "ja": "三千円ではありません。",
-          "stellen": []
+          "ja": "{三千円|さんせんえん}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: halber Preis, 5000 Yen.",
-          "ja": "五千円です。",
-          "stellen": [[4, "五千円"]]
+          "ja": "{五千円|ごせんえん}です。",
+          "stellen": [[4, "五千円"]],
+          "w": []
         },
         {
           "de": "500 steht nicht da.",
-          "ja": "五百円ではありません。",
-          "stellen": []
+          "ja": "{五百円|ごひゃくえん}ではありません。",
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -211,22 +219,26 @@
         {
           "de": "Den Mantel nahm die erzählende Person.",
           "ja": "コートはわたしのです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Schuhe kommen nicht vor.",
           "ja": "くつはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["赤い", "{赤|あか}い"]]
         },
         {
           "de": "Ein Hemd kommt nicht vor.",
           "ja": "シャツはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["白い", "{白|しろ}い"]]
         },
         {
           "de": "Richtig: eine rote Tasche.",
           "ja": "{赤|あか}いかばんです。",
-          "stellen": [[5, "赤いかばん"]]
+          "stellen": [[5, "赤いかばん"]],
+          "w": [["赤い", "{赤|あか}い"]]
         }
       ]
     },
@@ -242,22 +254,26 @@
         {
           "de": "Richtig: 半分 liest man はんぶん.",
           "ja": "半分（はんぶん）です。",
-          "stellen": [[4, "半分"]]
+          "stellen": [[4, "半分"]],
+          "w": [["半分", "{半分|はんぶん}"]]
         },
         {
           "de": "ごふん schreibt man 五分.",
           "ja": "ごふんは五分です。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "じぶん schreibt man 自分.",
           "ja": "じぶんは自分です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["自分", "{自分|じぶん}"]]
         },
         {
           "de": "はんとし schreibt man 半年.",
           "ja": "はんとしは半年です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["半年", "{半年|はんとし}", "halbes Jahr", "half a year"]]
         }
       ]
     }

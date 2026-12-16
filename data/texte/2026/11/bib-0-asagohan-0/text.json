@@ -84,22 +84,26 @@
         {
           "de": "Genau das steht im Text: Heute gibt es Brot und Ei (パンとたまご).",
           "ja": "ほんぶんに「きょうはパンとたまごです」とあります。",
-          "stellen": [[1, "パンとたまご"]]
+          "stellen": [[1, "パンとたまご"]],
+          "w": []
         },
         {
           "de": "Reis und Fisch kommen im Text nicht vor. Heute gibt es Brot und Ei.",
           "ja": "ごはんとさかなはでてきません。パンとたまごです。",
-          "stellen": [[1, "パンとたまご"]]
+          "stellen": [[1, "パンとたまご"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: Brot stimmt, aber dazu gibt es Ei (たまご), keinen Käse.",
           "ja": "パンはあっています。でも、チーズではなくて、たまごです。",
-          "stellen": [[1, "パンとたまご"]]
+          "stellen": [[1, "パンとたまご"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: Ei stimmt, aber es gibt Brot (パン), keine Reisbällchen.",
           "ja": "たまごはあっています。でも、おにぎりではなくて、パンです。",
-          "stellen": [[1, "パンとたまご"]]
+          "stellen": [[1, "パンとたまご"]],
+          "w": []
         }
       ]
     },
@@ -115,22 +119,26 @@
         {
           "de": "Von einer Firma steht nichts im Text. Es geht in die Schule (がっこう).",
           "ja": "かいしゃはでてきません。がっこうにいきます。",
-          "stellen": [[4, "がっこうにいきます"]]
+          "stellen": [[4, "がっこうにいきます"]],
+          "w": []
         },
         {
           "de": "Nach dem Frühstück (それから) geht es in die Schule.",
           "ja": "あさごはんのあと、がっこうにいきます。",
-          "stellen": [[4, "それから、がっこうにいきます"]]
+          "stellen": [[4, "それから、がっこうにいきます"]],
+          "w": []
         },
         {
           "de": "Ein Bahnhof kommt im Text nicht vor.",
           "ja": "えきはでてきません。がっこうです。",
-          "stellen": [[4, "がっこうにいきます"]]
+          "stellen": [[4, "がっこうにいきます"]],
+          "w": []
         },
         {
           "de": "Der Konbini kommt nicht vor – das Frühstück führt direkt zum Schulweg.",
           "ja": "コンビニはでてきません。がっこうにいきます。",
-          "stellen": [[4, "がっこうにいきます"]]
+          "stellen": [[4, "がっこうにいきます"]],
+          "w": []
         }
       ]
     }

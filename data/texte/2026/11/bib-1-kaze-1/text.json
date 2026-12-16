@@ -193,23 +193,32 @@
       "why": [
         {
           "de": "Krank war „ich“, nicht die Mutter – sie bringt das Essen.",
-          "ja": "びょうきは母ではなくて、「わたし」です。",
-          "stellen": [[5, "母が"]]
+          "ja": "びょうきは{母|はは}ではなくて、「わたし」です。",
+          "stellen": [[5, "母が"]],
+          "w": [["母", "{母|はは}"]]
         },
         {
           "de": "Fieber und Kopfweh heißen: Es ging nicht gut.",
           "ja": "あたまがいたくて、ねつもありました。",
-          "stellen": [[0, "ねつもありました"], [1, "それで"]]
+          "stellen": [[0, "ねつもありました"], [1, "それで"]],
+          "w": []
         },
         {
           "de": "Die Schule hatte nicht frei – „ich“ habe gefehlt und der Lehrkraft geschrieben.",
-          "ja": "学校はありました。「わたし」が休みました。",
-          "stellen": [[2, "先生にはメールをしました"]]
+          "ja": "{学校|がっこう}はありました。「わたし」が{休|やす}みました。",
+          "stellen": [[2, "先生にはメールをしました"]],
+          "w": [
+            ["学校", "{学校|がっこう}"],
+            ["休み", "{休|やす}み"],
+            ["日", "{日|ひ}"],
+            ["休む", "{休|やす}む"]
+          ]
         },
         {
           "de": "In die Praxis ging „ich“ als Patient oder Patientin, nicht zur Arbeit.",
-          "ja": "びょういんには、かぜで行きました。",
-          "stellen": [[1, "びょういんへ行きました"]]
+          "ja": "びょういんには、かぜで{行|い}きました。",
+          "stellen": [[1, "びょういんへ行きました"]],
+          "w": [["行く", "{行|い}く"]]
         }
       ]
     },
@@ -224,23 +233,27 @@
       "why": [
         {
           "de": "Einmal reicht nicht: Genannt sind Morgen und Abend.",
-          "ja": "あさとよるなので、一かいではありません。",
-          "stellen": [[4, "あさとよる"]]
+          "ja": "あさとよるなので、{一|いち}かいではありません。",
+          "stellen": [[4, "あさとよる"]],
+          "w": []
         },
         {
           "de": "Mittags ist keine Medizin genannt.",
           "ja": "ひるはくすりをのみません。",
-          "stellen": [[4, "あさとよる"]]
+          "stellen": [[4, "あさとよる"]],
+          "w": []
         },
         {
           "de": "あさとよる sind zwei Zeiten am Tag.",
-          "ja": "あさとよるで、二かいです。",
-          "stellen": [[4, "あさとよる"]]
+          "ja": "あさとよるで、{二|に}かいです。",
+          "stellen": [[4, "あさとよる"]],
+          "w": []
         },
         {
           "de": "Viermal steht nirgends.",
-          "ja": "四かいではありません。",
-          "stellen": [[4, "あさとよる"]]
+          "ja": "{四|よん}かいではありません。",
+          "stellen": [[4, "あさとよる"]],
+          "w": []
         }
       ]
     },
@@ -256,22 +269,31 @@
         {
           "de": "Heute geht es schon deutlich besser (だいぶげんき).",
           "ja": "きょうはだいぶげんきです。",
-          "stellen": [[6, "だいぶげんきです"]]
+          "stellen": [[6, "だいぶげんきです"]],
+          "w": [["高い", "{高|たか}い"]]
         },
         {
           "de": "Nur halb richtig: besser ja, aber in die Schule geht „ich“ noch nicht – nicht einmal hinaus.",
-          "ja": "まだ外へは出ません。",
-          "stellen": [[7, "まだ外へは出ません"]]
+          "ja": "まだ{外|そと}へは{出|で}ません。",
+          "stellen": [[7, "まだ外へは出ません"]],
+          "w": [
+            ["学校", "{学校|がっこう}"],
+            ["行く", "{行|い}く"],
+            ["外", "{外|そと}"],
+            ["出る", "{出|で}る"]
+          ]
         },
         {
           "de": "Übernachtet wird zu Hause; in der Praxis war „ich“ nur zur Untersuchung.",
           "ja": "びょういんにとまっていません。",
-          "stellen": [[3, "うちでゆっくり休んでください"]]
+          "stellen": [[3, "うちでゆっくり休んでください"]],
+          "w": []
         },
         {
           "de": "„Besser, aber noch zu Hause“ fasst げんきです und まだ外へは出ません zusammen.",
           "ja": "げんきですが、まだうちにいます。",
-          "stellen": [[6, "げんきです"], [7, "まだ外へは出ません"]]
+          "stellen": [[6, "げんきです"], [7, "まだ外へは出ません"]],
+          "w": []
         }
       ]
     },
@@ -287,22 +309,32 @@
         {
           "de": "外 liest man そと: draußen.",
           "ja": "「外」は「そと」と読みます。",
-          "stellen": [[7, "外"]]
+          "stellen": [[7, "外"]],
+          "w": [["外", "{外|そと}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "うち ist das Zuhause bzw. das Innere – das Gegenteil.",
           "ja": "「うち」は「外」のはんたいです。",
-          "stellen": [[7, "外"]]
+          "stellen": [[7, "外"]],
+          "w": [["外", "{外|そと}"]]
         },
         {
           "de": "なか gehört zum Zeichen 中.",
           "ja": "「なか」は「中」の読み方です。",
-          "stellen": [[7, "外"]]
+          "stellen": [[7, "外"]],
+          "w": [
+            ["中", "{中|ちゅう}"],
+            ["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]
+          ]
         },
         {
           "de": "まえ gehört zum Zeichen 前.",
           "ja": "「まえ」は「前」の読み方です。",
-          "stellen": [[7, "外"]]
+          "stellen": [[7, "外"]],
+          "w": [
+            ["前", "{前|まえ}"],
+            ["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]
+          ]
         }
       ]
     }

@@ -178,23 +178,44 @@
       "why": [
         {
           "de": "Abends ist kein Unterricht – er liegt am Vormittag.",
-          "ja": "じゅぎょうは{夜|よる}ではありません。午前中です。",
-          "stellen": [[3, "午前中に"]]
+          "ja": "じゅぎょうは{夜|よる}ではありません。{午前中|ごぜんちゅう}です。",
+          "stellen": [[3, "午前中に"]],
+          "w": [
+            ["夜", "{夜|よる}"],
+            ["午前中", "{午前中|ごぜんちゅう}", "am Vormittag", "in the morning"]
+          ]
         },
         {
           "de": "„Täglich vor dem Mittag“ umschreibt 毎日、午前中に.",
-          "ja": "「毎日、午前中」と{同|おな}じ{意味|いみ}です。",
-          "stellen": [[3, "毎日、午前中に"]]
+          "ja": "「{毎日|まいにち}、{午前中|ごぜんちゅう}」と{同|おな}じ{意味|いみ}です。",
+          "stellen": [[3, "毎日、午前中に"]],
+          "w": [
+            ["まい日", "まい{日|にち}", "jeden Tag", "every day"],
+            ["前", "{前|まえ}"],
+            ["毎日", "{毎日|まいにち}"],
+            ["午前中", "{午前中|ごぜんちゅう}", "am Vormittag", "in the morning"],
+            ["同じ", "{同|おな}じ"],
+            ["意味", "{意味|いみ}"]
+          ]
         },
         {
           "de": "Am Montag gibt es zusätzlich einen Test; Unterricht ist täglich.",
-          "ja": "{月曜日|げつようび}はテストがある日です。じゅぎょうは毎日です。",
-          "stellen": [[3, "毎日"], [4, "月曜日には"]]
+          "ja": "{月曜日|げつようび}はテストがある{日|ひ}です。じゅぎょうは{毎日|まいにち}です。",
+          "stellen": [[3, "毎日"], [4, "月曜日には"]],
+          "w": [
+            ["月曜日", "{月曜日|げつようび}"],
+            ["日", "{日|ひ}"],
+            ["毎日", "{毎日|まいにち}"]
+          ]
         },
         {
           "de": "Die Tageszeit stimmt nicht: Es ist der Vormittag, nicht der frühe Abend.",
-          "ja": "ゆうがたではありません。午前中です。",
-          "stellen": [[3, "午前中に"]]
+          "ja": "ゆうがたではありません。{午前中|ごぜんちゅう}です。",
+          "stellen": [[3, "午前中に"]],
+          "w": [
+            ["まい日", "まい{日|にち}", "jeden Tag", "every day"],
+            ["午前中", "{午前中|ごぜんちゅう}", "am Vormittag", "in the morning"]
+          ]
         }
       ]
     },
@@ -210,22 +231,29 @@
         {
           "de": "Täglich ist der Unterricht; der Test ist montags.",
           "ja": "テストは{月曜日|げつようび}です。",
-          "stellen": [[4, "月曜日には"]]
+          "stellen": [[4, "月曜日には"]],
+          "w": [
+            ["まい日", "まい{日|にち}", "jeden Tag", "every day"],
+            ["月曜日", "{月曜日|げつようび}"]
+          ]
         },
         {
           "de": "Der Test wird klein genannt (小さい), nicht lang.",
-          "ja": "「小さいテスト」と書いてあります。",
-          "stellen": [[4, "小さいテスト"]]
+          "ja": "「{小|ちい}さいテスト」と{書|か}いてあります。",
+          "stellen": [[4, "小さいテスト"]],
+          "w": [["長い", "{長|なが}い"], ["小さい", "{小|ちい}さい"], ["書く", "{書|か}く"]]
         },
         {
           "de": "ぜんぶできました heißt: Alles geschafft, also ohne Fehler.",
           "ja": "ぜんぶできたので、まちがいはありません。",
-          "stellen": [[5, "ぜんぶできました"]]
+          "stellen": [[5, "ぜんぶできました"]],
+          "w": []
         },
         {
           "de": "Gestern gab es sehr wohl einen Test.",
           "ja": "きのうはテストがありました。",
-          "stellen": [[5, "きのうのテスト"]]
+          "stellen": [[5, "きのうのテスト"]],
+          "w": []
         }
       ]
     },
@@ -240,23 +268,37 @@
       "why": [
         {
           "de": "Mit am Tisch sitzt eine befreundete Person aus Vietnam, keine Lehrkraft.",
-          "ja": "友だちは先生ではありません。",
-          "stellen": [[6, "ベトナムから来た友だち"]]
+          "ja": "{友|とも}だちは{先生|せんせい}ではありません。",
+          "stellen": [[6, "ベトナムから来た友だち"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freund", "friend"],
+            ["先生", "{先生|せんせい}"]
+          ]
         },
         {
           "de": "日本語で話す – beim Essen wird Japanisch benutzt.",
-          "ja": "二人は日本語で話します。",
-          "stellen": [[7, "日本語で話すので"]]
+          "ja": "{二人|ふたり}は{日本語|にほんご}で{話|はな}します。",
+          "stellen": [[7, "日本語で話すので"]],
+          "w": [
+            ["日本語", "{日本語|にほんご}", "Japanisch", "Japanese"],
+            ["話す", "{話|はな}す"],
+            ["二人", "{二人|ふたり}"]
+          ]
         },
         {
           "de": "Gelernt wird Japanisch, nicht Vietnamesisch.",
-          "ja": "ならっているのは日本語です。",
-          "stellen": [[7, "日本語で話す"]]
+          "ja": "ならっているのは{日本語|にほんご}です。",
+          "stellen": [[7, "日本語で話す"]],
+          "w": [["日本語", "{日本語|にほんご}", "Japanisch", "Japanese"]]
         },
         {
           "de": "Über Testlösungen wird nichts gesagt.",
-          "ja": "テストのこたえは出てきません。",
-          "stellen": [[7, "れんしゅうになります"]]
+          "ja": "テストのこたえは{出|で}てきません。",
+          "stellen": [[7, "れんしゅうになります"]],
+          "w": [
+            ["聞ける", "{聞|き}ける", "hören können", "can hear"],
+            ["出る", "{出|で}る"]
+          ]
         }
       ]
     },
@@ -272,22 +314,29 @@
         {
           "de": "Am Ende fehlt das い.",
           "ja": "さいごに「い」があります。",
-          "stellen": [[2, "先生"]]
+          "stellen": [[2, "先生"]],
+          "w": []
         },
         {
           "de": "Hier sind die Teile vertauscht: erst せん, dann せい.",
           "ja": "「せん」が先、「せい」があとです。",
-          "stellen": [[2, "先生"]]
+          "stellen": [[2, "先生"]],
+          "w": [["先", "{先|さき}"]]
         },
         {
           "de": "先 = せん, 生 = せい: せんせい.",
           "ja": "「先生」は「せんせい」と読みます。",
-          "stellen": [[2, "先生"]]
+          "stellen": [[2, "先生"]],
+          "w": [["先生", "{先生|せんせい}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "さき ist die Lesung von 先, wenn es allein steht.",
           "ja": "「さき」は「先」だけのときの読み方です。",
-          "stellen": [[2, "先生"]]
+          "stellen": [[2, "先生"]],
+          "w": [
+            ["先", "{先|さき}"],
+            ["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]
+          ]
         }
       ]
     }

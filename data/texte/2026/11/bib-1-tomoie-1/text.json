@@ -139,22 +139,26 @@
         {
           "de": "Ein Bahnhof kommt nicht vor.",
           "ja": "{駅|えき}ではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["駅", "{駅|えき}"], ["中", "{中|なか}"]]
         },
         {
           "de": "Richtig: nahe am Fluss.",
-          "ja": "川のちかくです。",
-          "stellen": [[1, "川のちかく"]]
+          "ja": "{川|かわ}のちかくです。",
+          "stellen": [[1, "川のちかく"]],
+          "w": [["川", "{川|かわ}"]]
         },
         {
           "de": "Ein Berg kommt nicht vor.",
-          "ja": "山ではありません。",
-          "stellen": []
+          "ja": "{山|やま}ではありません。",
+          "stellen": [],
+          "w": [["山", "{山|やま}"], ["上", "{上|うえ}"]]
         },
         {
           "de": "Eine Schule kommt nicht vor.",
-          "ja": "学校ではありません。",
-          "stellen": []
+          "ja": "{学校|がっこう}ではありません。",
+          "stellen": [],
+          "w": [["学校", "{学校|がっこう}"], ["前", "{前|まえ}"]]
         }
       ]
     },
@@ -170,22 +174,26 @@
         {
           "de": "Es war gerade nicht scharf.",
           "ja": "からくないです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Kalt war es nicht.",
-          "ja": "つめたいとは書いてありません。",
-          "stellen": []
+          "ja": "つめたいとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Richtig: mild und lecker.",
           "ja": "からくなくて、おいしいです。",
-          "stellen": [[3, "からくないカレー"]]
+          "stellen": [[3, "からくないカレー"]],
+          "w": []
         },
         {
           "de": "Zu wenig steht nicht da.",
-          "ja": "{少|すく}ないとは書いてありません。",
-          "stellen": []
+          "ja": "{少|すく}ないとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["少ない", "{少|すく}ない"], ["足りる", "{足|た}りる"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -201,22 +209,26 @@
         {
           "de": "Richtig: Äpfel, also Obst.",
           "ja": "りんごをもらいました。",
-          "stellen": [[5, "りんごをくれました"]]
+          "stellen": [[5, "りんごをくれました"]],
+          "w": []
         },
         {
           "de": "Gespielt wurde nur.",
           "ja": "ゲームはしただけです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Der Topf bleibt dort.",
           "ja": "なべはもらっていません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Ein Brief kommt nicht vor.",
           "ja": "てがみはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -232,22 +244,26 @@
         {
           "de": "やま schreibt man 山.",
           "ja": "やまは山です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["山", "{山|やま}"]]
         },
         {
           "de": "うみ schreibt man 海.",
           "ja": "うみは海です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["海", "{海|うみ}"]]
         },
         {
           "de": "そら schreibt man 空.",
           "ja": "そらは空です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["空", "{空|そら}"]]
         },
         {
           "de": "Richtig: 川 liest man かわ.",
           "ja": "川（かわ）です。",
-          "stellen": [[1, "川"]]
+          "stellen": [[1, "川"]],
+          "w": [["川", "{川|かわ}"]]
         }
       ]
     }

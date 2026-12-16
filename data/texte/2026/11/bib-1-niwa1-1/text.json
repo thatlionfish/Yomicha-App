@@ -152,22 +152,26 @@
         {
           "de": "Der Großvater bekommt das Foto.",
           "ja": "おじいさんはメールをもらいました。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Der Vater kommt nicht vor.",
-          "ja": "父はいません。",
-          "stellen": []
+          "ja": "{父|ちち}はいません。",
+          "stellen": [],
+          "w": [["お父さん", "お{父|とう}さん"], ["父", "{父|ちち}"]]
         },
         {
           "de": "Richtig: die Mutter.",
-          "ja": "母です。",
-          "stellen": [[2, "母は毎あさ"]]
+          "ja": "{母|はは}です。",
+          "stellen": [[2, "母は毎あさ"]],
+          "w": [["お母さん", "お{母|かあ}さん"], ["母", "{母|はは}"]]
         },
         {
           "de": "Freunde kommen nicht vor.",
-          "ja": "友だちはいません。",
-          "stellen": []
+          "ja": "{友|とも}だちはいません。",
+          "stellen": [],
+          "w": [["友だち", "{友|とも}だち", "Freund", "friend"]]
         }
       ]
     },
@@ -183,22 +187,26 @@
         {
           "de": "Richtig: eine schöne Tulpe.",
           "ja": "チューリップです。",
-          "stellen": [[4, "チューリップがさきました"]]
+          "stellen": [[4, "チューリップがさきました"]],
+          "w": []
         },
         {
           "de": "Kirschblüten kommen nicht vor.",
           "ja": "さくらではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Sonnenblumen kommen nicht vor.",
           "ja": "ひまわりではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Rosen kommen nicht vor.",
           "ja": "バラではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -213,23 +221,27 @@
       "why": [
         {
           "de": "Blumen wurden nicht gebracht.",
-          "ja": "{持|も}って行っていません。",
-          "stellen": []
+          "ja": "{持|も}って{行|い}っていません。",
+          "stellen": [],
+          "w": [["花", "{花|はな}"], ["持つ", "{持|も}つ"], ["行く", "{行|い}く"]]
         },
         {
           "de": "Richtig: ein Foto per Mail.",
           "ja": "しゃしんをメールしました。",
-          "stellen": [[5, "しゃしんをとって"]]
+          "stellen": [[5, "しゃしんをとって"]],
+          "w": [["花", "{花|はな}"]]
         },
         {
           "de": "Angerufen wurde nicht.",
-          "ja": "電話ではありません。",
-          "stellen": []
+          "ja": "{電話|でんわ}ではありません。",
+          "stellen": [],
+          "w": [["電話", "{電話|でんわ}"]]
         },
         {
           "de": "Um Hilfe bat niemand.",
           "ja": "たのんでいません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["手つだい", "{手|て}つだい", "Hilfe", "help"]]
         }
       ]
     },
@@ -245,22 +257,26 @@
         {
           "de": "あかい schreibt man 赤い.",
           "ja": "あかいは赤いです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["赤い", "{赤|あか}い"]]
         },
         {
           "de": "あおい schreibt man 青い.",
           "ja": "あおいは青いです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["青い", "{青|あお}い"]]
         },
         {
           "de": "Richtig: 白い liest man しろい.",
           "ja": "白い（しろい）です。",
-          "stellen": [[1, "白い"]]
+          "stellen": [[1, "白い"]],
+          "w": [["白い", "{白|しろ}い"]]
         },
         {
           "de": "くろい schreibt man 黒い.",
           "ja": "くろいは黒いです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["黒い", "{黒|くろ}い"]]
         }
       ]
     }

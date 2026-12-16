@@ -140,23 +140,31 @@
       "why": [
         {
           "de": "Ins Dorf will die Person nur gern.",
-          "ja": "むらへは行っていません。",
-          "stellen": []
+          "ja": "むらへは{行|い}っていません。",
+          "stellen": [],
+          "w": [["行く", "{行|い}く"]]
         },
         {
           "de": "Die Kekse werden bereitgelegt, nicht gebacken.",
-          "ja": "つくるとは書いてありません。",
-          "stellen": []
+          "ja": "つくるとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Richtig: drinnen lesen.",
-          "ja": "本を読みます。",
-          "stellen": [[0, "本を読みます"]]
+          "ja": "{本|ほん}を{読|よ}みます。",
+          "stellen": [[0, "本を読みます"]],
+          "w": [["読書", "{読書|どくしょ}"], ["本", "{本|ほん}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "Unterrichten kommt nicht vor.",
-          "ja": "{教|おし}える話はありません。",
-          "stellen": []
+          "ja": "{教|おし}える{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["日本語", "{日本語|にほんご}", "Japanisch", "Japanese"],
+            ["教える", "{教|おし}える"],
+            ["話", "{話|はなし}"]
+          ]
         }
       ]
     },
@@ -171,23 +179,30 @@
       "why": [
         {
           "de": "Richtig: eine Geschichte über ein Dorf in Japan.",
-          "ja": "むらの話です。",
-          "stellen": [[3, "むらの話"]]
+          "ja": "むらの{話|はなし}です。",
+          "stellen": [[3, "むらの話"]],
+          "w": [["日本", "{日本|にほん}"], ["話", "{話|はなし}"]]
         },
         {
           "de": "Tee wird nur getrunken.",
-          "ja": "おちゃの本ではありません。",
-          "stellen": []
+          "ja": "おちゃの{本|ほん}ではありません。",
+          "stellen": [],
+          "w": [
+            ["つくり方", "つくり{方|かた}", "Machart", "how to make"],
+            ["本", "{本|ほん}"]
+          ]
         },
         {
           "de": "Kochen kommt nicht vor.",
-          "ja": "りょうりの本ではありません。",
-          "stellen": []
+          "ja": "りょうりの{本|ほん}ではありません。",
+          "stellen": [],
+          "w": [["本", "{本|ほん}"]]
         },
         {
           "de": "Eine Karte kommt nicht vor.",
           "ja": "{地図|ちず}ではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["大きい", "{大|おお}きい"], ["町", "{町|まち}"], ["地図", "{地図|ちず}"]]
         }
       ]
     },
@@ -202,23 +217,31 @@
       "why": [
         {
           "de": "Aufgeben will sie nicht.",
-          "ja": "やめたいとは書いてありません。",
-          "stellen": []
+          "ja": "やめたいとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["本", "{本|ほん}"], ["思う", "{思|おも}う"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Über den Regen ändert sich nichts.",
-          "ja": "雨の話ではありません。",
-          "stellen": []
+          "ja": "{雨|あめ}の{話|はなし}ではありません。",
+          "stellen": [],
+          "w": [["雨", "{雨|あめ}"], ["話", "{話|はなし}"]]
         },
         {
           "de": "Das steht nicht da.",
-          "ja": "そうは書いてありません。",
-          "stellen": []
+          "ja": "そうは{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["一ぱい", "{一|いっ}ぱい", "eine Schale; ein Glas", "one cup"],
+            ["飲む", "{飲|の}む"],
+            ["書く", "{書|か}く"]
+          ]
         },
         {
           "de": "Richtig: Sie möchte dorthin.",
-          "ja": "むらへ行きたくなりました。",
-          "stellen": [[5, "行きたくなりました"]]
+          "ja": "むらへ{行|い}きたくなりました。",
+          "stellen": [[5, "行きたくなりました"]],
+          "w": [["思う", "{思|おも}う"], ["行く", "{行|い}く"]]
         }
       ]
     },
@@ -234,22 +257,26 @@
         {
           "de": "ほんじつ schreibt man 本日.",
           "ja": "ほんじつは本日です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["本日", "{本日|ほんじつ}", "heute", "today"]]
         },
         {
           "de": "Richtig: 日本 liest man にほん.",
           "ja": "日本（にほん）です。",
-          "stellen": [[3, "日本"]]
+          "stellen": [[3, "日本"]],
+          "w": [["日本", "{日本|にほん}"]]
         },
         {
           "de": "にちよう schreibt man 日曜.",
           "ja": "にちようは日曜です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["日曜", "{日曜|にちよう}", "Sonntag", "Sunday"]]
         },
         {
           "de": "ほんや schreibt man 本屋.",
           "ja": "ほんやは本屋です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["本屋", "{本屋|ほんや}", "Buchladen", "bookshop"]]
         }
       ]
     }

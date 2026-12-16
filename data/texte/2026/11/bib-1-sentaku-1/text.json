@@ -151,23 +151,27 @@
       "why": [
         {
           "de": "Ein Berg kommt nicht vor.",
-          "ja": "山は出てきません。",
-          "stellen": []
+          "ja": "{山|やま}は{出|で}てきません。",
+          "stellen": [],
+          "w": [["山", "{山|やま}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Das Brot wurde mittags gekauft.",
           "ja": "パンはひるにかいました。",
-          "stellen": [[3, "パンを買いました"]]
+          "stellen": [[3, "パンを買いました"]],
+          "w": [["自分", "{自分|じぶん}"], ["作る", "{作|つく}る"]]
         },
         {
           "de": "Richtig: Hemden und Handtücher wurden gewaschen.",
           "ja": "シャツやタオルをあらいました。",
-          "stellen": [[1, "シャツやタオル"]]
+          "stellen": [[1, "シャツやタオル"]],
+          "w": []
         },
         {
           "de": "Die Hemden wurden gewaschen, nicht gekauft.",
           "ja": "シャツはあらいました。",
-          "stellen": [[1, "あらいました"]]
+          "stellen": [[1, "あらいました"]],
+          "w": []
         }
       ]
     },
@@ -182,23 +186,27 @@
       "why": [
         {
           "de": "Richtig: Brot aus dem Laden in der Nähe.",
-          "ja": "ちかくのみせに行きました。",
-          "stellen": [[3, "ちかくの店"]]
+          "ja": "ちかくのみせに{行|い}きました。",
+          "stellen": [[3, "ちかくの店"]],
+          "w": [["近い", "{近|ちか}い"], ["行く", "{行|い}く"]]
         },
         {
           "de": "Ein Kaufhaus kommt nicht vor.",
-          "ja": "デパートは出てきません。",
-          "stellen": []
+          "ja": "デパートは{出|で}てきません。",
+          "stellen": [],
+          "w": [["遠い", "{遠|とお}い"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Ein Restaurant kommt nicht vor.",
-          "ja": "レストランは出てきません。",
-          "stellen": []
+          "ja": "レストランは{出|で}てきません。",
+          "stellen": [],
+          "w": [["中", "{中|なか}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Freunde kommen nicht vor.",
-          "ja": "友だちは出てきません。",
-          "stellen": []
+          "ja": "{友|とも}だちは{出|で}てきません。",
+          "stellen": [],
+          "w": [["友だち", "{友|とも}だち", "Freund", "friend"], ["出る", "{出|で}る"]]
         }
       ]
     },
@@ -213,23 +221,31 @@
       "why": [
         {
           "de": "Es war erst 15 Uhr.",
-          "ja": "まだ三時ごろです。",
-          "stellen": [[4, "午後三時ごろ"]]
+          "ja": "まだ{三時|さんじ}ごろです。",
+          "stellen": [[4, "午後三時ごろ"]],
+          "w": [["夜", "{夜|よる}"]]
         },
         {
           "de": "Schmutz wird nicht genannt.",
-          "ja": "よごれたとは書いてありません。",
-          "stellen": []
+          "ja": "よごれたとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["風", "{風|かぜ}"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Ausgehen kommt nicht vor.",
-          "ja": "出かける話はありません。",
-          "stellen": []
+          "ja": "{出|で}かける{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["出かける", "{出|で}かける"],
+            ["時間", "{時間|じかん}"],
+            ["話", "{話|はなし}"]
+          ]
         },
         {
           "de": "Richtig: Der Himmel wurde dunkel, Regen drohte.",
-          "ja": "雨がふりそうでした。",
-          "stellen": [[5, "雨がふる前に"]]
+          "ja": "{雨|あめ}がふりそうでした。",
+          "stellen": [[5, "雨がふる前に"]],
+          "w": [["雨", "{雨|あめ}"]]
         }
       ]
     },
@@ -245,22 +261,26 @@
         {
           "de": "ごぜん ist 午前, Vormittag.",
           "ja": "ごぜんは午前です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["午前", "{午前|ごぜん}"]]
         },
         {
           "de": "Richtig: ごご heißt Nachmittag.",
           "ja": "午後（ごご）はひるの後です。",
-          "stellen": [[4, "午後"]]
+          "stellen": [[4, "午後"]],
+          "w": [["午後", "{午後|ごご}"], ["後", "{後|あと}"]]
         },
         {
           "de": "ひる schreibt man ひる.",
           "ja": "ひるはひると書きます。",
-          "stellen": []
+          "stellen": [],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "ゆうがた ist der Abend, ein anderes Wort.",
           "ja": "ゆうがたは別の言葉です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["別", "{別|べつ}"], ["言葉", "{言葉|ことば}"]]
         }
       ]
     }

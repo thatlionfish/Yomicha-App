@@ -143,22 +143,31 @@
         {
           "de": "Im Café wird nur das Foto gezeigt.",
           "ja": "カフェではしゃしんをかざりました。",
-          "stellen": [[4, "カフェにかざって"]]
+          "stellen": [[4, "カフェにかざって"]],
+          "w": []
         },
         {
           "de": "Richtig: Mit der Kamera spazieren.",
           "ja": "カメラをもってあるきます。",
-          "stellen": [[1, "まちをあるきます"]]
+          "stellen": [[1, "まちをあるきます"]],
+          "w": []
         },
         {
           "de": "Unterrichten kommt nicht vor.",
-          "ja": "{教|おし}える話はありません。",
-          "stellen": []
+          "ja": "{教|おし}える{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freund", "friend"],
+            ["日本語", "{日本語|にほんご}", "Japanisch", "Japanese"],
+            ["教える", "{教|おし}える"],
+            ["話", "{話|はなし}"]
+          ]
         },
         {
           "de": "Türen werden fotografiert, nicht gebaut.",
           "ja": "ドアはしゃしんにとります。",
-          "stellen": [[2, "ふるいドアをよくとります"]]
+          "stellen": [[2, "ふるいドアをよくとります"]],
+          "w": [["作る", "{作|つく}る"]]
         }
       ]
     },
@@ -173,23 +182,27 @@
       "why": [
         {
           "de": "Neue Autos kommen nicht vor.",
-          "ja": "車は出てきません。",
-          "stellen": []
+          "ja": "{車|くるま}は{出|で}てきません。",
+          "stellen": [],
+          "w": [["新しい", "{新|あたら}しい"], ["車", "{車|くるま}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Berge und Flüsse kommen nicht vor.",
-          "ja": "山や川は出てきません。",
-          "stellen": []
+          "ja": "{山|やま}や{川|かわ}は{出|で}てきません。",
+          "stellen": [],
+          "w": [["山", "{山|やま}"], ["川", "{川|かわ}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Essen kommt nicht vor.",
-          "ja": "りょうりは出てきません。",
-          "stellen": []
+          "ja": "りょうりは{出|で}てきません。",
+          "stellen": [],
+          "w": [["出る", "{出|で}る"]]
         },
         {
           "de": "Richtig: Blumen und alte Türen.",
           "ja": "はなとふるいドアです。",
-          "stellen": [[2, "はなやふるいドア"]]
+          "stellen": [[2, "はなやふるいドア"]],
+          "w": []
         }
       ]
     },
@@ -205,22 +218,26 @@
         {
           "de": "Richtig: Das eigene Foto hängt im Café.",
           "ja": "しゃしんがみせにあります。",
-          "stellen": [[4, "かざってもらいました"]]
+          "stellen": [[4, "かざってもらいました"]],
+          "w": [["自分", "{自分|じぶん}"]]
         },
         {
           "de": "Eine neue Kamera gab es nicht.",
           "ja": "カメラはもらっていません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["新しい", "{新|あたら}しい"]]
         },
         {
           "de": "Die Katze ist nur auf dem Foto.",
           "ja": "もらったのはねこではありません。",
-          "stellen": [[4, "ねこのしゃしん"]]
+          "stellen": [[4, "ねこのしゃしん"]],
+          "w": []
         },
         {
           "de": "Über Kaffee steht nichts da.",
-          "ja": "コーヒーの話はありません。",
-          "stellen": []
+          "ja": "コーヒーの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
         }
       ]
     },
@@ -236,22 +253,26 @@
         {
           "de": "あそび schreibt man 遊び.",
           "ja": "あそびは遊びです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["遊び", "{遊|あそ}び"]]
         },
         {
           "de": "のみ kommt von 飲み, trinken.",
           "ja": "のみは飲みです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["飲む", "{飲|の}む"]]
         },
         {
           "de": "Richtig: やすみ heißt freie Zeit, Ruhetag.",
           "ja": "休み（やすみ）です。",
-          "stellen": [[1, "休み"]]
+          "stellen": [[1, "休み"]],
+          "w": [["休み", "{休|やす}み"]]
         },
         {
           "de": "よみ kommt von 読み, lesen.",
           "ja": "よみは読みです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["読み", "{読|よ}み"]]
         }
       ]
     }

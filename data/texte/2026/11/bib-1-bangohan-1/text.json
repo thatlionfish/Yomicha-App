@@ -150,23 +150,27 @@
       "why": [
         {
           "de": "Der Vater isst nur viel.",
-          "ja": "父は食べる人です。",
-          "stellen": []
+          "ja": "{父|ちち}は{食|た}べる{人|ひと}です。",
+          "stellen": [],
+          "w": [["人", "{人|ひと}"], ["父", "{父|ちち}"], ["食べる", "{食|た}べる"]]
         },
         {
           "de": "Richtig: die erzählende Person selbst.",
           "ja": "わたしがつくります。",
-          "stellen": [[0, "わたしがゆうはんをつくります"]]
+          "stellen": [[0, "わたしがゆうはんをつくります"]],
+          "w": [["文", "{文|ぶん}"], ["人", "{人|ひと}"]]
         },
         {
           "de": "Die Mutter kommt erst heim.",
-          "ja": "母は後でかえります。",
-          "stellen": []
+          "ja": "{母|はは}は{後|あと}でかえります。",
+          "stellen": [],
+          "w": [["人", "{人|ひと}"], ["母", "{母|はは}"], ["後", "{後|あと}"]]
         },
         {
           "de": "Freunde kommen nicht vor.",
-          "ja": "友だちはいません。",
-          "stellen": []
+          "ja": "{友|とも}だちはいません。",
+          "stellen": [],
+          "w": [["人", "{人|ひと}"], ["友だち", "{友|とも}だち", "Freund", "friend"]]
         }
       ]
     },
@@ -182,22 +186,26 @@
         {
           "de": "Curry kommt nicht vor.",
           "ja": "カレーではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Fisch kommt nicht vor.",
           "ja": "{魚|さかな}はありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["魚", "{魚|さかな}"]]
         },
         {
           "de": "Richtig: Omelett und Salat.",
           "ja": "オムレツとサラダです。",
-          "stellen": [[2, "オムレツとサラダ"]]
+          "stellen": [[2, "オムレツとサラダ"]],
+          "w": []
         },
         {
           "de": "Ramen kommt nicht vor.",
           "ja": "ラーメンではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -212,23 +220,27 @@
       "why": [
         {
           "de": "Richtig: Der Vater isst viel.",
-          "ja": "父はたくさん食べます。",
-          "stellen": [[3, "たくさん食べるので"]]
+          "ja": "{父|ちち}はたくさん{食|た}べます。",
+          "stellen": [[3, "たくさん食べるので"]],
+          "w": [["父", "{父|ちち}"], ["食べる", "{食|た}べる"]]
         },
         {
           "de": "Besuch kommt nicht vor.",
-          "ja": "友だちは来ません。",
-          "stellen": []
+          "ja": "{友|とも}だちは{来|き}ません。",
+          "stellen": [],
+          "w": [["友だち", "{友|とも}だち", "Freund", "friend"], ["来る", "{来|く}る"]]
         },
         {
           "de": "Von morgen ist keine Rede.",
-          "ja": "{明日|あす}の話はありません。",
-          "stellen": []
+          "ja": "{明日|あす}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["明日", "{明日|あす}"], ["食べる", "{食|た}べる"], ["話", "{話|はなし}"]]
         },
         {
           "de": "Alte Eier werden nicht erwähnt.",
-          "ja": "{古|ふる}いとは書いてありません。",
-          "stellen": []
+          "ja": "{古|ふる}いとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["古い", "{古|ふる}い"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -244,22 +256,26 @@
         {
           "de": "いちじ schreibt man 一時.",
           "ja": "いちじは一時です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["一時", "{一時|いちじ}"]]
         },
         {
           "de": "はちじ schreibt man 八時.",
           "ja": "はちじは八時です。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "くじ schreibt man 九時.",
           "ja": "くじは九時です。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: 七時 liest man しちじ.",
           "ja": "七時（しちじ）です。",
-          "stellen": [[4, "七時"]]
+          "stellen": [[4, "七時"]],
+          "w": []
         }
       ]
     }

@@ -154,23 +154,27 @@
       "why": [
         {
           "de": "Es sind vier: Vater, Mutter, die kleine Schwester und „ich“.",
-          "ja": "父、母、いもうと、わたしで四人です。",
-          "stellen": [[0, "四人"]]
+          "ja": "{父|ちち}、{母|はは}、いもうと、わたしで{四人|よんにん}です。",
+          "stellen": [[0, "四人"]],
+          "w": [["父", "{父|ちち}"], ["母", "{母|はは}"]]
         },
         {
           "de": "かぞくは四人です – vier Personen, die Erzählerin oder der Erzähler mitgezählt.",
-          "ja": "「かぞくは四人です」と書いてあります。",
-          "stellen": [[0, "四人"]]
+          "ja": "「かぞくは{四人|よんにん}です」と{書|か}いてあります。",
+          "stellen": [[0, "四人"]],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Es werden nur Vater, Mutter und eine Schwester genannt – mit „mir“ sind das vier.",
-          "ja": "五人ではありません。四人です。",
-          "stellen": [[1, "父と母と、いもうとが一人"]]
+          "ja": "{五人|ごにん}ではありません。{四人|よんにん}です。",
+          "stellen": [[1, "父と母と、いもうとが一人"]],
+          "w": []
         },
         {
           "de": "Sechs steht nirgends; der Text sagt vier.",
-          "ja": "六人ではありません。四人です。",
-          "stellen": [[0, "四人"]]
+          "ja": "{六人|ろくにん}ではありません。{四人|よんにん}です。",
+          "stellen": [[0, "四人"]],
+          "w": []
         }
       ]
     },
@@ -185,23 +189,27 @@
       "why": [
         {
           "de": "父はぎんこうではたらいています – der Vater arbeitet bei einer Bank.",
-          "ja": "父はぎんこうではたらいています。",
-          "stellen": [[2, "ぎんこうではたらいています"]]
+          "ja": "{父|ちち}はぎんこうではたらいています。",
+          "stellen": [[2, "ぎんこうではたらいています"]],
+          "w": [["父", "{父|ちち}"]]
         },
         {
           "de": "Die Schule passt eher zur Schwester, sie ist Grundschülerin – nicht zum Vater.",
-          "ja": "父は学校ではたらいていません。",
-          "stellen": [[2, "ぎんこうではたらいています"]]
+          "ja": "{父|ちち}は{学校|がっこう}ではたらいていません。",
+          "stellen": [[2, "ぎんこうではたらいています"]],
+          "w": [["父", "{父|ちち}"], ["学校", "{学校|がっこう}"]]
         },
         {
           "de": "Ins Restaurant geht die ganze Familie manchmal, dort arbeitet niemand.",
-          "ja": "レストランはみんなで行くところです。",
-          "stellen": [[6, "レストランに行きます"]]
+          "ja": "レストランはみんなで{行|い}くところです。",
+          "stellen": [[6, "レストランに行きます"]],
+          "w": [["行く", "{行|い}く"]]
         },
         {
           "de": "Ein Bahnhof kommt im Text nicht vor.",
-          "ja": "えきは出てきません。",
-          "stellen": [[2, "ぎんこう"]]
+          "ja": "えきは{出|で}てきません。",
+          "stellen": [[2, "ぎんこう"]],
+          "w": [["出る", "{出|で}る"]]
         }
       ]
     },
@@ -216,23 +224,33 @@
       "why": [
         {
           "de": "休みの日には、みんなでテレビを見ます – an freien Tagen sehen alle zusammen fern.",
-          "ja": "休みの日は、みんなでテレビを見ます。",
-          "stellen": [[5, "みんなでテレビを見ます"]]
+          "ja": "{休|やす}みの{日|ひ}は、みんなでテレビを{見|み}ます。",
+          "stellen": [[5, "みんなでテレビを見ます"]],
+          "w": [["見る", "{見|み}る"], ["休み", "{休|やす}み"], ["日", "{日|ひ}"]]
         },
         {
           "de": "Brot backt nur die Mutter, und zwar morgens – nicht die ganze Familie an freien Tagen.",
-          "ja": "パンをやくのは母です。あさのことです。",
-          "stellen": [[3, "母はあさ、パンをやきます"]]
+          "ja": "パンをやくのは{母|はは}です。あさのことです。",
+          "stellen": [[3, "母はあさ、パンをやきます"]],
+          "w": [["母", "{母|はは}"]]
         },
         {
           "de": "Von der Schule an freien Tagen steht nichts da.",
-          "ja": "休みの日に学校へ行くとは書いてありません。",
-          "stellen": [[5, "テレビを見ます"]]
+          "ja": "{休|やす}みの{日|ひ}に{学校|がっこう}へ{行|い}くとは{書|か}いてありません。",
+          "stellen": [[5, "テレビを見ます"]],
+          "w": [
+            ["行く", "{行|い}く"],
+            ["休み", "{休|やす}み"],
+            ["日", "{日|ひ}"],
+            ["学校", "{学校|がっこう}"],
+            ["書く", "{書|か}く"]
+          ]
         },
         {
           "de": "Zur Bank gehört die Arbeit des Vaters, nicht der freie Tag der Familie.",
-          "ja": "ぎんこうは父がはたらくところです。",
-          "stellen": [[2, "ぎんこうではたらいています"]]
+          "ja": "ぎんこうは{父|ちち}がはたらくところです。",
+          "stellen": [[2, "ぎんこうではたらいています"]],
+          "w": [["行く", "{行|い}く"], ["父", "{父|ちち}"]]
         }
       ]
     },
@@ -248,22 +266,26 @@
         {
           "de": "小 = しょう, 学 = がく, 生 = せい: しょうがくせい.",
           "ja": "「小学生」は「しょうがくせい」と読みます。",
-          "stellen": [[4, "小学生"]]
+          "stellen": [[4, "小学生"]],
+          "w": [["小学生", "{小学生|しょうがくせい}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "Hier wird nichts zusammengezogen: がく bleibt vor せい erhalten (anders als bei 学校 がっこう).",
           "ja": "「がっ」ではありません。「がく」です。",
-          "stellen": [[4, "小学生"]]
+          "stellen": [[4, "小学生"]],
+          "w": []
         },
         {
           "de": "小 liest man in diesem Wort しょう, nicht こ.",
           "ja": "ここの「小」は「しょう」です。",
-          "stellen": [[4, "小学生"]]
+          "stellen": [[4, "小学生"]],
+          "w": [["小", "{小|しょう}"]]
         },
         {
           "de": "Das letzte Zeichen 生 liest man せい, nicht しょう.",
           "ja": "さいごの「生」は「せい」です。",
-          "stellen": [[4, "小学生"]]
+          "stellen": [[4, "小学生"]],
+          "w": [["生", "{生|せい}"]]
         }
       ]
     }

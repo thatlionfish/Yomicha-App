@@ -145,23 +145,27 @@
       "why": [
         {
           "de": "Richtig: ab halb eins.",
-          "ja": "十二時半からです。",
-          "stellen": [[0, "十二時半"]]
+          "ja": "{十二時半|じゅうにじはん}からです。",
+          "stellen": [[0, "十二時半"]],
+          "w": []
         },
         {
           "de": "Punkt zwölf steht nicht da.",
-          "ja": "半があります。",
-          "stellen": []
+          "ja": "{半|はん}があります。",
+          "stellen": [],
+          "w": [["半", "{半|はん}"]]
         },
         {
           "de": "Dann beginnt wieder der Unterricht.",
-          "ja": "一時半はじゅぎょうです。",
-          "stellen": []
+          "ja": "{一時半|いちじはん}はじゅぎょうです。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Elf Uhr dreißig steht nicht da.",
-          "ja": "十一時ではありません。",
-          "stellen": []
+          "ja": "{十一時|じゅういちじ}ではありません。",
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -176,23 +180,27 @@
       "why": [
         {
           "de": "Spazieren kommt nicht vor.",
-          "ja": "さんぽは書いてありません。",
-          "stellen": []
+          "ja": "さんぽは{書|か}いてありません。",
+          "stellen": [],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Putzen kommt nicht vor.",
           "ja": "そうじはしません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: ein wenig lesen.",
-          "ja": "本を読みます。",
-          "stellen": [[3, "本を読みます"]]
+          "ja": "{本|ほん}を{読|よ}みます。",
+          "stellen": [[3, "本を読みます"]],
+          "w": [["読書", "{読書|どくしょ}"], ["本", "{本|ほん}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "Spiele kommen nicht vor.",
           "ja": "ゲームはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -207,23 +215,27 @@
       "why": [
         {
           "de": "Die Bank ist für gute Tage.",
-          "ja": "ベンチは外です。",
-          "stellen": []
+          "ja": "ベンチは{外|そと}です。",
+          "stellen": [],
+          "w": [["外", "{外|そと}"]]
         },
         {
           "de": "Richtig: im Klassenzimmer.",
           "ja": "きょうしつです。",
-          "stellen": [[4, "きょうしつにいます"]]
+          "stellen": [[4, "きょうしつにいます"]],
+          "w": [["中", "{中|なか}"]]
         },
         {
           "de": "Eine Bibliothek kommt nicht vor.",
           "ja": "としょかんではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Nach Hause geht man nicht.",
           "ja": "{帰|かえ}りません。",
-          "stellen": []
+          "stellen": [],
+          "w": [["家", "{家|いえ}"], ["帰る", "{帰|かえ}る"]]
         }
       ]
     },
@@ -239,22 +251,26 @@
         {
           "de": "なか schreibt man 中.",
           "ja": "なかは中です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["中", "{中|なか}"]]
         },
         {
           "de": "うえ schreibt man 上.",
           "ja": "うえは上です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["上", "{上|うえ}"]]
         },
         {
           "de": "まえ schreibt man 前.",
           "ja": "まえは前です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["前", "{前|まえ}"]]
         },
         {
           "de": "Richtig: 外 liest man そと.",
           "ja": "外（そと）です。",
-          "stellen": [[1, "外"]]
+          "stellen": [[1, "外"]],
+          "w": [["外", "{外|そと}"]]
         }
       ]
     }

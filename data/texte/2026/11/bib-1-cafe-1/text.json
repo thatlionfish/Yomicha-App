@@ -157,23 +157,27 @@
       "why": [
         {
           "de": "Von einer Schule steht nichts im Text. Das Café ist beim Bahnhof.",
-          "ja": "学校は出てきません。カフェはえきのちかくです。",
-          "stellen": [[1, "えきのちかく"]]
+          "ja": "{学校|がっこう}は{出|で}てきません。カフェはえきのちかくです。",
+          "stellen": [[1, "えきのちかく"]],
+          "w": [["学校", "{学校|がっこう}"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Genau das steht im Text: えきのちかく – in der Nähe des Bahnhofs.",
-          "ja": "「カフェはえきのちかくにあります」と書いてあります。",
-          "stellen": [[1, "えきのちかくにあります"]]
+          "ja": "「カフェはえきのちかくにあります」と{書|か}いてあります。",
+          "stellen": [[1, "えきのちかくにあります"]],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Das Zuhause kommt nicht vor – genannt wird nur der Bahnhof.",
-          "ja": "うちのちかくとは書いてありません。",
-          "stellen": [[1, "えきのちかく"]]
+          "ja": "うちのちかくとは{書|か}いてありません。",
+          "stellen": [[1, "えきのちかく"]],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "Von einem Park ist nicht die Rede.",
-          "ja": "こうえんは出てきません。",
-          "stellen": [[1, "えきのちかく"]]
+          "ja": "こうえんは{出|で}てきません。",
+          "stellen": [[1, "えきのちかく"]],
+          "w": [["中", "{中|なか}"], ["出る", "{出|で}る"]]
         }
       ]
     },
@@ -188,23 +192,27 @@
       "why": [
         {
           "de": "Vertauschte Person: Den Saft hat der Freund oder die Freundin bestellt.",
-          "ja": "ジュースをたのんだのは友だちです。",
-          "stellen": [[3, "友だちはジュース"]]
+          "ja": "ジュースをたのんだのは{友|とも}だちです。",
+          "stellen": [[3, "友だちはジュース"]],
+          "w": [["友だち", "{友|とも}だち", "Freund", "friend"]]
         },
         {
           "de": "Tee kommt im Text nicht vor.",
-          "ja": "おちゃは出てきません。",
-          "stellen": [[2, "コーヒーをのみました"]]
+          "ja": "おちゃは{出|で}てきません。",
+          "stellen": [[2, "コーヒーをのみました"]],
+          "w": [["出る", "{出|で}る"]]
         },
         {
           "de": "わたしはコーヒーをのみました – ich habe Kaffee getrunken.",
           "ja": "「わたし」はコーヒーをのみました。",
-          "stellen": [[2, "わたしはコーヒーをのみました"]]
+          "stellen": [[2, "わたしはコーヒーをのみました"]],
+          "w": []
         },
         {
           "de": "Milch wird nicht erwähnt.",
-          "ja": "ミルクは出てきません。",
-          "stellen": [[2, "コーヒー"]]
+          "ja": "ミルクは{出|で}てきません。",
+          "stellen": [[2, "コーヒー"]],
+          "w": [["出る", "{出|で}る"]]
         }
       ]
     },
@@ -219,23 +227,36 @@
       "why": [
         {
           "de": "Nicht allein: Die beiden haben den Kuchen zusammen gegessen.",
-          "ja": "一人ではありません。二人で食べました。",
-          "stellen": [[5, "二人でいっしょに食べました"]]
+          "ja": "{一人|ひとり}ではありません。{二人|ふたり}で{食|た}べました。",
+          "stellen": [[5, "二人でいっしょに食べました"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freund", "friend"],
+            ["一人", "{一人|ひとり}"],
+            ["食べる", "{食|た}べる"],
+            ["二人", "{二人|ふたり}"]
+          ]
         },
         {
           "de": "Der Kuchen war sehr groß, und 二人でいっしょに食べました – zu zweit gegessen.",
-          "ja": "大きいケーキを二人でいっしょに食べました。",
-          "stellen": [[5, "二人でいっしょに食べました"]]
+          "ja": "{大|おお}きいケーキを{二人|ふたり}でいっしょに{食|た}べました。",
+          "stellen": [[5, "二人でいっしょに食べました"]],
+          "w": [
+            ["二人", "{二人|ふたり}"],
+            ["食べる", "{食|た}べる"],
+            ["大きい", "{大|おお}きい"]
+          ]
         },
         {
           "de": "Vom Mitnehmen steht nichts da – gegessen wurde im Café.",
-          "ja": "うちに{持|も}って{帰|かえ}ったとは書いてありません。",
-          "stellen": [[5, "食べました"]]
+          "ja": "うちに{持|も}って{帰|かえ}ったとは{書|か}いてありません。",
+          "stellen": [[5, "食べました"]],
+          "w": [["持つ", "{持|も}つ"], ["帰る", "{帰|かえ}る"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Das Gegenteil steht im Text: Sie haben ihn gegessen (食べました).",
-          "ja": "ケーキは食べました。",
-          "stellen": [[5, "食べました"]]
+          "ja": "ケーキは{食|た}べました。",
+          "stellen": [[5, "食べました"]],
+          "w": [["食べる", "{食|た}べる"]]
         }
       ]
     },
@@ -251,22 +272,26 @@
         {
           "de": "午 liest man ご, 後 ebenfalls ご: ごご (nachmittags).",
           "ja": "「午後」は「ごご」と読みます。",
-          "stellen": [[6, "午後"]]
+          "stellen": [[6, "午後"]],
+          "w": [["午後", "{午後|ごご}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "午 wird kurz gesprochen: ご, nicht ごう.",
           "ja": "「午」はみじかい「ご」です。「ごう」ではありません。",
-          "stellen": [[6, "午後"]]
+          "stellen": [[6, "午後"]],
+          "w": [["午", "{午|うま}", "Mittag", "noon"]]
         },
         {
           "de": "Hier fehlen die zwei Striche: Die erste Silbe ist ご, nicht こ.",
           "ja": "はじめは「こ」ではなくて「ご」です。",
-          "stellen": [[6, "午後"]]
+          "stellen": [[6, "午後"]],
+          "w": []
         },
         {
           "de": "Ein langes う am Ende gibt es hier nicht – 後 liest man ご.",
           "ja": "「後」はここではみじかい「ご」です。",
-          "stellen": [[6, "午後"]]
+          "stellen": [[6, "午後"]],
+          "w": [["後", "{後|あと}"]]
         }
       ]
     }

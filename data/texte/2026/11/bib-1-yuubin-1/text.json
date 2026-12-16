@@ -141,23 +141,31 @@
       "why": [
         {
           "de": "Geld leihen kommt nicht vor.",
-          "ja": "お金はかりません。",
-          "stellen": []
+          "ja": "お{金|かね}はかりません。",
+          "stellen": [],
+          "w": [["お金", "お{金|かね}"]]
         },
         {
           "de": "Richtig: Ein Geschenk soll verschickt werden.",
           "ja": "プレゼントをおくります。",
-          "stellen": [[1, "プレゼントをおくる"]]
+          "stellen": [[1, "プレゼントをおくる"]],
+          "w": [["友だち", "{友|とも}だち", "Freund", "friend"], ["物", "{物|もの}"]]
         },
         {
           "de": "Die Person trifft niemanden.",
-          "ja": "友だちは国にいます。",
-          "stellen": []
+          "ja": "{友|とも}だちは{国|くに}にいます。",
+          "stellen": [],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freund", "friend"],
+            ["会う", "{会|あ}う"],
+            ["国", "{国|くに}"]
+          ]
         },
         {
           "de": "Die Schokolade wird nur beigelegt.",
-          "ja": "チョコレートは中に入れました。",
-          "stellen": []
+          "ja": "チョコレートは{中|なか}に{入|い}れました。",
+          "stellen": [],
+          "w": [["買う", "{買|か}う"], ["中", "{中|なか}"], ["入れる", "{入|い}れる"]]
         }
       ]
     },
@@ -172,23 +180,27 @@
       "why": [
         {
           "de": "Buch und Fotos kommen nicht vor.",
-          "ja": "本は入れていません。",
-          "stellen": []
+          "ja": "{本|ほん}は{入|い}れていません。",
+          "stellen": [],
+          "w": [["本", "{本|ほん}"], ["入れる", "{入|い}れる"]]
         },
         {
           "de": "Geld liegt nicht drin.",
-          "ja": "お金は入れていません。",
-          "stellen": []
+          "ja": "お{金|かね}は{入|い}れていません。",
+          "stellen": [],
+          "w": [["お金", "お{金|かね}"], ["入れる", "{入|い}れる"]]
         },
         {
           "de": "Ein Hemd kommt nicht vor.",
           "ja": "シャツはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: Schokolade und ein Brief.",
           "ja": "チョコレートとてがみです。",
-          "stellen": [[2, "チョコレートとてがみ"]]
+          "stellen": [[2, "チョコレートとてがみ"]],
+          "w": []
         }
       ]
     },
@@ -204,22 +216,26 @@
         {
           "de": "Richtig: etwa eine Woche.",
           "ja": "いっしゅうかんぐらいです。",
-          "stellen": [[3, "いっしゅうかんぐらい"]]
+          "stellen": [[3, "いっしゅうかんぐらい"]],
+          "w": []
         },
         {
           "de": "Zwei Tage stehen nicht da.",
-          "ja": "二日ではありません。",
-          "stellen": []
+          "ja": "{二日|ふたか}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Ein Monat steht nicht da.",
-          "ja": "一か月ではありません。",
-          "stellen": []
+          "ja": "{一|いち}か{月|げつ}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Heute Abend ist zu früh.",
-          "ja": "今日は{着|つ}きません。",
-          "stellen": []
+          "ja": "{今日|きょう}は{着|つ}きません。",
+          "stellen": [],
+          "w": [["今日", "{今日|きょう}"], ["夜", "{夜|よる}"], ["着く", "{着|つ}く"]]
         }
       ]
     },
@@ -235,22 +251,26 @@
         {
           "de": "ちち schreibt man 父.",
           "ja": "ちちは父です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["父", "{父|ちち}"]]
         },
         {
           "de": "はは schreibt man 母.",
           "ja": "ははは母です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["母", "{母|はは}"]]
         },
         {
           "de": "Richtig: 友 liest man とも.",
           "ja": "友（とも）です。",
-          "stellen": [[1, "友"]]
+          "stellen": [[1, "友"]],
+          "w": [["友", "{友|とも}"]]
         },
         {
           "de": "ひと schreibt man 人.",
           "ja": "ひとは人です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["人", "{人|ひと}"]]
         }
       ]
     }

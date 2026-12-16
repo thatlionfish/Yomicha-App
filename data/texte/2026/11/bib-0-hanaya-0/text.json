@@ -81,22 +81,26 @@
         {
           "de": "Eine Schule kommt nicht vor.",
           "ja": "がっこうではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Ein Park kommt nicht vor.",
           "ja": "こうえんではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Hinter dem Haus steht nichts davon.",
           "ja": "うちのうしろではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: Er liegt vor dem Bahnhof.",
           "ja": "えきのまえです。",
-          "stellen": [[0, "えきのまえ"]]
+          "stellen": [[0, "えきのまえ"]],
+          "w": []
         }
       ]
     },
@@ -112,22 +116,26 @@
         {
           "de": "Richtig: Gekauft wurden Rosen.",
           "ja": "バラをかいました。",
-          "stellen": [[2, "バラをかいました"]]
+          "stellen": [[2, "バラをかいました"]],
+          "w": []
         },
         {
           "de": "Lilien gibt es, gekauft wurden sie nicht.",
           "ja": "ユリはかっていません。",
-          "stellen": [[1, "ユリ"]]
+          "stellen": [[1, "ユリ"]],
+          "w": []
         },
         {
           "de": "Kirschblüten kommen nicht vor.",
           "ja": "さくらはでてきません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Sonnenblumen kommen nicht vor.",
           "ja": "ひまわりはでてきません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     }

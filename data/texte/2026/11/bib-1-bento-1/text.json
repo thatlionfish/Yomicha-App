@@ -174,23 +174,27 @@
       "why": [
         {
           "de": "Von der Mutter steht nichts im Text – „ich“ macht die Lunchbox selbst.",
-          "ja": "お母さんのことは書いてありません。",
-          "stellen": [[0, "じぶんで"]]
+          "ja": "お{母|かあ}さんのことは{書|か}いてありません。",
+          "stellen": [[0, "じぶんで"]],
+          "w": [["お母さん", "お{母|かあ}さん"], ["書く", "{書|か}く"]]
         },
         {
           "de": "じぶんで heißt „selbst“: „Ich“ bereitet das Essen allein zu.",
           "ja": "「じぶんで」つくります。",
-          "stellen": [[0, "じぶんでおべんとうをつくります"]]
+          "stellen": [[0, "じぶんでおべんとうをつくります"]],
+          "w": []
         },
         {
           "de": "Lisa isst nur ein Ei davon und gibt einen Apfel – sie macht die Lunchbox nicht.",
-          "ja": "リサさんはたまごをもらった人です。",
-          "stellen": [[5, "たまごを一つあげました"]]
+          "ja": "リサさんはたまごをもらった{人|ひと}です。",
+          "stellen": [[5, "たまごを一つあげました"]],
+          "w": [["人", "{人|ひと}"]]
         },
         {
           "de": "Der Vater kommt im Text nicht vor.",
-          "ja": "お父さんのことは書いてありません。",
-          "stellen": [[0, "じぶんで"]]
+          "ja": "お{父|とう}さんのことは{書|か}いてありません。",
+          "stellen": [[0, "じぶんで"]],
+          "w": [["お父さん", "お{父|とう}さん"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -205,23 +209,27 @@
       "why": [
         {
           "de": "Das Ei gehört zur Lunchbox von heute.",
-          "ja": "たまごはおべんとうに入っていました。",
-          "stellen": [[2, "たまご"]]
+          "ja": "たまごはおべんとうに{入|はい}っていました。",
+          "stellen": [[2, "たまご"]],
+          "w": [["入る", "{入|はい}る"]]
         },
         {
           "de": "Die Tomate wird bei der Lunchbox mit aufgezählt.",
-          "ja": "トマトはおべんとうに入っていました。",
-          "stellen": [[2, "トマト"]]
+          "ja": "トマトはおべんとうに{入|はい}っていました。",
+          "stellen": [[2, "トマト"]],
+          "w": [["入る", "{入|はい}る"]]
         },
         {
           "de": "Das Fleisch hat „ich“ klein geschnitten und dazugetan.",
-          "ja": "にくも入れました。",
-          "stellen": [[3, "にくも小さく切って入れました"]]
+          "ja": "にくも{入|い}れました。",
+          "stellen": [[3, "にくも小さく切って入れました"]],
+          "w": [["入れる", "{入|い}れる"]]
         },
         {
           "de": "Den Apfel bekommt „ich“ erst mittags von Lisa.",
           "ja": "りんごはリサさんがくれました。",
-          "stellen": [[6, "りんごをくれました"]]
+          "stellen": [[6, "りんごをくれました"]],
+          "w": []
         }
       ]
     },
@@ -237,22 +245,26 @@
         {
           "de": "Das Sandwich ist der Plan von „ich“ für morgen.",
           "ja": "サンドイッチは、あしたの「わたし」のおべんとうです。",
-          "stellen": [[7, "あしたはサンドイッチにします"]]
+          "stellen": [[7, "あしたはサンドイッチにします"]],
+          "w": []
         },
         {
           "de": "Getauscht wurden Ei und Apfel, nicht Tomate und Fleisch.",
           "ja": "リサさんがもらったのはたまごです。",
-          "stellen": [[5, "たまごを一つあげました"]]
+          "stellen": [[5, "たまごを一つあげました"]],
+          "w": []
         },
         {
           "de": "Sie bekommt ein Ei, und りんご ist eine Frucht (くだもの).",
           "ja": "りんごはくだものです。",
-          "stellen": [[5, "たまごを一つ"], [6, "りんごをくれました"]]
+          "stellen": [[5, "たまごを一つ"], [6, "りんごをくれました"]],
+          "w": []
         },
         {
           "de": "Sie hat nur ein Ei bekommen, nicht alles.",
-          "ja": "もらったのは、たまご一つです。",
-          "stellen": [[5, "一つ"]]
+          "ja": "もらったのは、たまご{一|ひと}つです。",
+          "stellen": [[5, "一つ"]],
+          "w": [["食べる", "{食|た}べる"]]
         }
       ]
     },
@@ -268,22 +280,26 @@
         {
           "de": "毎 = まい, 日 = にち: まいにち (jeden Tag).",
           "ja": "「毎日」は「まいにち」と読みます。",
-          "stellen": [[0, "毎日"]]
+          "stellen": [[0, "毎日"]],
+          "w": [["毎日", "{毎日|まいにち}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "日 klingt in 毎日 nicht び.",
           "ja": "「び」とは読みません。",
-          "stellen": [[0, "毎日"]]
+          "stellen": [[0, "毎日"]],
+          "w": [["読む", "{読|よ}む"]]
         },
         {
           "de": "じつ ist hier nicht die Lesung von 日.",
           "ja": "「じつ」とは読みません。",
-          "stellen": [[0, "毎日"]]
+          "stellen": [[0, "毎日"]],
+          "w": [["読む", "{読|よ}む"]]
         },
         {
           "de": "ひ ist 日 allein (die Sonne, der Tag), in 毎日 heißt es にち.",
           "ja": "ここでは「ひ」ではなくて「にち」です。",
-          "stellen": [[0, "毎日"]]
+          "stellen": [[0, "毎日"]],
+          "w": []
         }
       ]
     }

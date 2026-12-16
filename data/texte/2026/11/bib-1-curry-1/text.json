@@ -165,23 +165,27 @@
       "why": [
         {
           "de": "Vertauschte Person: Das Fleisch hat der Vater gebraten.",
-          "ja": "にくをやいたのは父です。",
-          "stellen": [[2, "父がにくをやきました"]]
+          "ja": "にくをやいたのは{父|ちち}です。",
+          "stellen": [[2, "父がにくをやきました"]],
+          "w": [["父", "{父|ちち}"]]
         },
         {
           "de": "Vom Abwaschen steht nichts im Text.",
-          "ja": "さらのことは書いてありません。",
-          "stellen": [[2, "やさいを小さくきって"]]
+          "ja": "さらのことは{書|か}いてありません。",
+          "stellen": [[2, "やさいを小さくきって"]],
+          "w": [["書く", "{書|か}く"]]
         },
         {
           "de": "わたしがやさいを小さくきって – das Gemüse klein zu schneiden war meine Aufgabe.",
           "ja": "「わたし」はやさいをきりました。",
-          "stellen": [[2, "わたしがやさいを小さくきって"]]
+          "stellen": [[2, "わたしがやさいを小さくきって"]],
+          "w": []
         },
         {
           "de": "Salat gab es noch nicht – den will „ich“ erst nächste Woche machen.",
           "ja": "サラダは{来週|らいしゅう}つくりたいものです。",
-          "stellen": [[6, "来週は、サラダも"]]
+          "stellen": [[6, "来週は、サラダも"]],
+          "w": [["来週", "{来週|らいしゅう}"]]
         }
       ]
     },
@@ -196,23 +200,27 @@
       "why": [
         {
           "de": "Sie sagte おいしい und aß sogar zwei Teller davon.",
-          "ja": "母は「おいしい」といって、二はい食べました。",
-          "stellen": [[5, "二はいも食べました"]]
+          "ja": "{母|はは}は「おいしい」といって、{二|に}はい{食|た}べました。",
+          "stellen": [[5, "二はいも食べました"]],
+          "w": [["思う", "{思|おも}う"], ["母", "{母|はは}"], ["食べる", "{食|た}べる"]]
         },
         {
           "de": "Etwas scharf war das Curry, aber die Mutter hat zwei Teller gegessen.",
-          "ja": "すこしからいあじでしたが、母は食べました。",
-          "stellen": [[4, "すこしからい"], [5, "二はいも食べました"]]
+          "ja": "すこしからいあじでしたが、{母|はは}は{食|た}べました。",
+          "stellen": [[4, "すこしからい"], [5, "二はいも食べました"]],
+          "w": [["食べる", "{食|た}べる"], ["思う", "{思|おも}う"], ["母", "{母|はは}"]]
         },
         {
           "de": "Süß war es nicht, sondern etwas scharf – und es hat ihr geschmeckt.",
           "ja": "あまくありません。すこしからいあじでした。",
-          "stellen": [[4, "すこしからい"]]
+          "stellen": [[4, "すこしからい"]],
+          "w": [["思う", "{思|おも}う"]]
         },
         {
           "de": "Von kaltem Essen ist nicht die Rede.",
-          "ja": "つめたいとは書いてありません。",
-          "stellen": [[5, "「おいしい」"]]
+          "ja": "つめたいとは{書|か}いてありません。",
+          "stellen": [[5, "「おいしい」"]],
+          "w": [["思う", "{思|おも}う"], ["書く", "{書|か}く"]]
         }
       ]
     },
@@ -227,23 +235,27 @@
       "why": [
         {
           "de": "Die Mutter kocht hier nicht – sie isst und lobt das Curry.",
-          "ja": "母はカレーを食べた人です。",
-          "stellen": [[5, "母は「おいしい」"]]
+          "ja": "{母|はは}はカレーを{食|た}べた{人|ひと}です。",
+          "stellen": [[5, "母は「おいしい」"]],
+          "w": [["母", "{母|はは}"], ["食べる", "{食|た}べる"], ["人", "{人|ひと}"]]
         },
         {
           "de": "„Ich“ habe nur letzte Woche mitgeholfen.",
           "ja": "「わたし」は{先週|せんしゅう}てつだいました。",
-          "stellen": [[1, "わたしもてつだいました"]]
+          "stellen": [[1, "わたしもてつだいました"]],
+          "w": [["先週", "{先週|せんしゅう}"]]
         },
         {
           "de": "日曜日は父がごはんをつくる日です – der Sonntag ist der Kochtag des Vaters.",
-          "ja": "{日曜日|にちようび}は父がごはんをつくります。",
-          "stellen": [[0, "父がごはんをつくる日"]]
+          "ja": "{日曜日|にちようび}は{父|ちち}がごはんをつくります。",
+          "stellen": [[0, "父がごはんをつくる日"]],
+          "w": [["父", "{父|ちち}"], ["日曜日", "{日曜日|にちようび}"]]
         },
         {
           "de": "Die Mutter wird beim Kochen gar nicht erwähnt.",
-          "ja": "母はりょうりをしていません。",
-          "stellen": [[0, "父がごはんをつくる"]]
+          "ja": "{母|はは}はりょうりをしていません。",
+          "stellen": [[0, "父がごはんをつくる"]],
+          "w": [["母", "{母|はは}"]]
         }
       ]
     },
@@ -259,22 +271,26 @@
         {
           "de": "はは ist die Mutter (母).",
           "ja": "「はは」は「母」です。",
-          "stellen": [[0, "父"]]
+          "stellen": [[0, "父"]],
+          "w": [["母", "{母|はは}"]]
         },
         {
           "de": "父 liest man ちち, wenn man vom eigenen Vater spricht.",
           "ja": "「父」は「ちち」と読みます。",
-          "stellen": [[0, "父"]]
+          "stellen": [[0, "父"]],
+          "w": [["父", "{父|ちち}"], ["読む", "{読|よ}む"]]
         },
         {
           "de": "あに ist der ältere Bruder.",
           "ja": "「あに」はおにいさんのことです。",
-          "stellen": [[0, "父"]]
+          "stellen": [[0, "父"]],
+          "w": []
         },
         {
           "de": "あね ist die ältere Schwester.",
           "ja": "「あね」はおねえさんのことです。",
-          "stellen": [[0, "父"]]
+          "stellen": [[0, "父"]],
+          "w": []
         }
       ]
     }

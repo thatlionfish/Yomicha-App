@@ -138,22 +138,26 @@
         {
           "de": "Einmal steht nicht da.",
           "ja": "いっかいではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: dreimal.",
           "ja": "{週|しゅう}に{三回|さんかい}です。",
-          "stellen": [[0, "週に三回"]]
+          "stellen": [[0, "週に三回"]],
+          "w": [["週", "{週|しゅう}"]]
         },
         {
           "de": "Fünf ist die Uhrzeit.",
-          "ja": "五は時間です。",
-          "stellen": []
+          "ja": "{五|ご}は{時間|じかん}です。",
+          "stellen": [],
+          "w": [["時間", "{時間|じかん}"]]
         },
         {
           "de": "Neun ist die Uhrzeit.",
-          "ja": "九は時間です。",
-          "stellen": []
+          "ja": "{九|きゅう}は{時間|じかん}です。",
+          "stellen": [],
+          "w": [["時間", "{時間|じかん}"]]
         }
       ]
     },
@@ -169,22 +173,31 @@
         {
           "de": "Gekocht wird nicht.",
           "ja": "つくるしごとではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Spülen kommt nicht vor.",
-          "ja": "さらの話はありません。",
-          "stellen": []
+          "ja": "さらの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
         },
         {
           "de": "Die Namen werden gelernt, nicht geschrieben.",
           "ja": "おぼえるだけです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: Wasser servieren und Speisen tragen.",
           "ja": "りょうりをはこびます。",
-          "stellen": [[2, "りょうりをはこびます"]]
+          "stellen": [[2, "りょうりをはこびます"]],
+          "w": [
+            ["食べ物", "{食|た}べ{物|もの}"],
+            ["水", "{水|みず}"],
+            ["持つ", "{持|も}つ"],
+            ["行く", "{行|い}く"]
+          ]
         }
       ]
     },
@@ -199,23 +212,30 @@
       "why": [
         {
           "de": "Richtig: die Namen auf der Karte.",
-          "ja": "メニューの名前です。",
-          "stellen": [[3, "メニューの名前"]]
+          "ja": "メニューの{名前|なまえ}です。",
+          "stellen": [[3, "メニューの名前"]],
+          "w": [["料理", "{料理|りょうり}"], ["名前", "{名前|なまえ}"]]
         },
         {
           "de": "Gearbeitet wird abends.",
           "ja": "しごとはゆうがたです。",
-          "stellen": []
+          "stellen": [],
+          "w": [["早い", "{早|はや}い"], ["起きる", "{起|お}きる"]]
         },
         {
           "de": "Briefe kommen nicht vor.",
           "ja": "てがみはありません。",
-          "stellen": []
+          "stellen": [],
+          "w": [
+            ["日本語", "{日本語|にほんご}", "Japanisch", "Japanese"],
+            ["書く", "{書|か}く"]
+          ]
         },
         {
           "de": "Geld kommt nicht vor.",
-          "ja": "お金の話はありません。",
-          "stellen": []
+          "ja": "お{金|かね}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["お金", "お{金|かね}"], ["数える", "{数|かぞ}える"], ["話", "{話|はなし}"]]
         }
       ]
     },
@@ -231,22 +251,26 @@
         {
           "de": "きゅうじつ schreibt man 休日.",
           "ja": "きゅうじつは休日です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["休日", "{休日|きゅうじつ}", "freier Tag", "day off"]]
         },
         {
           "de": "くがつ schreibt man 九月.",
           "ja": "くがつは九月です。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: 九時 liest man くじ.",
           "ja": "九時（くじ）です。",
-          "stellen": [[1, "九時"]]
+          "stellen": [[1, "九時"]],
+          "w": []
         },
         {
           "de": "ここのつ schreibt man 九つ.",
           "ja": "ここのつは九つです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     }

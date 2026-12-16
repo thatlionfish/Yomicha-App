@@ -146,22 +146,26 @@
         {
           "de": "Der Ort bleibt gleich.",
           "ja": "ばしょはおなじです。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Es bleibt morgen.",
-          "ja": "日はあしたです。",
-          "stellen": []
+          "ja": "{日|ひ}はあしたです。",
+          "stellen": [],
+          "w": [["日", "{日|ひ}"]]
         },
         {
           "de": "Vom Essen ist keine Rede.",
-          "ja": "りょうりの話はありません。",
-          "stellen": []
+          "ja": "りょうりの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
         },
         {
           "de": "Richtig: die Uhrzeit.",
-          "ja": "時間がかわりました。",
-          "stellen": [[2, "時間が六時から七時に"]]
+          "ja": "{時間|じかん}がかわりました。",
+          "stellen": [[2, "時間が六時から七時に"]],
+          "w": [["始まる", "{始|はじ}まる"], ["時間", "{時間|じかん}"]]
         }
       ]
     },
@@ -176,23 +180,27 @@
       "why": [
         {
           "de": "Richtig: jetzt ab sieben.",
-          "ja": "七時からです。",
-          "stellen": [[2, "七時にかわりました"]]
+          "ja": "{七時|ななじ}からです。",
+          "stellen": [[2, "七時にかわりました"]],
+          "w": []
         },
         {
           "de": "Sechs war die alte Zeit.",
-          "ja": "六時は前の時間です。",
-          "stellen": []
+          "ja": "{六時|ろくじ}は{前|まえ}の{時間|じかん}です。",
+          "stellen": [],
+          "w": [["前", "{前|まえ}"], ["時間", "{時間|じかん}"]]
         },
         {
           "de": "Fünf steht nicht da.",
-          "ja": "五時ではありません。",
-          "stellen": []
+          "ja": "{五時|ごじ}ではありません。",
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Acht steht nicht da.",
-          "ja": "八時ではありません。",
-          "stellen": []
+          "ja": "{八時|はちじ}ではありません。",
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -207,23 +215,27 @@
       "why": [
         {
           "de": "Nichts soll mitgebracht werden.",
-          "ja": "{持|も}って行きません。",
-          "stellen": []
+          "ja": "{持|も}って{行|い}きません。",
+          "stellen": [],
+          "w": [["持つ", "{持|も}つ"], ["行く", "{行|い}く"]]
         },
         {
           "de": "Richtig: Man muss nichts mitbringen.",
           "ja": "いりません。",
-          "stellen": [[4, "いりません"]]
+          "stellen": [[4, "いりません"]],
+          "w": [["持つ", "{持|も}つ"], ["行く", "{行|い}く"]]
         },
         {
           "de": "Das wird nicht verlangt.",
-          "ja": "電話は書いてありません。",
-          "stellen": []
+          "ja": "{電話|でんわ}は{書|か}いてありません。",
+          "stellen": [],
+          "w": [["電話", "{電話|でんわ}"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Getränke werden besorgt.",
           "ja": "こちらでかいます。",
-          "stellen": []
+          "stellen": [],
+          "w": [["飲みもの", "{飲|の}みもの", "Getränk", "drink"]]
         }
       ]
     },
@@ -239,22 +251,26 @@
         {
           "de": "やまなか schreibt man 山中.",
           "ja": "やまなかは山中です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["山中", "{山中|やまなか}"]]
         },
         {
           "de": "なかた schreibt man 中田.",
           "ja": "なかたは中田です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["中田", "{中田|なかた}"]]
         },
         {
           "de": "Richtig: 田中 liest man たなか.",
           "ja": "田中（たなか）です。",
-          "stellen": [[0, "田中"]]
+          "stellen": [[0, "田中"]],
+          "w": [["田中", "{田中|たなか}"]]
         },
         {
           "de": "たうえ schreibt man 田上.",
           "ja": "たうえは田上です。",
-          "stellen": []
+          "stellen": [],
+          "w": [["田上", "{田上|たがみ}"]]
         }
       ]
     }

@@ -114,22 +114,26 @@
         {
           "de": "Beides ist vertauscht: Das Zimmer ist eng statt weit und hell statt dunkel.",
           "ja": "へやはひろくないです。くらくもないです。",
-          "stellen": [[0, "せまいですが、あかるい"]]
+          "stellen": [[0, "せまいですが、あかるい"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: hell stimmt, aber das Zimmer ist eng (せまい), nicht weit.",
           "ja": "あかるいはあっています。でも、ひろくないです。せまいです。",
-          "stellen": [[0, "せまいですが、あかるい"]]
+          "stellen": [[0, "せまいですが、あかるい"]],
+          "w": []
         },
         {
           "de": "Nur halb richtig: klein stimmt, aber das Zimmer ist hell (あかるい), nicht dunkel.",
           "ja": "ちいさいはあっています。でも、くらくないです。あかるいです。",
-          "stellen": [[0, "あかるい"]]
+          "stellen": [[0, "あかるい"]],
+          "w": []
         },
         {
           "de": "せまい bedeutet eng, also klein – und hell (あかるい) steht wörtlich da.",
           "ja": "「せまい」は「ちいさい」とだいたいおなじです。へやはあかるいです。",
-          "stellen": [[0, "せまいですが、あかるい"]]
+          "stellen": [[0, "せまいですが、あかるい"]],
+          "w": []
         }
       ]
     },
@@ -145,22 +149,26 @@
         {
           "de": "ほんをよみます – abends wird beim Teetrinken gelesen.",
           "ja": "よるは、おちゃをのみながら、ほんをよみます。",
-          "stellen": [[4, "ほんをよみます"]]
+          "stellen": [[4, "ほんをよみます"]],
+          "w": []
         },
         {
           "de": "Ein Fernseher kommt im Text nicht vor.",
           "ja": "テレビはでてきません。ほんをよみます。",
-          "stellen": [[4, "ほんをよみます"]]
+          "stellen": [[4, "ほんをよみます"]],
+          "w": []
         },
         {
           "de": "Von Briefen steht nichts da – abends wird gelesen, nicht geschrieben.",
           "ja": "てがみはかきません。ほんをよみます。",
-          "stellen": [[4, "ほんをよみます"]]
+          "stellen": [[4, "ほんをよみます"]],
+          "w": []
         },
         {
           "de": "Getrunken wird Tee (おちゃ), nicht Kaffee, und vom Zubereiten ist nicht die Rede.",
           "ja": "コーヒーではありません。おちゃをのんで、ほんをよみます。",
-          "stellen": [[4, "おちゃをのみながら"]]
+          "stellen": [[4, "おちゃをのみながら"]],
+          "w": []
         }
       ]
     }

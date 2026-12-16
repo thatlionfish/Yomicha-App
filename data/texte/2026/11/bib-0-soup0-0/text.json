@@ -74,22 +74,26 @@
         {
           "de": "Salat wird nicht gemacht.",
           "ja": "サラダではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: Es wird Suppe gekocht.",
           "ja": "スープです。",
-          "stellen": [[0, "スープ"]]
+          "stellen": [[0, "スープ"]],
+          "w": []
         },
         {
           "de": "Brot wird nicht gebacken.",
           "ja": "パンではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Kuchen wird nicht gebacken.",
           "ja": "ケーキではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         }
       ]
     },
@@ -105,22 +109,26 @@
         {
           "de": "Zucker kommt nicht vor.",
           "ja": "さとうではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Wasser kommt schon vorher.",
           "ja": "みずはさきにいれます。",
-          "stellen": [[2, "みずをいれます"]]
+          "stellen": [[2, "みずをいれます"]],
+          "w": []
         },
         {
           "de": "Eier kommen nicht vor.",
           "ja": "たまごではありません。",
-          "stellen": []
+          "stellen": [],
+          "w": []
         },
         {
           "de": "Richtig: Zum Schluss etwas Salz.",
           "ja": "しおをいれます。",
-          "stellen": [[3, "しお"]]
+          "stellen": [[3, "しお"]],
+          "w": []
         }
       ]
     }
