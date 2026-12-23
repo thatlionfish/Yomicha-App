@@ -4,8 +4,7 @@
   "allgemein": "Aufgabenstellung",
   "wortschatz": "Kanji und Wortschatz (文字・語彙)",
   "grammatik": "Grammatik (文法)",
-  "lesen": "Lesen (読解)",
-  "hoeren": "Hören (聴解)"
+  "lesen": "Lesen (読解)"
  },
  "formeln": [
   {
@@ -589,139 +588,243 @@
    ]
   },
   {
-   "id": "hoeren-als-naechstes",
-   "teil": "hoeren",
-   "ja": "{男|おとこ}の{人|ひと}はこのあと{何|なに}をしますか。",
-   "de": "Was macht der Mann als Nächstes?",
-   "tipp": "Aufgaben verstehen (課題理解): Pläne ändern sich im Gespräch oft – zählt, was am Ende beschlossen wird.",
+   "id": "thema",
+   "teil": "lesen",
+   "ja": "この{文章|ぶんしょう}は{何|なに}について{述|の}べているか。",
+   "de": "Worum geht es in diesem Text?",
+   "tipp": "Gesucht ist das Thema des ganzen Textes. Eine Antwort, die nur zu einem Absatz passt, ist zu eng.",
    "schluessel": [
-    {
-     "w": "男の人",
-     "r": "おとこのひと",
-     "de": "der Mann"
-    },
-    {
-     "w": "このあと",
-     "r": "このあと",
-     "de": "danach, als Nächstes"
-    }
-   ]
-  },
-  {
-   "id": "hoeren-zuerst",
-   "teil": "hoeren",
-   "ja": "{女|おんな}の{人|ひと}はまず{何|なに}をしなければなりませんか。",
-   "de": "Was muss die Frau zuerst tun?",
-   "tipp": "まず = zuerst. Merke dir die Reihenfolge, die im Gespräch genannt wird.",
-   "schluessel": [
-    {
-     "w": "女の人",
-     "r": "おんなのひと",
-     "de": "die Frau"
-    },
-    {
-     "w": "まず",
-     "r": "まず",
-     "de": "zuerst"
-    }
-   ]
-  },
-  {
-   "id": "hoeren-grund",
-   "teil": "hoeren",
-   "ja": "{女|おんな}の{人|ひと}はどうして{引|ひ}っ{越|こ}すと{言|い}っていますか。",
-   "de": "Warum, sagt die Frau, zieht sie um?",
-   "tipp": "Punkte verstehen (ポイント理解): Die Frage nennt genau, worauf du achten sollst – hier den Grund.",
-   "schluessel": [
-    {
-     "w": "と言っていますか",
-     "r": "といっていますか",
-     "de": "sagt sie / sagt er (dass …)?"
-    }
-   ]
-  },
-  {
-   "id": "hoeren-worueber",
-   "teil": "hoeren",
-   "ja": "{二人|ふたり}は{何|なに}について{話|はな}していますか。",
-   "de": "Worüber sprechen die beiden?",
-   "tipp": "Überblick (概要理解): Nicht an Einzelheiten festhalten – worum geht es insgesamt?",
-   "schluessel": [
-    {
-     "w": "二人",
-     "r": "ふたり",
-     "de": "die beiden"
-    },
     {
      "w": "何について",
      "r": "なにについて",
      "de": "worüber"
-    }
-   ]
-  },
-  {
-   "id": "hoeren-meinung",
-   "teil": "hoeren",
-   "ja": "{男|おとこ}の{人|ひと}は、{新|あたら}しい{制度|せいど}についてどう{思|おも}っていますか。",
-   "de": "Was hält der Mann von dem neuen System?",
-   "tipp": "どう思っていますか = was denkt er darüber. Achte auf Wendungen wie けど, ただ, とはいえ.",
-   "schluessel": [
-    {
-     "w": "どう思っていますか",
-     "r": "どうおもっていますか",
-     "de": "was denkt er/sie darüber?"
-    }
-   ]
-  },
-  {
-   "id": "hoeren-nichts-gedruckt",
-   "teil": "hoeren",
-   "ja": "{問題|もんだい}{用|よう}{紙|し}に{何|なに}も{印刷|いんさつ}されていません。",
-   "de": "Auf dem Aufgabenblatt ist nichts gedruckt.",
-   "tipp": "Bei diesem Hörteil gibt es keine Bilder und keine Antworten auf dem Blatt – Notizen machen hilft.",
-   "schluessel": [
-    {
-     "w": "問題用紙",
-     "r": "もんだいようし",
-     "de": "Aufgabenblatt"
     },
     {
-     "w": "印刷",
-     "r": "いんさつ",
-     "de": "Druck, gedruckt"
+     "w": "述べている",
+     "r": "のべている",
+     "de": "darlegen, äußern"
     }
+   ],
+   "nah": [
+    "autor-sagt",
+    "autor-hauptsache"
    ]
   },
   {
-   "id": "hoeren-reaktion",
-   "teil": "hoeren",
-   "ja": "まず{文|ぶん}を{聞|き}いてください。それから、それに{対|たい}する{返事|へんじ}を{聞|き}いて、{最|もっと}もよいものを{一|ひと}つ{選|えら}んでください。",
-   "de": "Hör zuerst den Satz. Hör dann die Antworten darauf und wähle die passendste.",
-   "tipp": "Schnelle Reaktion (即時応答): kurze Alltagssätze – achte auf Höflichkeit und wer was tun will.",
+   "id": "mail-zweck",
+   "teil": "lesen",
+   "ja": "このメールの{一番|いちばん}の{目的|もくてき}は{何|なに}か。",
+   "de": "Was ist der Hauptzweck dieser Mail?",
+   "tipp": "Geschäftsmails beginnen mit Höflichkeit. Der Zweck steht meist nach さて oder bei お願い und お知らせ.",
    "schluessel": [
     {
-     "w": "それに対する",
-     "r": "それにたいする",
-     "de": "darauf (bezogen)"
+     "w": "目的",
+     "r": "もくてき",
+     "de": "Zweck, Ziel"
     },
     {
-     "w": "返事",
-     "r": "へんじ",
-     "de": "Antwort, Erwiderung"
+     "w": "一番",
+     "r": "いちばん",
+     "de": "am meisten, Haupt-"
     }
    ]
   },
   {
-   "id": "hoeren-beide-waehlen",
-   "teil": "hoeren",
-   "ja": "{二人|ふたり}はどれを{選|えら}びましたか。",
-   "de": "Welche haben die beiden gewählt?",
-   "tipp": "Gesamtverständnis (統合理解): Mehrere Möglichkeiten werden genannt – höre bis zum Schluss, was gewählt wird.",
+   "id": "grund-autor",
+   "teil": "lesen",
+   "ja": "{筆者|ひっしゃ}がそう{考|かんが}えるのはなぜか。",
+   "de": "Warum denkt der Autor das?",
+   "tipp": "〜のはなぜか fragt nach dem Grund für das, was davor steht. Achte auf から, ので und ためだ.",
    "schluessel": [
     {
-     "w": "選びました",
-     "r": "えらびました",
-     "de": "gewählt haben"
+     "w": "のはなぜか",
+     "r": "のはなぜか",
+     "de": "warum ist es so, dass …?"
+    }
+   ]
+  },
+  {
+   "id": "autor-gefuehl",
+   "teil": "lesen",
+   "ja": "このときの{筆者|ひっしゃ}の{気持|きも}ちに{最|もっと}も{近|ちか}いものはどれか。",
+   "de": "Was kommt dem Gefühl des Autors in diesem Moment am nächsten?",
+   "tipp": "Kommt in Essays vor. Das Gefühl steht oft nicht direkt da, sondern zeigt sich in dem, was jemand tut.",
+   "schluessel": [
+    {
+     "w": "気持ち",
+     "r": "きもち",
+     "de": "Gefühl"
+    },
+    {
+     "w": "このとき",
+     "r": "このとき",
+     "de": "in diesem Moment"
+    }
+   ],
+   "nah": [
+    "autor-meinung"
+   ]
+  },
+  {
+   "id": "autor-problem",
+   "teil": "lesen",
+   "ja": "{筆者|ひっしゃ}は{何|なに}が{問題|もんだい}だと{述|の}べているか。",
+   "de": "Was ist laut dem Autor das Problem?",
+   "tipp": "Das Problem steht meist nach しかし oder ところが, die Lösung erst danach.",
+   "schluessel": [
+    {
+     "w": "問題",
+     "r": "もんだい",
+     "de": "Problem; auch: Aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "autor-vorschlag",
+   "teil": "lesen",
+   "ja": "{筆者|ひっしゃ}が{提案|ていあん}していることは{何|なに}か。",
+   "de": "Was schlägt der Autor vor?",
+   "tipp": "Vorschläge erkennst du an 〜べきだ, 〜てはどうか und 〜必要がある.",
+   "schluessel": [
+    {
+     "w": "提案",
+     "r": "ていあん",
+     "de": "Vorschlag"
+    }
+   ]
+  },
+  {
+   "id": "beispiel",
+   "teil": "lesen",
+   "ja": "{筆者|ひっしゃ}が{例|れい}として{挙|あ}げているものはどれか。",
+   "de": "Was nennt der Autor als Beispiel?",
+   "tipp": "Suche nach 例えば, など und 〜といった.",
+   "schluessel": [
+    {
+     "w": "例として",
+     "r": "れいとして",
+     "de": "als Beispiel"
+    },
+    {
+     "w": "挙げている",
+     "r": "あげている",
+     "de": "nennen, anführen"
+    }
+   ]
+  },
+  {
+   "id": "a-b-unterschied",
+   "teil": "lesen",
+   "ja": "AとBの{意見|いけん}が{異|こと}なる{点|てん}は{何|なに}か。",
+   "de": "In welchem Punkt sind A und B verschiedener Meinung?",
+   "tipp": "Merke dir zu A und B je einen Satz mit der Meinung und vergleiche erst dann die Antworten.",
+   "schluessel": [
+    {
+     "w": "意見",
+     "r": "いけん",
+     "de": "Meinung"
+    },
+    {
+     "w": "異なる",
+     "r": "ことなる",
+     "de": "sich unterscheiden"
+    }
+   ]
+  },
+  {
+   "id": "autor-haltung",
+   "teil": "lesen",
+   "ja": "{筆者|ひっしゃ}は、この{意見|いけん}に{対|たい}してどのような{立場|たちば}をとっているか。",
+   "de": "Welche Haltung hat der Autor zu dieser Meinung?",
+   "tipp": "Dafür, dagegen oder teils, teils? 確かに〜。しかし… heißt: erst zustimmen, dann widersprechen.",
+   "schluessel": [
+    {
+     "w": "に対して",
+     "r": "にたいして",
+     "de": "gegenüber, zu"
+    },
+    {
+     "w": "立場",
+     "r": "たちば",
+     "de": "Standpunkt, Haltung"
+    }
+   ],
+   "nah": [
+    "autor-wie-denkt",
+    "autor-meinung"
+   ]
+  },
+  {
+   "id": "titel",
+   "teil": "lesen",
+   "ja": "この{文章|ぶんしょう}の{題|だい}として{最|もっと}も{適当|てきとう}なものはどれか。",
+   "de": "Welcher Titel passt am besten zu diesem Text?",
+   "tipp": "Der Titel muss zum ganzen Text passen, nicht nur zum Anfang.",
+   "schluessel": [
+    {
+     "w": "文章の題",
+     "r": "ぶんしょうのだい",
+     "de": "Titel des Textes"
+    }
+   ],
+   "nah": [
+    "thema"
+   ]
+  },
+  {
+   "id": "kosten",
+   "teil": "lesen",
+   "ja": "{田中|たなか}さんは{全部|ぜんぶ}でいくら{払|はら}わなければならないか。",
+   "de": "Wie viel muss Herr Tanaka insgesamt zahlen?",
+   "tipp": "Achte auf Ermäßigungen (割引), Preise für Mitglieder und das Kleingedruckte nach ※.",
+   "schluessel": [
+    {
+     "w": "全部で",
+     "r": "ぜんぶで",
+     "de": "insgesamt"
+    },
+    {
+     "w": "いくら",
+     "r": "いくら",
+     "de": "wie viel (Geld)"
+    },
+    {
+     "w": "払わなければならない",
+     "r": "はらわなければならない",
+     "de": "zahlen müssen"
+    }
+   ]
+  },
+  {
+   "id": "bis-wann",
+   "teil": "lesen",
+   "ja": "いつまでに{申|もう}し{込|こ}まなければならないか。",
+   "de": "Bis wann muss man sich anmelden?",
+   "tipp": "〜までに = spätestens bis. Der Anmeldeschluss (締め切り) liegt oft vor dem Tag selbst.",
+   "schluessel": [
+    {
+     "w": "いつまでに",
+     "r": "いつまでに",
+     "de": "bis wann"
+    }
+   ]
+  },
+  {
+   "id": "bedingung",
+   "teil": "lesen",
+   "ja": "{次|つぎ}の{条件|じょうけん}に{合|あ}うものはいくつあるか。",
+   "de": "Wie viele erfüllen die folgenden Bedingungen?",
+   "tipp": "Geh jede Bedingung einzeln durch und streiche, was nicht passt. Zähle erst am Ende.",
+   "schluessel": [
+    {
+     "w": "条件",
+     "r": "じょうけん",
+     "de": "Bedingung"
+    },
+    {
+     "w": "いくつ",
+     "r": "いくつ",
+     "de": "wie viele"
     }
    ]
   }

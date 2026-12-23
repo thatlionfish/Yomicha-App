@@ -3,8 +3,7 @@
   "allgemein": "Instructions",
   "wortschatz": "Kanji and vocabulary (文字・語彙)",
   "grammatik": "Grammar (文法)",
-  "lesen": "Reading (読解)",
-  "hoeren": "Listening (聴解)"
+  "lesen": "Reading (読解)"
  },
  "formeln": {
   "anweisung-lesen": {
@@ -249,65 +248,104 @@
     "どうすればよいか": "what should one do?"
    }
   },
-  "hoeren-als-naechstes": {
-   "bedeutung": "What will the man do next?",
-   "tipp": "Task comprehension (課題理解): plans often change during the talk – what counts is the final decision.",
+  "thema": {
+   "bedeutung": "What is this text about?",
+   "tipp": "You need the topic of the whole text. An answer that fits only one paragraph is too narrow.",
    "woerter": {
-    "男の人": "the man",
-    "このあと": "after this, next"
+    "何について": "about what",
+    "述べている": "to state, to express"
    }
   },
-  "hoeren-zuerst": {
-   "bedeutung": "What does the woman have to do first?",
-   "tipp": "まず = first. Remember the order mentioned in the conversation.",
+  "mail-zweck": {
+   "bedeutung": "What is the main purpose of this email?",
+   "tipp": "Business emails open with polite phrases. The purpose usually comes after さて or near お願い and お知らせ.",
    "woerter": {
-    "女の人": "the woman",
-    "まず": "first"
+    "目的": "purpose, aim",
+    "一番": "most, main"
    }
   },
-  "hoeren-grund": {
-   "bedeutung": "Why does the woman say she is moving?",
-   "tipp": "Point comprehension (ポイント理解): the question says exactly what to listen for – here the reason.",
+  "grund-autor": {
+   "bedeutung": "Why does the author think so?",
+   "tipp": "〜のはなぜか asks for the reason for what comes before it. Look for から, ので and ためだ.",
    "woerter": {
-    "と言っていますか": "does she/he say (that …)?"
+    "のはなぜか": "why is it that …?"
    }
   },
-  "hoeren-worueber": {
-   "bedeutung": "What are the two talking about?",
-   "tipp": "Overview (概要理解): don’t cling to details – what is it about as a whole?",
+  "autor-gefuehl": {
+   "bedeutung": "Which is closest to how the author feels at this moment?",
+   "tipp": "Found in essays. The feeling is often not stated directly but shows in what someone does.",
    "woerter": {
-    "二人": "the two people",
-    "何について": "about what"
+    "気持ち": "feeling",
+    "このとき": "at this moment"
    }
   },
-  "hoeren-meinung": {
-   "bedeutung": "What does the man think of the new system?",
-   "tipp": "どう思っていますか = what does he think. Listen for phrases like けど, ただ, とはいえ.",
+  "autor-problem": {
+   "bedeutung": "What does the author say is the problem?",
+   "tipp": "The problem usually comes after しかし or ところが, the solution only after that.",
    "woerter": {
-    "どう思っていますか": "what does he/she think?"
+    "問題": "problem; also: question"
    }
   },
-  "hoeren-nichts-gedruckt": {
-   "bedeutung": "Nothing is printed on the question sheet.",
-   "tipp": "In this listening part there are no pictures and no answers on the sheet – taking notes helps.",
+  "autor-vorschlag": {
+   "bedeutung": "What does the author suggest?",
+   "tipp": "You can spot suggestions by 〜べきだ, 〜てはどうか and 〜必要がある.",
    "woerter": {
-    "問題用紙": "question sheet",
-    "印刷": "print"
+    "提案": "proposal, suggestion"
    }
   },
-  "hoeren-reaktion": {
-   "bedeutung": "First listen to the sentence. Then listen to the replies and choose the most fitting one.",
-   "tipp": "Quick response (即時応答): short everyday sentences – watch politeness and who wants to do what.",
+  "beispiel": {
+   "bedeutung": "What does the author give as an example?",
+   "tipp": "Look for 例えば, など and 〜といった.",
    "woerter": {
-    "それに対する": "to that",
-    "返事": "reply, answer"
+    "例として": "as an example",
+    "挙げている": "to give, to cite"
    }
   },
-  "hoeren-beide-waehlen": {
-   "bedeutung": "Which did the two choose?",
-   "tipp": "Integrated comprehension (統合理解): several options are mentioned – listen to the end to hear which is chosen.",
+  "a-b-unterschied": {
+   "bedeutung": "On which point do A and B disagree?",
+   "tipp": "Note one sentence with the opinion of A and one of B, and only then compare the answers.",
    "woerter": {
-    "選びました": "chose"
+    "意見": "opinion",
+    "異なる": "to differ"
+   }
+  },
+  "autor-haltung": {
+   "bedeutung": "What position does the author take on this opinion?",
+   "tipp": "For, against or partly both? 確かに〜。しかし… means: agree first, then object.",
+   "woerter": {
+    "に対して": "towards, regarding",
+    "立場": "position, stance"
+   }
+  },
+  "titel": {
+   "bedeutung": "Which title fits this text best?",
+   "tipp": "The title must fit the whole text, not just the beginning.",
+   "woerter": {
+    "文章の題": "title of the text"
+   }
+  },
+  "kosten": {
+   "bedeutung": "How much must Mr Tanaka pay in total?",
+   "tipp": "Watch for discounts (割引), member prices and the small print after ※.",
+   "woerter": {
+    "全部で": "in total",
+    "いくら": "how much (money)",
+    "払わなければならない": "must pay"
+   }
+  },
+  "bis-wann": {
+   "bedeutung": "By when do you have to apply?",
+   "tipp": "〜までに = no later than. The deadline (締め切り) is often before the day itself.",
+   "woerter": {
+    "いつまでに": "by when"
+   }
+  },
+  "bedingung": {
+   "bedeutung": "How many meet the following conditions?",
+   "tipp": "Go through each condition one by one and cross out what does not fit. Count only at the end.",
+   "woerter": {
+    "条件": "condition",
+    "いくつ": "how many"
    }
   }
  }

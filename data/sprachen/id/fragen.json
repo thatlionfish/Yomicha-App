@@ -3,8 +3,7 @@
   "allgemein": "Petunjuk soal",
   "wortschatz": "Kanji dan kosakata (文字・語彙)",
   "grammatik": "Tata bahasa (文法)",
-  "lesen": "Membaca (読解)",
-  "hoeren": "Menyimak (聴解)"
+  "lesen": "Membaca (読解)"
  },
  "formeln": {
   "anweisung-lesen": {
@@ -249,65 +248,104 @@
     "どうすればよいか": "sebaiknya bagaimana?"
    }
   },
-  "hoeren-als-naechstes": {
-   "bedeutung": "Apa yang akan dilakukan laki-laki itu selanjutnya?",
-   "tipp": "Pemahaman tugas (課題理解): rencana sering berubah dalam percakapan – yang dihitung keputusan terakhir.",
+  "thema": {
+   "bedeutung": "Teks ini membahas tentang apa?",
+   "tipp": "Yang dicari adalah topik seluruh teks. Jawaban yang hanya cocok dengan satu paragraf terlalu sempit.",
    "woerter": {
-    "男の人": "laki-laki itu",
-    "このあと": "setelah ini, selanjutnya"
+    "何について": "tentang apa",
+    "述べている": "mengemukakan"
    }
   },
-  "hoeren-zuerst": {
-   "bedeutung": "Apa yang pertama harus dilakukan perempuan itu?",
-   "tipp": "まず = pertama-tama. Ingat urutan yang disebut dalam percakapan.",
+  "mail-zweck": {
+   "bedeutung": "Apa tujuan utama email ini?",
+   "tipp": "Email bisnis dibuka dengan basa-basi sopan. Tujuannya biasanya muncul setelah さて atau di dekat お願い dan お知らせ.",
    "woerter": {
-    "女の人": "perempuan itu",
-    "まず": "pertama-tama"
+    "目的": "tujuan",
+    "一番": "paling, utama"
    }
   },
-  "hoeren-grund": {
-   "bedeutung": "Mengapa perempuan itu bilang ia pindah rumah?",
-   "tipp": "Pemahaman poin (ポイント理解): pertanyaannya sudah menyebut apa yang harus disimak – di sini alasannya.",
+  "grund-autor": {
+   "bedeutung": "Mengapa penulis berpikir begitu?",
+   "tipp": "〜のはなぜか menanyakan alasan dari hal yang disebut sebelumnya. Perhatikan から, ので, dan ためだ.",
    "woerter": {
-    "と言っていますか": "apakah ia bilang (bahwa …)?"
+    "のはなぜか": "mengapa …?"
    }
   },
-  "hoeren-worueber": {
-   "bedeutung": "Kedua orang itu sedang membicarakan apa?",
-   "tipp": "Pemahaman garis besar (概要理解): jangan terpaku pada rincian – secara keseluruhan tentang apa?",
+  "autor-gefuehl": {
+   "bedeutung": "Mana yang paling dekat dengan perasaan penulis pada saat itu?",
+   "tipp": "Muncul dalam esai. Perasaannya sering tidak ditulis langsung, tetapi terlihat dari apa yang dilakukan seseorang.",
    "woerter": {
-    "二人": "dua orang itu",
-    "何について": "tentang apa"
+    "気持ち": "perasaan",
+    "このとき": "pada saat ini"
    }
   },
-  "hoeren-meinung": {
-   "bedeutung": "Apa pendapat laki-laki itu tentang sistem yang baru?",
-   "tipp": "どう思っていますか = bagaimana pendapatnya. Perhatikan ungkapan seperti けど, ただ, とはいえ.",
+  "autor-problem": {
+   "bedeutung": "Menurut penulis, apa masalahnya?",
+   "tipp": "Masalahnya biasanya muncul setelah しかし atau ところが, solusinya baru sesudah itu.",
    "woerter": {
-    "どう思っていますか": "bagaimana pendapatnya?"
+    "問題": "masalah; juga: soal"
    }
   },
-  "hoeren-nichts-gedruckt": {
-   "bedeutung": "Tidak ada apa pun yang tercetak di lembar soal.",
-   "tipp": "Pada bagian menyimak ini tidak ada gambar maupun pilihan jawaban di lembar – mencatat akan membantu.",
+  "autor-vorschlag": {
+   "bedeutung": "Apa yang diusulkan penulis?",
+   "tipp": "Usulan bisa dikenali dari 〜べきだ, 〜てはどうか, dan 〜必要がある.",
    "woerter": {
-    "問題用紙": "lembar soal",
-    "印刷": "cetakan"
+    "提案": "usul, saran"
    }
   },
-  "hoeren-reaktion": {
-   "bedeutung": "Dengarkan dulu kalimatnya. Lalu dengarkan jawabannya dan pilih yang paling tepat.",
-   "tipp": "Respons cepat (即時応答): kalimat sehari-hari yang pendek – perhatikan tingkat kesopanan dan siapa mau melakukan apa.",
+  "beispiel": {
+   "bedeutung": "Apa yang disebut penulis sebagai contoh?",
+   "tipp": "Cari 例えば, など, dan 〜といった.",
    "woerter": {
-    "それに対する": "terhadap itu",
-    "返事": "jawaban, balasan"
+    "例として": "sebagai contoh",
+    "挙げている": "menyebutkan"
    }
   },
-  "hoeren-beide-waehlen": {
-   "bedeutung": "Mana yang dipilih keduanya?",
-   "tipp": "Pemahaman menyeluruh (統合理解): beberapa kemungkinan disebut – simak sampai akhir untuk tahu mana yang dipilih.",
+  "a-b-unterschied": {
+   "bedeutung": "Dalam hal apa A dan B berbeda pendapat?",
+   "tipp": "Catat satu kalimat pendapat A dan satu kalimat pendapat B, baru bandingkan pilihan jawabannya.",
    "woerter": {
-    "選びました": "sudah memilih"
+    "意見": "pendapat",
+    "異なる": "berbeda"
+   }
+  },
+  "autor-haltung": {
+   "bedeutung": "Bagaimana sikap penulis terhadap pendapat ini?",
+   "tipp": "Setuju, menolak, atau sebagian? 確かに〜。しかし… berarti: setuju dulu, lalu membantah.",
+   "woerter": {
+    "に対して": "terhadap",
+    "立場": "posisi, sikap"
+   }
+  },
+  "titel": {
+   "bedeutung": "Judul mana yang paling cocok untuk teks ini?",
+   "tipp": "Judulnya harus cocok dengan seluruh teks, bukan hanya bagian awal.",
+   "woerter": {
+    "文章の題": "judul teks"
+   }
+  },
+  "kosten": {
+   "bedeutung": "Berapa total yang harus dibayar Tanaka?",
+   "tipp": "Perhatikan diskon (割引), harga anggota, dan catatan kecil setelah ※.",
+   "woerter": {
+    "全部で": "seluruhnya",
+    "いくら": "berapa (uang)",
+    "払わなければならない": "harus membayar"
+   }
+  },
+  "bis-wann": {
+   "bedeutung": "Paling lambat kapan harus mendaftar?",
+   "tipp": "〜までに = paling lambat. Batas pendaftaran (締め切り) sering jatuh sebelum hari acaranya.",
+   "woerter": {
+    "いつまでに": "sampai kapan, paling lambat"
+   }
+  },
+  "bedingung": {
+   "bedeutung": "Ada berapa yang memenuhi syarat berikut?",
+   "tipp": "Periksa syarat satu per satu dan coret yang tidak cocok. Hitung baru di akhir.",
+   "woerter": {
+    "条件": "syarat",
+    "いくつ": "berapa banyak"
    }
   }
  }
