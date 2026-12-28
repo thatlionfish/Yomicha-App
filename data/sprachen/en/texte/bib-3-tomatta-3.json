@@ -1,0 +1,141 @@
+{
+ "titel": "The morning the train stopped",
+ "woerter": {
+  "Zug": "train",
+  "(Subjekt)": "(subject)",
+  "stoppen, abgestellt sein": "to stop, to be shut off",
+  "Morgen": "morning",
+  "Entschuldigung": "apology",
+  "dieser": "this",
+  "warum": "why",
+  "sich bewegen": "to move",
+  "es ist nämlich so, dass …": "the thing is that …",
+  "(Frage)": "(question)",
+  "stark": "strong",
+  "Wind": "breeze",
+  "(Zugehörigkeit)": "(of)",
+  "wegen": "because of",
+  "Sicherheit": "safety",
+  "(Objekt)": "(object)",
+  "nachprüfen": "to check",
+  "gegen wie viel Uhr": "around what time",
+  "ist": "is",
+  "es tut mir sehr leid": "I’m very sorry",
+  "aber; (leitet etwas ein)": "but; (leads in)",
+  "noch": "more",
+  "wissen": "to know",
+  "Eile (höflich)": "hurry (polite)",
+  "wenn es … ist (höflich)": "if it is … (polite)",
+  "U-Bahn": "underground, subway",
+  "oder": "or",
+  "Bus": "bus",
+  "Benutzung (höflich)": "use (polite)",
+  "bitte": "please",
+  "in Verlegenheit sein": "to be troubled",
+  "(Ausruf) ach …": "(exclamation) oh dear",
+  "zehn Uhr": "ten o'clock",
+  "von, aus; ab": "from; since",
+  "wichtig": "important",
+  "Besprechung": "meeting",
+  "ist (Form von だ)": "is (form of だ)",
+  "(Thema)": "(topic)",
+  "Weg": "road",
+  "voll sein": "to be crowded",
+  "weil": "because",
+  "Seite; ほうが = eher (Vergleich)": "side; ほうが = rather (comparison)",
+  "früh, schnell": "early, fast",
+  "(davor steht, was gesagt oder gedacht wird)": "(marks what is said or thought)",
+  "denken": "to think",
+  "(Nachdruck)": "(emphasis)",
+  "also dann": "well then",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "machen; 〜にする = … nehmen": "to do; 〜にする = go for …",
+  "tun, machen": "to do",
+  "noch einmal": "once more",
+  "Geld": "money",
+  "bezahlen": "to pay",
+  "なきゃいけない = müssen": "なきゃいけない = must",
+  "nein": "no",
+  "Ticket": "ticket",
+  "zeigen": "to indicate",
+  "so, wie es ist": "as it is",
+  "fahren können": "can ride",
+  "hilfreich sein": "to be a help",
+  "außerdem; noch": "also; more",
+  "sich verspäten": "to be delayed",
+  "Sache; das, was …": "thing; the act of …",
+  "Bescheinigung": "certificate",
+  "bekommen können": "could get",
+  "ja": "yes",
+  "hier (höflich)": "here; this one (polite)",
+  "Webseite": "website",
+  "auch": "also",
+  "Herunterladen": "download",
+  "können": "can, to be able"
+ },
+ "fragen": [
+  {
+   "frage": "Why has the train stopped?",
+   "erklaerung": "Sentence 2: safety is being checked because of strong wind.",
+   "gruende": [
+    "Correct: strong wind, so they check first.",
+    "No breakdown is mentioned.",
+    "The traffic jam is about the bus.",
+    "There is no construction work."
+   ]
+  },
+  {
+   "frage": "Why does the staff member recommend the underground?",
+   "erklaerung": "Sentence 8: the roads are congested, so the underground is faster.",
+   "gruende": [
+    "We don’t learn where the office is.",
+    "They compare time, not price.",
+    "Correct: with congested roads the underground is faster.",
+    "The bus is running but stuck in traffic."
+   ]
+  },
+  {
+   "frage": "What will Noa do now?",
+   "erklaerung": "Sentences 9 and 11: Noa takes the underground and just shows the ticket.",
+   "gruende": [
+    "Correct: showing the ticket is enough.",
+    "Noa doesn’t have to pay again.",
+    "Noa decides on the underground.",
+    "The meeting is at ten, so waiting isn’t an option."
+   ]
+  },
+  {
+   "frage": "Which is closest in meaning to お急ぎでしたら?",
+   "erklaerung": "でしたら is the polite form of なら / だったら.",
+   "gruende": [
+    "Correct: “if you are in a hurry”.",
+    "のに means “although”.",
+    "なくても means “even without …”.",
+    "ので gives a reason, not a condition."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + のため: because of …; typical of announcements and staff.",
+   "beispiel": "The buses are late because of the snow."
+  },
+  "g2": {
+   "bedeutung": "Verb stem + そうだ: that’s how it looks – “it seems about to …”",
+   "beispiel": "It looks like rain."
+  },
+  "g3": {
+   "bedeutung": "Polite form of なら / だったら: if it is …",
+   "beispiel": "If it’s about time, there is still plenty."
+  }
+ },
+ "saetze": {
+  "1": "We’re checking safety because of the strong wind.",
+  "4": "If you’re in a hurry, please use the underground or the bus.",
+  "6": "The thing is, I have an important meeting from ten.",
+  "7": "The roads are congested for the bus, so I think the underground is faster.",
+  "8": "Then I’ll take the underground.",
+  "9": "Do I have to pay again?",
+  "10": "No, just show this ticket and you can get on."
+ }
+}

@@ -24,11 +24,12 @@
       "audio": "s01.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "五日", "r": "いつか", "g": "der 5.", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "六日", "r": "むいか", "g": "der 6.", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
@@ -49,7 +50,7 @@
         {"t": "、"},
         {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
         {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
         {"t": "まで", "g": "bis"},
@@ -59,6 +60,7 @@
       "audio": "s03.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "その", "g": "jener, dieser", "j": 5},
         {"t": "間", "r": "あいだ", "say": "あいだ", "g": "Zeitraum, Zwischenraum", "j": 4},
@@ -71,7 +73,7 @@
         {"t": "かいだん", "g": "Treppe", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s04.mp3"
@@ -90,7 +92,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "運んで", "r": "はこんで", "ruby": [["運", "はこ"], ["んで", ""]], "b": "運ぶ", "g": "tragen, transportieren", "j": 4, "gr": "g1"},
         {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5, "gr": "g1"},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s05.mp3",
@@ -118,12 +120,13 @@
       "de": "Wer schlecht zu Fuß ist, kann sich in einem Raum im Erdgeschoss ausruhen."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "ご不便", "r": "ごふべん", "ruby": [["ご", ""], ["不便", "ふべん"]], "g": "Unannehmlichkeit"},
         {"t": "を", "g": "(Objekt)"},
         {"t": "おかけ", "g": "bereiten (höflich)"},
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
         {"t": "おねがい", "g": "Bitte"},
@@ -137,7 +140,7 @@
         {"t": "マンション", "g": "Wohnhaus (Eigentumswohnungen)", "j": 2},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "大家", "r": "おおや", "g": "Vermieter", "j": 3},
-        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "より", "g": "von (Absender)"},
         {"t": "。"}
       ],
       "audio": "s08.mp3"
@@ -173,7 +176,7 @@
       "why": [
         {
           "de": "Weder dieser Monat noch nur ein Tag.",
-          "ja": "{来月|らいげつ}の{二日間|ふたかかん}です。",
+          "ja": "{来月|らいげつ}の{二日間|ふつかかん}です。",
           "stellen": [],
           "w": [["今月", "{今月|こんげつ}"], ["来月", "{来月|らいげつ}"]]
         },
@@ -205,7 +208,7 @@
       "kind": "inhalt",
       "q": "重いにもつがある人はどうしますか。",
       "qDe": "Was tun mit schweren Sachen?",
-      "options": ["工事が始まる前にうつしておく", "工事の人に運んでもらう", "工事のあいだに運ぶ", "{一階|いちかい}のへやに{置|お}いておく"],
+      "options": ["工事が始まる前にうつしておく", "工事の日に来た人に運んでもらう", "工事のあいだに運ぶ", "{一階|いっかい}のへやに{置|お}いておく"],
       "answer": 0,
       "explain": "Satz 5: vorher transportieren.",
       "evidence": [4],
@@ -228,6 +231,8 @@
           "stellen": [],
           "w": [
             ["工事", "{工事|こうじ}"],
+            ["日", "{日|ひ}"],
+            ["来る", "{来|く}る"],
             ["人", "{人|ひと}"],
             ["運ぶ", "{運|はこ}ぶ"],
             ["書く", "{書|か}く"]
@@ -256,7 +261,7 @@
       "kind": "inhalt",
       "q": "足がわるい人は何ができますか。",
       "qDe": "Was wird Gehbehinderten angeboten?",
-      "options": ["エレベーターに{乗|の}ること", "ほかの家にとまること", "お金を{返|かえ}してもらうこと", "下の{階|きざはし}でひと休みすること"],
+      "options": ["エレベーターに{乗|の}ること", "ほかの家にとまること", "お金を{返|かえ}してもらうこと", "下の{階|かい}でひと休みすること"],
       "answer": 3,
       "explain": "Satz 6: Ruheraum im Erdgeschoss.",
       "evidence": [5],
@@ -285,11 +290,11 @@
         },
         {
           "de": "Richtig: Ruheraum im Erdgeschoss.",
-          "ja": "{一階|いちかい}のへやで{休|やす}めます。",
+          "ja": "{一階|いっかい}のへやで{休|やす}めます。",
           "stellen": [[5, "一階のへやで休む"]],
           "w": [
             ["下", "{下|した}"],
-            ["階", "{階|きざはし}"],
+            ["階", "{階|かい}"],
             ["ひと休み", "ひと{休|やす}み"],
             ["休める", "{休|やす}める"]
           ]

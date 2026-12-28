@@ -9,35 +9,42 @@
   "sentences": [
     {
       "tokens": [{"t": "ミソラーメン", "g": "Ramen mit Miso"}],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "x": "¥850"
     },
     {
       "tokens": [{"t": "シオラーメン", "g": "Ramen mit Salzbrühe"}],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "x": "¥800"
     },
     {
       "tokens": [
         {"t": "トンコツ", "g": "Schweineknochen"},
         {"t": "ラーメン", "g": "Ramen (Nudelsuppe)"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "x": "¥900"
     },
     {
       "tokens": [{"t": "チャーシューメン", "g": "Ramen mit viel Schweinebraten"}],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "x": "¥1,100"
     },
     {
       "p": true,
       "tokens": [{"t": "ギョーザ", "g": "Gyōza (Teigtaschen)"}],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "x": "¥400"
     },
     {
       "tokens": [{"t": "チャーハン", "g": "gebratener Reis"}],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "x": "¥700"
     },
     {
       "tokens": [{"t": "ライス", "g": "Reis", "j": 1}],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "x": "¥150"
     },
     {
       "p": true,
@@ -46,19 +53,23 @@
     },
     {
       "tokens": [{"t": "タマゴ", "g": "Ei"}],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "x": "+¥100"
     },
     {
       "tokens": [{"t": "コーン", "g": "Mais"}],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "x": "+¥100"
     },
     {
       "tokens": [{"t": "バター", "g": "Butter", "j": 5}],
-      "audio": "s11.mp3"
+      "audio": "s11.mp3",
+      "x": "+¥80"
     },
     {
       "tokens": [{"t": "モヤシ", "g": "Sojasprossen"}],
-      "audio": "s12.mp3"
+      "audio": "s12.mp3",
+      "x": "+¥80"
     }
   ],
   "grammar": [],

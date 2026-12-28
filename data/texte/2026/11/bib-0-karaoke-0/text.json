@@ -9,18 +9,21 @@
   "sentences": [
     {
       "tokens": [{"t": "フリータイム", "g": "Tarif ohne Zeitlimit"}],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "x": "¥1,200"
     },
     {
       "tokens": [
         {"t": "パーティー", "g": "Party", "j": 5},
         {"t": "ルーム", "g": "Zimmer"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "x": "¥3,000"
     },
     {
       "tokens": [{"t": "ドリンクバー", "g": "Getränke zum Selbstzapfen"}],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "x": "¥400"
     },
     {
       "p": true,
@@ -38,15 +41,18 @@
     {
       "p": true,
       "tokens": [{"t": "フライドポテト", "g": "Pommes frites"}],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "x": "¥450"
     },
     {
       "tokens": [{"t": "ピザ", "g": "Pizza"}],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "x": "¥800"
     },
     {
       "tokens": [{"t": "ソフトクリーム", "g": "Softeis"}],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "x": "¥350"
     }
   ],
   "grammar": [],

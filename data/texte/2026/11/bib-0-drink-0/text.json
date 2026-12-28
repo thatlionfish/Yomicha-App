@@ -9,36 +9,44 @@
   "sentences": [
     {
       "tokens": [{"t": "ホットコーヒー", "g": "heißer Kaffee"}],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "x": "¥350"
     },
     {
       "tokens": [{"t": "アイスコーヒー", "g": "Eiskaffee"}],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "x": "¥380"
     },
     {
       "tokens": [{"t": "ミルクティー", "g": "Tee mit Milch"}],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "x": "¥420"
     },
     {
       "tokens": [{"t": "レモンティー", "g": "Zitronentee"}],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "x": "¥400"
     },
     {
       "p": true,
       "tokens": [{"t": "オレンジジュース", "g": "Orangensaft"}],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "x": "¥380"
     },
     {
       "tokens": [{"t": "コーラ", "g": "Cola"}],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "x": "¥300"
     },
     {
       "tokens": [{"t": "ソーダ", "g": "Limonade, Soda"}],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "x": "¥300"
     },
     {
       "tokens": [{"t": "ミネラルウォーター", "g": "Mineralwasser"}],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "x": "¥150"
     }
   ],
   "grammar": [],

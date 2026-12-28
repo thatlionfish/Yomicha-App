@@ -32,10 +32,10 @@
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5, "gr": "g1"},
         {"t": "より", "g": "als (Vergleich)", "gr": "g1"},
-        {"t": "三千円", "r": "さんせんえん", "g": "dreitausend Yen"},
+        {"t": "三千円", "r": "さんぜんえん", "g": "dreitausend Yen"},
         {"t": "も", "g": "auch"},
         {"t": "安かった", "r": "やすかった", "ruby": [["安", "やす"], ["かった", ""]], "b": "安い", "g": "günstig", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "weil"},
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
@@ -43,6 +43,7 @@
       "de": "Denn sie waren ganze dreitausend Yen billiger als im Laden."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "ところ", "g": "(ところが = jedoch)", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -92,7 +93,7 @@
         {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
         {"t": "こうかん", "g": "Umtausch", "j": 3},
         {"t": "できる", "g": "können", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5, "gr": "g3"},
         {"t": "ありました", "b": "ある", "g": "(〜てある = stand da)", "j": 5, "gr": "g3"},
         {"t": "。"}
@@ -100,6 +101,7 @@
       "audio": "s05.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "すぐ", "g": "sofort, gleich"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
@@ -120,7 +122,7 @@
     {
       "tokens": [
         {"t": "つぎ", "g": "als Nächstes", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
@@ -134,7 +136,7 @@
         {"t": "意見", "r": "いけん", "g": "Meinung", "j": 4},
         {"t": "も", "g": "auch"},
         {"t": "読もう", "r": "よもう", "ruby": [["読", "よ"], ["もう", ""]], "b": "読む", "g": "lesen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -191,7 +193,7 @@
         },
         {
           "de": "Richtig: dreitausend Yen günstiger.",
-          "ja": "{三千円|さんせんえん}{安|やす}かったです。",
+          "ja": "{三千円|さんぜんえん}{安|やす}かったです。",
           "stellen": [[1, "三千円も安かった"]],
           "w": [["安い", "{安|やす}い"]]
         },

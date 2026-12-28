@@ -28,7 +28,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5, "gr": "g1"},
         {"t": "です", "g": "ist", "gr": "g1"},
-        {"t": "が", "g": "(Subjekt)", "gr": "g1"},
+        {"t": "が", "g": "aber; (leitet etwas ein)", "gr": "g1"},
         {"t": "、"},
         {"t": "まど", "g": "Fenster", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -43,7 +43,7 @@
     {
       "tokens": [
         {"t": "まど", "g": "Fenster", "j": 5},
-        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "こうえん", "g": "Park", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "木", "r": "き", "g": "Baum", "j": 5},
@@ -58,9 +58,9 @@
       "p": true,
       "tokens": [
         {"t": "ベッド", "g": "Bett", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "つくえ", "g": "Schreibtisch", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "本だな", "r": "ほんだな", "ruby": [["本", "ほん"], ["だな", ""]], "g": "Bücherregal", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "おきました", "b": "おく", "g": "stellen", "j": 5},

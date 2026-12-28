@@ -3,6 +3,7 @@
   "date": "2026-11-27",
   "topic": "brief",
   "type": "email",
+  "form": "zettel",
   "stufe": 2,
   "titleDe": "Zettel wegen eines Pakets",
   "title": [
@@ -22,6 +23,7 @@
       "audio": "s01.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -34,7 +36,7 @@
         {"t": "にもつ", "g": "Paket", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "とどく", "g": "ankommen", "j": 3},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -47,10 +49,10 @@
         {"t": "注文", "r": "ちゅうもん", "g": "Bestellung", "j": 3},
         {"t": "した", "b": "する", "g": "tat, machte", "j": 5, "bg": "tun, machen"},
         {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "、"},
         {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
         {"t": "もらった", "b": "もらう", "g": "bekommen", "j": 4},
         {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
@@ -75,7 +77,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "うけとって", "b": "うけとる", "g": "entgegennehmen", "j": 3, "gr": "g1"},
         {"t": "もらえません", "b": "もらえる", "g": "bekommen können", "gr": "g1"},
-        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "か", "g": "(Frage)", "gr": "g1"},
         {"t": "。"}
       ],
       "audio": "s04.mp3",
@@ -93,6 +95,7 @@
       "audio": "s05.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "うけとったら", "b": "うけとる", "g": "entgegennehmen", "j": 3},
         {"t": "、"},
@@ -101,7 +104,7 @@
         {"t": "テーブル", "g": "Tisch", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s06.mp3",
@@ -123,6 +126,7 @@
       "audio": "s07.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "どうぞ", "g": "bitte", "j": 5},
         {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
@@ -135,7 +139,7 @@
     {
       "tokens": [
         {"t": "ナオ", "g": "Nao (Name)"},
-        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "より", "g": "von (Absender)"},
         {"t": "。"}
       ],
       "audio": "s09.mp3"

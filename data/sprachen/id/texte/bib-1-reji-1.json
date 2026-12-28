@@ -1,0 +1,111 @@
+{
+ "titel": "Di kasir konbini",
+ "woerter": {
+  "Minimarkt (Konbini)": "minimarket (konbini)",
+  "(Zugehörigkeit)": "(dari)",
+  "Kasse": "kasir",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "ist": "adalah",
+  "Willkommen! (im Laden)": "Selamat datang! (di toko)",
+  "Lunchbox (mitgebrachtes Essen)": "bekal makan",
+  "wärmen": "menghangatkan",
+  "(Frage)": "(pertanyaan)",
+  "ja": "ya",
+  "Bitte": "permohonan",
+  "tun, machen": "melakukan",
+  "Punkte": "poin",
+  "Karte": "kartu",
+  "(Thema)": "(topik)",
+  "es gibt, sein": "ada",
+  "nein": "tidak",
+  "nicht; es gibt nicht": "tidak; tidak ada",
+  "Beutel, Tüte": "kantong",
+  "brauchen": "perlu",
+  "ah, oh": "oh",
+  "kein Problem": "tidak apa-apa",
+  "außerdem; noch": "lalu; lagi",
+  "dieser": "itu",
+  "frittiertes Hähnchen": "ayam goreng",
+  "(Objekt)": "(objek)",
+  "zwei": "dua",
+  "bitte": "tolong",
+  "alles": "semuanya",
+  "980 Yen": "980 yen",
+  "auch (mit)": "juga (dengan)",
+  "gut": "enak, harum",
+  "hier": "di sini",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "Berühren, Antippen": "sentuh, tempel",
+  "Essstäbchen": "sumpit",
+  "Gabel": "garpu",
+  "ein Stück (Längliches)": "satu (benda panjang)",
+  "vielen Dank": "terima kasih banyak"
+ },
+ "fragen": [
+  {
+   "frage": "Apakah Mira mengambil kantong?",
+   "erklaerung": "Kalimat 7: di sini だいじょうぶです berarti “tidak, terima kasih”.",
+   "gruende": [
+    "Benar: di sini だいじょうぶです adalah penolakan yang sopan.",
+    "Dia tidak bilang akan beli nanti.",
+    "だいじょうぶです terdengar seperti “ya”, tetapi sebenarnya menolak kantong.",
+    "Yang dua itu ayam, bukan kantong."
+   ]
+  },
+  {
+   "frage": "Mira makan pakai apa?",
+   "erklaerung": "Kalimat 13: dia minta garpu, bukan sumpit.",
+   "gruende": [
+    "Sumpit dia tolak dengan いいえ.",
+    "Dia minta alat makan.",
+    "Benar: dia minta garpu.",
+    "Sendok tidak disebut."
+   ]
+  },
+  {
+   "frage": "Mira membayar dengan apa?",
+   "erklaerung": "Kalimat 10–11: dia menempelkan kartunya.",
+   "gruende": [
+    "Benar: dia bertanya soal kartu dan diminta menempelkannya.",
+    "Uang tunai tidak disebut.",
+    "Dia tidak punya kartu poin.",
+    "Ponsel tidak disebut."
+   ]
+  },
+  {
+   "frage": "Bagaimana cara membaca 九百八十円?",
+   "erklaerung": "九百 = きゅうひゃく, 八十 = はちじゅう.",
+   "gruende": [
+    "Benar: 900 + 80.",
+    "Itu berarti 918 yen (十八).",
+    "Itu berarti 890 yen.",
+    "900 selalu dibaca きゅうひゃく, tidak pernah くひゃく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Nomina + いりますか: Perlu …? Kasir menanyakan ini soal kantong, alat makan, dan struk.",
+   "beispiel": "Perlu struknya?"
+  },
+  "g2": {
+   "bedeutung": "Di kasir, ini berarti “tidak” yang sopan: “Tidak usah, terima kasih.”",
+   "beispiel": "“Perlu kantong?” – “Tidak, terima kasih.”"
+  },
+  "g3": {
+   "bedeutung": "Nomina + でもいいですか: Apakah … juga boleh?",
+   "beispiel": "Apakah besok juga boleh?"
+  }
+ },
+ "saetze": {
+  "4": "Tidak, tidak punya.",
+  "5": "Perlu kantong?",
+  "6": "Oh, tidak usah.",
+  "7": "Lalu, minta ayam ini dua.",
+  "8": "Baik, semuanya 980 yen.",
+  "9": "Bisa pakai kartu?",
+  "10": "Bisa, silakan tempelkan di sini.",
+  "11": "Perlu sumpit?",
+  "12": "Tidak, minta garpu satu."
+ }
+}

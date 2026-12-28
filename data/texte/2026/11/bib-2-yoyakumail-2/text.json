@@ -23,6 +23,7 @@
       "audio": "s01.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -34,7 +35,7 @@
         {"t": "六時", "r": "ろくじ", "g": "sechs Uhr"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
-        {"t": "四人", "r": "よんにん", "g": "vier Personen"},
+        {"t": "四人", "r": "よにん", "g": "vier Personen"},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
         {"t": "を", "g": "(Objekt)"},
@@ -54,7 +55,7 @@
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "たんじょう", "g": "Geburt; たんじょうび = Geburtstag", "j": 3},
         {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ので", "g": "weil"},
         {"t": "、"},
         {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
@@ -68,6 +69,7 @@
       "de": "An dem Tag hat mein Vater Geburtstag, deshalb feiern wir mit der Familie."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "できれば", "b": "できる", "g": "wenn möglich", "j": 5},
         {"t": "、"},
@@ -90,7 +92,7 @@
         {"t": "が", "g": "(Subjekt)"},
         {"t": "食べられない", "r": "たべられない", "ruby": [["食", "た"], ["べられない", ""]], "b": "食べる", "g": "essen", "j": 5, "gr": "g1"},
         {"t": "のです", "g": "es ist nämlich so, dass …"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "やさい", "g": "Gemüse", "j": 5},
         {"t": "だけ", "g": "nur"},
@@ -98,7 +100,7 @@
         {"t": "コース", "g": "Menü (mehrere Gänge)", "j": 2},
         {"t": "は", "g": "(Thema)"},
         {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s05.mp3",
@@ -116,7 +118,7 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "servieren", "j": 5, "gr": "g2"},
         {"t": "いただける", "g": "erhalten dürfen (höflich)", "gr": "g2"},
-        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "と", "g": "wenn, sobald", "gr": "g2"},
         {"t": "うれしい", "g": "froh", "j": 4},
         {"t": "です", "g": "ist"},
         {"t": "。"}
@@ -182,7 +184,7 @@
         },
         {
           "de": "Richtig: vier Personen am Samstagabend.",
-          "ja": "{土曜日|どようび}の{夜|よる}に{四人|よんにん}です。",
+          "ja": "{土曜日|どようび}の{夜|よる}に{四人|よにん}です。",
           "stellen": [[1, "四人で予約"]],
           "w": [["土曜日", "{土曜日|どようび}"], ["夜", "{夜|よる}"]]
         },

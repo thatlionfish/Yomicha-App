@@ -26,7 +26,7 @@
         {"t": "比べて", "r": "くらべて", "ruby": [["比", "くら"], ["べて", ""]], "b": "比べる", "g": "vergleichen", "j": 4, "gr": "g1"},
         {"t": "格段に", "r": "かくだんに", "ruby": [["格段", "かくだん"], ["に", ""]], "b": "格段", "g": "beträchtlich"},
         {"t": "楽", "r": "らく", "g": "angenehm, leicht", "j": 3},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "なった", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
@@ -67,7 +67,7 @@
         {"t": "失敗", "r": "しっぱい", "g": "Fehlgriff", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "しない", "b": "する", "g": "nicht tun", "j": 5, "bg": "tun, machen"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
@@ -77,8 +77,8 @@
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
         {"t": "状況", "r": "じょうきょう", "g": "Lage", "j": 3},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
-        {"t": "と", "g": "und"},
+        {"t": "だ", "g": "ist"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言えるだろう", "r": "いえるだろう", "ruby": [["言", "い"], ["えるだろう", ""]], "b": "言える", "g": "sagen können"},
         {"t": "。"}
       ],
@@ -98,7 +98,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "便利", "r": "べんり", "g": "bequem", "j": 5},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "なる", "g": "werden", "j": 5},
         {"t": "ほど", "g": "so sehr, dass"},
         {"t": "記憶", "r": "きおく", "g": "Gedächtnis", "j": 3},
@@ -110,7 +110,7 @@
         {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "する", "g": "tun, machen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
         {"t": "。"}
       ],
@@ -127,7 +127,7 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "聞いた", "r": "きいた", "ruby": [["聞", "き"], ["いた", ""]], "b": "聞く", "g": "fragen, hören", "j": 5},
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "会話", "r": "かいわ", "g": "Gespräch", "j": 4},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "始まり", "r": "はじまり", "ruby": [["始", "はじ"], ["まり", ""]], "b": "始まる", "g": "Beginn", "j": 5},
@@ -165,7 +165,7 @@
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
         {"t": "も", "g": "auch"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -226,13 +226,13 @@
       "tokens": [
         {"t": "安全", "r": "あんぜん", "g": "sicher", "j": 4},
         {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "ため", "g": "für, zum Zweck", "j": 4},
+        {"t": "ため", "g": "für, um zu; wegen, weil", "j": 4},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "情報", "r": "じょうほう", "g": "Information", "j": 3},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "積極的", "r": "せっきょくてき", "g": "aktiv", "j": 3},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "使うべきで", "r": "つかうべきで", "ruby": [["使", "つか"], ["うべきで", ""]], "b": "使う", "g": "benutzen", "j": 5},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
         {"t": "。"}
@@ -248,9 +248,9 @@
         {"t": "偶然", "r": "ぐうぜん", "g": "zufällig", "j": 3},
         {"t": "を", "g": "(Objekt)"},
         {"t": "取り除こう", "r": "とりのぞこう", "ruby": [["取", "と"], ["り", ""], ["除", "のぞ"], ["こう", ""]], "b": "取り除く", "g": "entfernen", "j": 1},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "する", "g": "tun, machen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
         {"t": "は", "g": "(Thema)"},
@@ -304,7 +304,7 @@
         {"t": "余地", "r": "よち", "g": "Raum, Spielraum", "j": 1},
         {"t": "を", "g": "(Objekt)"},
         {"t": "意図的", "r": "いとてき", "g": "absichtlich"},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "残して", "r": "のこして", "ruby": [["残", "のこ"], ["して", ""]], "b": "残す", "g": "bewahren", "j": 3},
         {"t": "おく", "g": "(vorher) tun", "j": 5},
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
@@ -322,7 +322,7 @@
         {"t": "ので", "g": "weil"},
         {"t": "は", "g": "(Thema)"},
         {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s12.mp3",
@@ -376,7 +376,7 @@
           "w": [
             ["防ぐ", "{防|ふせ}ぐ"],
             ["面", "{面|めん}"],
-            ["十分", "{十分|じゅうふん}"],
+            ["十分", "{十分|じゅうぶん}"],
             ["整う", "{整|ととの}う"],
             ["失敗", "{失敗|しっぱい}"],
             ["避ける", "{避|さ}ける"],
@@ -392,7 +392,7 @@
             ["見る", "{見|み}る"],
             ["安全", "{安全|あんぜん}"],
             ["言える", "{言|い}える", "sagen können", "can say"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {

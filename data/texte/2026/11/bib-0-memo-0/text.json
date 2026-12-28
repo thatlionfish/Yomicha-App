@@ -3,6 +3,7 @@
   "date": "2026-11-25",
   "topic": "brief",
   "type": "email",
+  "form": "zettel",
   "stufe": 0,
   "titleDe": "Ein Zettel für Yuki",
   "title": [
@@ -23,7 +24,7 @@
       "p": true,
       "tokens": [
         {"t": "アルバイト", "g": "Nebenjob", "j": 4},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "いきます", "b": "いく", "g": "gehen", "j": 2},
         {"t": "。"}
       ],
@@ -32,8 +33,8 @@
     {
       "tokens": [
         {"t": "よる", "g": "Abend", "j": 5},
-        {"t": "に"},
-        {"t": "は"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
         {"t": "。"}
       ],
@@ -43,9 +44,9 @@
       "p": true,
       "tokens": [
         {"t": "れいぞうこ", "g": "Kühlschrank", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "プリン", "g": "Pudding (Karamellpudding)"},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "あります", "b": "ある", "g": "da sein, geben (Dinge)", "j": 5},
         {"t": "。"}
       ],
@@ -57,7 +58,7 @@
         {"t": "よかったら", "b": "よい", "g": "wenn du magst", "j": 5},
         {"t": "、"},
         {"t": "たべて", "b": "たべる", "g": "essen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s05.mp3"
@@ -67,9 +68,9 @@
         {"t": "それから", "g": "außerdem, danach", "j": 5},
         {"t": "、"},
         {"t": "ねこ", "g": "Katze", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "ごはん", "g": "Futter; Mahlzeit", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "おねがい", "g": "Bitte"},
         {"t": "します", "b": "する", "g": "machen; おねがいします = ich bitte darum", "j": 5},
         {"t": "。"}

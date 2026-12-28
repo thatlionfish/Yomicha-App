@@ -57,6 +57,7 @@
       "de": "Oft fotografiere ich Blumen und alte Türen."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "いい", "g": "gut", "j": 5},
         {"t": "しゃしん", "g": "Foto", "j": 5},
@@ -73,7 +74,7 @@
     {
       "tokens": [
         {"t": "この", "g": "dieser", "j": 5},
-        {"t": "前", "r": "ぜん", "g": "vor; vorher", "j": 2},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 2},
         {"t": "、"},
         {"t": "わたし", "g": "ich", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -101,6 +102,7 @@
       "de": "Ich habe mich sehr gefreut."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "これから", "g": "von nun an", "j": 4},
         {"t": "も", "g": "auch"},

@@ -32,17 +32,18 @@
       "audio": "s02.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "へや", "g": "Zimmer", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "せんたく", "g": "Wäsche", "j": 5},
         {"t": "き", "g": "(せんたくき = Waschmaschine)"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "きのう", "g": "gestern", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "夜", "r": "よる", "g": "Nacht", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "うまく", "b": "うまい", "g": "geschickt; うまく = gut", "j": 4},
         {"t": "動きません", "r": "うごきません", "ruby": [["動", "うご"], ["きません", ""]], "b": "動く", "g": "sich bewegen", "j": 4},
         {"t": "。"}
@@ -54,11 +55,11 @@
         {"t": "ボタン", "g": "Knopf", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "おす", "g": "drücken", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "音", "r": "おと", "g": "Ton", "j": 4},
         {"t": "は", "g": "(Thema)"},
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -75,7 +76,7 @@
         {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
         {"t": "は", "g": "(Thema)"},
         {"t": "たしかめました", "b": "たしかめる", "g": "überprüfen", "j": 3},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "問題", "r": "もんだい", "g": "Problem", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -88,6 +89,7 @@
       "de": "Steckdose und Wasserleitung habe ich geprüft, dort gab es kein Problem."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "修理", "r": "しゅうり", "g": "Reparatur", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -98,7 +100,7 @@
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
         {"t": "は", "g": "(Thema)"},
         {"t": "できます", "b": "できる", "g": "können", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s06.mp3"
@@ -106,7 +108,7 @@
     {
       "tokens": [
         {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "水曜日", "r": "すいようび", "g": "Mittwoch", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5, "gr": "g2"},
@@ -124,8 +126,8 @@
       "tokens": [
         {"t": "おいそがしい", "g": "beschäftigt (höflich)"},
         {"t": "ところ", "g": "Moment, Lage", "j": 5},
-        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すみません", "g": "Entschuldigung", "j": 5},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "よろしく", "g": "(Grußformel) mit freundlicher Bitte", "j": 3},
         {"t": "おねがい", "g": "Bitte"},

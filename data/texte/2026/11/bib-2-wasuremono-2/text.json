@@ -22,7 +22,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "わすれて", "b": "わすれる", "g": "vergessen", "j": 5},
         {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "。"}
       ],
@@ -52,7 +52,7 @@
         {"t": "電話", "r": "でんわ", "g": "Telefon, Handy", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "見ていた", "r": "みていた", "ruby": [["見", "み"], ["ていた", ""]], "b": "見る", "g": "sehen", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "weil"},
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
@@ -60,6 +60,7 @@
       "de": "Denn Karte und Uhrzeit hatte ich immer auf dem Telefon nachgesehen."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "でも", "g": "auch, selbst", "j": 5},
         {"t": "、"},
@@ -91,7 +92,7 @@
         {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
         {"t": "。"}
       ],
@@ -110,6 +111,7 @@
       "audio": "s06.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "たまに", "g": "ab und zu", "j": 4},
         {"t": "は", "g": "(Thema)"},
@@ -117,10 +119,10 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "おいて", "b": "おく", "g": "hinlegen, stellen", "j": 5},
         {"t": "出かける", "r": "でかける", "ruby": [["出", "で"], ["かける", ""]], "g": "losgehen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "も", "g": "auch"},
         {"t": "いい", "g": "gut", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -134,7 +136,7 @@
         {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
         {"t": "ためして", "b": "ためす", "g": "ausprobieren", "j": 3, "gr": "g2"},
         {"t": "みて", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s08.mp3"
@@ -257,7 +259,7 @@
       "kind": "inhalt",
       "q": "この人はどう思いましたか。",
       "qDe": "Welches Fazit zieht die Person?",
-      "options": ["電話は二つ持つほうがいい。", "電話を使うのはもうやめる。", "昼休みは一人でいるべきだ。", "ときどきは電話なしの外出もよい。"],
+      "options": ["電話は二つ持つほうがいい。", "電話を使うのは今日からもうやめる。", "昼休みは一人でいるべきだ。", "ときどきは電話なしの外出もよい。"],
       "answer": 3,
       "explain": "Satz 7: Ab und zu ohne Handy ist auch gut.",
       "evidence": [6],
@@ -272,7 +274,12 @@
           "de": "Ganz aufgeben will die Person nicht.",
           "ja": "「たまには」と{書|か}いてあります。",
           "stellen": [],
-          "w": [["電話", "{電話|でんわ}"], ["使う", "{使|つか}う"], ["書く", "{書|か}く"]]
+          "w": [
+            ["電話", "{電話|でんわ}"],
+            ["使う", "{使|つか}う"],
+            ["今日", "{今日|きょう}"],
+            ["書く", "{書|か}く"]
+          ]
         },
         {
           "de": "Das Gegenteil war schön.",

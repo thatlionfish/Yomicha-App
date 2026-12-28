@@ -9,18 +9,18 @@
     {"t": "じてんしゃ", "g": "Fahrrad", "j": 5},
     {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
     {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
-    {"t": "へ", "g": "an"}
+    {"t": "へ", "g": "nach, zu"}
   ],
   "sentences": [
     {
       "tokens": [
         {"t": "今月", "r": "こんげつ", "g": "diesen Monat", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "じてんしゃ", "g": "Fahrrad", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行っています", "r": "いっています", "ruby": [["行", "い"], ["っています", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "。"}
       ],
@@ -41,8 +41,8 @@
     {
       "tokens": [
         {"t": "じてんしゃ", "g": "Fahrrad", "j": 5, "gr": "g1"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g1"},
-        {"t": "と", "g": "und", "gr": "g1"},
+        {"t": "だ", "g": "ist", "gr": "g1"},
+        {"t": "と", "g": "wenn, sobald", "gr": "g1"},
         {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
         {"t": "ぐらい", "g": "ungefähr"},
         {"t": "です", "g": "ist"},
@@ -52,13 +52,14 @@
       "de": "Mit dem Fahrrad dauert es etwa fünfzehn Minuten."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "道", "r": "みち", "g": "Weg", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "はしる", "g": "rennen", "j": 5, "gr": "g2"},
-        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g2"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)", "gr": "g2"},
         {"t": "は", "g": "(Thema)", "gr": "g2"},
         {"t": "とても", "g": "sehr", "j": 5},
         {"t": "気もち", "r": "きもち", "ruby": [["気", "き"], ["もち", ""]], "g": "Gefühl", "j": 4},
@@ -97,13 +98,14 @@
       "audio": "s06.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "かえり", "g": "Rückweg", "j": 4},
         {"t": "は", "g": "(Thema)"},
         {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
         {"t": "大へん", "r": "たいへん", "ruby": [["大", "たい"], ["へん", ""]], "g": "anstrengend", "j": 5},
         {"t": "です", "g": "ist"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "いい", "g": "gut", "j": 5},
         {"t": "うんどう", "g": "Bewegung, Sport"},
@@ -179,9 +181,9 @@
     },
     {
       "kind": "inhalt",
-      "q": "じてんしゃで{何分|なんふん}ぐらいかかりますか。",
+      "q": "じてんしゃで{何分|なんぷん}ぐらいかかりますか。",
       "qDe": "Wie lange dauert die Fahrt?",
-      "options": ["{五分|ごふん}", "{十五分|じゅうごふん}", "{三十分|さんじゅうふん}", "一時間"],
+      "options": ["{五分|ごふん}", "{十五分|じゅうごふん}", "{三十分|さんじゅっぷん}", "一時間"],
       "answer": 1,
       "explain": "Satz 3: etwa 15 Minuten.",
       "evidence": [2],
@@ -200,9 +202,9 @@
         },
         {
           "de": "30 Minuten steht nicht da.",
-          "ja": "{三|さん}{十分|じゅうぶん}ではありません。",
+          "ja": "{三十分|さんじゅっぷん}ではありません。",
           "stellen": [],
-          "w": [["十分", "{十分|じゅうふん}"]]
+          "w": [["三十分", "{三十分|さんじゅっぷん}", "dreißig Minuten", "thirty minutes"]]
         },
         {
           "de": "Eine Stunde steht nicht da.",

@@ -6,7 +6,7 @@
   "stufe": 1,
   "titleDe": "Beim Zahnarzt",
   "title": [
-    {"t": "は", "g": "Zahn; (Thema)"},
+    {"t": "は", "g": "Zahn", "j": 5},
     {"t": "いしゃさん", "g": "Arzt, Ärztin"},
     {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "日", "r": "ひ", "g": "Tag", "j": 4}
@@ -21,7 +21,7 @@
         {"t": "ずきずき", "g": "pochend (Schmerz)"},
         {"t": "して", "b": "する", "g": "tun; sein", "j": 5},
         {"t": "、"},
-        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "は", "g": "Zahn", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "いたく", "g": "weh", "j": 1},
         {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
@@ -35,7 +35,7 @@
         {"t": "それで", "g": "deshalb", "j": 4},
         {"t": "、"},
         {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
-        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "は", "g": "Zahn", "j": 5},
         {"t": "いしゃさん", "g": "Arzt, Ärztin"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
@@ -47,13 +47,13 @@
     {
       "tokens": [
         {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
-        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "やさしい", "g": "freundlich, lieb", "j": 5},
         {"t": "女", "r": "おんな", "g": "weiblich, Frau", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
         {"t": "でし", "b": "です", "g": "ist"},
-        {"t": "た"},
+        {"t": "た", "g": "(Vergangenheit)"},
         {"t": "。"}
       ],
       "audio": "s03.mp3"
@@ -68,7 +68,7 @@
         {"t": "食べすぎ", "r": "たべすぎ", "ruby": [["食", "た"], ["べすぎ", ""]], "g": "zu viel essen", "gr": "g1"},
         {"t": "です", "g": "ist", "gr": "g1"},
         {"t": "」"},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いわれました", "b": "いう", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -78,11 +78,11 @@
     {
       "tokens": [
         {"t": "これから", "g": "ab jetzt", "j": 4},
-        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
         {"t": "よく", "g": "gründlich", "j": 5},
-        {"t": "は", "g": "Zahn; (Thema)"},
+        {"t": "は", "g": "Zahn", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "みがきます", "b": "みがく", "g": "putzen", "j": 5},
         {"t": "。"}

@@ -12,21 +12,24 @@
   "sentences": [
     {
       "tokens": [{"t": "オレンジジュース", "g": "Orangensaft"}],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "x": "¥380"
     },
     {
       "tokens": [
         {"t": "アップル", "g": "Apfel"},
         {"t": "ジュース", "g": "Saft", "j": 3}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "x": "¥380"
     },
     {
       "tokens": [
         {"t": "バナナ", "g": "Banane"},
         {"t": "ミルク", "g": "Milch", "j": 3}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "x": "¥450"
     },
     {
       "p": true,
@@ -34,22 +37,26 @@
         {"t": "メロン", "g": "Melone"},
         {"t": "ソーダ", "g": "Limonade"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "x": "¥420"
     },
     {
       "tokens": [{"t": "レモネード", "g": "Zitronenlimonade"}],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "x": "¥400"
     },
     {
       "tokens": [
         {"t": "マンゴー", "g": "Mango"},
         {"t": "ジュース", "g": "Saft", "j": 3}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "x": "¥480"
     },
     {
       "tokens": [{"t": "ミックスジュース", "g": "Mischsaft"}],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "x": "¥450"
     }
   ],
   "grammar": [],

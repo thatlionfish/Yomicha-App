@@ -1,0 +1,135 @@
+{
+ "titel": "Coming to the flea market?",
+ "woerter": {
+  "Flohmarkt": "flea market",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "gehen, fahren": "to go",
+  "Samstag": "Saturday",
+  "freie Zeit haben": "free",
+  "am Vormittag": "in the morning",
+  "(Thema)": "(topic)",
+  "Nebenjob": "part-time job",
+  "aber (gesprochen)": "but (spoken)",
+  "Nachmittag": "p.m.",
+  "wenn (es nur das ist)": "if (it's just that)",
+  "ist": "is",
+  "frei werden": "to become free",
+  "(Nachdruck)": "(emphasis)",
+  "warum (gesprochen)": "why (spoken)",
+  "Bahnhofsvorplatz": "in front of the station",
+  "(Zugehörigkeit)": "(of)",
+  "Park": "park",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "(Subjekt)": "(subject)",
+  "es gibt, sein": "there is, to be",
+  "habe gehört, dass …": "I heard that …",
+  "zusammen": "together",
+  "was": "what",
+  "kaufen können": "can be bought",
+  "(Satzende, gesprochen: fragt oder erklärt)": "(sentence end, spoken: asks or explains)",
+  "alt": "old",
+  "Spiel": "game",
+  "zum Beispiel, und so": "for example, and so on",
+  "Vintage": "vintage",
+  "Kleidung": "clothes",
+  "sehr (gesprochen)": "really (spoken)",
+  "enorm": "amazing",
+  "soll billig sein": "is said to be cheap",
+  "billig": "cheap",
+  "voller Vorfreude": "excited",
+  "tun, machen": "to do",
+  "Regen": "rain",
+  "wenn es … ist": "if it is …",
+  "wie": "how",
+  "Absage": "cancellation",
+  "Morgen": "morning",
+  "Website": "website",
+  "(Objekt)": "(object)",
+  "schon mal nachsehen": "check in advance",
+  "sehen": "to see, look",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "danke": "thank you",
+  "also dann": "well then",
+  "zwei Uhr": "two o’clock",
+  "Bahnhof": "station",
+  "vor; vorher": "before; in front",
+  "gut": "good",
+  "ja (unter Freunden)": "yeah",
+  "Karte": "map",
+  "benutzbar sein": "can be used",
+  "weil": "because",
+  "Geld": "money",
+  "halten; 持ってくる = mitbringen": "to hold; 持ってくる = to bring",
+  "kommen": "to come",
+  "okay": "okay"
+ },
+ "fragen": [
+  {
+   "frage": "What are the two doing on Saturday?",
+   "erklaerung": "Sentences 4–6: they are going to the flea market in the park.",
+   "gruende": [
+    "Games are for sale there, not for playing.",
+    "Only Ken works, and that’s in the morning.",
+    "They only meet at the station; the market is in the park.",
+    "Correct: they go to the flea market, where things are said to be cheap."
+   ]
+  },
+  {
+   "frage": "Why do they meet only in the afternoon?",
+   "erklaerung": "Sentence 2: Ken works in the morning.",
+   "gruende": [
+    "It doesn’t say when the market starts.",
+    "Rain is only a “what if”.",
+    "Lisa even checks the website in the morning.",
+    "Correct: Ken has his part-time job in the morning."
+   ]
+  },
+  {
+   "frage": "What does Lisa do on Saturday morning?",
+   "erklaerung": "Sentences 12–13: she checks the website to see whether the market is on.",
+   "gruende": [
+    "They don’t meet at the station until two.",
+    "You need cash, but no bank is mentioned.",
+    "She looks online, not at the sky in the park.",
+    "Correct: it’s cancelled if it rains, so she checks the website."
+   ]
+  },
+  {
+   "frage": "Which means the same as 見とく?",
+   "erklaerung": "見とく is the spoken short form of 見ておく.",
+   "gruende": [
+    "見たい means “I want to see it”.",
+    "Correct: ておく becomes とく in speech.",
+    "見ている means “be watching” and becomes 見てる.",
+    "見てほしい means “I’d like you to look at it”."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Negative short form with rising voice: an invitation among friends – “want to …?”",
+   "beispiel": "Want to watch a film?"
+  },
+  "g2": {
+   "bedeutung": "Passes on something you heard or read: “I heard that …”",
+   "beispiel": "I heard that shop is cheap."
+  },
+  "g3": {
+   "bedeutung": "In speech, 〜ておく (do something in advance) becomes 〜とく.",
+   "beispiel": "I’ll get the drinks in advance."
+  }
+ },
+ "saetze": {
+  "1": "I’m working in the morning, but I’m free in the afternoon.",
+  "3": "I heard there’s a flea market in the park by the station.",
+  "4": "Want to go together?",
+  "5": "Yes, I’m in!",
+  "7": "Old games, for example, or vintage clothes.",
+  "8": "It’s supposed to be really cheap.",
+  "10": "What do we do if it rains?",
+  "11": "They say it’s cancelled if it rains.",
+  "12": "I’ll check the website in the morning.",
+  "14": "Then two o’clock in front of the station, okay?",
+  "16": "They don’t take cards, so bring cash."
+ }
+}

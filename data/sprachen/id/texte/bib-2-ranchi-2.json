@@ -1,0 +1,119 @@
+{
+ "titel": "Makan siang di restoran",
+ "woerter": {
+  "Restaurant": "restoran",
+  "(Zugehörigkeit)": "(dari)",
+  "Mittagessen": "makan siang",
+  "Willkommen! (im Laden)": "Selamat datang! (di toko)",
+  "wie viele Personen (höflich)": "berapa orang (sopan)",
+  "ist": "adalah",
+  "(Frage)": "(pertanyaan)",
+  "zwei Personen": "dua orang",
+  "hier (höflich)": "sini; yang ini (sopan)",
+  "nach, zu": "ke",
+  "bitte": "tolong",
+  "Bestellung (höflich)": "pesanan (sopan)",
+  "(Thema)": "(topik)",
+  "schon entschieden (höflich)": "sudah ditentukan (sopan)",
+  "Nudeln": "pasta",
+  "(Objekt)": "(objek)",
+  "zwei": "dua",
+  "Bitte": "permohonan",
+  "tun, machen": "melakukan",
+  "Entschuldigung, … (Anrede)": "maaf, …",
+  "Garnele": "udang",
+  "enthalten sein": "terkandung",
+  "hineingehen, eintreten": "masuk",
+  "ja": "ya",
+  "sein (bescheiden)": "ada (merendah)",
+  "Freund, Freundin": "teman",
+  "(Subjekt)": "(subjek)",
+  "Allergie": "alergi",
+  "ist (Form von だ)": "adalah (bentuk dari だ)",
+  "es ist nämlich so, dass …": "soalnya …",
+  "dann, also": "kalau begitu",
+  "Tomate": "tomat",
+  "und; mit": "dan; dengan",
+  "Aubergine": "terung",
+  "wie wäre es mit …?": "bagaimana dengan …?",
+  "benutzen": "memakai",
+  "also dann": "kalau begitu",
+  "ein": "satu",
+  "jener, dieser": "itu",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "machen; 〜にする = … nehmen": "melakukan; 〜にする = memilih …",
+  "sehr gern (im Laden)": "baik (staf kepada tamu)",
+  "Getränk (höflich)": "minuman (sopan)",
+  "Mahlzeit": "makan",
+  "danach": "setelah, nanti",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "ist es Ihnen recht?": "apakah boleh?",
+  "nein": "tidak",
+  "zusammen": "bersama"
+ },
+ "fragen": [
+  {
+   "frage": "Mengapa Maya bertanya soal udang?",
+   "erklaerung": "Kalimat 9: temannya alergi.",
+   "gruende": [
+    "Harga tidak disebut.",
+    "Dia bertanya apakah ada udangnya, bukan apakah segar.",
+    "Benar: temannya punya alergi.",
+    "Tidak ada kata suka, justru sebaliknya."
+   ]
+  },
+  {
+   "frage": "Pasta apa yang disarankan pelayan?",
+   "erklaerung": "Kalimat 10: pasta tomat dan terung.",
+   "gruende": [
+    "Benar: tomat dan terung adalah sayuran.",
+    "Ikan tidak disebut.",
+    "Soal pedas tidak dibahas.",
+    "Sama sekali tanpa udang, bukan hanya sedikit."
+   ]
+  },
+  {
+   "frage": "Kapan minumannya datang?",
+   "erklaerung": "Kalimat 15: いっしょに – bersama makanan.",
+   "gruende": [
+    "Itu usul pelayan, tetapi Maya bilang tidak.",
+    "Tidak ada soal pulang.",
+    "Benar: Maya mau minumannya bersama makanan.",
+    "Tidak ada yang bilang “sebelum”."
+   ]
+  },
+  {
+   "frage": "Mana yang artinya sama dengan 入っております?",
+   "erklaerung": "〜ております adalah bentuk sopan dari 〜ています.",
+   "gruende": [
+    "Itu berarti “saya ingin masuk”.",
+    "Itu bentuk negatif.",
+    "Benar: おります adalah bentuk merendah dari います.",
+    "Itu permintaan: “Silakan masuk.”"
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Kalimat + んです: menjelaskan alasan atau latar – “soalnya …”",
+   "beispiel": "Soalnya kepala saya sakit."
+  },
+  "g2": {
+   "bedeutung": "Nomina + にします: memutuskan saat memesan atau memilih – “saya pilih …”",
+   "beispiel": "Saya pilih kari."
+  },
+  "g3": {
+   "bedeutung": "Bentuk sangat sopan dari 〜ています; dipakai staf kepada tamu.",
+   "beispiel": "Kami buka mulai pukul sembilan."
+  }
+ },
+ "saetze": {
+  "6": "Maaf, apakah ada udangnya?",
+  "7": "Ya, ada.",
+  "8": "Soalnya teman saya alergi udang.",
+  "9": "Kalau begitu, bagaimana dengan pasta tomat dan terung?",
+  "10": "Yang ini tidak memakai udang.",
+  "13": "Minumannya setelah makan, boleh?",
+  "14": "Tidak, tolong bersamaan."
+ }
+}

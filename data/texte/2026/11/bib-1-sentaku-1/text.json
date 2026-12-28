@@ -21,7 +21,7 @@
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "あさ", "g": "Morgen", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "いい", "g": "gut", "j": 5},
         {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
         {"t": "です", "g": "ist"},
@@ -51,7 +51,7 @@
         {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "hinausstellen", "j": 5},
         {"t": "、"},
         {"t": "かわく", "g": "trocknen", "j": 4, "gr": "g1"},
-        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)", "gr": "g1"},
         {"t": "を", "g": "(Objekt)", "gr": "g1"},
         {"t": "まちます", "b": "まつ", "g": "warten", "j": 5},
         {"t": "。"}
@@ -76,6 +76,7 @@
       "de": "Mittags habe ich in einem Laden in der Nähe Brot gekauft."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
@@ -108,6 +109,7 @@
       "de": "Bevor es regnete, habe ich alles schnell hereingeholt."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "よる", "g": "Abend, Nacht", "j": 5},
         {"t": "は", "g": "(Thema)"},

@@ -23,11 +23,11 @@
         {"t": "、"},
         {"t": "いちばん", "g": "am meisten", "j": 5},
         {"t": "なやむ", "g": "sich den Kopf zerbrechen", "j": 3},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "夕食", "r": "ゆうしょく", "g": "Abendessen"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
-        {"t": "と", "g": "und"},
+        {"t": "だ", "g": "ist"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -43,7 +43,7 @@
         {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "hineingehen, eintreten", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "どきどき", "g": "mit Herzklopfen", "j": 2},
@@ -53,8 +53,8 @@
         {"t": "勇気", "r": "ゆうき", "g": "Mut", "j": 3},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "いる", "g": "sein, da sein", "j": 5},
-        {"t": "から", "g": "aus"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "から", "g": "weil"},
+        {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s02.mp3",
@@ -71,7 +71,7 @@
         {"t": "カウンター", "g": "Theke"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "座る", "r": "すわる", "ruby": [["座", "すわ"], ["る", ""]], "g": "sitzen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "意外な", "r": "いがいな", "ruby": [["意外", "いがい"], ["な", ""]], "b": "意外", "g": "überraschend", "j": 3},
         {"t": "楽しさ", "r": "たのしさ", "ruby": [["楽", "たの"], ["しさ", ""]], "g": "Freude"},
@@ -99,7 +99,7 @@
         {"t": "店", "r": "みせ", "g": "Laden", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "言葉", "r": "ことば", "g": "Worte", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "交わす", "r": "かわす", "ruby": [["交", "か"], ["わす", ""]], "g": "wechseln (Worte)", "j": 1},
@@ -155,7 +155,7 @@
         {"t": "が", "g": "(Subjekt)"},
         {"t": "変わった", "r": "かわった", "ruby": [["変", "か"], ["わった", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
         {"t": "ほど", "g": "so sehr, dass", "gr": "g2"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "だ", "g": "ist", "gr": "g2"},
         {"t": "。"}
       ],
       "audio": "s06.mp3",
@@ -167,7 +167,7 @@
         {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
         {"t": "や", "g": "(Partikel: und)"},
         {"t": "友人", "r": "ゆうじん", "g": "Freund, Freundin", "j": 3},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "旅", "r": "たび", "g": "Reise", "j": 3},
         {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)"},
@@ -197,7 +197,7 @@
         {"t": "土地", "r": "とち", "g": "Gegend", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "出会い", "r": "であい", "ruby": [["出会", "であ"], ["い", ""]], "g": "Begegnung", "j": 3},
         {"t": "が", "g": "(Subjekt)"},
@@ -205,7 +205,7 @@
         {"t": "ので", "g": "weil"},
         {"t": "は", "g": "(Thema)"},
         {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s08.mp3",
@@ -439,7 +439,7 @@
             ["家族", "{家族|かぞく}"],
             ["一人", "{一人|ひとり}"],
             ["行く", "{行|い}く"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {
@@ -472,7 +472,7 @@
             ["多い", "{多|おお}い"],
             ["町", "{町|まち}"],
             ["出会いやすい", "{出会|であ}いやすい", "leicht zu begegnen", "easy to come across"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {

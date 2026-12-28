@@ -1,0 +1,570 @@
+{
+  "id": "bib-4-ryokou-4",
+  "date": "2026-12-25",
+  "topic": "reisen",
+  "type": "chat",
+  "stufe": 4,
+  "titleDe": "Die Reise nächsten Monat",
+  "title": [
+    {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächsten Monat", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "、"},
+        {"t": "そろそろ", "g": "langsam, allmählich", "j": 4},
+        {"t": "決めちゃわない", "r": "きめちゃわない", "ruby": [["決", "き"], ["めちゃわない", ""]], "b": "決める", "g": "wollen wir nicht einfach festlegen", "bg": "festlegen", "j": 4, "gr": "g1"},
+        {"t": "？"}
+      ],
+      "w": "エマ",
+      "audio": "s01.mp3",
+      "de": "Wollen wir die Reise nächsten Monat nicht langsam festmachen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "賛成", "r": "さんせい", "g": "Zustimmung", "j": 3},
+        {"t": "！"}
+      ],
+      "w": "ハル",
+      "audio": "s02.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "話してた", "r": "はなしてた", "ruby": [["話", "はな"], ["してた", ""]], "b": "話す", "g": "sprechen", "j": 5},
+        {"t": "リゾート", "g": "Ferienanlage"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "空いてる", "r": "あいてる", "ruby": [["空", "あ"], ["いてる", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "かな", "g": "ob wohl …? (zu sich selbst)", "j": 2},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "調べたら", "r": "しらべたら", "ruby": [["調", "しら"], ["べたら", ""]], "b": "調べる", "g": "nachsehen, prüfen", "j": 4},
+        {"t": "、"},
+        {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "コテージ", "g": "Ferienhaus"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "残ってた", "r": "のこってた", "ruby": [["残", "のこ"], ["ってた", ""]], "b": "残る", "g": "übrig bleiben", "j": 4},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "カヌー", "g": "Kanu"},
+        {"t": "と", "g": "und; mit"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "ただ", "g": "kostenlos", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "借りられる", "r": "かりられる", "ruby": [["借", "か"], ["りられる", ""]], "b": "借りる", "g": "ausleihen können", "j": 5},
+        {"t": "んだって", "g": "habe gehört, dass …"},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s05.mp3",
+      "de": "Kanus und Fahrräder kann man dort auch kostenlos ausleihen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "じゃん", "g": "… doch! (gesprochen)", "gr": "g2"},
+        {"t": "！"}
+      ],
+      "w": "ハル",
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "遠くない", "r": "とおくない", "ruby": [["遠", "とお"], ["くない", ""]], "b": "遠い", "g": "nicht weit", "bg": "weit", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "ハル",
+      "audio": "s07.mp3",
+      "de": "Aber ist es nicht weit vom Bahnhof?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; hier: genau der Punkt", "j": 5},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)", "bg": "ist"},
+        {"t": "んだよ", "g": "(erklärt etwas, gesprochen)"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "一日", "r": "いちにち", "g": "ein Tag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "三本", "r": "さんぼん", "g": "drei (Busse)"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "なくて", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "、"},
+        {"t": "最後", "r": "さいご", "g": "Ende, Letztes", "j": 4},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s09.mp3",
+      "de": "Busse gibt es nur drei am Tag, der letzte fährt um fünf Uhr abends."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "レンタカー", "g": "Mietwagen", "j": 1},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しよう", "b": "する", "g": "machen; 〜にする = … nehmen", "bg": "tun, machen", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s10.mp3",
+      "de": "Dann nehmen wir doch einen Mietwagen."
+    },
+    {
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "割れば", "r": "われば", "ruby": [["割", "わ"], ["れば", ""]], "b": "割る", "g": "teilen", "j": 3},
+        {"t": "、"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "と", "g": "und; mit"},
+        {"t": "あんまり", "g": "nicht besonders (gesprochen)", "j": 3},
+        {"t": "変わらない", "r": "かわらない", "ruby": [["変", "か"], ["わらない", ""]], "b": "変わる", "g": "sich verändern", "j": 4},
+        {"t": "し", "g": "und außerdem"},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s11.mp3",
+      "de": "Zu zweit geteilt kostet das kaum mehr als der Bus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "実は", "r": "じつは", "ruby": [["実", "じつ"], ["は", ""]], "g": "ehrlich gesagt", "j": 3},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "、"},
+        {"t": "ペーパー", "g": "Papier; ペーパードライバー = Fahrer nur auf dem Papier"},
+        {"t": "ドライバー", "g": "Fahrer, Fahrerin", "j": 1},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)", "bg": "ist"},
+        {"t": "んだ", "g": "(erklärt oder stellt fest, gesprochen)"},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s12.mp3",
+      "de": "Ehrlich gesagt habe ich zwar den Führerschein, aber keine Fahrpraxis."
+    },
+    {
+      "tokens": [
+        {"t": "免許", "r": "めんきょ", "g": "Führerschein", "j": 3},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "取って", "r": "とって", "ruby": [["取", "と"], ["って", ""]], "b": "取る", "g": "bekommen, machen", "j": 5},
+        {"t": "から", "g": "nachdem, seit"},
+        {"t": "、"},
+        {"t": "三回", "r": "さんかい", "g": "dreimal"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "運転", "r": "うんてん", "g": "Autofahren", "j": 3},
+        {"t": "してなくて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s13.mp3",
+      "de": "Seit ich den Führerschein habe, bin ich erst dreimal gefahren."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "行き", "r": "いき", "ruby": [["行", "い"], ["き", ""]], "g": "Hinfahrt", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "運転", "r": "うんてん", "g": "Autofahren", "j": 3},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "から", "g": "weil"},
+        {"t": "、"},
+        {"t": "帰り", "r": "かえり", "ruby": [["帰", "かえ"], ["り", ""]], "g": "Rückfahrt", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "広い", "r": "ひろい", "ruby": [["広", "ひろ"], ["い", ""]], "g": "weit, breit", "j": 5},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ちょっと", "g": "ein bisschen", "j": 5},
+        {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5, "gr": "g3"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g3"},
+        {"t": "みたら", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g3"},
+        {"t": "？"}
+      ],
+      "w": "ハル",
+      "audio": "s14.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "どきどき", "g": "mit Herzklopfen", "j": 2},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "けど", "g": "aber (gesprochen)"},
+        {"t": "、"},
+        {"t": "やって", "b": "やる", "g": "tun, machen", "j": 5},
+        {"t": "みよう", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
+        {"t": "かな", "g": "ob wohl …? (zu sich selbst)", "j": 2},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s15.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
+        {"t": "、"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "ハル",
+      "audio": "s16.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "いつ", "g": "wann", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "キャンセル", "g": "Stornierung"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "か", "g": "(Frage im Satz: ob, wer, wie …)"},
+        {"t": "も", "g": "auch"},
+        {"t": "見といて", "r": "みといて", "ruby": [["見", "み"], ["といて", ""]], "b": "見る", "g": "schon mal nachsehen (= 見ておいて)", "bg": "sehen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s17.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一週間", "r": "いっしゅうかん", "g": "eine Woche"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "bg": "ist"},
+        {"t": "ただ", "g": "kostenlos", "j": 3},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "bg": "ist"},
+        {"t": "、"},
+        {"t": "その後", "r": "そのあと", "ruby": [["その", ""], ["後", "あと"]], "g": "danach"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
+        {"t": "かかるみたい", "b": "かかる", "g": "kostet anscheinend", "bg": "brauchen, kosten (Zeit, Geld)", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "エマ",
+      "audio": "s18.mp3",
+      "de": "Bis eine Woche vorher ist es kostenlos, danach kostet es anscheinend die Hälfte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
+        {"t": "しちゃおう", "b": "する", "g": "einfach machen (= してしまおう)", "bg": "tun, machen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s19.mp3",
+      "de": "Dann buchen wir jetzt einfach."
+    },
+    {
+      "tokens": [
+        {"t": "天気", "r": "てんき", "g": "Wetter", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪かったら", "r": "わるかったら", "ruby": [["悪", "わる"], ["かったら", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "、"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "考えれば", "r": "かんがえれば", "ruby": [["考", "かんが"], ["えれば", ""]], "b": "考える", "g": "überlegen", "j": 4},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ハル",
+      "audio": "s20.mp3",
+      "de": "Wenn das Wetter schlecht ist, überlegen wir eben neu."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ちゃう",
+      "j": 3,
+      "de": "Beim Sprechen wird aus 〜てしまう 〜ちゃう: etwas ganz, einfach oder leider tun.",
+      "ex": "ケーキ、{全部|ぜんぶ}{食|た}べちゃった。",
+      "exDe": "Ich habe den ganzen Kuchen aufgegessen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜じゃん",
+      "j": 3,
+      "de": "Am Satzende unter Freunden: „… doch!“ (= 〜じゃないか).",
+      "ex": "{上手|じょうず}じゃん！",
+      "exDe": "Du kannst das doch richtig gut!"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たら？",
+      "j": 3,
+      "de": "Verb in der た-Form + ら？: Vorschlag unter Freunden – „mach doch …“",
+      "ex": "{少|すこ}し{休|やす}んだら？",
+      "exDe": "Ruh dich doch ein bisschen aus."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "二人が車で行くことにしたのはなぜですか。",
+      "qDe": "Warum entscheiden sich die beiden fürs Auto?",
+      "options": ["バスに乗るよりずっと安く借りられるから", "二人とも運転するのが好きだから", "コテージで車を貸してくれるから", "駅からはなれていて、バスも少ないから"],
+      "answer": 3,
+      "explain": "Satz 7–10: weit vom Bahnhof, nur drei Busse am Tag.",
+      "evidence": [6, 8, 9],
+      "why": [
+        {
+          "de": "Zu zweit kostet es etwa gleich viel, nicht viel weniger.",
+          "ja": "お{金|かね}はバスとほとんど{同|おな}じです。",
+          "stellen": [[10, "あんまり変わらない"]],
+          "w": [
+            ["乗る", "{乗|の}る"],
+            ["安い", "{安|やす}い", "billig"],
+            ["借りる", "{借|か}りる", "ausleihen können"],
+            ["お金", "お{金|かね}", "Geld"],
+            ["同じ", "{同|おな}じ"]
+          ]
+        },
+        {
+          "de": "Ema fährt fast nie und ist nervös.",
+          "ja": "エマさんは{運転|うんてん}に{慣|な}れていません。",
+          "stellen": [[12, "三回しか運転してなくて"]],
+          "w": [
+            ["二人とも", "{二人|ふたり}とも", "beide", "both (people)"],
+            ["運転", "{運転|うんてん}", "Autofahren"],
+            ["好き", "{好|す}き"],
+            ["慣れる", "{慣|な}れる"]
+          ]
+        },
+        {
+          "de": "Ausleihen kann man dort Kanus und Fahrräder.",
+          "ja": "{借|か}りられるのはカヌーと{自転車|じてんしゃ}です。",
+          "stellen": [[4, "カヌーと自転車"]],
+          "w": [
+            ["車", "{車|くるま}"],
+            ["貸す", "{貸|か}す"],
+            ["借りる", "{借|か}りる", "ausleihen können"],
+            ["自転車", "{自転車|じてんしゃ}", "Fahrrad"]
+          ]
+        },
+        {
+          "de": "Richtig: Die Anlage liegt weit weg, und der letzte Bus fährt um fünf.",
+          "ja": "バスは{一日|いちにち}に{三回|さんかい}だけです。",
+          "stellen": [[6, "駅から遠くない"], [8, "三本しかなくて"]],
+          "w": [["駅", "{駅|えき}", "Bahnhof"], ["少ない", "{少|すく}ない"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「ペーパードライバー」とは、どんな人ですか。",
+      "qDe": "Was ist ein ペーパードライバー?",
+      "options": ["{免許|めんきょ}を取るために、学校に通っている人", "車の運転を仕事にしている人", "{自分|じぶん}の車を持っていない人", "{免許|めんきょ}はあるが、ほとんど運転しない人"],
+      "answer": 3,
+      "explain": "Satz 13: Führerschein ja, aber erst dreimal gefahren.",
+      "evidence": [11, 12],
+      "why": [
+        {
+          "de": "Den Führerschein hat Ema schon.",
+          "ja": "{免許|めんきょ}はもう{取|と}りました。",
+          "stellen": [[12, "免許を取ってから"]],
+          "w": [
+            ["免許", "{免許|めんきょ}", "Führerschein"],
+            ["取る", "{取|と}る", "bekommen, machen"],
+            ["学校", "{学校|がっこう}"],
+            ["通う", "{通|かよ}う"],
+            ["人", "{人|ひと}"]
+          ]
+        },
+        {
+          "de": "Beruflich fährt Ema nicht.",
+          "ja": "{仕事|しごと}の{話|はなし}ではありません。",
+          "stellen": [],
+          "w": [
+            ["車", "{車|くるま}"],
+            ["運転", "{運転|うんてん}", "Autofahren"],
+            ["仕事", "{仕事|しごと}"],
+            ["人", "{人|ひと}"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Ob Ema ein Auto hat, steht nicht da; es geht um die Übung.",
+          "ja": "{車|くるま}があるかどうかは{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["自分", "{自分|じぶん}"],
+            ["車", "{車|くるま}"],
+            ["持つ", "{持|も}つ", "halten; 持ってくる = mitbringen"],
+            ["人", "{人|ひと}"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Richtig: Der Führerschein existiert fast nur auf dem Papier.",
+          "ja": "{免許|めんきょ}を{取|と}った{後|あと}、{三回|さんかい}だけ{運転|うんてん}しました。",
+          "stellen": [[12, "三回しか運転してなくて"]],
+          "w": [
+            ["免許", "{免許|めんきょ}", "Führerschein"],
+            ["運転", "{運転|うんてん}", "Autofahren"],
+            ["人", "{人|ひと}"],
+            ["取る", "{取|と}る", "bekommen, machen"],
+            ["後", "{後|あと}", "danach"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "予約について、二人はどう決めましたか。",
+      "qDe": "Was beschließen die beiden zur Buchung?",
+      "options": ["天気がはっきりするまで待ってから決める", "{半分|はんぶん}だけお金を払って、先に取る", "一週間前になったら取る", "今すぐ取り、必要なら後で変える"],
+      "answer": 3,
+      "explain": "Satz 19–20: gleich buchen und bei schlechtem Wetter neu überlegen.",
+      "evidence": [17, 18, 19],
+      "why": [
+        {
+          "de": "Genau das wollen sie nicht: Sie buchen, bevor sie das Wetter kennen.",
+          "ja": "{天気|てんき}を{待|ま}たないで{予約|よやく}します。",
+          "stellen": [[19, "天気が悪かったら"]],
+          "w": [
+            ["天気", "{天気|てんき}", "Wetter"],
+            ["待つ", "{待|ま}つ"],
+            ["決める", "{決|き}める", "festlegen"],
+            ["予約", "{予約|よやく}", "Reservierung"]
+          ]
+        },
+        {
+          "de": "Die Hälfte kostet es erst, wenn man spät absagt.",
+          "ja": "{半分|はんぶん}{払|はら}うのは、{遅|おそ}くキャンセルしたときです。",
+          "stellen": [[17, "その後は半分"]],
+          "w": [
+            ["半分", "{半分|はんぶん}", "Hälfte"],
+            ["お金", "お{金|かね}", "Geld"],
+            ["払う", "{払|はら}う", "bezahlen"],
+            ["先", "{先|さき}", "vorher, voraus"],
+            ["取る", "{取|と}る", "bekommen, machen"],
+            ["遅い", "{遅|おそ}い"]
+          ]
+        },
+        {
+          "de": "Eine Woche ist die Frist für die kostenlose Absage.",
+          "ja": "{一週間|いっしゅうかん}{前|まえ}は、ただでキャンセルできる{最後|さいご}の{日|ひ}です。",
+          "stellen": [[17, "一週間前まで"]],
+          "w": [
+            ["前", "{前|まえ}", "vor; vorher"],
+            ["取る", "{取|と}る", "bekommen, machen"],
+            ["最後", "{最後|さいご}", "Ende, Letztes"],
+            ["日", "{日|ひ}", "Tag"]
+          ]
+        },
+        {
+          "de": "Richtig: Jetzt buchen; bis eine Woche vorher ist die Absage kostenlos.",
+          "ja": "{先|さき}に{予約|よやく}して、だめならまた{考|かんが}えます。",
+          "stellen": [[18, "もう予約しちゃおう"], [19, "また考えれば"]],
+          "w": [
+            ["今", "{今|いま}", "jetzt"],
+            ["取る", "{取|と}る", "bekommen, machen"],
+            ["必要", "{必要|ひつよう}"],
+            ["後", "{後|あと}", "danach"],
+            ["変える", "{変|か}える"],
+            ["先", "{先|さき}", "vorher, voraus"],
+            ["予約", "{予約|よやく}", "Reservierung"],
+            ["考える", "{考|かんが}える", "überlegen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「決めちゃわない？」の意味に近いものはどれですか。",
+      "qDe": "Was bedeutet 決めちゃわない？ ungefähr?",
+      "options": ["もう決めたよね", "決めてしまおうよ", "決めてはいけないよ", "決められないよね"],
+      "answer": 1,
+      "explain": "ちゃう = てしまう; mit ない？ wird daraus ein Vorschlag.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Entschieden ist noch nichts.",
+          "ja": "まだ決めていません。",
+          "stellen": [],
+          "w": [["決める", "{決|き}める", "festlegen"]]
+        },
+        {
+          "de": "Richtig: „Wollen wir es nicht einfach festlegen?“ ist ein Vorschlag.",
+          "ja": "「ちゃう」は「てしまう」の短い形です。",
+          "stellen": [[0, "決めちゃわない"]],
+          "w": [
+            ["決める", "{決|き}める", "festlegen"],
+            ["短い", "{短|みじか}い"],
+            ["形", "{形|かたち}"]
+          ]
+        },
+        {
+          "de": "Ein Verbot wäre 決めちゃだめ.",
+          "ja": "「だめ」とは言っていません。",
+          "stellen": [],
+          "w": [
+            ["決める", "{決|き}める", "festlegen"],
+            ["言う", "{言|い}う", "sagen"]
+          ]
+        },
+        {
+          "de": "Das hieße „wir können uns nicht entscheiden“.",
+          "ja": "「られない」は「できない」という意味です。",
+          "stellen": [],
+          "w": [["決める", "{決|き}める", "festlegen"], ["意味", "{意味|いみ}"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

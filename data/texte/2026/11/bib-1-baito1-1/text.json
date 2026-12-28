@@ -14,7 +14,7 @@
     {
       "tokens": [
         {"t": "先月", "r": "せんげつ", "g": "letzten Monat", "j": 5},
-        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "パン", "g": "Brot", "j": 5},
         {"t": "や", "g": "Laden"},
@@ -204,7 +204,7 @@
       "kind": "inhalt",
       "q": "かえるとき、何がありますか。",
       "qDe": "Was gibt es beim Heimgehen?",
-      "options": ["できたてのようなパンがもらえる", "お金がもらえる", "レジをならべる", "かぞくがむかえに来る"],
+      "options": ["できたてのようなパンがもらえる", "お金がもらえる", "レジをならべる", "かぞくがくるまでむかえに来てくれる"],
       "answer": 0,
       "explain": "Satz 6: warmes Brot.",
       "evidence": [5],

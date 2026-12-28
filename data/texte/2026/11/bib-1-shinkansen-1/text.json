@@ -25,7 +25,7 @@
     {
       "tokens": [
         {"t": "とうきょう", "g": "Tokio", "gr": "g1"},
-        {"t": "から", "g": "von, aus, ab; weil", "gr": "g1"},
+        {"t": "から", "g": "von, aus; ab", "gr": "g1"},
         {"t": "しんかんせん", "g": "Shinkansen (Schnellzug)", "j": 2},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "二時間", "r": "にじかん", "g": "zwei Stunden"},
@@ -139,7 +139,7 @@
       "kind": "inhalt",
       "q": "とうきょうからおおさかまで、どのくらいかかりますか。",
       "qDe": "Wie lange dauert die Fahrt?",
-      "options": ["二時間", "十二時間半", "二時間半", "{三十分|さんじゅうふん}"],
+      "options": ["二時間", "十二時間半", "二時間半", "{三十分|さんじゅっぷん}"],
       "answer": 2,
       "explain": "Satz 2: 2,5 Stunden.",
       "evidence": [1],
@@ -164,9 +164,9 @@
         },
         {
           "de": "30 Minuten stimmen nicht.",
-          "ja": "{三|さん}{十分|じゅうぶん}ではありません。",
+          "ja": "{三十分|さんじゅっぷん}ではありません。",
           "stellen": [[1, "二時間半"]],
-          "w": [["十分", "{十分|じゅうふん}"]]
+          "w": [["三十分", "{三十分|さんじゅっぷん}", "dreißig Minuten", "thirty minutes"]]
         }
       ]
     },

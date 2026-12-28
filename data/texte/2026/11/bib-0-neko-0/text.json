@@ -14,10 +14,10 @@
     {
       "tokens": [
         {"t": "うち", "g": "Zuhause", "j": 5},
-        {"t": "に"},
-        {"t": "は"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "ねこ", "g": "Katze", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
         {"t": "。"}
       ],
@@ -26,9 +26,9 @@
     {
       "tokens": [
         {"t": "なまえ", "g": "Name", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "モモ", "g": "Momo (Name der Katze)"},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s02.mp3"
@@ -36,12 +36,12 @@
     {
       "tokens": [
         {"t": "モモ", "g": "Momo (Name der Katze)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "しろくて", "b": "しろい", "g": "weiß", "j": 5},
         {"t": "、"},
         {"t": "ちいさい", "g": "klein", "j": 5},
         {"t": "ねこ", "g": "Katze", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3",
@@ -51,11 +51,11 @@
       "p": true,
       "tokens": [
         {"t": "ひる", "g": "Mittag; tagsüber", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "ソファー", "g": "Sofa", "j": 3},
         {"t": "の", "g": "von; (Zugehörigkeit)"},
         {"t": "うえ", "g": "oben, auf", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "ねています", "b": "ねる", "g": "schlafen", "j": 5},
         {"t": "。"}
       ],
@@ -66,7 +66,7 @@
       "tokens": [
         {"t": "よく", "g": "oft", "j": 5},
         {"t": "ボール", "g": "Ball", "j": 3},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "あそびます", "b": "あそぶ", "g": "spielen", "j": 5},
         {"t": "。"}
       ],
@@ -77,11 +77,11 @@
         {"t": "よる", "g": "Abend, Nacht", "j": 5},
         {"t": "、"},
         {"t": "モモ", "g": "Momo (Name der Katze)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "わたし", "g": "ich", "j": 5},
         {"t": "の", "g": "von; (Zugehörigkeit)"},
         {"t": "ベッド", "g": "Bett", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "きます", "b": "くる", "g": "kommen", "j": 5},
         {"t": "。"}
       ],

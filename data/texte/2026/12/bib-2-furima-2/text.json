@@ -1,0 +1,450 @@
+{
+  "id": "bib-2-furima-2",
+  "date": "2026-12-25",
+  "topic": "alltag",
+  "type": "chat",
+  "stufe": 2,
+  "titleDe": "Kommst du mit auf den Flohmarkt?",
+  "title": [
+    {"t": "フリマ", "g": "Flohmarkt"},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "行かない", "r": "いかない", "ruby": [["行", "い"], ["かない", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+    {"t": "？"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "、"},
+        {"t": "ひま", "g": "freie Zeit haben", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "リサ",
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "午前中", "r": "ごぜんちゅう", "g": "am Vormittag"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "バイト", "g": "Nebenjob"},
+        {"t": "だけど", "g": "aber (gesprochen)", "j": 3},
+        {"t": "、"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "bg": "ist"},
+        {"t": "空いてる", "r": "あいてる", "ruby": [["空", "あ"], ["いてる", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ケン",
+      "audio": "s02.mp3",
+      "de": "Vormittags arbeite ich, aber nachmittags habe ich Zeit."
+    },
+    {
+      "tokens": [
+        {"t": "なんで", "g": "warum (gesprochen)", "j": 3},
+        {"t": "？"}
+      ],
+      "w": "ケン",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "フリマ", "g": "Flohmarkt"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "んだって", "g": "habe gehört, dass …", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s04.mp3",
+      "de": "Im Park am Bahnhof soll ein Flohmarkt sein."
+    },
+    {
+      "tokens": [
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行かない", "r": "いかない", "ruby": [["行", "い"], ["かない", ""]], "b": "行く", "g": "gehen, fahren", "j": 5, "gr": "g1"},
+        {"t": "？"}
+      ],
+      "w": "リサ",
+      "audio": "s05.mp3",
+      "de": "Wollen wir zusammen hingehen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "！"}
+      ],
+      "w": "ケン",
+      "audio": "s06.mp3",
+      "de": "Klar, ich komme mit!"
+    },
+    {
+      "tokens": [
+        {"t": "何", "r": "なに", "g": "was", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "買える", "r": "かえる", "ruby": [["買", "か"], ["える", ""]], "g": "kaufen können", "j": 5},
+        {"t": "の", "g": "(Satzende, gesprochen: fragt oder erklärt)"},
+        {"t": "？"}
+      ],
+      "w": "ケン",
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
+        {"t": "ゲーム", "g": "Spiel", "j": 3},
+        {"t": "とか", "g": "zum Beispiel, und so"},
+        {"t": "、"},
+        {"t": "ヴィンテージ", "g": "Vintage"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "とか", "g": "zum Beispiel, und so"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s08.mp3",
+      "de": "Alte Spiele zum Beispiel oder Vintage-Kleidung."
+    },
+    {
+      "tokens": [
+        {"t": "すごく", "b": "すごい", "g": "sehr (gesprochen)", "bg": "enorm", "j": 4},
+        {"t": "安いらしい", "r": "やすいらしい", "ruby": [["安", "やす"], ["いらしい", ""]], "b": "安い", "g": "soll billig sein", "bg": "billig", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s09.mp3",
+      "de": "Es soll richtig billig sein."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わくわく", "g": "voller Vorfreude"},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "！"}
+      ],
+      "w": "ケン",
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "だったら", "g": "wenn es … ist", "j": 1},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "する", "g": "tun, machen", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "ケン",
+      "audio": "s11.mp3",
+      "de": "Und was machen wir, wenn es regnet?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "bg": "ist"},
+        {"t": "中止", "r": "ちゅうし", "g": "Absage", "j": 3},
+        {"t": "だって", "g": "habe gehört, dass …", "j": 3, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s12.mp3",
+      "de": "Bei Regen fällt es aus, heißt es."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "サイト", "g": "Website"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見とく", "r": "みとく", "ruby": [["見", "み"], ["とく", ""]], "b": "見る", "g": "schon mal nachsehen", "bg": "sehen", "j": 5, "gr": "g3"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s13.mp3",
+      "de": "Ich sehe morgens schon mal auf der Website nach."
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ありがとう", "g": "danke", "j": 3}, {"t": "。"}],
+      "w": "ケン",
+      "audio": "s14.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "二時", "r": "にじ", "g": "zwei Uhr", "j": 2},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "ケン",
+      "audio": "s15.mp3",
+      "de": "Dann um zwei vor dem Bahnhof, okay?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "うん", "g": "ja (unter Freunden)", "j": 4},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s16.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "使えない", "r": "つかえない", "ruby": [["使", "つか"], ["えない", ""]], "b": "使える", "g": "benutzbar sein"},
+        {"t": "から", "g": "weil"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "リサ",
+      "audio": "s17.mp3",
+      "de": "Mit Karte kann man nicht zahlen, bring also Geld mit."
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "オッケー", "g": "okay"}, {"t": "！"}],
+      "w": "ケン",
+      "audio": "s18.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ない？",
+      "j": 4,
+      "de": "Verneinte Kurzform mit steigender Stimme: Einladung unter Freunden – „wollen wir …?“",
+      "ex": "{映画|えいが}、{見|み}ない？",
+      "exDe": "Wollen wir einen Film sehen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜んだって・〜だって",
+      "j": 3,
+      "de": "Man gibt weiter, was man gehört oder gelesen hat: „… habe ich gehört.“",
+      "ex": "あの{店|みせ}、{安|やす}いんだって。",
+      "exDe": "Der Laden soll billig sein."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜とく",
+      "j": 4,
+      "de": "Beim Sprechen wird aus 〜ておく (etwas vorsorglich tun) 〜とく.",
+      "ex": "{飲|の}み{物|もの}、{買|か}っとくね。",
+      "exDe": "Ich kaufe schon mal Getränke."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "二人は土曜日に何をしますか。",
+      "qDe": "Was machen die beiden am Samstag?",
+      "options": ["{公園|こうえん}でゲームをする", "いっしょにバイトをする", "駅で古い服を売る", "安い物を買いに行く"],
+      "answer": 3,
+      "explain": "Satz 4–6: Sie gehen auf den Flohmarkt im Park.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Spiele kann man dort kaufen, nicht spielen.",
+          "ja": "ゲームは{売|う}っている{物|もの}です。",
+          "stellen": [[7, "古いゲーム"]],
+          "w": [
+            ["公園", "{公園|こうえん}", "Park"],
+            ["売る", "{売|う}る"],
+            ["物", "{物|もの}"]
+          ]
+        },
+        {
+          "de": "Nur Ken arbeitet, und zwar am Vormittag.",
+          "ja": "バイトはケンさんだけです。",
+          "stellen": [[1, "バイト"]],
+          "w": []
+        },
+        {
+          "de": "Am Bahnhof treffen sie sich nur; verkauft wird im Park.",
+          "ja": "{駅|えき}では{会|あ}うだけです。",
+          "stellen": [[14, "駅の前"]],
+          "w": [
+            ["駅", "{駅|えき}", "Bahnhof"],
+            ["古い", "{古|ふる}い", "alt"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["売る", "{売|う}る"],
+            ["会う", "{会|あ}う"]
+          ]
+        },
+        {
+          "de": "Richtig: Sie gehen auf den Flohmarkt, wo alles billig sein soll.",
+          "ja": "フリマに{行|い}きます。",
+          "stellen": [[3, "フリマ"], [8, "安いらしい"]],
+          "w": [
+            ["安い", "{安|やす}い", "billig"],
+            ["物", "{物|もの}"],
+            ["買う", "{買|か}う"],
+            ["行く", "{行|い}く", "gehen, fahren"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "二人はどうして午後に会いますか。",
+      "qDe": "Warum treffen sie sich erst nachmittags?",
+      "options": ["フリマは午後に始まるから", "朝は雨がふるらしいから", "リサさんがおそく起きるから", "ケンさんは朝、仕事だから"],
+      "answer": 3,
+      "explain": "Satz 2: Vormittags arbeitet Ken.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Wann der Flohmarkt beginnt, steht nicht da.",
+          "ja": "{始|はじ}まる{時間|じかん}は{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["午後", "{午後|ごご}", "Nachmittag"],
+            ["始まる", "{始|はじ}まる"],
+            ["時間", "{時間|じかん}"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Regen ist nur ein Fall, über den sie sprechen.",
+          "ja": "{雨|あめ}は「もし」の{話|はなし}です。",
+          "stellen": [[10, "雨だったら"]],
+          "w": [
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["雨", "{雨|あめ}", "Regen"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Lisa sieht morgens sogar schon auf die Website.",
+          "ja": "リサさんは{朝|あさ}、サイトを{見|み}ます。",
+          "stellen": [[12, "朝、サイトを見とく"]],
+          "w": [
+            ["起きる", "{起|お}きる"],
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["見る", "{見|み}る", "sehen"]
+          ]
+        },
+        {
+          "de": "Richtig: Vormittags hat Ken seinen Nebenjob.",
+          "ja": "{午前中|ごぜんちゅう}はバイトです。",
+          "stellen": [[1, "午前中はバイト"]],
+          "w": [
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["仕事", "{仕事|しごと}"],
+            ["午前中", "{午前中|ごぜんちゅう}", "am Vormittag"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リサさんは土曜日の朝、何をしますか。",
+      "qDe": "Was macht Lisa am Samstagmorgen?",
+      "options": ["駅までケンさんをむかえに行く", "銀行でお金をおろす", "{公園|こうえん}で天気を見る", "フリマがあるか、ネットで見る"],
+      "answer": 3,
+      "explain": "Satz 12–13: Sie sieht auf der Website nach, ob der Markt stattfindet.",
+      "evidence": [11, 12],
+      "why": [
+        {
+          "de": "Am Bahnhof treffen sie sich erst um zwei.",
+          "ja": "{駅|えき}で{会|あ}うのは{二時|にじ}です。",
+          "stellen": [[14, "二時に駅の前"]],
+          "w": [
+            ["駅", "{駅|えき}", "Bahnhof"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["会う", "{会|あ}う"]
+          ]
+        },
+        {
+          "de": "Geld braucht man, aber von einer Bank steht nichts da.",
+          "ja": "{銀行|ぎんこう}の{話|はなし}はありません。",
+          "stellen": [[16, "お金を持ってきて"]],
+          "w": [
+            ["銀行", "{銀行|ぎんこう}"],
+            ["お金", "お{金|かね}", "Geld"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Sie sieht zu Hause ins Netz, nicht im Park zum Himmel.",
+          "ja": "{公園|こうえん}には{午後|ごご}{行|い}きます。",
+          "stellen": [],
+          "w": [
+            ["公園", "{公園|こうえん}", "Park"],
+            ["天気", "{天気|てんき}", "Wetter"],
+            ["見る", "{見|み}る", "sehen"],
+            ["午後", "{午後|ごご}", "Nachmittag"],
+            ["行く", "{行|い}く", "gehen, fahren"]
+          ]
+        },
+        {
+          "de": "Richtig: Bei Regen fällt er aus, also sieht sie auf der Website nach.",
+          "ja": "サイトで{中止|ちゅうし}かどうか{見|み}ます。",
+          "stellen": [[12, "サイトを見とく"]],
+          "w": [["見る", "{見|み}る", "sehen"], ["中止", "{中止|ちゅうし}", "Absage"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「見とく」と同じ意味はどれですか。",
+      "qDe": "Was bedeutet dasselbe wie 見とく?",
+      "options": ["見たい", "見ておく", "見ている", "見てほしい"],
+      "answer": 1,
+      "explain": "見とく ist die gesprochene Kurzform von 見ておく.",
+      "evidence": [12],
+      "why": [
+        {
+          "de": "見たい heißt „ich möchte es sehen“.",
+          "ja": "「たい」は、自分がしたいことです。",
+          "stellen": [],
+          "w": [["見る", "{見|み}る", "sehen"], ["自分", "{自分|じぶん}"]]
+        },
+        {
+          "de": "Richtig: ておく wird beim Sprechen zu とく.",
+          "ja": "「ておく」が「とく」になります。",
+          "stellen": [[12, "見とく"]],
+          "w": [["見る", "{見|み}る", "sehen"]]
+        },
+        {
+          "de": "見ている heißt „gerade sehen“ und wird zu 見てる.",
+          "ja": "「見ている」は「見てる」になります。",
+          "stellen": [],
+          "w": [["見る", "{見|み}る", "sehen"]]
+        },
+        {
+          "de": "見てほしい heißt „ich möchte, dass du es ansiehst“.",
+          "ja": "「てほしい」は、人にしてもらいたいことです。",
+          "stellen": [],
+          "w": [["見る", "{見|み}る", "sehen"], ["人", "{人|ひと}"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

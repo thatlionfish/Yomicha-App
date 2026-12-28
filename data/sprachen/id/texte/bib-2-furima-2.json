@@ -1,0 +1,135 @@
+{
+ "titel": "Ke pasar loak, yuk?",
+ "woerter": {
+  "Flohmarkt": "pasar loak",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "gehen, fahren": "pergi",
+  "Samstag": "hari Sabtu",
+  "freie Zeit haben": "senggang",
+  "am Vormittag": "pada pagi hari",
+  "(Thema)": "(topik)",
+  "Nebenjob": "kerja sambilan",
+  "aber (gesprochen)": "tapi (lisan)",
+  "Nachmittag": "sore",
+  "wenn (es nur das ist)": "kalau",
+  "ist": "adalah",
+  "frei werden": "menjadi kosong",
+  "(Nachdruck)": "(penegasan)",
+  "warum (gesprochen)": "kenapa (lisan)",
+  "Bahnhofsvorplatz": "depan stasiun",
+  "(Zugehörigkeit)": "(dari)",
+  "Park": "taman",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "(Subjekt)": "(subjek)",
+  "es gibt, sein": "ada",
+  "habe gehört, dass …": "katanya …",
+  "zusammen": "bersama",
+  "was": "apa",
+  "kaufen können": "bisa dibeli",
+  "(Satzende, gesprochen: fragt oder erklärt)": "(akhir kalimat, lisan: bertanya atau menjelaskan)",
+  "alt": "lama",
+  "Spiel": "permainan",
+  "zum Beispiel, und so": "misalnya, dan sebagainya",
+  "Vintage": "vintage",
+  "Kleidung": "pakaian",
+  "sehr (gesprochen)": "sekali (lisan)",
+  "enorm": "luar biasa",
+  "soll billig sein": "katanya murah",
+  "billig": "murah",
+  "voller Vorfreude": "berdebar gembira",
+  "tun, machen": "melakukan",
+  "Regen": "hujan",
+  "wenn es … ist": "kalau …",
+  "wie": "seperti",
+  "Absage": "pembatalan",
+  "Morgen": "pagi",
+  "Website": "situs",
+  "(Objekt)": "(objek)",
+  "schon mal nachsehen": "mengecek lebih dulu",
+  "sehen": "melihat",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "danke": "terima kasih",
+  "also dann": "kalau begitu",
+  "zwei Uhr": "pukul dua",
+  "Bahnhof": "stasiun",
+  "vor; vorher": "di depan; sebelum",
+  "gut": "enak, harum",
+  "ja (unter Freunden)": "iya (akrab)",
+  "Karte": "kartu",
+  "benutzbar sein": "bisa dipakai",
+  "weil": "karena",
+  "Geld": "uang",
+  "halten; 持ってくる = mitbringen": "membawa",
+  "kommen": "datang",
+  "okay": "oke"
+ },
+ "fragen": [
+  {
+   "frage": "Apa yang mereka lakukan hari Sabtu?",
+   "erklaerung": "Kalimat 4–6: mereka pergi ke pasar loak di taman.",
+   "gruende": [
+    "Gim dijual di sana, bukan dimainkan.",
+    "Hanya Ken yang bekerja, itu pun pagi hari.",
+    "Di stasiun mereka hanya bertemu; pasarnya di taman.",
+    "Benar: mereka pergi ke pasar loak yang katanya murah."
+   ]
+  },
+  {
+   "frage": "Mengapa mereka baru bertemu sore hari?",
+   "erklaerung": "Kalimat 2: pagi hari Ken bekerja.",
+   "gruende": [
+    "Jam mulai pasar tidak disebut.",
+    "Hujan hanya pengandaian.",
+    "Pagi-pagi Lisa malah sudah melihat situsnya.",
+    "Benar: pagi hari Ken ada kerja sambilan."
+   ]
+  },
+  {
+   "frage": "Apa yang Lisa lakukan Sabtu pagi?",
+   "erklaerung": "Kalimat 12–13: dia mengecek di situs apakah pasarnya jadi.",
+   "gruende": [
+    "Mereka baru bertemu di stasiun pukul dua.",
+    "Perlu uang tunai, tetapi bank tidak disebut.",
+    "Dia melihat internet, bukan langit di taman.",
+    "Benar: kalau hujan batal, jadi dia mengecek situsnya."
+   ]
+  },
+  {
+   "frage": "Mana yang artinya sama dengan 見とく?",
+   "erklaerung": "見とく adalah bentuk lisan pendek dari 見ておく.",
+   "gruende": [
+    "見たい berarti “aku ingin melihat”.",
+    "Benar: ておく menjadi とく saat berbicara.",
+    "見ている berarti “sedang melihat” dan menjadi 見てる.",
+    "見てほしい berarti “aku ingin kamu melihatnya”."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Bentuk pendek negatif dengan nada naik: ajakan antarteman – “… yuk?”",
+   "beispiel": "Nonton film, yuk?"
+  },
+  "g2": {
+   "bedeutung": "Menyampaikan sesuatu yang didengar atau dibaca: “katanya …”",
+   "beispiel": "Katanya toko itu murah."
+  },
+  "g3": {
+   "bedeutung": "Dalam percakapan, 〜ておく (melakukan lebih dulu) menjadi 〜とく.",
+   "beispiel": "Aku beli minumannya dulu, ya."
+  }
+ },
+ "saetze": {
+  "1": "Paginya aku kerja sambilan, tapi sorenya kosong.",
+  "3": "Katanya ada pasar loak di taman depan stasiun.",
+  "4": "Pergi bareng, yuk?",
+  "5": "Ikut, ikut!",
+  "7": "Misalnya gim lama atau baju vintage.",
+  "8": "Katanya murah sekali.",
+  "10": "Kalau hujan bagaimana?",
+  "11": "Katanya batal kalau hujan.",
+  "12": "Paginya aku cek situsnya dulu, ya.",
+  "14": "Kalau begitu, jam dua di depan stasiun, ya?",
+  "16": "Tidak bisa pakai kartu, jadi bawa uang, ya."
+ }
+}

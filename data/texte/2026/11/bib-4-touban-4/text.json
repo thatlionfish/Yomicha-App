@@ -35,7 +35,7 @@
     {
       "tokens": [
         {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen", "j": 4},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "上", "r": "うえ", "g": "älter (上の子 = das ältere Kind)", "j": 5},
@@ -46,7 +46,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "なった", "b": "なる", "g": "werden", "j": 5},
         {"t": "春", "r": "はる", "g": "Frühling", "j": 5},
-        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "だっ", "b": "だ", "g": "war (だった)"},
         {"t": "た", "g": "(Vergangenheit)"},
         {"t": "。"}
       ],
@@ -78,7 +78,7 @@
     {
       "tokens": [
         {"t": "親", "r": "おや", "g": "Eltern", "j": 4},
-        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "と", "g": "(として = als)", "gr": "g2"},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5, "gr": "g2"},
         {"t": "は", "g": "(Thema)", "gr": "g2"},
         {"t": "、"},
@@ -102,16 +102,16 @@
         {"t": "口", "r": "くち", "g": "Mund", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "出さない", "r": "ださない", "ruby": [["出", "だ"], ["さない", ""]], "b": "出す", "g": "(口を出さない = nicht dreinreden)", "j": 5, "bg": "herausnehmen, hinaustun"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "、"},
         {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
         {"t": "約束", "r": "やくそく", "g": "Zusage, Abmachung", "j": 4},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s05.mp3",
@@ -121,7 +121,7 @@
       "p": true,
       "tokens": [
         {"t": "あれ", "g": "jenes", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "一年たち", "r": "いちねんたち", "ruby": [["一年", "いちねん"], ["たち", ""]], "g": "ein Jahr verging"},
         {"t": "、"},
         {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
@@ -153,9 +153,9 @@
         {"t": "作って", "r": "つくって", "ruby": [["作", "つく"], ["って", ""]], "b": "作る", "g": "machen, kochen", "j": 5},
         {"t": "ね", "g": "(Satzende) nicht wahr"},
         {"t": "」"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言われる", "r": "いわれる", "ruby": [["言", "い"], ["われる", ""]], "b": "言う", "g": "sagen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "、"},
         {"t": "何", "r": "なに", "g": "(何より = mehr als alles)", "j": 5},
@@ -196,9 +196,9 @@
         {"t": "力", "r": "ちから", "g": "Kraft, Fähigkeit", "j": 4},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
-        {"t": "と", "g": "und"},
+        {"t": "の", "g": "es ist nämlich so, dass …"},
+        {"t": "だ", "g": "ist"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -236,7 +236,7 @@
       "why": [
         {
           "de": "Das umschreibt: erst reden, wenn man gefragt wird.",
-          "ja": "{聞|き}かれるまで、{親|おや}は{何|なん}も{言|い}いません。",
+          "ja": "{聞|き}かれるまで、{親|おや}は{何|なに}も{言|い}いません。",
           "stellen": [[4, "聞かれるまでは口を出さない"]],
           "w": [
             ["子ども", "{子|こ}ども", "Kind", "child"],
@@ -244,7 +244,7 @@
             ["求める", "{求|もと}める"],
             ["親", "{親|おや}"],
             ["意見", "{意見|いけん}"],
-            ["言う", "{言|ゆ}う"],
+            ["言う", "{言|い}う"],
             ["聞く", "{聞|き}く"],
             ["何", "{何|なに}"]
           ]
@@ -472,7 +472,7 @@
             ["任せる", "{任|まか}せる"],
             ["力", "{力|ちから}"],
             ["育つ", "{育|そだ}つ"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         }
       ]

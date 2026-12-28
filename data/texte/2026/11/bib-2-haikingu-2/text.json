@@ -20,6 +20,7 @@
       "audio": "s01.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "今度", "r": "こんど", "g": "nächstes Mal", "j": 4},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -28,7 +29,7 @@
         {"t": "、"},
         {"t": "ひま", "g": "freie Zeit haben", "j": 5},
         {"t": "です", "g": "ist"},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s02.mp3"
@@ -38,11 +39,11 @@
         {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人たち", "r": "ひとたち", "ruby": [["人", "ひと"], ["たち", ""]], "g": "Mensch, Person"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "、"},
         {"t": "みどり", "g": "Grün", "j": 5},
         {"t": "山", "r": "やま", "g": "Berg", "j": 5},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "ハイキング", "g": "Wandern", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5, "gr": "g1"},
@@ -57,7 +58,7 @@
     {
       "tokens": [
         {"t": "山", "r": "やま", "g": "Berg", "j": 5},
-        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)", "gr": "g2"},
         {"t": "いって", "b": "いう", "g": "(といっても = auch wenn man sagt)", "j": 5, "gr": "g2"},
         {"t": "も", "g": "auch", "gr": "g2"},
         {"t": "高くない", "r": "たかくない", "ruby": [["高", "たか"], ["くない", ""]], "b": "高い", "g": "hoch", "j": 5},
@@ -74,6 +75,7 @@
       "audio": "s04.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
         {"t": "八時半", "r": "はちじはん", "g": "halb neun"},
@@ -91,12 +93,12 @@
     {
       "tokens": [
         {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
         {"t": "きて", "b": "くる", "g": "kommen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s06.mp3"
@@ -121,18 +123,19 @@
       "de": "Bei Regen fällt es aus, und ich sage dir bis sieben Uhr per E-Mail Bescheid."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "行ける", "r": "いける", "ruby": [["行", "い"], ["ける", ""]], "g": "hingehen können", "j": 1, "gr": "g3"},
-        {"t": "か", "g": "oder", "gr": "g3"},
+        {"t": "か", "g": "(かどうか = ob)", "gr": "g3"},
         {"t": "どう", "g": "wie", "j": 5, "gr": "g3"},
-        {"t": "か", "g": "oder", "gr": "g3"},
+        {"t": "か", "g": "(かどうか = ob)", "gr": "g3"},
         {"t": "、"},
         {"t": "木曜日", "r": "もくようび", "g": "Donnerstag", "j": 5},
         {"t": "まで", "g": "bis"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "おへんじ", "g": "Antwort"},
         {"t": "を", "g": "(Objekt)"},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s08.mp3",
@@ -141,7 +144,7 @@
     {
       "tokens": [
         {"t": "マイ", "g": "Mai (Name)", "j": 1},
-        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "より", "g": "von (Absender)"},
         {"t": "。"}
       ],
       "audio": "s09.mp3"
@@ -273,7 +276,7 @@
         },
         {
           "de": "Sieben Uhr betrifft die Absage-Mail.",
-          "ja": "{七時|ななじ}は{知|し}らせの{時間|じかん}です。",
+          "ja": "{七時|しちじ}は{知|し}らせの{時間|じかん}です。",
           "stellen": [],
           "w": [["作る", "{作|つく}る"], ["知る", "{知|し}る"], ["時間", "{時間|じかん}"]]
         },

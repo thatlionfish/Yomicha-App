@@ -1,0 +1,113 @@
+{
+ "titel": "Where are you?",
+ "woerter": {
+  "jetzt": "now",
+  "wo": "where",
+  "Entschuldigung": "apology",
+  "noch": "more",
+  "Bus": "bus",
+  "(Zugehörigkeit)": "(of)",
+  "Mitte, Inneres": "inside, middle",
+  "noch (bis dahin)": "another (… until then)",
+  "zehn Minuten": "ten minutes",
+  "ungefähr": "about",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "ankommen": "to arrive",
+  "(Nachdruck)": "(emphasis)",
+  "kein Problem": "no problem",
+  "vorher, voraus": "ahead, first",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "drinnen sein (= 入っている)": "be inside (= 入っている)",
+  "hineingehen, eintreten": "to go in, enter",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "danke": "thank you",
+  "welcher": "which",
+  "Café": "café",
+  "Minimarkt (Konbini)": "convenience store",
+  "oben, über": "on top, above",
+  "erster Stock (in Japan „2. Etage“)": "second floor (one above the ground floor)",
+  "ist": "is",
+  "verstehen": "to understand",
+  "Kaffee": "coffee",
+  "bestellen, bitten": "to order, to ask",
+  "(für mich) tun": "to do (for me)",
+  "gut": "good",
+  "heiß (Getränk)": "hot (drink)",
+  "Eis; kalt (Getränk)": "ice; iced (drink)",
+  "Geld": "money",
+  "(Thema)": "(topic)",
+  "danach; あとで = später": "after; あとで = later",
+  "herausgeben, abgeben": "to pay; hand over",
+  "okay": "okay",
+  "so sehr": "so much",
+  "sich beeilen": "to hurry",
+  "Aufmerksamkeit, Gefühl": "attention, feeling",
+  "(Objekt)": "(object)",
+  "気をつける = aufpassen": "気をつける = to take care",
+  "kommen": "to come"
+ },
+ "fragen": [
+  {
+   "frage": "Where is Mira right now?",
+   "erklaerung": "Sentence 2: Mira is still on the bus.",
+   "gruende": [
+    "Nobody mentions home.",
+    "Correct: she is writing from the bus.",
+    "Yuki is already in the café, not Mira.",
+    "The café is above the konbini – Mira isn’t there yet."
+   ]
+  },
+  {
+   "frage": "Where is the café?",
+   "erklaerung": "Sentences 8–9: above the konbini, one floor up.",
+   "gruende": [
+    "No bus stop is mentioned.",
+    "Correct: above the konbini, so one floor up.",
+    "Not next door but upstairs.",
+    "The floor is right, but it isn’t the station."
+   ]
+  },
+  {
+   "frage": "What is Yuki going to do now?",
+   "erklaerung": "Sentences 11 and 15: Mira asks for a hot coffee.",
+   "gruende": [
+    "Tea isn’t mentioned.",
+    "Correct: Mira asks for coffee and wants it hot.",
+    "アイス was only the question; Mira picks ホット.",
+    "Yuki waits in the café; Mira is the one on the bus."
+   ]
+  },
+  {
+   "frage": "Which means the same as 入ってる?",
+   "erklaerung": "入ってる is the spoken short form of 入っている.",
+   "gruende": [
+    "入りました means “went in” (polite past).",
+    "入りたい means “want to go in”.",
+    "入らない means “does not go in”.",
+    "Correct: the い is dropped in speech."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "In speech, 〜ている often becomes 〜てる.",
+   "beispiel": "I’m reading a book right now."
+  },
+  "g2": {
+   "bedeutung": "Verb + てくれる？: a request among friends – “could you … for me?”",
+   "beispiel": "Could you wait a moment for me?"
+  },
+  "g3": {
+   "bedeutung": "Among friends を and は are often dropped: コーヒー、たのんで = コーヒーをたのんで.",
+   "beispiel": "Want some juice?"
+  }
+ },
+ "saetze": {
+  "1": "Sorry, I’m still on the bus.",
+  "4": "I’ll go in first, okay?",
+  "7": "The café above the konbini.",
+  "8": "It’s one floor up.",
+  "10": "Could you order me a coffee?",
+  "14": "Hot, please."
+ }
+}

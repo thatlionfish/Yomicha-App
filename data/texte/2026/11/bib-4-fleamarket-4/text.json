@@ -37,12 +37,12 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "、"},
         {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "ゆずって", "b": "ゆずる", "g": "weitergeben, überlassen", "j": 3, "gr": "g1"},
         {"t": "みません", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g1"},
-        {"t": "か", "g": "oder", "gr": "g1"},
+        {"t": "か", "g": "(Frage)", "gr": "g1"},
         {"t": "。"}
       ],
       "audio": "s02.mp3",
@@ -63,7 +63,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
         {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "三時", "r": "さんじ", "g": "drei Uhr"},
         {"t": "まで", "g": "bis"},
@@ -76,7 +76,7 @@
       "tokens": [
         {"t": "出店", "r": "しゅってん", "g": "Stand eröffnen"},
         {"t": "できる", "g": "können", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "この", "g": "dieser", "j": 5},
@@ -99,7 +99,7 @@
     {
       "tokens": [
         {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Lebensmittel", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "生き物", "r": "いきもの", "ruby": [["生", "い"], ["き", ""], ["物", "もの"]], "g": "Lebewesen", "j": 3},
         {"t": "は", "g": "(Thema)"},
         {"t": "売る", "r": "うる", "ruby": [["売", "う"], ["る", ""]], "g": "verkaufen", "j": 5},
@@ -127,7 +127,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
         {"t": "お名前", "r": "おなまえ", "ruby": [["お", ""], ["名前", "なまえ"]], "g": "Name (höflich)"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "電話番号", "r": "でんわばんごう", "g": "Telefonnummer"},
         {"t": "を", "g": "(Objekt)"},
         {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
@@ -137,7 +137,7 @@
         {"t": "メール", "g": "E-Mail"},
         {"t": "を", "g": "(Objekt)"},
         {"t": "送って", "r": "おくって", "ruby": [["送", "おく"], ["って", ""]], "b": "送る", "g": "schicken", "j": 4},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s06.mp3",
@@ -183,7 +183,7 @@
     {
       "tokens": [
         {"t": "おつり", "g": "Wechselgeld", "j": 4},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "下", "r": "した", "g": "unten", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "しく", "g": "ausbreiten, unterlegen", "j": 2},
@@ -194,7 +194,7 @@
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "用意", "r": "ようい", "g": "Bereitstellung", "j": 4},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s09.mp3",

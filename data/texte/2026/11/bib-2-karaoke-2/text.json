@@ -16,7 +16,7 @@
         {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "nachdem, seit"},
         {"t": "、"},
         {"t": "はじめて", "g": "zum ersten Mal", "j": 5},
         {"t": "カラオケ", "g": "Karaoke"},
@@ -33,7 +33,7 @@
         {"t": "歌", "r": "うた", "g": "Lied", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "下手", "r": "へた", "g": "ungeschickt", "j": 5},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ので", "g": "weil"},
         {"t": "、"},
         {"t": "はじめ", "g": "Anfang", "j": 5},
@@ -50,6 +50,7 @@
       "de": "Ich singe schlecht, deshalb wollte ich anfangs nur zuhören."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "ところ", "g": "(ところが = jedoch)", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -79,7 +80,7 @@
         {"t": "マイク", "g": "Mikrofon", "j": 3},
         {"t": "を", "g": "(Objekt)"},
         {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "みんな", "g": "alle", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -107,6 +108,7 @@
       "de": "Während ich sang, machte es mir allmählich Spaß."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
         {"t": "とき", "g": "Zeit, wenn", "j": 5},
@@ -116,7 +118,7 @@
         {"t": "一回", "r": "いっかい", "g": "ein Mal"},
         {"t": "！"},
         {"t": "」"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言われて", "r": "いわれて", "ruby": [["言", "い"], ["われて", ""]], "b": "言う", "g": "sagen", "j": 5},
         {"t": "、"},
         {"t": "びっくり", "g": "Überraschung"},
@@ -220,7 +222,7 @@
           "de": "Die Person hält sich für unbegabt.",
           "ja": "{歌|うた}は{下手|へた}だと{言|い}っています。",
           "stellen": [],
-          "w": [["歌", "{歌|うた}"], ["下手", "{下手|へた}"], ["言う", "{言|ゆ}う"]]
+          "w": [["歌", "{歌|うた}"], ["下手", "{下手|へた}"], ["言う", "{言|い}う"]]
         },
         {
           "de": "Das Personal kommt nicht vor.",

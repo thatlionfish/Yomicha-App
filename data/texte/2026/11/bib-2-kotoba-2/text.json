@@ -67,6 +67,7 @@
       "de": "Aber weil ich sie schnell wieder vergaß, habe ich meine Methode geändert."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -101,7 +102,7 @@
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "アニメ", "g": "Anime"},
         {"t": "を", "g": "(Objekt)"},
-        {"t": "十分", "r": "じゅうふん", "g": "zehn Minuten", "j": 4},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
         {"t": "だけ", "g": "nur"},
         {"t": "見ます", "r": "みます", "ruby": [["見", "み"], ["ます", ""]], "b": "見る", "g": "sehen, schauen", "j": 5},
         {"t": "。"}
@@ -114,7 +115,7 @@
         {"t": "ことば", "g": "Sprache, Worte", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "ふえる", "g": "zunehmen", "j": 4, "gr": "g2"},
-        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "と", "g": "wenn, sobald", "gr": "g2"},
         {"t": "、"},
         {"t": "とても", "g": "sehr", "j": 5},
         {"t": "うれしい", "g": "froh", "j": 4},
@@ -124,6 +125,7 @@
       "audio": "s06.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "つぎ", "g": "als Nächstes", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -133,7 +135,7 @@
         {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5},
@@ -237,7 +239,7 @@
           "de": "Ein Lehrer kommt nicht vor.",
           "ja": "{先生|せんせい}は{出|で}てきません。",
           "stellen": [],
-          "w": [["先生", "{先生|せんせい}"], ["言う", "{言|ゆ}う"], ["出る", "{出|で}る"]]
+          "w": [["先生", "{先生|せんせい}"], ["言う", "{言|い}う"], ["出る", "{出|で}る"]]
         },
         {
           "de": "Die Bahn wird jetzt zum Lernen genutzt.",

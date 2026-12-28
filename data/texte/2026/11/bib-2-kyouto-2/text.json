@@ -18,9 +18,9 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
         {"t": "姉", "r": "あね", "g": "ältere Schwester", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "京都", "r": "きょうと", "g": "Kyoto"},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen", "j": 5, "gr": "g1"},
         {"t": "こと", "g": "(Erfahrung)", "j": 4, "gr": "g1"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
@@ -32,7 +32,7 @@
     {
       "tokens": [
         {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "も", "g": "auch"},
         {"t": "行った", "r": "いった", "ruby": [["行", "い"], ["った", ""]], "b": "行く", "g": "hingegangen", "j": 4},
         {"t": "こと", "g": "(Erfahrung)", "j": 4},
@@ -60,7 +60,7 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "たくさん", "g": "viele", "j": 5},
         {"t": "見たい", "r": "みたい", "ruby": [["見", "み"], ["たい", ""]], "b": "見る", "g": "sehen wollen", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言っています", "r": "いっています", "ruby": [["言", "い"], ["っています", ""]], "b": "言う", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -112,7 +112,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "gehen", "j": 5},
         {"t": "五分", "r": "ごふん", "say": "ごふん", "g": "fünf Minuten"},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -166,7 +166,7 @@
       "kind": "inhalt",
       "q": "図書館で本を借りたのは、なぜですか。",
       "qDe": "Warum liehen sie Bücher aus?",
-      "options": ["本を書くため", "おてらの勉強がきらいだから", "二人にとって、はじめてのところだから", "ホテルの代金が高いから"],
+      "options": ["本を書くため", "姉はおてらを見るのがあまりすきではないから", "二人にとって、はじめてのところだから", "ホテルの代金が高いから"],
       "answer": 2,
       "explain": "Satz 2: Beide waren noch nie dort.",
       "evidence": [1],
@@ -181,7 +181,7 @@
           "de": "Die Schwester will viele Tempel sehen.",
           "ja": "きらいではありません。",
           "stellen": [[2, "おてらをたくさん見たい"]],
-          "w": [["勉強", "{勉強|べんきょう}"]]
+          "w": [["姉", "{姉|あね}"], ["見る", "{見|み}る"]]
         },
         {
           "de": "Umschreibt 行ったことがない.",
@@ -241,7 +241,7 @@
       "kind": "inhalt",
       "q": "えらんだホテルはどんな{所|ところ}ですか。",
       "qDe": "Wie liegt das Hotel?",
-      "options": ["おてらの中", "図書館のとなり", "駅から車で{五分|ごぶん}の{所|ところ}", "駅に近い{所|ところ}"],
+      "options": ["おてらの中", "図書館のとなり", "駅から車で{五分|ごふん}の{所|ところ}", "駅に近い{所|ところ}"],
       "answer": 3,
       "explain": "Satz 6: fünf Gehminuten vom Bahnhof.",
       "evidence": [5],

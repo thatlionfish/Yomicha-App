@@ -13,8 +13,8 @@
   "sentences": [
     {
       "tokens": [
-        {"t": "四月", "r": "よんがつ", "g": "April"},
-        {"t": "から", "g": "aus"},
+        {"t": "四月", "r": "しがつ", "g": "April"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
@@ -33,7 +33,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
         {"t": "です", "g": "ist"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "あかるい", "g": "hell", "j": 5},
         {"t": "です", "g": "ist"},
@@ -65,6 +65,7 @@
       "audio": "s04.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "はじめ", "g": "Anfang", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -89,7 +90,7 @@
         {"t": "へや", "g": "Zimmer", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen", "j": 5, "gr": "g1"},
         {"t": "こと", "g": "Sache; das, was …", "j": 4, "gr": "g1"},
         {"t": "も", "g": "auch", "gr": "g1"},
@@ -167,13 +168,13 @@
         },
         {
           "de": "September steht nicht da.",
-          "ja": "{九月|きゅうがつ}ではありません。",
+          "ja": "{九月|くがつ}ではありません。",
           "stellen": [],
           "w": []
         },
         {
           "de": "Richtig: seit April.",
-          "ja": "{四月|よんがつ}からです。",
+          "ja": "{四月|しがつ}からです。",
           "stellen": [[0, "四月から"]],
           "w": []
         }

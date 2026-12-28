@@ -18,12 +18,13 @@
         {"t": "、"},
         {"t": "おげんき", "g": "(おげんきですか = wie geht es?)"},
         {"t": "です", "g": "ist"},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s01.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "こちら", "g": "hier bei uns", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -39,7 +40,7 @@
     {
       "tokens": [
         {"t": "せんしゅう", "g": "letzte Woche", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "えき", "g": "Bahnhof", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -70,6 +71,7 @@
       "de": "Alle in dem Laden sind nett."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "八月", "r": "はちがつ", "g": "August"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
@@ -78,7 +80,7 @@
         {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "freier Tag, Ferien", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5, "gr": "g2"},
-        {"t": "から", "g": "aus", "gr": "g2"},
+        {"t": "から", "g": "weil", "gr": "g2"},
         {"t": "、"},
         {"t": "その", "g": "jener, dieser", "j": 5},
         {"t": "時", "r": "とき", "g": "(時には = manchmal)", "j": 5},
@@ -101,6 +103,7 @@
       "audio": "s06.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "また", "g": "außerdem; wieder", "j": 5},
         {"t": "電話", "r": "でんわ", "g": "Anruf", "j": 5},
@@ -116,7 +119,7 @@
         {"t": "気", "r": "き", "g": "(気をつける = aufpassen)", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "つけて", "b": "つける", "g": "befestigen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "ね", "g": "(Satzende) nicht wahr"},
         {"t": "。"}
       ],

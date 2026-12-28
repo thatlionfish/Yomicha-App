@@ -30,7 +30,7 @@
         {"t": "れいぞうこ", "g": "Kühlschrank", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "たまご", "g": "Ei", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "トマト", "g": "Tomate"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "ありました", "b": "ある", "g": "da sein, haben", "j": 5},
@@ -41,7 +41,7 @@
     {
       "tokens": [
         {"t": "オムレツ", "g": "Omelett"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "サラダ", "g": "Salat", "j": 4, "gr": "g1"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
@@ -69,11 +69,12 @@
       "de": "Mein Vater isst viel Reis, deshalb mache ich etwas mehr."
     },
     {
+      "p": true,
       "tokens": [
-        {"t": "七時", "r": "ななじ", "g": "sieben Uhr"},
+        {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "父", "r": "ちち", "g": "Vater", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "かえります", "b": "かえる", "g": "nach Hause kommen", "j": 5},
@@ -87,10 +88,10 @@
         {"t": "「"},
         {"t": "おいしい", "g": "lecker", "j": 5},
         {"t": "」"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いって", "b": "いう", "g": "sagen", "j": 5},
         {"t": "くれる", "g": "(für mich) tun", "j": 4},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "うれしい", "g": "froh", "j": 4},
         {"t": "です", "g": "ist"},
         {"t": "。"}
@@ -112,7 +113,7 @@
     {
       "tokens": [
         {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "作り", "r": "つくり", "ruby": [["作", "つく"], ["り", ""]], "b": "作る", "g": "kochen, zubereiten", "j": 5},
         {"t": "はじめます", "b": "はじめる", "g": "anfangen", "j": 4},
         {"t": "。"}
@@ -213,7 +214,7 @@
       "kind": "inhalt",
       "q": "どうして{多|おお}めにつくりますか。",
       "qDe": "Warum wird reichlich gekocht?",
-      "options": ["父がよく食べるから", "友だちが来るから", "{明日|あす}も食べるから", "たまごが{古|ふる}いから"],
+      "options": ["父がよく食べるから", "友だちが来るから", "{明日|あした}も食べるから", "たまごが{古|ふる}いから"],
       "answer": 0,
       "explain": "Satz 4: Der Vater isst viel.",
       "evidence": [3],
@@ -232,9 +233,9 @@
         },
         {
           "de": "Von morgen ist keine Rede.",
-          "ja": "{明日|あす}の{話|はなし}はありません。",
+          "ja": "{明日|あした}の{話|はなし}はありません。",
           "stellen": [],
-          "w": [["明日", "{明日|あす}"], ["食べる", "{食|た}べる"], ["話", "{話|はなし}"]]
+          "w": [["明日", "{明日|あした}"], ["食べる", "{食|た}べる"], ["話", "{話|はなし}"]]
         },
         {
           "de": "Alte Eier werden nicht erwähnt.",

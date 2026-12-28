@@ -1,0 +1,151 @@
+{
+ "titel": "Could you take my shift?",
+ "woerter": {
+  "Schicht (Arbeit)": "shift (work)",
+  "(Objekt)": "(object)",
+  "an die Stelle treten": "to take the place of",
+  "plötzlich": "sudden",
+  "Entschuldigung": "apology",
+  "morgen": "tomorrow",
+  "(Zugehörigkeit)": "(of)",
+  "Abend": "evening",
+  "bekommen können": "could get",
+  "ob wohl …? (zu sich selbst)": "I wonder …",
+  "wie": "how",
+  "tat, machte; どうしたの = was ist los?": "did; どうしたの = what’s wrong?",
+  "tun, machen": "to do",
+  "(Satzende, gesprochen: fragt oder erklärt)": "(sentence end, spoken: asks or explains)",
+  "gestern": "yesterday",
+  "von, aus; ab": "from; since",
+  "Zahn": "tooth",
+  "(Subjekt)": "(subject)",
+  "pochend (Schmerz)": "throbbing (pain)",
+  "Zahnarzt, Zahnärztin": "dentist",
+  "vier Uhr": "four o'clock",
+  "nur (mit Verneinung)": "only (with negative)",
+  "frei werden": "to become free",
+  "(erklärt oder stellt fest, gesprochen)": "(explains or realises, spoken)",
+  "das": "that",
+  "(Thema)": "(topic)",
+  "hart, schlimm": "rough, painful",
+  "(Satzende) nicht wahr": "(sentence end) isn’t it",
+  "Bericht": "report",
+  "herausgeben, abgeben": "to pay; hand over",
+  "Tag": "day",
+  "aber (gesprochen)": "but (spoken)",
+  "Mittag": "midday",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "enden, fertig sein": "to finish",
+  "weil": "because",
+  "kein Problem": "no problem",
+  "(Nachdruck)": "(emphasis)",
+  "wirklich": "really",
+  "hilfreich sein": "to be a help",
+  "dafür, im Gegenzug": "in return",
+  "nächste Woche": "next week",
+  "Dienstag": "Tuesday",
+  "ich": "I",
+  "(eine Schicht) übernehmen": "take (a shift)",
+  "super! (Freude)": "yes! great!",
+  "jener, dieser": "that",
+  "Freund, Freundin": "friend",
+  "Konzert": "(live) concert",
+  "gehen, fahren": "to go",
+  "also dann": "well then",
+  "Filialleiter, Filialleiterin": "store manager",
+  "schon mal sagen (= 言っておく)": "tell in advance (= 言っておく)",
+  "sagen": "to say",
+  "Bitte": "request",
+  "da fällt mir ein": "that reminds me",
+  "neu": "new",
+  "Speisekarte": "menu",
+  "was … betrifft (gesprochen)": "as for … (spoken)",
+  "war das noch mal …?": "was it … again?",
+  "ja (unter Freunden)": "yeah",
+  "Gratin": "gratin",
+  "und; mit": "and; with",
+  "heiß": "hot",
+  "Sandwich": "sandwich",
+  "Zubereitung": "how to make",
+  "Datei": "file",
+  "danach": "after",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "schicken": "to send",
+  "danke": "thank you",
+  "heute Abend": "tonight",
+  "Übermaß; 無理する = sich überanstrengen": "too much; 無理する = overdo it",
+  "früh": "early",
+  "früh, schnell": "early, fast",
+  "schlafen gehen": "to go to bed",
+  "nicht erlaubt": "not allowed",
+  "ist": "is"
+ },
+ "fragen": [
+  {
+   "frage": "Why does Kai write to Mika?",
+   "erklaerung": "Sentences 2 and 5: Kai has a dentist appointment during tomorrow’s evening shift.",
+   "gruende": [
+    "Kai is the one sending the recipes.",
+    "Correct: the only free slot at the dentist falls within the shift.",
+    "Mika is the one handing in a report, not Kai.",
+    "Mika wants to go to the concert, and that’s next Tuesday."
+   ]
+  },
+  {
+   "frage": "Why does Mika say やった?",
+   "erklaerung": "Sentences 9 and 11: Kai takes Tuesday, so Mika can go to the concert.",
+   "gruende": [
+    "It’s Kai who has toothache.",
+    "Correct: Kai works on Tuesday instead of Mika, and that’s the day of the concert.",
+    "Nothing is said about being given a ticket.",
+    "On the contrary: Mika works an extra shift tomorrow."
+   ]
+  },
+  {
+   "frage": "What will Kai do next?",
+   "erklaerung": "Sentence 12: Kai will tell the manager.",
+   "gruende": [
+    "That isn’t mentioned.",
+    "Correct: 言っとく = 言っておく; Kai speaks to the manager.",
+    "Mika will finish the report alone by noon.",
+    "The menu has already been decided."
+   ]
+  },
+  {
+   "frage": "Which is closest in meaning to 寝なきゃだめ?",
+   "erklaerung": "〜なきゃ = 〜なければ; with だめ it means “must”.",
+   "gruende": [
+    "That would mean “cannot sleep”.",
+    "That would mean “don’t have to sleep”.",
+    "That would mean “must not sleep” – the opposite.",
+    "Correct: なきゃだめ means “must”."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Verb + てもらえないかな: a careful request among friends – “could you maybe …?”",
+   "beispiel": "Could you maybe send me the photo?"
+  },
+  "g2": {
+   "bedeutung": "At the end of a sentence: you aren’t sure any more and check – “was it … again?”",
+   "beispiel": "What day was the test again?"
+  },
+  "g3": {
+   "bedeutung": "In speech 〜なきゃ stands for 〜なければ; with だめ or いけない it means “must”.",
+   "beispiel": "I have to go home now."
+  }
+ },
+ "saetze": {
+  "1": "Could you maybe take my shift tomorrow evening?",
+  "3": "My tooth has been throbbing since yesterday.",
+  "4": "The dentist only had four o’clock tomorrow free.",
+  "6": "I have to hand in a report tomorrow, but I’ll be done by noon, so it’s fine.",
+  "8": "In return, I’ll take next Tuesday.",
+  "10": "I wanted to go to a friend’s concert that day.",
+  "11": "Then I’ll let the manager know.",
+  "14": "Yes, gratin and a hot sandwich.",
+  "15": "I’ll send you the file with the recipes later.",
+  "17": "Take it easy tonight – you have to go to bed early."
+ }
+}

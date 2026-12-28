@@ -1,0 +1,111 @@
+{
+ "titel": "At the konbini till",
+ "woerter": {
+  "Minimarkt (Konbini)": "convenience store",
+  "(Zugehörigkeit)": "(of)",
+  "Kasse": "register",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "ist": "is",
+  "Willkommen! (im Laden)": "Welcome! (in a shop)",
+  "Lunchbox (mitgebrachtes Essen)": "lunchbox (food brought from home)",
+  "wärmen": "to warm up",
+  "(Frage)": "(question)",
+  "ja": "yes",
+  "Bitte": "request",
+  "tun, machen": "to do",
+  "Punkte": "points",
+  "Karte": "map",
+  "(Thema)": "(topic)",
+  "es gibt, sein": "there is, to be",
+  "nein": "no",
+  "nicht; es gibt nicht": "not; there isn’t",
+  "Beutel, Tüte": "bag",
+  "brauchen": "to need",
+  "ah, oh": "oh",
+  "kein Problem": "no problem",
+  "außerdem; noch": "also; more",
+  "dieser": "this",
+  "frittiertes Hähnchen": "fried chicken",
+  "(Objekt)": "(object)",
+  "zwei": "two",
+  "bitte": "please",
+  "alles": "all of it",
+  "980 Yen": "980 yen",
+  "auch (mit)": "also (with)",
+  "gut": "good",
+  "hier": "here",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "Berühren, Antippen": "tap, touch",
+  "Essstäbchen": "chopsticks",
+  "Gabel": "fork",
+  "ein Stück (Längliches)": "one (long object)",
+  "vielen Dank": "thank you very much"
+ },
+ "fragen": [
+  {
+   "frage": "Does Mira take a bag?",
+   "erklaerung": "Sentence 7: here だいじょうぶです means “no, thank you”.",
+   "gruende": [
+    "Correct: here だいじょうぶです is a polite no.",
+    "She says nothing about buying one later.",
+    "だいじょうぶです sounds like a yes, but it declines the bag.",
+    "The two are pieces of chicken, not bags."
+   ]
+  },
+  {
+   "frage": "What does Mira eat with?",
+   "erklaerung": "Sentence 13: she wants a fork instead of chopsticks.",
+   "gruende": [
+    "She declines the chopsticks with いいえ.",
+    "She takes cutlery.",
+    "Correct: she asks for a fork.",
+    "No spoon is mentioned."
+   ]
+  },
+  {
+   "frage": "How does Mira pay?",
+   "erklaerung": "Sentences 10–11: she taps her card.",
+   "gruende": [
+    "Correct: she asks about the card and is told to tap it.",
+    "Cash isn’t mentioned.",
+    "She has no point card.",
+    "No phone is mentioned."
+   ]
+  },
+  {
+   "frage": "How do you read 九百八十円?",
+   "erklaerung": "九百 = きゅうひゃく, 八十 = はちじゅう.",
+   "gruende": [
+    "Correct: 900 + 80.",
+    "That would be 918 yen (十八).",
+    "That would be 890 yen.",
+    "900 is always きゅうひゃく, never くひゃく."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Noun + いりますか: Do you need …? Cashiers ask this about bags, cutlery and receipts.",
+   "beispiel": "Do you need the receipt?"
+  },
+  "g2": {
+   "bedeutung": "At the till this is a polite no: “I’m fine without, thanks.”",
+   "beispiel": "“Do you need a bag?” – “No, thank you.”"
+  },
+  "g3": {
+   "bedeutung": "Noun + でもいいですか: Is … okay, too?",
+   "beispiel": "Would tomorrow be okay, too?"
+  }
+ },
+ "saetze": {
+  "4": "No, I don’t have one.",
+  "5": "Do you need a bag?",
+  "6": "Oh, no, thank you.",
+  "7": "And two of these chicken pieces, please.",
+  "8": "Sure, that’s 980 yen altogether.",
+  "9": "Can I pay by card?",
+  "10": "Yes, please tap it here.",
+  "11": "Do you need chopsticks?",
+  "12": "No, a fork, please."
+ }
+}

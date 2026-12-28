@@ -1,0 +1,113 @@
+{
+ "titel": "Lagi di mana?",
+ "woerter": {
+  "jetzt": "sekarang",
+  "wo": "di mana",
+  "Entschuldigung": "mohon maaf",
+  "noch": "masih",
+  "Bus": "bus",
+  "(Zugehörigkeit)": "(dari)",
+  "Mitte, Inneres": "dalam",
+  "noch (bis dahin)": "lagi (… sampai)",
+  "zehn Minuten": "sepuluh menit",
+  "ungefähr": "sekitar",
+  "(Partikel: Ort, Mittel, Menge)": "(partikel: tempat, alat, jumlah)",
+  "ankommen": "tiba",
+  "(Nachdruck)": "(penegasan)",
+  "kein Problem": "tidak apa-apa",
+  "vorher, voraus": "lebih dulu",
+  "(Partikel: Ziel, Ort, Zeit)": "(partikel: arah, tempat, waktu)",
+  "drinnen sein (= 入っている)": "ada di dalam (= 入っている)",
+  "hineingehen, eintreten": "masuk",
+  "(Satzende) nicht wahr": "(akhir kalimat) ya",
+  "danke": "terima kasih",
+  "welcher": "yang mana",
+  "Café": "kafe",
+  "Minimarkt (Konbini)": "minimarket (konbini)",
+  "oben, über": "atas, di atas",
+  "erster Stock (in Japan „2. Etage“)": "lantai dua",
+  "ist": "adalah",
+  "verstehen": "mengerti",
+  "Kaffee": "kopi",
+  "bestellen, bitten": "memesan",
+  "(für mich) tun": "melakukan (untukku)",
+  "gut": "enak, harum",
+  "heiß (Getränk)": "panas (minuman)",
+  "Eis; kalt (Getränk)": "es; dingin (minuman)",
+  "Geld": "uang",
+  "(Thema)": "(topik)",
+  "danach; あとで = später": "setelah; あとで = nanti",
+  "herausgeben, abgeben": "membayar; menyerahkan",
+  "okay": "oke",
+  "so sehr": "terlalu, begitu",
+  "sich beeilen": "bergegas",
+  "Aufmerksamkeit, Gefühl": "perhatian, perasaan",
+  "(Objekt)": "(objek)",
+  "気をつける = aufpassen": "気をつける = berhati-hati",
+  "kommen": "datang"
+ },
+ "fragen": [
+  {
+   "frage": "Mira sekarang ada di mana?",
+   "erklaerung": "Kalimat 2: Mira masih di dalam bus.",
+   "gruende": [
+    "Rumah tidak disebut.",
+    "Benar: dia menulis dari dalam bus.",
+    "Yang sudah di kafe adalah Yuki, bukan Mira.",
+    "Kafe ada di atas konbini – Mira belum sampai."
+   ]
+  },
+  {
+   "frage": "Kafenya ada di mana?",
+   "erklaerung": "Kalimat 8–9: di atas konbini, satu lantai di atasnya.",
+   "gruende": [
+    "Halte bus tidak disebut.",
+    "Benar: di atas konbini, jadi satu lantai lebih tinggi.",
+    "Bukan di sebelah, melainkan di atas.",
+    "Lantainya benar, tetapi bukan di stasiun."
+   ]
+  },
+  {
+   "frage": "Apa yang akan Yuki lakukan sekarang?",
+   "erklaerung": "Kalimat 11 dan 15: Mira minta kopi panas.",
+   "gruende": [
+    "Teh tidak disebut.",
+    "Benar: Mira minta kopi dan mau yang panas.",
+    "アイス hanya pertanyaannya; Mira memilih ホット.",
+    "Yuki menunggu di kafe; yang di bus adalah Mira."
+   ]
+  },
+  {
+   "frage": "Mana yang artinya sama dengan 入ってる?",
+   "erklaerung": "入ってる adalah bentuk lisan pendek dari 入っている.",
+   "gruende": [
+    "入りました berarti “sudah masuk” (sopan, lampau).",
+    "入りたい berarti “ingin masuk”.",
+    "入らない berarti “tidak masuk”.",
+    "Benar: い dihilangkan saat berbicara."
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Dalam percakapan, 〜ている sering menjadi 〜てる.",
+   "beispiel": "Aku sedang membaca buku."
+  },
+  "g2": {
+   "bedeutung": "Verba + てくれる？: permintaan antarteman – “tolong … untukku, ya?”",
+   "beispiel": "Bisa tunggu aku sebentar?"
+  },
+  "g3": {
+   "bedeutung": "Antarteman, を dan は sering dihilangkan: コーヒー、たのんで = コーヒーをたのんで.",
+   "beispiel": "Mau minum jus?"
+  }
+ },
+ "saetze": {
+  "1": "Maaf, aku masih di dalam bus.",
+  "4": "Aku masuk duluan, ya.",
+  "7": "Kafe yang di atas konbini.",
+  "8": "Di lantai dua, ya.",
+  "10": "Bisa pesankan kopi untukku?",
+  "14": "Yang panas."
+ }
+}

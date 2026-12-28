@@ -7,7 +7,7 @@
   "titleDe": "Im Zug vergessen",
   "title": [
     {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
-    {"t": "の"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "わすれもの", "g": "vergessene Sache", "j": 4}
   ],
   "sentences": [
@@ -16,11 +16,11 @@
         {"t": "きのう", "g": "gestern", "j": 5},
         {"t": "、"},
         {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "かばん", "g": "Tasche", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "わすれました", "b": "わすれる", "g": "vergessen", "j": 5},
         {"t": "。"}
       ],
@@ -30,13 +30,13 @@
     {
       "tokens": [
         {"t": "かばん", "g": "Tasche", "j": 5},
-        {"t": "に"},
-        {"t": "は"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "und; mit"},
         {"t": "カメラ", "g": "Kamera", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "入っていました", "r": "はいっていました", "ruby": [["入", "はい"], ["っていました", ""]], "b": "入る", "g": "darin sein", "j": 5},
         {"t": "。"}
       ],
@@ -46,12 +46,12 @@
       "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "話しました", "r": "はなしました", "ruby": [["話", "はな"], ["しました", ""]], "b": "話す", "g": "erzählen, sprechen", "j": 5},
         {"t": "。"}
       ],
@@ -60,16 +60,16 @@
     {
       "tokens": [
         {"t": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "「"},
         {"t": "どんな", "g": "was für ein", "j": 5, "gr": "g1"},
         {"t": "かばん", "g": "Tasche", "j": 5},
-        {"t": "です"},
-        {"t": "か"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "」"},
-        {"t": "と"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "聞きました", "r": "ききました", "ruby": [["聞", "き"], ["きました", ""]], "b": "聞く", "g": "fragen", "j": 5},
         {"t": "。"}
       ],
@@ -82,16 +82,16 @@
         {"t": "、"},
         {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
         {"t": "かばん", "g": "Tasche", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"},
         {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
         {"t": "ネコ", "g": "Katze"},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "キーホルダー", "g": "Schlüsselanhänger"},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "あります", "b": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
         {"t": "」"},
-        {"t": "と"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -102,11 +102,11 @@
       "p": true,
       "tokens": [
         {"t": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch; えきの人 = Bahnpersonal", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "かけました", "b": "かける", "g": "電話をかける = anrufen", "j": 5},
         {"t": "。"}
       ],
@@ -117,17 +117,17 @@
       "tokens": [
         {"t": "すこし", "g": "ein wenig", "j": 5},
         {"t": "あと", "g": "danach", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "かばん", "g": "Tasche", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "三つ", "r": "みっつ", "ruby": [["三", "みっ"], ["つ", ""]], "g": "drei (Stück)", "j": 5},
         {"t": "先", "r": "さき", "g": "weiter vorn; 三つ先 = drei (Halte) weiter", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "わかりました", "b": "わかる", "g": "herausfinden, verstehen", "j": 5},
         {"t": "。"}
       ],
@@ -137,13 +137,13 @@
     {
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "電車", "r": "でんしゃ", "g": "(Elektro-)Zug", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "のって", "b": "のる", "g": "einsteigen, fahren mit", "j": 5},
         {"t": "、"},
         {"t": "取り", "r": "とり", "ruby": [["取", "と"], ["り", ""]], "g": "holen", "j": 5, "gr": "g3"},
-        {"t": "に", "gr": "g3"},
+        {"t": "に", "gr": "g3", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
@@ -153,9 +153,9 @@
     {
       "tokens": [
         {"t": "中", "r": "なか", "g": "drinnen; 〜の中 = in …", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "もの", "g": "Sache", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "ぜんぶ", "g": "alles", "j": 5},
         {"t": "ありました", "b": "ある", "g": "(vorhanden) sein; hier: dran sein", "j": 5},
@@ -226,7 +226,7 @@
           "de": "Weder die Farbe noch die Größe stimmt, und ein Anhänger ist dran.",
           "ja": "キーホルダーがついています。",
           "stellen": [[4, "キーホルダーがあります"]],
-          "w": [["白い", "{白|しろ}い"], ["大きい", "{大|おお}きい"], ["何", "{何|なん}"]]
+          "w": [["白い", "{白|しろ}い"], ["大きい", "{大|おお}きい"], ["何", "{何|なに}"]]
         }
       ]
     },

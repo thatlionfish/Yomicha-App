@@ -3,6 +3,7 @@
   "date": "2026-11-27",
   "topic": "kultur",
   "type": "aushang",
+  "form": "tafel",
   "stufe": 0,
   "titleDe": "Kino",
   "title": [{"t": "シネマ", "g": "Kino"}],
@@ -48,7 +49,7 @@
         {"t": "オフ", "g": "aus(geschaltet)"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "。"}
       ],
       "audio": "s04.mp3"

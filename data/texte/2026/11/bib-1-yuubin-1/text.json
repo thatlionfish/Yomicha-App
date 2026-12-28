@@ -19,7 +19,7 @@
         {"t": "、"},
         {"t": "ゆうびん", "g": "Post", "j": 3},
         {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "。"}
       ],
@@ -35,7 +35,7 @@
         {"t": "プレゼント", "g": "Geschenk", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "おくる", "g": "schicken", "j": 4, "gr": "g1"},
-        {"t": "ため", "g": "für, zum Zweck", "j": 4, "gr": "g1"},
+        {"t": "ため", "g": "für, um zu; wegen, weil", "j": 4, "gr": "g1"},
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
@@ -48,7 +48,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "チョコレート", "g": "Schokolade"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "てがみ", "g": "Brief", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "入れました", "r": "いれました", "ruby": [["入", "い"], ["れました", ""]], "b": "入れる", "g": "hineintun", "j": 5},
@@ -58,6 +58,7 @@
       "de": "Hineingelegt habe ich Schokolade und einen Brief."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "きょく", "g": "Amt; ゆうびんきょく = Postamt", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -69,7 +70,7 @@
         {"t": "ぐらい", "g": "ungefähr"},
         {"t": "かかります", "b": "かかる", "g": "kosten", "j": 5},
         {"t": "」"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -88,11 +89,12 @@
       "audio": "s05.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "よろこぶ", "g": "sich freuen", "j": 4, "gr": "g2"},
-        {"t": "と", "g": "und", "gr": "g2"},
+        {"t": "と", "g": "wenn, sobald", "gr": "g2"},
         {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
         {"t": "です", "g": "ist"},
         {"t": "。"}
@@ -221,13 +223,13 @@
         },
         {
           "de": "Zwei Tage stehen nicht da.",
-          "ja": "{二日|ふたか}ではありません。",
+          "ja": "{二日|ふつか}ではありません。",
           "stellen": [],
           "w": []
         },
         {
           "de": "Ein Monat steht nicht da.",
-          "ja": "{一|いち}か{月|げつ}ではありません。",
+          "ja": "{一|いっ}か{月|げつ}ではありません。",
           "stellen": [],
           "w": []
         },

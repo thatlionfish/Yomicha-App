@@ -34,7 +34,7 @@
         {"t": "、"},
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
         {"t": "まで", "g": "bis"},
         {"t": "です", "g": "ist"},
@@ -60,13 +60,14 @@
       "de": "Ich bringe den Gästen Wasser und trage das Essen."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "メニュー", "g": "Speisekarte", "j": 2},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "おぼえる", "g": "sich merken", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "大へん", "r": "たいへん", "ruby": [["大", "たい"], ["へん", ""]], "g": "anstrengend", "j": 5},
         {"t": "でし", "b": "です", "g": "ist"},

@@ -23,7 +23,7 @@
         {"t": "、"},
         {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
         {"t": "六時半", "r": "ろくじはん", "g": "halb sieben"},
-        {"t": "から", "g": "von, aus, ab; weil"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "体そう", "r": "たいそう", "ruby": [["体", "たい"], ["そう", ""]], "g": "Gymnastik", "j": 2},
         {"t": "を", "g": "(Objekt)"},
         {"t": "しています", "b": "する", "g": "machen", "j": 5},
@@ -75,8 +75,8 @@
         {"t": "たった", "g": "nur", "j": 3},
         {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
         {"t": "でし", "b": "です", "g": "ist"},
-        {"t": "た"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -95,7 +95,7 @@
     {
       "tokens": [
         {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "zu Ende sein", "j": 5},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "おばあさん", "g": "ältere Dame", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
@@ -105,7 +105,7 @@
         {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
         {"t": "ね", "g": "(Satzende) nicht wahr"},
         {"t": "」"},
-        {"t": "と", "g": "(Partikel: und, mit, Zitat)"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "こえ", "g": "Stimme", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "かけて", "b": "かける", "g": "こえをかける = ansprechen", "j": 5},
@@ -132,7 +132,7 @@
     {
       "tokens": [
         {"t": "前", "r": "まえ", "g": "vor", "j": 5},
-        {"t": "より", "g": "von (Absender)"},
+        {"t": "より", "g": "als (Vergleich)"},
         {"t": "よる", "g": "Nacht", "j": 5},
         {"t": "も", "g": "auch"},
         {"t": "よく", "g": "oft", "j": 5},
@@ -279,7 +279,7 @@
     },
     {
       "kind": "sprache",
-      "q": "「たった{十分|じゅうふん}」の「たった」の意味はどれですか。",
+      "q": "「たった{十分|じゅっぷん}」の「たった」の意味はどれですか。",
       "qDe": "Was bedeutet „たった“?",
       "options": ["もっと", "わずか", "やっと", "いつも"],
       "answer": 1,

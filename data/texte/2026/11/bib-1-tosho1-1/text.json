@@ -11,7 +11,7 @@
     {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
     {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "へや", "g": "Zimmer", "j": 5},
-    {"t": "から", "g": "aus"}
+    {"t": "から", "g": "von, aus; ab"}
   ],
   "sentences": [
     {
@@ -22,7 +22,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5, "gr": "g1"},
-        {"t": "から", "g": "aus", "gr": "g1"},
+        {"t": "から", "g": "von, aus; ab", "gr": "g1"},
         {"t": "金曜日", "r": "きんようび", "g": "Freitag", "j": 5, "gr": "g1"},
         {"t": "まで", "g": "bis", "gr": "g1"},
         {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "geöffnet sein", "j": 5},
@@ -37,7 +37,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
         {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "五時", "r": "ごじ", "g": "fünf Uhr"},
         {"t": "まで", "g": "bis"},
@@ -48,6 +48,7 @@
       "de": "Die Zeiten sind von neun Uhr vormittags bis fünf Uhr nachmittags."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "本", "r": "ほん", "g": "Buch", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -70,12 +71,13 @@
         {"t": "しゅうかん", "g": "(いっしゅうかん = eine Woche)", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "かえして", "b": "かえす", "g": "zurückgeben", "j": 5, "gr": "g2"},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4, "gr": "g2"},
+        {"t": "ください", "g": "bitte", "j": 4, "gr": "g2"},
         {"t": "。"}
       ],
       "audio": "s04.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "へや", "g": "Zimmer", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -106,11 +108,12 @@
       "de": "Wasser ist in einer Flasche erlaubt."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
         {"t": "、"},
         {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
-        {"t": "ください", "b": "くださる", "g": "bitte", "j": 4},
+        {"t": "ください", "g": "bitte", "j": 4},
         {"t": "ね", "g": "(Satzende) nicht wahr"},
         {"t": "。"}
       ],
@@ -211,7 +214,7 @@
           "de": "Es gibt eine Grenze.",
           "ja": "{五|ご}さつまでです。",
           "stellen": [],
-          "w": [["何", "{何|なん}"]]
+          "w": [["何", "{何|なに}"]]
         }
       ]
     },

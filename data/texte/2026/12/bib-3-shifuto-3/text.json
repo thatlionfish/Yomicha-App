@@ -1,0 +1,493 @@
+{
+  "id": "bib-3-shifuto-3",
+  "date": "2026-12-25",
+  "topic": "schule",
+  "type": "chat",
+  "stufe": 3,
+  "titleDe": "Kannst du meine Schicht übernehmen?",
+  "title": [
+    {"t": "シフト", "g": "Schicht (Arbeit)"},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "代わって", "r": "かわって", "ruby": [["代", "か"], ["わって", ""]], "b": "代わる", "g": "an die Stelle treten"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "急に", "r": "きゅうに", "ruby": [["急", "きゅう"], ["に", ""]], "g": "plötzlich", "j": 3},
+        {"t": "ごめん", "g": "Entschuldigung", "j": 2},
+        {"t": "！"}
+      ],
+      "w": "カイ",
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夕方", "r": "ゆうがた", "g": "Abend", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "シフト", "g": "Schicht (Arbeit)"},
+        {"t": "、"},
+        {"t": "代わって", "r": "かわって", "ruby": [["代", "か"], ["わって", ""]], "b": "代わる", "g": "an die Stelle treten", "gr": "g1"},
+        {"t": "もらえない", "b": "もらえる", "g": "bekommen können", "gr": "g1"},
+        {"t": "かな", "g": "ob wohl …? (zu sich selbst)", "j": 2, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s02.mp3",
+      "de": "Könntest du vielleicht meine Schicht morgen Abend übernehmen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "した", "b": "する", "g": "tat, machte; どうしたの = was ist los?", "bg": "tun, machen", "j": 5},
+        {"t": "の", "g": "(Satzende, gesprochen: fragt oder erklärt)"},
+        {"t": "？"}
+      ],
+      "w": "ミカ",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "昨日", "r": "きのう", "g": "gestern", "j": 5},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "歯", "r": "は", "g": "Zahn", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ずきずき", "g": "pochend (Schmerz)"},
+        {"t": "してて", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s04.mp3",
+      "de": "Seit gestern pocht es in meinem Zahn."
+    },
+    {
+      "tokens": [
+        {"t": "歯医者", "r": "はいしゃ", "g": "Zahnarzt, Zahnärztin", "j": 4},
+        {"t": "、"},
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "四時", "r": "よじ", "g": "vier Uhr"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "空いてなかった", "r": "あいてなかった", "ruby": [["空", "あ"], ["いてなかった", ""]], "b": "空く", "g": "frei werden", "j": 4},
+        {"t": "んだ", "g": "(erklärt oder stellt fest, gesprochen)"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s05.mp3",
+      "de": "Beim Zahnarzt war nur noch morgen um vier frei."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "つらい", "g": "hart, schlimm", "j": 3},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "ミカ",
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "レポート", "g": "Bericht", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "herausgeben, abgeben", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "だけど", "g": "aber (gesprochen)", "j": 3},
+        {"t": "、"},
+        {"t": "昼", "r": "ひる", "g": "Mittag", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "終わる", "r": "おわる", "ruby": [["終", "お"], ["わる", ""]], "g": "enden, fertig sein", "j": 5},
+        {"t": "から", "g": "weil"},
+        {"t": "大丈夫だ", "r": "だいじょうぶだ", "ruby": [["大丈夫", "だいじょうぶ"], ["だ", ""]], "b": "大丈夫", "g": "kein Problem", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ミカ",
+      "audio": "s07.mp3",
+      "de": "Morgen muss ich einen Bericht abgeben, aber mittags bin ich fertig, das geht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本当に", "r": "ほんとうに", "ruby": [["本当", "ほんとう"], ["に", ""]], "g": "wirklich"},
+        {"t": "助かる", "r": "たすかる", "ruby": [["助", "たす"], ["かる", ""]], "g": "hilfreich sein", "j": 3},
+        {"t": "！"}
+      ],
+      "w": "カイ",
+      "audio": "s08.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そのかわり", "g": "dafür, im Gegenzug"},
+        {"t": "、"},
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "火曜", "r": "かよう", "g": "Dienstag", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入る", "r": "はいる", "ruby": [["入", "はい"], ["る", ""]], "g": "(eine Schicht) übernehmen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s09.mp3",
+      "de": "Dafür übernehme ich nächsten Dienstag."
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "やった", "g": "super! (Freude)"}, {"t": "。"}],
+      "w": "ミカ",
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "友達", "r": "ともだち", "g": "Freund, Freundin", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ライブ", "g": "Konzert"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行きたかった", "r": "いきたかった", "ruby": [["行", "い"], ["きたかった", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "んだ", "g": "(erklärt oder stellt fest, gesprochen)"},
+        {"t": "。"}
+      ],
+      "w": "ミカ",
+      "audio": "s11.mp3",
+      "de": "An dem Tag wollte ich zum Konzert von einem Freund."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "店長", "r": "てんちょう", "g": "Filialleiter, Filialleiterin"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "言っとく", "r": "いっとく", "ruby": [["言", "い"], ["っとく", ""]], "b": "言う", "g": "schon mal sagen (= 言っておく)", "bg": "sagen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s12.mp3",
+      "de": "Dann sage ich der Filialleitung schon mal Bescheid."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte"},
+        {"t": "。"}
+      ],
+      "w": "ミカ",
+      "audio": "s13.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そういえば", "g": "da fällt mir ein", "j": 2},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "メニュー", "g": "Speisekarte", "j": 2},
+        {"t": "って", "g": "was … betrifft (gesprochen)"},
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "だっけ", "g": "war das noch mal …?", "gr": "g2"},
+        {"t": "？"}
+      ],
+      "w": "ミカ",
+      "audio": "s14.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "うん", "g": "ja (unter Freunden)", "j": 4},
+        {"t": "、"},
+        {"t": "グラタン", "g": "Gratin"},
+        {"t": "と", "g": "und; mit"},
+        {"t": "ホット", "g": "heiß"},
+        {"t": "サンド", "g": "Sandwich"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s15.mp3",
+      "de": "Ja, Gratin und heißes Sandwich."
+    },
+    {
+      "tokens": [
+        {"t": "作り方", "r": "つくりかた", "ruby": [["作", "つく"], ["り", ""], ["方", "かた"]], "g": "Zubereitung"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ファイル", "g": "Datei", "j": 1},
+        {"t": "、"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "送る", "r": "おくる", "ruby": [["送", "おく"], ["る", ""]], "g": "schicken", "j": 4},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "カイ",
+      "audio": "s16.mp3",
+      "de": "Die Datei mit der Zubereitung schicke ich dir später."
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ありがとう", "g": "danke", "j": 3}, {"t": "。"}],
+      "w": "ミカ",
+      "audio": "s17.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今夜", "r": "こんや", "g": "heute Abend", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "無理", "r": "むり", "g": "Übermaß; 無理する = sich überanstrengen", "j": 4},
+        {"t": "しないで", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "、"},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "b": "早い", "g": "früh", "bg": "früh, schnell", "j": 5},
+        {"t": "寝なきゃ", "r": "ねなきゃ", "ruby": [["寝", "ね"], ["なきゃ", ""]], "b": "寝る", "g": "schlafen gehen", "j": 5, "gr": "g3"},
+        {"t": "だめ", "g": "nicht erlaubt", "j": 4, "gr": "g3"},
+        {"t": "だ", "g": "ist"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ミカ",
+      "audio": "s18.mp3",
+      "de": "Übernimm dich heute Abend nicht, du musst früh ins Bett."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらえないかな",
+      "j": 3,
+      "de": "Verb + てもらえないかな: vorsichtige Bitte unter Freunden – „könntest du vielleicht …?“",
+      "ex": "{写真|しゃしん}、{送|おく}ってもらえないかな。",
+      "exDe": "Könntest du mir vielleicht das Foto schicken?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜っけ",
+      "j": 2,
+      "de": "Am Satzende: Man ist nicht mehr sicher und fragt nach – „war das noch mal …?“",
+      "ex": "テストは{何曜日|なんようび}だっけ？",
+      "exDe": "An welchem Tag war die Prüfung noch mal?"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なきゃ",
+      "j": 4,
+      "de": "Beim Sprechen steht 〜なきゃ für 〜なければ; mit だめ oder いけない: müssen.",
+      "ex": "もう{帰|かえ}らなきゃ。",
+      "exDe": "Ich muss jetzt nach Hause."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "カイさんがミカさんに{連絡|れんらく}した理由は何ですか。",
+      "qDe": "Warum schreibt Kai an Mika?",
+      "options": ["新しい料理を教えてほしいから", "仕事に行けない時間ができたから", "レポートがまだ終わっていないから", "ライブのチケットが取れたから"],
+      "answer": 1,
+      "explain": "Satz 2 und 5: Zur Schicht morgen Abend hat Kai einen Zahnarzttermin.",
+      "evidence": [1, 4],
+      "why": [
+        {
+          "de": "Die Rezepte schickt Kai selbst.",
+          "ja": "{作|つく}り{方|かた}を{送|おく}るのはカイさんです。",
+          "stellen": [[15, "後で送る"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["料理", "{料理|りょうり}"],
+            ["教える", "{教|おし}える"],
+            ["作り方", "{作|つく}り{方|かた}", "Zubereitung"],
+            ["送る", "{送|おく}る", "schicken"]
+          ]
+        },
+        {
+          "de": "Richtig: Der einzige freie Termin beim Zahnarzt liegt in der Schicht.",
+          "ja": "{歯医者|はいしゃ}に{行|い}くので、{仕事|しごと}に{出|で}られません。",
+          "stellen": [[1, "代わってもらえないかな"], [4, "明日の四時しか"]],
+          "w": [
+            ["仕事", "{仕事|しごと}"],
+            ["行ける", "{行|い}ける", "hingehen können", "can go"],
+            ["時間", "{時間|じかん}"],
+            ["歯医者", "{歯医者|はいしゃ}", "Zahnarzt, Zahnärztin"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["出る", "{出|で}る"]
+          ]
+        },
+        {
+          "de": "Den Bericht gibt Mika ab, nicht Kai.",
+          "ja": "レポートはミカさんの{話|はなし}です。",
+          "stellen": [[6, "レポート"]],
+          "w": [
+            ["終わる", "{終|お}わる", "enden, fertig sein"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Zum Konzert will Mika, und zwar nächsten Dienstag.",
+          "ja": "ライブに{行|い}きたいのはミカさんです。",
+          "stellen": [[10, "ライブ"]],
+          "w": [["取れる", "{取|と}れる"], ["行く", "{行|い}く", "gehen, fahren"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ミカさんはどうして「やった」と言いましたか。",
+      "qDe": "Warum freut sich Mika mit やった?",
+      "options": ["歯が痛くなくなったから", "火曜日に休めることになったから", "友達がライブのチケットをくれたから", "明日の仕事がなくなったから"],
+      "answer": 1,
+      "explain": "Satz 9 und 11: Kai übernimmt den Dienstag, also kann Mika zum Konzert.",
+      "evidence": [8, 10],
+      "why": [
+        {
+          "de": "Zahnschmerzen hat Kai.",
+          "ja": "{歯|は}が{痛|いた}いのはカイさんです。",
+          "stellen": [[3, "歯がずきずき"]],
+          "w": [["歯", "{歯|は}", "Zahn"], ["痛い", "{痛|いた}い"]]
+        },
+        {
+          "de": "Richtig: Kai arbeitet am Dienstag für Mika, und da ist das Konzert.",
+          "ja": "{火曜|かよう}はカイさんが{代|か}わりに{働|はたら}きます。",
+          "stellen": [[8, "私が入る"], [10, "行きたかった"]],
+          "w": [
+            ["火曜日", "{火曜日|かようび}"],
+            ["休める", "{休|やす}める"],
+            ["火曜", "{火曜|かよう}", "Dienstag"],
+            ["代わり", "{代|か}わり"],
+            ["働く", "{働|はたら}く"]
+          ]
+        },
+        {
+          "de": "Von einem geschenkten Ticket steht nichts da.",
+          "ja": "チケットをもらった{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["友達", "{友達|ともだち}", "Freund, Freundin"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Im Gegenteil: Morgen arbeitet Mika zusätzlich.",
+          "ja": "{明日|あした}はミカさんが{働|はたら}きます。",
+          "stellen": [[6, "大丈夫だよ"]],
+          "w": [
+            ["明日", "{明日|あした}", "morgen"],
+            ["仕事", "{仕事|しごと}"],
+            ["働く", "{働|はたら}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "カイさんがこの後することはどれですか。",
+      "qDe": "Was macht Kai als Nächstes?",
+      "options": ["ライブの場所を調べる", "店長にシフトのことを話す", "ミカさんのレポートを手伝う", "新しいメニューを考える"],
+      "answer": 1,
+      "explain": "Satz 12: Kai sagt der Filialleitung selbst Bescheid.",
+      "evidence": [11],
+      "why": [
+        {
+          "de": "Davon ist nicht die Rede.",
+          "ja": "{場所|ばしょ}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["場所", "{場所|ばしょ}"],
+            ["調べる", "{調|しら}べる", "nachsehen, prüfen"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Richtig: 言っとく = 言っておく, Kai spricht mit der Filialleitung.",
+          "ja": "カイさんが{店長|てんちょう}に{伝|つた}えます。",
+          "stellen": [[11, "店長には私から"]],
+          "w": [
+            ["店長", "{店長|てんちょう}", "Filialleiter, Filialleiterin"],
+            ["話す", "{話|はな}す", "sprechen"],
+            ["伝える", "{伝|つた}える"]
+          ]
+        },
+        {
+          "de": "Den Bericht schafft Mika allein bis mittags.",
+          "ja": "レポートは{昼|ひる}に{終|お}わります。",
+          "stellen": [[6, "昼には終わる"]],
+          "w": [
+            ["手伝う", "{手伝|てつだ}う"],
+            ["昼", "{昼|ひる}", "Mittag"],
+            ["終わる", "{終|お}わる", "enden, fertig sein"]
+          ]
+        },
+        {
+          "de": "Die Speisekarte steht schon fest.",
+          "ja": "メニューはもう{決|き}まっています。",
+          "stellen": [[14, "グラタンとホットサンド"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["考える", "{考|かんが}える", "überlegen"],
+            ["決まる", "{決|き}まる"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「寝なきゃだめ」の意味に近いものはどれですか。",
+      "qDe": "Was bedeutet 寝なきゃだめ ungefähr?",
+      "options": ["寝ることができない", "寝なくてもいい", "寝てはいけない", "寝なければいけない"],
+      "answer": 3,
+      "explain": "〜なきゃ = 〜なければ; mit だめ: müssen.",
+      "evidence": [17],
+      "why": [
+        {
+          "de": "Das hieße „nicht schlafen können“.",
+          "ja": "「ことができない」は「無理だ」という意味です。",
+          "stellen": [],
+          "w": [
+            ["寝る", "{寝|ね}る", "schlafen gehen"],
+            ["無理", "{無理|むり}", "Übermaß; 無理する = sich überanstrengen"],
+            ["意味", "{意味|いみ}"]
+          ]
+        },
+        {
+          "de": "Das hieße „nicht schlafen müssen“.",
+          "ja": "「なくてもいい」は「必要ない」という意味です。",
+          "stellen": [],
+          "w": [
+            ["寝る", "{寝|ね}る", "schlafen gehen"],
+            ["必要", "{必要|ひつよう}"],
+            ["意味", "{意味|いみ}"]
+          ]
+        },
+        {
+          "de": "Das hieße „nicht schlafen dürfen“, also das Gegenteil.",
+          "ja": "「てはいけない」は「だめ」という意味で、反対です。",
+          "stellen": [],
+          "w": [
+            ["寝る", "{寝|ね}る", "schlafen gehen"],
+            ["意味", "{意味|いみ}"],
+            ["反対", "{反対|はんたい}"]
+          ]
+        },
+        {
+          "de": "Richtig: なきゃだめ heißt „müssen“.",
+          "ja": "「なきゃ」は「なければ」の短い形です。",
+          "stellen": [[17, "寝なきゃだめ"]],
+          "w": [
+            ["寝る", "{寝|ね}る", "schlafen gehen"],
+            ["短い", "{短|みじか}い"],
+            ["形", "{形|かたち}"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

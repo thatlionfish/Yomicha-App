@@ -12,7 +12,7 @@
         {"t": "あさ", "g": "Morgen; morgens", "j": 5},
         {"t": "、"},
         {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "いきました", "b": "いく", "g": "gehen", "j": 2},
         {"t": "。"}
       ],
@@ -21,10 +21,10 @@
     {
       "tokens": [
         {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "とても", "g": "sehr", "j": 5},
         {"t": "べんり", "g": "praktisch", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s02.mp3"
@@ -33,9 +33,9 @@
       "p": true,
       "tokens": [
         {"t": "おにぎり", "g": "Reisbällchen (Onigiri)"},
-        {"t": "と", "g": "und; (Zitat:) „…“"},
+        {"t": "と", "g": "und; mit"},
         {"t": "おちゃ", "g": "Tee", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "かいました", "b": "かう", "g": "kaufen", "j": 5},
         {"t": "。"}
       ],
@@ -47,7 +47,7 @@
         {"t": "レジ", "g": "Kasse", "j": 4},
         {"t": "で", "g": "an, bei (Ort einer Handlung)"},
         {"t": "おかね", "g": "Geld", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "はらいました", "b": "はらう", "g": "bezahlen", "j": 4},
         {"t": "。"}
       ],
@@ -59,12 +59,12 @@
         {"t": "みせ", "g": "Laden", "j": 5},
         {"t": "の", "g": "von; (Zugehörigkeit)"},
         {"t": "ひと", "g": "Mensch; みせのひと = Verkäufer/in", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "「"},
         {"t": "ありがとう", "g": "danke", "j": 3},
         {"t": "ございます", "b": "ござる", "g": "(höflich) ist, gibt es", "j": 4},
         {"t": "」"},
-        {"t": "と", "g": "und; (Zitat:) „…“"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いいました", "b": "いう", "g": "sagen", "j": 5},
         {"t": "。"}
       ],

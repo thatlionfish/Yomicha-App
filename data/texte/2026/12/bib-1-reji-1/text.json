@@ -1,0 +1,372 @@
+{
+  "id": "bib-1-reji-1",
+  "date": "2026-12-25",
+  "topic": "einkaufen",
+  "type": "gespraech",
+  "stufe": 1,
+  "titleDe": "An der Kasse im Konbini",
+  "title": [
+    {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "レジ", "g": "Kasse", "j": 4},
+    {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "bg": "ist"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いらっしゃいませ", "g": "Willkommen! (im Laden)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
+        {"t": "、"},
+        {"t": "あたためます", "b": "あたためる", "g": "wärmen", "j": 3},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ポイント", "g": "Punkte", "j": 1},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あります", "b": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いいえ", "g": "nein", "j": 5},
+        {"t": "、"},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s05.mp3",
+      "de": "Nein, habe ich nicht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ふくろ", "g": "Beutel, Tüte", "j": 3},
+        {"t": "、"},
+        {"t": "いります", "b": "いる", "g": "brauchen", "j": 5, "gr": "g1"},
+        {"t": "か", "g": "(Frage)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s06.mp3",
+      "de": "Brauchen Sie eine Tüte?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あ", "g": "ah, oh", "j": 4},
+        {"t": "、"},
+        {"t": "だいじょうぶ", "g": "kein Problem", "j": 5, "gr": "g2"},
+        {"t": "です", "g": "ist", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s07.mp3",
+      "de": "Ah, nein, danke."
+    },
+    {
+      "tokens": [
+        {"t": "あと", "g": "außerdem; noch", "j": 5},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "チキン", "g": "frittiertes Hähnchen"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "ください", "g": "bitte", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s08.mp3",
+      "de": "Und bitte noch zwei von diesen Hähnchenstücken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "ぜんぶ", "g": "alles", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "九百八十円", "r": "きゅうひゃくはちじゅうえん", "g": "980 Yen"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s09.mp3",
+      "de": "Ja, zusammen macht das 980 Yen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "カード", "g": "Karte", "j": 3, "gr": "g3"},
+        {"t": "でも", "g": "auch (mit)", "j": 5, "gr": "g3"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g3"},
+        {"t": "です", "g": "ist", "gr": "g3"},
+        {"t": "か", "g": "(Frage)", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s10.mp3",
+      "de": "Geht es auch mit Karte?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "タッチ", "g": "Berühren, Antippen"},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "ください", "g": "bitte", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s11.mp3",
+      "de": "Ja, bitte halten Sie sie hier dran."
+    },
+    {
+      "tokens": [
+        {"t": "おはし", "g": "Essstäbchen"},
+        {"t": "、"},
+        {"t": "いります", "b": "いる", "g": "brauchen", "j": 5, "gr": "g1"},
+        {"t": "か", "g": "(Frage)", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s12.mp3",
+      "de": "Brauchen Sie Stäbchen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いいえ", "g": "nein", "j": 5},
+        {"t": "、"},
+        {"t": "フォーク", "g": "Gabel", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "一本", "r": "いっぽん", "g": "ein Stück (Längliches)"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s13.mp3",
+      "de": "Nein, bitte eine Gabel."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s14.mp3"
+    },
+    {
+      "tokens": [{"t": "ありがとうございました", "g": "vielen Dank"}, {"t": "。"}],
+      "w": "{店員|てんいん}",
+      "audio": "s15.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜、いりますか",
+      "j": 5,
+      "de": "Nomen + いりますか: Brauchen Sie …? So fragt die Kasse nach Tüte, Besteck, Quittung.",
+      "ex": "レシート、いりますか。",
+      "exDe": "Brauchen Sie den Kassenbon?"
+    },
+    {
+      "id": "g2",
+      "pattern": "だいじょうぶです",
+      "j": 5,
+      "de": "An der Kasse ein höfliches Nein: „Danke, geht ohne.“",
+      "ex": "「ふくろ、いりますか。」「だいじょうぶです。」",
+      "exDe": "„Brauchen Sie eine Tüte?“ – „Nein, danke.“"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜でもいいですか",
+      "j": 4,
+      "de": "Nomen + でもいいですか: Geht auch …? Ist … auch in Ordnung?",
+      "ex": "{明日|あした}でもいいですか。",
+      "exDe": "Geht es auch morgen?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ミラさんはふくろをもらいますか。",
+      "qDe": "Nimmt Mira eine Tüte?",
+      "options": ["いいえ、もらいません。", "いいえ、あとでかいます。", "はい、一つもらいます。", "はい、二つもらいます。"],
+      "answer": 0,
+      "explain": "Satz 7: だいじょうぶです heißt hier „nein, danke“.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Richtig: だいじょうぶです ist hier ein höfliches Nein.",
+          "ja": "「だいじょうぶです」は「いりません」です。",
+          "stellen": [[6, "だいじょうぶです"]],
+          "w": []
+        },
+        {
+          "de": "Von später kaufen sagt sie nichts.",
+          "ja": "あとでかう{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        },
+        {
+          "de": "だいじょうぶです klingt wie ein Ja, lehnt die Tüte aber ab.",
+          "ja": "ここでは「はい」ではありません。",
+          "stellen": [[6, "だいじょうぶです"]],
+          "w": []
+        },
+        {
+          "de": "Zwei nimmt sie vom Hähnchen, nicht von den Tüten.",
+          "ja": "{二|ふた}つはチキンです。",
+          "stellen": [[7, "チキンを二つ"]],
+          "w": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ミラさんは何で食べますか。",
+      "qDe": "Womit isst Mira?",
+      "options": ["おはし", "{手|て}", "フォーク", "スプーン"],
+      "answer": 2,
+      "explain": "Satz 13: Statt Stäbchen möchte sie eine Gabel.",
+      "evidence": [12],
+      "why": [
+        {
+          "de": "Die Stäbchen lehnt sie mit いいえ ab.",
+          "ja": "「いいえ」と{言|い}っています。",
+          "stellen": [[11, "おはし"], [12, "いいえ"]],
+          "w": [["言う", "{言|い}う", "sagen"]]
+        },
+        {
+          "de": "Sie lässt sich Besteck geben.",
+          "ja": "{手|て}では{食|た}べません。",
+          "stellen": [],
+          "w": [["手", "{手|て}"], ["食べる", "{食|た}べる"]]
+        },
+        {
+          "de": "Richtig: Sie bittet um eine Gabel.",
+          "ja": "フォークをもらいます。",
+          "stellen": [[12, "フォークを一本"]],
+          "w": []
+        },
+        {
+          "de": "Ein Löffel kommt nicht vor.",
+          "ja": "スプーンの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ミラさんはどうやってお金をはらいますか。",
+      "qDe": "Wie bezahlt Mira?",
+      "options": ["カードで", "げんきんで", "ポイントで", "スマホで"],
+      "answer": 0,
+      "explain": "Satz 10–11: Sie hält die Karte ans Gerät.",
+      "evidence": [9, 10],
+      "why": [
+        {
+          "de": "Richtig: Sie fragt nach der Karte und soll sie auflegen.",
+          "ja": "カードでタッチします。",
+          "stellen": [[9, "カードでもいいですか"], [10, "タッチ"]],
+          "w": []
+        },
+        {
+          "de": "Bargeld kommt nicht vor.",
+          "ja": "げんきんの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Eine Punktekarte hat sie nicht.",
+          "ja": "ポイントカードはありません。",
+          "stellen": [[4, "ないです"]],
+          "w": []
+        },
+        {
+          "de": "Von einem Handy ist keine Rede.",
+          "ja": "スマホの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「九百八十円」の{読|よ}み{方|かた}はどれですか。",
+      "qDe": "Wie liest man 九百八十円?",
+      "options": ["きゅうひゃくはちじゅうえん", "きゅうひゃくじゅうはちえん", "はっぴゃくきゅうじゅうえん", "くひゃくはちじゅうえん"],
+      "answer": 0,
+      "explain": "九百 = きゅうひゃく, 八十 = はちじゅう.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Richtig: 900 + 80.",
+          "ja": "九百（きゅうひゃく）と八十（はちじゅう）です。",
+          "stellen": [[8, "九百八十円"]],
+          "w": []
+        },
+        {
+          "de": "Das wären 918 Yen (十八).",
+          "ja": "それは九百十八円です。",
+          "stellen": [],
+          "w": []
+        },
+        {
+          "de": "Das wären 890 Yen.",
+          "ja": "それは八百九十円です。",
+          "stellen": [],
+          "w": []
+        },
+        {
+          "de": "900 heißt immer きゅうひゃく, nie くひゃく.",
+          "ja": "九百は「くひゃく」と読みません。",
+          "stellen": [],
+          "w": [["読む", "{読|よ}む"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

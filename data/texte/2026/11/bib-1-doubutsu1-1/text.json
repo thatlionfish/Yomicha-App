@@ -21,7 +21,7 @@
         {"t": "みんな", "g": "alle", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "どうぶつえん", "g": "Zoo", "j": 4},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "。"}
       ],
@@ -34,7 +34,7 @@
         {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "パンダ", "g": "Panda"},
         {"t": "です", "g": "ist"},
@@ -54,6 +54,7 @@
       "audio": "s03.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -83,12 +84,13 @@
       "audio": "s05.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "ひる", "g": "Mittag", "j": 5},
         {"t": "は", "g": "(Thema)"},
         {"t": "木", "r": "き", "g": "Baum", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "下", "r": "もと", "g": "unten", "j": 5},
+        {"t": "下", "r": "した", "g": "unten", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "おべんとう", "g": "Lunchbox (mitgebrachtes Essen)", "j": 5},
         {"t": "を", "g": "(Objekt)"},
@@ -246,7 +248,7 @@
           "de": "Richtig: unter einem Baum.",
           "ja": "{木|き}の{下|した}です。",
           "stellen": [[5, "木の下"]],
-          "w": [["木", "{木|き}"], ["下", "{下|もと}"]]
+          "w": [["木", "{木|き}"], ["下", "{下|した}"]]
         }
       ]
     },

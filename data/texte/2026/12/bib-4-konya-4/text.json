@@ -1,0 +1,590 @@
+{
+  "id": "bib-4-konya-4",
+  "date": "2026-12-25",
+  "topic": "schule",
+  "type": "gespraech",
+  "stufe": 4,
+  "titleDe": "Heute Abend ist es schlecht …",
+  "title": [
+    {"t": "今夜", "r": "こんや", "g": "heute Abend", "j": 4},
+    {"t": "は", "g": "(Thema)"},
+    {"t": "ちょっと", "g": "ein bisschen; hier: eher nicht", "j": 5},
+    {"t": "…"},
+    {"t": "…"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "リンさん", "g": "Lin (Name)"},
+        {"t": "、"},
+        {"t": "お疲れさま", "r": "おつかれさま", "ruby": [["お", ""], ["疲", "つか"], ["れさま", ""]], "g": "Gruß unter Kollegen"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "終わらない", "r": "おわらない", "ruby": [["終", "お"], ["わらない", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "？"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "お疲れさまです", "r": "おつかれさまです", "ruby": [["お", ""], ["疲", "つか"], ["れさまです", ""]], "g": "Gruß unter Kollegen (höflich)"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "プリンター", "g": "Drucker"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "調子", "r": "ちょうし", "g": "Zustand (Gerät, Befinden)", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪くて", "r": "わるくて", "ruby": [["悪", "わる"], ["くて", ""]], "b": "悪い", "g": "schlecht", "j": 5},
+        {"t": "…"},
+        {"t": "…"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s04.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "あ", "g": "ah, oh", "j": 4},
+        {"t": "、"},
+        {"t": "また", "g": "wieder", "j": 5},
+        {"t": "インク", "g": "Tinte", "j": 3},
+        {"t": "じゃない", "g": "ist es nicht …?"},
+        {"t": "？"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ほら", "g": "schau mal"},
+        {"t": "、"},
+        {"t": "黒", "r": "くろ", "g": "Schwarz", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "もう", "g": "schon", "j": 5},
+        {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s06.mp3",
+      "de": "Schau, Schwarz ist leer."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "本当", "r": "ほんとう", "g": "wahr, wirklich", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [{"t": "ありがとうございます", "g": "vielen Dank"}, {"t": "。"}],
+      "w": "リン",
+      "audio": "s08.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ところで", "g": "übrigens (Themenwechsel)", "j": 3},
+        {"t": "、"},
+        {"t": "今夜", "r": "こんや", "g": "heute Abend", "j": 4},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ご飯", "r": "ごはん", "ruby": [["ご", ""], ["飯", "はん"]], "g": "Essen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "んだけど", "g": "(leitet ein: …, und …)"},
+        {"t": "、"},
+        {"t": "リンさん", "g": "Lin (Name)"},
+        {"t": "も", "g": "auch"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s09.mp3",
+      "de": "Übrigens, wir gehen heute Abend alle zusammen essen – kommst du auch mit, Lin?"
+    },
+    {
+      "tokens": [
+        {"t": "駅前", "r": "えきまえ", "g": "Bahnhofsvorplatz"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "できた", "b": "できる", "g": "neu eröffnen", "bg": "können", "j": 5},
+        {"t": "、"},
+        {"t": "ハンバーグ", "g": "Hacksteak", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "って", "g": "(gesprochen für と)"},
+        {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "店", "r": "みせ", "g": "Laden, Lokal", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s10.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わあ", "g": "oh! (Freude)"},
+        {"t": "、"},
+        {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "んですけど", "g": "(höflich) zwar …, aber"},
+        {"t": "、"},
+        {"t": "今夜", "r": "こんや", "g": "heute Abend", "j": 4, "gr": "g1"},
+        {"t": "は", "g": "(Thema)", "gr": "g1"},
+        {"t": "ちょっと", "g": "ein bisschen; hier: eher nicht", "j": 5, "gr": "g1"},
+        {"t": "…"},
+        {"t": "…"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s11.mp3",
+      "de": "Oh, ich würde gern mitkommen, aber heute Abend ist es leider …"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そっか", "g": "ach so"},
+        {"t": "、"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "んだ", "g": "(erklärt oder stellt fest, gesprochen)"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s12.mp3",
+      "de": "Ach so, du hast schon was vor."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "、"},
+        {"t": "プレゼン", "g": "Präsentation"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ある", "g": "es gibt, sein", "j": 5},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "もう一度", "r": "もういちど", "ruby": [["もう", ""], ["一度", "いちど"]], "g": "noch einmal"},
+        {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5},
+        {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "おきたい", "b": "おく", "g": "(vorsorglich) tun", "j": 5},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s13.mp3",
+      "de": "Morgen früh habe ich eine Präsentation und möchte sie noch einmal üben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ああ", "g": "ach, ah", "j": 5},
+        {"t": "、"},
+        {"t": "明日", "r": "あした", "g": "morgen", "j": 5},
+        {"t": "だっけ", "g": "war das noch mal …?"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s14.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "大事だ", "r": "だいじだ", "ruby": [["大事", "だいじ"], ["だ", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s15.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "せっかく", "g": "wo man schon mal …", "j": 2, "gr": "g2"},
+        {"t": "声", "r": "こえ", "g": "Stimme", "j": 5, "gr": "g2"},
+        {"t": "を", "g": "(Objekt)", "gr": "g2"},
+        {"t": "かけて", "b": "かける", "g": "声をかける = ansprechen, einladen", "j": 5, "gr": "g2"},
+        {"t": "いただいた", "b": "いただく", "g": "bekommen (höflich)", "j": 4, "gr": "g2"},
+        {"t": "のに", "g": "obwohl", "gr": "g2"},
+        {"t": "、"},
+        {"t": "すみません", "g": "Entschuldigung", "j": 3},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s16.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "全然", "r": "ぜんぜん", "g": "überhaupt nicht", "j": 4},
+        {"t": "気", "r": "き", "g": "気にする = sich Gedanken machen", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "しないで", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s17.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "金曜", "r": "きんよう", "g": "Freitag"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "bg": "ist"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s18.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "金曜", "r": "きんよう", "g": "Freitag"},
+        {"t": "なら", "b": "だ", "g": "wenn (es nur das ist)", "bg": "ist"},
+        {"t": "大丈夫", "r": "だいじょうぶ", "g": "kein Problem", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s19.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ぜひ", "g": "unbedingt", "j": 4},
+        {"t": "行かせて", "r": "いかせて", "ruby": [["行", "い"], ["かせて", ""]], "b": "行く", "g": "gehen lassen (dürfen)", "bg": "gehen, fahren", "j": 5, "gr": "g3"},
+        {"t": "ください", "g": "bitte", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s20.mp3",
+      "de": "Lassen Sie mich dann unbedingt mitkommen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
+        {"t": "しとく", "b": "する", "g": "schon mal tun (= しておく)", "bg": "tun, machen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s21.mp3",
+      "de": "Dann reserviere ich schon mal."
+    },
+    {
+      "tokens": [
+        {"t": "スライド", "g": "Folien (Präsentation)", "j": 2},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ほしかったら", "b": "ほしい", "g": "haben wollen; 〜てほしい = sich wünschen", "j": 5},
+        {"t": "、"},
+        {"t": "いつでも", "g": "jederzeit", "j": 3},
+        {"t": "言って", "r": "いって", "ruby": [["言", "い"], ["って", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s22.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s23.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "実は", "r": "じつは", "ruby": [["実", "じつ"], ["は", ""]], "g": "ehrlich gesagt", "j": 3},
+        {"t": "、"},
+        {"t": "グラフ", "g": "Diagramm"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ところ", "g": "Stelle", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "分かりにくい", "r": "わかりにくい", "ruby": [["分", "わ"], ["かりにくい", ""]], "g": "schwer verständlich"},
+        {"t": "かな", "g": "ob wohl …? (zu sich selbst)", "j": 2},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "思ってて", "r": "おもってて", "ruby": [["思", "おも"], ["ってて", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "…"},
+        {"t": "…"},
+        {"t": "。"}
+      ],
+      "w": "リン",
+      "audio": "s24.mp3",
+      "de": "Ehrlich gesagt überlege ich, ob die Stelle mit dem Diagramm schwer zu verstehen ist …"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "コーヒー", "g": "Kaffee", "j": 5},
+        {"t": "でも", "g": "oder so (コーヒーでも)", "j": 5},
+        {"t": "飲み", "r": "のみ", "ruby": [["飲", "の"], ["み", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "、"},
+        {"t": "五分", "r": "ごふん", "g": "fünf Minuten"},
+        {"t": "だけ", "g": "nur"},
+        {"t": "見よう", "r": "みよう", "ruby": [["見", "み"], ["よう", ""]], "b": "見る", "g": "sehen", "j": 5},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "{青木|あおき}",
+      "audio": "s25.mp3",
+      "de": "Dann schauen wir bei einem Kaffee mal fünf Minuten drauf."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜はちょっと……",
+      "j": 4,
+      "de": "Zeit oder Sache + はちょっと……: So lehnt man höflich ab. Das Nein bleibt unausgesprochen.",
+      "ex": "{日曜日|にちようび}はちょっと……。",
+      "exDe": "Sonntag passt mir leider nicht."
+    },
+    {
+      "id": "g2",
+      "pattern": "せっかく〜のに",
+      "j": 2,
+      "de": "せっかく + Satz + のに: Schade um die Mühe oder Gelegenheit – „wo doch extra …“",
+      "ex": "せっかく{作|つく}ったのに、{食|た}べてくれなかった。",
+      "exDe": "Ich habe extra gekocht, aber es wurde nicht gegessen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜（さ）せてください",
+      "j": 3,
+      "de": "Verb im Kausativ + てください: „lassen Sie mich …“ – höflich sagen, dass man etwas gern tun möchte.",
+      "ex": "{私|わたし}に{払|はら}わせてください。",
+      "exDe": "Lassen Sie mich bitte bezahlen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「今夜はちょっと……」は、ここではどんな意味ですか。",
+      "qDe": "Was heißt 今夜はちょっと…… hier?",
+      "options": ["今夜少しだけ行けます", "今夜はおなかがすいています", "今夜は行けません", "今夜は少し遅れます"],
+      "answer": 2,
+      "explain": "Satz 11–13: So lehnt Lin höflich ab.",
+      "evidence": [10, 11, 12],
+      "why": [
+        {
+          "de": "ちょっと heißt hier nicht „ein bisschen Zeit“.",
+          "ja": "ここの「ちょっと」は「{少|すこ}し」ではありません。",
+          "stellen": [[10, "ちょっと"]],
+          "w": [
+            ["今夜", "{今夜|こんや}", "heute Abend"],
+            ["少し", "{少|すこ}し"],
+            ["行ける", "{行|い}ける", "hingehen können", "can go"]
+          ]
+        },
+        {
+          "de": "Um Hunger geht es nicht.",
+          "ja": "おなかの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["今夜", "{今夜|こんや}", "heute Abend"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Richtig: Der offene Satz ist eine höfliche Absage; Aoki versteht sie sofort.",
+          "ja": "「{行|い}けない」とはっきり{言|い}わない{言|い}い{方|かた}です。",
+          "stellen": [[10, "今夜はちょっと"], [11, "予定があるんだ"]],
+          "w": [
+            ["今夜", "{今夜|こんや}", "heute Abend"],
+            ["行ける", "{行|い}ける", "hingehen können", "can go"],
+            ["言う", "{言|い}う", "sagen"],
+            ["言い方", "{言|い}い{方|かた}", "Ausdrucksweise", "way of saying"]
+          ]
+        },
+        {
+          "de": "Von Verspätung ist keine Rede.",
+          "ja": "{遅|おく}れる{話|はなし}ではありません。",
+          "stellen": [],
+          "w": [
+            ["今夜", "{今夜|こんや}", "heute Abend"],
+            ["少し", "{少|すこ}し"],
+            ["遅れる", "{遅|おく}れる", "sich verspäten"],
+            ["話", "{話|はなし}"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "リンさんが今夜行かない理由は何ですか。",
+      "qDe": "Warum geht Lin heute Abend nicht mit?",
+      "options": ["次の日の発表の{準備|じゅんび}をしたいから", "青木さんと二人だけで話したいから", "ハンバーグが好きではないから", "プリンターが動かないから"],
+      "answer": 0,
+      "explain": "Satz 13: Lin will für die Präsentation am Morgen üben.",
+      "evidence": [12],
+      "why": [
+        {
+          "de": "Richtig: Die Präsentation ist morgen früh, vorher will Lin üben.",
+          "ja": "プレゼンの{練習|れんしゅう}をします。",
+          "stellen": [[12, "もう一度練習しておきたい"]],
+          "w": [
+            ["次の日", "{次|つぎ}の{日|ひ}", "nächster Tag", "next day"],
+            ["発表", "{発表|はっぴょう}"],
+            ["準備", "{準備|じゅんび}"],
+            ["練習", "{練習|れんしゅう}", "Übung"]
+          ]
+        },
+        {
+          "de": "Das sagt Lin nicht; eingeladen sind alle.",
+          "ja": "みんなで{行|い}く{食事|しょくじ}です。",
+          "stellen": [[8, "みんなで"]],
+          "w": [
+            ["青木さん", "{青木|あおき}さん"],
+            ["二人", "{二人|ふたり}", "zwei Personen"],
+            ["話す", "{話|はな}す", "sprechen"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["食事", "{食事|しょくじ}", "Mahlzeit"]
+          ]
+        },
+        {
+          "de": "Lin würde sogar gern mitgehen.",
+          "ja": "{本当|ほんとう}は{行|い}きたいと{言|い}っています。",
+          "stellen": [[10, "行きたいんですけど"]],
+          "w": [
+            ["好き", "{好|す}き"],
+            ["本当", "{本当|ほんとう}", "wahr, wirklich"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["言う", "{言|い}う", "sagen"]
+          ]
+        },
+        {
+          "de": "Dem Drucker fehlte nur Tinte; das ist schon geklärt.",
+          "ja": "インクがなかっただけです。",
+          "stellen": [[5, "黒がもうない"]],
+          "w": [["動く", "{動|うご}く", "sich bewegen"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "二人はこの後、まず何をしますか。",
+      "qDe": "Was machen die beiden als Erstes?",
+      "options": ["プリンターの会社に電話する", "金曜日の店の予約を変える", "資料の一部をいっしょに見る", "駅前の店へご飯を食べに行く"],
+      "answer": 2,
+      "explain": "Satz 24–25: Sie sehen sich kurz das Diagramm an.",
+      "evidence": [23, 24],
+      "why": [
+        {
+          "de": "Es fehlte nur schwarze Tinte.",
+          "ja": "{電話|でんわ}の{話|はなし}はありません。",
+          "stellen": [[5, "黒がもうない"]],
+          "w": [["会社", "{会社|かいしゃ}"], ["電話", "{電話|でんわ}"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Reserviert wird erst noch, nichts wird geändert.",
+          "ja": "{予約|よやく}はこれからします。",
+          "stellen": [[20, "予約しとく"]],
+          "w": [
+            ["金曜日", "{金曜日|きんようび}"],
+            ["店", "{店|みせ}", "Laden, Lokal"],
+            ["予約", "{予約|よやく}", "Reservierung"],
+            ["変える", "{変|か}える"]
+          ]
+        },
+        {
+          "de": "Richtig: Fünf Minuten für die Folie mit dem Diagramm.",
+          "ja": "グラフのところを{見|み}ます。",
+          "stellen": [[23, "グラフのところ"], [24, "五分だけ見よう"]],
+          "w": [
+            ["資料", "{資料|しりょう}"],
+            ["一部", "{一部|いちぶ}", "ein Teil", "a part"],
+            ["見る", "{見|み}る", "sehen"]
+          ]
+        },
+        {
+          "de": "Ins Lokal gehen heute nur die anderen.",
+          "ja": "リンさんは{今夜|こんや}{行|い}きません。",
+          "stellen": [[10, "今夜はちょっと"]],
+          "w": [
+            ["駅前", "{駅前|えきまえ}", "Bahnhofsvorplatz"],
+            ["店", "{店|みせ}", "Laden, Lokal"],
+            ["ご飯", "ご{飯|はん}", "Essen"],
+            ["食べる", "{食|た}べる"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["今夜", "{今夜|こんや}", "heute Abend"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「行かせてください」の意味に近いものはどれですか。",
+      "qDe": "Was bedeutet 行かせてください ungefähr?",
+      "options": ["行かないでください", "行ってください", "ぜひ行きたいです", "だれかに行ってほしいです"],
+      "answer": 2,
+      "explain": "〜（さ）せてください: höflich sagen, dass man selbst etwas tun möchte.",
+      "evidence": [19],
+      "why": [
+        {
+          "de": "Das wäre „bitte gehen Sie nicht“.",
+          "ja": "「ないでください」は反対の意味です。",
+          "stellen": [],
+          "w": [
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["反対", "{反対|はんたい}"],
+            ["意味", "{意味|いみ}"]
+          ]
+        },
+        {
+          "de": "Das wäre „bitte gehen Sie“ – dann ginge die andere Person.",
+          "ja": "「行ってください」だと、行くのは相手です。",
+          "stellen": [],
+          "w": [["行く", "{行|い}く", "gehen, fahren"], ["相手", "{相手|あいて}"]]
+        },
+        {
+          "de": "Richtig: „Lassen Sie mich mitkommen“ = ich komme sehr gern.",
+          "ja": "自分が行きたいときの言い方です。",
+          "stellen": [[19, "行かせてください"]],
+          "w": [
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["自分", "{自分|じぶん}"],
+            ["言い方", "{言|い}い{方|かた}", "Ausdrucksweise", "way of saying"]
+          ]
+        },
+        {
+          "de": "Gehen will Lin selbst, niemand anders.",
+          "ja": "行くのはリンさんです。",
+          "stellen": [],
+          "w": [["行く", "{行|い}く", "gehen, fahren"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -7,7 +7,7 @@
   "titleDe": "Rezept und Geschmackssinn",
   "title": [
     {"t": "レシピ", "g": "Rezept"},
-    {"t": "と", "g": "und"},
+    {"t": "と", "g": "und; mit"},
     {"t": "舌", "r": "した", "g": "Zunge", "j": 3}
   ],
   "sentences": [
@@ -49,7 +49,7 @@
         {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
         {"t": "は", "g": "(Thema)"},
         {"t": "十五分", "r": "じゅうごふん", "g": "15 Minuten"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "、"},
         {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -70,7 +70,7 @@
     },
     {
       "tokens": [
-        {"t": "ところ", "g": "Moment, Lage", "j": 5},
+        {"t": "ところ", "g": "(ところが = doch, jedoch)", "j": 5},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "、"},
         {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
@@ -105,7 +105,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
         {"t": "異なる", "r": "ことなる", "ruby": [["異", "こと"], ["なる", ""]], "g": "sich unterscheiden", "j": 3},
-        {"t": "し", "g": "tun, machen"},
+        {"t": "し", "g": "und außerdem"},
         {"t": "、"},
         {"t": "なべ", "g": "Eintopf", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -134,7 +134,7 @@
         {"t": "調味料", "r": "ちょうみりょう", "g": "Würzmittel", "j": 2},
         {"t": "を", "g": "(Objekt)"},
         {"t": "足していた", "r": "たしていた", "ruby": [["足", "た"], ["していた", ""]], "b": "足す", "g": "hinzufügen", "j": 4},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "そう", "g": "wie man hört", "j": 5},
@@ -143,11 +143,11 @@
         {"t": "違い", "r": "ちがい", "ruby": [["違", "ちが"], ["い", ""]], "g": "Unterschied", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "合わせる", "r": "あわせる", "ruby": [["合", "あ"], ["わせる", ""]], "g": "anpassen", "j": 3},
-        {"t": "ため", "g": "für, zum Zweck", "j": 4},
-        {"t": "だっ", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "ため", "g": "für, um zu; wegen, weil", "j": 4},
+        {"t": "だっ", "b": "だ", "g": "war (だった)"},
         {"t": "た", "g": "(Vergangenheit)"},
-        {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "の", "g": "es ist nämlich so, dass …"},
+        {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s05.mp3",
@@ -162,7 +162,7 @@
         {"t": "初めて", "r": "はじめて", "ruby": [["初", "はじ"], ["めて", ""]], "g": "erstmals", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "料理", "r": "りょうり", "g": "Essen, Gericht", "j": 5},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "案内", "r": "あんない", "g": "Führung, Hinweis", "j": 4},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "くれる", "g": "(für mich) tun", "j": 4},
@@ -170,7 +170,7 @@
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "ような", "b": "よう", "g": "ähnlich wie", "j": 4},
         {"t": "もの", "g": "Sache, Ding", "j": 5},
-        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "で", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
         {"t": "。"}
       ],
@@ -222,7 +222,7 @@
         {"t": "習慣", "r": "しゅうかん", "g": "Gewohnheit", "j": 4},
         {"t": "も", "g": "auch"},
         {"t": "持ちたい", "r": "もちたい", "ruby": [["持", "も"], ["ちたい", ""]], "b": "持つ", "g": "halten; お持ちください = bitte bringen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思っている", "r": "おもっている", "ruby": [["思", "おも"], ["っている", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -492,7 +492,7 @@
         },
         {
           "de": "Vom Alter als Bedingung steht nichts da.",
-          "ja": "{年|ねん}の{話|はなし}はありません。",
+          "ja": "{年|とし}の{話|はなし}はありません。",
           "stellen": [],
           "w": [
             ["料理", "{料理|りょうり}"],

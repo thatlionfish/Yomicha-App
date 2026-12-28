@@ -3,6 +3,7 @@
   "date": "2026-11-27",
   "topic": "alltag",
   "type": "meinung",
+  "form": "vergleich",
   "stufe": 7,
   "titleDe": "Zwei Meinungen: Hausarbeit halbe-halbe?",
   "title": [
@@ -11,7 +12,7 @@
     {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
     {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
     {"t": "分けるべき", "r": "わけるべき", "ruby": [["分", "わ"], ["けるべき", ""]], "b": "分ける", "g": "aufteilen", "j": 3},
-    {"t": "か", "g": "oder"}
+    {"t": "か", "g": "(Frage)"}
   ],
   "sentences": [
     {
@@ -33,9 +34,9 @@
         {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "している", "b": "する", "g": "tun, machen", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(かどうか = ob)"},
         {"t": "どう", "g": "wie", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(かどうか = ob)"},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "かかわらず", "b": "かかわる", "g": "(にもかかわらず = obwohl)", "j": 2},
         {"t": "、"},
@@ -43,10 +44,10 @@
         {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
         {"t": "ずつ", "g": "jeweils; 一つずつ = einen nach dem anderen"},
         {"t": "分ける", "r": "わける", "ruby": [["分", "わ"], ["ける", ""]], "g": "aufteilen", "j": 3},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "望ましい", "r": "のぞましい", "ruby": [["望", "のぞ"], ["ましい", ""]], "g": "wünschenswert", "j": 1},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
         {"t": "。"}
       ],
@@ -56,7 +57,7 @@
     {
       "tokens": [
         {"t": "どちら", "g": "welches von beiden", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "irgend- (どこか = irgendwo)"},
         {"t": "一方", "r": "いっぽう", "g": "一方で = andererseits", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "かたよれば", "b": "かたよる", "g": "einseitig werden", "j": 2},
@@ -91,14 +92,14 @@
         {"t": "が", "g": "(Subjekt)"},
         {"t": "やる", "g": "(Wasser) geben, gießen", "j": 5},
         {"t": "」"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "決め方", "r": "きめかた", "ruby": [["決", "き"], ["め", ""], ["方", "かた"]], "g": "Art zu entscheiden"},
         {"t": "は", "g": "(Thema)"},
         {"t": "公平", "r": "こうへい", "g": "gerecht", "j": 3},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "見える", "r": "みえる", "ruby": [["見", "み"], ["える", ""]], "g": "zu sehen sein", "j": 4},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "実際", "r": "じっさい", "g": "tatsächlich", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
@@ -142,7 +143,7 @@
         {"t": "形", "r": "かたち", "g": "Form", "j": 4},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "する", "g": "tun, machen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "よい", "g": "gut", "j": 5},
         {"t": "。"}
@@ -157,14 +158,14 @@
         {"t": "比べれば", "r": "くらべれば", "ruby": [["比", "くら"], ["べれば", ""]], "b": "比べる", "g": "vergleichen", "j": 4},
         {"t": "、"},
         {"t": "感情的", "r": "かんじょうてき", "g": "emotional"},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "言い争い", "r": "いいあらそい", "ruby": [["言", "い"], ["い", ""], ["争", "あらそ"], ["い", ""]], "g": "Streit"},
         {"t": "も", "g": "auch"},
         {"t": "減る", "r": "へる", "ruby": [["減", "へ"], ["る", ""]], "g": "abnehmen", "j": 3},
         {"t": "ので", "g": "weil"},
         {"t": "は", "g": "(Thema)"},
         {"t": "ないだろう", "b": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s06.mp3",
@@ -185,17 +186,17 @@
         {"t": "分担", "r": "ぶんたん", "g": "Aufteilen", "j": 1},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "大切だ", "r": "たいせつだ", "ruby": [["大切", "たいせつ"], ["だ", ""]], "b": "大切", "g": "wichtig", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "点", "r": "てん", "g": "Punkt", "j": 4},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "異論", "r": "いろん", "g": "Einwand", "j": 1},
         {"t": "は", "g": "(Thema)"},
         {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "半分", "r": "はんぶん", "g": "Hälfte", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(〜という = genannt; dass)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "数字", "r": "すうじ", "g": "Zahl", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
@@ -203,7 +204,7 @@
         {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
         {"t": "は", "g": "(Thema)"},
         {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -216,7 +217,7 @@
         {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
         {"t": "も", "g": "auch"},
         {"t": "得意", "r": "とくい", "g": "gut (darin)", "j": 3},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
         {"t": "も", "g": "auch"},
         {"t": "、"},
@@ -229,8 +230,8 @@
         {"t": "よって", "b": "よる", "g": "(によると = laut)", "j": 5},
         {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
         {"t": "違う", "r": "ちがう", "ruby": [["違", "ちが"], ["う", ""]], "g": "verschieden sein", "j": 5},
-        {"t": "から", "g": "aus"},
-        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "から", "g": "weil"},
+        {"t": "で", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
         {"t": "。"}
       ],
@@ -247,7 +248,7 @@
         {"t": "気", "r": "き", "g": "Gefühl; 気になる = beschäftigen", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "取られる", "r": "とられる", "ruby": [["取", "と"], ["られる", ""]], "b": "取る", "g": "holen, nehmen", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "相手", "r": "あいて", "g": "Gegenüber", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -265,7 +266,7 @@
     {
       "tokens": [
         {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "どちら", "g": "welches von beiden", "j": 5},
@@ -273,7 +274,7 @@
         {"t": "無理", "r": "むり", "g": "(無理もない = verständlich)", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "していない", "b": "する", "g": "machen", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage im Satz: ob, wer, wie …)"},
         {"t": "を", "g": "(Objekt)"},
         {"t": "、"},
         {"t": "ときどき", "g": "manchmal", "j": 5},
@@ -284,8 +285,8 @@
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "確かめ合う", "r": "たしかめあう", "ruby": [["確", "たし"], ["かめ", ""], ["合", "あ"], ["う", ""]], "g": "gegenseitig prüfen"},
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
-        {"t": "と", "g": "und"},
+        {"t": "だ", "g": "ist"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -297,11 +298,11 @@
         {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "よい", "g": "gut", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思って", "r": "おもって", "ruby": [["思", "おも"], ["って", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "決めた", "r": "きめた", "ruby": [["決", "き"], ["めた", ""]], "b": "決める", "g": "beschließen", "j": 4},
         {"t": "形", "r": "かたち", "g": "Form", "j": 4},
-        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "で", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "あれば", "b": "ある", "g": "es gibt, sein", "j": 5},
         {"t": "、"},
         {"t": "割合", "r": "わりあい", "g": "Verhältnis", "j": 4},
@@ -345,7 +346,7 @@
       "kind": "inhalt",
       "q": "Aが担当を目に見える形にするのがよいと考えるのは、どんな問題があるからか。",
       "qDe": "Welches Problem will A durch sichtbare Zuständigkeit lösen?",
-      "options": ["{項目|こうもく}が多すぎると、料理がおいしくなくなるという問題。", "気づいた者がするやり方では、負担が一人に集まりがちな問題。", "掃除の道具が、家庭によって違うという問題。", "仕事が忙しい人ほど、家事を好むという問題。"],
+      "options": ["{項目|こうもく}が多すぎると、料理がおいしくなくなるという問題。", "気づく人だけに、負担が集まるという問題。", "掃除の道具が、家庭によって違うという問題。", "仕事が忙しい人ほど、家事を好むという問題。"],
       "answer": 1,
       "explain": "Satz 4: Sonst bemerkt immer dieselbe Person die Arbeit.",
       "evidence": [3, 4],
@@ -369,13 +370,10 @@
           "stellen": [[3, "気づく側がいつも同じに"]],
           "w": [
             ["気づく", "{気|き}づく", "bemerken", "to notice"],
-            ["者", "{者|もの}"],
-            ["やり方", "やり{方|かた}", "Vorgehensweise", "way of doing"],
+            ["人", "{人|ひと}"],
             ["負担", "{負担|ふたん}"],
-            ["一人", "{一人|ひとり}"],
             ["集まる", "{集|あつ}まる"],
             ["問題", "{問題|もんだい}"],
-            ["人", "{人|ひと}"],
             ["同じ", "{同|おな}じ"]
           ]
         },
@@ -429,7 +427,7 @@
             ["早い", "{早|はや}い"],
             ["分担", "{分担|ぶんたん}"],
             ["大切", "{大切|たいせつ}"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {
@@ -532,7 +530,7 @@
       "kind": "inhalt",
       "q": "Bが最も大切だと考えていることは何か。",
       "qDe": "Was ist B am wichtigsten?",
-      "options": ["家事の回数を、正確に同じにすること。", "得意な人が、すべての家事を引き受けること。", "互いに負担が大きすぎないかを、話して確認すること。", "一度決めた{分|わ}け{方|かた}を、決して変えないこと。"],
+      "options": ["家事の回数を、正確に同じにすること。", "得意な人が、すべての家事を引き受けること。", "互いに{無理|むり}がないかを、話して確認すること。", "一度決めた{分|わ}け{方|かた}を、決して変えないこと。"],
       "answer": 2,
       "explain": "Satz 11: regelmäßig prüfen, ob sich niemand überfordert.",
       "evidence": [10],
@@ -546,7 +544,7 @@
             ["回数", "{回数|かいすう}"],
             ["正確", "{正確|せいかく}"],
             ["同じ", "{同|おな}じ"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {
@@ -569,11 +567,9 @@
           "stellen": [[10, "言葉にして確かめ合う"]],
           "w": [
             ["互い", "{互|たが}い"],
-            ["負担", "{負担|ふたん}"],
-            ["大きい", "{大|おお}きい"],
+            ["無理", "{無理|むり}"],
             ["話す", "{話|はな}す"],
             ["確認", "{確認|かくにん}"],
-            ["無理", "{無理|むり}"],
             ["確かめ合う", "{確|たし}かめ{合|あ}う"]
           ]
         },

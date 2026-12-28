@@ -74,12 +74,13 @@
       "audio": "s04.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "重い", "r": "おもい", "ruby": [["重", "おも"], ["い", ""]], "g": "schwer", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "いやだ", "b": "いや", "g": "unangenehm", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
         {"t": "も", "g": "auch"},
@@ -117,7 +118,7 @@
         {"t": "むり", "g": "Zwang, Überlastung", "j": 4},
         {"t": "なく", "b": "ない", "g": "(むりなく = ohne Zwang)", "j": 5},
         {"t": "つづけられる", "b": "つづける", "g": "weitermachen", "j": 4},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
         {"t": "。"}
       ],
@@ -125,6 +126,7 @@
       "de": "Wenn man eine passende Größe wählt, kann man es meiner Meinung nach ohne Mühe beibehalten."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "みなさん", "g": "alle (Anrede)", "j": 5},
         {"t": "も", "g": "auch"},
@@ -132,7 +134,7 @@
         {"t": "一本", "r": "いっぽん", "g": "eine (Flasche)"},
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten; 持ってくる = mitbringen", "j": 5},
         {"t": "みません", "b": "みる", "g": "(〜てみる) ausprobieren", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s08.mp3",
@@ -248,7 +250,7 @@
       "why": [
         {
           "de": "Richtig: eine passende Flasche ausprobieren.",
-          "ja": "{一本|いちぽん}{持|も}ってみませんかとすすめています。",
+          "ja": "{一本|いっぽん}{持|も}ってみませんかとすすめています。",
           "stellen": [[7, "一本持ってみませんか"]],
           "w": [
             ["合う", "{合|あ}う"],
@@ -265,7 +267,7 @@
         },
         {
           "de": "Zwei große werden nicht empfohlen.",
-          "ja": "{二本|にぽん}とは{書|か}いてありません。",
+          "ja": "{二本|にほん}とは{書|か}いてありません。",
           "stellen": [],
           "w": [
             ["大きい", "{大|おお}きい"],

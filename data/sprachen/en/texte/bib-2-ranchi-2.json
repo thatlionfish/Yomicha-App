@@ -1,0 +1,119 @@
+{
+ "titel": "Lunch at a restaurant",
+ "woerter": {
+  "Restaurant": "restaurant",
+  "(Zugehörigkeit)": "(of)",
+  "Mittagessen": "lunch",
+  "Willkommen! (im Laden)": "Welcome! (in a shop)",
+  "wie viele Personen (höflich)": "how many people (polite)",
+  "ist": "is",
+  "(Frage)": "(question)",
+  "zwei Personen": "two people",
+  "hier (höflich)": "here; this one (polite)",
+  "nach, zu": "to, toward",
+  "bitte": "please",
+  "Bestellung (höflich)": "order (polite)",
+  "(Thema)": "(topic)",
+  "schon entschieden (höflich)": "decided (polite)",
+  "Nudeln": "pasta",
+  "(Objekt)": "(object)",
+  "zwei": "two",
+  "Bitte": "request",
+  "tun, machen": "to do",
+  "Entschuldigung, … (Anrede)": "excuse me, …",
+  "Garnele": "shrimp",
+  "enthalten sein": "be contained in",
+  "hineingehen, eintreten": "to go in, enter",
+  "ja": "yes",
+  "sein (bescheiden)": "to be (humble)",
+  "Freund, Freundin": "friend",
+  "(Subjekt)": "(subject)",
+  "Allergie": "allergy",
+  "ist (Form von だ)": "is (form of だ)",
+  "es ist nämlich so, dass …": "the thing is that …",
+  "dann, also": "well then",
+  "Tomate": "tomato",
+  "und; mit": "and; with",
+  "Aubergine": "aubergine, eggplant",
+  "wie wäre es mit …?": "how about …?",
+  "benutzen": "to use",
+  "also dann": "well then",
+  "ein": "one",
+  "jener, dieser": "that",
+  "(Partikel: Ziel, Ort, Zeit)": "(particle: direction, place, time)",
+  "machen; 〜にする = … nehmen": "to do; 〜にする = go for …",
+  "sehr gern (im Laden)": "certainly (staff to customers)",
+  "Getränk (höflich)": "drink (polite)",
+  "Mahlzeit": "meal",
+  "danach": "after",
+  "(Partikel: Ort, Mittel, Menge)": "(particle: place, means, amount)",
+  "ist es Ihnen recht?": "is that all right with you?",
+  "nein": "no",
+  "zusammen": "together"
+ },
+ "fragen": [
+  {
+   "frage": "Why does Maya ask about the shrimp?",
+   "erklaerung": "Sentence 9: the other person is allergic.",
+   "gruende": [
+    "The price isn’t mentioned.",
+    "She asks whether there are any in it, not whether they are fresh.",
+    "Correct: her friend has an allergy.",
+    "She doesn’t say she likes them – quite the opposite."
+   ]
+  },
+  {
+   "frage": "Which pasta does the server suggest?",
+   "erklaerung": "Sentence 10: pasta with tomato and aubergine.",
+   "gruende": [
+    "Correct: tomatoes and aubergines are vegetables.",
+    "Fish isn’t mentioned.",
+    "Spiciness isn’t the issue.",
+    "No shrimp at all, not just a few."
+   ]
+  },
+  {
+   "frage": "When do the drinks come?",
+   "erklaerung": "Sentence 15: いっしょに – together with the meal.",
+   "gruende": [
+    "The server suggests that, but Maya says no.",
+    "Nothing is said about leaving.",
+    "Correct: Maya wants them together with the food.",
+    "Nobody says “before”."
+   ]
+  },
+  {
+   "frage": "Which means the same as 入っております?",
+   "erklaerung": "〜ております is the polite form of 〜ています.",
+   "gruende": [
+    "That would mean “I want to go in”.",
+    "That is the negative.",
+    "Correct: おります is the humble form of います.",
+    "That would be a request: “Please come in.”"
+   ]
+  }
+ ],
+ "grammatik": {
+  "g1": {
+   "bedeutung": "Sentence + んです: explains the reason or background – “the thing is, …”",
+   "beispiel": "The thing is, I have a headache."
+  },
+  "g2": {
+   "bedeutung": "Noun + にします: deciding when you order or choose – “I’ll have …”",
+   "beispiel": "I’ll have the curry."
+  },
+  "g3": {
+   "bedeutung": "Very polite form of 〜ています; staff use it when talking to customers.",
+   "beispiel": "We are open from nine o’clock."
+  }
+ },
+ "saetze": {
+  "6": "Excuse me, is there shrimp in it?",
+  "7": "Yes, there is.",
+  "8": "The thing is, my friend is allergic to shrimp.",
+  "9": "Then how about the pasta with tomato and aubergine?",
+  "10": "We don’t use any shrimp in that one.",
+  "13": "Would you like the drinks after the meal?",
+  "14": "No, together, please."
+ }
+}

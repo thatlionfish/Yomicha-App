@@ -33,7 +33,7 @@
       "tokens": [
         {"t": "あさ", "g": "Morgen", "j": 5},
         {"t": "七時", "r": "しちじ", "g": "sieben Uhr"},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "あいています", "b": "あく", "g": "geöffnet sein", "j": 5},
         {"t": "。"}
       ],
@@ -46,7 +46,7 @@
         {"t": "人気", "r": "にんき", "g": "beliebt", "j": 3},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "メロンパン", "g": "Melonen-Brötchen (süß)"},
         {"t": "です", "g": "ist"},
@@ -68,6 +68,7 @@
       "de": "Gegen neun Uhr gibt es sie schon nicht mehr."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -94,6 +95,7 @@
       "de": "Eines gebe ich meiner Mutter."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "とても", "g": "sehr", "j": 5},
         {"t": "あまくて", "b": "あまい", "g": "süß", "j": 5},
@@ -108,7 +110,7 @@
     {
       "tokens": [
         {"t": "コーヒー", "g": "Kaffee", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "いっしょ", "g": "zusammen", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
@@ -153,7 +155,7 @@
         },
         {
           "de": "Um neun ist das Brot schon weg.",
-          "ja": "{九時|きゅうじ}はパンがなくなる{時間|じかん}です。",
+          "ja": "{九時|くじ}はパンがなくなる{時間|じかん}です。",
           "stellen": [[3, "九時ごろ"]],
           "w": [["午前", "{午前|ごぜん}"], ["時間", "{時間|じかん}"]]
         },

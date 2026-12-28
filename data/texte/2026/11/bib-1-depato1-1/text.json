@@ -17,9 +17,9 @@
         {"t": "日", "r": "び", "g": "Tag", "j": 5},
         {"t": "、"},
         {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "デパート", "g": "Kaufhaus", "j": 5},
-        {"t": "へ", "g": "an"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "。"}
       ],
@@ -38,6 +38,7 @@
       "de": "Im dritten Stock war Schlussverkauf."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -53,7 +54,7 @@
       "tokens": [
         {"t": "きて", "b": "くる", "g": "anziehen", "j": 5, "gr": "g2"},
         {"t": "みる", "g": "(〜てみる) ausprobieren", "j": 5, "gr": "g2"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "ちょうど", "g": "genau", "j": 5},
         {"t": "いい", "g": "gut", "j": 5},
@@ -79,6 +80,7 @@
       "de": "Der Preis war um die Hälfte reduziert: fünftausend Yen."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
         {"t": "は", "g": "(Thema)"},
@@ -189,7 +191,7 @@
         },
         {
           "de": "3000 steht nicht da.",
-          "ja": "{三千円|さんせんえん}ではありません。",
+          "ja": "{三千円|さんぜんえん}ではありません。",
           "stellen": [],
           "w": []
         },

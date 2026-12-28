@@ -3,10 +3,11 @@
   "date": "2026-11-27",
   "topic": "gesundheit",
   "type": "meinung",
+  "form": "vergleich",
   "stufe": 7,
   "titleDe": "Zwei Meinungen: Eine feste Hausarztpraxis?",
   "title": [
-    {"t": "身近な", "r": "みじかな", "ruby": [["身近", "みじか"], ["な", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+    {"t": "身近な", "r": "みぢかな", "ruby": [["身近", "みぢか"], ["な", ""]], "b": "身近", "g": "naheliegend", "j": 1},
     {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
     {"t": "を", "g": "(Objekt)"},
     {"t": "持つ", "r": "もつ", "ruby": [["持", "も"], ["つ", ""]], "g": "halten", "j": 5},
@@ -39,14 +40,14 @@
         {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
         {"t": "を", "g": "(Objekt)"},
         {"t": "、"},
-        {"t": "身近に", "r": "みじかに", "ruby": [["身近", "みじか"], ["に", ""]], "b": "身近", "g": "naheliegend", "j": 1},
+        {"t": "身近に", "r": "みぢかに", "ruby": [["身近", "みぢか"], ["に", ""]], "b": "身近", "g": "naheliegend", "j": 1},
         {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
         {"t": "決めて", "r": "きめて", "ruby": [["決", "き"], ["めて", ""]], "b": "決める", "g": "festlegen", "j": 4},
         {"t": "おく", "g": "(vorher) tun", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "よい", "g": "gut", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "überlegen", "j": 4},
         {"t": "。"}
       ],
@@ -70,8 +71,8 @@
         {"t": "も", "g": "auch"},
         {"t": "気づいて", "r": "きづいて", "ruby": [["気", "き"], ["づいて", ""]], "b": "気づく", "g": "bemerken"},
         {"t": "もらえる", "g": "bekommen können"},
-        {"t": "から", "g": "aus"},
-        {"t": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "から", "g": "weil"},
+        {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3",
@@ -80,11 +81,11 @@
     {
       "tokens": [
         {"t": "専門的", "r": "せんもんてき", "g": "fachlich"},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "治療", "r": "ちりょう", "g": "Behandlung", "j": 3},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "必要", "r": "ひつよう", "g": "nötig", "j": 4},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "場合", "r": "ばあい", "g": "Fall", "j": 4},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "は", "g": "(Thema)"},
@@ -95,7 +96,7 @@
         {"t": "紹介", "r": "しょうかい", "g": "Vorstellung", "j": 4},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "もらえる", "g": "bekommen können"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "いう", "g": "sagen", "j": 5},
         {"t": "安心", "r": "あんしん", "g": "Beruhigung", "j": 4},
         {"t": "も", "g": "auch"},
@@ -121,7 +122,7 @@
         {"t": "より", "g": "als (Vergleich)"},
         {"t": "、"},
         {"t": "結果", "r": "けっか", "g": "Ergebnis", "j": 3},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "(として = als)"},
         {"t": "して", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -164,7 +165,7 @@
         {"t": "は", "g": "(Thema)"},
         {"t": "理解", "r": "りかい", "g": "Verständnis", "j": 3},
         {"t": "できる", "g": "können", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "一人", "r": "ひとり", "g": "eine Person, allein", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
@@ -183,7 +184,7 @@
     {
       "tokens": [
         {"t": "医者", "r": "いしゃ", "g": "Ärztin, Arzt", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "相性", "r": "あいしょう", "g": "Passung"},
         {"t": "は", "g": "(Thema)"},
@@ -220,10 +221,10 @@
         {"t": "関係", "r": "かんけい", "g": "Beziehung", "j": 4},
         {"t": "を", "g": "(Objekt)"},
         {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "weitermachen", "j": 4},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "現実的", "r": "げんじつてき", "g": "realistisch"},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "難しい", "r": "むずかしい", "ruby": [["難", "むずか"], ["しい", ""]], "g": "schwierig", "j": 5},
         {"t": "。"}
       ],
@@ -233,7 +234,7 @@
     {
       "tokens": [
         {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "特定", "r": "とくてい", "g": "bestimmt", "j": 2},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -259,14 +260,14 @@
         {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
         {"t": "も", "g": "auch"},
         {"t": "正確", "r": "せいかく", "g": "genau", "j": 3},
-        {"t": "に", "b": "だ", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
         {"t": "伝えられるように", "r": "つたえられるように", "ruby": [["伝", "つた"], ["えられるように", ""]], "b": "伝える", "g": "weitergeben, mitteilen", "j": 4},
         {"t": "する", "g": "tun, machen", "j": 5},
         {"t": "こと", "g": "Sache; das, was …", "j": 4},
-        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "で", "g": "ist (Form von だ)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "ない", "g": "nicht; es gibt nicht", "j": 5},
-        {"t": "か", "g": "oder"},
+        {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s10.mp3",
@@ -299,7 +300,7 @@
         {"t": "大きく", "r": "おおきく", "ruby": [["大", "おお"], ["きく", ""]], "b": "大きい", "g": "groß; 大きくちがう = sehr verschieden", "j": 5},
         {"t": "変わる", "r": "かわる", "ruby": [["変", "か"], ["わる", ""]], "g": "sich verändern", "j": 4},
         {"t": "はず", "g": "müsste eigentlich", "j": 4},
-        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "で", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ある", "g": "es gibt, sein", "j": 5},
         {"t": "。"}
       ],
@@ -460,7 +461,7 @@
       "kind": "inhalt",
       "q": "Bが特に大切だと考えているのは何か。",
       "qDe": "Was ist B besonders wichtig?",
-      "options": ["有名な病院を、できるだけ多く知ること。", "薬を、なるべく飲まないようにすること。", "{症状|しょうじょう}が出るたびに、違う医院を選ぶこと。", "{自分|じぶん}の情報を{整理|せいり}し、どの医者にも伝えられるようにすること。"],
+      "options": ["有名な病院を、できるだけ多く知ること。", "薬を、なるべく飲まないようにすること。", "{症状|しょうじょう}が出るたびに、違う医院を選ぶこと。", "{自分|じぶん}の情報を、伝えやすくすること。"],
       "answer": 3,
       "explain": "Satz 10: die eigenen Unterlagen selbst führen.",
       "evidence": [9, 10],
@@ -481,7 +482,7 @@
           "de": "Medikamente zu meiden schlägt B nicht vor.",
           "ja": "{薬|くすり}を{飲|の}むなとは{言|い}っていません。",
           "stellen": [],
-          "w": [["薬", "{薬|くすり}"], ["飲む", "{飲|の}む"], ["言う", "{言|ゆ}う"]]
+          "w": [["薬", "{薬|くすり}"], ["飲む", "{飲|の}む"], ["言う", "{言|い}う"]]
         },
         {
           "de": "Häufiges Wechseln ist nicht Bs Ziel.",
@@ -503,11 +504,10 @@
           "w": [
             ["自分", "{自分|じぶん}"],
             ["情報", "{情報|じょうほう}"],
-            ["整理", "{整理|せいり}"],
-            ["医者", "{医者|いしゃ}"],
-            ["伝える", "{伝|つた}える"],
+            ["伝えやすい", "{伝|つた}えやすい", "leicht zu vermitteln", "easy to pass on"],
             ["記録", "{記録|きろく}"],
-            ["管理", "{管理|かんり}"]
+            ["管理", "{管理|かんり}"],
+            ["伝える", "{伝|つた}える"]
           ]
         }
       ]
@@ -553,7 +553,7 @@
           "de": "Das fordert niemand.",
           "ja": "{行|い}くなとは{言|い}っていません。",
           "stellen": [],
-          "w": [["病院", "{病院|びょういん}"], ["行く", "{行|い}く"], ["言う", "{言|ゆ}う"]]
+          "w": [["病院", "{病院|びょういん}"], ["行く", "{行|い}く"], ["言う", "{言|い}う"]]
         },
         {
           "de": "A erwähnt gerade Überweisungen.",

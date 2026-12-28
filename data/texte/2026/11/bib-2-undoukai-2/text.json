@@ -51,11 +51,11 @@
     {
       "tokens": [
         {"t": "走る", "r": "はしる", "ruby": [["走", "はし"], ["る", ""]], "g": "laufen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "にがて", "g": "nicht gut darin", "j": 3},
         {"t": "です", "g": "ist"},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "となり", "g": "neben", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -166,7 +166,7 @@
       "kind": "inhalt",
       "q": "「わたし」が運動会に出たのは、なぜですか。",
       "qDe": "Warum machte „ich“ mit?",
-      "options": ["{近所|きんじょ}の人にこえをかけられたから", "走るのがとくいだから", "おにぎりがもらえるから", "学校の行事だから"],
+      "options": ["{近所|きんじょ}の人にこえをかけられたから", "走るのがとくいだから", "いっしょにおにぎりが食べられるから", "学校の行事だから"],
       "answer": 0,
       "explain": "Satz 3: eingeladen von Nachbarn.",
       "evidence": [2],
@@ -187,7 +187,7 @@
           "de": "Das Essen ist nicht der Grund.",
           "ja": "りゆうではありません。",
           "stellen": [[5, "おにぎり"]],
-          "w": []
+          "w": [["食べる", "{食|た}べる"]]
         },
         {
           "de": "Es ist ein Fest des Viertels.",
@@ -206,7 +206,7 @@
       "kind": "inhalt",
       "q": "リレーはどうでしたか。",
       "qDe": "Wie lief die Staffel?",
-      "options": ["{一番|いちばん}早くゴールした", "けがをして、走れなかった", "うまく走れなかったが、まわりに力をもらった", "だれも見ていなかった"],
+      "options": ["{一番|いちばん}早くゴールした", "とちゅうで足にけがをして、さいごまで走れなかった", "うまく走れなかったが、まわりに力をもらった", "だれも見ていなかった"],
       "answer": 2,
       "explain": "Satz 4: von zweien überholt.",
       "evidence": [3, 4],
@@ -221,7 +221,10 @@
           "de": "Eine Verletzung kommt nicht vor.",
           "ja": "けがはしていません。",
           "stellen": [[3, "足がおそくて"]],
-          "w": [["走れる", "{走|はし}れる", "laufen können", "can run"]]
+          "w": [
+            ["足", "{足|あし}"],
+            ["走れる", "{走|はし}れる", "laufen können", "can run"]
+          ]
         },
         {
           "de": "Fasst Überholtwerden und Anfeuern zusammen.",

@@ -7,23 +7,23 @@
   "titleDe": "Spaziergang mit Shiro",
   "title": [
     {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-    {"t": "と"},
+    {"t": "と", "g": "und; mit"},
     {"t": "さんぽ", "g": "Spaziergang", "j": 5}
   ],
   "sentences": [
     {
       "tokens": [
         {"t": "となり", "g": "nebenan", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "うち", "g": "Haus", "j": 5},
-        {"t": "に"},
-        {"t": "は"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-        {"t": "と", "gr": "g1"},
+        {"t": "と", "gr": "g1", "g": "(〜という = genannt; dass)"},
         {"t": "いう", "g": "heißen", "j": 5, "gr": "g1"},
         {"t": "犬", "r": "いぬ", "g": "Hund", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "います", "b": "いる", "g": "da sein (Tiere)", "j": 5},
         {"t": "。"}
       ],
@@ -32,15 +32,15 @@
     {
       "tokens": [
         {"t": "なまえ", "g": "Name", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-        {"t": "です"},
-        {"t": "が"},
+        {"t": "です", "g": "ist"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "いろ", "g": "Farbe", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "ちゃいろ", "g": "braun", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s02.mp3",
@@ -50,15 +50,15 @@
       "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "frei, Pause", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
         {"t": "ときどき", "g": "manchmal", "j": 5},
         {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-        {"t": "と"},
+        {"t": "と", "g": "und; mit"},
         {"t": "さんぽ", "g": "Spaziergang", "j": 5},
         {"t": "します", "b": "する", "g": "machen", "j": 5},
         {"t": "。"}
@@ -68,12 +68,12 @@
     {
       "tokens": [
         {"t": "川", "r": "かわ", "g": "Fluss", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "そば", "g": "Nähe, neben", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
         {"t": "こうえん", "g": "Park", "j": 5},
-        {"t": "まで"},
+        {"t": "まで", "g": "bis"},
         {"t": "、"},
         {"t": "あるいて", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
         {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
@@ -85,12 +85,12 @@
     {
       "tokens": [
         {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "ボール", "g": "Ball", "j": 3},
         {"t": "あそび", "g": "Spiel", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "大すき", "r": "だいすき", "ruby": [["大", "だい"], ["すき", ""]], "g": "sehr gern mögen", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s05.mp3"
@@ -98,11 +98,11 @@
     {
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "ボール", "g": "Ball", "j": 3},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "なげる", "g": "werfen", "j": 4, "gr": "g2"},
-        {"t": "と", "gr": "g2"},
+        {"t": "と", "gr": "g2", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "はしって", "b": "はしる", "g": "rennen", "j": 5},
         {"t": "もって", "b": "もつ", "g": "tragen", "j": 5},
@@ -119,7 +119,7 @@
         {"t": "とき", "g": "wenn", "j": 5},
         {"t": "、"},
         {"t": "シロ", "g": "Shiro (Name des Hundes; „Weiß“)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "いつも", "g": "immer", "j": 5},
         {"t": "ゆっくり", "g": "langsam"},
         {"t": "あるきます", "b": "あるく", "g": "zu Fuß gehen", "j": 5},
@@ -132,9 +132,9 @@
       "tokens": [
         {"t": "まだ", "g": "noch", "j": 5},
         {"t": "あそびたい", "b": "あそぶ", "g": "spielen", "j": 5},
-        {"t": "から", "gr": "g3"},
-        {"t": "だ", "gr": "g3"},
-        {"t": "と", "gr": "g3"},
+        {"t": "から", "gr": "g3", "g": "weil"},
+        {"t": "だ", "gr": "g3", "g": "ist"},
+        {"t": "と", "gr": "g3", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "おもいます", "b": "おもう", "g": "denken, glauben", "j": 4, "gr": "g3"},
         {"t": "。"}
       ],
@@ -248,7 +248,7 @@
       "kind": "inhalt",
       "q": "シロがかえりにゆっくりあるくのは、どうしてだと「わたし」はおもっていますか。",
       "qDe": "Warum geht Shiro nach Meinung von „ich“ auf dem Heimweg so langsam?",
-      "options": ["つかれてねむいから", "おなかがすいたから", "ボールをなくしたから", "こうえんからかえりたくないから"],
+      "options": ["たくさんはしって、つかれているから", "おなかがすいたから", "ボールをなくしたから", "こうえんからかえりたくないから"],
       "answer": 3,
       "explain": "Satz 8: まだあそびたいから – Shiro möchte noch bleiben und spielen.",
       "evidence": [6, 7],

@@ -18,7 +18,7 @@
         {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
         {"t": "、"},
         {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "映画館", "r": "えいがかん", "g": "Kino", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen", "j": 5},
@@ -30,7 +30,7 @@
     {
       "tokens": [
         {"t": "見た", "r": "みた", "ruby": [["見", "み"], ["た", ""]], "b": "見る", "g": "sehen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "アメリカ", "g": "Amerika, USA", "j": 4},
@@ -45,13 +45,14 @@
       "de": "Gesehen haben wir einen amerikanischen Tierfilm."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "始まる", "r": "はじまる", "ruby": [["始", "はじ"], ["まる", ""]], "g": "beginnen", "j": 5},
         {"t": "前", "r": "まえ", "g": "vor; vorher", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "、"},
         {"t": "ポップコーン", "g": "Popcorn"},
-        {"t": "と", "g": "und"},
+        {"t": "と", "g": "und; mit"},
         {"t": "コーラ", "g": "Cola"},
         {"t": "を", "g": "(Objekt)"},
         {"t": "買いました", "r": "かいました", "ruby": [["買", "か"], ["いました", ""]], "b": "買う", "g": "kaufen", "j": 5},
@@ -64,7 +65,7 @@
         {"t": "映画", "r": "えいが", "g": "Film", "j": 5},
         {"t": "は", "g": "(Thema)"},
         {"t": "日本語", "r": "にほんご", "g": "Japanisch"},
-        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "で", "g": "ist (Form von だ)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "なくて", "b": "ない", "g": "(ではなくて = nicht …, sondern)", "j": 5},
         {"t": "、"},
@@ -83,7 +84,7 @@
         {"t": "ので", "g": "weil", "gr": "g1"},
         {"t": "、"},
         {"t": "読む", "r": "よむ", "ruby": [["読", "よ"], ["む", ""]], "g": "lesen", "j": 5},
-        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
         {"t": "たいへん", "g": "mühsam", "j": 5},
@@ -95,6 +96,7 @@
       "de": "Die Schrift war klein, deshalb war das Lesen etwas anstrengend."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "でも", "g": "auch, selbst", "j": 5},
         {"t": "、"},

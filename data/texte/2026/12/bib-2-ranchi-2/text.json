@@ -1,0 +1,415 @@
+{
+  "id": "bib-2-ranchi-2",
+  "date": "2026-12-25",
+  "topic": "essen",
+  "type": "gespraech",
+  "stufe": 2,
+  "titleDe": "Mittagessen im Restaurant",
+  "title": [
+    {"t": "レストラン", "g": "Restaurant", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "ランチ", "g": "Mittagessen", "j": 2}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "いらっしゃいませ", "g": "Willkommen! (im Laden)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "何名さま", "r": "なんめいさま", "ruby": [["何名", "なんめい"], ["さま", ""]], "g": "wie viele Personen (höflich)"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s02.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "二人", "r": "ふたり", "g": "zwei Personen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "こちら", "g": "hier (höflich)", "j": 5},
+        {"t": "へ", "g": "nach, zu"},
+        {"t": "どうぞ", "g": "bitte", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ご注文", "r": "ごちゅうもん", "ruby": [["ご", ""], ["注文", "ちゅうもん"]], "g": "Bestellung (höflich)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "おきまり", "g": "schon entschieden (höflich)"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s05.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "パスタ", "g": "Nudeln"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ランチ", "g": "Mittagessen", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei", "j": 5},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あの", "g": "Entschuldigung, … (Anrede)", "j": 5},
+        {"t": "、"},
+        {"t": "エビ", "g": "Garnele"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "入っています", "r": "はいっています", "ruby": [["入", "はい"], ["っています", ""]], "b": "入る", "g": "enthalten sein", "bg": "hineingehen, eintreten", "j": 5},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s07.mp3",
+      "de": "Entschuldigung, sind da Garnelen drin?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "入って", "r": "はいって", "ruby": [["入", "はい"], ["って", ""]], "b": "入る", "g": "enthalten sein", "bg": "hineingehen, eintreten", "j": 5, "gr": "g3"},
+        {"t": "おります", "b": "おる", "g": "sein (bescheiden)", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s08.mp3",
+      "de": "Ja, da sind welche drin."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "エビ", "g": "Garnele"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "アレルギー", "g": "Allergie"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)", "bg": "ist", "gr": "g1"},
+        {"t": "んです", "g": "es ist nämlich so, dass …", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s09.mp3",
+      "de": "Meine Begleitung ist nämlich gegen Garnelen allergisch."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "では", "g": "dann, also", "j": 5},
+        {"t": "、"},
+        {"t": "トマト", "g": "Tomate"},
+        {"t": "と", "g": "und; mit"},
+        {"t": "ナス", "g": "Aubergine"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "パスタ", "g": "Nudeln"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "いかがですか", "g": "wie wäre es mit …?"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s10.mp3",
+      "de": "Wie wäre es dann mit der Pasta mit Tomaten und Auberginen?"
+    },
+    {
+      "tokens": [
+        {"t": "こちら", "g": "hier (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "エビ", "g": "Garnele"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5, "gr": "g3"},
+        {"t": "おりません", "b": "おる", "g": "sein (bescheiden)", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s11.mp3",
+      "de": "Darin verwenden wir keine Garnelen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "ein", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "その", "g": "jener, dieser", "j": 5},
+        {"t": "パスタ", "g": "Nudeln"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "します", "b": "する", "g": "machen; 〜にする = … nehmen", "bg": "tun, machen", "j": 5, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s12.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "かしこまりました", "g": "sehr gern (im Laden)", "j": 2},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s13.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お飲み物", "r": "おのみもの", "ruby": [["お", ""], ["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk (höflich)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "食事", "r": "しょくじ", "g": "Mahlzeit", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "後", "r": "あと", "g": "danach", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "よろしいですか", "g": "ist es Ihnen recht?"},
+        {"t": "。"}
+      ],
+      "w": "{店員|てんいん}",
+      "audio": "s14.mp3",
+      "de": "Dürfen die Getränke nach dem Essen kommen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いいえ", "g": "nein", "j": 5},
+        {"t": "、"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "おねがい", "g": "Bitte"},
+        {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "マヤ",
+      "audio": "s15.mp3",
+      "de": "Nein, bitte zusammen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜んです",
+      "j": 4,
+      "de": "Satz + んです: erklärt den Grund oder Hintergrund – „es ist nämlich so, dass …“",
+      "ex": "{頭|あたま}が{痛|いた}いんです。",
+      "exDe": "Ich habe nämlich Kopfschmerzen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にします",
+      "j": 4,
+      "de": "Nomen + にします: sich beim Bestellen oder Auswählen entscheiden – „ich nehme …“",
+      "ex": "{私|わたし}はカレーにします。",
+      "exDe": "Ich nehme das Curry."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ております",
+      "j": 3,
+      "de": "Sehr höfliche Form von 〜ています; so spricht das Personal zu Gästen.",
+      "ex": "{九時|くじ}から{開|あ}いております。",
+      "exDe": "Wir haben ab neun Uhr geöffnet."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "マヤさんはどうしてエビのことを聞きましたか。",
+      "qDe": "Warum fragt Maya nach den Garnelen?",
+      "options": ["エビのパスタは高いから", "エビが新しいか知りたいから", "もう一人はエビを食べられないから", "マヤさんはエビがとても{好|す}きだから"],
+      "answer": 2,
+      "explain": "Satz 9: Die andere Person ist allergisch.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Der Preis kommt nicht vor.",
+          "ja": "ねだんの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["高い", "{高|たか}い"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Sie fragt, ob welche drin sind, nicht ob sie frisch sind.",
+          "ja": "{入|はい}っているかどうかを{聞|き}きました。",
+          "stellen": [[6, "入っていますか"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["知る", "{知|し}る"],
+            ["入る", "{入|はい}る", "hineingehen, eintreten"],
+            ["聞く", "{聞|き}く"]
+          ]
+        },
+        {
+          "de": "Richtig: Die Freundin oder der Freund hat eine Allergie.",
+          "ja": "{友|とも}だちはエビのアレルギーです。",
+          "stellen": [[8, "エビのアレルギー"]],
+          "w": [
+            ["一人", "{一人|ひとり}"],
+            ["食べる", "{食|た}べる"],
+            ["友だち", "{友|とも}だち", "Freund, Freundin"]
+          ]
+        },
+        {
+          "de": "Von Mögen ist keine Rede, im Gegenteil.",
+          "ja": "{好|す}きだとは{言|い}っていません。",
+          "stellen": [],
+          "w": [["好き", "{好|す}き"], ["言う", "{言|い}う", "sagen"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "店の人はどんなパスタをすすめましたか。",
+      "qDe": "Welche Pasta empfiehlt die Bedienung?",
+      "options": ["{野菜|やさい}のパスタ", "魚のパスタ", "からくないパスタ", "エビが少ないパスタ"],
+      "answer": 0,
+      "explain": "Satz 10: Pasta mit Tomaten und Auberginen.",
+      "evidence": [9],
+      "why": [
+        {
+          "de": "Richtig: Tomaten und Auberginen sind Gemüse.",
+          "ja": "トマトとナスは{野菜|やさい}です。",
+          "stellen": [[9, "トマトとナス"]],
+          "w": [["野菜", "{野菜|やさい}"]]
+        },
+        {
+          "de": "Fisch kommt nicht vor.",
+          "ja": "{魚|さかな}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["魚", "{魚|さかな}"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Um Schärfe geht es nicht.",
+          "ja": "からいかどうかは{話|はな}していません。",
+          "stellen": [],
+          "w": [["話す", "{話|はな}す", "sprechen"]]
+        },
+        {
+          "de": "Gar keine Garnelen, nicht nur wenige.",
+          "ja": "エビは{使|つか}っていません。",
+          "stellen": [[10, "エビを使っておりません"]],
+          "w": [["少ない", "{少|すく}ない"], ["使う", "{使|つか}う", "benutzen"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "飲み物はいつ来ますか。",
+      "qDe": "Wann kommen die Getränke?",
+      "options": ["食事の後", "店を出る少し前", "食事と同じとき", "食事の前"],
+      "answer": 2,
+      "explain": "Satz 15: いっしょに – zusammen mit dem Essen.",
+      "evidence": [13, 14],
+      "why": [
+        {
+          "de": "Das schlägt die Bedienung vor, aber Maya sagt nein.",
+          "ja": "マヤさんは「いいえ」と{言|い}いました。",
+          "stellen": [[13, "食事の後"], [14, "いいえ"]],
+          "w": [
+            ["食事", "{食事|しょくじ}", "Mahlzeit"],
+            ["後", "{後|あと}", "danach"],
+            ["言う", "{言|い}う", "sagen"]
+          ]
+        },
+        {
+          "de": "So spät ist nicht gemeint.",
+          "ja": "{帰|かえ}るときの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["店", "{店|みせ}", "Laden, Lokal"],
+            ["出る", "{出|で}る"],
+            ["少し", "{少|すこ}し"],
+            ["前", "{前|まえ}", "vor; vorher"],
+            ["帰る", "{帰|かえ}る"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Richtig: Maya möchte sie zusammen mit dem Essen.",
+          "ja": "いっしょに{来|き}ます。",
+          "stellen": [[14, "いっしょに"]],
+          "w": [
+            ["食事", "{食事|しょくじ}", "Mahlzeit"],
+            ["同じ", "{同|おな}じ"],
+            ["来る", "{来|く}る", "kommen"]
+          ]
+        },
+        {
+          "de": "„Vorher“ sagt niemand.",
+          "ja": "{前|まえ}とは{言|い}っていません。",
+          "stellen": [],
+          "w": [
+            ["食事", "{食事|しょくじ}", "Mahlzeit"],
+            ["前", "{前|まえ}", "vor; vorher"],
+            ["言う", "{言|い}う", "sagen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「入っております」と同じ意味はどれですか。",
+      "qDe": "Was bedeutet dasselbe wie 入っております?",
+      "options": ["入りたいです", "入りません", "入っています", "入ってください"],
+      "answer": 2,
+      "explain": "〜ております ist die höfliche Form von 〜ています.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das hieße „ich möchte hinein“.",
+          "ja": "「たいです」は、したいことです。",
+          "stellen": [],
+          "w": [["入る", "{入|はい}る", "hineingehen, eintreten"]]
+        },
+        {
+          "de": "Das ist die Verneinung.",
+          "ja": "「ません」は「ない」です。",
+          "stellen": [],
+          "w": [["入る", "{入|はい}る", "hineingehen, eintreten"]]
+        },
+        {
+          "de": "Richtig: おります ist die bescheidene Form von います.",
+          "ja": "「おります」は「います」のていねいな言い方です。",
+          "stellen": [[7, "入っております"]],
+          "w": [
+            ["入る", "{入|はい}る", "hineingehen, eintreten"],
+            ["言い方", "{言|い}い{方|かた}", "Ausdrucksweise", "way of saying"]
+          ]
+        },
+        {
+          "de": "Das wäre eine Bitte: „Kommen Sie herein.“",
+          "ja": "「てください」はお願いです。",
+          "stellen": [],
+          "w": [
+            ["入る", "{入|はい}る", "hineingehen, eintreten"],
+            ["お願い", "お{願|ねが}い", "Bitte"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

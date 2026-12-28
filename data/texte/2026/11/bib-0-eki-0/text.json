@@ -5,14 +5,17 @@
   "type": "essay",
   "stufe": 0,
   "titleDe": "Am Bahnhof",
-  "title": [{"t": "えき", "g": "Bahnhof", "j": 5}, {"t": "で", "b": "だ"}],
+  "title": [
+    {"t": "えき", "g": "Bahnhof", "j": 5},
+    {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"}
+  ],
   "sentences": [
     {
       "tokens": [
         {"t": "ここ", "g": "hier", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "えき", "g": "Bahnhof", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s01.mp3",
@@ -21,7 +24,7 @@
     {
       "tokens": [
         {"t": "ひと", "g": "Mensch, Leute", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "たくさん", "g": "viele", "j": 5},
         {"t": "います", "b": "いる", "g": "da sein (Menschen, Tiere)", "j": 5},
         {"t": "。"}
@@ -31,9 +34,9 @@
     {
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "きっぷ", "g": "Fahrkarte", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "かいます", "b": "かう", "g": "kaufen", "j": 5},
         {"t": "。"}
       ],
@@ -43,9 +46,9 @@
     {
       "tokens": [
         {"t": "きっぷ", "g": "Fahrkarte", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "やすい", "g": "billig", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s04.mp3"
@@ -54,7 +57,7 @@
       "p": true,
       "tokens": [
         {"t": "ホーム", "g": "Bahnsteig", "j": 3},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "いきます", "b": "いく", "g": "gehen, fahren", "j": 2},
         {"t": "。"}
       ],
@@ -64,7 +67,7 @@
     {
       "tokens": [
         {"t": "でんしゃ", "g": "Zug", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "きました", "b": "くる", "g": "kommen", "j": 5},
         {"t": "。"}
       ],
@@ -73,7 +76,7 @@
     {
       "tokens": [
         {"t": "でんしゃ", "g": "Zug", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "のります", "b": "のる", "g": "einsteigen, fahren mit", "j": 5},
         {"t": "。"}
       ],

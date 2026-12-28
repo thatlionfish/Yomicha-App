@@ -1,0 +1,469 @@
+{
+  "id": "bib-3-tomatta-3",
+  "date": "2026-12-25",
+  "topic": "reisen",
+  "type": "gespraech",
+  "stufe": 3,
+  "titleDe": "Der Morgen, an dem der Zug stehen blieb",
+  "title": [
+    {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "止まった", "r": "とまった", "ruby": [["止", "と"], ["まった", ""]], "b": "止まる", "g": "stoppen, abgestellt sein", "j": 5},
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "すみません", "g": "Entschuldigung", "j": 3},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "、"},
+        {"t": "どうして", "g": "warum", "j": 5},
+        {"t": "動かない", "r": "うごかない", "ruby": [["動", "うご"], ["かない", ""]], "b": "動く", "g": "sich bewegen", "j": 4},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5, "gr": "g1"},
+        {"t": "の", "g": "(Zugehörigkeit)", "gr": "g1"},
+        {"t": "ため", "g": "wegen", "j": 4, "gr": "g1"},
+        {"t": "、"},
+        {"t": "安全", "r": "あんぜん", "g": "Sicherheit", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "確かめている", "r": "たしかめている", "ruby": [["確", "たし"], ["かめている", ""]], "b": "確かめる", "g": "nachprüfen", "j": 3},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s02.mp3",
+      "de": "Wegen des starken Windes prüfen wir gerade die Sicherheit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "何時ごろ", "r": "なんじごろ", "ruby": [["何時", "なんじ"], ["ごろ", ""]], "g": "gegen wie viel Uhr"},
+        {"t": "動きそう", "r": "うごきそう", "ruby": [["動", "うご"], ["きそう", ""]], "b": "動く", "g": "sich bewegen", "j": 4, "gr": "g2"},
+        {"t": "です", "g": "ist"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "申しわけありません", "r": "もうしわけありません", "ruby": [["申", "もう"], ["しわけありません", ""]], "g": "es tut mir sehr leid"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お急ぎ", "r": "おいそぎ", "ruby": [["お", ""], ["急", "いそ"], ["ぎ", ""]], "g": "Eile (höflich)"},
+        {"t": "でしたら", "g": "wenn es … ist (höflich)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "地下鉄", "r": "ちかてつ", "g": "U-Bahn", "j": 5},
+        {"t": "か", "g": "oder"},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "ご利用", "r": "ごりよう", "ruby": [["ご", ""], ["利用", "りよう"]], "g": "Benutzung (höflich)"},
+        {"t": "ください", "g": "bitte", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s05.mp3",
+      "de": "Falls Sie es eilig haben, nehmen Sie bitte die U-Bahn oder den Bus."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "困った", "r": "こまった", "ruby": [["困", "こま"], ["った", ""]], "b": "困る", "g": "in Verlegenheit sein", "j": 5},
+        {"t": "なあ", "g": "(Ausruf) ach …"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "十時", "r": "じゅうじ", "g": "zehn Uhr", "j": 1},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "大事な", "r": "だいじな", "ruby": [["大事", "だいじ"], ["な", ""]], "b": "大事", "g": "wichtig", "j": 4},
+        {"t": "会議", "r": "かいぎ", "g": "Besprechung", "j": 4},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)", "bg": "ist"},
+        {"t": "んです", "g": "es ist nämlich so, dass …"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s07.mp3",
+      "de": "Ich habe nämlich ab zehn eine wichtige Besprechung."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "道", "r": "みち", "g": "Weg", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "こんでいる", "b": "こむ", "g": "voll sein", "j": 4},
+        {"t": "ので", "g": "weil"},
+        {"t": "、"},
+        {"t": "地下鉄", "r": "ちかてつ", "g": "U-Bahn", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite; ほうが = eher (Vergleich)", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "早い", "r": "はやい", "ruby": [["早", "はや"], ["い", ""]], "g": "früh, schnell", "j": 5},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken", "j": 4},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s08.mp3",
+      "de": "Beim Bus sind die Straßen voll, mit der U-Bahn sind Sie wohl schneller."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "じゃあ", "g": "also dann", "j": 5},
+        {"t": "、"},
+        {"t": "地下鉄", "r": "ちかてつ", "g": "U-Bahn", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "します", "b": "する", "g": "machen; 〜にする = … nehmen", "bg": "tun, machen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s09.mp3",
+      "de": "Dann nehme ich die U-Bahn."
+    },
+    {
+      "tokens": [
+        {"t": "もう一度", "r": "もういちど", "ruby": [["もう", ""], ["一度", "いちど"]], "g": "noch einmal"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "払わなきゃ", "r": "はらわなきゃ", "ruby": [["払", "はら"], ["わなきゃ", ""]], "b": "払う", "g": "bezahlen", "j": 4},
+        {"t": "いけません", "b": "いける", "g": "なきゃいけない = müssen", "j": 1},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s10.mp3",
+      "de": "Muss ich noch einmal bezahlen?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いいえ", "g": "nein", "j": 5},
+        {"t": "、"},
+        {"t": "この", "g": "dieser", "j": 5},
+        {"t": "チケット", "g": "Ticket"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "見せれば", "r": "みせれば", "ruby": [["見", "み"], ["せれば", ""]], "b": "見せる", "g": "zeigen", "j": 5},
+        {"t": "、"},
+        {"t": "そのまま", "g": "so, wie es ist", "j": 3},
+        {"t": "乗れます", "r": "のれます", "ruby": [["乗", "の"], ["れます", ""]], "b": "乗れる", "g": "fahren können"},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s11.mp3",
+      "de": "Nein, wenn Sie dieses Ticket zeigen, können Sie einfach einsteigen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "助かります", "r": "たすかります", "ruby": [["助", "たす"], ["かります", ""]], "b": "助かる", "g": "hilfreich sein", "j": 3},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s12.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "あと", "g": "außerdem; noch", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "遅れた", "r": "おくれた", "ruby": [["遅", "おく"], ["れた", ""]], "b": "遅れる", "g": "sich verspäten", "j": 4},
+        {"t": "こと", "g": "Sache; das, was …", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "証明書", "r": "しょうめいしょ", "g": "Bescheinigung"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もらえます", "b": "もらえる", "g": "bekommen können"},
+        {"t": "か", "g": "(Frage)"},
+        {"t": "。"}
+      ],
+      "w": "ノア",
+      "audio": "s13.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "はい", "g": "ja", "j": 5},
+        {"t": "、"},
+        {"t": "こちら", "g": "hier (höflich)", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s14.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "ホームページ", "g": "Webseite"},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "も", "g": "auch"},
+        {"t": "ダウンロード", "g": "Herunterladen"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "{駅員|えきいん}",
+      "audio": "s15.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のため（理由）",
+      "j": 3,
+      "de": "Nomen + のため: wegen …; typisch für Durchsagen und Personal.",
+      "ex": "{雪|ゆき}のため、バスが{遅|おく}れています。",
+      "exDe": "Wegen des Schnees haben die Busse Verspätung."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうだ（様子）",
+      "j": 4,
+      "de": "Verbstamm + そうだ: So sieht es gerade aus – „es dürfte bald …“",
+      "ex": "{雨|あめ}が{降|ふ}りそうです。",
+      "exDe": "Es sieht nach Regen aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜でしたら",
+      "j": 3,
+      "de": "Höfliche Form von なら / だったら: falls es … ist.",
+      "ex": "お{時間|じかん}でしたら、まだあります。",
+      "exDe": "Falls es um die Zeit geht: Wir haben noch genug."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "電車が止まっている理由は何ですか。",
+      "qDe": "Warum steht der Zug?",
+      "options": ["風が強く、問題がないか見ているから", "前の電車が、{機械|きかい}の{故障|こしょう}で動かないから", "道がとてもこんでいるから", "駅の工事をしているから"],
+      "answer": 0,
+      "explain": "Satz 2: Wegen des starken Windes wird die Sicherheit geprüft.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: Starker Wind, deshalb wird erst geprüft.",
+          "ja": "{強|つよ}い{風|かぜ}が{吹|ふ}いたので、{調|しら}べています。",
+          "stellen": [[1, "強い風のため"]],
+          "w": [
+            ["風", "{風|かぜ}", "Wind"],
+            ["強い", "{強|つよ}い", "stark"],
+            ["問題", "{問題|もんだい}"],
+            ["見る", "{見|み}る", "sehen"],
+            ["吹く", "{吹|ふ}く"],
+            ["調べる", "{調|しら}べる", "nachsehen, prüfen"]
+          ]
+        },
+        {
+          "de": "Von einem Defekt ist keine Rede.",
+          "ja": "{故障|こしょう}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["前", "{前|まえ}", "vor; vorher"],
+            ["電車", "{電車|でんしゃ}", "Zug"],
+            ["機械", "{機械|きかい}"],
+            ["故障", "{故障|こしょう}"],
+            ["動く", "{動|うご}く", "sich bewegen"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Der Stau betrifft den Bus.",
+          "ja": "{道|みち}がこんでいるのはバスのことです。",
+          "stellen": [[7, "バスは道がこんでいる"]],
+          "w": [["道", "{道|みち}", "Weg"]]
+        },
+        {
+          "de": "Eine Baustelle gibt es nicht.",
+          "ja": "{工事|こうじ}の{話|はなし}はありません。",
+          "stellen": [],
+          "w": [
+            ["駅", "{駅|えき}", "Bahnhof"],
+            ["工事", "{工事|こうじ}"],
+            ["話", "{話|はなし}"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "駅員はなぜ{地下鉄|ちかてつ}をすすめましたか。",
+      "qDe": "Warum empfiehlt das Personal die U-Bahn?",
+      "options": ["会社のすぐ前に止まるから", "バスよりお金が安いから", "バスより早く着きそうだから", "バスはもう走っていないから"],
+      "answer": 2,
+      "explain": "Satz 8: Die Straßen sind voll, die U-Bahn ist schneller.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Wo die Firma liegt, erfährt man nicht.",
+          "ja": "{会社|かいしゃ}の{場所|ばしょ}は{分|わ}かりません。",
+          "stellen": [],
+          "w": [
+            ["会社", "{会社|かいしゃ}"],
+            ["前", "{前|まえ}", "vor; vorher"],
+            ["止まる", "{止|と}まる", "stoppen, abgestellt sein"],
+            ["場所", "{場所|ばしょ}"],
+            ["分かる", "{分|わ}かる", "wissen"]
+          ]
+        },
+        {
+          "de": "Verglichen wird die Zeit, nicht der Preis.",
+          "ja": "お{金|かね}ではなく、{時間|じかん}の{話|はなし}です。",
+          "stellen": [[7, "早い"]],
+          "w": [
+            ["お金", "お{金|かね}", "Geld"],
+            ["安い", "{安|やす}い", "billig"],
+            ["時間", "{時間|じかん}"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Richtig: Bei vollen Straßen ist die U-Bahn schneller.",
+          "ja": "{道|みち}がこんでいると、バスは{遅|おそ}くなります。",
+          "stellen": [[7, "地下鉄のほうが早い"]],
+          "w": [
+            ["早い", "{早|はや}い", "früh, schnell"],
+            ["着く", "{着|つ}く"],
+            ["道", "{道|みち}", "Weg"],
+            ["遅い", "{遅|おそ}い"]
+          ]
+        },
+        {
+          "de": "Der Bus fährt, steckt aber im Verkehr.",
+          "ja": "バスもあります。",
+          "stellen": [[4, "地下鉄かバス"]],
+          "w": [["走る", "{走|はし}る"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ノアさんはこれからどうしますか。",
+      "qDe": "Was macht Noa jetzt?",
+      "options": ["{切符|きっぷ}を買わずに{地下鉄|ちかてつ}に乗る", "もう一度お金を払って{地下鉄|ちかてつ}に乗る", "バスに乗って会社へ向かう", "電車が動くまで駅で待つ"],
+      "answer": 0,
+      "explain": "Satz 9 und 11: Noa nimmt die U-Bahn und zeigt nur das Ticket.",
+      "evidence": [8, 10],
+      "why": [
+        {
+          "de": "Richtig: Das Ticket vorzeigen genügt.",
+          "ja": "チケットを{見|み}せるだけで{乗|の}れます。",
+          "stellen": [[8, "地下鉄にします"], [10, "そのまま乗れます"]],
+          "w": [
+            ["切符", "{切符|きっぷ}"],
+            ["買う", "{買|か}う"],
+            ["地下鉄", "{地下鉄|ちかてつ}", "U-Bahn"],
+            ["乗る", "{乗|の}る"],
+            ["見せる", "{見|み}せる", "zeigen"],
+            ["乗れる", "{乗|の}れる", "fahren können"]
+          ]
+        },
+        {
+          "de": "Noch einmal bezahlen muss Noa gerade nicht.",
+          "ja": "お{金|かね}は{払|はら}わなくていいです。",
+          "stellen": [[9, "払わなきゃいけませんか"], [10, "いいえ"]],
+          "w": [
+            ["一度", "{一度|いちど}"],
+            ["お金", "お{金|かね}", "Geld"],
+            ["払う", "{払|はら}う", "bezahlen"],
+            ["地下鉄", "{地下鉄|ちかてつ}", "U-Bahn"],
+            ["乗る", "{乗|の}る"]
+          ]
+        },
+        {
+          "de": "Noa entscheidet sich für die U-Bahn.",
+          "ja": "バスではなく、{地下鉄|ちかてつ}を{選|えら}びました。",
+          "stellen": [[8, "地下鉄にします"]],
+          "w": [
+            ["乗る", "{乗|の}る"],
+            ["会社", "{会社|かいしゃ}"],
+            ["向かう", "{向|む}かう"],
+            ["地下鉄", "{地下鉄|ちかてつ}", "U-Bahn"],
+            ["選ぶ", "{選|えら}ぶ"]
+          ]
+        },
+        {
+          "de": "Um zehn ist die Besprechung – Warten geht nicht.",
+          "ja": "{十時|じゅうじ}から{会議|かいぎ}があります。",
+          "stellen": [[6, "十時から大事な会議"]],
+          "w": [
+            ["電車", "{電車|でんしゃ}", "Zug"],
+            ["動く", "{動|うご}く", "sich bewegen"],
+            ["駅", "{駅|えき}", "Bahnhof"],
+            ["待つ", "{待|ま}つ"],
+            ["会議", "{会議|かいぎ}", "Besprechung"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「お急ぎでしたら」の意味に近いものはどれですか。",
+      "qDe": "Was bedeutet お急ぎでしたら ungefähr?",
+      "options": ["急いでいるなら", "急いでいたのに", "急がなくても", "急いだので"],
+      "answer": 0,
+      "explain": "でしたら ist die höfliche Form von なら / だったら.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: „falls Sie es eilig haben“.",
+          "ja": "「でしたら」は「なら」のていねいな言い方です。",
+          "stellen": [[4, "お急ぎでしたら"]],
+          "w": [
+            ["急ぐ", "{急|いそ}ぐ"],
+            ["言い方", "{言|い}い{方|かた}", "Ausdrucksweise", "way of saying"]
+          ]
+        },
+        {
+          "de": "のに heißt „obwohl“.",
+          "ja": "「のに」は「けれども」に近い意味です。",
+          "stellen": [],
+          "w": [["急ぐ", "{急|いそ}ぐ"], ["近い", "{近|ちか}い"], ["意味", "{意味|いみ}"]]
+        },
+        {
+          "de": "なくても heißt „auch ohne zu …“.",
+          "ja": "「なくても」は反対の意味になります。",
+          "stellen": [],
+          "w": [["急ぐ", "{急|いそ}ぐ"], ["反対", "{反対|はんたい}"], ["意味", "{意味|いみ}"]]
+        },
+        {
+          "de": "ので nennt einen Grund, keine Bedingung.",
+          "ja": "「ので」は理由です。",
+          "stellen": [],
+          "w": [["急ぐ", "{急|いそ}ぐ"], ["理由", "{理由|りゆう}"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

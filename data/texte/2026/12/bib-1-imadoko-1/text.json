@@ -1,0 +1,370 @@
+{
+  "id": "bib-1-imadoko-1",
+  "date": "2026-12-25",
+  "topic": "alltag",
+  "type": "chat",
+  "stufe": 1,
+  "titleDe": "Wo bist du gerade?",
+  "title": [
+    {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+    {"t": "、"},
+    {"t": "どこ", "g": "wo", "j": 5},
+    {"t": "？"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "？"}
+      ],
+      "w": "ユキ",
+      "audio": "s01.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ごめん", "g": "Entschuldigung", "j": 2},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "バス", "g": "Bus", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "中", "r": "なか", "g": "Mitte, Inneres", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s02.mp3",
+      "de": "Sorry, ich bin noch im Bus."
+    },
+    {
+      "tokens": [
+        {"t": "あと", "g": "noch (bis dahin)", "j": 5},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "つく", "g": "ankommen", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s03.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "だいじょうぶ", "g": "kein Problem", "j": 5}, {"t": "。"}],
+      "w": "ユキ",
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先", "r": "さき", "g": "vorher, voraus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "入ってる", "r": "はいってる", "ruby": [["入", "はい"], ["ってる", ""]], "b": "入る", "g": "drinnen sein (= 入っている)", "bg": "hineingehen, eintreten", "j": 5, "gr": "g1"},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "ユキ",
+      "audio": "s05.mp3",
+      "de": "Ich gehe schon mal rein, ja?"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "ありがとう", "g": "danke", "j": 3}, {"t": "。"}],
+      "w": "ミラ",
+      "audio": "s06.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "どの", "g": "welcher", "j": 5},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "？"}
+      ],
+      "w": "ミラ",
+      "audio": "s07.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "コンビニ", "g": "Minimarkt (Konbini)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "上", "r": "うえ", "g": "oben, über", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "。"}
+      ],
+      "w": "ユキ",
+      "audio": "s08.mp3",
+      "de": "Das Café über dem Konbini."
+    },
+    {
+      "tokens": [
+        {"t": "二かい", "r": "にかい", "ruby": [["二", "に"], ["かい", ""]], "g": "erster Stock (in Japan „2. Etage“)"},
+        {"t": "だ", "g": "ist"},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ユキ",
+      "audio": "s09.mp3",
+      "de": "Eine Etage höher."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "わかった", "b": "わかる", "g": "verstehen", "j": 5},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s10.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "コーヒー", "g": "Kaffee", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "たのんで", "b": "たのむ", "g": "bestellen, bitten", "j": 5, "gr": "g2"},
+        {"t": "くれる", "g": "(für mich) tun", "j": 4, "gr": "g2"},
+        {"t": "？"}
+      ],
+      "w": "ミラ",
+      "audio": "s11.mp3",
+      "de": "Bestellst du mir einen Kaffee?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "よ", "g": "(Nachdruck)"},
+        {"t": "。"}
+      ],
+      "w": "ユキ",
+      "audio": "s12.mp3"
+    },
+    {
+      "tokens": [{"t": "ホット", "g": "heiß (Getränk)"}, {"t": "？"}],
+      "w": "ユキ",
+      "audio": "s13.mp3"
+    },
+    {
+      "tokens": [{"t": "アイス", "g": "Eis; kalt (Getränk)"}, {"t": "？"}],
+      "w": "ユキ",
+      "audio": "s14.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ホット", "g": "heiß (Getränk)"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "bg": "ist"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s15.mp3",
+      "de": "Heiß, bitte."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "あと", "g": "danach; あとで = später", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "herausgeben, abgeben", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "ミラ",
+      "audio": "s16.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [{"t": "オーケー", "g": "okay"}, {"t": "。"}],
+      "w": "ユキ",
+      "audio": "s17.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "そんなに", "b": "そんな", "g": "so sehr", "j": 4},
+        {"t": "いそがないで", "b": "いそぐ", "g": "sich beeilen", "j": 4},
+        {"t": "、"},
+        {"t": "気", "r": "き", "g": "Aufmerksamkeit, Gefühl", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "つけて", "b": "つける", "g": "気をつける = aufpassen", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ね", "g": "(Satzende) nicht wahr"},
+        {"t": "。"}
+      ],
+      "w": "ユキ",
+      "audio": "s18.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てる",
+      "j": 5,
+      "de": "Beim Sprechen wird aus 〜ている oft 〜てる.",
+      "ex": "今、{本|ほん}を{読|よ}んでる。",
+      "exDe": "Ich lese gerade ein Buch."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てくれる？",
+      "j": 4,
+      "de": "Verb + てくれる？: Bitte unter Freunden – „machst du … für mich?“",
+      "ex": "ちょっと{待|ま}ってくれる？",
+      "exDe": "Wartest du kurz auf mich?"
+    },
+    {
+      "id": "g3",
+      "pattern": "〜、…（を・は なし）",
+      "j": 5,
+      "de": "Unter Freunden fallen を und は oft weg: コーヒー、たのんで = コーヒーをたのんで.",
+      "ex": "ジュース、{飲|の}む？",
+      "exDe": "Trinkst du einen Saft?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "ミラさんは今、どこにいますか。",
+      "qDe": "Wo ist Mira gerade?",
+      "options": ["うちのへや", "のりものの中", "カフェの中", "コンビニの前"],
+      "answer": 1,
+      "explain": "Satz 2: Mira sitzt noch im Bus.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Von zu Hause schreibt niemand.",
+          "ja": "うちの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Richtig: Sie schreibt aus dem Bus.",
+          "ja": "まだバスにのっています。",
+          "stellen": [[1, "バスの中"]],
+          "w": [["中", "{中|なか}", "Mitte, Inneres"]]
+        },
+        {
+          "de": "Im Café ist schon Yuki, nicht Mira.",
+          "ja": "カフェにいるのはユキさんです。",
+          "stellen": [[4, "先に入ってる"]],
+          "w": [["中", "{中|なか}", "Mitte, Inneres"]]
+        },
+        {
+          "de": "Über dem Konbini ist das Café – dort ist Mira noch nicht.",
+          "ja": "ミラさんはまだついていません。",
+          "stellen": [[7, "コンビニの上"]],
+          "w": [["前", "{前|まえ}", "vor; vorher"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "カフェはどこにありますか。",
+      "qDe": "Wo liegt das Café?",
+      "options": ["バスのえきの前のビル", "コンビニのビルの二かい", "コンビニのとなりのビル", "えきのビルの二かい"],
+      "answer": 1,
+      "explain": "Satz 8–9: über dem Konbini, eine Etage höher.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Eine Haltestelle wird nicht genannt.",
+          "ja": "バスのえきの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["前", "{前|まえ}", "vor; vorher"], ["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Richtig: über dem Konbini, also ein Stockwerk höher.",
+          "ja": "{一|いち}かいがコンビニ、{二|に}かいがカフェです。",
+          "stellen": [[7, "コンビニの上"], [8, "二かい"]],
+          "w": []
+        },
+        {
+          "de": "Nicht daneben, sondern darüber.",
+          "ja": "となりではありません。{上|うえ}です。",
+          "stellen": [[7, "上"]],
+          "w": [["上", "{上|うえ}", "oben, über"]]
+        },
+        {
+          "de": "Die Etage stimmt, aber es ist nicht der Bahnhof.",
+          "ja": "えきではありません。コンビニです。",
+          "stellen": [[7, "コンビニ"]],
+          "w": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "ユキさんはこれから何をしますか。",
+      "qDe": "Was macht Yuki jetzt?",
+      "options": ["コンビニでおちゃをかう", "あついコーヒーをたのむ", "つめたいコーヒーをたのむ", "バスでミラさんをまつ"],
+      "answer": 1,
+      "explain": "Satz 11 und 15: Mira bittet um einen heißen Kaffee.",
+      "evidence": [10, 14],
+      "why": [
+        {
+          "de": "Tee kommt nicht vor.",
+          "ja": "おちゃの{話|はなし}はありません。",
+          "stellen": [],
+          "w": [["話", "{話|はなし}"]]
+        },
+        {
+          "de": "Richtig: Mira bittet um Kaffee und will ihn heiß.",
+          "ja": "ホットはあついコーヒーです。",
+          "stellen": [[10, "たのんでくれる"], [14, "ホットで"]],
+          "w": []
+        },
+        {
+          "de": "アイス war nur die Frage; Mira nimmt ホット.",
+          "ja": "アイスではありません。ホットです。",
+          "stellen": [[14, "ホットで"]],
+          "w": []
+        },
+        {
+          "de": "Yuki wartet im Café; im Bus sitzt Mira.",
+          "ja": "ユキさんはカフェでまちます。",
+          "stellen": [[1, "バスの中"]],
+          "w": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「入ってる」とおなじいみはどれですか。",
+      "qDe": "Was bedeutet dasselbe wie 入ってる?",
+      "options": ["入りました", "入りたい", "入らない", "入っている"],
+      "answer": 3,
+      "explain": "入ってる ist die gesprochene Kurzform von 入っている.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "入りました heißt „ist hineingegangen“ (höflich, Vergangenheit).",
+          "ja": "「入りました」は、もうおわったことです。",
+          "stellen": [],
+          "w": [["入る", "{入|はい}る", "hineingehen, eintreten"]]
+        },
+        {
+          "de": "入りたい heißt „möchte hineingehen“.",
+          "ja": "「たい」は、したいことです。",
+          "stellen": [],
+          "w": [["入る", "{入|はい}る", "hineingehen, eintreten"]]
+        },
+        {
+          "de": "入らない heißt „geht nicht hinein“.",
+          "ja": "「ない」は、しないことです。",
+          "stellen": [],
+          "w": [["入る", "{入|はい}る", "hineingehen, eintreten"]]
+        },
+        {
+          "de": "Richtig: Das い fällt beim Sprechen weg.",
+          "ja": "「い」を言いません。",
+          "stellen": [[4, "入ってる"]],
+          "w": [
+            ["入る", "{入|はい}る", "hineingehen, eintreten"],
+            ["言う", "{言|い}う", "sagen"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

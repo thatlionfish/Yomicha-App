@@ -16,7 +16,7 @@
         {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "四月", "r": "しがつ", "g": "April"},
-        {"t": "から", "g": "aus"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "テニス", "g": "Tennis", "j": 4},
         {"t": "を", "g": "(Objekt)"},
@@ -61,6 +61,7 @@
       "de": "Mein Trainer ist Herr Yamamoto, ein älterer Kollege aus der Firma."
     },
     {
+      "p": true,
       "tokens": [
         {"t": "はじめ", "g": "Anfang", "j": 5},
         {"t": "は", "g": "(Thema)"},

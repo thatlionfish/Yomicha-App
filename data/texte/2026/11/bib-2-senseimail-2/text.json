@@ -75,7 +75,7 @@
         {"t": "半分", "r": "はんぶん", "g": "die Hälfte", "j": 5},
         {"t": "まで", "g": "bis"},
         {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "まだ", "g": "noch nicht", "j": 5},
         {"t": "終わっていません", "r": "おわっていません", "ruby": [["終", "お"], ["わっていません", ""]], "b": "終わる", "g": "fertig sein"},
@@ -93,8 +93,8 @@
         {"t": "こと", "g": "(Nominalisierung)", "j": 4, "gr": "g2"},
         {"t": "は", "g": "(Thema)", "gr": "g2"},
         {"t": "できない", "b": "できる", "g": "möglich sein", "j": 5, "gr": "g2"},
-        {"t": "でしょう", "b": "です", "g": "ist", "gr": "g2"},
-        {"t": "か", "gr": "g2"},
+        {"t": "でしょう", "b": "です", "g": "wohl (höflich vermutet oder gefragt)", "gr": "g2"},
+        {"t": "か", "gr": "g2", "g": "(Frage)"},
         {"t": "。"}
       ],
       "audio": "s06.mp3",
@@ -104,8 +104,8 @@
       "tokens": [
         {"t": "おいそがしい", "g": "beschäftigt (höflich)"},
         {"t": "ところ", "g": "Zeitpunkt", "j": 5},
-        {"t": "すみません", "b": "すむ", "g": "Entschuldigung", "j": 5},
-        {"t": "が", "g": "(Subjekt)"},
+        {"t": "すみません", "g": "Entschuldigung", "j": 5},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "よろしく", "g": "(Grußformel)", "j": 3},
         {"t": "おねがい", "g": "Bitte"},
@@ -249,7 +249,7 @@
           "de": "Ali hat schon geschrieben.",
           "ja": "{書|か}きました。",
           "stellen": [[4, "書きました"]],
-          "w": [["何", "{何|なん}"], ["書く", "{書|か}く"]]
+          "w": [["何", "{何|なに}"], ["書く", "{書|か}く"]]
         },
         {
           "de": "Drei Tage beziehen sich auf das Fehlen.",

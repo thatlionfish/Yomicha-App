@@ -49,6 +49,7 @@
       "audio": "s02.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
@@ -73,7 +74,7 @@
         {"t": "いちご", "g": "Erdbeere"},
         {"t": "が", "g": "(Subjekt)"},
         {"t": "きらい", "g": "nicht mögen", "j": 5},
-        {"t": "な", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "ので", "g": "weil"},
         {"t": "、"},
         {"t": "チョコレート", "g": "Schokolade"},
@@ -124,6 +125,7 @@
       "audio": "s06.mp3"
     },
     {
+      "p": true,
       "tokens": [
         {"t": "本人", "r": "ほんにん", "g": "die Person selbst", "j": 3},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
